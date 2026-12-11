@@ -10,7 +10,7 @@ const PASSO = 100;
 class Cancelado extends Error {}
 
 export function criarRoteiro({ partida, aoCena, aoPodio }) {
-  const cena = { bolha: null, detalhe: false, memoria: 'antes', animarRanking: false };
+  const cena = { bolha: null, detalhe: false, memoria: 'antes', animarRanking: false, humor: 'feliz', falando: false };
   let token = 0;
   let chave = '';
   let ultimoLider = null;
@@ -39,6 +39,17 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     if (!f) return;
     if (f.bolha) mudarCena({ bolha: f.texto });
     const v = som.voz(f.chave);
+    const mexe = Boolean(f.bolha || v);
+    if (mexe) mudarCena({ falando: true });
+    try {
+      await tocar(t, f, v, semVozMs);
+    } finally {
+      if (mexe) mudarCena({ falando: false });
+    }
+    if (f.bolha && cena.bolha === f.texto) mudarCena({ bolha: null });
+  }
+
+  async function tocar(t, f, v, semVozMs) {
     if (!v) {
       await esperar(t, semVozMs ?? estimativa(f.texto));
     } else {
@@ -57,7 +68,15 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         throw e;
       }
     }
-    if (f.bolha && cena.bolha === f.texto) mudarCena({ bolha: null });
+  }
+
+  /** Cara do Zé depois de revelar a resposta. */
+  function humorDoResultado(acertos, total) {
+    if (total === 0 || acertos === 0) return 'decepcionado';
+    if (acertos === total) return 'comemorando';
+    if (acertos === 1 && total > 2) return 'surpresa';
+    if (acertos <= total / 3) return 'zoando';
+    return 'feliz';
   }
 
   function trecho(q, parte, texto) {
@@ -68,7 +87,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     async lobby(t) {
       ultimoLider = null;
       som.musica('lobby');
-      mudarCena({ bolha: null, detalhe: false });
+      mudarCena({ bolha: null, detalhe: false, humor: 'feliz' });
       await esperar(t, 1200);
       await falar(t, fala('boasVindas'));
     },
@@ -76,11 +95,15 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     async aberturaRodada(t) {
       som.musica(null);
       som.efeito('rodada');
-      mudarCena({ bolha: null, animarRanking: false });
+      mudarCena({ bolha: null, animarRanking: false, humor: partida.rodadaIdx === 0 ? 'comemorando' : 'feliz' });
       await esperar(t, 900);
       if (partida.rodadaIdx === 0) await falar(t, fala('inicio'));
+      mudarCena({ humor: 'feliz' });
       await falar(t, fala(partida.rodada.tipo));
-      if (partida.rodada.dobro && partida.rodadas.length > 1) await falar(t, fala('dobro'));
+      if (partida.rodada.dobro && partida.rodadas.length > 1) {
+        mudarCena({ humor: 'piscando' });
+        await falar(t, fala('dobro'));
+      }
       await esperar(t, 600);
       partida.avancar();
     },
@@ -88,7 +111,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     async lendo(t) {
       const q = partida.pergunta;
       som.musica(null);
-      mudarCena({ bolha: null, detalhe: false, memoria: 'antes' });
+      mudarCena({ bolha: null, detalhe: false, memoria: 'antes', humor: partida.desempate ? 'suspense' : 'feliz' });
       if (partida.desempate) {
         som.efeito('rodada');
         await falar(t, fala('desempate'));
@@ -97,11 +120,12 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         await esperar(t, 500);
       }
       if (q.tipo === 'memoria') {
+        mudarCena({ humor: 'suspense' });
         await falar(t, fala('memorize'));
         mudarCena({ memoria: 'mostrando' });
         await esperar(t, q.exibirMs);
         som.efeito('whoosh');
-        mudarCena({ memoria: 'depois' });
+        mudarCena({ memoria: 'depois', humor: 'feliz' });
       }
       const texto = textoLeitura(q);
       await falar(t, trecho(q, '', texto), { semVozMs: Math.min(7000, Math.max(2500, texto.length * 40)) });
@@ -111,6 +135,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     async respondendo(t) {
       const q = partida.pergunta;
       som.musica(q.tipo === 'vf' ? null : 'pensando');
+      mudarCena({ humor: 'suspense' });
       let pista = -1;
       let tic = null;
       let respostas = partida.respostas.size;
@@ -138,7 +163,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       const r = partida.resultado;
       const relampago = q.tipo === 'vf';
       som.musica(null);
-      mudarCena({ detalhe: false });
+      mudarCena({ detalhe: false, humor: 'suspense' });
       if (relampago) {
         await esperar(t, 300);
       } else {
@@ -147,8 +172,9 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         som.efeito('revela');
         await esperar(t, 1300);
       }
-      mudarCena({ detalhe: true });
       const acertos = Object.values(r.porJogador).filter((x) => x.acertou).length;
+      const total = partida.desempate ? Object.keys(r.porJogador).length : partida.participantes().length;
+      mudarCena({ detalhe: true, humor: partida.desempate ? 'surpresa' : humorDoResultado(acertos, total) });
       som.efeito(acertos ? 'acerto' : 'erro');
 
       if (partida.desempate) {
@@ -181,14 +207,18 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
 
     async ranking(t) {
       som.efeito('placar');
-      mudarCena({ animarRanking: false });
+      mudarCena({ animarRanking: false, humor: 'feliz' });
       await esperar(t, 400);
       mudarCena({ animarRanking: true });
       const rk = partida.ranking();
       let comentario = null;
-      if (rk.length > 1 && rk[0].pontos === rk[1].pontos && rk[0].pontos > 0) comentario = fala('empateTopo');
-      else if (ultimoLider && rk[0] && rk[0].id !== ultimoLider) comentario = fala('liderMudou');
-      else if (Math.random() < 0.3) comentario = fala('placar');
+      if (rk.length > 1 && rk[0].pontos === rk[1].pontos && rk[0].pontos > 0) {
+        comentario = fala('empateTopo');
+        mudarCena({ humor: 'suspense' });
+      } else if (ultimoLider && rk[0] && rk[0].id !== ultimoLider) {
+        comentario = fala('liderMudou');
+        mudarCena({ humor: 'surpresa' });
+      } else if (Math.random() < 0.3) comentario = fala('placar');
       ultimoLider = rk[0]?.id ?? null;
       await esperar(t, 1100);
       if (comentario) await falar(t, comentario);
@@ -198,7 +228,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
 
     async fimRodada(t) {
       som.efeito('rodada');
-      mudarCena({ animarRanking: false });
+      mudarCena({ animarRanking: false, humor: 'piscando' });
       await esperar(t, 400);
       mudarCena({ animarRanking: true });
       ultimoLider = partida.ranking()[0]?.id ?? null;
@@ -210,10 +240,11 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     async podio(t) {
       som.musica('podio');
       som.efeito('vitoria');
-      mudarCena({ bolha: null });
+      mudarCena({ bolha: null, humor: 'comemorando' });
       aoPodio();
       await esperar(t, 2500);
       await falar(t, fala('podio'));
+      mudarCena({ humor: 'piscando' });
     },
   };
 

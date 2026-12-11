@@ -47,9 +47,9 @@ function Topo() {
 }
 
 function Ze() {
-  const b = roteiro.cena.bolha;
+  const { bolha: b, humor, falando } = roteiro.cena;
   return html`<div class="ze-canto">
-    <${Apresentador} falando=${Boolean(b)} />
+    <${Apresentador} humor=${partida.pausa ? 'piscando' : humor} falando=${falando && !partida.pausa} />
     ${b ? html`<div class="bolha">${b}</div>` : ''}
   </div>`;
 }

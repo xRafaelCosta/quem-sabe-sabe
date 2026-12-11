@@ -3,7 +3,10 @@ import { html } from '../../vendor/preact-htm.js';
 import { personagem } from '../core/personagens.js';
 
 /** Liga quando as artes de site/img/ estiverem prontas. */
-export const ARTES = { personagens: false, apresentador: false };
+export const ARTES = { personagens: true, apresentador: true };
+
+/** Expressões do Zé (site/img/ze/<nome>.webp). */
+export const HUMORES = ['feliz', 'falando', 'suspense', 'surpresa', 'zoando', 'decepcionado', 'comemorando', 'piscando'];
 
 /** Marcador provisório de cada personagem até chegar a arte. */
 const EMOJI = {
@@ -12,6 +15,7 @@ const EMOJI = {
   'controle-remoto': '📺', 'coxinha': '🍗', 'tia-do-zap': '📱', 'tiozao-churrasco': '🍖',
   'astronauta': '🚀', 'caramelo': '🐶', 'robozinho': '🤖', 'bruxinha': '🧹',
   'pirata': '🏴‍☠️', 'abacaxi-surfista': '🍍', 'galinha-caipira': '🐔', 'peao-rodeio': '🤠',
+  'vovo-domino': '👴', 'bola-futebol': '⚽', 'acai': '🍇', 'coruja-dj': '🦉',
 };
 
 export const CORES_RESPOSTA = ['#ef476f', '#f7b801', '#06b6d4', '#8b5cf6'];
@@ -22,14 +26,26 @@ export function Avatar({ id, tamanho = '96px', classe = '' }) {
   const estilo = `width:${tamanho};height:${tamanho};background:${p?.cor ?? '#5b4b8a'};font-size:calc(${tamanho} * .55)`;
   return html`<div class=${`avatar ${classe}`} style=${estilo} title=${p?.nome ?? ''}>
     ${ARTES.personagens && p
-      ? html`<img src=${`img/personagens/${p.id}.png`} alt=${p.nome} />`
+      ? html`<img src=${`img/personagens/${p.id}.webp`} alt=${p.nome} draggable="false" />`
       : html`<span class="avatar-emoji">${p ? EMOJI[p.id] : '❔'}</span>`}
   </div>`;
 }
 
-/** Zé Holofote provisório (desenho simples) até chegar a arte. */
-export function Apresentador({ falando = false }) {
-  if (ARTES.apresentador) return html`<img class="ze" src="img/ze-holofote.png" alt="Zé Holofote" />`;
+/**
+ * Zé Holofote. `humor` escolhe a expressão; falando (e feliz) usa a pose de fala e balança.
+ * Todas as imagens ficam carregadas e só uma aparece, para a troca não piscar.
+ */
+export function Apresentador({ humor = 'feliz', falando = false }) {
+  if (!ARTES.apresentador) return html`<${ZeDesenho} falando=${falando} />`;
+  const base = HUMORES.includes(humor) ? humor : 'feliz';
+  const atual = falando && base === 'feliz' ? 'falando' : base;
+  return html`<div class=${`ze ze-arte ${falando ? 'falando' : ''}`} aria-label="Zé Holofote">
+    ${HUMORES.map((h) => html`<img key=${h} src=${`img/ze/${h}.webp`} alt="" draggable="false" class=${h === atual ? 'ativo' : ''} />`)}
+  </div>`;
+}
+
+/** Desenho simples de reserva, se a arte for desligada. */
+function ZeDesenho({ falando }) {
   return html`<svg class=${`ze ${falando ? 'falando' : ''}`} viewBox="0 0 200 240" aria-label="Zé Holofote">
     <defs><radialGradient id="luz" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="#fff6c2" stop-opacity=".9"/><stop offset="1" stop-color="#fff6c2" stop-opacity="0"/></radialGradient></defs>
     <path d="M60 0 L140 0 L200 240 L0 240 Z" fill="url(#luz)" opacity=".35"/>

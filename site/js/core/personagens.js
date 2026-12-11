@@ -22,6 +22,10 @@ export const PERSONAGENS = [
   { id: 'abacaxi-surfista', nome: 'Abacaxi Surfista', cor: '#e9c46a' },
   { id: 'galinha-caipira', nome: 'Galinha Caipira', cor: '#f77f00' },
   { id: 'peao-rodeio', nome: 'Peão de Rodeio', cor: '#bc6c25' },
+  { id: 'vovo-domino', nome: 'Vovô do Dominó', cor: '#6a994e' },
+  { id: 'bola-futebol', nome: 'Bola de Futebol', cor: '#38b000' },
+  { id: 'acai', nome: 'Açaí na Tigela', cor: '#ff8fab' },
+  { id: 'coruja-dj', nome: 'Coruja DJ', cor: '#3a86ff' },
 ];
 
 export const IDS_PERSONAGENS = PERSONAGENS.map((p) => p.id);

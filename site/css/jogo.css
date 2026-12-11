@@ -56,7 +56,7 @@ button:focus-visible { outline: 4px solid var(--ouro); outline-offset: 3px; }
 body.modo-tv { overflow: hidden; }
 .casca-tv { position: fixed; inset: 0; overflow: hidden; background: #12062b; }
 .palco { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; overflow: hidden; transform-origin: center;
-  background: radial-gradient(ellipse at 50% 8%, #6a2bc0 0%, #34127a 40%, #160733 100%); font-size: 30px; }
+  background: linear-gradient(rgba(22,7,51,.60), rgba(22,7,51,.82)), url(../img/palco.webp) center / cover no-repeat, #160733; font-size: 30px; }
 .holofotes { position: absolute; inset: 0; pointer-events: none;
   background: conic-gradient(from 160deg at 15% -10%, transparent 0 8deg, rgba(255,240,180,.10) 12deg 20deg, transparent 24deg),
               conic-gradient(from 180deg at 85% -10%, transparent 0 8deg, rgba(180,220,255,.10) 12deg 20deg, transparent 24deg);
@@ -72,14 +72,20 @@ body.modo-tv { overflow: hidden; }
 .fase-lobby .conteudo { top: 36px; }
 
 /* apresentador */
-.ze-canto { position: absolute; left: 18px; bottom: -6px; width: 230px; height: 276px; z-index: 5; pointer-events: none; }
-.ze { width: 230px; height: 276px; display: block; }
+.ze-canto { position: absolute; left: 10px; bottom: -4px; width: 300px; height: 340px; z-index: 5; pointer-events: none; }
+.ze-canto::before { content: ""; position: absolute; left: -40px; right: -40px; bottom: -20px; height: 120px; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(255,236,160,.45), transparent); }
+.ze { width: 100%; height: 100%; display: block; position: relative; }
+.ze-arte img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom center; opacity: 0; }
+.ze-arte img.ativo { opacity: 1; }
+.ze-arte.falando { animation: fala-balanco .32s ease-in-out infinite alternate; transform-origin: 50% 100%; }
+@keyframes fala-balanco { from { transform: rotate(-1.2deg); } to { transform: rotate(1.2deg) translateY(-5px); } }
 .ze.falando .boca { animation: boca .22s ease-in-out infinite alternate; transform-origin: 100px 140px; }
 @keyframes boca { from { transform: scaleY(.5); } to { transform: scaleY(1.1); } }
-.bolha { position: absolute; left: 236px; bottom: 150px; width: max-content; max-width: 760px; background: #fff; color: #2a0f5e; font-weight: 700; font-size: 34px; line-height: 1.25; padding: 20px 28px; border-radius: 28px; box-shadow: 0 8px 0 rgba(0,0,0,.25); animation: surgir .25s ease-out; }
+.bolha { position: absolute; left: 290px; bottom: 170px; width: max-content; max-width: 760px; background: #fff; color: #2a0f5e; font-weight: 700; font-size: 34px; line-height: 1.25; padding: 20px 28px; border-radius: 28px; box-shadow: 0 8px 0 rgba(0,0,0,.25); animation: surgir .25s ease-out; }
 .bolha::before { content: ""; position: absolute; left: -22px; bottom: 26px; border: 14px solid transparent; border-right: 24px solid #fff; border-left: 0; }
 .fase-lobby .ze-canto { left: auto; right: 18px; }
-.fase-lobby .bolha { left: auto; right: 30px; bottom: 300px; max-width: 640px; }
+.fase-lobby .bolha { left: auto; right: 30px; bottom: 360px; max-width: 640px; }
 .fase-lobby .bolha::before { left: auto; right: 90px; bottom: -22px; border: 14px solid transparent; border-top: 24px solid #fff; border-bottom: 0; }
 @keyframes surgir { from { transform: scale(.85); opacity: 0; } to { transform: none; opacity: 1; } }
 

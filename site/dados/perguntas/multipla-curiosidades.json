@@ -1,0 +1,1752 @@
+[
+ {
+  "id": "mc-curiosidades-001",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Botanicamente, a banana é um tipo de...",
+  "alternativas": [
+   "Baga",
+   "Noz",
+   "Raiz",
+   "Semente"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-002",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Por que o flamingo é cor-de-rosa?",
+  "alternativas": [
+   "Pelo sol forte",
+   "Pelo que ele come",
+   "Pela idade",
+   "Pela água salgada"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-003",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Quantas vértebras tem o pescoço da girafa?",
+  "alternativas": [
+   "Quinze",
+   "Vinte",
+   "Sete",
+   "Três"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-004",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Qual animal australiano faz cocô em forma de cubo?",
+  "alternativas": [
+   "Canguru",
+   "Coala",
+   "Ornitorrinco",
+   "Vombate"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-005",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Qual mamífero australiano bota ovos?",
+  "alternativas": [
+   "Ornitorrinco",
+   "Canguru",
+   "Coala",
+   "Vombate"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-006",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Quanto tempo por dia dorme um coala, em média?",
+  "alternativas": [
+   "Oito horas",
+   "Cerca de vinte horas",
+   "Doze horas",
+   "Quatro horas"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-007",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Com que frequência a preguiça desce ao chão para suas necessidades?",
+  "alternativas": [
+   "Todos os dias",
+   "Uma vez por mês",
+   "Cerca de uma vez por semana",
+   "Nunca desce"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-008",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Quem choca o ovo do pinguim-imperador?",
+  "alternativas": [
+   "A fêmea",
+   "Um filhote mais velho",
+   "Uma ave vizinha",
+   "O macho"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-009",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Em qual animal o macho carrega os filhotes na barriga?",
+  "alternativas": [
+   "Cavalo-marinho",
+   "Golfinho",
+   "Tubarão",
+   "Baleia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-010",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Nos mosquitos que picam, quem pica?",
+  "alternativas": [
+   "Os machos",
+   "As fêmeas",
+   "Os filhotes",
+   "Os dois igualmente"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-011",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "O esqueleto do tubarão é feito de quê?",
+  "alternativas": [
+   "Osso duro",
+   "Casca",
+   "Cartilagem",
+   "Escama"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-012",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o continente mais seco da Terra?",
+  "alternativas": [
+   "África",
+   "Ásia",
+   "Oceania",
+   "Antártida"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-013",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país tem mais lagos do que qualquer outro do mundo?",
+  "alternativas": [
+   "Canadá",
+   "Rússia",
+   "Brasil",
+   "Finlândia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-014",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Que inseto incômodo não existe na Islândia?",
+  "alternativas": [
+   "Mosca",
+   "Mosquito",
+   "Barata",
+   "Abelha"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-015",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Qual país da América do Sul tem o holandês como idioma oficial?",
+  "alternativas": [
+   "Guiana",
+   "Paraguai",
+   "Suriname",
+   "Uruguai"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-016",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "De que cor é a caixa-preta dos aviões?",
+  "alternativas": [
+   "Preta",
+   "Vermelha",
+   "Amarela",
+   "Laranja"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-017",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Qual é a cor do sangue do polvo?",
+  "alternativas": [
+   "Azul",
+   "Verde",
+   "Transparente",
+   "Roxo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-018",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Quantos olhos tem a maioria das aranhas?",
+  "alternativas": [
+   "Dois",
+   "Oito",
+   "Quatro",
+   "Seis"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-019",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Qual destes animais consegue dormir em pé?",
+  "alternativas": [
+   "Gato",
+   "Cachorro",
+   "Cavalo",
+   "Coelho"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-020",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Que cor tem a língua da girafa?",
+  "alternativas": [
+   "Rosa",
+   "Verde",
+   "Amarela",
+   "Escura, azulada"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-021",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Qual inseto é famoso por carregar cargas muito maiores que seu corpo?",
+  "alternativas": [
+   "Formiga",
+   "Borboleta",
+   "Mosca",
+   "Libélula"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-022",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Qual país administra a Ilha de Páscoa, famosa por suas estátuas gigantes?",
+  "alternativas": [
+   "Peru",
+   "Chile",
+   "Argentina",
+   "Nova Zelândia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-023",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade argentina é conhecida como a do fim do mundo?",
+  "alternativas": [
+   "Bariloche",
+   "Mendoza",
+   "Ushuaia",
+   "Córdoba"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-024",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Por que os ponteiros do relógio giram no sentido horário?",
+  "alternativas": [
+   "Copiam o giro de uma roda",
+   "Por ordem de um rei",
+   "Por causa do vento",
+   "Copiam a sombra do relógio de sol"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-025",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Por que a palavra ambulância vem escrita ao contrário no capô?",
+  "alternativas": [
+   "Para ser lida no retrovisor",
+   "Por enfeite",
+   "Para confundir o trânsito",
+   "Por exigência estrangeira"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-026",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Por que os pneus são pretos?",
+  "alternativas": [
+   "Para disfarçar a sujeira",
+   "O carbono reforça a borracha",
+   "Por tradição antiga",
+   "Para esquentar menos"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-027",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "A Grande Pirâmide de Gizé foi a construção mais alta do mundo por quanto tempo?",
+  "alternativas": [
+   "Cem anos",
+   "Mil anos",
+   "Quase quatro mil anos",
+   "Quinhentos anos"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-028",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Qual material de escrita do Egito antigo era feito de uma planta do Nilo?",
+  "alternativas": [
+   "Pergaminho",
+   "Seda",
+   "Argila",
+   "Papiro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-029",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país tem mais pirâmides do que o Egito?",
+  "alternativas": [
+   "Sudão",
+   "México",
+   "Peru",
+   "Iraque"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-030",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Qual povo antigo deu origem ao Halloween, na Irlanda?",
+  "alternativas": [
+   "Os vikings",
+   "Os celtas",
+   "Os romanos",
+   "Os gregos"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-031",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "O Dia dos Namorados no Brasil, 12 de junho, é véspera do dia de qual santo?",
+  "alternativas": [
+   "São João",
+   "São Pedro",
+   "Santo Antônio",
+   "São Jorge"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-032",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Em qual país surgiu a tradição da árvore de Natal enfeitada?",
+  "alternativas": [
+   "Itália",
+   "Estados Unidos",
+   "Suécia",
+   "Alemanha"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-033",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Para qual evento foi construída a Torre Eiffel, em 1889?",
+  "alternativas": [
+   "Exposição Universal",
+   "Olimpíadas",
+   "Copa do Mundo",
+   "Carnaval"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-034",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país emitiu o primeiro selo postal do mundo, o Penny Black, em 1840?",
+  "alternativas": [
+   "França",
+   "Reino Unido",
+   "Estados Unidos",
+   "Alemanha"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-035",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país foi o primeiro a permitir o voto feminino em eleições nacionais, em 1893?",
+  "alternativas": [
+   "Reino Unido",
+   "Estados Unidos",
+   "Nova Zelândia",
+   "Brasil"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-036",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi a duração da guerra mais curta da história, entre Inglaterra e Zanzibar, em 1896?",
+  "alternativas": [
+   "Três dias",
+   "Duas horas",
+   "Uma semana",
+   "Cerca de quarenta minutos"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-037",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Qual cachorro encontrou a taça da Copa do Mundo roubada, em 1966?",
+  "alternativas": [
+   "Pickles",
+   "Rex",
+   "Bidu",
+   "Toby"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-038",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Qual esporte se chamava Mintonette quando foi criado, em 1895?",
+  "alternativas": [
+   "Basquete",
+   "Vôlei",
+   "Handebol",
+   "Badminton"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-039",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Antes de serem amarelas, de que cor eram as bolas de tênis?",
+  "alternativas": [
+   "Verdes",
+   "Laranjas",
+   "Brancas",
+   "Vermelhas"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-040",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Os cartões do futebol foram inspirados em qual objeto das ruas?",
+  "alternativas": [
+   "Faixa de pedestres",
+   "Placa de trânsito",
+   "Poste",
+   "Semáforo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-041",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Em qual parte da planta nascem o brócolis e a couve-flor que comemos?",
+  "alternativas": [
+   "Nas flores",
+   "Nas raízes",
+   "Nas folhas",
+   "Nas sementes"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-042",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Em relação ao caju, onde nasce a castanha?",
+  "alternativas": [
+   "Dentro da polpa",
+   "Do lado de fora, na ponta",
+   "Na raiz",
+   "Na folha"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-043",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Qual fruta tem as sementes do lado de fora?",
+  "alternativas": [
+   "Uva",
+   "Laranja",
+   "Morango",
+   "Melancia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-044",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "A baunilha vem do fruto de qual planta?",
+  "alternativas": [
+   "Palmeira",
+   "Cacaueiro",
+   "Cana-de-açúcar",
+   "Orquídea"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-045",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Qual alimento foi usado como moeda pelos astecas?",
+  "alternativas": [
+   "Grãos de cacau",
+   "Milho",
+   "Pimenta",
+   "Sal"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-046",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Qual povo antigo usava o sal como forma de pagamento aos soldados?",
+  "alternativas": [
+   "Os egípcios",
+   "Os romanos",
+   "Os vikings",
+   "Os incas"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-047",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "De qual região do mundo veio a batata?",
+  "alternativas": [
+   "Europa",
+   "África",
+   "Andes sul-americanos",
+   "Ásia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-048",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Segundo a lenda, quem descobriu o café foi um pastor de quais animais?",
+  "alternativas": [
+   "Ovelhas",
+   "Bois",
+   "Camelos",
+   "Cabras"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-049",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "A palavra vinagre vem do francês e quer dizer vinho...",
+  "alternativas": [
+   "Azedo",
+   "Doce",
+   "Branco",
+   "Velho"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-050",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Qual cadela russa foi o primeiro animal a orbitar a Terra, em 1957?",
+  "alternativas": [
+   "Belka",
+   "Laika",
+   "Strelka",
+   "Pickles"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-051",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano um atleta correu os 100 metros em menos de dez segundos, em tempo elétrico oficial?",
+  "alternativas": [
+   "1960",
+   "1976",
+   "1968",
+   "1984"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-052",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Em que ano o inglês Roger Bannister correu a milha em menos de quatro minutos?",
+  "alternativas": [
+   "1948",
+   "1960",
+   "1936",
+   "1954"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-053",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Quem foi a primeira mulher no espaço, em 1963?",
+  "alternativas": [
+   "Valentina Tereshkova",
+   "Sally Ride",
+   "Marie Curie",
+   "Amelia Earhart"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-054",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Qual filme de 1927 é considerado o primeiro longa-metragem sonoro?",
+  "alternativas": [
+   "Metropolis",
+   "O Cantor de Jazz",
+   "Cantando na Chuva",
+   "O Garoto"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-055",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Quem foi o primeiro ser humano a viajar pelo espaço, em 1961?",
+  "alternativas": [
+   "Neil Armstrong",
+   "Buzz Aldrin",
+   "Yuri Gagarin",
+   "Alan Shepard"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-056",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Quem escalou o Monte Everest pela primeira vez, em 1953, junto com Tenzing Norgay?",
+  "alternativas": [
+   "Roald Amundsen",
+   "Neil Armstrong",
+   "Jacques Cousteau",
+   "Edmund Hillary"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-057",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "O que as corcovas do camelo guardam?",
+  "alternativas": [
+   "Gordura",
+   "Água",
+   "Ar",
+   "Ossos"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-058",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "As abelhas indicam onde estão as flores usando...",
+  "alternativas": [
+   "Um canto",
+   "Uma dança",
+   "Um desenho",
+   "Uma luz"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-059",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Como o golfinho dorme?",
+  "alternativas": [
+   "Em pé",
+   "De cabeça para baixo",
+   "Com metade do cérebro por vez",
+   "Só uma hora por dia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-060",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Por que as janelas dos aviões têm cantos arredondados?",
+  "alternativas": [
+   "Por estilo",
+   "Para gastar menos tinta",
+   "Por tradição",
+   "Para evitar rachaduras por pressão"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-061",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Por que a tampa da caneta tem um furinho?",
+  "alternativas": [
+   "Evitar sufocamento se for engolida",
+   "Deixar a tinta secar",
+   "Enfeitar",
+   "Tirar com facilidade"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-062",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Para que servem os pequenos relevos nas teclas F e J do teclado?",
+  "alternativas": [
+   "Enfeitar",
+   "Guiar os dedos",
+   "Mostrar desgaste",
+   "Evitar erros"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-063",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "De quantos em quantos anos, em geral, temos um ano bissexto?",
+  "alternativas": [
+   "Dois",
+   "Cinco",
+   "Quatro",
+   "Dez"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-064",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "De qual língua vem a despedida tchau?",
+  "alternativas": [
+   "Francês",
+   "Inglês",
+   "Espanhol",
+   "Italiano"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-065",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Em que ano Pelé marcou seu milésimo gol?",
+  "alternativas": [
+   "1969",
+   "1966",
+   "1971",
+   "1974"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-066",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual navegador português liderou a expedição da primeira volta ao mundo, iniciada em 1519?",
+  "alternativas": [
+   "Vasco da Gama",
+   "Fernão de Magalhães",
+   "Pedro Álvares Cabral",
+   "Bartolomeu Dias"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-067",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Quem fez a primeira travessia aérea solitária do Atlântico, em 1927?",
+  "alternativas": [
+   "Santos Dumont",
+   "Amelia Earhart",
+   "Charles Lindbergh",
+   "Howard Hughes"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-068",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Quem chegou primeiro ao Polo Sul, em 1911?",
+  "alternativas": [
+   "Robert Scott",
+   "Ernest Shackleton",
+   "Fridtjof Nansen",
+   "Roald Amundsen"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-069",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual matemático brasileiro ganhou a Medalha Fields, em 2014?",
+  "alternativas": [
+   "Artur Ávila",
+   "Marcelo Gleiser",
+   "Miguel Nicolelis",
+   "Carlos Chagas"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-070",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Qual país é conhecido como a terra do sol nascente?",
+  "alternativas": [
+   "China",
+   "Japão",
+   "Coreia do Sul",
+   "Tailândia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-071",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Em qual país fica o Salar de Uyuni, que vira um espelho depois da chuva?",
+  "alternativas": [
+   "Peru",
+   "Chile",
+   "Bolívia",
+   "Argentina"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-072",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Qual país é famoso pelos fiordes?",
+  "alternativas": [
+   "Itália",
+   "Grécia",
+   "Espanha",
+   "Noruega"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-073",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Em qual ilha da Itália fica o vulcão Etna?",
+  "alternativas": [
+   "Sicília",
+   "Sardenha",
+   "Capri",
+   "Elba"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-074",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ilha africana é o único lar natural dos lêmures?",
+  "alternativas": [
+   "Zanzibar",
+   "Madagascar",
+   "Seychelles",
+   "Maurício"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-075",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a bebida mais consumida no mundo, depois da água?",
+  "alternativas": [
+   "Café",
+   "Leite",
+   "Chá",
+   "Refrigerante"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-076",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "O doce brigadeiro recebeu esse nome em homenagem a um...",
+  "alternativas": [
+   "Confeiteiro francês",
+   "Padre do Rio",
+   "Imperador",
+   "Militar da Aeronáutica"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-077",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual osso do pescoço não se liga a nenhum outro osso?",
+  "alternativas": [
+   "Hioide",
+   "Atlas",
+   "Esterno",
+   "Clavícula"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-078",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual planeta tem um dia mais longo do que o seu ano?",
+  "alternativas": [
+   "Marte",
+   "Vênus",
+   "Júpiter",
+   "Mercúrio"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-079",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Qual país tem mais falantes de espanhol no mundo?",
+  "alternativas": [
+   "Espanha",
+   "Argentina",
+   "México",
+   "Colômbia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-080",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país tem mais vulcões ativos?",
+  "alternativas": [
+   "Japão",
+   "Chile",
+   "Itália",
+   "Indonésia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-081",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país tem mais fusos horários, contando territórios em outros continentes?",
+  "alternativas": [
+   "França",
+   "Rússia",
+   "Estados Unidos",
+   "Reino Unido"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-082",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Qual país asiático tem um dragão na bandeira?",
+  "alternativas": [
+   "Japão",
+   "Butão",
+   "Camboja",
+   "Vietnã"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-083",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país tem a bandeira nacional mais antiga ainda em uso?",
+  "alternativas": [
+   "Reino Unido",
+   "Suíça",
+   "Dinamarca",
+   "Japão"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-084",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "O que significa a sigla CEP?",
+  "alternativas": [
+   "Centro estadual de postagem",
+   "Correio expresso particular",
+   "Cadastro especial de pessoas",
+   "Código de endereçamento postal"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-085",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "O que significa a sigla CPF?",
+  "alternativas": [
+   "Cadastro de pessoas físicas",
+   "Código postal fixo",
+   "Central de pagamentos federais",
+   "Controle de produtos finais"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-086",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "O que significa a sigla OVNI?",
+  "alternativas": [
+   "Objeto vivo nunca visto",
+   "Objeto voador não identificado",
+   "Órgão de voos noturnos",
+   "Onda visível no infinito"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-087",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "O que significa PM, em um relógio de doze horas?",
+  "alternativas": [
+   "Antes do meio-dia",
+   "Meia-noite",
+   "Depois do meio-dia",
+   "Pôr do sol"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-088",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "O que significa a sigla DDD dos telefones?",
+  "alternativas": [
+   "Duplo dígito de destino",
+   "Direção de dados digitais",
+   "Disco de dados duplos",
+   "Discagem direta a distância"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-089",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "O que significa a sigla VIP?",
+  "alternativas": [
+   "Pessoa muito importante",
+   "Viagem internacional paga",
+   "Visita individual particular",
+   "Vale integral premium"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-090",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Qual calendário usamos hoje, criado em 1582?",
+  "alternativas": [
+   "Juliano",
+   "Gregoriano",
+   "Maia",
+   "Chinês"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-091",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Por que os dias da semana em português terminam em feira?",
+  "alternativas": [
+   "Das feiras livres da Idade Média",
+   "De uma antiga moeda",
+   "Do latim, dia de descanso ou festa",
+   "Do nome de um rei"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-092",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Setembro vem de sete, mas é o mês número...",
+  "alternativas": [
+   "Sete",
+   "Oito",
+   "Dez",
+   "Nove"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-093",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "O que os morcegos usam para se guiar no escuro?",
+  "alternativas": [
+   "Sons que voltam como eco",
+   "Olfato",
+   "Visão noturna",
+   "Calor do corpo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-094",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a cor da pele do urso-polar, debaixo do pelo?",
+  "alternativas": [
+   "Rosa",
+   "Preta",
+   "Branca",
+   "Cinza"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-095",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Por que é mais fácil boiar no mar do que na piscina?",
+  "alternativas": [
+   "A água é mais morna",
+   "Por causa das ondas",
+   "A água salgada é mais densa",
+   "Por causa da areia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-096",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual destes países faz fronteira com catorze outros?",
+  "alternativas": [
+   "Brasil",
+   "Índia",
+   "Alemanha",
+   "China"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-097",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade inaugurou o primeiro metrô do mundo, em 1863?",
+  "alternativas": [
+   "Londres",
+   "Nova York",
+   "Paris",
+   "Berlim"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-098",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Em que ano chegou a televisão ao Brasil?",
+  "alternativas": [
+   "1940",
+   "1950",
+   "1960",
+   "1970"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-099",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual profissional ajudou a inventar o algodão-doce, em 1897?",
+  "alternativas": [
+   "Um médico",
+   "Um padeiro",
+   "Um dentista",
+   "Um engenheiro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-100",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país foi criada a salada Caesar?",
+  "alternativas": [
+   "Itália",
+   "Estados Unidos",
+   "França",
+   "México"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-101",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Em qual país nasceu o jogo de xadrez?",
+  "alternativas": [
+   "Índia",
+   "China",
+   "Grécia",
+   "Egito"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-102",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Qual destes animais marinhos não tem cérebro?",
+  "alternativas": [
+   "Polvo",
+   "Água-viva",
+   "Golfinho",
+   "Tubarão"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-103",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Qual animal causa mais mortes de pessoas, indiretamente, por transmitir doenças?",
+  "alternativas": [
+   "Tubarão",
+   "Leão",
+   "Mosquito",
+   "Cobra"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-104",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Quantos compartimentos tem o estômago da vaca?",
+  "alternativas": [
+   "Dois",
+   "Três",
+   "Seis",
+   "Quatro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-105",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Qual destes animais tem a gestação mais longa?",
+  "alternativas": [
+   "Elefante",
+   "Girafa",
+   "Cavalo",
+   "Hipopótamo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-106",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o maior país do mundo formado só por ilhas?",
+  "alternativas": [
+   "Japão",
+   "Indonésia",
+   "Filipinas",
+   "Madagascar"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-107",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Qual rei francês ficou conhecido como Rei Sol?",
+  "alternativas": [
+   "Luís Dezesseis",
+   "Napoleão",
+   "Luís Catorze",
+   "Carlos Magno"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-108",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Qual rainha britânica reinou por mais de setenta anos, até 2022?",
+  "alternativas": [
+   "Vitória",
+   "Maria",
+   "Ana",
+   "Elizabeth Segunda"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-109",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Como Leonardo da Vinci escrevia em muitos de seus cadernos?",
+  "alternativas": [
+   "Ao contrário, como em um espelho",
+   "Só em latim",
+   "Com letras minúsculas",
+   "Com a mão direita"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-110",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Quantos lados tem um octógono?",
+  "alternativas": [
+   "Seis",
+   "Oito",
+   "Sete",
+   "Dez"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-111",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Qual número a letra L representa nos algarismos romanos?",
+  "alternativas": [
+   "Dez",
+   "Cem",
+   "Cinquenta",
+   "Quinhentos"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-112",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Quantas horas tem uma semana?",
+  "alternativas": [
+   "Cento e vinte",
+   "Cento e quarenta e quatro",
+   "Cento e noventa e seis",
+   "Cento e sessenta e oito"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-113",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Quanto tempo a luz leva para ir da Lua até a Terra?",
+  "alternativas": [
+   "Pouco mais de um segundo",
+   "Oito minutos",
+   "Uma hora",
+   "Um dia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-114",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Quanto mede, de comprimento, uma piscina olímpica?",
+  "alternativas": [
+   "Vinte e cinco metros",
+   "Cinquenta metros",
+   "Cem metros",
+   "Setenta e cinco metros"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-115",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Qual esporte usa uma raquete e um volante de penas?",
+  "alternativas": [
+   "Tênis",
+   "Squash",
+   "Badminton",
+   "Pingue-pongue"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-116",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Qual era o nome da ovelha clonada em 1996?",
+  "alternativas": [
+   "Molly",
+   "Polly",
+   "Lolly",
+   "Dolly"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-117",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o rio mais longo da Europa?",
+  "alternativas": [
+   "Volga",
+   "Danúbio",
+   "Reno",
+   "Sena"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-118",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "De qual país vem a arte de dobrar papel chamada origami?",
+  "alternativas": [
+   "China",
+   "Japão",
+   "Coreia do Sul",
+   "Tailândia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-119",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Qual cidade americana é chamada de Big Apple, ou Grande Maçã?",
+  "alternativas": [
+   "Los Angeles",
+   "Chicago",
+   "Nova York",
+   "Miami"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-120",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cidade alemã acontece a Oktoberfest, a festa da cerveja?",
+  "alternativas": [
+   "Berlim",
+   "Hamburgo",
+   "Frankfurt",
+   "Munique"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-121",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "pergunta": "Em qual país acontece a La Tomatina, a famosa guerra de tomates?",
+  "alternativas": [
+   "Espanha",
+   "Itália",
+   "México",
+   "Portugal"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-curiosidades-122",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cidade italiana acontece um famoso carnaval com máscaras e canais?",
+  "alternativas": [
+   "Roma",
+   "Veneza",
+   "Milão",
+   "Florença"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-curiosidades-123",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Em qual país nasceu o tango?",
+  "alternativas": [
+   "Espanha",
+   "Cuba",
+   "Argentina",
+   "México"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-curiosidades-124",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Em qual país fica a Floresta Negra, famosa pelo bolo e pelos relógios cuco?",
+  "alternativas": [
+   "Suíça",
+   "Áustria",
+   "França",
+   "Alemanha"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-curiosidades-125",
+  "tipo": "multipla",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "pergunta": "Qual dança espanhola usa sapateado e castanholas?",
+  "alternativas": [
+   "Flamenco",
+   "Tango",
+   "Valsa",
+   "Samba"
+  ],
+  "correta": 0
+ }
+]

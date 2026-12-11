@@ -1,5 +1,5 @@
 {
-  "total": 1082,
+  "total": 1457,
   "arquivos": [
     {
       "nome": "estimativa-brasil.json",
@@ -26,6 +26,10 @@
       "quantidade": 125
     },
     {
+      "nome": "multipla-curiosidades.json",
+      "quantidade": 125
+    },
+    {
       "nome": "multipla-esportes.json",
       "quantidade": 125
     },
@@ -39,6 +43,14 @@
     },
     {
       "nome": "multipla-musica.json",
+      "quantidade": 125
+    },
+    {
+      "nome": "multipla-portugues.json",
+      "quantidade": 125
+    },
+    {
+      "nome": "multipla-tecnologia.json",
       "quantidade": 125
     },
     {
