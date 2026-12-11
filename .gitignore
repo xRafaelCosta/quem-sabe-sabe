@@ -1,0 +1,14 @@
+# amostras de voz para escolha (não vão para o site)
+amostras-voz/
+
+# dependências e builds
+node_modules/
+dist/
+
+# artefatos do Google Drive
+desktop.ini
+.tmp.drive*
+
+# painéis internos
+.ar-board/
+.arena/
