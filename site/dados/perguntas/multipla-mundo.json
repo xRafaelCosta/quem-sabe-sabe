@@ -1586,14 +1586,14 @@
   "tipo": "multipla",
   "categoria": "mundo",
   "dificuldade": "media",
-  "pergunta": "Qual país ocupa sozinho todo um continente?",
+  "pergunta": "Qual é o maior país da Oceania em área?",
   "alternativas": [
-   "Groenlândia",
-   "Austrália",
-   "Islândia",
-   "Madagascar"
+   "Nova Zelândia",
+   "Papua-Nova Guiné",
+   "Fiji",
+   "Austrália"
   ],
-  "correta": 1
+  "correta": 3
  },
  {
   "id": "mc-mundo-115",
