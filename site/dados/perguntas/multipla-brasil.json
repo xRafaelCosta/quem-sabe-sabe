@@ -172,7 +172,7 @@
   "tipo": "multipla",
   "categoria": "brasil",
   "dificuldade": "facil",
-  "pergunta": "Qual ritmo nasceu nos morros do Rio de Janeiro e é símbolo do carnaval?",
+  "pergunta": "Qual ritmo é o grande símbolo do carnaval carioca?",
   "alternativas": [
    "Samba",
    "Forró",
@@ -1543,7 +1543,7 @@
    "Guaraná",
    "Chimarrão",
    "Caipirinha",
-   "Mate gelado"
+   "Suco de uva"
   ],
   "correta": 1
  },
@@ -1750,12 +1750,12 @@
   "tipo": "multipla",
   "categoria": "brasil",
   "dificuldade": "facil",
-  "pergunta": "Qual princesa assinou a Lei Áurea?",
+  "pergunta": "Qual é a capital do Rio Grande do Sul?",
   "alternativas": [
-   "Princesa Isabel",
-   "Carlota Joaquina",
-   "Leopoldina",
-   "Maria I"
+   "Porto Alegre",
+   "Caxias do Sul",
+   "Pelotas",
+   "Santa Maria"
   ],
   "correta": 0
  }

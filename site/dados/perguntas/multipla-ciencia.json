@@ -536,7 +536,7 @@
   "tipo": "multipla",
   "categoria": "ciencia",
   "dificuldade": "media",
-  "pergunta": "Qual é a única ave que consegue voar para trás?",
+  "pergunta": "Qual ave consegue voar parada no ar e também para trás?",
   "alternativas": [
    "Andorinha",
    "Falcão",
@@ -550,7 +550,7 @@
   "tipo": "multipla",
   "categoria": "ciencia",
   "dificuldade": "facil",
-  "pergunta": "Qual animal australiano carrega o filhote numa bolsa?",
+  "pergunta": "Qual animal australiano pula e carrega o filhote numa bolsa?",
   "alternativas": [
    "Coala",
    "Ornitorrinco",
@@ -1241,7 +1241,7 @@
    "Elétron",
    "Próton",
    "Nêutron",
-   "Quark"
+   "Fóton"
   ],
   "correta": 0
  },
@@ -1460,7 +1460,7 @@
   "tipo": "multipla",
   "categoria": "ciencia",
   "dificuldade": "media",
-  "pergunta": "Qual constelação aparece na bandeira do Brasil?",
+  "pergunta": "Qual constelação em forma de cruz é famosa no céu do hemisfério sul?",
   "alternativas": [
    "Cruzeiro do Sul",
    "Órion",

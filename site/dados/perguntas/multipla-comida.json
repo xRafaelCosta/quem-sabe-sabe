@@ -144,23 +144,23 @@
   "tipo": "multipla",
   "categoria": "comida",
   "dificuldade": "dificil",
-  "pergunta": "De qual país é o prato moussaka?",
+  "pergunta": "Qual prato grego leva camadas de berinjela, carne moída e molho bechamel?",
   "alternativas": [
-   "Turquia",
-   "Itália",
-   "Grécia",
-   "Egito"
+   "Ratatouille",
+   "Moussaka",
+   "Goulash",
+   "Paella"
   ],
-  "correta": 2
+  "correta": 1
  },
  {
   "id": "mc-comida-012",
   "tipo": "multipla",
   "categoria": "comida",
   "dificuldade": "media",
-  "pergunta": "De qual país é o queijo fondue, derretido em panela?",
+  "pergunta": "Qual país tem o fondue de queijo como um de seus pratos mais famosos?",
   "alternativas": [
-   "França",
+   "Portugal",
    "Holanda",
    "Bélgica",
    "Suíça"
@@ -200,12 +200,12 @@
   "tipo": "multipla",
   "categoria": "comida",
   "dificuldade": "dificil",
-  "pergunta": "De qual país é o molho chimichurri?",
+  "pergunta": "Qual molho de ervas, alho e vinagre acompanha o churrasco argentino?",
   "alternativas": [
-   "Chile",
-   "Peru",
-   "Argentina",
-   "México"
+   "Pesto",
+   "Guacamole",
+   "Chimichurri",
+   "Tzatziki"
   ],
   "correta": 2
  },
@@ -214,12 +214,12 @@
   "tipo": "multipla",
   "categoria": "comida",
   "dificuldade": "media",
-  "pergunta": "De qual país é o prato ceviche?",
+  "pergunta": "Qual prato de peixe cru marinado em limão é símbolo do Peru?",
   "alternativas": [
-   "Chile",
-   "México",
-   "Colômbia",
-   "Peru"
+   "Sashimi",
+   "Poke",
+   "Gravlax",
+   "Ceviche"
   ],
   "correta": 3
  },
@@ -830,14 +830,14 @@
   "tipo": "multipla",
   "categoria": "comida",
   "dificuldade": "dificil",
-  "pergunta": "Quantos mililitros tem, em média, uma xícara de chá nas receitas brasileiras?",
+  "pergunta": "Quantas colheres de chá cabem, aproximadamente, em uma colher de sopa?",
   "alternativas": [
-   "120",
-   "180",
-   "500",
-   "240"
+   "Duas",
+   "Três",
+   "Cinco",
+   "Seis"
   ],
-  "correta": 3
+  "correta": 1
  },
  {
   "id": "mc-comida-061",
@@ -1124,7 +1124,7 @@
   "tipo": "multipla",
   "categoria": "comida",
   "dificuldade": "facil",
-  "pergunta": "Qual bebida italiana é feita com café, leite vaporizado e espuma?",
+  "pergunta": "Qual bebida italiana leva partes iguais de café, leite vaporizado e espuma?",
   "alternativas": [
    "Cappuccino",
    "Espresso",
@@ -1586,7 +1586,7 @@
   "tipo": "multipla",
   "categoria": "comida",
   "dificuldade": "media",
-  "pergunta": "Em qual cidade italiana nasceu a pizza?",
+  "pergunta": "A pizza napolitana, famosa no mundo, leva o nome de qual cidade italiana?",
   "alternativas": [
    "Roma",
    "Nápoles",
@@ -1642,7 +1642,7 @@
   "tipo": "multipla",
   "categoria": "comida",
   "dificuldade": "dificil",
-  "pergunta": "De qual país vêm os bolinhos recheados chamados pierogi?",
+  "pergunta": "Qual país é famoso pelos bolinhos recheados chamados pierogi?",
   "alternativas": [
    "Alemanha",
    "Polônia",
@@ -1730,7 +1730,7 @@
   "alternativas": [
    "Wasabi",
    "Missô",
-   "Teriyaki",
+   "Sriracha",
    "Shoyu"
   ],
   "correta": 3
