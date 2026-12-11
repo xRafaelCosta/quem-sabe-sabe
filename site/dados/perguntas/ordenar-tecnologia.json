@@ -231,19 +231,19 @@
   "id": "or-tecnologia-013",
   "tipo": "ordenar",
   "categoria": "tecnologia",
-  "dificuldade": "facil",
-  "enunciado": "Da mídia com menor para a com maior capacidade.",
+  "dificuldade": "dificil",
+  "enunciado": "Do mais antigo para o mais recente.",
   "itens": [
-   "Disquete",
-   "CD",
-   "DVD",
-   "Blu-ray"
+   "Mouse de computador",
+   "Ethernet",
+   "World Wide Web",
+   "Bluetooth"
   ],
   "valores": [
-   "1,44 MB",
-   "700 MB",
-   "4,7 GB",
-   "25 GB"
+   "1964",
+   "1973",
+   "1991",
+   "1999"
   ]
  },
  {
@@ -251,7 +251,7 @@
   "tipo": "ordenar",
   "categoria": "tecnologia",
   "dificuldade": "dificil",
-  "enunciado": "Da máquina de calcular mais antiga para a mais recente.",
+  "enunciado": "Do mais antigo para o mais recente.",
   "itens": [
    "Pascalina",
    "Máquina de Babbage",
