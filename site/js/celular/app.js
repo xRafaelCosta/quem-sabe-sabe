@@ -368,6 +368,17 @@ const MENSAGENS = {
   recusado: 'A TV recusou a entrada.',
 };
 
+// a tela do celular não apaga no meio do jogo; o navegador solta a trava quando o
+// celular troca de app, então pede de novo na volta
+let travaTela = null;
+function manterTelaAcesa() {
+  try {
+    if (document.visibilityState !== 'visible' || (travaTela && !travaTela.released)) return;
+    navigator.wakeLock?.request('screen').then((t) => { travaTela = t; }).catch(() => {});
+  } catch { /* sem suporte */ }
+}
+document.addEventListener('visibilitychange', () => { if (rede) manterTelaAcesa(); });
+
 function App({ codigoInicial }) {
   const [entrou, setEntrou] = useState(null);
   useEffect(() => {
@@ -380,7 +391,7 @@ function App({ codigoInicial }) {
   const entrar = (codigo, nome) => {
     setEntrou({ codigo, nome });
     sessionStorage.setItem(CHAVE_SALA, codigo);
-    try { navigator.wakeLock?.request('screen').catch(() => {}); } catch { /* sem suporte */ }
+    manterTelaAcesa();
     rede = conectar(codigo, {
       id: idDoAparelho(SUFIXO),
       nome: () => nome,
@@ -400,5 +411,6 @@ function App({ codigoInicial }) {
 
 export function iniciarCelular(raiz, codigo) {
   document.body.classList.add('modo-celular');
+  raiz.innerHTML = ''; // tira o "Carregando…" (ou a tela inicial), que o Preact deixaria embaixo
   render(html`<${App} codigoInicial=${codigo} />`, raiz);
 }

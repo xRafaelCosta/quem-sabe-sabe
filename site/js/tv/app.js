@@ -200,6 +200,7 @@ function Lobby() {
       <${QR} grande />
       <p class="lobby-instrucao">Aponte a câmera do celular para o código<br />
         ou entre em <b>${urlCurta}</b> e digite <b class="codigo">${codigo ?? '····'}</b></p>
+      <p class="lobby-voz">${som.nomeDaVozSistema() ? `Voz do apresentador: ${som.nomeDaVozSistema()}` : 'Sem voz em português neste aparelho: o Zé fala pelo balão'}</p>
     </div>
     <div class="lobby-dir">
       <h2>Jogadores <small>${jogadores.length} de ${MAX_JOGADORES}</small></h2>
@@ -588,6 +589,7 @@ function tratarAcao(id, m) {
 export async function iniciarTV(raiz) {
   raiz.innerHTML = '<div class="carregando-tela">Carregando perguntas…</div>';
   const [banco] = await Promise.all([carregarBanco(), som.carregarManifesto()]);
+  window.speechSynthesis?.addEventListener?.('voiceschanged', () => redesenhar());
   const historico = lerHistorico();
   partida = new Partida({ banco, historico });
   roteiro = criarRoteiro({

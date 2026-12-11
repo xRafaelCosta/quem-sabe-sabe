@@ -367,3 +367,6 @@
 .leve .cg-podio .raios, .leve .cg-desempate .pulso, .leve .cg-multipla .varredura { display: none; }
 .leve .cartao-jogador .avatar, .leve .faixa-j.esperando .avatar, .leve .degrau.mostrar .avatar { animation: none; }
 .leve .camera-fundo { transition-duration: .8s !important; }
+
+/* nome da voz do sistema, discreto, no lobby */
+.lobby-voz { margin: 10px 0 0; text-align: center; font-size: 20px; opacity: .6; }

@@ -56,11 +56,11 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
 
   const estimativa = (texto) => Math.min(8000, Math.max(1800, texto.length * 55));
 
-  /** Fala com a voz gravada; sem gravação, espera o tempo de leitura. */
+  /** Fala com a voz gravada ou a do sistema; sem nenhuma, espera o tempo de leitura. */
   async function falar(t, f, { semVozMs } = {}) {
     if (!f) return;
     if (f.bolha) mudarCena({ bolha: f.texto });
-    const v = som.voz(f.chave);
+    const v = som.voz(f.chave, f.texto);
     const mexe = Boolean(f.bolha || v);
     if (mexe) mudarCena({ falando: true });
     try {

@@ -1,5 +1,7 @@
 // Som da TV: efeitos e músicas sintetizados na hora (originais, sem arquivo)
-// e a voz do apresentador (mp3 gravado, quando existir no manifesto).
+// e a voz do apresentador: mp3 gravado quando existir no manifesto; senão a voz
+// do próprio sistema (Web Speech), a mais natural em português que o aparelho tiver.
+import { frasesParaVoz } from '../core/leitura.js';
 
 let ctx = null;
 let mestre;
@@ -18,6 +20,7 @@ function midi(nome) {
 
 /** Precisa ser chamado num clique (o navegador só libera som assim). */
 export function iniciarAudio() {
+  destravarVozSistema();
   if (ctx) { ctx.resume(); return; }
   const AC = window.AudioContext || window.webkitAudioContext;
   if (!AC) return;
@@ -321,12 +324,125 @@ function abaixarMusica(sim) {
 
 // ------------------------------------------------------------ voz
 
+const synth = typeof window !== 'undefined' && 'speechSynthesis' in window ? window.speechSynthesis : null;
+const vozSistemaLigada = typeof location === 'undefined' || new URLSearchParams(location.search).get('voz') !== '0';
+let vozSistema;
+let falaDaVez = 0;
+// o Chrome perde o evento 'end' se a fala for recolhida da memória: segura a da vez aqui
+let falaViva = null;
+
+/** Nota de cada voz: português do Brasil primeiro, e as neurais/online antes das antigas. */
+function notaDaVoz(v) {
+  const lingua = (v.lang || '').toLowerCase().replace('_', '-');
+  let p;
+  if (lingua === 'pt-br') p = 100;
+  else if (lingua.startsWith('pt')) p = 40;
+  else return -1;
+  const n = v.name.toLowerCase();
+  if (/natural|neural/.test(n)) p += 40;
+  if (/online/.test(n)) p += 10;
+  if (/google/.test(n)) p += 25;
+  if (/antonio|daniel|thiago|donato|fabio|humberto|julio|nicolau|valerio|masculin|male/.test(n)) p += 5; // combina com o Zé
+  return p;
+}
+
+function escolherVozSistema() {
+  if (!synth) return null;
+  const vozes = synth.getVoices();
+  if (!vozes.length) return undefined; // ainda carregando
+  let melhor = null;
+  for (const v of vozes) if (notaDaVoz(v) >= 0 && (!melhor || notaDaVoz(v) > notaDaVoz(melhor))) melhor = v;
+  return melhor;
+}
+
+if (synth) {
+  vozSistema = escolherVozSistema();
+  synth.addEventListener?.('voiceschanged', () => { vozSistema = escolherVozSistema(); });
+}
+
+/** Nome da voz que vai ler (ou null se o aparelho não tem voz em português). */
+export function nomeDaVozSistema() {
+  if (!vozSistemaLigada || !synth) return null;
+  if (vozSistema === undefined) vozSistema = escolherVozSistema();
+  return vozSistema ? vozSistema.name : null;
+}
+
+/** O Chrome só libera a fala depois de um clique: fala um nada no clique de abrir. */
+function destravarVozSistema() {
+  if (!synth || !vozSistemaLigada) return;
+  try {
+    const u = new SpeechSynthesisUtterance(' ');
+    u.volume = 0;
+    synth.speak(u);
+  } catch { /* sem voz */ }
+}
+
+/** Lê o texto com a voz do sistema, frase por frase. Mesmo controle da voz gravada. */
+function vozDoSistema(texto) {
+  if (!vozSistemaLigada || !synth || !texto) return null;
+  if (vozSistema === undefined) vozSistema = escolherVozSistema();
+  if (!vozSistema) return null;
+  const frases = frasesParaVoz(texto);
+  if (!frases.length) return null;
+  const minha = ++falaDaVez;
+  synth.cancel(); // uma fala por vez: a nova corta a anterior
+  let i = 0;
+  let pausada = false;
+  let rodada = 0; // invalida eventos de uma frase cancelada
+  let vigia = null;
+  let resolver;
+  const fim = new Promise((r) => { resolver = r; });
+  const acabar = () => {
+    if (!resolver) return;
+    clearTimeout(vigia);
+    const r = resolver;
+    resolver = null;
+    abaixarMusica(false);
+    r();
+  };
+  const falarFrase = () => {
+    if (!resolver || pausada) return;
+    if (minha !== falaDaVez || i >= frases.length) { acabar(); return; }
+    const minhaRodada = ++rodada;
+    const u = new SpeechSynthesisUtterance(frases[i]);
+    u.voice = vozSistema;
+    u.lang = vozSistema.lang || 'pt-BR';
+    u.rate = 1.1;
+    const proxima = () => {
+      if (minhaRodada !== rodada || pausada || !resolver) return;
+      clearTimeout(vigia);
+      i += 1;
+      falarFrase();
+    };
+    u.onend = proxima;
+    u.onerror = proxima;
+    // rede de segurança se o navegador esquecer o 'end' (folgada: vozes lentas levam
+    // ~110 ms por letra) ou nem começar a falar
+    const desistir = () => { if (minhaRodada === rodada && !pausada) { synth.cancel(); proxima(); } };
+    u.onstart = () => { clearTimeout(vigia); vigia = setTimeout(desistir, 4000 + frases[i].length * 170); };
+    clearTimeout(vigia);
+    vigia = setTimeout(desistir, 5000);
+    falaViva = u;
+    synth.speak(u);
+  };
+  abaixarMusica(true);
+  falarFrase();
+  return {
+    fim,
+    pausar: () => { if (!resolver || pausada) return; pausada = true; rodada += 1; clearTimeout(vigia); synth.cancel(); },
+    continuar: () => { if (!resolver || !pausada) return; pausada = false; falarFrase(); }, // repete a frase cortada
+    parar: () => { if (!resolver) return; rodada += 1; if (minha === falaDaVez) synth.cancel(); acabar(); },
+  };
+}
+
 /**
- * Toca a voz gravada da chave, se existir. Devolve null se não houver arquivo;
- * senão um controle {fim: Promise, pausar(), continuar(), parar()}.
+ * Toca a voz gravada da chave, se existir; senão lê `texto` com a voz do sistema.
+ * Devolve null se não houver nenhuma das duas; senão um controle
+ * {fim: Promise, pausar(), continuar(), parar()}.
  */
-export function voz(chave) {
-  if (!manifesto.has(chave)) return null;
+export function voz(chave, texto) {
+  if (!manifesto.has(chave)) return vozDoSistema(texto);
+  if (synth) { falaDaVez += 1; synth.cancel(); }
   const audio = new Audio(`${BASE_AUDIO}${chave}.mp3`);
   abaixarMusica(true);
   const fim = new Promise((resolve) => {

@@ -1,5 +1,5 @@
 // O que o apresentador lê em voz alta, e a chave do áudio gravado de cada trecho.
-// Serve ao jogo (toca o mp3 se existir) e ao script que gera as vozes.
+// Serve ao jogo (toca o mp3 se existir, senão a voz do sistema) e ao script que gera as vozes.
 export const LETRAS = ['A', 'B', 'C', 'D'];
 const ORDINAIS = ['Primeira', 'Segunda', 'Terceira'];
 
@@ -59,4 +59,52 @@ export function trechosDaPergunta(q) {
   if (q.tipo === 'pistas') q.pistas.forEach((_, i) => t.push({ chave: chaveAudio(q, `p${i + 1}`), texto: textoPista(q, i) }));
   if (q.tipo !== 'vf' || !q.verdadeiro) t.push({ chave: chaveAudio(q, 'r'), texto: textoRevelacao(q) });
   return t;
+}
+
+// ------------------------------------------------------------ texto para a voz do sistema
+
+const LETRA_FALADA = { A: 'Á', B: 'Bê', C: 'Cê', D: 'Dê' };
+const TROCAS = [
+  [/km²/g, ' quilômetros quadrados'],
+  [/(\d)\s*m²/g, '$1 metros quadrados'],
+  [/km\/h/g, ' quilômetros por hora'],
+  [/°C/g, ' graus Celsius'],
+  [/°/g, ' graus'],
+  [/(\d)\s*%/g, '$1 por cento'],
+  [/\bkm\b/g, 'quilômetros'],
+  [/\bcm\b/g, 'centímetros'],
+  [/\bml\b/g, 'mililitros'],
+  [/\brpm\b/g, 'rotações por minuto'],
+  [/\s&\s/g, ' e '],
+  [/[«»"“”]/g, ''],
+];
+
+/** Ajusta o texto para a voz sintética do navegador soar mais natural. */
+export function paraVoz(texto) {
+  let t = String(texto ?? '');
+  // "A: Paris." vira "Á, Paris." (senão a voz lê o "A" como artigo)
+  t = t.replace(/(^|[\s.!?])([ABCD]): /g, (_, antes, l) => `${antes}${LETRA_FALADA[l]}, `);
+  for (const [de, para] of TROCAS) t = t.replace(de, para);
+  return t.replace(/\s{2,}/g, ' ').trim();
+}
+
+/** Corta em frases de até `max` letras (vozes do Chrome param sozinhas em falas longas). */
+export function frasesParaVoz(texto, max = 180) {
+  const frases = paraVoz(texto).match(/[^.!?]+[.!?]*/g) ?? [];
+  const pedacos = [];
+  let atual = '';
+  for (const f of frases.map((x) => x.trim()).filter(Boolean)) {
+    if (atual && (atual.length + f.length + 1) > max) { pedacos.push(atual); atual = ''; }
+    if (f.length > max) {
+      // frase gigante: quebra nas vírgulas
+      for (const parte of f.split(/(?<=,)\s+/)) {
+        if (atual && (atual.length + parte.length + 1) > max) { pedacos.push(atual); atual = ''; }
+        atual = atual ? `${atual} ${parte}` : parte;
+      }
+    } else {
+      atual = atual ? `${atual} ${f}` : f;
+    }
+  }
+  if (atual) pedacos.push(atual);
+  return pedacos;
 }

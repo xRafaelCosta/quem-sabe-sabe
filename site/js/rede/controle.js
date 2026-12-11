@@ -62,6 +62,10 @@ export function conectar(codigo, h) {
     if (conn) { try { conn.close(); } catch { /* ignora */ } }
     const c = peer.connect(PREFIXO_SALA + codigo, { reliable: true });
     conn = c;
+    // conexão que nunca abre (rede travada no meio do caminho): desiste e tenta de novo
+    setTimeout(() => {
+      if (c === conn && !c.open) { try { c.close(); } catch { /* ignora */ } conn = null; agendarReconexao(); }
+    }, 12000);
     c.on('open', () => {
       tentativa = 0;
       ultimoPong = Date.now();
