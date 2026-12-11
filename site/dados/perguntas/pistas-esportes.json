@@ -165,9 +165,9 @@
     "dificuldade": "media",
     "tema": "Esporte",
     "pistas": [
-      "Luta japonesa",
-      "Kimono",
-      "Tatame"
+      "Arte marcial japonesa",
+      "Criada por Jigoro Kano",
+      "Kimono e tatame"
     ],
     "resposta": "Judô",
     "aceitas": []
@@ -212,9 +212,9 @@
     "dificuldade": "facil",
     "tema": "Esporte",
     "pistas": [
-      "Automobilismo",
-      "Pilotos",
-      "Grande Prêmio"
+      "Esporte a motor",
+      "Carros de rodas expostas",
+      "Mônaco e Interlagos"
     ],
     "resposta": "Fórmula 1",
     "aceitas": [
@@ -321,9 +321,9 @@
     "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
-      "Lenda do boxe",
-      "Americano",
-      "Maior de todos"
+      "Lenda do boxe americano",
+      "Lutou em Kinshasa",
+      "Voa como borboleta"
     ],
     "resposta": "Muhammad Ali",
     "aceitas": [
@@ -385,8 +385,8 @@
     "tema": "Esporte",
     "pistas": [
       "Torneio de seleções",
-      "A cada quatro anos",
-      "Troféu dourado"
+      "Brasil é o maior campeão",
+      "Troféu dourado com um globo"
     ],
     "resposta": "Copa do Mundo",
     "aceitas": [
@@ -402,8 +402,8 @@
     "tema": "Pessoa",
     "pistas": [
       "Craque argentino",
-      "Canhoto",
-      "Passou pelo Barcelona"
+      "Canhoto, passou pelo PSG",
+      "Campeão do mundo em 2022"
     ],
     "resposta": "Lionel Messi",
     "aceitas": [

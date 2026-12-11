@@ -6,9 +6,9 @@
     "dificuldade": "facil",
     "tema": "Objeto",
     "pistas": [
-      "Instrumento",
-      "Arco",
-      "Quatro cordas"
+      "Instrumento de cordas com arco",
+      "Apoiado entre ombro e queixo",
+      "O mais agudo das cordas"
     ],
     "resposta": "Violino",
     "aceitas": []
@@ -398,9 +398,9 @@
     "dificuldade": "facil",
     "tema": "Objeto",
     "pistas": [
-      "Instrumento",
-      "Seis cordas",
-      "Tocado com os dedos"
+      "Caixa de madeira e cordas",
+      "Seis cordas, tocado com os dedos",
+      "Primo acústico da guitarra"
     ],
     "resposta": "Violão",
     "aceitas": []
@@ -640,9 +640,9 @@
     "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
-      "Cantor italiano",
-      "Tenor",
-      "Os Três Tenores"
+      "Cantor italiano de ópera",
+      "Nasceu em Modena",
+      "Um dos Três Tenores"
     ],
     "resposta": "Pavarotti",
     "aceitas": [
