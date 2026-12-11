@@ -107,7 +107,79 @@ const EFEITOS = {
     for (let i = 0; i < 8; i += 1) chiado(t + 0.98 + i * 0.1, 0.1, { vol: 0.08 });
   },
   whoosh: (t) => chiado(t, 0.35, { vol: 0.12, freq: 1200 }),
+  // vinheta de quadro: varrida subindo e batida no fim
+  vinheta: (t) => {
+    varrida(t, 0.62, 350, 6500, 0.32);
+    nota(110, t + 0.6, 0.5, { tipo: 'sine', vol: 0.55, deslize: 38 });
+    chiado(t + 0.6, 0.4, { vol: 0.18, freq: 2800 });
+    arpejo(['C5', 'G5', 'C6'], t + 0.62, 0.035, { tipo: 'square', vol: 0.11 });
+  },
+  corte: (t) => varrida(t, 0.36, 700, 4200, 0.2),
+  zap: (t) => { nota(1500, t, 0.13, { tipo: 'sawtooth', vol: 0.1, deslize: 260 }); chiado(t, 0.09, { vol: 0.1, freq: 4200 }); },
+  degrau: (t) => {
+    nota(80, t, 0.3, { tipo: 'sine', vol: 0.6, deslize: 40 });
+    nota(hz(midi('G4')), t, 0.25, { tipo: 'square', vol: 0.14 });
+    chiado(t, 0.25, { vol: 0.14, freq: 2400 });
+  },
+  // rufo de caixa acelerando (~1,9 s) antes do campeão
+  rufar: (t) => {
+    let x = 0;
+    let passo = 0.075;
+    while (x < 1.85) {
+      chiado(t + x, 0.05, { vol: 0.06 + x * 0.07, freq: 1700 });
+      x += passo;
+      passo = Math.max(0.028, passo * 0.93);
+    }
+  },
+  // assinatura sonora de cada quadro (toca quando o logo bate na tela)
+  'jingle-multipla': (t) => {
+    arpejo(['C5', 'E5', 'G5', 'C6'], t, 0.08, { tipo: 'square', vol: 0.15 });
+    nota(hz(midi('E6')), t + 0.34, 0.55, { tipo: 'square', vol: 0.15 });
+    chiado(t + 0.34, 0.4, { vol: 0.1, freq: 5000 });
+  },
+  'jingle-pistas': (t) => {
+    arpejo(['A4', 'C5', 'E5', 'D#5', 'E5'], t, 0.12, { tipo: 'triangle', vol: 0.28 });
+    nota(hz(midi('A5')), t + 0.66, 0.7, { tipo: 'triangle', vol: 0.26 });
+    nota(hz(midi('A2')), t + 0.66, 0.7, { tipo: 'triangle', vol: 0.4 });
+  },
+  'jingle-raciocinio': (t) => {
+    ['C6', 'E6', 'D6', 'G6', 'C7'].forEach((n, i) => nota(hz(midi(n)), t + i * 0.085, 0.07, { tipo: 'square', vol: 0.11 }));
+    nota(hz(midi('C4')), t + 0.45, 0.5, { tipo: 'triangle', vol: 0.35 });
+    nota(hz(midi('G4')), t + 0.45, 0.5, { tipo: 'triangle', vol: 0.25 });
+  },
+  'jingle-vf': (t) => {
+    nota(2200, t, 0.16, { tipo: 'sawtooth', vol: 0.1, deslize: 180 });
+    chiado(t, 0.3, { vol: 0.2, freq: 3000 });
+    arpejo(['E5', 'G#5', 'B5', 'E6'], t + 0.14, 0.05, { tipo: 'square', vol: 0.14 });
+    bumbo(t + 0.14, canalEfeitos, 0.7);
+  },
+  'jingle-desempate': (t) => {
+    [0, 0.34, 0.68].forEach((x, i) => {
+      bumbo(t + x, canalEfeitos, 0.9);
+      nota(hz(midi(i < 2 ? 'D3' : 'A#2')), t + x, i < 2 ? 0.3 : 1.1, { tipo: 'sawtooth', vol: 0.18 });
+    });
+  },
+  'jingle-podio': (t) => arpejo(['G4', 'C5', 'E5', 'G5'], t, 0.09, { tipo: 'square', vol: 0.14 }),
 };
+
+/** Ruído com filtro varrendo do grave ao agudo (o "vush" das vinhetas). */
+function varrida(t, dur, de, ate, vol) {
+  const s = ctx.createBufferSource();
+  s.buffer = ruido;
+  s.loop = true;
+  const f = ctx.createBiquadFilter();
+  f.type = 'bandpass';
+  f.Q.value = 1.3;
+  f.frequency.setValueAtTime(de, t);
+  f.frequency.exponentialRampToValueAtTime(ate, t + dur);
+  const g = ctx.createGain();
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.linearRampToValueAtTime(vol, t + dur * 0.7);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + dur + 0.08);
+  s.connect(f).connect(g).connect(canalEfeitos);
+  s.start(t);
+  s.stop(t + dur + 0.1);
+}
 
 export function efeito(nome) {
   if (!ctx || !EFEITOS[nome]) return;
@@ -134,6 +206,30 @@ const MUSICAS = {
     melodia: null,
     relogio: true,
   },
+  // Três pistas: baixo de detetive, em menor, com "ping" de suspense
+  misterio: {
+    bpm: 92,
+    acordes: [['A2', 'C5', 'E5'], ['D2', 'F4', 'A4'], ['E2', 'G#4', 'B4'], ['A2', 'C5', 'E5']],
+    estilo: 'misterio',
+  },
+  // Raciocínio: "máquina pensando", arpejo picado e tique de relógio
+  engrenagem: {
+    bpm: 118,
+    acordes: [['C3', 'E5', 'G5', 'C6'], ['A2', 'C5', 'E5', 'A5'], ['F2', 'A4', 'C5', 'F5'], ['G2', 'B4', 'D5', 'G5']],
+    estilo: 'maquina',
+  },
+  // V ou F relâmpago: pulsação rápida a rodada inteira
+  relampago: {
+    bpm: 150,
+    acordes: [['E2', 'E4', 'G#4', 'B4'], ['C2', 'C4', 'E4', 'G4'], ['D2', 'D4', 'F#4', 'A4'], ['B1', 'B3', 'D#4', 'F#4']],
+    estilo: 'relampago',
+  },
+  // desempate: coração batendo e um tapete grave
+  coracao: {
+    bpm: 68,
+    acordes: [['D2', 'D3', 'F3', 'A3'], ['D2', 'D3', 'F3', 'A3'], ['A#1', 'A#2', 'D3', 'F3'], ['A1', 'A2', 'C#3', 'E3']],
+    estilo: 'coracao',
+  },
   podio: {
     bpm: 132,
     acordes: [['F2', 'A3', 'C4'], ['Bb2', 'D4', 'F4'], ['C3', 'E4', 'G4'], ['F2', 'A3', 'C4']],
@@ -152,6 +248,33 @@ function agendarPasso(m, passo, t, dur) {
   const compasso = Math.floor(passo / 16) % 4;
   const p = passo % 16;
   const [baixo, ...acorde] = m.acordes[compasso];
+  const M = { destino: canalMusica };
+  switch (m.estilo) {
+    case 'misterio':
+      if (p % 2 === 0) nota(hz(midi(baixo)) * (p % 4 === 2 ? 1.5 : 1), t, dur * 0.9, { ...M, tipo: 'triangle', vol: 0.5 });
+      if (p === 6 || p === 14) nota(hz(midi(acorde[p === 6 ? 0 : 1])), t, dur * 6, { ...M, tipo: 'sine', vol: 0.13 });
+      if (p % 4 === 2) chiado(t, 0.03, { ...M, vol: 0.07 });
+      if (p === 0 && compasso % 2 === 0) nota(hz(midi('A6')), t, dur * 3, { ...M, tipo: 'sine', vol: 0.05 });
+      return;
+    case 'maquina':
+      nota(hz(midi(acorde[p % acorde.length])), t, dur * 0.6, { ...M, tipo: 'square', vol: 0.045 });
+      if (p % 4 === 0) nota(hz(midi(baixo)), t, dur * 3, { ...M, tipo: 'triangle', vol: 0.45 });
+      if (p % 4 === 2) nota(3200, t, 0.02, { ...M, tipo: 'triangle', vol: 0.12 });
+      return;
+    case 'relampago':
+      if (p % 4 === 0) bumbo(t, canalMusica, 0.8);
+      if (p % 2 === 1) chiado(t, 0.03, { ...M, vol: 0.16 });
+      if (p % 2 === 0) nota(hz(midi(baixo)) * (p % 4 === 2 ? 2 : 1), t, dur * 0.8, { ...M, tipo: 'sawtooth', vol: 0.16 });
+      if (p === 0 || p === 10) acorde.forEach((n) => nota(hz(midi(n)), t, dur * 1.6, { ...M, tipo: 'square', vol: 0.045 }));
+      return;
+    case 'coracao':
+      if (p % 4 === 0) nota(64, t, 0.17, { ...M, tipo: 'sine', vol: 0.9, deslize: 40 });
+      if (p % 4 === 1) nota(56, t, 0.15, { ...M, tipo: 'sine', vol: 0.6, deslize: 38 });
+      if (p === 0) acorde.forEach((n) => nota(hz(midi(n)), t, dur * 15, { ...M, tipo: 'sine', vol: 0.07, ataque: 0.5 }));
+      return;
+    default:
+      break;
+  }
   if (m.bateria) {
     if (p % 4 === 0) bumbo(t);
     if (p % 4 === 2) chiado(t, 0.04, { vol: 0.25, destino: canalMusica });

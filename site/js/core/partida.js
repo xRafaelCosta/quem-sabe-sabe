@@ -388,11 +388,17 @@ export class Partida {
     return true;
   }
 
-  irParaFinal() {
+  /** Ids empatados no 1º lugar (dois ou mais, com pontos); vazio se não há empate. */
+  empatadosNoTopo() {
     const r = this.ranking().filter((j) => j.ativo);
     const topo = r[0]?.pontos ?? 0;
     const empatados = r.filter((j) => j.pontos === topo).map((j) => j.id);
-    if (empatados.length >= 2 && topo > 0) {
+    return empatados.length >= 2 && topo > 0 ? empatados : [];
+  }
+
+  irParaFinal() {
+    const empatados = this.empatadosNoTopo();
+    if (empatados.length) {
       const usadasAgora = new Set(this.usadas);
       this.desempate = { ids: empatados, ordem: null };
       const q = perguntaDesempate(this.banco, this.historico, usadasAgora, this.rng);

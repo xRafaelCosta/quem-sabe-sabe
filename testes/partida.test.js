@@ -266,6 +266,7 @@ test('empate no 1º lugar vai para o desempate por estimativa', () => {
     if (p.fase === 'podio') assert.fail('deveria ter desempate');
   }
   assert.deepEqual(p.desempate.ids.sort(), ['a', 'b']);
+  assert.deepEqual(p.empatadosNoTopo().sort(), ['a', 'b']);
   p.abrirRespostas(t);
   assert.equal(p.responder('c', 5, t).erro, 'nao-participa');
   const certa = p.pergunta.resposta;
@@ -365,4 +366,15 @@ test('nova partida volta ao lobby, zera pontos e guarda o histórico', () => {
   assert.equal(p.fase, 'lobby');
   assert.equal(p.jogador('a').pontos, 0);
   assert.ok(usadas.every((u) => p.historico.has(u)));
+});
+
+test('empatadosNoTopo: vazio sem empate ou sem pontos', () => {
+  const p = novaPartida(3);
+  p.entrar('a', 'A');
+  p.entrar('b', 'B');
+  assert.deepEqual(p.empatadosNoTopo(), [], 'todos com zero não é empate');
+  p.jogador('a').pontos = 500;
+  assert.deepEqual(p.empatadosNoTopo(), []);
+  p.jogador('b').pontos = 500;
+  assert.deepEqual(p.empatadosNoTopo().sort(), ['a', 'b']);
 });

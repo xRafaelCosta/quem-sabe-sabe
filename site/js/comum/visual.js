@@ -21,12 +21,39 @@ const EMOJI = {
 export const CORES_RESPOSTA = ['#ef476f', '#f7b801', '#06b6d4', '#8b5cf6'];
 export const LETRAS = ['A', 'B', 'C', 'D'];
 
-export function Avatar({ id, tamanho = '96px', classe = '' }) {
+/** Arte do personagem; `humor` 'acertou' ou 'errou' troca pela reação. */
+export function srcPersonagem(id, humor = null) {
+  return `img/personagens/${id}${humor ? `-${humor}` : ''}.webp`;
+}
+
+const imagensGuardadas = new Map();
+/** Baixa as imagens antes de precisar, para a troca de expressão não piscar. */
+export function precarregar(srcs) {
+  for (const s of srcs) {
+    if (imagensGuardadas.has(s)) continue;
+    const i = new Image();
+    i.decoding = 'async';
+    i.src = s;
+    imagensGuardadas.set(s, i);
+  }
+}
+
+/**
+ * Personagem num disco colorido. `figura`: a arte sai do disco por cima (fica maior e
+ * "pula" para fora), usada no palco; sem figura, recorte redondo simples.
+ */
+export function Avatar({ id, tamanho = '96px', classe = '', figura = false, humor = null }) {
   const p = personagem(id);
-  const estilo = `width:${tamanho};height:${tamanho};background:${p?.cor ?? '#5b4b8a'};font-size:calc(${tamanho} * .55)`;
+  const cor = p?.cor ?? '#5b4b8a';
+  if (figura && ARTES.personagens && p) {
+    return html`<div class=${`avatar figura ${humor ? `humor-${humor}` : ''} ${classe}`} style=${`width:${tamanho};height:${tamanho};--cor:${cor}`} title=${p.nome}>
+      <img src=${srcPersonagem(p.id, humor)} alt=${p.nome} draggable="false" />
+    </div>`;
+  }
+  const estilo = `width:${tamanho};height:${tamanho};background:${cor};font-size:calc(${tamanho} * .55)`;
   return html`<div class=${`avatar ${classe}`} style=${estilo} title=${p?.nome ?? ''}>
     ${ARTES.personagens && p
-      ? html`<img src=${`img/personagens/${p.id}.webp`} alt=${p.nome} draggable="false" />`
+      ? html`<img src=${srcPersonagem(p.id, humor)} alt=${p.nome} draggable="false" />`
       : html`<span class="avatar-emoji">${p ? EMOJI[p.id] : '❔'}</span>`}
   </div>`;
 }
@@ -83,3 +110,4 @@ export const COMO_JOGAR = {
   raciocinio: 'Ordenar, memória, conta, estimativa e lógica. Cada pergunta diz como responder.',
   vf: 'Cinco segundos por frase: verdadeiro ou falso? Acertos seguidos multiplicam os pontos.',
 };
+

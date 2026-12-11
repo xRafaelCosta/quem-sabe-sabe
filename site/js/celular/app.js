@@ -7,7 +7,10 @@ import { RODADAS, CATEGORIAS } from '../core/conteudo.js';
 import { PACOTES, LIMITES_CONFIG, configDoPacote } from '../core/config.js';
 import { PONTOS } from '../core/pontuacao.js';
 import { TAMANHO_NOME } from '../core/partida.js';
-import { Avatar, Logo, CORES_RESPOSTA, LETRAS, COMO_JOGAR, pontos, ordinal } from '../comum/visual.js';
+import {
+  Avatar, Logo, CORES_RESPOSTA, LETRAS, COMO_JOGAR, pontos, ordinal, precarregar, srcPersonagem,
+} from '../comum/visual.js';
+import { coresQuadro, LogoQuadro } from '../comum/quadros.js';
 
 // ?j=2 simula outro aparelho no mesmo navegador (testes)
 const SUFIXO = (new URLSearchParams(location.search).get('j') || '').replace(/\W/g, '').slice(0, 8);
@@ -128,7 +131,10 @@ function Configurar({ cfg }) {
 function Lobby({ v }) {
   const [trocar, setTrocar] = useState(false);
   const escolher = !v.eu.personagem || trocar;
-  useEffect(() => { setTrocar(false); }, [v.eu.personagem]);
+  useEffect(() => {
+    setTrocar(false);
+    if (v.eu.personagem) precarregar([srcPersonagem(v.eu.personagem, 'acertou'), srcPersonagem(v.eu.personagem, 'errou')]);
+  }, [v.eu.personagem]);
   return html`<div class="cel-lobby">
     ${escolher ? html`<${EscolherPersonagem} v=${v} />` : html`<div class="meu-perfil">
       <${Avatar} id=${v.eu.personagem} tamanho="24vw" />
@@ -246,9 +252,11 @@ function Relogio({ v }) {
 function Resultado({ v }) {
   const r = v.resultado;
   if (!r) return html`<div class="aviso-cel">Olhe a TV…</div>`;
-  const classe = r.acertou ? 'acertou' : r.respondeu ? 'errou' : 'nao';
+  const feliz = r.acertou || r.pontos > 0;
+  const classe = feliz ? 'acertou' : r.respondeu ? 'errou' : 'nao';
   const titulo = r.acertou ? 'Acertou!' : !r.respondeu ? 'Não respondeu' : (v.pergunta?.tipo === 'estimativa' && r.pontos ? 'Chegou perto!' : 'Errou!');
   return html`<div class=${`resultado ${classe}`}>
+    ${v.eu?.personagem ? html`<img class="reacao" src=${srcPersonagem(v.eu.personagem, feliz ? 'acertou' : 'errou')} alt="" draggable="false" />` : ''}
     <div class="res-titulo">${titulo}</div>
     ${r.pontos ? html`<div class="res-pontos">+${pontos(r.pontos)}</div>` : ''}
     ${r.maisPerto ? html`<div class="selo">Mais perto de todos!</div>` : ''}
@@ -262,6 +270,17 @@ function Posicao({ v }) {
     <div class="pos-num">${ordinal(v.eu.posicao)}<small> de ${v.eu.total}</small></div>
     <div class="pos-pts">${pontos(v.eu.pontos)} pontos</div>
   </div>`;
+}
+
+/** Arte do personagem no fim: comemora no pódio, lamenta em último. */
+function ReacaoFinal({ v }) {
+  const { posicao, total, personagem } = v.eu ?? {};
+  if (!personagem) return null;
+  let humor = null;
+  if (posicao === 1) humor = 'acertou';
+  else if (total > 1 && posicao === total) humor = 'errou';
+  else if (posicao <= 3) humor = 'acertou';
+  return html`<img class=${`reacao final ${humor ?? ''}`} src=${srcPersonagem(personagem, humor)} alt="" draggable="false" />`;
 }
 
 // ------------------------------------------------------------ jogo
@@ -283,6 +302,14 @@ function Diretor({ v }) {
   </div>`;
 }
 
+/** Quadro no ar, para o celular usar as mesmas cores da TV. */
+function quadroDoCelular(v) {
+  if (v.fase === 'lobby') return 'lobby';
+  if (v.fase === 'podio') return 'podio';
+  if (v.desempate) return 'desempate';
+  return v.rodada?.tipo ?? 'lobby';
+}
+
 function Jogo({ v }) {
   useEffect(() => { window.scrollTo(0, 0); }, [v.fase, v.pergunta?.n]);
   let corpo;
@@ -291,7 +318,7 @@ function Jogo({ v }) {
     case 'aberturaRodada':
       corpo = html`<div class="cel-rodada">
         <small>Rodada ${v.rodada.idx + 1} de ${v.rodada.total}</small>
-        <h1>${v.rodada.nome}</h1>
+        <${LogoQuadro} q=${v.rodada.tipo} />
         ${v.rodada.dobro && v.rodada.total > 1 ? html`<div class="selo-dobro">Vale dobro!</div>` : ''}
         <p>${COMO_JOGAR[v.rodada.tipo]}</p>
       </div>`;
@@ -303,10 +330,19 @@ function Jogo({ v }) {
       </div>`;
       break;
     case 'respondendo': corpo = html`<${Relogio} v=${v} /><${Responder} v=${v} />`; break;
-    case 'revelando': corpo = html`<${Resultado} v=${v} />`; break;
+    case 'revelando':
+      corpo = v.tv && !v.tv.revelado
+        ? html`<div class="aviso-cel olhe suspense"><b>Respostas encerradas!</b><div class="olho">🥁</div>A resposta vai aparecer na TV</div>`
+        : html`<${Resultado} v=${v} />`;
+      break;
     case 'ranking': case 'fimRodada': corpo = html`<${Posicao} v=${v} />`; break;
     case 'podio':
+      if (v.tv && !v.tv.podioRevelado) {
+        corpo = html`<div class="aviso-cel olhe suspense"><${LogoQuadro} q="podio" /><div class="olho">🥁</div>Olhe para a TV!</div>`;
+        break;
+      }
       corpo = html`<div class="cel-podio">
+        <${ReacaoFinal} v=${v} />
         <h1>Fim de jogo!</h1>
         <${Posicao} v=${v} />
         <ol>${v.podio.map((j) => html`<li><${Avatar} id=${j.personagem} tamanho="12vw" /> ${j.nome} <b>${pontos(j.pontos)}</b></li>`)}</ol>
@@ -314,7 +350,7 @@ function Jogo({ v }) {
       break;
     default: corpo = html`<div class="aviso-cel">Reconectando…</div>`;
   }
-  return html`<div class="cel-jogo">
+  return html`<div class="cel-jogo" style=${coresQuadro(quadroDoCelular(v))}>
     <header class="cel-topo">
       <${Avatar} id=${v.eu?.personagem} tamanho="11vw" />
       <span class="cel-nome">${v.eu?.nome}${v.souDiretor ? ' 👑' : ''}</span>

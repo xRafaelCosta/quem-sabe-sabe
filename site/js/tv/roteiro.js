@@ -1,19 +1,41 @@
-// Roteiro da TV: o que acontece em cada fase (falas, efeitos, esperas) e quando
-// o motor avança. Cada fase roda uma vez; se a fase muda por fora (diretor pulou,
+// Roteiro da TV: o que acontece em cada fase (falas, efeitos, vinhetas, câmera, esperas)
+// e quando o motor avança. Cada fase roda uma vez; se a fase muda por fora (diretor pulou,
 // todos responderam), o roteiro anterior é cancelado. Pausa congela as esperas.
+//
+// Vinheta: faixas nas cores do quadro varrem a tela. O roteiro "cobre" a tela, troca a
+// fase por baixo e a fase nova "descobre". Tipo 'quadro' abre um quadro novo (rodada,
+// desempate, pódio); tipo 'corte' é a passagem rápida entre telas do mesmo quadro.
 import * as som from './som.js';
 import { fala, comentarioResultado } from './falas.js';
 import { temAudio, chaveAudio, textoLeitura, textoPista, textoRevelacao } from '../core/leitura.js';
+import { QUADROS, quadroDaTela, quadroDepoisDoFimRodada } from '../comum/quadros.js';
 
 const PASSO = 100;
+const VINHETA = {
+  quadro: { entra: 700, fica: 250 },
+  corte: { entra: 430, fica: 60 },
+};
+const SAIDA_VINHETA = 700;
 
 class Cancelado extends Error {}
 
 export function criarRoteiro({ partida, aoCena, aoPodio }) {
-  const cena = { bolha: null, detalhe: false, memoria: 'antes', animarRanking: false, humor: 'feliz', falando: false };
+  const cena = {
+    bolha: null,
+    detalhe: false,
+    memoria: 'antes',
+    animarRanking: false,
+    humor: 'feliz',
+    falando: false,
+    vinheta: { estado: 'fora', tipo: 'corte', quadro: 'lobby' },
+    flash: 0,
+    podioPasso: 0,
+  };
   let token = 0;
   let chave = '';
   let ultimoLider = null;
+  let timerVinheta = null;
+  let trocando = false;
 
   const mudarCena = (m) => { Object.assign(cena, m); aoCena(); };
   const vivo = (t) => { if (t !== token) throw new Cancelado(); };
@@ -70,6 +92,60 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     }
   }
 
+  // ------------------------------------------------------------ vinheta
+
+  const cobrindo = () => cena.vinheta.estado === 'entrando' || cena.vinheta.estado === 'cheia';
+
+  /** Faixas entram e cobrem a tela; depois disso a fase pode trocar por baixo. */
+  async function cobrir(t, tipo, quadro) {
+    clearTimeout(timerVinheta);
+    const tempo = VINHETA[tipo];
+    som.efeito(tipo === 'quadro' ? 'vinheta' : 'corte');
+    mudarCena({ vinheta: { estado: 'entrando', tipo, quadro } });
+    await esperar(t, tempo.entra);
+    mudarCena({ vinheta: { estado: 'cheia', tipo, quadro } });
+    await esperar(t, tempo.fica);
+  }
+
+  /** Faixas saem e mostram a tela nova. Não depende do token: a fase nova já começou. */
+  function descobrir() {
+    if (!cobrindo()) return;
+    clearTimeout(timerVinheta);
+    mudarCena({ vinheta: { ...cena.vinheta, estado: 'saindo' } });
+    timerVinheta = setTimeout(() => mudarCena({ vinheta: { ...cena.vinheta, estado: 'fora' } }), SAIDA_VINHETA);
+  }
+
+  /** Abre um quadro: vinheta cheia com o ícone dele (corte seco se a fase mudou por fora). */
+  async function apresentarQuadro(t, quadro) {
+    clearTimeout(timerVinheta);
+    if (!cobrindo()) mudarCena({ vinheta: { estado: 'cheia', tipo: 'quadro', quadro }, flash: cena.flash + 1 });
+    else if (cena.vinheta.quadro !== quadro || cena.vinheta.tipo !== 'quadro') {
+      mudarCena({ vinheta: { estado: 'cheia', tipo: 'quadro', quadro } });
+    }
+    await esperar(t, 550);
+    descobrir();
+    som.efeito(`jingle-${quadro}`);
+  }
+
+  /**
+   * Ação do diretor que troca de tela (começar, encerrar, nova partida): cobre com a
+   * vinheta do quadro que vem e só então executa. Se a ação não valer, descobre de novo.
+   */
+  async function trocarComVinheta(quadro, executar) {
+    if (trocando) return;
+    trocando = true;
+    try {
+      await cobrir(token, 'quadro', quadro);
+    } catch (e) {
+      if (!(e instanceof Cancelado)) console.error(e);
+    } finally {
+      trocando = false;
+    }
+    if (!executar()) descobrir();
+  }
+
+  // ------------------------------------------------------------ apoio
+
   /** Cara do Zé depois de revelar a resposta. */
   function humorDoResultado(acertos, total) {
     if (total === 0 || acertos === 0) return 'decepcionado';
@@ -83,41 +159,50 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     return { chave: temAudio(q) ? chaveAudio(q, parte) : '-', texto, bolha: false };
   }
 
+  const musicaDoQuadro = () => QUADROS[quadroDaTela(partida)]?.musica ?? 'pensando';
+
   const ROTEIROS = {
     async lobby(t) {
+      descobrir();
       ultimoLider = null;
       som.musica('lobby');
-      mudarCena({ bolha: null, detalhe: false, humor: 'feliz' });
+      mudarCena({ bolha: null, detalhe: false, humor: 'feliz', podioPasso: 0 });
       await esperar(t, 1200);
       await falar(t, fala('boasVindas'));
     },
 
     async aberturaRodada(t) {
+      const q = partida.rodada.tipo;
       som.musica(null);
-      som.efeito('rodada');
       mudarCena({ bolha: null, animarRanking: false, humor: partida.rodadaIdx === 0 ? 'comemorando' : 'feliz' });
-      await esperar(t, 900);
+      await apresentarQuadro(t, q);
+      await esperar(t, 1300);
       if (partida.rodadaIdx === 0) await falar(t, fala('inicio'));
       mudarCena({ humor: 'feliz' });
-      await falar(t, fala(partida.rodada.tipo));
+      await falar(t, fala(q));
       if (partida.rodada.dobro && partida.rodadas.length > 1) {
         mudarCena({ humor: 'piscando' });
         await falar(t, fala('dobro'));
       }
-      await esperar(t, 600);
+      await esperar(t, 500);
+      await cobrir(t, 'corte', q);
       partida.avancar();
     },
 
     async lendo(t) {
       const q = partida.pergunta;
-      som.musica(null);
       mudarCena({ bolha: null, detalhe: false, memoria: 'antes', humor: partida.desempate ? 'suspense' : 'feliz' });
       if (partida.desempate) {
-        som.efeito('rodada');
+        som.musica(null);
+        await apresentarQuadro(t, 'desempate');
+        await esperar(t, 900);
+        som.musica('coracao');
         await falar(t, fala('desempate'));
       } else {
-        som.efeito('whoosh');
-        await esperar(t, 500);
+        descobrir();
+        som.musica(q.tipo === 'vf' ? 'relampago' : null);
+        som.efeito(q.tipo === 'vf' ? 'zap' : 'whoosh');
+        await esperar(t, q.tipo === 'vf' ? 350 : 700);
       }
       if (q.tipo === 'memoria') {
         mudarCena({ humor: 'suspense' });
@@ -134,7 +219,8 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
 
     async respondendo(t) {
       const q = partida.pergunta;
-      som.musica(q.tipo === 'vf' ? null : 'pensando');
+      descobrir();
+      som.musica(musicaDoQuadro());
       mudarCena({ humor: 'suspense' });
       let pista = -1;
       let tic = null;
@@ -162,7 +248,8 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       const q = partida.pergunta;
       const r = partida.resultado;
       const relampago = q.tipo === 'vf';
-      som.musica(null);
+      descobrir();
+      if (!relampago) som.musica(null);
       mudarCena({ detalhe: false, humor: 'suspense' });
       if (relampago) {
         await esperar(t, 300);
@@ -174,12 +261,17 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       }
       const acertos = Object.values(r.porJogador).filter((x) => x.acertou).length;
       const total = partida.desempate ? Object.keys(r.porJogador).length : partida.participantes().length;
-      mudarCena({ detalhe: true, humor: partida.desempate ? 'surpresa' : humorDoResultado(acertos, total) });
+      mudarCena({
+        detalhe: true,
+        flash: relampago ? cena.flash : cena.flash + 1,
+        humor: partida.desempate ? 'surpresa' : humorDoResultado(acertos, total),
+      });
       som.efeito(acertos ? 'acerto' : 'erro');
 
       if (partida.desempate) {
         await falar(t, trecho(q, 'r', textoRevelacao(q)), { semVozMs: 2000 });
         await esperar(t, 3500);
+        await cobrir(t, 'quadro', 'podio');
         partida.avancar();
         return;
       }
@@ -202,13 +294,16 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       if (comentario) await falar(t, comentario);
       const extra = !relampago && (q.curiosidade || q.explicacao);
       await esperar(t, extra ? Math.min(7000, Math.max(2500, extra.length * 45)) : (relampago ? 900 : 1500));
+      // no V ou F as frases emendam direto; o resto passa pela vinheta
+      if (!relampago || partida.ultimaDaRodada) await cobrir(t, 'corte', quadroDaTela(partida));
       partida.avancar();
     },
 
     async ranking(t) {
+      descobrir();
       som.efeito('placar');
       mudarCena({ animarRanking: false, humor: 'feliz' });
-      await esperar(t, 400);
+      await esperar(t, 700);
       mudarCena({ animarRanking: true });
       const rk = partida.ranking();
       let comentario = null;
@@ -222,27 +317,48 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       ultimoLider = rk[0]?.id ?? null;
       await esperar(t, 1100);
       if (comentario) await falar(t, comentario);
-      await esperar(t, 2600);
+      await esperar(t, 2400);
+      await cobrir(t, 'corte', quadroDaTela(partida));
       partida.avancar();
     },
 
     async fimRodada(t) {
+      descobrir();
+      som.musica(null);
       som.efeito('rodada');
       mudarCena({ animarRanking: false, humor: 'piscando' });
-      await esperar(t, 400);
+      await esperar(t, 600);
       mudarCena({ animarRanking: true });
       ultimoLider = partida.ranking()[0]?.id ?? null;
       await falar(t, fala('fimRodada'));
-      await esperar(t, 4500);
+      await esperar(t, 4300);
+      await cobrir(t, 'quadro', quadroDepoisDoFimRodada(partida));
       partida.avancar();
     },
 
     async podio(t) {
-      som.musica('podio');
-      som.efeito('vitoria');
-      mudarCena({ bolha: null, humor: 'comemorando' });
+      som.musica(null);
+      mudarCena({ bolha: null, humor: 'suspense', podioPasso: 0, detalhe: false });
       aoPodio();
-      await esperar(t, 2500);
+      await apresentarQuadro(t, 'podio');
+      await esperar(t, 900);
+      const n = partida.ranking().length;
+      if (n >= 3) {
+        som.efeito('degrau');
+        mudarCena({ podioPasso: 1 });
+        await esperar(t, 1500);
+      }
+      if (n >= 2) {
+        som.efeito('degrau');
+        mudarCena({ podioPasso: 2 });
+        await esperar(t, 1500);
+      }
+      som.efeito('rufar');
+      await esperar(t, 2000);
+      som.efeito('vitoria');
+      som.musica('podio');
+      mudarCena({ podioPasso: 3, humor: 'comemorando', flash: cena.flash + 1 });
+      await esperar(t, 2600);
       await falar(t, fala('podio'));
       mudarCena({ humor: 'piscando' });
     },
@@ -259,5 +375,5 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     if (roteiro) roteiro(t).catch((e) => { if (!(e instanceof Cancelado)) console.error(e); });
   }
 
-  return { cena, verificar };
+  return { cena, verificar, trocarComVinheta };
 }

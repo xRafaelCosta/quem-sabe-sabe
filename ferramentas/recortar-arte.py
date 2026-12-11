@@ -23,6 +23,21 @@ FOLHAS = {
     'qss-folha-p3.png': ['pirata', 'abacaxi-surfista', 'galinha-caipira', 'peao-rodeio',
                          'vovo-domino', 'bola-futebol', 'acai', 'coruja-dj'],
 }
+# Reações: mesmas 4 figuras por folha; em cima comemorando, embaixo lamentando.
+REACOES = {
+    'qss-reacao-1.png': ['vovo-roqueira', 'capivara', 'pao-de-queijo', 'nerdao'],
+    'qss-reacao-2.png': ['marombeiro', 'diva-karaoke', 'gato-preguica', 'papagaio'],
+    'qss-reacao-3.png': ['controle-remoto', 'coxinha', 'tia-do-zap', 'tiozao-churrasco'],
+    'qss-reacao-4.png': ['astronauta', 'caramelo', 'robozinho', 'bruxinha'],
+    'qss-reacao-5.png': ['pirata', 'abacaxi-surfista', 'galinha-caipira', 'peao-rodeio'],
+    'qss-reacao-6.png': ['vovo-domino', 'bola-futebol', 'acai', 'coruja-dj'],
+}
+# Cenário de cada quadro: arte própria (arte/original/qss-cenario-<quadro>.png) quando existir;
+# senão, o palco geral com o matiz girado (graus) e o brilho ajustado.
+CENARIOS = {
+    'lobby': (0, 1.0), 'multipla': (-55, 1.0), 'pistas': (-100, 0.95), 'raciocinio': (-150, 0.95),
+    'vf': (130, 1.0), 'desempate': (85, 0.7), 'podio': (140, 1.05),
+}
 ZE = ('qss-folha-ze.png', ['feliz', 'falando', 'suspense', 'surpresa',
                            'zoando', 'decepcionado', 'comemorando', 'piscando'])
 
@@ -100,27 +115,52 @@ def recortar(rgba, figura, caixa, margem=6):
     return rgba.crop((x0 + bx0, y0 + by0, x0 + bx1, y0 + by1))
 
 
-def quadrado(img, lado):
-    """Centraliza num quadrado; a figura encosta embaixo (busto cortado na base)."""
-    escala = (lado - 8) / max(img.size)
+def quadrado(rgba, figura, caixa, lado, margem=6):
+    """Figura num quadrado com escala fixa pela altura da célula: retrato e reações da
+    mesma personagem saem do mesmo tamanho e no mesmo lugar. A base encosta embaixo."""
+    x0, y0, x1, y1 = caixa
+    img = recortar(rgba, figura, caixa, margem)
+    sub = figura[y0:y1, x0:x1]
+    ys, xs = np.nonzero(sub)
+    escala = lado / (y1 - y0)
     nova = img.resize((max(1, round(img.width * escala)), max(1, round(img.height * escala))),
                       Image.LANCZOS)
+    # centro horizontal da célula vai para o centro do quadro
+    esquerda = max(0, xs.min() - margem)
+    deslocamento = (esquerda - (x1 - x0) / 2) * escala
     tela = Image.new('RGBA', (lado, lado), (0, 0, 0, 0))
-    tela.paste(nova, ((lado - nova.width) // 2, lado - nova.height - 2), nova)
+    tela.paste(nova, (round(lado / 2 + deslocamento), lado - nova.height), nova)
     return tela
+
+
+def girar_matiz(img, graus, brilho):
+    hsv = np.array(img.convert('HSV')).astype(np.int16)
+    hsv[:, :, 0] = (hsv[:, :, 0] + round(graus / 360 * 255)) % 256
+    if brilho != 1.0:
+        hsv[:, :, 2] = np.clip(hsv[:, :, 2] * brilho, 0, 255)
+    return Image.fromarray(hsv.astype(np.uint8), 'HSV').convert('RGB')
 
 
 def main():
     (DESTINO / 'personagens').mkdir(parents=True, exist_ok=True)
     (DESTINO / 'ze').mkdir(parents=True, exist_ok=True)
     feitos = []
+    def salvar(img, caminho, qualidade=88):
+        img.save(caminho, 'WEBP', quality=qualidade, method=6)
+        feitos.append(caminho)
+
     for arquivo, ids in FOLHAS.items():
         rgba, figura = tirar_fundo(abrir(arquivo))
         for caixa, pid in zip(celulas(figura), ids):
-            img = quadrado(recortar(rgba, figura, caixa), 320)
-            caminho = DESTINO / 'personagens' / f'{pid}.webp'
-            img.save(caminho, 'WEBP', quality=88, method=6)
-            feitos.append(caminho)
+            salvar(quadrado(rgba, figura, caixa, 320), DESTINO / 'personagens' / f'{pid}.webp')
+    for arquivo, ids in REACOES.items():
+        if not (ORIGEM / arquivo).exists():
+            continue
+        rgba, figura = tirar_fundo(abrir(arquivo))
+        caixas = celulas(figura)
+        for k, pid in enumerate(ids):
+            salvar(quadrado(rgba, figura, caixas[k], 320), DESTINO / 'personagens' / f'{pid}-acertou.webp')
+            salvar(quadrado(rgba, figura, caixas[k + 4], 320), DESTINO / 'personagens' / f'{pid}-errou.webp')
     # Zé: todas as poses no mesmo quadro, com o corpo no centro da célula, para a troca
     # de expressão não deslocar o personagem.
     arquivo, nomes = ZE
@@ -151,12 +191,16 @@ def main():
     for nome, img in recortes:
         tela = Image.new('RGBA', (larg_ze, alt_ze), (0, 0, 0, 0))
         tela.paste(img, ((larg_ze - img.width) // 2, 0), img)
-        caminho = DESTINO / 'ze' / f'{nome}.webp'
-        tela.save(caminho, 'WEBP', quality=88, method=6)
-        feitos.append(caminho)
+        salvar(tela, DESTINO / 'ze' / f'{nome}.webp')
+    (DESTINO / 'cenarios').mkdir(parents=True, exist_ok=True)
     palco = Image.open(ORIGEM / 'qss-palco.png').convert('RGB').resize((1920, 1080), Image.LANCZOS)
-    palco.save(DESTINO / 'palco.webp', 'WEBP', quality=80, method=6)
-    feitos.append(DESTINO / 'palco.webp')
+    for quadro, (graus, brilho) in CENARIOS.items():
+        proprio = ORIGEM / f'qss-cenario-{quadro}.png'
+        if proprio.exists():
+            img = Image.open(proprio).convert('RGB').resize((1920, 1080), Image.LANCZOS)
+        else:
+            img = girar_matiz(palco, graus, brilho) if graus or brilho != 1.0 else palco
+        salvar(img, DESTINO / 'cenarios' / f'{quadro}.webp', 80)
     total = sum(p.stat().st_size for p in feitos)
     print(f'{len(feitos)} imagens, {total / 1024:.0f} KB')
 

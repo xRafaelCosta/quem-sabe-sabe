@@ -55,8 +55,7 @@ button:focus-visible { outline: 4px solid var(--ouro); outline-offset: 3px; }
 /* =================================================================== TV */
 body.modo-tv { overflow: hidden; }
 .casca-tv { position: fixed; inset: 0; overflow: hidden; background: #12062b; }
-.palco { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; overflow: hidden; transform-origin: center;
-  background: linear-gradient(rgba(22,7,51,.60), rgba(22,7,51,.82)), url(../img/palco.webp) center / cover no-repeat, #160733; font-size: 30px; }
+.palco { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; overflow: hidden; transform-origin: center; background: #160733; font-size: 30px; }
 .holofotes { position: absolute; inset: 0; pointer-events: none;
   background: conic-gradient(from 160deg at 15% -10%, transparent 0 8deg, rgba(255,240,180,.10) 12deg 20deg, transparent 24deg),
               conic-gradient(from 180deg at 85% -10%, transparent 0 8deg, rgba(180,220,255,.10) 12deg 20deg, transparent 24deg);
@@ -112,15 +111,6 @@ body.modo-tv { overflow: hidden; }
 .painel-config h3 { margin: 0 0 12px; color: var(--ouro); font-size: 32px; }
 .painel-config p { margin: 14px 0 0; font-size: 26px; }
 .chips { display: flex; flex-wrap: wrap; gap: 10px; font-size: 24px; }
-
-/* abertura de rodada */
-.abertura { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 24px; animation: surgir .4s ease-out; }
-.abertura-num { font-size: 44px; font-weight: 800; color: var(--ouro); text-transform: uppercase; letter-spacing: .08em; }
-.abertura-num small { font-size: .7em; opacity: .8; }
-.abertura-nome { margin: 0; font-family: var(--fonte-forte); font-size: 120px; line-height: 1; text-shadow: 0 8px 0 #c81d4e, 0 14px 30px rgba(0,0,0,.5); }
-.abertura-como { max-width: 1250px; font-size: 40px; line-height: 1.35; margin: 0; }
-.selo-dobro.grande { font-size: 48px; padding: .2em .8em; border-radius: 18px; animation: pulsar 1s ease-in-out infinite alternate; }
-@keyframes pulsar { from { transform: scale(1); } to { transform: scale(1.06); } }
 
 /* pergunta */
 .tela-pergunta { height: 100%; display: flex; flex-direction: column; gap: 18px; }
@@ -225,9 +215,7 @@ body.modo-tv { overflow: hidden; }
 /* pódio */
 .tela-podio { position: relative; height: 100%; display: flex; flex-direction: column; align-items: center; }
 .podio { display: flex; align-items: flex-end; gap: 40px; margin-top: 10px; }
-.degrau { display: flex; flex-direction: column; align-items: center; gap: 10px; width: 360px; animation: subir .8s ease-out both; }
-.degrau.lugar-1 { animation-delay: 1.2s; } .degrau.lugar-2 { animation-delay: .6s; } .degrau.lugar-3 { animation-delay: 0s; }
-@keyframes subir { from { transform: translateY(200px); opacity: 0; } to { transform: none; opacity: 1; } }
+.degrau { display: flex; flex-direction: column; align-items: center; gap: 10px; width: 360px; }
 .degrau .nome { font-size: 40px; font-weight: 900; }
 .degrau .pts { font-size: 34px; color: var(--ouro); }
 .degrau .bloco { width: 100%; border-radius: 20px 20px 0 0; display: flex; align-items: flex-start; justify-content: center; padding-top: 16px; font-family: var(--fonte-forte); font-size: 80px; color: rgba(255,255,255,.9); }

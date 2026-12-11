@@ -12,7 +12,7 @@ export const RODADAS = {
   multipla: { nome: 'Múltipla escolha', tipos: ['multipla'] },
   pistas: { nome: 'Três pistas', tipos: ['pistas'] },
   raciocinio: { nome: 'Raciocínio', tipos: ['ordenar', 'memoria', 'conta', 'estimativa', 'logica'] },
-  vf: { nome: 'Verdadeiro ou falso', tipos: ['vf'] },
+  vf: { nome: 'V ou F relâmpago', tipos: ['vf'] },
 };
 
 export const CATEGORIAS = {

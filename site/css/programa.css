@@ -1,0 +1,361 @@
+/* Quem Sabe, Sabe! — o "programa de TV": estúdio com câmera, cenário e cenografia de
+   cada quadro, vinhetas, logos dos quadros, entradas animadas e reações dos personagens.
+   Só anima transform e opacity (leve para Fire TV). Cores do quadro: --q1 escura,
+   --q2 principal, --qa destaque. */
+
+/* =================================================================== estúdio */
+.palco { background: #160733; }
+.camera-fundo, .camera-frente { position: absolute; inset: 0; transform-origin: 50% 46%; }
+.camera-fundo { z-index: 0; transition: transform 1.4s cubic-bezier(.4, 0, .2, 1); }
+.holofotes { z-index: 1; }
+.camera-frente { z-index: 2; transition: transform 1s cubic-bezier(.4, 0, .2, 1); }
+.topo { z-index: 3; }
+.tensao { z-index: 4; }
+.ze-canto { z-index: 5; }
+
+/* câmera: cada momento tem um enquadramento */
+.plano-abertura .camera-fundo { transform: scale(1.14); transition: transform 7s cubic-bezier(.2, .6, .3, 1); }
+.plano-leitura .camera-fundo { transform: scale(1.09); transition: transform 8s cubic-bezier(.2, .6, .3, 1); }
+.plano-leitura .camera-frente { transform: scale(1.012); transition: transform 7s ease-out; }
+.plano-resposta .camera-fundo { transform: scale(1.1); transition: transform 4s ease-out; }
+.palco.tenso .camera-fundo { transform: scale(1.15); transition: transform 5s linear; }
+.plano-suspense .camera-fundo { transform: scale(1.14); transition: transform 2s ease-in; }
+.plano-suspense .camera-frente { transform: scale(1.02); transition: transform 1.8s ease-in; }
+.plano-revela .camera-fundo { transform: scale(1.03); transition: transform .45s cubic-bezier(.2, .9, .3, 1.3); }
+.plano-revela .camera-frente { animation: impacto .65s cubic-bezier(.2, .8, .3, 1); }
+@keyframes impacto { 0% { transform: scale(1.02); } 30% { transform: scale(1.05); } 100% { transform: scale(1); } }
+.plano-placar .camera-fundo { transform: scale(1.12) translateX(-2.5%); transition: transform 9s ease-in-out; }
+.plano-podio .camera-fundo { transform: scale(1.06); transition: transform 3s ease-out; }
+.plano-campeao .camera-fundo { transform: scale(1.2) translateY(2%); transition: transform 3s cubic-bezier(.3, 0, .2, 1); }
+.plano-campeao .camera-frente { transform: scale(1.045) translateY(1.5%); transition: transform 2.6s cubic-bezier(.3, 0, .2, 1); }
+
+/* cenário: arte do quadro com uma deriva lenta e a tinta de cor por cima */
+.cenario { position: absolute; inset: -3%; overflow: hidden; }
+.cen { position: absolute; inset: 0; background: center / cover no-repeat; animation: deriva 26s ease-in-out infinite alternate; }
+@keyframes deriva { from { transform: scale(1.02) translate(-.6%, .3%); } to { transform: scale(1.07) translate(.6%, -.4%); } }
+.cen-tinta { position: absolute; inset: 0; background: linear-gradient(rgba(22, 7, 51, .55), rgba(22, 7, 51, .82)); }
+.palco[data-quadro="multipla"] .cen-tinta { background: linear-gradient(rgba(10, 24, 92, .48), rgba(5, 12, 52, .86)); }
+.palco[data-quadro="pistas"] .cen-tinta { background: linear-gradient(rgba(3, 52, 48, .5), rgba(2, 24, 26, .88)); }
+.palco[data-quadro="raciocinio"] .cen-tinta { background: linear-gradient(rgba(28, 58, 6, .5), rgba(10, 26, 4, .88)); }
+.palco[data-quadro="vf"] .cen-tinta { background: linear-gradient(rgba(112, 10, 10, .48), rgba(42, 5, 5, .86)); }
+.palco[data-quadro="desempate"] .cen-tinta { background: linear-gradient(rgba(42, 2, 2, .7), rgba(8, 0, 0, .94)); }
+.palco[data-quadro="podio"] .cen-tinta { background: linear-gradient(rgba(92, 50, 0, .42), rgba(40, 20, 0, .84)); }
+
+/* cenografia de cada quadro */
+.cenografia { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+
+.cg-multipla .painel { position: absolute; top: 17%; width: 74px; height: 58%; border-radius: 18px; background: linear-gradient(var(--cor), transparent); opacity: .16; animation: painel 2.4s ease-in-out infinite; }
+.cg-multipla .p0 { left: 2.2%; }
+.cg-multipla .p1 { left: 7.4%; animation-delay: .6s; }
+.cg-multipla .p2 { right: 7.4%; animation-delay: 1.2s; }
+.cg-multipla .p3 { right: 2.2%; animation-delay: 1.8s; }
+@keyframes painel { 0%, 100% { opacity: .12; } 50% { opacity: .42; } }
+.cg-multipla .varredura { position: absolute; top: -10%; bottom: -10%; left: -16%; width: 280px; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .08), transparent); animation: varre 7s linear infinite; }
+@keyframes varre { from { transform: translateX(0) skewX(-20deg); } to { transform: translateX(2700px) skewX(-20deg); } }
+
+.cg-pistas .cone { position: absolute; top: -12%; left: 50%; width: 900px; height: 135%; margin-left: -450px; transform-origin: 50% 0;
+  background: radial-gradient(ellipse 50% 100% at 50% 0%, rgba(255, 240, 190, .16), transparent 70%); animation: cone 9s ease-in-out infinite alternate; }
+@keyframes cone { from { transform: rotate(-24deg); } to { transform: rotate(24deg); } }
+.cg-pistas .lupa-fundo { position: absolute; right: 1.5%; bottom: 13%; width: 330px; height: 330px; color: var(--q2); opacity: .16; transform: rotate(-14deg); }
+.cg-pistas .lupa-fundo .ic-quadro { width: 100%; height: 100%; }
+.cg-pistas .interroga { position: absolute; font-family: var(--fonte-forte); color: var(--qa); opacity: .12; animation: flutua 6s ease-in-out infinite alternate; }
+.cg-pistas .i0 { left: 2%; top: 14%; font-size: 150px; }
+.cg-pistas .i1 { left: 9%; top: 44%; font-size: 90px; animation-delay: -2s; }
+.cg-pistas .i2 { right: 4%; top: 12%; font-size: 120px; animation-delay: -4s; }
+.cg-pistas .i3 { right: 15%; top: 30%; font-size: 70px; animation-delay: -1s; }
+.cg-pistas .i4 { left: 46%; top: 2%; font-size: 80px; animation-delay: -3s; }
+@keyframes flutua { from { transform: translateY(0) rotate(-8deg); } to { transform: translateY(-34px) rotate(8deg); } }
+
+.cg-raciocinio .grade { position: absolute; inset: 0; opacity: .09;
+  background-image: linear-gradient(rgba(200, 255, 140, .9) 2px, transparent 2px), linear-gradient(90deg, rgba(200, 255, 140, .9) 2px, transparent 2px);
+  background-size: 80px 80px; }
+.cg-raciocinio .engrenagem { position: absolute; color: var(--q2); opacity: .15; }
+.cg-raciocinio .engrenagem svg { display: block; width: 100%; height: 100%; fill: currentColor; animation: gira 18s linear infinite; }
+.cg-raciocinio .e1 { left: -70px; top: 110px; width: 320px; height: 320px; }
+.cg-raciocinio .e2 { left: 196px; top: 60px; width: 170px; height: 170px; }
+.cg-raciocinio .e2 svg { animation-direction: reverse; animation-duration: 10s; }
+.cg-raciocinio .e3 { right: -60px; bottom: 150px; width: 360px; height: 360px; }
+.cg-raciocinio .lampada-fundo { position: absolute; right: 9%; top: 9%; width: 170px; height: 190px; color: var(--qa); opacity: .14; animation: acende 3.2s ease-in-out infinite; }
+.cg-raciocinio .lampada-fundo .ic-quadro { width: 100%; height: 100%; }
+@keyframes gira { to { transform: rotate(360deg); } }
+@keyframes acende { 0%, 100% { opacity: .1; } 50% { opacity: .3; } }
+
+.cg-vf .metade-v { position: absolute; inset: 0 50% 0 0; background: linear-gradient(90deg, rgba(34, 197, 94, .22), transparent); }
+.cg-vf .metade-f { position: absolute; inset: 0 0 0 50%; background: linear-gradient(270deg, rgba(239, 68, 68, .24), transparent); }
+.cg-vf .raio-fundo { position: absolute; left: 50%; top: 2%; width: 520px; height: 820px; margin-left: -260px; color: var(--q2); opacity: .07; animation: relampejo 4.5s infinite; }
+.cg-vf .raio-lado { position: absolute; top: 18%; width: 160px; height: 250px; color: var(--q2); opacity: .2; animation: relampejo 3.1s infinite; }
+.cg-vf .raio-lado.esq { left: 2%; transform: rotate(-12deg); }
+.cg-vf .raio-lado.dir { right: 2%; transform: rotate(12deg) scaleX(-1); animation-delay: -1.4s; }
+.cg-vf .ic-quadro { width: 100%; height: 100%; }
+@keyframes relampejo { 0%, 84%, 100% { opacity: .07; } 86% { opacity: .55; } 88% { opacity: .1; } 90% { opacity: .45; } 93% { opacity: .07; } }
+
+.cg-desempate .pulso { position: absolute; left: 50%; top: 48%; width: 1500px; height: 1500px; margin: -750px 0 0 -750px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(225, 29, 72, .26), transparent 60%); animation: coracao 1.1s ease-in-out infinite; }
+@keyframes coracao { 0%, 100% { transform: scale(.9); opacity: .5; } 14% { transform: scale(1.03); opacity: 1; } 28% { transform: scale(.94); opacity: .6; } 42% { transform: scale(1); opacity: .9; } }
+.cg-desempate .foco { position: absolute; left: 50%; top: -6%; width: 1150px; height: 116%; margin-left: -575px;
+  background: radial-gradient(ellipse 45% 100% at 50% 0%, rgba(255, 228, 200, .17), transparent 75%); }
+.cg-desempate .escuro { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, transparent 32%, rgba(0, 0, 0, .78) 88%); }
+
+.cg-podio .raios { position: absolute; left: 50%; top: 46%; width: 2700px; height: 2700px; margin: -1350px 0 0 -1350px;
+  background: repeating-conic-gradient(rgba(255, 214, 90, .13) 0 8deg, transparent 8deg 22deg); animation: gira 70s linear infinite; }
+.cg-podio .brilho { position: absolute; background: #fff7c2; clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); animation: cintila 2.4s ease-in-out infinite; }
+@keyframes cintila { 0%, 100% { opacity: 0; transform: scale(.4); } 50% { opacity: .9; transform: scale(1.2) rotate(45deg); } }
+
+.cg-lobby .lampada { position: absolute; bottom: 14px; width: 16px; height: 16px; border-radius: 50%; background: #ffe7a0; box-shadow: 0 0 14px 4px rgba(255, 214, 110, .55); animation: pisca-lampada 1.2s steps(1) infinite; }
+@keyframes pisca-lampada { 50% { opacity: .25; } }
+
+/* tensão nos últimos segundos */
+.tensao { position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .8s;
+  background: radial-gradient(ellipse at 50% 50%, transparent 52%, rgba(170, 0, 24, .5) 100%); }
+.palco.tenso .tensao { opacity: 1; animation: pulsa-tensao 1s ease-in-out infinite; }
+@keyframes pulsa-tensao { 50% { opacity: .5; } }
+
+/* clarão da revelação */
+.flash { position: absolute; inset: 0; z-index: 25; background: #fff; pointer-events: none; animation: flash .55s ease-out both; }
+@keyframes flash { from { opacity: .8; } to { opacity: 0; } }
+
+/* pausa congela o estúdio */
+.palco.pausado .cenografia *, .palco.pausado .cen, .palco.pausado .avatar, .palco.pausado .holofotes { animation-play-state: paused; }
+
+/* =================================================================== vinheta */
+.vinheta { position: absolute; inset: 0; z-index: 30; pointer-events: none; overflow: hidden; }
+.vinheta > i { position: absolute; top: -22%; bottom: -22%; width: 50%; transform: translateX(-260%) skewX(-18deg); box-shadow: inset 16px 0 0 rgba(255, 255, 255, .22); }
+.vinheta .fx1 { left: -20%; background: var(--q1); }
+.vinheta .fx2 { left: 10%; background: var(--q2); }
+.vinheta .fx3 { left: 40%; background: var(--qa); }
+.vinheta .fx4 { left: 70%; background: var(--q1); }
+.vinheta.entrando > i { animation: faixa-entra .55s cubic-bezier(.75, 0, .25, 1) both; }
+.vinheta.cheia > i { transform: translateX(0) skewX(-18deg); }
+.vinheta.saindo > i { animation: faixa-sai .55s cubic-bezier(.75, 0, .25, 1) both; }
+.vinheta.entrando .fx2, .vinheta.saindo .fx2 { animation-delay: .05s; }
+.vinheta.entrando .fx3, .vinheta.saindo .fx3 { animation-delay: .1s; }
+.vinheta.entrando .fx4, .vinheta.saindo .fx4 { animation-delay: .15s; }
+.vinheta.tipo-corte.entrando > i, .vinheta.tipo-corte.saindo > i { animation-duration: .36s; }
+.vinheta.tipo-corte.entrando .fx2, .vinheta.tipo-corte.saindo .fx2 { animation-delay: .02s; }
+.vinheta.tipo-corte.entrando .fx3, .vinheta.tipo-corte.saindo .fx3 { animation-delay: .04s; }
+.vinheta.tipo-corte.entrando .fx4, .vinheta.tipo-corte.saindo .fx4 { animation-delay: .06s; }
+@keyframes faixa-entra { from { transform: translateX(-260%) skewX(-18deg); } to { transform: translateX(0) skewX(-18deg); } }
+@keyframes faixa-sai { from { transform: translateX(0) skewX(-18deg); } to { transform: translateX(260%) skewX(-18deg); } }
+
+.vinheta-miolo { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; opacity: 0; }
+.vinheta.entrando .vinheta-miolo { animation: miolo-entra .5s cubic-bezier(.2, 1.4, .4, 1) .3s both; }
+.vinheta.tipo-corte.entrando .vinheta-miolo { animation-duration: .3s; animation-delay: .12s; }
+.vinheta.cheia .vinheta-miolo { opacity: 1; }
+.vinheta.saindo .vinheta-miolo { animation: miolo-sai .25s ease-in both; }
+@keyframes miolo-entra { from { opacity: 0; transform: scale(.3) rotate(-10deg); } to { opacity: 1; transform: none; } }
+@keyframes miolo-sai { from { opacity: 1; transform: none; } to { opacity: 0; transform: scale(1.35); } }
+.vinheta-icone { width: 300px; height: 300px; color: #fff; filter: drop-shadow(0 12px 0 rgba(0, 0, 0, .28)); }
+.vinheta-icone.ic-abcd { width: 600px; height: 150px; font-size: 96px; }
+.vinheta-nome { font-family: var(--fonte-forte); font-size: 100px; line-height: 1; color: #fff; text-transform: uppercase; text-shadow: 0 8px 0 var(--q1), 0 16px 30px rgba(0, 0, 0, .45); }
+.vinheta.tipo-corte .logo { font-size: 64px; }
+
+/* =================================================================== logos dos quadros */
+.ic-quadro { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.ic-quadro svg { width: 100%; height: 100%; fill: currentColor; overflow: visible; }
+.ic-abcd { gap: 6%; }
+.ic-abcd i { width: 22%; height: 100%; border-radius: 18%; display: flex; align-items: center; justify-content: center; color: #fff; font-style: normal; font-family: var(--fonte-forte); box-shadow: 0 .08em 0 rgba(0, 0, 0, .3); }
+
+.logo-quadro { display: inline-flex; flex-direction: column; align-items: center; gap: 12px; font-family: var(--fonte-forte); text-transform: uppercase; line-height: .9; }
+.lq-icone { width: 150px; height: 150px; color: var(--q2); filter: drop-shadow(0 8px 0 var(--q1)); }
+.lq-icone.ic-abcd { width: 400px; height: 100px; font-size: 62px; filter: none; }
+.lq-texto { display: flex; flex-direction: column; align-items: center; }
+.lq-linha { font-size: 136px; color: #fff; letter-spacing: .01em; text-shadow: 0 7px 0 var(--q1), 0 13px 0 rgba(0, 0, 0, .35), 0 20px 34px rgba(0, 0, 0, .45); }
+.lq-2 { color: var(--q2); }
+.lq-pistas .lq-1 { font-size: 76px; }
+.lq-vf .lq-2 { margin-top: 18px; background: var(--q2); color: var(--q1); font-size: 66px; padding: 8px 34px 14px; border-radius: 14px; transform: rotate(-3deg); text-shadow: none; box-shadow: 0 9px 0 rgba(0, 0, 0, .35); }
+.lq-desempate .lq-1 { color: var(--qa); }
+
+.logo-quadro.mini { flex-direction: row; gap: 12px; font-size: 30px; line-height: 1; }
+.logo-quadro.mini .ic-quadro { width: 40px; height: 40px; color: var(--q2); }
+.logo-quadro.mini .ic-abcd { width: 96px; height: 26px; font-size: 16px; }
+.logo-quadro.mini .lq-nome { color: #fff; }
+
+/* =================================================================== topo */
+.topo { background: linear-gradient(rgba(0, 0, 0, .58), transparent); }
+.topo-meio { display: flex; align-items: center; justify-content: center; gap: 18px; }
+.topo-rodada { font-size: 24px; text-transform: uppercase; letter-spacing: .06em; opacity: .85; }
+.topo .logo-quadro.mini { background: var(--q1); border: 3px solid var(--q2); border-radius: 999px; padding: 6px 24px 6px 12px; box-shadow: 0 4px 0 rgba(0, 0, 0, .3); }
+
+.ze-pulo { position: absolute; inset: 0; }
+
+/* =================================================================== avatar que sai do disco */
+.avatar.figura { position: relative; border: 0; background: none; box-shadow: none; overflow: visible; border-radius: 0; }
+.avatar.figura::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--cor); border: 4px solid #fff; box-shadow: inset 0 -10px 0 rgba(0, 0, 0, .18), 0 4px 0 rgba(0, 0, 0, .3); }
+.avatar.figura img { position: absolute; left: -12.5%; bottom: 0; width: 125%; height: 125%; object-fit: contain;
+  -webkit-mask: linear-gradient(#000, #000) top / 100% 46% no-repeat, radial-gradient(ellipse calc(40% - 4px) calc(40% - 4px) at 50% 60%, #000 97%, transparent 100%);
+          mask: linear-gradient(#000, #000) top / 100% 46% no-repeat, radial-gradient(ellipse calc(40% - 4px) calc(40% - 4px) at 50% 60%, #000 97%, transparent 100%); }
+.avatar.figura.humor-acertou::before { border-color: #7dffa8; }
+.avatar.figura.humor-errou::before { border-color: #ff8a8a; }
+
+@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@keyframes carimbo-ok { from { opacity: 0; transform: scale(2.4) rotate(-20deg); } to { opacity: 1; transform: none; } }
+@keyframes treme { 0%, 100% { transform: translate(0, 6px); } 20% { transform: translate(-9px, 6px); } 40% { transform: translate(9px, 6px); } 60% { transform: translate(-6px, 6px); } 80% { transform: translate(6px, 6px); } }
+@keyframes comemora { 0%, 100% { transform: translateY(0) rotate(0); } 35% { transform: translateY(-30px) rotate(-6deg) scale(1.1); } 70% { transform: translateY(-8px) rotate(4deg); } }
+
+/* =================================================================== lobby */
+.cartao-jogador { animation: cai-no-palco .7s cubic-bezier(.2, 1.5, .4, 1) backwards; }
+@keyframes cai-no-palco { from { opacity: 0; transform: translateY(-280px) scale(.6); } 60% { opacity: 1; } }
+.cartao-jogador .avatar { animation: bob 2.8s ease-in-out infinite; animation-delay: var(--atraso, 0s); }
+.foco-chegada { position: absolute; left: 50%; top: -70px; width: 220px; height: 280px; margin-left: -110px; pointer-events: none; opacity: 0;
+  background: radial-gradient(ellipse 50% 100% at 50% 0%, rgba(255, 240, 190, .5), transparent 75%); animation: foco-chegada 1.8s ease-out; }
+@keyframes foco-chegada { 0% { opacity: 0; } 20% { opacity: 1; } 100% { opacity: 0; } }
+.chip-quadro { background: var(--q1); border: 2px solid var(--q2); }
+
+/* =================================================================== abertura do quadro */
+.abertura { position: relative; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 22px; padding-bottom: 300px; box-sizing: border-box; }
+.abertura > * { opacity: 0; }
+.abertura.ativa .abertura-num { animation: desce .5s cubic-bezier(.2, 1.3, .4, 1) .05s both; }
+.abertura.ativa .abertura-logo { animation: bate-logo .7s cubic-bezier(.2, 1.5, .35, 1) .15s both; }
+.abertura.ativa .abertura-slogan { animation: sobe .5s ease-out .85s both; }
+.abertura.ativa .carimbo-dobro { animation: carimbo .45s cubic-bezier(.2, 1.6, .4, 1) 1.7s both; }
+@keyframes bate-logo { from { opacity: 0; transform: scale(2.6) rotate(-6deg); } 60% { opacity: 1; } to { opacity: 1; transform: none; } }
+@keyframes desce { from { opacity: 0; transform: translateY(-60px); } to { opacity: 1; transform: none; } }
+@keyframes sobe { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: none; } }
+@keyframes carimbo { from { opacity: 0; transform: scale(3) rotate(-25deg); } to { opacity: 1; transform: rotate(-8deg); } }
+.abertura.ativa .ic-abcd i { animation: pula-letra .5s cubic-bezier(.2, 1.6, .4, 1) both; animation-delay: calc(.55s + var(--i) * .1s); }
+@keyframes pula-letra { from { transform: translateY(-80px) scale(.4); opacity: 0; } to { transform: none; opacity: 1; } }
+.abertura-num { background: rgba(0, 0, 0, .38); border: 3px solid var(--q2); border-radius: 999px; padding: 8px 34px; font-size: 36px; font-weight: 900; text-transform: uppercase; letter-spacing: .08em; }
+.abertura-num small { font-size: 1em; color: var(--q2); }
+.abertura-logo { position: relative; overflow: hidden; padding: 12px 50px 30px; }
+.brilho-passa { position: absolute; top: 0; bottom: 0; left: -30%; width: 22%; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .5), transparent); opacity: 0; }
+.abertura.ativa .brilho-passa { animation: brilho-passa 1s ease-in-out 1.05s both; }
+@keyframes brilho-passa { from { opacity: 1; transform: translateX(0) skewX(-20deg); } to { opacity: 1; transform: translateX(760%) skewX(-20deg); } }
+.abertura-slogan { margin: 0; font-size: 46px; font-weight: 800; color: var(--qa); text-shadow: 0 3px 0 rgba(0, 0, 0, .4); }
+.carimbo-dobro { position: absolute; right: 110px; top: 200px; background: var(--ouro); color: #3a2400; font-family: var(--fonte-forte); font-size: 54px; padding: 10px 30px; border: 6px solid #3a2400; border-radius: 16px; text-transform: uppercase; box-shadow: 0 10px 0 rgba(0, 0, 0, .3); }
+
+/* =================================================================== pergunta */
+.pergunta-cabecalho { align-items: center; }
+.pergunta-cabecalho .chip { background: var(--q1); border: 2px solid var(--q2); }
+.pergunta-cabecalho .chip.ouro { background: var(--ouro); border-color: #fff; }
+.cronometro-barra { background: linear-gradient(90deg, var(--q2), var(--qa)); }
+.cronometro-seg { animation: tique .3s ease-out; }
+@keyframes tique { from { transform: translateY(-50%) scale(1.25); } to { transform: translateY(-50%) scale(1); } }
+.cronometro.urgente .cronometro-seg { animation: tique .3s ease-out; }
+
+.tela-pergunta .enunciado { border: 6px solid var(--q2); animation: card-entra .55s cubic-bezier(.2, 1.2, .4, 1) backwards; }
+@keyframes card-entra { from { opacity: 0; transform: translateY(-50px) scale(.94); } }
+.palco[data-quadro="raciocinio"] .enunciado { background: #fff linear-gradient(rgba(60, 120, 20, .1) 2px, transparent 2px) 0 0 / 100% 36px; }
+.palco[data-quadro="vf"] .enunciado { border: 0; box-shadow: 0 0 0 9px var(--q2), 0 0 0 16px #1a1a1a, 0 16px 0 rgba(0, 0, 0, .3); }
+.palco[data-quadro="desempate"] .enunciado { background: #170303; color: #ffe08a; border-color: var(--q2); box-shadow: 0 0 44px rgba(225, 29, 72, .5), 0 10px 0 rgba(0, 0, 0, .4); }
+.palco[data-quadro="pistas"] .enunciado { border-style: dashed; }
+
+.alternativas .alt { position: relative; animation: alt-entra .45s cubic-bezier(.2, 1.2, .4, 1) backwards; animation-delay: calc(.25s + var(--i) * .09s); }
+.alternativas .alt:nth-child(odd) { --de: -110px; }
+.alternativas .alt:nth-child(even) { --de: 110px; }
+@keyframes alt-entra { from { opacity: 0; transform: translateX(var(--de)); } }
+.alt.certa { animation: certa .7s cubic-bezier(.2, 1.4, .4, 1); z-index: 1; }
+@keyframes certa { 0% { transform: scale(1); } 40% { transform: scale(1.1); } 100% { transform: scale(1.04); } }
+.alt.errada, .vf-op.errada { transform: scale(.95); }
+.selo-certo { position: absolute; right: -18px; top: -18px; width: 66px; height: 66px; border-radius: 50%; background: #fff; color: #16a34a; display: flex; align-items: center; justify-content: center;
+  font-size: 40px; font-weight: 900; font-style: normal; box-shadow: 0 4px 0 rgba(0, 0, 0, .25); animation: carimbo-ok .4s cubic-bezier(.2, 1.6, .4, 1) .15s backwards; }
+.alt-quem { display: flex; align-items: center; padding-left: 14px; }
+.alt-quem.vazio { font-size: 22px; opacity: .7; font-weight: 700; padding: 0 6px; }
+.alt-quem .voto { margin-left: -14px; animation: carimbo-ok .35s cubic-bezier(.2, 1.6, .4, 1) backwards; animation-delay: calc(.35s + var(--k) * .07s); }
+.alt-quem .avatar { border-width: 3px; }
+.alt-quem b { margin-left: 8px; font-size: 26px; }
+
+.vf-op { position: relative; flex-direction: column; gap: 6px; }
+.vf-op.verdadeiro { animation: vf-esq .4s cubic-bezier(.2, 1.2, .4, 1) .12s backwards; }
+.vf-op.falso { animation: vf-dir .4s cubic-bezier(.2, 1.2, .4, 1) .12s backwards; }
+.vf-op.certa { animation: certa .7s cubic-bezier(.2, 1.4, .4, 1); }
+@keyframes vf-esq { from { opacity: 0; transform: translateX(-220px) skewX(-10deg); } }
+@keyframes vf-dir { from { opacity: 0; transform: translateX(220px) skewX(10deg); } }
+.vf-op .alt-quem { font-size: 20px; }
+
+.pistas { perspective: 1400px; }
+.pista:not(.aberta) { background: repeating-linear-gradient(45deg, rgba(255, 255, 255, .05) 0 16px, transparent 16px 32px), rgba(0, 0, 0, .38); }
+.pista.aberta { animation: vira-pista .6s cubic-bezier(.2, 1.2, .4, 1) backwards; }
+@keyframes vira-pista { from { transform: rotateX(-92deg); opacity: .3; } to { transform: none; opacity: 1; } }
+.palco[data-quadro="pistas"] .pista-n { background: var(--q2); }
+.pista.atual { box-shadow: 0 0 0 6px var(--qa), 0 0 40px rgba(255, 210, 63, .35); }
+.resposta-grande { animation: bate-logo .6s cubic-bezier(.2, 1.5, .35, 1) backwards; }
+
+.ordenar .item { animation: alt-entra .45s cubic-bezier(.2, 1.2, .4, 1) backwards; animation-delay: calc(.25s + var(--i, 0) * .09s); }
+.ordenar .item:nth-child(odd) { --de: -110px; }
+.ordenar .item:nth-child(even) { --de: 110px; }
+.ordenar.certa .item { animation: sobe .4s ease-out backwards; }
+.ordenar.certa .item:nth-child(2) { animation-delay: .25s; }
+.ordenar.certa .item:nth-child(3) { animation-delay: .5s; }
+.ordenar.certa .item:nth-child(4) { animation-delay: .75s; }
+
+.palpite { animation: sobe .4s ease-out backwards; animation-delay: calc(.9s + var(--k, 0) * .12s); }
+
+.duelo { display: flex; align-items: center; gap: 16px; margin: 0 10px; }
+.duelista { display: flex; align-items: center; gap: 10px; font-size: 26px; font-weight: 800; animation: alt-entra .5s cubic-bezier(.2, 1.3, .4, 1) backwards; --de: -80px; }
+.duelo .vs { font-family: var(--fonte-forte); font-size: 34px; color: var(--qa); animation: carimbo-ok .4s ease-out .3s backwards; }
+
+/* faixa dos jogadores */
+.faixa { gap: 10px; min-height: 136px; }
+.faixa-j { flex: 0 1 calc(var(--tam, 76px) + 28px); min-width: 0; }
+.faixa-j .avatar { animation: bob 2.6s ease-in-out infinite; animation-delay: var(--atraso, 0s); }
+.faixa-j.esperando { opacity: .5; }
+.faixa-j.respondeu { transform: none; }
+.faixa-j.respondeu .avatar { animation: pulo .5s cubic-bezier(.2, 1.4, .4, 1); }
+@keyframes pulo { 0% { transform: translateY(0) scale(1); } 40% { transform: translateY(-26px) scale(1.08); } 100% { transform: translateY(0) scale(1); } }
+.faixa-ok { position: absolute; top: 0; right: 8px; z-index: 2; width: 32px; height: 32px; border-radius: 50%; background: var(--ouro); color: #3a2400; font-size: 19px; font-weight: 900; font-style: normal;
+  display: flex; align-items: center; justify-content: center; animation: carimbo-ok .35s cubic-bezier(.2, 1.6, .4, 1) backwards; }
+.faixa-j.acertou .avatar { animation: comemora .7s cubic-bezier(.2, 1.4, .4, 1) 2; box-shadow: none; }
+.faixa-j.errou .avatar, .faixa-j.nao .avatar { animation: treme .5s ease-in-out; transform: translateY(6px); filter: none; }
+.faixa-j.acertou .avatar.figura::before { box-shadow: 0 0 26px 6px rgba(34, 197, 94, .75), 0 4px 0 rgba(0, 0, 0, .3); }
+.faixa-pts { top: -24px; z-index: 2; animation: sobe-pts .8s cubic-bezier(.2, 1.3, .4, 1) .2s backwards; }
+@keyframes sobe-pts { from { opacity: 0; transform: translateY(40px) scale(.5); } }
+
+/* =================================================================== placar */
+.linha-ranking { animation: entra-linha .5s cubic-bezier(.2, 1.2, .4, 1) backwards; animation-delay: calc(var(--i, 0) * 70ms); }
+@keyframes entra-linha { from { opacity: 0; transform: translateX(170px); } }
+.ranking-avatar { position: relative; display: flex; }
+.coroa-lider { position: absolute; left: 10px; top: -36px; width: 44px; height: 32px; color: var(--ouro); z-index: 2; filter: drop-shadow(0 3px 0 rgba(0, 0, 0, .35)); animation: coroa 1.1s ease-in-out infinite alternate; }
+.coroa-lider svg { width: 100%; height: 100%; fill: currentColor; }
+.linha-ranking.lider .coroa-lider { color: #fff; }
+@keyframes coroa { from { transform: rotate(-12deg); } to { transform: rotate(10deg) translateY(-6px); } }
+.linha-ranking .mov { animation: carimbo-ok .4s ease-out; }
+.linha-ranking .ganho { animation: sobe-pts .6s cubic-bezier(.2, 1.3, .4, 1) .5s backwards; }
+
+/* =================================================================== pódio */
+.tela-podio .titulo { animation: desce .5s cubic-bezier(.2, 1.3, .4, 1) backwards; }
+.degrau { position: relative; opacity: 0; transform: translateY(320px); animation: none; transition: transform 1s cubic-bezier(.2, 1.3, .4, 1), opacity .4s; }
+.degrau.mostrar { opacity: 1; transform: none; }
+.degrau.vazio { opacity: 0; }
+.foco-degrau { position: absolute; left: 50%; top: -420px; width: 540px; height: 1250px; margin-left: -270px; pointer-events: none; opacity: 0; transition: opacity .6s .35s;
+  background: radial-gradient(ellipse 40% 100% at 50% 0%, rgba(255, 240, 190, .24), transparent 70%); }
+.degrau.mostrar .foco-degrau { opacity: 1; }
+.degrau.mostrar .avatar { animation: bob 2.4s ease-in-out infinite; }
+.passo-3 .lugar-1.mostrar .avatar { animation: comemora 1.1s cubic-bezier(.2, 1.4, .4, 1) infinite; }
+.resto { opacity: 0; transition: opacity .6s .9s; }
+.resto.mostrar { opacity: 1; }
+.resto span { display: inline-flex; align-items: center; gap: 10px; }
+
+/* =================================================================== celular */
+.cel-jogo { --q1: #3b0f7a; --q2: #ff3d7f; --qa: #ffd23f;
+  background: radial-gradient(ellipse at 50% -10%, color-mix(in srgb, var(--q2) 45%, transparent) 0%, transparent 55%),
+    linear-gradient(color-mix(in srgb, var(--q1) 70%, #12062b), #12062b); }
+.cel-topo { background: var(--q1); border-bottom: 3px solid var(--q2); }
+.cel-rodada .logo-quadro { gap: 8px; margin: 6px 0; }
+.cel-rodada .lq-icone { width: 84px; height: 84px; }
+.cel-rodada .lq-icone.ic-abcd { width: 210px; height: 52px; font-size: 30px; }
+.cel-rodada .lq-linha { font-size: 50px; }
+.cel-rodada .lq-pistas .lq-1, .cel-rodada .lq-1:only-child { font-size: 46px; }
+.cel-rodada .lq-vf .lq-2 { font-size: 28px; margin-top: 10px; padding: 4px 16px 8px; }
+.cel-rodada small { text-transform: uppercase; letter-spacing: .08em; }
+.cel-rodada .logo-quadro { animation: bate-logo .7s cubic-bezier(.2, 1.5, .35, 1) both; }
+.reacao { width: 52vw; max-width: 260px; height: auto; margin-bottom: -6px; }
+.resultado.acertou .reacao { animation: comemora .8s cubic-bezier(.2, 1.4, .4, 1) 2; }
+.resultado.errou .reacao, .resultado.nao .reacao { animation: treme-cel .5s ease-in-out; }
+@keyframes treme-cel { 0%, 100% { transform: none; } 25% { transform: translateX(-10px); } 50% { transform: translateX(10px); } 75% { transform: translateX(-6px); } }
+.resultado { animation: sobe .35s ease-out; }
+
+/* =================================================================== espaço do Zé
+   O balão fica à direita do Zé, embaixo. Onde o conteúdo ocupa esse canto, o balão sobe
+   para cima da cabeça dele e o conteúdo abre espaço. */
+.tela-pergunta .curiosidade { margin-left: auto; max-width: 860px; }
+.fase-podio .bolha { left: 6px; bottom: 352px; max-width: 540px; }
+.fase-podio .bolha::before { left: 110px; bottom: -22px; border: 14px solid transparent; border-top: 24px solid #fff; border-bottom: 0; }
+.tela-podio .podio { transform: translateX(190px); }
+
+/* celular: espera a revelação da TV e reage no fim */
+.aviso-cel.suspense .olho { animation: rufar-cel .18s linear infinite alternate; }
+@keyframes rufar-cel { from { transform: rotate(-8deg); } to { transform: rotate(8deg) translateY(-3px); } }
+.aviso-cel.suspense .logo-quadro .lq-icone { width: 90px; height: 90px; }
+.aviso-cel.suspense .lq-linha { font-size: 52px; }
+.reacao.final.acertou { animation: comemora .9s cubic-bezier(.2, 1.4, .4, 1) 3; }
+.reacao.final.errou { animation: treme-cel .5s ease-in-out 2; }
