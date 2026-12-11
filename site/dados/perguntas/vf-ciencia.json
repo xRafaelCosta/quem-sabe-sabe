@@ -81,9 +81,9 @@
   "tipo": "vf",
   "categoria": "ciencia",
   "dificuldade": "facil",
-  "afirmacao": "O Sol gira em torno da Terra.",
-  "verdadeiro": false,
-  "explicacao": "A Terra é que gira em torno do Sol."
+  "afirmacao": "O girino se transforma em sapo quando cresce.",
+  "verdadeiro": true,
+  "explicacao": "Os sapos nascem como girinos, que vivem na água e depois ganham pernas."
  },
  {
   "id": "vf-ciencia-011",
@@ -214,9 +214,9 @@
   "tipo": "vf",
   "categoria": "ciencia",
   "dificuldade": "media",
-  "afirmacao": "Os seres humanos conviveram com os dinossauros.",
+  "afirmacao": "Os seres humanos e o tiranossauro viveram na mesma época.",
   "verdadeiro": false,
-  "explicacao": "Os dinossauros sumiram milhões de anos antes dos humanos."
+  "explicacao": "O tiranossauro sumiu cerca de 66 milhões de anos antes dos humanos."
  },
  {
   "id": "vf-ciencia-027",
@@ -396,9 +396,9 @@
   "tipo": "vf",
   "categoria": "ciencia",
   "dificuldade": "facil",
-  "afirmacao": "As baleias respiram por brânquias, como os peixes.",
-  "verdadeiro": false,
-  "explicacao": "As baleias respiram por pulmões e sobem à superfície para pegar ar."
+  "afirmacao": "A ferrugem se forma quando o ferro reage com o oxigênio e a água.",
+  "verdadeiro": true,
+  "explicacao": "É a oxidação do ferro: por isso o portão enferruja na chuva."
  },
  {
   "id": "vf-ciencia-048",

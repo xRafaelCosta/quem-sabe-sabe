@@ -46,9 +46,9 @@
   "tipo": "vf",
   "categoria": "cultura-pop",
   "dificuldade": "media",
-  "afirmacao": "Gandalf aparece nos livros de Harry Potter.",
+  "afirmacao": "Em Procurando Nemo, a Dory é um tubarão.",
   "verdadeiro": false,
-  "explicacao": "Gandalf é de O Senhor dos Anéis."
+  "explicacao": "A Dory é um peixe azul, e não um tubarão."
  },
  {
   "id": "vf-cultura-pop-007",
@@ -90,9 +90,8 @@
   "tipo": "vf",
   "categoria": "cultura-pop",
   "dificuldade": "media",
-  "afirmacao": "Darth Vader é irmão de Luke Skywalker.",
-  "verdadeiro": false,
-  "explicacao": "Darth Vader é o pai de Luke; Leia é que é a irmã."
+  "afirmacao": "Timão, de O Rei Leão, é um suricato.",
+  "verdadeiro": true
  },
  {
   "id": "vf-cultura-pop-012",
@@ -259,9 +258,8 @@
   "tipo": "vf",
   "categoria": "cultura-pop",
   "dificuldade": "media",
-  "afirmacao": "O agente secreto James Bond é russo.",
-  "verdadeiro": false,
-  "explicacao": "James Bond é britânico."
+  "afirmacao": "Peter Pan vive na Terra do Nunca.",
+  "verdadeiro": true
  },
  {
   "id": "vf-cultura-pop-032",
