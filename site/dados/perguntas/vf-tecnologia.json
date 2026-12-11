@@ -48,7 +48,7 @@
   "dificuldade": "dificil",
   "afirmacao": "O primeiro celular comercial era pequeno e leve.",
   "verdadeiro": false,
-  "explicacao": "Ele era grande e pesava cerca de um quilo."
+  "explicacao": "Ele era grande e pesava quase um quilo."
  },
  {
   "id": "vf-tecnologia-007",
@@ -101,16 +101,16 @@
   "dificuldade": "media",
   "afirmacao": "A internet e a World Wide Web são a mesma coisa.",
   "verdadeiro": false,
-  "explicacao": "A web é um serviço que roda sobre a internet, que é a rede.|"
+  "explicacao": "A web é um serviço que roda sobre a internet, que é a rede."
  },
  {
   "id": "vf-tecnologia-013",
   "tipo": "vf",
   "categoria": "tecnologia",
   "dificuldade": "facil",
-  "afirmacao": "O iOS é um sistema operacional da Samsung.",
-  "verdadeiro": false,
-  "explicacao": "O iOS é da Apple."
+  "afirmacao": "Um e-book é um livro em formato digital.",
+  "verdadeiro": true,
+  "explicacao": "Ele pode ser lido em celulares, tablets e leitores digitais."
  },
  {
   "id": "vf-tecnologia-014",
@@ -363,9 +363,8 @@
   "tipo": "vf",
   "categoria": "tecnologia",
   "dificuldade": "facil",
-  "afirmacao": "O Excel é um programa para editar fotos.",
-  "verdadeiro": false,
-  "explicacao": "O Excel é um programa de planilhas."
+  "afirmacao": "A maioria dos robôs aspiradores volta sozinha para a base de carga.",
+  "verdadeiro": true
  },
  {
   "id": "vf-tecnologia-044",

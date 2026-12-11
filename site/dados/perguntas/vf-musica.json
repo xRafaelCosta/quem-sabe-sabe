@@ -70,9 +70,9 @@
   "tipo": "vf",
   "categoria": "musica",
   "dificuldade": "facil",
-  "afirmacao": "O forró é um ritmo típico do Sul do Brasil.",
-  "verdadeiro": false,
-  "explicacao": "O forró é típico do Nordeste."
+  "afirmacao": "O xilofone é um instrumento de percussão.",
+  "verdadeiro": true,
+  "explicacao": "Ele é tocado com baquetas, batendo em barras de madeira ou metal."
  },
  {
   "id": "vf-musica-010",

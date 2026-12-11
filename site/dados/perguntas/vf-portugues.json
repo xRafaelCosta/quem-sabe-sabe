@@ -80,8 +80,9 @@
   "tipo": "vf",
   "categoria": "portugues",
   "dificuldade": "dificil",
-  "afirmacao": "O feminino de zangão é abelha.",
-  "verdadeiro": true
+  "afirmacao": "A palavra lâmpada é paroxítona.",
+  "verdadeiro": false,
+  "explicacao": "Lâmpada é proparoxítona: a sílaba mais forte é a antepenúltima."
  },
  {
   "id": "vf-portugues-011",
