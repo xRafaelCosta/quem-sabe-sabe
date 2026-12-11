@@ -27,6 +27,9 @@ function abrirTV() {
   manterTelaLigada();
   document.addEventListener('visibilitychange', () => { if (!travaTela || travaTela.released) manterTelaLigada(); });
   document.body.classList.add('modo-tv');
+  // ?leve=1: TV fraca (Fire TV antigo etc.) corta as animações contínuas mais pesadas
+  const leve = new URLSearchParams(location.search);
+  if (leve.has('leve') && leve.get('leve') !== '0') document.body.classList.add('leve');
   import('./tv/app.js').then((m) => m.iniciarTV(raiz)).catch(falha);
 }
 

@@ -13,3 +13,7 @@ desktop.ini
 .ar-board/
 .arena/
 .claude/
+
+# voz: sobras do gerador
+site/audio/_revisar/
+site/audio/_lote.pcm

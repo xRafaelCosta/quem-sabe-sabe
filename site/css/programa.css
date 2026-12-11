@@ -96,7 +96,7 @@
   background: radial-gradient(ellipse 45% 100% at 50% 0%, rgba(255, 228, 200, .17), transparent 75%); }
 .cg-desempate .escuro { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, transparent 32%, rgba(0, 0, 0, .78) 88%); }
 
-.cg-podio .raios { position: absolute; left: 50%; top: 46%; width: 2700px; height: 2700px; margin: -1350px 0 0 -1350px;
+.cg-podio .raios { position: absolute; left: 50%; top: 46%; width: 2240px; height: 2240px; margin: -1120px 0 0 -1120px;
   background: repeating-conic-gradient(rgba(255, 214, 90, .13) 0 8deg, transparent 8deg 22deg); animation: gira 70s linear infinite; }
 .cg-podio .brilho { position: absolute; background: #fff7c2; clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); animation: cintila 2.4s ease-in-out infinite; }
 @keyframes cintila { 0%, 100% { opacity: 0; transform: scale(.4); } 50% { opacity: .9; transform: scale(1.2) rotate(45deg); } }
@@ -359,3 +359,11 @@
 .aviso-cel.suspense .lq-linha { font-size: 52px; }
 .reacao.final.acertou { animation: comemora .9s cubic-bezier(.2, 1.4, .4, 1) 3; }
 .reacao.final.errou { animation: treme-cel .5s ease-in-out 2; }
+
+/* =================================================================== modo leve (?leve=1)
+   Para TV fraca: tira o movimento contínuo do cenário e o balanço dos personagens, mas
+   mantém vinhetas, câmera, revelações e reações. */
+.leve .cenografia *, .leve .cenografia svg, .leve .cen, .leve .holofotes { animation: none !important; }
+.leve .cg-podio .raios, .leve .cg-desempate .pulso, .leve .cg-multipla .varredura { display: none; }
+.leve .cartao-jogador .avatar, .leve .faixa-j.esperando .avatar, .leve .degrau.mostrar .avatar { animation: none; }
+.leve .camera-fundo { transition-duration: .8s !important; }
