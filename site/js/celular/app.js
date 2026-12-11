@@ -12,6 +12,8 @@ import { Avatar, Logo, CORES_RESPOSTA, LETRAS, COMO_JOGAR, pontos, ordinal } fro
 // ?j=2 simula outro aparelho no mesmo navegador (testes)
 const SUFIXO = (new URLSearchParams(location.search).get('j') || '').replace(/\W/g, '').slice(0, 8);
 const CHAVE_NOME = `qss-nome${SUFIXO ? `-${SUFIXO}` : ''}`;
+// sala desta aba: recarregar a página volta direto para o jogo, sem pedir o nome de novo
+const CHAVE_SALA = `qss-sala${SUFIXO ? `-${SUFIXO}` : ''}`;
 let rede = null;
 
 function acao(nome, dados) {
@@ -172,6 +174,7 @@ function NumeroDigitado({ aoResponder, unidade }) {
   const ref = useRef();
   useEffect(() => { ref.current?.focus(); }, []);
   return html`<form class="digitar" onSubmit=${(e) => { e.preventDefault(); if (txt.trim()) aoResponder(txt.trim(), `${txt.trim()} ${unidade}`); }}>
+    <p class="dica-cel">Digite o número${unidade ? ` (em ${unidade})` : ''} e envie</p>
     <div class="numero-linha">
       <input ref=${ref} value=${txt} inputmode="decimal" maxlength="15" autocomplete="off"
         onInput=${(e) => setTxt(e.target.value.replace(/[^\d.,\s-]/g, ''))} placeholder="0" />
@@ -331,11 +334,16 @@ const MENSAGENS = {
 
 function App({ codigoInicial }) {
   const [entrou, setEntrou] = useState(null);
+  useEffect(() => {
+    const nome = localStorage.getItem(CHAVE_NOME);
+    if (codigoInicial && nome && sessionStorage.getItem(CHAVE_SALA) === codigoInicial) entrar(codigoInicial, nome);
+  }, []);
   const [vista, setVista] = useState(null);
   const [status, setStatus] = useState(null);
 
   const entrar = (codigo, nome) => {
     setEntrou({ codigo, nome });
+    sessionStorage.setItem(CHAVE_SALA, codigo);
     try { navigator.wakeLock?.request('screen').catch(() => {}); } catch { /* sem suporte */ }
     rede = conectar(codigo, {
       id: idDoAparelho(SUFIXO),
@@ -349,7 +357,7 @@ function App({ codigoInicial }) {
   if (!entrou) return html`<${Entrada} codigoInicial=${codigoInicial} aoEntrar=${entrar} />`;
   const faixa = status && status.s !== 'conectado'
     ? html`<div class=${`faixa-status ${status.s}`}>${status.detalhe || MENSAGENS[status.s]}
-        ${status.s === 'recusado' || status.s === 'sem-sala' ? html` <button class="botao fino" onClick=${() => location.assign(location.pathname)}>Voltar</button>` : ''}</div>`
+        ${status.s === 'recusado' || status.s === 'sem-sala' ? html` <button class="botao fino" onClick=${() => { sessionStorage.removeItem(CHAVE_SALA); location.assign(location.pathname); }}>Voltar</button>` : ''}</div>`
     : null;
   return html`${faixa}${vista ? html`<${Jogo} v=${vista} />` : html`<div class="aviso-cel">Conectando na sala ${entrou.codigo}…</div>`}`;
 }
