@@ -186,14 +186,14 @@
   "tipo": "multipla",
   "categoria": "curiosidades",
   "dificuldade": "dificil",
-  "pergunta": "Que inseto incômodo não existe na Islândia?",
+  "pergunta": "O chifre do rinoceronte é feito do mesmo material que...",
   "alternativas": [
-   "Mosca",
-   "Mosquito",
-   "Barata",
-   "Abelha"
+   "Os cabelos e as unhas",
+   "Os ossos",
+   "Os dentes",
+   "O marfim"
   ],
-  "correta": 1
+  "correta": 0
  },
  {
   "id": "mc-curiosidades-015",
@@ -634,12 +634,12 @@
   "tipo": "multipla",
   "categoria": "curiosidades",
   "dificuldade": "media",
-  "pergunta": "Qual povo antigo usava o sal como forma de pagamento aos soldados?",
+  "pergunta": "Qual povo antigo construiu a Via Ápia e dezenas de aquedutos?",
   "alternativas": [
-   "Os egípcios",
+   "Os gregos",
    "Os romanos",
-   "Os vikings",
-   "Os incas"
+   "Os persas",
+   "Os egípcios"
   ],
   "correta": 1
  },
