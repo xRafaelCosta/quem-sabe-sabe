@@ -1726,14 +1726,14 @@
   "tipo": "multipla",
   "categoria": "portugues",
   "dificuldade": "media",
-  "pergunta": "Quantas letras tem o alfabeto da língua portuguesa hoje?",
+  "pergunta": "Qual é o aumentativo de casa?",
   "alternativas": [
-   "Vinte e três",
-   "Vinte e cinco",
-   "Vinte e oito",
-   "Vinte e seis"
+   "Casarão",
+   "Casinha",
+   "Casebre",
+   "Casario"
   ],
-  "correta": 3
+  "correta": 0
  },
  {
   "id": "mc-portugues-125",

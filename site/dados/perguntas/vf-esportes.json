@@ -141,8 +141,9 @@
   "tipo": "vf",
   "categoria": "esportes",
   "dificuldade": "facil",
-  "afirmacao": "No futebol, o goleiro pode pegar a bola com as mãos dentro da área.",
-  "verdadeiro": true
+  "afirmacao": "No vôlei de quadra, vence a partida quem ganhar três sets primeiro.",
+  "verdadeiro": true,
+  "explicacao": "O jogo é disputado em melhor de cinco sets."
  },
  {
   "id": "vf-esportes-018",
@@ -474,9 +475,9 @@
   "tipo": "vf",
   "categoria": "esportes",
   "dificuldade": "facil",
-  "afirmacao": "No vôlei, cada time pode dar quatro toques antes de passar a bola.",
-  "verdadeiro": false,
-  "explicacao": "São no máximo três toques."
+  "afirmacao": "No tênis, os pontos formam games, e os games formam sets.",
+  "verdadeiro": true,
+  "explicacao": "Quem vence a maior parte dos sets ganha a partida."
  },
  {
   "id": "vf-esportes-057",

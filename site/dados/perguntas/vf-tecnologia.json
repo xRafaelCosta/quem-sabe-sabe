@@ -406,9 +406,9 @@
   "tipo": "vf",
   "categoria": "tecnologia",
   "dificuldade": "facil",
-  "afirmacao": "Um gigabyte é menor que um megabyte.",
-  "verdadeiro": false,
-  "explicacao": "Um gigabyte é mil vezes maior que um megabyte."
+  "afirmacao": "A sigla USB quer dizer Universal Serial Bus.",
+  "verdadeiro": true,
+  "explicacao": "É o encaixe de pen drives, mouses e carregadores."
  },
  {
   "id": "vf-tecnologia-049",
