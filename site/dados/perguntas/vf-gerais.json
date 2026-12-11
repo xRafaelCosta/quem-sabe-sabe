@@ -1,0 +1,515 @@
+[
+ {
+  "id": "vf-gerais-001",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "A Estátua da Liberdade foi um presente da França aos Estados Unidos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-002",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "A Groenlândia é um país independente.",
+  "verdadeiro": false,
+  "explicacao": "A Groenlândia é um território autônomo da Dinamarca."
+ },
+ {
+  "id": "vf-gerais-003",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "afirmacao": "O número pi termina depois de poucas casas decimais.",
+  "verdadeiro": false,
+  "explicacao": "O pi tem infinitas casas decimais, sem repetição."
+ },
+ {
+  "id": "vf-gerais-004",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "A moeda do Reino Unido é o euro.",
+  "verdadeiro": false,
+  "explicacao": "A moeda britânica é a libra."
+ },
+ {
+  "id": "vf-gerais-005",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "O número um é um número primo.",
+  "verdadeiro": false,
+  "explicacao": "Um número primo tem exatamente dois divisores, e o um tem só um."
+ },
+ {
+  "id": "vf-gerais-006",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "Os ursos-polares vivem na Antártida.",
+  "verdadeiro": false,
+  "explicacao": "Eles vivem no Ártico, no extremo norte."
+ },
+ {
+  "id": "vf-gerais-007",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "Romeu e Julieta é uma comédia de Shakespeare.",
+  "verdadeiro": false,
+  "explicacao": "É uma tragédia."
+ },
+ {
+  "id": "vf-gerais-008",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "O violoncelo é menor que o violino.",
+  "verdadeiro": false,
+  "explicacao": "O violoncelo é bem maior que o violino."
+ },
+ {
+  "id": "vf-gerais-009",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "afirmacao": "A Torre de Pisa foi construída já inclinada.",
+  "verdadeiro": false,
+  "explicacao": "Ela começou a pender durante a obra, por causa do solo mole."
+ },
+ {
+  "id": "vf-gerais-010",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "A capital da Itália é Milão.",
+  "verdadeiro": false,
+  "explicacao": "A capital é Roma."
+ },
+ {
+  "id": "vf-gerais-011",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "Cristóvão Colombo descobriu o Brasil.",
+  "verdadeiro": false,
+  "explicacao": "Quem chegou ao Brasil foi Pedro Álvares Cabral, em 1500."
+ },
+ {
+  "id": "vf-gerais-012",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "A agulha da bússola aponta para o Polo Sul.",
+  "verdadeiro": false,
+  "explicacao": "A agulha aponta para o norte."
+ },
+ {
+  "id": "vf-gerais-013",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "afirmacao": "A prata conduz eletricidade melhor que o cobre.",
+  "verdadeiro": true,
+  "explicacao": "A prata é o metal que melhor conduz eletricidade."
+ },
+ {
+  "id": "vf-gerais-014",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "Albert Einstein foi reprovado em matemática na escola.",
+  "verdadeiro": false,
+  "explicacao": "Ele sempre foi ótimo aluno de matemática."
+ },
+ {
+  "id": "vf-gerais-015",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "Os Estados Unidos conquistaram a independência da França.",
+  "verdadeiro": false,
+  "explicacao": "A independência foi conquistada em relação ao Reino Unido."
+ },
+ {
+  "id": "vf-gerais-016",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "A pirâmide de Gizé foi construída como túmulo de um faraó.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-017",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "Leonardo da Vinci foi pintor, inventor e cientista.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-018",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "afirmacao": "O Estreito de Gibraltar liga o Mar Mediterrâneo ao Oceano Atlântico.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-019",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "No Egito antigo, os reis eram chamados de césares.",
+  "verdadeiro": false,
+  "explicacao": "Os reis egípcios eram chamados de faraós."
+ },
+ {
+  "id": "vf-gerais-020",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "A superfície da Terra tem mais água do que terra firme.",
+  "verdadeiro": true,
+  "explicacao": "Os oceanos cobrem cerca de 70 por cento do planeta."
+ },
+ {
+  "id": "vf-gerais-021",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "O Muro de Berlim foi construído antes da Segunda Guerra Mundial.",
+  "verdadeiro": false,
+  "explicacao": "Ele foi construído em 1961, bem depois da guerra."
+ },
+ {
+  "id": "vf-gerais-022",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "Os vikings usavam capacetes com chifres.",
+  "verdadeiro": false,
+  "explicacao": "Os capacetes com chifres são uma invenção de artistas, séculos depois."
+ },
+ {
+  "id": "vf-gerais-023",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "O dia e a noite acontecem porque a Terra gira em torno de si mesma.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-024",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "A Idade Média veio antes da Idade Antiga.",
+  "verdadeiro": false,
+  "explicacao": "A Idade Antiga veio primeiro."
+ },
+ {
+  "id": "vf-gerais-025",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "Vincent van Gogh era espanhol.",
+  "verdadeiro": false,
+  "explicacao": "Van Gogh era holandês."
+ },
+ {
+  "id": "vf-gerais-026",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "O português se originou do latim.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-027",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "Portugal é o país com mais falantes de português.",
+  "verdadeiro": false,
+  "explicacao": "O Brasil tem muito mais falantes de português que Portugal."
+ },
+ {
+  "id": "vf-gerais-028",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "A Antártida pertence a um único país.",
+  "verdadeiro": false,
+  "explicacao": "Ela é regida por um tratado internacional."
+ },
+ {
+  "id": "vf-gerais-029",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "O Titanic afundou em sua primeira viagem.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-030",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "As Olimpíadas de verão acontecem a cada quatro anos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-031",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "William Shakespeare era um escritor francês.",
+  "verdadeiro": false,
+  "explicacao": "Shakespeare era inglês."
+ },
+ {
+  "id": "vf-gerais-032",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "afirmacao": "O Vaticano fica dentro da cidade de Roma.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-033",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "O Brasil já foi colônia de Portugal.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-034",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "afirmacao": "A Pedra de Roseta ajudou a decifrar os hieróglifos egípcios.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-035",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "A bandeira do Japão tem um círculo vermelho no centro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-036",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "A maior parte da população mundial vive na Ásia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-037",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "afirmacao": "Cleópatra viveu na época em que as pirâmides de Gizé foram construídas.",
+  "verdadeiro": false,
+  "explicacao": "Ela viveu mais de dois mil anos depois da construção das pirâmides."
+ },
+ {
+  "id": "vf-gerais-038",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "O euro é a moeda de vários países europeus.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-039",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "afirmacao": "O rio Nilo desemboca no Mar Mediterrâneo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-040",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "Um triângulo equilátero tem os três lados iguais.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-041",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "A Revolução Industrial começou na Inglaterra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-042",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "Os tigres vivem na África.",
+  "verdadeiro": false,
+  "explicacao": "Os tigres vivem na Ásia."
+ },
+ {
+  "id": "vf-gerais-043",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "Os algarismos romanos usam letras, como X e V.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-044",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "A Rússia fica na Europa e na Ásia ao mesmo tempo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-045",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "Um quilo de ferro pesa o mesmo que um quilo de algodão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-046",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "Pablo Picasso nasceu na França.",
+  "verdadeiro": false,
+  "explicacao": "Picasso nasceu na Espanha."
+ },
+ {
+  "id": "vf-gerais-047",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "afirmacao": "O alumínio é mais pesado que o ferro.",
+  "verdadeiro": false,
+  "explicacao": "O alumínio é bem mais leve que o ferro."
+ },
+ {
+  "id": "vf-gerais-048",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "afirmacao": "Alexandre, o Grande, era romano.",
+  "verdadeiro": false,
+  "explicacao": "Ele era da Macedônia, na Grécia antiga."
+ },
+ {
+  "id": "vf-gerais-049",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "A Austrália fica no hemisfério sul.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-050",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "Um quilômetro tem cem metros.",
+  "verdadeiro": false,
+  "explicacao": "Um quilômetro tem mil metros."
+ },
+ {
+  "id": "vf-gerais-051",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "A ONU foi criada depois da Segunda Guerra Mundial.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-052",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "A Mona Lisa fica em um museu de Paris.",
+  "verdadeiro": true,
+  "explicacao": "O quadro está no Louvre."
+ },
+ {
+  "id": "vf-gerais-053",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "Os Jogos Olímpicos da Antiguidade eram realizados em Olímpia, na Grécia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-054",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "Os números que usamos no dia a dia são chamados de algarismos romanos.",
+  "verdadeiro": false,
+  "explicacao": "Os nossos são os algarismos indo-arábicos."
+ },
+ {
+  "id": "vf-gerais-055",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "O Oceano Atlântico separa a América da Europa e da África.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-056",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "Napoleão Bonaparte era muito baixinho.",
+  "verdadeiro": false,
+  "explicacao": "Ele media cerca de 1,69 metro, uma altura comum na época."
+ },
+ {
+  "id": "vf-gerais-057",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "O Sol nasce no leste.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-058",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "A capital da Colômbia é Medellín.",
+  "verdadeiro": false,
+  "explicacao": "A capital é Bogotá."
+ },
+ {
+  "id": "vf-gerais-059",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "afirmacao": "A Lua leva cerca de um mês para dar uma volta em torno da Terra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-gerais-060",
+  "tipo": "vf",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "afirmacao": "O Japão é um país formado por ilhas.",
+  "verdadeiro": true
+ }
+]

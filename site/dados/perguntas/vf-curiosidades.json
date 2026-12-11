@@ -1,0 +1,519 @@
+[
+ {
+  "id": "vf-curiosidades-001",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "A tartaruga pode sair do casco quando quiser.",
+  "verdadeiro": false,
+  "explicacao": "O casco é parte do esqueleto e do corpo dela."
+ },
+ {
+  "id": "vf-curiosidades-002",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "A linha do Equador atravessa a cidade de São Paulo.",
+  "verdadeiro": false,
+  "explicacao": "São Paulo é cortada pelo Trópico de Capricórnio; o Equador passa por Macapá."
+ },
+ {
+  "id": "vf-curiosidades-003",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "O outro lado da Lua fica sempre no escuro.",
+  "verdadeiro": false,
+  "explicacao": "Os dois lados recebem luz; só um deles fica escondido de nós."
+ },
+ {
+  "id": "vf-curiosidades-004",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "O esmalte dos dentes é o tecido mais duro do corpo humano.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-005",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "O cubo mágico foi inventado por um húngaro.",
+  "verdadeiro": true,
+  "explicacao": "Foi Ernő Rubik, em 1974."
+ },
+ {
+  "id": "vf-curiosidades-006",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "O leite de vaca é a bebida ideal para gatos adultos.",
+  "verdadeiro": false,
+  "explicacao": "Muitos gatos adultos têm dificuldade de digerir leite."
+ },
+ {
+  "id": "vf-curiosidades-007",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "Uma minhoca cortada ao meio vira duas minhocas.",
+  "verdadeiro": false,
+  "explicacao": "Isso é um mito."
+ },
+ {
+  "id": "vf-curiosidades-008",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "afirmacao": "O hipopótamo é um animal manso e pacífico.",
+  "verdadeiro": false,
+  "explicacao": "O hipopótamo é considerado um dos animais mais perigosos da África."
+ },
+ {
+  "id": "vf-curiosidades-009",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "A banana é levemente radioativa.",
+  "verdadeiro": true,
+  "explicacao": "Ela tem potássio, que emite uma radiação mínima e inofensiva."
+ },
+ {
+  "id": "vf-curiosidades-010",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "Comer cenoura melhora muito a visão noturna.",
+  "verdadeiro": false,
+  "explicacao": "Isso é um mito, e a cenoura só ajuda a manter a visão saudável."
+ },
+ {
+  "id": "vf-curiosidades-011",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "O tubarão-baleia é uma baleia.",
+  "verdadeiro": false,
+  "explicacao": "Ele é um peixe, o maior do mundo."
+ },
+ {
+  "id": "vf-curiosidades-012",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "afirmacao": "As abelhas operárias são todas fêmeas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-013",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "afirmacao": "O coala tem impressões digitais muito parecidas com as dos humanos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-014",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "O tigre tem listras também na pele.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-015",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "A língua humana é formada por músculos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-016",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "O Banco Imobiliário é a versão brasileira do jogo Monopoly.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-017",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "afirmacao": "Os astronautas ficam um pouco mais altos no espaço.",
+  "verdadeiro": true,
+  "explicacao": "Sem a gravidade, a coluna se estica alguns centímetros."
+ },
+ {
+  "id": "vf-curiosidades-018",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "O escorpião é um inseto.",
+  "verdadeiro": false,
+  "explicacao": "O escorpião é um aracnídeo, como a aranha."
+ },
+ {
+  "id": "vf-curiosidades-019",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "Os dias na Terra estão ficando mais longos ao longo de milhões de anos.",
+  "verdadeiro": true,
+  "explicacao": "A Lua freia a rotação da Terra."
+ },
+ {
+  "id": "vf-curiosidades-020",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "Os gatos passam a maior parte do dia dormindo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-021",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "O Papai Noel é vermelho por causa da Coca-Cola.",
+  "verdadeiro": false,
+  "explicacao": "O Papai Noel já aparecia de vermelho antes da campanha da marca."
+ },
+ {
+  "id": "vf-curiosidades-022",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "Os ovos de casca marrom são mais nutritivos que os de casca branca.",
+  "verdadeiro": false,
+  "explicacao": "O valor nutritivo é o mesmo."
+ },
+ {
+  "id": "vf-curiosidades-023",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "O Rio Amazonas despeja mais água no mar do que qualquer outro rio.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-024",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "Uma mosca-comum vive apenas vinte e quatro horas.",
+  "verdadeiro": false,
+  "explicacao": "Uma mosca vive várias semanas."
+ },
+ {
+  "id": "vf-curiosidades-025",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "O Ano-Novo chinês é sempre comemorado em 1º de janeiro.",
+  "verdadeiro": false,
+  "explicacao": "A data muda a cada ano, entre janeiro e fevereiro."
+ },
+ {
+  "id": "vf-curiosidades-026",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "O ano comum tem 52 semanas e mais um dia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-027",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "afirmacao": "A Lua tem terremotos.",
+  "verdadeiro": true,
+  "explicacao": "Eles são chamados de abalos lunares."
+ },
+ {
+  "id": "vf-curiosidades-028",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "Raspar o cabelo faz o fio crescer mais forte.",
+  "verdadeiro": false,
+  "explicacao": "A raspagem não muda a espessura do fio."
+ },
+ {
+  "id": "vf-curiosidades-029",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "Estalar os dedos causa artrite.",
+  "verdadeiro": false,
+  "explicacao": "Os estudos não encontraram ligação entre estalar os dedos e artrite."
+ },
+ {
+  "id": "vf-curiosidades-030",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "Um gato sempre sai ileso de qualquer queda.",
+  "verdadeiro": false,
+  "explicacao": "Os gatos caem de pé com frequência, mas podem se ferir bastante."
+ },
+ {
+  "id": "vf-curiosidades-031",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "O Papai Noel mora no Polo Sul.",
+  "verdadeiro": false,
+  "explicacao": "Na tradição, ele mora no Polo Norte."
+ },
+ {
+  "id": "vf-curiosidades-032",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "afirmacao": "Os astronautas flutuam na estação espacial porque a gravidade lá é zero.",
+  "verdadeiro": false,
+  "explicacao": "Eles flutuam porque estão em queda livre ao redor da Terra."
+ },
+ {
+  "id": "vf-curiosidades-033",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "afirmacao": "Um dia em Marte dura quase o mesmo que um dia na Terra.",
+  "verdadeiro": true,
+  "explicacao": "Ele dura cerca de 24 horas e 37 minutos."
+ },
+ {
+  "id": "vf-curiosidades-034",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "O ser humano passa cerca de um terço da vida dormindo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-035",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "afirmacao": "O grilo canta com a boca.",
+  "verdadeiro": false,
+  "explicacao": "O grilo esfrega as asas para fazer o som."
+ },
+ {
+  "id": "vf-curiosidades-036",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "A sexta-feira 13 é considerada um dia de azar por muita gente.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-037",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "O chocolate é um bom petisco para cachorros.",
+  "verdadeiro": false,
+  "explicacao": "O chocolate faz mal aos cachorros."
+ },
+ {
+  "id": "vf-curiosidades-038",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "Os gatos ronronam quando estão contentes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-039",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "O Dia da Mentira é comemorado em 1º de abril.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-040",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "O ano-luz é uma unidade que mede tempo.",
+  "verdadeiro": false,
+  "explicacao": "O ano-luz mede distância."
+ },
+ {
+  "id": "vf-curiosidades-041",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "A água-viva é formada por mais de noventa por cento de água.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-042",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "O coração do camarão fica na região da cabeça.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-043",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "As cobras têm a pele viscosa.",
+  "verdadeiro": false,
+  "explicacao": "A pele das cobras é seca e lisa."
+ },
+ {
+  "id": "vf-curiosidades-044",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "A Terra é levemente achatada nos polos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-045",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "O chiclete engolido leva sete anos para ser digerido.",
+  "verdadeiro": false,
+  "explicacao": "O chiclete sai do corpo em poucos dias, como qualquer outro alimento."
+ },
+ {
+  "id": "vf-curiosidades-046",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "afirmacao": "O nome Lego vem de uma expressão dinamarquesa que significa brinque bem.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-047",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "As unhas das mãos crescem mais rápido que as dos pés.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-048",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "Arrancar um fio de cabelo branco faz nascerem outros dois.",
+  "verdadeiro": false,
+  "explicacao": "Arrancar um fio só faz outro nascer no lugar."
+ },
+ {
+  "id": "vf-curiosidades-049",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "Os dinossauros desapareceram há apenas dez mil anos.",
+  "verdadeiro": false,
+  "explicacao": "Eles desapareceram há cerca de 66 milhões de anos."
+ },
+ {
+  "id": "vf-curiosidades-050",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "A Torre Eiffel fica um pouco mais alta no verão.",
+  "verdadeiro": true,
+  "explicacao": "O calor dilata o ferro, e ela cresce alguns centímetros."
+ },
+ {
+  "id": "vf-curiosidades-051",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "Bocejar é contagioso.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-052",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "Cada parte da língua sente apenas um sabor.",
+  "verdadeiro": false,
+  "explicacao": "Todas as regiões da língua percebem todos os sabores."
+ },
+ {
+  "id": "vf-curiosidades-053",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "A impressão digital de cada pessoa é diferente da de qualquer outra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-054",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "A Estátua da Liberdade é de cobre, e a cor verde vem da oxidação.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-055",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "O açúcar deixa as crianças hiperativas.",
+  "verdadeiro": false,
+  "explicacao": "Estudos não confirmam essa ligação."
+ },
+ {
+  "id": "vf-curiosidades-056",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "afirmacao": "O coelho é um roedor.",
+  "verdadeiro": false,
+  "explicacao": "O coelho pertence a outro grupo, o dos lagomorfos."
+ },
+ {
+  "id": "vf-curiosidades-057",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "afirmacao": "O nome Google vem de googol, um número gigantesco.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-curiosidades-058",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "afirmacao": "O Carnaval foi inventado no Brasil.",
+  "verdadeiro": false,
+  "explicacao": "O Carnaval tem origem em festas antigas da Europa."
+ },
+ {
+  "id": "vf-curiosidades-059",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "afirmacao": "O vidro é um líquido que escorre muito devagar.",
+  "verdadeiro": false,
+  "explicacao": "O vidro é um sólido amorfo."
+ },
+ {
+  "id": "vf-curiosidades-060",
+  "tipo": "vf",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "afirmacao": "O Monte Everest cresce alguns milímetros por ano.",
+  "verdadeiro": true
+ }
+]

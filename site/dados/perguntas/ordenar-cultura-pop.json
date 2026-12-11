@@ -1,0 +1,287 @@
+[
+ {
+  "id": "or-cultura-pop-001",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Jurassic Park",
+   "Titanic",
+   "Avatar",
+   "Vingadores: Ultimato"
+  ],
+  "valores": [
+   "1993",
+   "1997",
+   "2009",
+   "2019"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-002",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "E.T.",
+   "De Volta para o Futuro",
+   "Matrix",
+   "Homem de Ferro"
+  ],
+  "valores": [
+   "1982",
+   "1985",
+   "1999",
+   "2008"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-003",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Da série que estreou há mais tempo para a mais recente.",
+  "itens": [
+   "Os Simpsons",
+   "Friends",
+   "Game of Thrones",
+   "Stranger Things"
+  ],
+  "valores": [
+   "1989",
+   "1994",
+   "2011",
+   "2016"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-004",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "enunciado": "Do jogo mais antigo para o mais recente.",
+  "itens": [
+   "Pac-Man",
+   "Super Mario Bros.",
+   "Pokémon (jogos)",
+   "Fortnite"
+  ],
+  "valores": [
+   "1980",
+   "1985",
+   "1996",
+   "2017"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-005",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "enunciado": "Da animação da Disney mais antiga para a mais recente.",
+  "itens": [
+   "Branca de Neve",
+   "A Pequena Sereia",
+   "O Rei Leão",
+   "Frozen"
+  ],
+  "valores": [
+   "1937",
+   "1989",
+   "1994",
+   "2013"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-006",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "enunciado": "Do filme mais antigo para o mais recente.",
+  "itens": [
+   "Superman de Christopher Reeve",
+   "Batman de Tim Burton",
+   "Homem-Aranha de Tobey Maguire",
+   "Os Vingadores"
+  ],
+  "valores": [
+   "1978",
+   "1989",
+   "2002",
+   "2012"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-007",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "enunciado": "Do personagem criado há mais tempo para o mais recente.",
+  "itens": [
+   "Mickey Mouse",
+   "Batman",
+   "Homem-Aranha",
+   "Pikachu"
+  ],
+  "valores": [
+   "1928",
+   "1939",
+   "1962",
+   "1996"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-008",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Da novela mais antiga para a mais recente.",
+  "itens": [
+   "Vale Tudo",
+   "Terra Nostra",
+   "O Clone",
+   "Avenida Brasil"
+  ],
+  "valores": [
+   "1988",
+   "1999",
+   "2001",
+   "2012"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-009",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Do filme brasileiro mais antigo para o mais recente.",
+  "itens": [
+   "Central do Brasil",
+   "Cidade de Deus",
+   "Tropa de Elite",
+   "Minha Mãe É uma Peça"
+  ],
+  "valores": [
+   "1998",
+   "2002",
+   "2007",
+   "2013"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-010",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Do filme mais antigo para o mais recente.",
+  "itens": [
+   "O Mágico de Oz",
+   "A Noviça Rebelde",
+   "Tubarão",
+   "Shrek"
+  ],
+  "valores": [
+   "1939",
+   "1965",
+   "1975",
+   "2001"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-011",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Do filme da Pixar mais antigo para o mais recente.",
+  "itens": [
+   "Toy Story",
+   "Procurando Nemo",
+   "Up: Altas Aventuras",
+   "Divertida Mente"
+  ],
+  "valores": [
+   "1995",
+   "2003",
+   "2009",
+   "2015"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-012",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Do filme mais antigo para o mais recente da saga Star Wars, por lançamento.",
+  "itens": [
+   "Uma Nova Esperança",
+   "O Império Contra-Ataca",
+   "O Retorno de Jedi",
+   "A Ameaça Fantasma"
+  ],
+  "valores": [
+   "1977",
+   "1980",
+   "1983",
+   "1999"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-013",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "enunciado": "Do livro de Harry Potter mais antigo para o mais recente.",
+  "itens": [
+   "A Pedra Filosofal",
+   "O Cálice de Fogo",
+   "A Ordem da Fênix",
+   "As Relíquias da Morte"
+  ],
+  "valores": [
+   "1997",
+   "2000",
+   "2003",
+   "2007"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-014",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "enunciado": "Do mais antigo para o mais recente na TV brasileira.",
+  "itens": [
+   "TV Globo no ar",
+   "Jornal Nacional",
+   "Fantástico",
+   "Xou da Xuxa"
+  ],
+  "valores": [
+   "1965",
+   "1969",
+   "1973",
+   "1986"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-015",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "enunciado": "Do parque da Disney mais antigo para o mais recente.",
+  "itens": [
+   "Disneyland (Califórnia)",
+   "Magic Kingdom (Flórida)",
+   "Disneyland Paris",
+   "Disney de Xangai"
+  ],
+  "valores": [
+   "1955",
+   "1971",
+   "1992",
+   "2016"
+  ]
+ }
+]

@@ -1,0 +1,756 @@
+[
+  {
+    "id": "tp-musica-001",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Instrumento",
+      "Arco",
+      "Quatro cordas"
+    ],
+    "resposta": "Violino",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-002",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Compositor italiano",
+      "Barroco",
+      "As Quatro Estações"
+    ],
+    "resposta": "Vivaldi",
+    "aceitas": [
+      "antonio vivaldi"
+    ]
+  },
+  {
+    "id": "tp-musica-003",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "dificil",
+    "tema": "Música ou banda",
+    "pistas": [
+      "Banda britânica",
+      "Rock progressivo",
+      "Álbum com prisma"
+    ],
+    "resposta": "Pink Floyd",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-004",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Música ou banda",
+    "pistas": [
+      "Banda brasileira",
+      "Rock de Brasília",
+      "Renato Russo"
+    ],
+    "resposta": "Legião Urbana",
+    "aceitas": [
+      "legiao"
+    ]
+  },
+  {
+    "id": "tp-musica-005",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cantora americana",
+      "Rainha do pop",
+      "Like a Prayer"
+    ],
+    "resposta": "Madonna",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-006",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Compositor alemão",
+      "Ficou surdo",
+      "Nona sinfonia"
+    ],
+    "resposta": "Beethoven",
+    "aceitas": [
+      "ludwig van beethoven"
+    ]
+  },
+  {
+    "id": "tp-musica-007",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cantora gaúcha",
+      "Pimentinha",
+      "Anos setenta"
+    ],
+    "resposta": "Elis Regina",
+    "aceitas": [
+      "elis"
+    ]
+  },
+  {
+    "id": "tp-musica-008",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cantora brasileira",
+      "Funk e pop",
+      "Show das Poderosas"
+    ],
+    "resposta": "Anitta",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-009",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cantor jamaicano",
+      "Reggae",
+      "Dreadlocks"
+    ],
+    "resposta": "Bob Marley",
+    "aceitas": [
+      "marley"
+    ]
+  },
+  {
+    "id": "tp-musica-010",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Música ou banda",
+    "pistas": [
+      "Banda britânica",
+      "Mick Jagger",
+      "Logo de língua"
+    ],
+    "resposta": "Rolling Stones",
+    "aceitas": [
+      "the rolling stones",
+      "stones"
+    ]
+  },
+  {
+    "id": "tp-musica-011",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Instrumento",
+      "Teclas pretas e brancas",
+      "Pedais"
+    ],
+    "resposta": "Piano",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-012",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Instrumento",
+      "Baquetas",
+      "Pratos e tambores"
+    ],
+    "resposta": "Bateria",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-013",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Instrumento",
+      "Rock",
+      "Solo com distorção"
+    ],
+    "resposta": "Guitarra",
+    "aceitas": [
+      "guitarra elétrica"
+    ]
+  },
+  {
+    "id": "tp-musica-014",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Gênero brasileiro",
+      "Duplas",
+      "Viola caipira"
+    ],
+    "resposta": "Sertanejo",
+    "aceitas": [
+      "música sertaneja"
+    ]
+  },
+  {
+    "id": "tp-musica-015",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Maestro carioca",
+      "Bossa nova",
+      "Garota de Ipanema"
+    ],
+    "resposta": "Tom Jobim",
+    "aceitas": [
+      "jobim",
+      "antonio carlos jobim"
+    ]
+  },
+  {
+    "id": "tp-musica-016",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cantor baiano",
+      "Maluco beleza",
+      "Metamorfose ambulante"
+    ],
+    "resposta": "Raul Seixas",
+    "aceitas": [
+      "raul"
+    ]
+  },
+  {
+    "id": "tp-musica-017",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cantor baiano",
+      "Tropicalismo",
+      "Foi ministro"
+    ],
+    "resposta": "Gilberto Gil",
+    "aceitas": [
+      "gil"
+    ]
+  },
+  {
+    "id": "tp-musica-018",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Ritmo brasileiro",
+      "Pandeiro e cavaquinho",
+      "Cartola e Noel Rosa"
+    ],
+    "resposta": "Samba",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-019",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Ritmo brasileiro",
+      "Anos cinquenta",
+      "João Gilberto"
+    ],
+    "resposta": "Bossa nova",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-020",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Guitarrista americano",
+      "Canhoto",
+      "Queimou a guitarra"
+    ],
+    "resposta": "Jimi Hendrix",
+    "aceitas": [
+      "hendrix"
+    ]
+  },
+  {
+    "id": "tp-musica-021",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cantor britânico",
+      "Pianista",
+      "Óculos extravagantes"
+    ],
+    "resposta": "Elton John",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-022",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cantor brasileiro",
+      "Chamado de Rei",
+      "Especial de Natal"
+    ],
+    "resposta": "Roberto Carlos",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-023",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Música ou banda",
+    "pistas": [
+      "Banda britânica",
+      "Freddie Mercury",
+      "Bohemian Rhapsody"
+    ],
+    "resposta": "Queen",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-024",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Música ou banda",
+    "pistas": [
+      "Banda americana",
+      "Kurt Cobain",
+      "Grunge"
+    ],
+    "resposta": "Nirvana",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-025",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Compositor austríaco",
+      "Criança prodígio",
+      "Flauta Mágica"
+    ],
+    "resposta": "Mozart",
+    "aceitas": [
+      "wolfgang amadeus mozart"
+    ]
+  },
+  {
+    "id": "tp-musica-026",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Chorão carioca",
+      "Flautista",
+      "Carinhoso"
+    ],
+    "resposta": "Pixinguinha",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-027",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Instrumento",
+      "Seis cordas",
+      "Tocado com os dedos"
+    ],
+    "resposta": "Violão",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-028",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Música ou banda",
+    "pistas": [
+      "Banda britânica",
+      "Quarteto de Liverpool",
+      "Lennon e McCartney"
+    ],
+    "resposta": "Beatles",
+    "aceitas": [
+      "the beatles",
+      "os beatles"
+    ]
+  },
+  {
+    "id": "tp-musica-029",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Compositor carioca",
+      "Também romancista",
+      "Vencedor do Jabuti"
+    ],
+    "resposta": "Chico Buarque",
+    "aceitas": [
+      "chico"
+    ]
+  },
+  {
+    "id": "tp-musica-030",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Música ou banda",
+    "pistas": [
+      "Grupo sueco",
+      "Quatro integrantes",
+      "Mamma Mia"
+    ],
+    "resposta": "ABBA",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-031",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Instrumento de sopro",
+      "Tubo prateado",
+      "Sopra de lado"
+    ],
+    "resposta": "Flauta",
+    "aceitas": [
+      "flauta transversal"
+    ]
+  },
+  {
+    "id": "tp-musica-032",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Instrumento de percussão",
+      "Couro esticado",
+      "Toca-se com baquetas"
+    ],
+    "resposta": "Tambor",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-033",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Instrumento de sopro",
+      "Inventor belga",
+      "Curvo e dourado"
+    ],
+    "resposta": "Saxofone",
+    "aceitas": [
+      "sax"
+    ]
+  },
+  {
+    "id": "tp-musica-034",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Ritmo baiano",
+      "Carnaval de Salvador",
+      "Trio elétrico"
+    ],
+    "resposta": "Axé",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-035",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Ritmo nordestino",
+      "Festa junina",
+      "Sanfona, zabumba e triângulo"
+    ],
+    "resposta": "Forró",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-036",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cantor pernambucano",
+      "Rei do Baião",
+      "Asa Branca"
+    ],
+    "resposta": "Luiz Gonzaga",
+    "aceitas": [
+      "gonzagão"
+    ]
+  },
+  {
+    "id": "tp-musica-037",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cantor carioca",
+      "Ex-vocalista do Barão Vermelho",
+      "Exagerado"
+    ],
+    "resposta": "Cazuza",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-038",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cantora paulistana",
+      "Rainha do rock brasileiro",
+      "Ex-Mutantes"
+    ],
+    "resposta": "Rita Lee",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-039",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Compositor russo",
+      "Balé O Lago dos Cisnes",
+      "Quebra-Nozes"
+    ],
+    "resposta": "Tchaikovsky",
+    "aceitas": [
+      "tchaikovski",
+      "chaikovski"
+    ]
+  },
+  {
+    "id": "tp-musica-040",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Compositor alemão",
+      "Família de músicos",
+      "Cravo bem temperado"
+    ],
+    "resposta": "Bach",
+    "aceitas": [
+      "johann sebastian bach"
+    ]
+  },
+  {
+    "id": "tp-musica-041",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Profissão",
+    "pistas": [
+      "Rege a orquestra",
+      "Usa batuta",
+      "De costas para a plateia"
+    ],
+    "resposta": "Maestro",
+    "aceitas": [
+      "regente"
+    ]
+  },
+  {
+    "id": "tp-musica-042",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Festival brasileiro",
+      "Primeira edição em 1985",
+      "Cidade do Rock"
+    ],
+    "resposta": "Rock in Rio",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-043",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cantor italiano",
+      "Tenor",
+      "Os Três Tenores"
+    ],
+    "resposta": "Pavarotti",
+    "aceitas": [
+      "luciano pavarotti"
+    ]
+  },
+  {
+    "id": "tp-musica-044",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Música ou banda",
+    "pistas": [
+      "Banda irlandesa",
+      "Vocalista Bono",
+      "Dublin"
+    ],
+    "resposta": "U2",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-045",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Sambista carioca",
+      "Mangueira",
+      "O Mundo é um Moinho"
+    ],
+    "resposta": "Cartola",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-046",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Percussão brasileira",
+      "Roda de samba",
+      "Aro com platinelas"
+    ],
+    "resposta": "Pandeiro",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-047",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "dificil",
+    "tema": "Objeto",
+    "pistas": [
+      "Instrumento de um arco",
+      "Cabaça",
+      "Acompanha a capoeira"
+    ],
+    "resposta": "Berimbau",
+    "aceitas": []
+  },
+  {
+    "id": "tp-musica-048",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cantor americano",
+      "A Voz",
+      "My Way"
+    ],
+    "resposta": "Frank Sinatra",
+    "aceitas": [
+      "sinatra"
+    ]
+  },
+  {
+    "id": "tp-musica-049",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Vocalista britânico",
+      "Bigode e dentes salientes",
+      "Líder do Queen"
+    ],
+    "resposta": "Freddie Mercury",
+    "aceitas": [
+      "mercury"
+    ]
+  },
+  {
+    "id": "tp-musica-050",
+    "tipo": "pistas",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Conjunto musical",
+      "Dezenas de músicos",
+      "Cordas, sopros e percussão"
+    ],
+    "resposta": "Orquestra",
+    "aceitas": [
+      "orquestra sinfônica"
+    ]
+  }
+]

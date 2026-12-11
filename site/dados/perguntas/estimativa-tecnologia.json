@@ -1,0 +1,137 @@
+[
+  {
+    "id": "es-tecnologia-001",
+    "tipo": "estimativa",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "enunciado": "Quantos pixels de largura tem uma tela Full HD?",
+    "resposta": 1920,
+    "unidade": "pixels"
+  },
+  {
+    "id": "es-tecnologia-002",
+    "tipo": "estimativa",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "enunciado": "Quantos pixels de largura tem uma tela 4K, a chamada Ultra HD?",
+    "resposta": 3840,
+    "unidade": "pixels"
+  },
+  {
+    "id": "es-tecnologia-003",
+    "tipo": "estimativa",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "enunciado": "Quantos kilobytes cabem num disquete de 3,5 polegadas de alta densidade?",
+    "resposta": 1440,
+    "unidade": "kilobytes"
+  },
+  {
+    "id": "es-tecnologia-004",
+    "tipo": "estimativa",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "enunciado": "Quantas toneladas pesava o ENIAC, um dos primeiros computadores do mundo?",
+    "resposta": 27,
+    "unidade": "toneladas"
+  },
+  {
+    "id": "es-tecnologia-005",
+    "tipo": "estimativa",
+    "categoria": "tecnologia",
+    "dificuldade": "dificil",
+    "enunciado": "Quantas válvulas tinha o ENIAC, um dos primeiros computadores do mundo?",
+    "resposta": 17468,
+    "unidade": "válvulas"
+  },
+  {
+    "id": "es-tecnologia-006",
+    "tipo": "estimativa",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "enunciado": "Quantos quilos pesava o Sputnik 1, o primeiro satélite artificial?",
+    "resposta": 84,
+    "unidade": "quilos"
+  },
+  {
+    "id": "es-tecnologia-007",
+    "tipo": "estimativa",
+    "categoria": "tecnologia",
+    "dificuldade": "dificil",
+    "enunciado": "A que altitude, em quilômetros, orbitam os satélites do GPS?",
+    "resposta": 20200,
+    "unidade": "km"
+  },
+  {
+    "id": "es-tecnologia-008",
+    "tipo": "estimativa",
+    "categoria": "tecnologia",
+    "dificuldade": "dificil",
+    "enunciado": "A que altitude, em quilômetros, orbita um satélite geoestacionário?",
+    "resposta": 35786,
+    "unidade": "km"
+  },
+  {
+    "id": "es-tecnologia-009",
+    "tipo": "estimativa",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "enunciado": "Quantos minutos a Estação Espacial Internacional leva para dar uma volta na Terra?",
+    "resposta": 92,
+    "unidade": "minutos"
+  },
+  {
+    "id": "es-tecnologia-010",
+    "tipo": "estimativa",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "enunciado": "Quantos centímetros de diâmetro tem um disco de vinil LP?",
+    "resposta": 30,
+    "unidade": "cm"
+  },
+  {
+    "id": "es-tecnologia-011",
+    "tipo": "estimativa",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "enunciado": "Quantas rotações por minuto gira um disco de vinil LP?",
+    "resposta": 33,
+    "unidade": "rpm"
+  },
+  {
+    "id": "es-tecnologia-012",
+    "tipo": "estimativa",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "enunciado": "A que altitude, em quilômetros, orbita o telescópio espacial Hubble?",
+    "resposta": 540,
+    "unidade": "km"
+  },
+  {
+    "id": "es-tecnologia-013",
+    "tipo": "estimativa",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "enunciado": "Quantos quadros por segundo o cinema tradicional exibe?",
+    "resposta": 24,
+    "unidade": "quadros"
+  },
+  {
+    "id": "es-tecnologia-014",
+    "tipo": "estimativa",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "enunciado": "Quantos megabytes cabem num DVD de camada simples?",
+    "resposta": 4700,
+    "unidade": "megabytes"
+  },
+  {
+    "id": "es-tecnologia-015",
+    "tipo": "estimativa",
+    "categoria": "tecnologia",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos bits tem um endereço de internet do tipo IPv6?",
+    "resposta": 128,
+    "unidade": "bits"
+  }
+]

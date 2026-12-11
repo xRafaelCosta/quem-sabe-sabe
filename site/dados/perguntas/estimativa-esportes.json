@@ -1,0 +1,137 @@
+[
+ {
+  "id": "es-esportes-001",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "enunciado": "Quantos metros de comprimento tem um campo de futebol em jogos internacionais?",
+  "resposta": 105,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-esportes-002",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Quantos centímetros de altura fica o aro da cesta de basquete?",
+  "resposta": 305,
+  "unidade": "centímetros"
+ },
+ {
+  "id": "es-esportes-003",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "A que velocidade máxima, em quilômetros por hora, Usain Bolt chegou a correr?",
+  "resposta": 44,
+  "unidade": "km/h"
+ },
+ {
+  "id": "es-esportes-004",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de comprimento tem a quadra de basquete?",
+  "resposta": 28,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-esportes-005",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros de bicicleta tem a prova de Ironman?",
+  "resposta": 180,
+  "unidade": "km"
+ },
+ {
+  "id": "es-esportes-006",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros tem a travessia a nado do Canal da Mancha, entre Inglaterra e França?",
+  "resposta": 34,
+  "unidade": "km"
+ },
+ {
+  "id": "es-esportes-007",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Quantas medalhas olímpicas ganhou o nadador Michael Phelps, somando todas as cores?",
+  "resposta": 28,
+  "unidade": "medalhas"
+ },
+ {
+  "id": "es-esportes-008",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Quantas vitórias Ayrton Senna conquistou na Fórmula 1?",
+  "resposta": 41,
+  "unidade": "vitórias"
+ },
+ {
+  "id": "es-esportes-009",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos pontos Wilt Chamberlain fez num único jogo da NBA, em 1962?",
+  "resposta": 100,
+  "unidade": "pontos"
+ },
+ {
+  "id": "es-esportes-010",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos milímetros de diâmetro tem o buraco do golfe?",
+  "resposta": 108,
+  "unidade": "milímetros"
+ },
+ {
+  "id": "es-esportes-011",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos centímetros tem a largura do gol de futebol?",
+  "resposta": 732,
+  "unidade": "centímetros"
+ },
+ {
+  "id": "es-esportes-012",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Quantos centímetros de altura fica a rede de vôlei masculino?",
+  "resposta": 243,
+  "unidade": "centímetros"
+ },
+ {
+  "id": "es-esportes-013",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "enunciado": "Quantos metros tem a maratona, a corrida de rua mais famosa?",
+  "resposta": 42195,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-esportes-014",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros tem a distância entre as bases no beisebol, aproximadamente?",
+  "resposta": 27,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-esportes-015",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "enunciado": "Quantos metros de comprimento tem a piscina olímpica?",
+  "resposta": 50,
+  "unidade": "metros"
+ }
+]

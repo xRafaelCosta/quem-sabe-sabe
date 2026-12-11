@@ -188,5 +188,385 @@
    "30° norte",
    "1° sul"
   ]
+ },
+ {
+  "id": "or-mundo-011",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Independência dos EUA",
+   "Abolição no Brasil",
+   "Fim da Segunda Guerra",
+   "Queda do Muro de Berlim"
+  ],
+  "valores": [
+   "1776",
+   "1888",
+   "1945",
+   "1989"
+  ]
+ },
+ {
+  "id": "or-mundo-012",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Do maior para o menor continente em área.",
+  "itens": [
+   "Ásia",
+   "África",
+   "América do Sul",
+   "Oceania"
+  ],
+  "valores": [
+   "44 milhões de km²",
+   "30 milhões de km²",
+   "18 milhões de km²",
+   "8,5 milhões de km²"
+  ]
+ },
+ {
+  "id": "or-mundo-013",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Da capital mais ao norte para a mais ao sul.",
+  "itens": [
+   "Reykjavik",
+   "Londres",
+   "Madri",
+   "Dacar"
+  ],
+  "valores": [
+   "64° norte",
+   "51° norte",
+   "40° norte",
+   "15° norte"
+  ]
+ },
+ {
+  "id": "or-mundo-014",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Do país mais populoso para o menos populoso.",
+  "itens": [
+   "China",
+   "Brasil",
+   "Japão",
+   "Portugal"
+  ],
+  "valores": [
+   "cerca de 1,4 bilhão",
+   "cerca de 210 milhões",
+   "cerca de 125 milhões",
+   "cerca de 10 milhões"
+  ]
+ },
+ {
+  "id": "or-mundo-015",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Do mais alto para o mais baixo, contando a base.",
+  "itens": [
+   "Torre Eiffel",
+   "Grande Pirâmide de Gizé",
+   "Estátua da Liberdade",
+   "Cristo Redentor"
+  ],
+  "valores": [
+   "cerca de 330 m",
+   "cerca de 140 m",
+   "cerca de 93 m",
+   "38 m"
+  ]
+ },
+ {
+  "id": "or-mundo-016",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Prensa de Gutenberg",
+   "Colombo na América",
+   "Primeira volta ao mundo",
+   "Revolução Francesa"
+  ],
+  "valores": [
+   "cerca de 1450",
+   "1492",
+   "1522",
+   "1789"
+  ]
+ },
+ {
+  "id": "or-mundo-017",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Pirâmide de Gizé",
+   "Coliseu de Roma",
+   "Machu Picchu",
+   "Taj Mahal"
+  ],
+  "valores": [
+   "cerca de 2500 a.C.",
+   "80 d.C.",
+   "cerca de 1450",
+   "cerca de 1650"
+  ]
+ },
+ {
+  "id": "or-mundo-018",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Do maior para o menor país em área.",
+  "itens": [
+   "Brasil",
+   "Índia",
+   "Egito",
+   "Itália"
+  ],
+  "valores": [
+   "8,5 milhões de km²",
+   "3,3 milhões de km²",
+   "1 milhão de km²",
+   "301 mil km²"
+  ]
+ },
+ {
+  "id": "or-mundo-019",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Revolução Russa",
+   "Quebra da Bolsa de Nova York",
+   "Início da Segunda Guerra",
+   "Criação da ONU"
+  ],
+  "valores": [
+   "1917",
+   "1929",
+   "1939",
+   "1945"
+  ]
+ },
+ {
+  "id": "or-mundo-020",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Do rio mais longo para o mais curto.",
+  "itens": [
+   "Nilo",
+   "Danúbio",
+   "Sena",
+   "Tâmisa"
+  ],
+  "valores": [
+   "cerca de 6.650 km",
+   "cerca de 2.850 km",
+   "777 km",
+   "346 km"
+  ]
+ },
+ {
+  "id": "or-mundo-021",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Do menor para o maior país em área.",
+  "itens": [
+   "Vaticano",
+   "Mônaco",
+   "Malta",
+   "Luxemburgo"
+  ],
+  "valores": [
+   "0,44 km²",
+   "2 km²",
+   "316 km²",
+   "2.586 km²"
+  ]
+ },
+ {
+  "id": "or-mundo-022",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Do maior para o menor deserto.",
+  "itens": [
+   "Saara",
+   "Deserto da Arábia",
+   "Gobi",
+   "Atacama"
+  ],
+  "valores": [
+   "9 milhões de km²",
+   "2,3 milhões de km²",
+   "1,3 milhão de km²",
+   "105 mil km²"
+  ]
+ },
+ {
+  "id": "or-mundo-023",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Da maior para a menor ilha em área.",
+  "itens": [
+   "Groenlândia",
+   "Madagascar",
+   "Irlanda",
+   "Sicília"
+  ],
+  "valores": [
+   "2,2 milhões de km²",
+   "587 mil km²",
+   "84 mil km²",
+   "26 mil km²"
+  ]
+ },
+ {
+  "id": "or-mundo-024",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Do mais perto para o mais longe de São Paulo, em linha reta.",
+  "itens": [
+   "Santiago",
+   "Miami",
+   "Londres",
+   "Tóquio"
+  ],
+  "valores": [
+   "cerca de 2.600 km",
+   "cerca de 6.500 km",
+   "cerca de 9.500 km",
+   "cerca de 18.500 km"
+  ]
+ },
+ {
+  "id": "or-mundo-025",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Do maior para o menor lago em área.",
+  "itens": [
+   "Lago Superior",
+   "Lago Vitória",
+   "Lago Baikal",
+   "Lago Titicaca"
+  ],
+  "valores": [
+   "82 mil km²",
+   "69 mil km²",
+   "32 mil km²",
+   "8.300 km²"
+  ]
+ },
+ {
+  "id": "or-mundo-026",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Fundação de Roma",
+   "Morte de Alexandre Magno",
+   "Inauguração do Coliseu",
+   "Coroação de Carlos Magno"
+  ],
+  "valores": [
+   "753 a.C.",
+   "323 a.C.",
+   "80 d.C.",
+   "800"
+  ]
+ },
+ {
+  "id": "or-mundo-027",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Da capital mais alta para a mais baixa em altitude.",
+  "itens": [
+   "Quito",
+   "Cidade do México",
+   "Brasília",
+   "Madri"
+  ],
+  "valores": [
+   "2.850 m",
+   "2.240 m",
+   "1.170 m",
+   "cerca de 650 m"
+  ]
+ },
+ {
+  "id": "or-mundo-028",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Da cidade mais ao norte para a mais ao sul.",
+  "itens": [
+   "Londres",
+   "Cairo",
+   "Lima",
+   "Ushuaia"
+  ],
+  "valores": [
+   "51° norte",
+   "30° norte",
+   "12° sul",
+   "55° sul"
+  ]
+ },
+ {
+  "id": "or-mundo-029",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Do continente mais populoso para o menos populoso.",
+  "itens": [
+   "Ásia",
+   "África",
+   "Europa",
+   "Oceania"
+  ],
+  "valores": [
+   "cerca de 4,7 bilhões",
+   "cerca de 1,4 bilhão",
+   "cerca de 750 milhões",
+   "cerca de 45 milhões"
+  ]
+ },
+ {
+  "id": "or-mundo-030",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Da construção mais antiga para a mais recente.",
+  "itens": [
+   "Torre Eiffel",
+   "Cristo Redentor",
+   "Ópera de Sydney",
+   "Burj Khalifa"
+  ],
+  "valores": [
+   "1889",
+   "1931",
+   "1973",
+   "2010"
+  ]
  }
 ]

@@ -1,0 +1,1062 @@
+[
+  {
+    "id": "tp-cultura-pop-001",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Personagem japonês",
+      "Amarelo",
+      "Solta raios"
+    ],
+    "resposta": "Pikachu",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-002",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Série americana",
+      "Professor de química",
+      "Walter White"
+    ],
+    "resposta": "Breaking Bad",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-003",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Herói",
+      "Fica verde",
+      "Bruce Banner"
+    ],
+    "resposta": "Hulk",
+    "aceitas": [
+      "o incrível hulk"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-004",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Detetive",
+      "Londres",
+      "Amigo Watson"
+    ],
+    "resposta": "Sherlock Holmes",
+    "aceitas": [
+      "sherlock"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-005",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Vilão",
+      "Máscara preta",
+      "Pai de Luke"
+    ],
+    "resposta": "Darth Vader",
+    "aceitas": [
+      "vader"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-006",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cantor americano",
+      "Rei do pop",
+      "Moonwalk"
+    ],
+    "resposta": "Michael Jackson",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-007",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Encanador",
+      "Bigode",
+      "Irmão de Luigi"
+    ],
+    "resposta": "Mario",
+    "aceitas": [
+      "super mario"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-008",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Seriado mexicano",
+      "Vila",
+      "Menino no barril"
+    ],
+    "resposta": "Chaves",
+    "aceitas": [
+      "el chavo"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-009",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Filme de boxe",
+      "Sylvester Stallone",
+      "Escadaria da Filadélfia"
+    ],
+    "resposta": "Rocky",
+    "aceitas": [
+      "rocky balboa"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-010",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Filme de Spielberg",
+      "Clonagem de répteis",
+      "T-Rex"
+    ],
+    "resposta": "Jurassic Park",
+    "aceitas": [
+      "parque dos dinossauros"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-011",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Animação",
+      "Brinquedos vivos",
+      "Woody e Buzz"
+    ],
+    "resposta": "Toy Story",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-012",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Apresentador",
+      "Dono de emissora",
+      "Baú da Felicidade"
+    ],
+    "resposta": "Silvio Santos",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-013",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Personagem brasileira",
+      "Coelhinho Sansão",
+      "Dentuça"
+    ],
+    "resposta": "Mônica",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-014",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Filme de 1997",
+      "Naufrágio famoso",
+      "Jack e Rose"
+    ],
+    "resposta": "Titanic",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-015",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "dificil",
+    "tema": "Personagem",
+    "pistas": [
+      "Mestre jedi",
+      "Pequeno e verde",
+      "Orelhas pontudas"
+    ],
+    "resposta": "Yoda",
+    "aceitas": [
+      "mestre yoda"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-016",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Herói da DC",
+      "Gotham City",
+      "Símbolo de morcego"
+    ],
+    "resposta": "Batman",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-017",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Herói da Marvel",
+      "Peter Parker",
+      "Lança teias"
+    ],
+    "resposta": "Homem-Aranha",
+    "aceitas": [
+      "spider-man",
+      "spiderman"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-018",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Princesa",
+      "Sapatinho de cristal",
+      "Meia-noite"
+    ],
+    "resposta": "Cinderela",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-019",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cinema mudo",
+      "Bigode e bengala",
+      "Carlitos"
+    ],
+    "resposta": "Charlie Chaplin",
+    "aceitas": [
+      "chaplin",
+      "carlitos"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-020",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "dificil",
+    "tema": "Personagem",
+    "pistas": [
+      "Criatura de fantasia",
+      "Obcecado por anel",
+      "Meu precioso"
+    ],
+    "resposta": "Gollum",
+    "aceitas": [
+      "sméagol",
+      "smeagol"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-021",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Bruxo",
+      "Óculos redondos",
+      "Escola Hogwarts"
+    ],
+    "resposta": "Harry Potter",
+    "aceitas": [
+      "harry"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-022",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Apresentadora",
+      "Loira",
+      "Rainha dos Baixinhos"
+    ],
+    "resposta": "Xuxa",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-023",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "dificil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Filme clássico",
+      "Romance de guerra",
+      "Rick e Ilsa"
+    ],
+    "resposta": "Casablanca",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-024",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "dificil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Filme de Tarantino",
+      "Travolta e Uma Thurman",
+      "Anos noventa"
+    ],
+    "resposta": "Pulp Fiction",
+    "aceitas": [
+      "tempo de violência"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-025",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Filme da Marvel",
+      "Super-heróis juntos",
+      "Thanos"
+    ],
+    "resposta": "Os Vingadores",
+    "aceitas": [
+      "avengers"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-026",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "dificil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Série médica",
+      "Médico rabugento",
+      "Bengala"
+    ],
+    "resposta": "Dr. House",
+    "aceitas": [
+      "house",
+      "doutor house"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-027",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Série da Netflix",
+      "Anos 80",
+      "Eleven e Demogorgon"
+    ],
+    "resposta": "Stranger Things",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-028",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "dificil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Filme de Hitchcock",
+      "Motel",
+      "Cena do chuveiro"
+    ],
+    "resposta": "Psicose",
+    "aceitas": [
+      "psycho"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-029",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Animação da Disney",
+      "Savana africana",
+      "Simba e Mufasa"
+    ],
+    "resposta": "O Rei Leão",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-030",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Princesa",
+      "Maçã envenenada",
+      "Sete anões"
+    ],
+    "resposta": "Branca de Neve",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-031",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "dificil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Filme de 1994",
+      "Tom Hanks",
+      "Banco de praça"
+    ],
+    "resposta": "Forrest Gump",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-032",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Menina",
+      "Coelho branco",
+      "Chapeleiro Maluco"
+    ],
+    "resposta": "Alice no País das Maravilhas",
+    "aceitas": [
+      "alice"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-033",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Herói da DC",
+      "Vem de Krypton",
+      "Capa vermelha"
+    ],
+    "resposta": "Superman",
+    "aceitas": [
+      "super-homem"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-034",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Desenho",
+      "Fundo do mar",
+      "Mora num abacaxi"
+    ],
+    "resposta": "Bob Esponja",
+    "aceitas": [
+      "spongebob"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-035",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Criado na selva",
+      "Grito famoso",
+      "Jane"
+    ],
+    "resposta": "Tarzan",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-036",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Vilão",
+      "Sorriso assustador",
+      "Inimigo do Batman"
+    ],
+    "resposta": "Coringa",
+    "aceitas": [
+      "joker"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-037",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "dificil",
+    "tema": "Personagem",
+    "pistas": [
+      "Heroína da DC",
+      "Laço da verdade",
+      "Ilha Paraíso"
+    ],
+    "resposta": "Mulher-Maravilha",
+    "aceitas": [
+      "wonder woman"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-038",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cantor americano",
+      "Rei do Rock",
+      "Cantou Hound Dog"
+    ],
+    "resposta": "Elvis Presley",
+    "aceitas": [
+      "elvis"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-039",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Família amarela",
+      "Springfield",
+      "Homer e Marge"
+    ],
+    "resposta": "Os Simpsons",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-040",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Saga espacial",
+      "Sabres de luz",
+      "Darth Vader"
+    ],
+    "resposta": "Star Wars",
+    "aceitas": [
+      "guerra nas estrelas"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-041",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "dificil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Série de zumbis",
+      "Rick Grimes",
+      "Apocalipse"
+    ],
+    "resposta": "The Walking Dead",
+    "aceitas": [
+      "walking dead"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-042",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Herói desajeitado",
+      "Marreta biônica",
+      "Vermelho e amarelo"
+    ],
+    "resposta": "Chapolin Colorado",
+    "aceitas": [
+      "chapolin"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-043",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Ficção científica",
+      "Pílula vermelha",
+      "Neo"
+    ],
+    "resposta": "Matrix",
+    "aceitas": [
+      "the matrix"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-044",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Ogro",
+      "Pântano",
+      "Amigo do Burro"
+    ],
+    "resposta": "Shrek",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-045",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "dificil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Filme de máfia",
+      "Família Corleone",
+      "Marlon Brando"
+    ],
+    "resposta": "O Poderoso Chefão",
+    "aceitas": [
+      "the godfather",
+      "godfather"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-046",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Menino que voa",
+      "Capitão Gancho",
+      "Sininho"
+    ],
+    "resposta": "Peter Pan",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-047",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Série espanhola",
+      "Assalto",
+      "Máscara de Dalí"
+    ],
+    "resposta": "La Casa de Papel",
+    "aceitas": [
+      "casa de papel"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-048",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Filme de 2009",
+      "Seres azuis",
+      "Planeta Pandora"
+    ],
+    "resposta": "Avatar",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-049",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "dificil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Série",
+      "Ilha misteriosa",
+      "Queda de avião"
+    ],
+    "resposta": "Lost",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-050",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Trilogia de fantasia",
+      "Terra Média",
+      "Frodo e Gandalf"
+    ],
+    "resposta": "O Senhor dos Anéis",
+    "aceitas": [
+      "lord of the rings"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-051",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Animação",
+      "Peixe-palhaço",
+      "Amiga Dory"
+    ],
+    "resposta": "Procurando Nemo",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-052",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Série de fantasia",
+      "Casa Stark",
+      "Dragões"
+    ],
+    "resposta": "Game of Thrones",
+    "aceitas": [
+      "got"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-053",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Série americana",
+      "Seis amigos",
+      "Central Perk"
+    ],
+    "resposta": "Friends",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-054",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Personagem de desenho",
+      "Orelhas redondas",
+      "Mascote da Disney"
+    ],
+    "resposta": "Mickey Mouse",
+    "aceitas": [
+      "mickey"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-055",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Animação da Disney",
+      "Elsa e Anna",
+      "Boneco de neve Olaf"
+    ],
+    "resposta": "Frozen",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-056",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Pato da Disney",
+      "Fala enrolado",
+      "Roupa de marinheiro"
+    ],
+    "resposta": "Donald",
+    "aceitas": [
+      "pato donald"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-057",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Cão da Disney",
+      "Anda em duas patas",
+      "Amigo do Mickey"
+    ],
+    "resposta": "Pateta",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-058",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Cachorro falante",
+      "Mistério S.A.",
+      "Adora biscoito"
+    ],
+    "resposta": "Scooby-Doo",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-059",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Desenho clássico",
+      "Gato e rato",
+      "Perseguições sem fim"
+    ],
+    "resposta": "Tom e Jerry",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-060",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Personagem brasileiro",
+      "Troca R por L",
+      "Cinco fios de cabelo"
+    ],
+    "resposta": "Cebolinha",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-061",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Herói da Marvel",
+      "Escudo redondo",
+      "Super-soldado dos anos 40"
+    ],
+    "resposta": "Capitão América",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-062",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Herói da Marvel",
+      "Deus do trovão",
+      "Martelo Mjölnir"
+    ],
+    "resposta": "Thor",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-063",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "dificil",
+    "tema": "Personagem",
+    "pistas": [
+      "Mutante dos X-Men",
+      "Garras de adamantium",
+      "Hugh Jackman"
+    ],
+    "resposta": "Wolverine",
+    "aceitas": [
+      "logan"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-064",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "dificil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Anime japonês",
+      "Sete esferas",
+      "Goku e Vegeta"
+    ],
+    "resposta": "Dragon Ball",
+    "aceitas": [
+      "dragon ball z",
+      "dbz"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-065",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "dificil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Anime dos anos 90",
+      "Armaduras de bronze",
+      "Seiya e Shiryu"
+    ],
+    "resposta": "Cavaleiros do Zodíaco",
+    "aceitas": [
+      "saint seiya"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-066",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Arqueólogo aventureiro",
+      "Chicote e chapéu",
+      "Harrison Ford"
+    ],
+    "resposta": "Indiana Jones",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-067",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Filme de Spielberg",
+      "Visitante de outro planeta",
+      "Quer telefonar para casa"
+    ],
+    "resposta": "E.T.",
+    "aceitas": [
+      "o extraterrestre"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-068",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Boneca famosa",
+      "Namorado Ken",
+      "Mundo cor-de-rosa"
+    ],
+    "resposta": "Barbie",
+    "aceitas": []
+  },
+  {
+    "id": "tp-cultura-pop-069",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Conto de fadas",
+      "Cesta para a vovó",
+      "Lobo mau"
+    ],
+    "resposta": "Chapeuzinho Vermelho",
+    "aceitas": [
+      "chapeuzinho"
+    ]
+  },
+  {
+    "id": "tp-cultura-pop-070",
+    "tipo": "pistas",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Humorístico brasileiro",
+      "Quarteto de comediantes",
+      "Didi e Mussum"
+    ],
+    "resposta": "Os Trapalhões",
+    "aceitas": []
+  }
+]

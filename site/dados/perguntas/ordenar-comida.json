@@ -1,0 +1,287 @@
+[
+  {
+    "id": "or-comida-001",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "enunciado": "Do primeiro para o último no calendário, pela comida típica.",
+    "itens": [
+      "Lentilha no Ano-Novo",
+      "Ovo na Páscoa",
+      "Canjica na festa junina",
+      "Panetone no Natal"
+    ],
+    "valores": [
+      "Janeiro",
+      "Março ou abril",
+      "Junho",
+      "Dezembro"
+    ]
+  },
+  {
+    "id": "or-comida-002",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "enunciado": "Da menor para a maior medida de cozinha.",
+    "itens": [
+      "Pitada",
+      "Colher de chá",
+      "Colher de sopa",
+      "Xícara de chá"
+    ],
+    "valores": [
+      "Menos de 1 ml",
+      "5 ml",
+      "15 ml",
+      "240 ml"
+    ]
+  },
+  {
+    "id": "or-comida-003",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "enunciado": "Da temperatura mais baixa para a mais alta.",
+    "itens": [
+      "Freezer",
+      "Geladeira",
+      "Água fervendo",
+      "Forno médio"
+    ],
+    "valores": [
+      "-18 °C",
+      "Cerca de 4 °C",
+      "100 °C",
+      "180 °C"
+    ]
+  },
+  {
+    "id": "or-comida-004",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "enunciado": "Da menor para a maior fruta, pelo peso.",
+    "itens": [
+      "Uva",
+      "Laranja",
+      "Abacaxi",
+      "Melancia"
+    ],
+    "valores": [
+      "Cerca de 5 g",
+      "Cerca de 200 g",
+      "Cerca de 1,5 kg",
+      "Cerca de 8 kg"
+    ]
+  },
+  {
+    "id": "or-comida-005",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "enunciado": "Do prato típico do estado mais ao norte para o mais ao sul.",
+    "itens": [
+      "Tacacá",
+      "Acarajé",
+      "Pão de queijo",
+      "Barreado"
+    ],
+    "valores": [
+      "Pará",
+      "Bahia",
+      "Minas Gerais",
+      "Paraná"
+    ]
+  },
+  {
+    "id": "or-comida-006",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "enunciado": "Na ordem de preparo, do trigo ao pão.",
+    "itens": [
+      "Plantio do trigo",
+      "Colheita",
+      "Moagem em farinha",
+      "Assar o pão"
+    ],
+    "valores": [
+      "1º passo",
+      "2º passo",
+      "3º passo",
+      "4º passo"
+    ]
+  },
+  {
+    "id": "or-comida-007",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "enunciado": "Na ordem em que são servidos num jantar.",
+    "itens": [
+      "Entrada",
+      "Prato principal",
+      "Sobremesa",
+      "Cafezinho"
+    ],
+    "valores": [
+      "Primeiro",
+      "Segundo",
+      "Terceiro",
+      "Último"
+    ]
+  },
+  {
+    "id": "or-comida-008",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "dificil",
+    "enunciado": "Do alimento menos calórico para o mais calórico, em 100 g.",
+    "itens": [
+      "Pepino",
+      "Banana",
+      "Queijo parmesão",
+      "Amendoim"
+    ],
+    "valores": [
+      "Cerca de 15 kcal",
+      "Cerca de 90 kcal",
+      "Cerca de 430 kcal",
+      "Cerca de 570 kcal"
+    ]
+  },
+  {
+    "id": "or-comida-009",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "dificil",
+    "enunciado": "Do menor para o maior ovo, pelo peso.",
+    "itens": [
+      "Ovo de codorna",
+      "Ovo de galinha",
+      "Ovo de ganso",
+      "Ovo de avestruz"
+    ],
+    "valores": [
+      "Cerca de 10 g",
+      "Cerca de 60 g",
+      "Cerca de 150 g",
+      "Cerca de 1,4 kg"
+    ]
+  },
+  {
+    "id": "or-comida-010",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "enunciado": "Do menor para o maior volume de bebida.",
+    "itens": [
+      "Xícara de cafezinho",
+      "Copo americano",
+      "Lata de refrigerante",
+      "Garrafa PET grande"
+    ],
+    "valores": [
+      "Cerca de 50 ml",
+      "Cerca de 190 ml",
+      "350 ml",
+      "2.000 ml"
+    ]
+  },
+  {
+    "id": "or-comida-011",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "dificil",
+    "enunciado": "Do mais antigo para o mais recente.",
+    "itens": [
+      "Coca-Cola",
+      "M&M's",
+      "Big Mac",
+      "Red Bull"
+    ],
+    "valores": [
+      "1886",
+      "1941",
+      "1967",
+      "1987"
+    ]
+  },
+  {
+    "id": "or-comida-012",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "enunciado": "Da menor para a maior unidade de peso.",
+    "itens": [
+      "Grama",
+      "Quilo",
+      "Arroba",
+      "Tonelada"
+    ],
+    "valores": [
+      "1 g",
+      "1.000 g",
+      "Cerca de 15 kg",
+      "1.000 kg"
+    ]
+  },
+  {
+    "id": "or-comida-013",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "enunciado": "Na ordem do caminho do café, do grão à xícara.",
+    "itens": [
+      "Colheita dos grãos",
+      "Torra",
+      "Moagem",
+      "Coador com água quente"
+    ],
+    "valores": [
+      "1º passo",
+      "2º passo",
+      "3º passo",
+      "4º passo"
+    ]
+  },
+  {
+    "id": "or-comida-014",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "enunciado": "Na ordem do caminho do chocolate, do cacau à barra.",
+    "itens": [
+      "Colheita do cacau",
+      "Fermentação das sementes",
+      "Torra e moagem",
+      "Moldagem da barra"
+    ],
+    "valores": [
+      "1º passo",
+      "2º passo",
+      "3º passo",
+      "4º passo"
+    ]
+  },
+  {
+    "id": "or-comida-015",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "enunciado": "Do mais leve para o mais pesado, no mercado.",
+    "itens": [
+      "Ovo",
+      "Pacote de açúcar",
+      "Pacote de arroz",
+      "Saco de farinha de trigo"
+    ],
+    "valores": [
+      "Cerca de 60 g",
+      "1 kg",
+      "5 kg",
+      "25 kg"
+    ]
+  }
+]

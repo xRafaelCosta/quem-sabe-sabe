@@ -297,5 +297,447 @@
     "aceitas": [
       "padeira"
     ]
+  },
+  {
+    "id": "tp-comida-021",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "dificil",
+    "tema": "Comida",
+    "pistas": [
+      "Nordeste",
+      "Arroz e feijão-de-corda",
+      "Queijo coalho"
+    ],
+    "resposta": "Baião de dois",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-022",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Minas Gerais",
+      "Queijo",
+      "Assado no forno"
+    ],
+    "resposta": "Pão de queijo",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-023",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Carne com creme",
+      "Creme de leite",
+      "Batata palha"
+    ],
+    "resposta": "Estrogonofe",
+    "aceitas": [
+      "strogonoff",
+      "stroganoff",
+      "estrogonofe de carne",
+      "estrogonofe de frango"
+    ]
+  },
+  {
+    "id": "tp-comida-024",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Doce de festa",
+      "Coco",
+      "Cravo no topo"
+    ],
+    "resposta": "Beijinho",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-025",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Bebida branca",
+      "Vem da vaca",
+      "Caixinha ou saquinho"
+    ],
+    "resposta": "Leite",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-026",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Doce natural",
+      "Dourado",
+      "Feito por abelhas"
+    ],
+    "resposta": "Mel",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-027",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Capixaba ou baiana",
+      "Peixe e dendê",
+      "Panela de barro"
+    ],
+    "resposta": "Moqueca",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-028",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Padaria",
+      "Crocante por fora",
+      "Com manteiga"
+    ],
+    "resposta": "Pão francês",
+    "aceitas": [
+      "pãozinho",
+      "pão de sal",
+      "pão careca"
+    ]
+  },
+  {
+    "id": "tp-comida-029",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Peixe",
+      "Seco e salgado",
+      "Ceia de Páscoa"
+    ],
+    "resposta": "Bacalhau",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-030",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Fruta",
+      "Casca amarela",
+      "Vem em cacho"
+    ],
+    "resposta": "Banana",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-031",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Massa italiana",
+      "Feita de batata",
+      "Tradição do dia 29"
+    ],
+    "resposta": "Nhoque",
+    "aceitas": [
+      "gnocchi"
+    ]
+  },
+  {
+    "id": "tp-comida-032",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Festa de aniversário",
+      "Tem velinhas",
+      "Massa assada"
+    ],
+    "resposta": "Bolo",
+    "aceitas": [
+      "bolo de aniversário"
+    ]
+  },
+  {
+    "id": "tp-comida-033",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Salada",
+      "Vermelho",
+      "Base do ketchup"
+    ],
+    "resposta": "Tomate",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-034",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Café da manhã",
+      "Casca frágil",
+      "Gema e clara"
+    ],
+    "resposta": "Ovo",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-035",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Petisco de bar",
+      "Pele de porco",
+      "Frito e crocante"
+    ],
+    "resposta": "Torresmo",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-036",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Lanche",
+      "Pão e salsicha",
+      "Mostarda e ketchup"
+    ],
+    "resposta": "Cachorro-quente",
+    "aceitas": [
+      "hot dog",
+      "hotdog"
+    ]
+  },
+  {
+    "id": "tp-comida-037",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Sobremesa gelada",
+      "Casquinha",
+      "Vários sabores"
+    ],
+    "resposta": "Sorvete",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-038",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "dificil",
+    "tema": "Comida",
+    "pistas": [
+      "Pasta verde",
+      "Arde no nariz",
+      "Acompanha sushi"
+    ],
+    "resposta": "Wasabi",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-039",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Fruta de verão",
+      "Casca verde",
+      "Polpa vermelha"
+    ],
+    "resposta": "Melancia",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-040",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Sobremesa",
+      "Leite condensado",
+      "Calda de caramelo"
+    ],
+    "resposta": "Pudim",
+    "aceitas": [
+      "pudim de leite"
+    ]
+  },
+  {
+    "id": "tp-comida-041",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "dificil",
+    "tema": "Comida",
+    "pistas": [
+      "Prato baiano",
+      "Camarão e amendoim",
+      "Azeite de dendê"
+    ],
+    "resposta": "Vatapá",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-042",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Nordeste",
+      "Flocão de milho",
+      "Cozido no vapor"
+    ],
+    "resposta": "Cuscuz",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-043",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Nordeste",
+      "Caldo de cana",
+      "Bloco duro"
+    ],
+    "resposta": "Rapadura",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-044",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Prato diário",
+      "Grão branco",
+      "Com feijão"
+    ],
+    "resposta": "Arroz",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-045",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Festa junina",
+      "Amendoim moído",
+      "Esfarela fácil"
+    ],
+    "resposta": "Paçoca",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-046",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "dificil",
+    "tema": "Comida",
+    "pistas": [
+      "Doce de Natal",
+      "Pão amanhecido",
+      "Fritura com canela"
+    ],
+    "resposta": "Rabanada",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-047",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "dificil",
+    "tema": "Comida",
+    "pistas": [
+      "Festa junina",
+      "Milho branco",
+      "Leite e canela"
+    ],
+    "resposta": "Canjica",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-048",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Drinque brasileiro",
+      "Cachaça",
+      "Limão e açúcar"
+    ],
+    "resposta": "Caipirinha",
+    "aceitas": [
+      "caipirinha de limão"
+    ]
+  },
+  {
+    "id": "tp-comida-049",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Bebida alcoólica",
+      "Espuma",
+      "Feita de cevada"
+    ],
+    "resposta": "Cerveja",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-050",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Origem árabe",
+      "Trigo e carne",
+      "Frito em bolinho"
+    ],
+    "resposta": "Quibe",
+    "aceitas": [
+      "kibe"
+    ]
   }
 ]

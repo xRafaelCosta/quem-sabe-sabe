@@ -1,0 +1,572 @@
+[
+ {
+  "id": "or-ciencia-001",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Do mais perto para o mais longe do Sol.",
+  "itens": [
+   "Vênus",
+   "Terra",
+   "Júpiter",
+   "Netuno"
+  ],
+  "valores": [
+   "108 milhões de km",
+   "150 milhões de km",
+   "778 milhões de km",
+   "4,5 bilhões de km"
+  ]
+ },
+ {
+  "id": "or-ciencia-002",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do mais rápido para o mais lento.",
+  "itens": [
+   "Guepardo",
+   "Cavalo galopando",
+   "Ser humano correndo",
+   "Tartaruga terrestre"
+  ],
+  "valores": [
+   "cerca de 110 km/h",
+   "cerca de 70 km/h",
+   "cerca de 40 km/h",
+   "menos de 1 km/h"
+  ]
+ },
+ {
+  "id": "or-ciencia-003",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Do menor para o maior número atômico.",
+  "itens": [
+   "Hidrogênio",
+   "Carbono",
+   "Ferro",
+   "Ouro"
+  ],
+  "valores": [
+   "1",
+   "6",
+   "26",
+   "79"
+  ]
+ },
+ {
+  "id": "or-ciencia-004",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do maior para o menor osso do corpo.",
+  "itens": [
+   "Fêmur",
+   "Úmero",
+   "Clavícula",
+   "Estribo (no ouvido)"
+  ],
+  "valores": [
+   "cerca de 48 cm",
+   "cerca de 32 cm",
+   "cerca de 15 cm",
+   "cerca de 3 mm"
+  ]
+ },
+ {
+  "id": "or-ciencia-005",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Da temperatura mais baixa para a mais alta.",
+  "itens": [
+   "Zero absoluto",
+   "Água congelando",
+   "Corpo humano",
+   "Água fervendo"
+  ],
+  "valores": [
+   "-273 °C",
+   "0 °C",
+   "36,5 °C",
+   "100 °C"
+  ]
+ },
+ {
+  "id": "or-ciencia-006",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Da gestação mais longa para a mais curta.",
+  "itens": [
+   "Elefante",
+   "Girafa",
+   "Ser humano",
+   "Cachorro"
+  ],
+  "valores": [
+   "22 meses",
+   "15 meses",
+   "9 meses",
+   "2 meses"
+  ]
+ },
+ {
+  "id": "or-ciencia-007",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do que vive mais para o que vive menos.",
+  "itens": [
+   "Tartaruga-gigante",
+   "Elefante",
+   "Cavalo",
+   "Cachorro"
+  ],
+  "valores": [
+   "cerca de 150 anos",
+   "cerca de 70 anos",
+   "cerca de 25 anos",
+   "cerca de 13 anos"
+  ]
+ },
+ {
+  "id": "or-ciencia-008",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Formação da Terra",
+   "Primeiros animais",
+   "Fim dos dinossauros",
+   "Surgimento do Homo sapiens"
+  ],
+  "valores": [
+   "4,5 bilhões de anos",
+   "cerca de 600 milhões de anos",
+   "66 milhões de anos",
+   "cerca de 300 mil anos"
+  ]
+ },
+ {
+  "id": "or-ciencia-009",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Do cientista mais velho para o mais novo, pelo nascimento.",
+  "itens": [
+   "Galileu Galilei",
+   "Charles Darwin",
+   "Marie Curie",
+   "Albert Einstein"
+  ],
+  "valores": [
+   "1564",
+   "1809",
+   "1867",
+   "1879"
+  ]
+ },
+ {
+  "id": "or-ciencia-010",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Da descoberta mais antiga para a mais recente.",
+  "itens": [
+   "Leis de Newton",
+   "Origem das Espécies",
+   "Descoberta dos raios X",
+   "Relatividade restrita"
+  ],
+  "valores": [
+   "1687",
+   "1859",
+   "1895",
+   "1905"
+  ]
+ },
+ {
+  "id": "or-ciencia-011",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Do maior para o menor planeta em diâmetro.",
+  "itens": [
+   "Júpiter",
+   "Saturno",
+   "Netuno",
+   "Terra"
+  ],
+  "valores": [
+   "143 mil km",
+   "120 mil km",
+   "49 mil km",
+   "12,7 mil km"
+  ]
+ },
+ {
+  "id": "or-ciencia-012",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do dia mais curto para o mais longo (uma volta completa).",
+  "itens": [
+   "Júpiter",
+   "Terra",
+   "Mercúrio",
+   "Vênus"
+  ],
+  "valores": [
+   "cerca de 10 horas",
+   "24 horas",
+   "cerca de 59 dias",
+   "243 dias"
+  ]
+ },
+ {
+  "id": "or-ciencia-013",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Do ano mais curto para o mais longo.",
+  "itens": [
+   "Mercúrio",
+   "Vênus",
+   "Terra",
+   "Marte"
+  ],
+  "valores": [
+   "88 dias",
+   "225 dias",
+   "365 dias",
+   "687 dias"
+  ]
+ },
+ {
+  "id": "or-ciencia-014",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do maior para o menor animal marinho em comprimento.",
+  "itens": [
+   "Baleia-azul",
+   "Cachalote",
+   "Orca",
+   "Golfinho-nariz-de-garrafa"
+  ],
+  "valores": [
+   "até 30 m",
+   "até 16 m",
+   "até 9 m",
+   "cerca de 3 m"
+  ]
+ },
+ {
+  "id": "or-ciencia-015",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Do coração que bate mais rápido para o mais lento.",
+  "itens": [
+   "Beija-flor",
+   "Gato",
+   "Ser humano",
+   "Elefante"
+  ],
+  "valores": [
+   "cerca de 1.200 por minuto",
+   "cerca de 140 por minuto",
+   "cerca de 70 por minuto",
+   "cerca de 30 por minuto"
+  ]
+ },
+ {
+  "id": "or-ciencia-016",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do mineral menos duro para o mais duro (escala de Mohs).",
+  "itens": [
+   "Talco",
+   "Calcita",
+   "Quartzo",
+   "Diamante"
+  ],
+  "valores": [
+   "1",
+   "3",
+   "7",
+   "10"
+  ]
+ },
+ {
+  "id": "or-ciencia-017",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do mais ácido para o mais básico.",
+  "itens": [
+   "Suco de limão",
+   "Café",
+   "Água pura",
+   "Água sanitária"
+  ],
+  "valores": [
+   "pH 2",
+   "pH 5",
+   "pH 7",
+   "pH 12"
+  ]
+ },
+ {
+  "id": "or-ciencia-018",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Do período geológico mais antigo para o mais recente.",
+  "itens": [
+   "Período Cambriano",
+   "Período Carbonífero",
+   "Período Jurássico",
+   "Período Cretáceo"
+  ],
+  "valores": [
+   "há 540 milhões de anos",
+   "há 360 milhões de anos",
+   "há 200 milhões de anos",
+   "há 145 milhões de anos"
+  ]
+ },
+ {
+  "id": "or-ciencia-019",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Do mais lento para o mais rápido.",
+  "itens": [
+   "Carro de Fórmula 1",
+   "Avião comercial",
+   "Som no ar",
+   "Luz"
+  ],
+  "valores": [
+   "cerca de 350 km/h",
+   "cerca de 900 km/h",
+   "1.235 km/h",
+   "1,08 bilhão de km/h"
+  ]
+ },
+ {
+  "id": "or-ciencia-020",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Na ordem das fases da vida da borboleta.",
+  "itens": [
+   "Ovo",
+   "Lagarta",
+   "Crisálida",
+   "Borboleta adulta"
+  ],
+  "valores": [
+   "1ª fase",
+   "2ª fase",
+   "3ª fase",
+   "4ª fase"
+  ]
+ },
+ {
+  "id": "or-ciencia-021",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Na ordem do ciclo da água.",
+  "itens": [
+   "Evaporação",
+   "Condensação",
+   "Precipitação",
+   "Escoamento"
+  ],
+  "valores": [
+   "a água sobe",
+   "forma as nuvens",
+   "cai como chuva",
+   "volta aos rios"
+  ]
+ },
+ {
+  "id": "or-ciencia-022",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Na ordem do caminho do alimento no corpo.",
+  "itens": [
+   "Boca",
+   "Esôfago",
+   "Estômago",
+   "Intestino delgado"
+  ],
+  "valores": [
+   "mastigação",
+   "tubo de passagem",
+   "ácido e enzimas",
+   "absorve os nutrientes"
+  ]
+ },
+ {
+  "id": "or-ciencia-023",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Do átomo mais leve para o mais pesado.",
+  "itens": [
+   "Hélio",
+   "Oxigênio",
+   "Ferro",
+   "Chumbo"
+  ],
+  "valores": [
+   "massa 4",
+   "massa 16",
+   "massa 56",
+   "massa 207"
+  ]
+ },
+ {
+  "id": "or-ciencia-024",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Do material menos denso para o mais denso.",
+  "itens": [
+   "Ar",
+   "Água",
+   "Ferro",
+   "Ouro"
+  ],
+  "valores": [
+   "0,001 g/cm³",
+   "1 g/cm³",
+   "7,9 g/cm³",
+   "19,3 g/cm³"
+  ]
+ },
+ {
+  "id": "or-ciencia-025",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do órgão mais pesado para o mais leve.",
+  "itens": [
+   "Fígado",
+   "Coração",
+   "Rim",
+   "Tireoide"
+  ],
+  "valores": [
+   "cerca de 1,5 kg",
+   "cerca de 300 g",
+   "cerca de 150 g",
+   "cerca de 20 g"
+  ]
+ },
+ {
+  "id": "or-ciencia-026",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do acontecimento mais antigo para o mais recente.",
+  "itens": [
+   "Big Bang",
+   "Formação do Sistema Solar",
+   "Vida mais antiga na Terra",
+   "Primeiros dinossauros"
+  ],
+  "valores": [
+   "13,8 bilhões de anos",
+   "4,6 bilhões de anos",
+   "cerca de 3,5 bilhões de anos",
+   "cerca de 230 milhões de anos"
+  ]
+ },
+ {
+  "id": "or-ciencia-027",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Primeira vacina (varíola)",
+   "Anestesia com éter",
+   "Descoberta da penicilina",
+   "Transplante de coração"
+  ],
+  "valores": [
+   "1796",
+   "1846",
+   "1928",
+   "1967"
+  ]
+ },
+ {
+  "id": "or-ciencia-028",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Do lugar mais fundo para o mais raso.",
+  "itens": [
+   "Fossa das Marianas",
+   "Naufrágio do Titanic",
+   "Mergulho recreativo (limite)",
+   "Piscina olímpica"
+  ],
+  "valores": [
+   "cerca de 11.000 m",
+   "cerca de 3.800 m",
+   "40 m",
+   "2 m"
+  ]
+ },
+ {
+  "id": "or-ciencia-029",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do mais perto para o mais longe, pelo tempo que a luz leva.",
+  "itens": [
+   "Lua",
+   "Sol",
+   "Próxima Centauri",
+   "Centro da Via Láctea"
+  ],
+  "valores": [
+   "1,3 segundo",
+   "8 minutos",
+   "4,2 anos",
+   "26 mil anos"
+  ]
+ },
+ {
+  "id": "or-ciencia-030",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Do menor para o maior.",
+  "itens": [
+   "Átomo",
+   "Vírus",
+   "Bactéria",
+   "Glóbulo vermelho"
+  ],
+  "valores": [
+   "0,1 nanômetro",
+   "cerca de 100 nanômetros",
+   "cerca de 2 micrômetros",
+   "cerca de 7 micrômetros"
+  ]
+ }
+]

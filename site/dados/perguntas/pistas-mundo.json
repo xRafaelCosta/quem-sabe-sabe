@@ -1,0 +1,691 @@
+[
+  {
+    "id": "tp-mundo-001",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Ásia",
+      "Rio Ganges",
+      "Capital Nova Délhi"
+    ],
+    "resposta": "Índia",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-002",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Fronteira EUA-Canadá",
+      "Queda d'água",
+      "Lua de mel"
+    ],
+    "resposta": "Cataratas do Niágara",
+    "aceitas": [
+      "niágara",
+      "cataratas niágara"
+    ]
+  },
+  {
+    "id": "tp-mundo-003",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Rio",
+      "África",
+      "Cruza o Egito"
+    ],
+    "resposta": "Rio Nilo",
+    "aceitas": [
+      "nilo"
+    ]
+  },
+  {
+    "id": "tp-mundo-004",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "América do Norte",
+      "Pirâmides maias",
+      "Tacos e tequila"
+    ],
+    "resposta": "México",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-005",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Muito salgado",
+      "Dá para boiar",
+      "Oriente Médio"
+    ],
+    "resposta": "Mar Morto",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-006",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Monumento asiático",
+      "Mausoléu de mármore",
+      "Homenagem à esposa"
+    ],
+    "resposta": "Taj Mahal",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-007",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Continente",
+      "Gelo o ano todo",
+      "Polo Sul"
+    ],
+    "resposta": "Antártida",
+    "aceitas": [
+      "antártica"
+    ]
+  },
+  {
+    "id": "tp-mundo-008",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Construção milenar",
+      "Ásia",
+      "Protegia contra invasões"
+    ],
+    "resposta": "Muralha da China",
+    "aceitas": [
+      "grande muralha",
+      "grande muralha da china"
+    ]
+  },
+  {
+    "id": "tp-mundo-009",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "dificil",
+    "tema": "Lugar",
+    "pistas": [
+      "México",
+      "Pirâmide maia",
+      "Península de Yucatán"
+    ],
+    "resposta": "Chichén Itzá",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-010",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Capital europeia",
+      "Cidade luz",
+      "Rio Sena"
+    ],
+    "resposta": "Paris",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-011",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Montanha",
+      "Himalaia",
+      "Mais alta do mundo"
+    ],
+    "resposta": "Monte Everest",
+    "aceitas": [
+      "everest"
+    ]
+  },
+  {
+    "id": "tp-mundo-012",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Cidade americana",
+      "Apelido Big Apple",
+      "Times Square"
+    ],
+    "resposta": "Nova York",
+    "aceitas": [
+      "new york",
+      "nyc"
+    ]
+  },
+  {
+    "id": "tp-mundo-013",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Maravilha antiga",
+      "Túmulos de faraós",
+      "Esfinge por perto"
+    ],
+    "resposta": "Pirâmides do Egito",
+    "aceitas": [
+      "pirâmides de Gizé",
+      "pirâmides de Giza",
+      "pirâmides"
+    ]
+  },
+  {
+    "id": "tp-mundo-014",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Ásia",
+      "Capital Pequim",
+      "Pandas"
+    ],
+    "resposta": "China",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-015",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Oceania",
+      "Cangurus e coalas",
+      "Capital Camberra"
+    ],
+    "resposta": "Austrália",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-016",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "dificil",
+    "tema": "Lugar",
+    "pistas": [
+      "Arquipélago",
+      "Estado americano",
+      "Colar de flores"
+    ],
+    "resposta": "Havaí",
+    "aceitas": [
+      "hawaii",
+      "hawai"
+    ]
+  },
+  {
+    "id": "tp-mundo-017",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Ásia",
+      "Arquipélago",
+      "Terra do sol nascente"
+    ],
+    "resposta": "Japão",
+    "aceitas": [
+      "nippon"
+    ]
+  },
+  {
+    "id": "tp-mundo-018",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Itália",
+      "Anfiteatro antigo",
+      "Lutas de gladiadores"
+    ],
+    "resposta": "Coliseu",
+    "aceitas": [
+      "coliseu de roma",
+      "colosseum"
+    ]
+  },
+  {
+    "id": "tp-mundo-019",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "dificil",
+    "tema": "Lugar",
+    "pistas": [
+      "Ilha africana",
+      "Oceano Índico",
+      "Lêmures"
+    ],
+    "resposta": "Madagascar",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-020",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Peru",
+      "Cidade inca",
+      "Nos Andes"
+    ],
+    "resposta": "Machu Picchu",
+    "aceitas": [
+      "macchu picchu",
+      "machu pichu"
+    ]
+  },
+  {
+    "id": "tp-mundo-021",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Nova York",
+      "Presente da França",
+      "Tocha na mão"
+    ],
+    "resposta": "Estátua da Liberdade",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-022",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "América do Norte",
+      "Cinquenta estados",
+      "Capital Washington"
+    ],
+    "resposta": "Estados Unidos",
+    "aceitas": [
+      "eua",
+      "usa",
+      "estados unidos da américa"
+    ]
+  },
+  {
+    "id": "tp-mundo-023",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Edifício icônico",
+      "Teto parece velas",
+      "Fica na Austrália"
+    ],
+    "resposta": "Ópera de Sydney",
+    "aceitas": [
+      "opera house",
+      "sydney opera house"
+    ]
+  },
+  {
+    "id": "tp-mundo-024",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "dificil",
+    "tema": "Lugar",
+    "pistas": [
+      "Principado",
+      "Fórmula 1",
+      "Cassino de Monte Carlo"
+    ],
+    "resposta": "Mônaco",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-025",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Cidade-estado",
+      "Menor país do mundo",
+      "Sede da Igreja Católica"
+    ],
+    "resposta": "Vaticano",
+    "aceitas": [
+      "cidade do vaticano"
+    ]
+  },
+  {
+    "id": "tp-mundo-026",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "América do Sul",
+      "Vizinho brasileiro",
+      "Capital Buenos Aires"
+    ],
+    "resposta": "Argentina",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-027",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Relógio famoso",
+      "Torre do Parlamento",
+      "Sino gigante"
+    ],
+    "resposta": "Big Ben",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-028",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "América do Norte",
+      "Folha de bordo",
+      "Capital Ottawa"
+    ],
+    "resposta": "Canadá",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-029",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Eurásia",
+      "Maior país do mundo",
+      "Capital Moscou"
+    ],
+    "resposta": "Rússia",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-030",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "dificil",
+    "tema": "Lugar",
+    "pistas": [
+      "Camboja",
+      "Templo gigante",
+      "Sudeste asiático"
+    ],
+    "resposta": "Angkor Wat",
+    "aceitas": [
+      "angkor"
+    ]
+  },
+  {
+    "id": "tp-mundo-031",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "dificil",
+    "tema": "Lugar",
+    "pistas": [
+      "África",
+      "Montanha",
+      "Tanzânia"
+    ],
+    "resposta": "Quilimanjaro",
+    "aceitas": [
+      "kilimanjaro",
+      "kilimandjaro"
+    ]
+  },
+  {
+    "id": "tp-mundo-032",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Deserto",
+      "África",
+      "Maior deserto quente"
+    ],
+    "resposta": "Saara",
+    "aceitas": [
+      "sahara",
+      "deserto do saara"
+    ]
+  },
+  {
+    "id": "tp-mundo-033",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Inglaterra",
+      "Pedras gigantes",
+      "Círculo pré-histórico"
+    ],
+    "resposta": "Stonehenge",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-034",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Europa",
+      "Colonizou o Brasil",
+      "Capital Lisboa"
+    ],
+    "resposta": "Portugal",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-035",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Cidade americana",
+      "Cassinos",
+      "Deserto de Nevada"
+    ],
+    "resposta": "Las Vegas",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-036",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "dificil",
+    "tema": "Lugar",
+    "pistas": [
+      "Jordânia",
+      "Cidade rosa",
+      "Esculpida na rocha"
+    ],
+    "resposta": "Petra",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-037",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Monumento",
+      "Feita de ferro",
+      "Cartão-postal francês"
+    ],
+    "resposta": "Torre Eiffel",
+    "aceitas": [
+      "eiffel"
+    ]
+  },
+  {
+    "id": "tp-mundo-038",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Arizona",
+      "Rio Colorado",
+      "Garganta gigante"
+    ],
+    "resposta": "Grand Canyon",
+    "aceitas": [
+      "grand canion",
+      "grande cânion",
+      "grande canyon"
+    ]
+  },
+  {
+    "id": "tp-mundo-039",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Monumento italiano",
+      "Cidade toscana",
+      "Está inclinada"
+    ],
+    "resposta": "Torre de Pisa",
+    "aceitas": [
+      "torre inclinada de pisa"
+    ]
+  },
+  {
+    "id": "tp-mundo-040",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "dificil",
+    "tema": "Lugar",
+    "pistas": [
+      "Grécia",
+      "Colunas de mármore",
+      "Acrópole"
+    ],
+    "resposta": "Partenon",
+    "aceitas": [
+      "parthenon"
+    ]
+  },
+  {
+    "id": "tp-mundo-041",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Europa",
+      "Formato de bota",
+      "Capital é Roma"
+    ],
+    "resposta": "Itália",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-042",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "dificil",
+    "tema": "Lugar",
+    "pistas": [
+      "Europa",
+      "Vulcões e gêiseres",
+      "Aurora boreal"
+    ],
+    "resposta": "Islândia",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-043",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Maior massa de água",
+      "Entre Ásia e Américas",
+      "Nome significa calmo"
+    ],
+    "resposta": "Oceano Pacífico",
+    "aceitas": [
+      "pacífico"
+    ]
+  },
+  {
+    "id": "tp-mundo-044",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Itália",
+      "Canais",
+      "Gôndolas"
+    ],
+    "resposta": "Veneza",
+    "aceitas": []
+  },
+  {
+    "id": "tp-mundo-045",
+    "tipo": "pistas",
+    "categoria": "mundo",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Capital europeia",
+      "Rio Tâmisa",
+      "Palácio de Buckingham"
+    ],
+    "resposta": "Londres",
+    "aceitas": []
+  }
+]

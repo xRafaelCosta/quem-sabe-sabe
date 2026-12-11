@@ -1,13 +1,45 @@
 {
-  "total": 1457,
+  "total": 2995,
   "arquivos": [
     {
       "nome": "estimativa-brasil.json",
+      "quantidade": 30
+    },
+    {
+      "nome": "estimativa-ciencia.json",
+      "quantidade": 30
+    },
+    {
+      "nome": "estimativa-comida.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "estimativa-cultura-pop.json",
       "quantidade": 10
     },
     {
+      "nome": "estimativa-curiosidades.json",
+      "quantidade": 25
+    },
+    {
+      "nome": "estimativa-esportes.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "estimativa-gerais.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "estimativa-mundo.json",
+      "quantidade": 30
+    },
+    {
+      "nome": "estimativa-tecnologia.json",
+      "quantidade": 15
+    },
+    {
       "nome": "logica-gerais.json",
-      "quantidade": 12
+      "quantidade": 100
     },
     {
       "nome": "multipla-brasil.json",
@@ -54,16 +86,128 @@
       "quantidade": 125
     },
     {
+      "nome": "ordenar-brasil.json",
+      "quantidade": 30
+    },
+    {
+      "nome": "ordenar-ciencia.json",
+      "quantidade": 30
+    },
+    {
+      "nome": "ordenar-comida.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "ordenar-cultura-pop.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "ordenar-curiosidades.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "ordenar-esportes.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "ordenar-gerais.json",
+      "quantidade": 15
+    },
+    {
       "nome": "ordenar-mundo.json",
-      "quantidade": 10
+      "quantidade": 30
+    },
+    {
+      "nome": "ordenar-musica.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "ordenar-tecnologia.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "pistas-brasil.json",
+      "quantidade": 50
+    },
+    {
+      "nome": "pistas-ciencia.json",
+      "quantidade": 50
     },
     {
       "nome": "pistas-comida.json",
-      "quantidade": 20
+      "quantidade": 50
+    },
+    {
+      "nome": "pistas-cultura-pop.json",
+      "quantidade": 70
+    },
+    {
+      "nome": "pistas-curiosidades.json",
+      "quantidade": 40
+    },
+    {
+      "nome": "pistas-esportes.json",
+      "quantidade": 45
+    },
+    {
+      "nome": "pistas-gerais.json",
+      "quantidade": 40
+    },
+    {
+      "nome": "pistas-mundo.json",
+      "quantidade": 45
+    },
+    {
+      "nome": "pistas-musica.json",
+      "quantidade": 50
+    },
+    {
+      "nome": "pistas-tecnologia.json",
+      "quantidade": 40
+    },
+    {
+      "nome": "vf-brasil.json",
+      "quantidade": 60
     },
     {
       "nome": "vf-ciencia.json",
-      "quantidade": 30
+      "quantidade": 60
+    },
+    {
+      "nome": "vf-comida.json",
+      "quantidade": 60
+    },
+    {
+      "nome": "vf-cultura-pop.json",
+      "quantidade": 60
+    },
+    {
+      "nome": "vf-curiosidades.json",
+      "quantidade": 60
+    },
+    {
+      "nome": "vf-esportes.json",
+      "quantidade": 60
+    },
+    {
+      "nome": "vf-gerais.json",
+      "quantidade": 60
+    },
+    {
+      "nome": "vf-mundo.json",
+      "quantidade": 60
+    },
+    {
+      "nome": "vf-musica.json",
+      "quantidade": 60
+    },
+    {
+      "nome": "vf-portugues.json",
+      "quantidade": 60
+    },
+    {
+      "nome": "vf-tecnologia.json",
+      "quantidade": 60
     }
   ]
 }

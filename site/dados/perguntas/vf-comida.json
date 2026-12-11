@@ -1,0 +1,514 @@
+[
+ {
+  "id": "vf-comida-001",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "O queijo é feito de leite.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-002",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "A cerveja é feita de uva.",
+  "verdadeiro": false,
+  "explicacao": "A cerveja é feita de cereais, como a cevada; o vinho é que é feito de uva."
+ },
+ {
+  "id": "vf-comida-003",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "As cores da pizza margherita lembram a bandeira da Itália.",
+  "verdadeiro": true,
+  "explicacao": "São o vermelho do tomate, o branco da muçarela e o verde do manjericão."
+ },
+ {
+  "id": "vf-comida-004",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O vinho tinto é feito de uvas brancas.",
+  "verdadeiro": false,
+  "explicacao": "O vinho tinto é feito de uvas escuras."
+ },
+ {
+  "id": "vf-comida-005",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "A lasanha é um prato típico da França.",
+  "verdadeiro": false,
+  "explicacao": "A lasanha é italiana."
+ },
+ {
+  "id": "vf-comida-006",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O wasabi é uma planta de sabor muito picante.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-007",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O leite longa vida precisa ficar na geladeira antes de ser aberto.",
+  "verdadeiro": false,
+  "explicacao": "Fechado, ele fica fora da geladeira; só depois de aberto é que precisa gelar."
+ },
+ {
+  "id": "vf-comida-008",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "O vinho é feito de uva.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-009",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "A farinha de trigo é feita de milho.",
+  "verdadeiro": false,
+  "explicacao": "A farinha de trigo é feita de trigo."
+ },
+ {
+  "id": "vf-comida-010",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A azeitona verde e a azeitona preta vêm de árvores diferentes.",
+  "verdadeiro": false,
+  "explicacao": "As duas vêm da oliveira; muda só o ponto de maturação."
+ },
+ {
+  "id": "vf-comida-011",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "A farofa tradicional é feita de farinha de mandioca.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-012",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A pimenta jalapeño é típica do Brasil.",
+  "verdadeiro": false,
+  "explicacao": "A jalapeño é típica do México."
+ },
+ {
+  "id": "vf-comida-013",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O queijo coalho é típico do Nordeste.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-014",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O hambúrguer foi inventado no Brasil.",
+  "verdadeiro": false,
+  "explicacao": "O hambúrguer se popularizou nos Estados Unidos."
+ },
+ {
+  "id": "vf-comida-015",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A coxinha tradicional é recheada de carne moída.",
+  "verdadeiro": false,
+  "explicacao": "O recheio tradicional é de frango desfiado."
+ },
+ {
+  "id": "vf-comida-016",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "A pamonha é feita de milho verde.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-017",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "A batata é um tubérculo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-018",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A água de coco e o leite de coco são a mesma coisa.",
+  "verdadeiro": false,
+  "explicacao": "O leite de coco é feito do coco ralado; a água de coco é o líquido de dentro do fruto."
+ },
+ {
+  "id": "vf-comida-019",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O pimentão e a pimenta-malagueta são parentes.",
+  "verdadeiro": true,
+  "explicacao": "Os dois são do mesmo gênero, o Capsicum."
+ },
+ {
+  "id": "vf-comida-020",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "O feijão carioca é um feijão preto.",
+  "verdadeiro": false,
+  "explicacao": "O feijão carioca é claro, de cor bege com listras."
+ },
+ {
+  "id": "vf-comida-021",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O chá preto, o verde e o branco vêm da mesma planta.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-022",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "A páprica é feita de pimentão seco e moído.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-023",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A castanha-do-pará é típica da Amazônia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-024",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O açúcar pode ser feito de cana-de-açúcar ou de beterraba.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-025",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "A cenoura é uma raiz.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-026",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "O chocolate amargo tem mais cacau que o chocolate ao leite.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-027",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "O chantilly é feito de ovos.",
+  "verdadeiro": false,
+  "explicacao": "O chantilly é feito de creme de leite batido."
+ },
+ {
+  "id": "vf-comida-028",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "A batata-doce é parente próxima da batata.",
+  "verdadeiro": false,
+  "explicacao": "Elas são de famílias diferentes."
+ },
+ {
+  "id": "vf-comida-029",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A muçarela de búfala é feita de leite de vaca.",
+  "verdadeiro": false,
+  "explicacao": "Ela é feita de leite de búfala."
+ },
+ {
+  "id": "vf-comida-030",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "A pizza havaiana, com abacaxi, foi criada no Havaí.",
+  "verdadeiro": false,
+  "explicacao": "Ela foi criada no Canadá."
+ },
+ {
+  "id": "vf-comida-031",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A mostarda é feita de sementes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-032",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "A pimenta-do-reino é parente da pimenta-malagueta.",
+  "verdadeiro": false,
+  "explicacao": "São de famílias diferentes."
+ },
+ {
+  "id": "vf-comida-033",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O nome hambúrguer vem da cidade alemã de Hamburgo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-034",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "O sashimi é feito de peixe cru.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-035",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "O ketchup é feito de tomate.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-036",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O amendoim é uma castanha de árvore.",
+  "verdadeiro": false,
+  "explicacao": "O amendoim é uma leguminosa, parente do feijão."
+ },
+ {
+  "id": "vf-comida-037",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A pipoca estoura porque a água dentro do grão vira vapor.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-038",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "O kebab é um prato típico da Itália.",
+  "verdadeiro": false,
+  "explicacao": "O kebab é típico da Turquia e do Oriente Médio."
+ },
+ {
+  "id": "vf-comida-039",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "Um ovo fresco flutua na água.",
+  "verdadeiro": false,
+  "explicacao": "Ovo fresco afunda; o ovo velho é que flutua."
+ },
+ {
+  "id": "vf-comida-040",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O alho e a cebola são da mesma família de plantas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-041",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O uísque tradicional é feito de cana-de-açúcar.",
+  "verdadeiro": false,
+  "explicacao": "O uísque é feito de cereais, como a cevada."
+ },
+ {
+  "id": "vf-comida-042",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "A pipoca é feita de milho.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-043",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O arroz branco tem mais fibras que o arroz integral.",
+  "verdadeiro": false,
+  "explicacao": "O arroz integral tem mais fibras."
+ },
+ {
+  "id": "vf-comida-044",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "O sushi é um prato típico da China.",
+  "verdadeiro": false,
+  "explicacao": "O sushi é japonês."
+ },
+ {
+  "id": "vf-comida-045",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "O brigadeiro é feito de leite condensado e chocolate.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-046",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O chocolate nasceu na Europa.",
+  "verdadeiro": false,
+  "explicacao": "O cacau e o chocolate vêm da América."
+ },
+ {
+  "id": "vf-comida-047",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "A coxinha tem formato parecido com o de uma coxa de galinha.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-048",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O queijo parmesão é feito de leite de cabra.",
+  "verdadeiro": false,
+  "explicacao": "O parmesão é feito de leite de vaca."
+ },
+ {
+  "id": "vf-comida-049",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A caipirinha é feita com vodka e limão.",
+  "verdadeiro": false,
+  "explicacao": "A caipirinha é feita com cachaça; com vodka é a caipiroska."
+ },
+ {
+  "id": "vf-comida-050",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O tomate é, botanicamente, um fruto.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-051",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A gelatina é feita de frutas.",
+  "verdadeiro": false,
+  "explicacao": "A gelatina é feita de colágeno de origem animal."
+ },
+ {
+  "id": "vf-comida-052",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "O limão é uma fruta cítrica.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-053",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O açúcar mascavo é mais claro que o açúcar refinado.",
+  "verdadeiro": false,
+  "explicacao": "O açúcar mascavo é mais escuro."
+ },
+ {
+  "id": "vf-comida-054",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O chocolate branco é feito com manteiga de cacau.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-055",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "O pão francês é feito com farinha de trigo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-056",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "O bacalhau é um peixe de água doce.",
+  "verdadeiro": false,
+  "explicacao": "O bacalhau é um peixe de água salgada."
+ },
+ {
+  "id": "vf-comida-057",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O cuscuz marroquino é feito de milho.",
+  "verdadeiro": false,
+  "explicacao": "O cuscuz marroquino é feito de semolina de trigo."
+ },
+ {
+  "id": "vf-comida-058",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O arroz do sushi é temperado com vinagre.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-059",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O cacau cresce em clima frio.",
+  "verdadeiro": false,
+  "explicacao": "O cacau cresce em clima tropical."
+ },
+ {
+  "id": "vf-comida-060",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "afirmacao": "O iogurte é feito de leite fermentado.",
+  "verdadeiro": true
+ }
+]

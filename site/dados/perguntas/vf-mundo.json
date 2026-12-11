@@ -1,0 +1,515 @@
+[
+ {
+  "id": "vf-mundo-001",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "Stonehenge, o círculo de pedras gigantes, fica na Inglaterra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-002",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "Os astecas viviam onde hoje fica o México.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-003",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A cidade de Dubai fica na Arábia Saudita.",
+  "verdadeiro": false,
+  "explicacao": "Dubai fica nos Emirados Árabes Unidos."
+ },
+ {
+  "id": "vf-mundo-004",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Tailândia já foi colônia europeia.",
+  "verdadeiro": false,
+  "explicacao": "A Tailândia nunca foi colonizada por europeus."
+ },
+ {
+  "id": "vf-mundo-005",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "O Coliseu de Roma foi palco de lutas de gladiadores.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-006",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A capital da Irlanda é Belfast.",
+  "verdadeiro": false,
+  "explicacao": "A capital da Irlanda é Dublin."
+ },
+ {
+  "id": "vf-mundo-007",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "O Havaí fica no Oceano Atlântico.",
+  "verdadeiro": false,
+  "explicacao": "O Havaí fica no Oceano Pacífico."
+ },
+ {
+  "id": "vf-mundo-008",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A Espanha fica ao norte da França.",
+  "verdadeiro": false,
+  "explicacao": "A Espanha fica ao sul da França."
+ },
+ {
+  "id": "vf-mundo-009",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "A Casa Branca é a residência do presidente dos Estados Unidos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-010",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A Cordilheira dos Andes separa a Argentina do Chile.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-011",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A Austrália já foi colônia francesa.",
+  "verdadeiro": false,
+  "explicacao": "A Austrália foi colônia britânica."
+ },
+ {
+  "id": "vf-mundo-012",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Alasca é um país independente.",
+  "verdadeiro": false,
+  "explicacao": "O Alasca é um estado americano."
+ },
+ {
+  "id": "vf-mundo-013",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "O Mar Mediterrâneo separa a Europa da África.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-014",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A capital de Cuba é Santiago.",
+  "verdadeiro": false,
+  "explicacao": "A capital de Cuba é Havana."
+ },
+ {
+  "id": "vf-mundo-015",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "O Canadá fica ao norte dos Estados Unidos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-016",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "Júlio César foi assassinado em Roma.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-017",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "As Cataratas Vitória ficam na África.",
+  "verdadeiro": true,
+  "explicacao": "Elas ficam na fronteira entre a Zâmbia e o Zimbábue."
+ },
+ {
+  "id": "vf-mundo-018",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "Angola foi colônia francesa.",
+  "verdadeiro": false,
+  "explicacao": "Angola foi colônia de Portugal."
+ },
+ {
+  "id": "vf-mundo-019",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "O Palácio de Buckingham fica em Londres.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-020",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Rio Reno atravessa a Alemanha.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-021",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A Islândia fica no Oceano Pacífico.",
+  "verdadeiro": false,
+  "explicacao": "A Islândia fica no Atlântico Norte."
+ },
+ {
+  "id": "vf-mundo-022",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "A Grande Barreira de Corais fica na Austrália.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-023",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "O Reino Unido é uma monarquia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-024",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O México foi colônia de Portugal.",
+  "verdadeiro": false,
+  "explicacao": "O México foi colônia da Espanha."
+ },
+ {
+  "id": "vf-mundo-025",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O idioma oficial da Áustria é o húngaro.",
+  "verdadeiro": false,
+  "explicacao": "O idioma oficial da Áustria é o alemão."
+ },
+ {
+  "id": "vf-mundo-026",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A capital da Bélgica é Antuérpia.",
+  "verdadeiro": false,
+  "explicacao": "A capital da Bélgica é Bruxelas."
+ },
+ {
+  "id": "vf-mundo-027",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A Grande Muralha da China foi construída em poucos anos.",
+  "verdadeiro": false,
+  "explicacao": "Ela foi construída e ampliada ao longo de séculos."
+ },
+ {
+  "id": "vf-mundo-028",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "A Austrália fica na Oceania.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-029",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "Nova York fica na costa leste dos Estados Unidos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-030",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "Veneza fica no sul da Itália.",
+  "verdadeiro": false,
+  "explicacao": "Veneza fica no norte da Itália."
+ },
+ {
+  "id": "vf-mundo-031",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "O Marrocos fica no norte da África.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-032",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A Nova Zelândia é formada por duas ilhas principais.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-033",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "Hong Kong fica no Japão.",
+  "verdadeiro": false,
+  "explicacao": "Hong Kong fica na China."
+ },
+ {
+  "id": "vf-mundo-034",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "A capital da Dinamarca é Oslo.",
+  "verdadeiro": false,
+  "explicacao": "A capital da Dinamarca é Copenhague."
+ },
+ {
+  "id": "vf-mundo-035",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "A Espanha e Portugal ficam na Península Ibérica.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-036",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "As pirâmides de Gizé foram construídas pelos romanos.",
+  "verdadeiro": false,
+  "explicacao": "Elas foram construídas pelos antigos egípcios, milhares de anos antes de Roma crescer."
+ },
+ {
+  "id": "vf-mundo-037",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "A Antártida fica no hemisfério norte.",
+  "verdadeiro": false,
+  "explicacao": "A Antártida fica no extremo sul do planeta."
+ },
+ {
+  "id": "vf-mundo-038",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "O Japão fica no Oceano Atlântico.",
+  "verdadeiro": false,
+  "explicacao": "O Japão fica no Oceano Pacífico."
+ },
+ {
+  "id": "vf-mundo-039",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Torre CN, uma das mais altas do mundo, fica em Toronto.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-040",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Alasca já pertenceu à Rússia.",
+  "verdadeiro": true,
+  "explicacao": "Os Estados Unidos o compraram em 1867."
+ },
+ {
+  "id": "vf-mundo-041",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O inglês é a principal língua oficial da Suíça.",
+  "verdadeiro": false,
+  "explicacao": "A Suíça tem quatro línguas oficiais: alemão, francês, italiano e romanche."
+ },
+ {
+  "id": "vf-mundo-042",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Taj Mahal foi construído como túmulo de uma imperatriz.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-043",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "A Noruega fica no sul da Europa.",
+  "verdadeiro": false,
+  "explicacao": "A Noruega fica no norte da Europa."
+ },
+ {
+  "id": "vf-mundo-044",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "O Havaí é um estado americano formado por ilhas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-045",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A Bolívia tem praias no Oceano Pacífico.",
+  "verdadeiro": false,
+  "explicacao": "A Bolívia fica cercada por terra."
+ },
+ {
+  "id": "vf-mundo-046",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A Islândia tem muitos vulcões e gêiseres.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-047",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A Mongólia fica entre a Rússia e a China.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-048",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "As línguas oficiais do Canadá são o inglês e o espanhol.",
+  "verdadeiro": false,
+  "explicacao": "As línguas oficiais são o inglês e o francês."
+ },
+ {
+  "id": "vf-mundo-049",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "A Escócia faz parte do Reino Unido.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-050",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Mar Vermelho fica entre a África e a Ásia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-051",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Egito fica parte na África e parte na Ásia.",
+  "verdadeiro": true,
+  "explicacao": "A Península do Sinai fica na Ásia."
+ },
+ {
+  "id": "vf-mundo-052",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A Argentina é banhada pelo Oceano Pacífico.",
+  "verdadeiro": false,
+  "explicacao": "A Argentina tem litoral no Atlântico."
+ },
+ {
+  "id": "vf-mundo-053",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Sicília é a maior ilha do Mar Mediterrâneo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-054",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A capital da Escócia é Glasgow.",
+  "verdadeiro": false,
+  "explicacao": "A capital da Escócia é Edimburgo."
+ },
+ {
+  "id": "vf-mundo-055",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "O Império Romano nasceu em Atenas.",
+  "verdadeiro": false,
+  "explicacao": "O Império Romano nasceu em Roma."
+ },
+ {
+  "id": "vf-mundo-056",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "A Califórnia fica na costa leste dos Estados Unidos.",
+  "verdadeiro": false,
+  "explicacao": "A Califórnia fica na costa oeste."
+ },
+ {
+  "id": "vf-mundo-057",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "A França é uma monarquia.",
+  "verdadeiro": false,
+  "explicacao": "A França é uma república."
+ },
+ {
+  "id": "vf-mundo-058",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "Veneza é uma cidade com canais no lugar de ruas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-059",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "afirmacao": "O Oceano Pacífico fica entre a Europa e a América.",
+  "verdadeiro": false,
+  "explicacao": "Entre a Europa e a América fica o Atlântico."
+ },
+ {
+  "id": "vf-mundo-060",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A Holanda também é chamada de Países Baixos.",
+  "verdadeiro": true
+ }
+]

@@ -1,0 +1,287 @@
+[
+ {
+  "id": "or-tecnologia-001",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "enunciado": "Da invenção mais antiga para a mais recente.",
+  "itens": [
+   "Máquina a vapor de Watt",
+   "Lâmpada de Edison",
+   "Automóvel de Benz",
+   "Rádio transatlântico de Marconi"
+  ],
+  "valores": [
+   "1769",
+   "1879",
+   "1886",
+   "1901"
+  ]
+ },
+ {
+  "id": "or-tecnologia-002",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "enunciado": "Do produto da Apple mais antigo para o mais novo.",
+  "itens": [
+   "iPod",
+   "iPhone",
+   "iPad",
+   "Apple Watch"
+  ],
+  "valores": [
+   "2001",
+   "2007",
+   "2010",
+   "2015"
+  ]
+ },
+ {
+  "id": "or-tecnologia-003",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Google",
+   "Facebook",
+   "Instagram",
+   "ChatGPT"
+  ],
+  "valores": [
+   "1998",
+   "2004",
+   "2010",
+   "2022"
+  ]
+ },
+ {
+  "id": "or-tecnologia-004",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "enunciado": "Da menor para a maior quantidade de dados.",
+  "itens": [
+   "Kilobyte",
+   "Megabyte",
+   "Gigabyte",
+   "Terabyte"
+  ],
+  "valores": [
+   "mil bytes",
+   "1 milhão de bytes",
+   "1 bilhão de bytes",
+   "1 trilhão de bytes"
+  ]
+ },
+ {
+  "id": "or-tecnologia-005",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "enunciado": "Da versão do Windows mais antiga para a mais recente.",
+  "itens": [
+   "Windows 95",
+   "Windows XP",
+   "Windows 7",
+   "Windows 10"
+  ],
+  "valores": [
+   "1995",
+   "2001",
+   "2009",
+   "2015"
+  ]
+ },
+ {
+  "id": "or-tecnologia-006",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "enunciado": "Do videogame mais antigo para o mais recente.",
+  "itens": [
+   "Atari 2600",
+   "Super Nintendo",
+   "PlayStation",
+   "Nintendo Switch"
+  ],
+  "valores": [
+   "1977",
+   "1990",
+   "1994",
+   "2017"
+  ]
+ },
+ {
+  "id": "or-tecnologia-007",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Primeiro e-mail",
+   "Primeiro Macintosh",
+   "Wikipédia",
+   "YouTube"
+  ],
+  "valores": [
+   "1971",
+   "1984",
+   "2001",
+   "2005"
+  ]
+ },
+ {
+  "id": "or-tecnologia-008",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "enunciado": "Do navegador mais antigo para o mais recente.",
+  "itens": [
+   "Netscape",
+   "Firefox",
+   "Chrome",
+   "Edge"
+  ],
+  "valores": [
+   "1994",
+   "2004",
+   "2008",
+   "2015"
+  ]
+ },
+ {
+  "id": "or-tecnologia-009",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "enunciado": "Da linguagem de programação mais antiga para a mais recente.",
+  "itens": [
+   "Fortran",
+   "Linguagem C",
+   "Python",
+   "Swift"
+  ],
+  "valores": [
+   "1957",
+   "1972",
+   "1991",
+   "2014"
+  ]
+ },
+ {
+  "id": "or-tecnologia-010",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Deep Blue vence Kasparov",
+   "Lançamento da Siri",
+   "Lançamento da Alexa",
+   "AlphaGo vence Lee Sedol"
+  ],
+  "valores": [
+   "1997",
+   "2011",
+   "2014",
+   "2016"
+  ]
+ },
+ {
+  "id": "or-tecnologia-011",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "enunciado": "Da geração de celular mais antiga para a mais recente.",
+  "itens": [
+   "2G",
+   "3G",
+   "4G",
+   "5G"
+  ],
+  "valores": [
+   "1991",
+   "2001",
+   "2009",
+   "2019"
+  ]
+ },
+ {
+  "id": "or-tecnologia-012",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "enunciado": "Da empresa mais antiga para a mais recente, pela fundação.",
+  "itens": [
+   "Apple",
+   "Amazon",
+   "Tesla",
+   "Nubank"
+  ],
+  "valores": [
+   "1976",
+   "1994",
+   "2003",
+   "2013"
+  ]
+ },
+ {
+  "id": "or-tecnologia-013",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "enunciado": "Da mídia com menor para a com maior capacidade.",
+  "itens": [
+   "Disquete",
+   "CD",
+   "DVD",
+   "Blu-ray"
+  ],
+  "valores": [
+   "1,44 MB",
+   "700 MB",
+   "4,7 GB",
+   "25 GB"
+  ]
+ },
+ {
+  "id": "or-tecnologia-014",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "enunciado": "Da máquina de calcular mais antiga para a mais recente.",
+  "itens": [
+   "Pascalina",
+   "Máquina de Babbage",
+   "ENIAC",
+   "Apple I"
+  ],
+  "valores": [
+   "1642",
+   "1837",
+   "1946",
+   "1976"
+  ]
+ },
+ {
+  "id": "or-tecnologia-015",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "enunciado": "Do feito espacial mais antigo para o mais recente.",
+  "itens": [
+   "Satélite Sputnik",
+   "Voo de Gagarin",
+   "Apollo 11",
+   "Telescópio Hubble"
+  ],
+  "valores": [
+   "1957",
+   "1961",
+   "1969",
+   "1990"
+  ]
+ }
+]

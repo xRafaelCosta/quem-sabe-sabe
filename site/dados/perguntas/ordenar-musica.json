@@ -1,0 +1,287 @@
+[
+  {
+    "id": "or-musica-001",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "enunciado": "Do mais antigo para o mais recente, pela formação da banda.",
+    "itens": [
+      "The Beatles",
+      "Rolling Stones",
+      "Queen",
+      "Nirvana"
+    ],
+    "valores": [
+      "1960",
+      "1962",
+      "1970",
+      "1987"
+    ]
+  },
+  {
+    "id": "or-musica-002",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Do compositor que nasceu primeiro para o que nasceu por último.",
+    "itens": [
+      "Bach",
+      "Mozart",
+      "Beethoven",
+      "Tchaikovsky"
+    ],
+    "valores": [
+      "1685",
+      "1756",
+      "1770",
+      "1840"
+    ]
+  },
+  {
+    "id": "or-musica-003",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "dificil",
+    "enunciado": "Do instrumento com menos para o com mais cordas.",
+    "itens": [
+      "Ukulelê",
+      "Violão",
+      "Viola caipira",
+      "Harpa de concerto"
+    ],
+    "valores": [
+      "4 cordas",
+      "6 cordas",
+      "10 cordas",
+      "47 cordas"
+    ]
+  },
+  {
+    "id": "or-musica-004",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "dificil",
+    "enunciado": "Do andamento mais lento para o mais rápido.",
+    "itens": [
+      "Adagio",
+      "Andante",
+      "Allegro",
+      "Presto"
+    ],
+    "valores": [
+      "Lento",
+      "Moderado",
+      "Rápido",
+      "Muito rápido"
+    ]
+  },
+  {
+    "id": "or-musica-005",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "enunciado": "Do álbum mais antigo para o mais recente.",
+    "itens": [
+      "Sgt. Pepper's, dos Beatles",
+      "The Dark Side of the Moon",
+      "Thriller, de Michael Jackson",
+      "Nevermind, do Nirvana"
+    ],
+    "valores": [
+      "1967",
+      "1973",
+      "1982",
+      "1991"
+    ]
+  },
+  {
+    "id": "or-musica-006",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Do artista que nasceu primeiro para o que nasceu por último.",
+    "itens": [
+      "Pixinguinha",
+      "Tom Jobim",
+      "Chico Buarque",
+      "Anitta"
+    ],
+    "valores": [
+      "1897",
+      "1927",
+      "1944",
+      "1993"
+    ]
+  },
+  {
+    "id": "or-musica-007",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "enunciado": "Da voz mais aguda para a mais grave no canto.",
+    "itens": [
+      "Soprano",
+      "Contralto",
+      "Tenor",
+      "Baixo"
+    ],
+    "valores": [
+      "Voz feminina aguda",
+      "Voz feminina grave",
+      "Voz masculina aguda",
+      "Voz masculina grave"
+    ]
+  },
+  {
+    "id": "or-musica-008",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Do instrumento mais antigo para o mais recente.",
+    "itens": [
+      "Violino",
+      "Piano",
+      "Saxofone",
+      "Guitarra elétrica"
+    ],
+    "valores": [
+      "Século 16",
+      "Cerca de 1700",
+      "Década de 1840",
+      "Década de 1930"
+    ]
+  },
+  {
+    "id": "or-musica-009",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Do festival mais antigo para o mais recente.",
+    "itens": [
+      "Woodstock",
+      "Rock in Rio",
+      "Lollapalooza",
+      "Coachella"
+    ],
+    "valores": [
+      "1969",
+      "1985",
+      "1991",
+      "1999"
+    ]
+  },
+  {
+    "id": "or-musica-010",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Do gênero brasileiro mais antigo para o mais recente.",
+    "itens": [
+      "Choro",
+      "Samba",
+      "Bossa nova",
+      "Axé"
+    ],
+    "valores": [
+      "Século 19",
+      "Década de 1910",
+      "Fim dos anos 1950",
+      "Anos 1980"
+    ]
+  },
+  {
+    "id": "or-musica-011",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "enunciado": "Da cantora que nasceu primeiro para a que nasceu por último.",
+    "itens": [
+      "Elis Regina",
+      "Madonna",
+      "Whitney Houston",
+      "Beyoncé"
+    ],
+    "valores": [
+      "1945",
+      "1958",
+      "1963",
+      "1981"
+    ]
+  },
+  {
+    "id": "or-musica-012",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "enunciado": "Da forma de ouvir música mais antiga para a mais recente.",
+    "itens": [
+      "Disco de vinil (LP)",
+      "Fita cassete",
+      "CD",
+      "Spotify"
+    ],
+    "valores": [
+      "Década de 1940",
+      "Década de 1960",
+      "Década de 1980",
+      "2008"
+    ]
+  },
+  {
+    "id": "or-musica-013",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "dificil",
+    "enunciado": "Do período da música clássica mais antigo para o mais recente.",
+    "itens": [
+      "Barroco",
+      "Classicismo",
+      "Romantismo",
+      "Música moderna"
+    ],
+    "valores": [
+      "1600 a 1750",
+      "1750 a 1820",
+      "1820 a 1900",
+      "Século 20 em diante"
+    ]
+  },
+  {
+    "id": "or-musica-014",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Da banda brasileira mais antiga para a mais recente.",
+    "itens": [
+      "Os Mutantes",
+      "Secos & Molhados",
+      "Legião Urbana",
+      "Charlie Brown Jr."
+    ],
+    "valores": [
+      "1966",
+      "1971",
+      "1982",
+      "1992"
+    ]
+  },
+  {
+    "id": "or-musica-015",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "enunciado": "Da música mais antiga para a mais recente.",
+    "itens": [
+      "Hey Jude",
+      "Bohemian Rhapsody",
+      "Billie Jean",
+      "Smells Like Teen Spirit"
+    ],
+    "valores": [
+      "1968",
+      "1975",
+      "1983",
+      "1991"
+    ]
+  }
+]

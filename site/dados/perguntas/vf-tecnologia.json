@@ -1,0 +1,515 @@
+[
+ {
+  "id": "vf-tecnologia-001",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O Windows foi criado pela IBM.",
+  "verdadeiro": false,
+  "explicacao": "O Windows é da Microsoft."
+ },
+ {
+  "id": "vf-tecnologia-002",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "Um disquete guardava mais dados que um pen drive de hoje.",
+  "verdadeiro": false,
+  "explicacao": "Um pen drive de hoje guarda milhares de vezes mais dados."
+ },
+ {
+  "id": "vf-tecnologia-003",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "Pokémon nasceu no Japão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-004",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "A Alexa e a Siri são assistentes virtuais.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-005",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O HD tradicional guarda os dados em discos que giram.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-006",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro celular comercial era pequeno e leve.",
+  "verdadeiro": false,
+  "explicacao": "Ele era grande e pesava cerca de um quilo."
+ },
+ {
+  "id": "vf-tecnologia-007",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O WhatsApp pertence à Microsoft.",
+  "verdadeiro": false,
+  "explicacao": "O WhatsApp pertence à Meta, dona do Facebook."
+ },
+ {
+  "id": "vf-tecnologia-008",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O rádio foi inventado depois da televisão.",
+  "verdadeiro": false,
+  "explicacao": "O rádio veio antes da televisão."
+ },
+ {
+  "id": "vf-tecnologia-009",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "O Bluetooth precisa de um cabo para conectar os aparelhos.",
+  "verdadeiro": false,
+  "explicacao": "O Bluetooth conecta aparelhos sem fio, por ondas de rádio."
+ },
+ {
+  "id": "vf-tecnologia-010",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O bit é a menor unidade de informação digital.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-011",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "O PlayStation é mais antigo que o Atari.",
+  "verdadeiro": false,
+  "explicacao": "O Atari é dos anos 1970; o PlayStation, dos anos 1990."
+ },
+ {
+  "id": "vf-tecnologia-012",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A internet e a World Wide Web são a mesma coisa.",
+  "verdadeiro": false,
+  "explicacao": "A web é um serviço que roda sobre a internet, que é a rede.|"
+ },
+ {
+  "id": "vf-tecnologia-013",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "O iOS é um sistema operacional da Samsung.",
+  "verdadeiro": false,
+  "explicacao": "O iOS é da Apple."
+ },
+ {
+  "id": "vf-tecnologia-014",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "A televisão em cores surgiu antes da televisão em preto e branco.",
+  "verdadeiro": false,
+  "explicacao": "A TV em preto e branco veio primeiro."
+ },
+ {
+  "id": "vf-tecnologia-015",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O cabo HDMI transmite imagem e som.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-016",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "O mouse tem esse nome por lembrar um rato.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-017",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O navegador Chrome é da Microsoft.",
+  "verdadeiro": false,
+  "explicacao": "O Chrome é do Google."
+ },
+ {
+  "id": "vf-tecnologia-018",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O TikTok nasceu nos Estados Unidos.",
+  "verdadeiro": false,
+  "explicacao": "O TikTok nasceu na China."
+ },
+ {
+  "id": "vf-tecnologia-019",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A memória RAM do computador perde os dados quando ele é desligado.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-020",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O YouTube pertence à Apple.",
+  "verdadeiro": false,
+  "explicacao": "O YouTube pertence ao Google."
+ },
+ {
+  "id": "vf-tecnologia-021",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O Tetris foi criado por um programador russo.",
+  "verdadeiro": true,
+  "explicacao": "Alexey Pajitnov o criou em 1984."
+ },
+ {
+  "id": "vf-tecnologia-022",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O Wi-Fi transmite dados por ondas de rádio.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-023",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Em geral, um SSD é mais rápido que um HD tradicional.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-024",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Phishing é um golpe que usa mensagens falsas para roubar dados.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-025",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "Um QR Code pode ser lido pela câmera do celular.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-026",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "O Word é um programa para escrever textos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-027",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "Um megabyte é menor que um gigabyte.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-028",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O e-mail é mais antigo que a World Wide Web.",
+  "verdadeiro": true,
+  "explicacao": "O e-mail surgiu em 1971; a web, em 1989."
+ },
+ {
+  "id": "vf-tecnologia-029",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "Shigeru Miyamoto é o criador do Super Mario.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-030",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O Facebook nasceu dentro de uma universidade.",
+  "verdadeiro": true,
+  "explicacao": "Ele nasceu em Harvard."
+ },
+ {
+  "id": "vf-tecnologia-031",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "Um drone é uma aeronave controlada a distância.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-032",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O formato MP3 aumenta o tamanho do arquivo de música.",
+  "verdadeiro": false,
+  "explicacao": "O MP3 comprime a música e reduz o tamanho do arquivo."
+ },
+ {
+  "id": "vf-tecnologia-033",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "O WhatsApp serve para enviar mensagens e fazer chamadas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-034",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O avião foi inventado antes do automóvel.",
+  "verdadeiro": false,
+  "explicacao": "O automóvel é de 1886; o avião, de 1903."
+ },
+ {
+  "id": "vf-tecnologia-035",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O Wi-Fi e a internet são a mesma coisa.",
+  "verdadeiro": false,
+  "explicacao": "O Wi-Fi é só a conexão sem fio com o roteador."
+ },
+ {
+  "id": "vf-tecnologia-036",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O Linux é um sistema operacional de código aberto.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-037",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O laser é um feixe de som concentrado.",
+  "verdadeiro": false,
+  "explicacao": "O laser é um feixe de luz."
+ },
+ {
+  "id": "vf-tecnologia-038",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "O sistema operacional iOS é da Apple.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-039",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "O PowerPoint é usado para criar apresentações.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-040",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Um pen drive guarda os dados em discos que giram.",
+  "verdadeiro": false,
+  "explicacao": "O pen drive usa memória flash, sem partes móveis."
+ },
+ {
+  "id": "vf-tecnologia-041",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "A expressão inteligência artificial surgiu nos anos 2020.",
+  "verdadeiro": false,
+  "explicacao": "A expressão existe desde os anos 1950."
+ },
+ {
+  "id": "vf-tecnologia-042",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro computador eletrônico cabia em cima de uma mesa.",
+  "verdadeiro": false,
+  "explicacao": "Ele ocupava uma sala inteira."
+ },
+ {
+  "id": "vf-tecnologia-043",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "O Excel é um programa para editar fotos.",
+  "verdadeiro": false,
+  "explicacao": "O Excel é um programa de planilhas."
+ },
+ {
+  "id": "vf-tecnologia-044",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "O e-mail é mais antigo que o telefone.",
+  "verdadeiro": false,
+  "explicacao": "O telefone surgiu cerca de um século antes do e-mail."
+ },
+ {
+  "id": "vf-tecnologia-045",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O HTML é usado para construir páginas da web.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-046",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "Um vírus de computador é um programa malicioso.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-047",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "A fita cassete guardava músicas em formato digital.",
+  "verdadeiro": false,
+  "explicacao": "A fita cassete é analógica."
+ },
+ {
+  "id": "vf-tecnologia-048",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "Um gigabyte é menor que um megabyte.",
+  "verdadeiro": false,
+  "explicacao": "Um gigabyte é mil vezes maior que um megabyte."
+ },
+ {
+  "id": "vf-tecnologia-049",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "O Telegram e o WhatsApp são o mesmo aplicativo.",
+  "verdadeiro": false,
+  "explicacao": "São aplicativos diferentes, de empresas diferentes."
+ },
+ {
+  "id": "vf-tecnologia-050",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A impressora 3D constrói objetos camada por camada.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-051",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "A rede 5G é mais rápida que a rede 4G.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-052",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "O Excel é um programa de planilhas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-053",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A Alexa é um assistente virtual da Apple.",
+  "verdadeiro": false,
+  "explicacao": "A Alexa é da Amazon; a assistente da Apple é a Siri."
+ },
+ {
+  "id": "vf-tecnologia-054",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O sistema macOS é da Microsoft.",
+  "verdadeiro": false,
+  "explicacao": "O macOS é da Apple."
+ },
+ {
+  "id": "vf-tecnologia-055",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "Os arquivos guardados na nuvem ficam em servidores na internet.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-056",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "afirmacao": "O forno de micro-ondas aquece a comida com chamas.",
+  "verdadeiro": false,
+  "explicacao": "Ele aquece com ondas eletromagnéticas."
+ },
+ {
+  "id": "vf-tecnologia-057",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O pixel é o menor ponto de uma imagem digital.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-058",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O Waze é um aplicativo de mapas criado pela Apple.",
+  "verdadeiro": false,
+  "explicacao": "O Waze nasceu em Israel e depois foi comprado pelo Google."
+ },
+ {
+  "id": "vf-tecnologia-059",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O Google nasceu como um serviço de e-mail.",
+  "verdadeiro": false,
+  "explicacao": "O Google nasceu como um site de buscas."
+ },
+ {
+  "id": "vf-tecnologia-060",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A fibra óptica transmite dados por pulsos de luz.",
+  "verdadeiro": true
+ }
+]

@@ -1,0 +1,137 @@
+[
+ {
+  "id": "es-gerais-001",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "enunciado": "Quantos países são membros da ONU?",
+  "resposta": 193,
+  "unidade": "países"
+ },
+ {
+  "id": "es-gerais-002",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos países tem o continente africano?",
+  "resposta": 54,
+  "unidade": "países"
+ },
+ {
+  "id": "es-gerais-003",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos idiomas diferentes existem no mundo, aproximadamente?",
+  "resposta": 7000,
+  "unidade": "idiomas"
+ },
+ {
+  "id": "es-gerais-004",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantas letras tem o alfabeto russo?",
+  "resposta": 33,
+  "unidade": "letras"
+ },
+ {
+  "id": "es-gerais-005",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantas letras tem o alfabeto grego?",
+  "resposta": 24,
+  "unidade": "letras"
+ },
+ {
+  "id": "es-gerais-006",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos elementos químicos tem a tabela periódica?",
+  "resposta": 118,
+  "unidade": "elementos"
+ },
+ {
+  "id": "es-gerais-007",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "enunciado": "Quantos pontos tem um dado, somando todas as seis faces?",
+  "resposta": 21,
+  "unidade": "pontos"
+ },
+ {
+  "id": "es-gerais-008",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos centímetros de altura tem o quadro Mona Lisa, de Leonardo da Vinci?",
+  "resposta": 77,
+  "unidade": "centímetros"
+ },
+ {
+  "id": "es-gerais-009",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos durou o reinado da rainha Elizabeth II?",
+  "resposta": 70,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-010",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Quantas bolas tem uma mesa de sinuca no estilo snooker, contando a branca?",
+  "resposta": 22,
+  "unidade": "bolas"
+ },
+ {
+  "id": "es-gerais-011",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Quantas combinações diferentes existem numa aposta simples da Mega-Sena?",
+  "resposta": 50063860,
+  "unidade": "combinações"
+ },
+ {
+  "id": "es-gerais-012",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "enunciado": "Em quantos graus Fahrenheit a água ferve?",
+  "resposta": 212,
+  "unidade": "graus"
+ },
+ {
+  "id": "es-gerais-013",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos números tem uma roleta europeia, contando o zero?",
+  "resposta": 37,
+  "unidade": "números"
+ },
+ {
+  "id": "es-gerais-014",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Quanto vale a soma dos ângulos internos de um pentágono, em graus?",
+  "resposta": 540,
+  "unidade": "graus"
+ },
+ {
+  "id": "es-gerais-015",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "enunciado": "Quantas peças tem um jogo de damas, somando as duas cores?",
+  "resposta": 24,
+  "unidade": "peças"
+ }
+]

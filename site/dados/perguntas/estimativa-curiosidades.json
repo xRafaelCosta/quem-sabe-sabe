@@ -1,0 +1,227 @@
+[
+ {
+  "id": "es-curiosidades-001",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de comprimento tinha o transatlântico Titanic?",
+  "resposta": 269,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-curiosidades-002",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "enunciado": "Quantos centímetros de altura tem uma porta residencial padrão?",
+  "resposta": 210,
+  "unidade": "centímetros"
+ },
+ {
+  "id": "es-curiosidades-003",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "enunciado": "Quantas peças tem um jogo de dominó tradicional?",
+  "resposta": 28,
+  "unidade": "peças"
+ },
+ {
+  "id": "es-curiosidades-004",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "enunciado": "Quantos fios de cabelo tem, em média, uma cabeça humana?",
+  "resposta": 100000,
+  "unidade": "fios"
+ },
+ {
+  "id": "es-curiosidades-005",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos ossos tem um pé humano adulto?",
+  "resposta": 26,
+  "unidade": "ossos"
+ },
+ {
+  "id": "es-curiosidades-006",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Quantos milímetros de altura tem uma folha de papel A4?",
+  "resposta": 297,
+  "unidade": "milímetros"
+ },
+ {
+  "id": "es-curiosidades-007",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos milímetros de diâmetro tem a moeda brasileira de um real?",
+  "resposta": 27,
+  "unidade": "milímetros"
+ },
+ {
+  "id": "es-curiosidades-008",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "enunciado": "A que velocidade de cruzeiro, em quilômetros por hora, voa um avião comercial a jato?",
+  "resposta": 900,
+  "unidade": "km/h"
+ },
+ {
+  "id": "es-curiosidades-009",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos litros cabem numa piscina de 50 por 25 metros, com 2 metros de fundo?",
+  "resposta": 2500000,
+  "unidade": "litros"
+ },
+ {
+  "id": "es-curiosidades-010",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de envergadura, de ponta a ponta das asas, tem o avião Airbus A380?",
+  "resposta": 80,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-curiosidades-011",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "enunciado": "Quantas folhas tem uma resma de papel sulfite?",
+  "resposta": 500,
+  "unidade": "folhas"
+ },
+ {
+  "id": "es-curiosidades-012",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Quantos megabytes cabem em um CD de dados comum?",
+  "resposta": 700,
+  "unidade": "megabytes"
+ },
+ {
+  "id": "es-curiosidades-013",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Quantos milímetros de diâmetro tem um CD?",
+  "resposta": 120,
+  "unidade": "milímetros"
+ },
+ {
+  "id": "es-curiosidades-014",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos gigabytes cabem em um disco Blu-ray de camada simples?",
+  "resposta": 25,
+  "unidade": "gigabytes"
+ },
+ {
+  "id": "es-curiosidades-015",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "enunciado": "Quantos centímetros tem um pé, a medida inglesa?",
+  "resposta": 30,
+  "unidade": "centímetros"
+ },
+ {
+  "id": "es-curiosidades-016",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilos tem uma saca de café, no comércio?",
+  "resposta": 60,
+  "unidade": "quilos"
+ },
+ {
+  "id": "es-curiosidades-017",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros quadrados tem um alqueire paulista?",
+  "resposta": 24200,
+  "unidade": "metros quadrados"
+ },
+ {
+  "id": "es-curiosidades-018",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros tem uma milha terrestre?",
+  "resposta": 1609,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-curiosidades-019",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros tem uma milha náutica?",
+  "resposta": 1852,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-curiosidades-020",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Quantos centímetros tem uma jarda?",
+  "resposta": 91,
+  "unidade": "centímetros"
+ },
+ {
+  "id": "es-curiosidades-021",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Quantos gramas tem uma libra, a medida de peso inglesa?",
+  "resposta": 454,
+  "unidade": "gramas"
+ },
+ {
+  "id": "es-curiosidades-022",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos pés tem uma milha terrestre?",
+  "resposta": 5280,
+  "unidade": "pés"
+ },
+ {
+  "id": "es-curiosidades-023",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Quantas cartas tem um baralho de UNO?",
+  "resposta": 108,
+  "unidade": "cartas"
+ },
+ {
+  "id": "es-curiosidades-024",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Quantas cartas tem um baralho de tarô completo?",
+  "resposta": 78,
+  "unidade": "cartas"
+ },
+ {
+  "id": "es-curiosidades-025",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros por hora corre um avestruz, no máximo?",
+  "resposta": 70,
+  "unidade": "km/h"
+ }
+]

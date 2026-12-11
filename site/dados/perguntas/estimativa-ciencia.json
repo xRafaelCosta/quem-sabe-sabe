@@ -1,0 +1,272 @@
+[
+ {
+  "id": "es-ciencia-001",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Quantos quilômetros separam a Terra da Lua, em média?",
+  "resposta": 384000,
+  "unidade": "km"
+ },
+ {
+  "id": "es-ciencia-002",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros separam a Terra do Sol, em média?",
+  "resposta": 150000000,
+  "unidade": "km"
+ },
+ {
+  "id": "es-ciencia-003",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros tem a circunferência da Terra na linha do Equador?",
+  "resposta": 40075,
+  "unidade": "km"
+ },
+ {
+  "id": "es-ciencia-004",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros de diâmetro tem a Terra?",
+  "resposta": 12742,
+  "unidade": "km"
+ },
+ {
+  "id": "es-ciencia-005",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Quantos anos tem o planeta Terra, aproximadamente?",
+  "resposta": 4500000000,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-ciencia-006",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos segundos a luz do Sol leva para chegar até a Terra?",
+  "resposta": 500,
+  "unidade": "segundos"
+ },
+ {
+  "id": "es-ciencia-007",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros por segundo viaja o som no ar?",
+  "resposta": 343,
+  "unidade": "metros por segundo"
+ },
+ {
+  "id": "es-ciencia-008",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Quantas vezes o coração humano bate por dia, aproximadamente?",
+  "resposta": 100000,
+  "unidade": "batidas"
+ },
+ {
+  "id": "es-ciencia-009",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos neurônios tem o cérebro humano, aproximadamente?",
+  "resposta": 86000000000,
+  "unidade": "neurônios"
+ },
+ {
+  "id": "es-ciencia-010",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Quantos metros mede, no máximo, uma baleia-azul adulta?",
+  "resposta": 30,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-ciencia-011",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilos pesa um elefante-africano macho adulto?",
+  "resposta": 6000,
+  "unidade": "quilos"
+ },
+ {
+  "id": "es-ciencia-012",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos graus Celsius tem a superfície do Sol, aproximadamente?",
+  "resposta": 5500,
+  "unidade": "graus Celsius"
+ },
+ {
+  "id": "es-ciencia-013",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "A temperatura mais baixa possível, o zero absoluto, fica quantos graus Celsius abaixo de zero?",
+  "resposta": 273,
+  "unidade": "graus"
+ },
+ {
+  "id": "es-ciencia-014",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos dias terrestres dura um ano em Marte?",
+  "resposta": 687,
+  "unidade": "dias"
+ },
+ {
+  "id": "es-ciencia-015",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos anos terrestres dura um ano em Netuno?",
+  "resposta": 165,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-ciencia-016",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros de diâmetro tem a Lua?",
+  "resposta": 3474,
+  "unidade": "km"
+ },
+ {
+  "id": "es-ciencia-017",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Quantas Terras cabem dentro do Sol, aproximadamente?",
+  "resposta": 1300000,
+  "unidade": "Terras"
+ },
+ {
+  "id": "es-ciencia-018",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos anos-luz de largura tem a Via Láctea, aproximadamente?",
+  "resposta": 100000,
+  "unidade": "anos-luz"
+ },
+ {
+  "id": "es-ciencia-019",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos anos-luz separam a Terra da galáxia de Andrômeda?",
+  "resposta": 2500000,
+  "unidade": "anos-luz"
+ },
+ {
+  "id": "es-ciencia-020",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de profundidade têm, em média, os oceanos?",
+  "resposta": 3700,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-ciencia-021",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Quantos por cento da superfície da Terra são cobertos por água?",
+  "resposta": 71,
+  "unidade": "por cento"
+ },
+ {
+  "id": "es-ciencia-022",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "A que altitude, em quilômetros, o espaço começa, na chamada linha de Kármán?",
+  "resposta": 100,
+  "unidade": "km"
+ },
+ {
+  "id": "es-ciencia-023",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Quantos quilômetros por hora corre um guepardo, no máximo?",
+  "resposta": 110,
+  "unidade": "km/h"
+ },
+ {
+  "id": "es-ciencia-024",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros por hora a Terra viaja ao redor do Sol?",
+  "resposta": 107000,
+  "unidade": "km/h"
+ },
+ {
+  "id": "es-ciencia-025",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros por hora gira a superfície da Terra na linha do Equador?",
+  "resposta": 1670,
+  "unidade": "km/h"
+ },
+ {
+  "id": "es-ciencia-026",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos meses dura a gestação de uma elefanta?",
+  "resposta": 22,
+  "unidade": "meses"
+ },
+ {
+  "id": "es-ciencia-027",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos pares de bases tem o DNA humano, aproximadamente?",
+  "resposta": 3000000000,
+  "unidade": "pares de bases"
+ },
+ {
+  "id": "es-ciencia-028",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos tem o Universo, aproximadamente?",
+  "resposta": 13800000000,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-ciencia-029",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos se passaram desde a extinção dos dinossauros, aproximadamente?",
+  "resposta": 66000000,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-ciencia-030",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros de diâmetro tem o Sol?",
+  "resposta": 1390000,
+  "unidade": "km"
+ }
+]

@@ -1,0 +1,287 @@
+[
+ {
+  "id": "or-curiosidades-001",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "enunciado": "Do alimento menos calórico para o mais calórico, em 100 g.",
+  "itens": [
+   "Alface",
+   "Banana",
+   "Pão francês",
+   "Chocolate ao leite"
+  ],
+  "valores": [
+   "15 kcal",
+   "90 kcal",
+   "300 kcal",
+   "540 kcal"
+  ]
+ },
+ {
+  "id": "or-curiosidades-002",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "enunciado": "Do mais curto para o mais longo.",
+  "itens": [
+   "Piscar de olhos",
+   "Cozinhar macarrão",
+   "Jogo de futebol",
+   "Voo São Paulo–Lisboa"
+  ],
+  "valores": [
+   "0,3 segundo",
+   "10 minutos",
+   "90 minutos",
+   "cerca de 10 horas"
+  ]
+ },
+ {
+  "id": "or-curiosidades-003",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Do menor para o maior número.",
+  "itens": [
+   "Faces de um dado",
+   "Cartas de um baralho",
+   "Teclas de um piano",
+   "Dias de um ano"
+  ],
+  "valores": [
+   "6",
+   "52",
+   "88",
+   "365"
+  ]
+ },
+ {
+  "id": "or-curiosidades-004",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Do animal que dorme mais para o que dorme menos.",
+  "itens": [
+   "Morcego",
+   "Gato",
+   "Ser humano",
+   "Girafa"
+  ],
+  "valores": [
+   "cerca de 20 horas por dia",
+   "cerca de 14 horas por dia",
+   "cerca de 8 horas por dia",
+   "cerca de 2 horas por dia"
+  ]
+ },
+ {
+  "id": "or-curiosidades-005",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "enunciado": "Na ordem das fases da Lua, a partir da Lua nova.",
+  "itens": [
+   "Lua nova",
+   "Quarto crescente",
+   "Lua cheia",
+   "Quarto minguante"
+  ],
+  "valores": [
+   "1ª fase",
+   "2ª fase",
+   "3ª fase",
+   "4ª fase"
+  ]
+ },
+ {
+  "id": "or-curiosidades-006",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "enunciado": "Do menor para o maior volume.",
+  "itens": [
+   "Colher de chá",
+   "Copo americano",
+   "Garrafa PET de refrigerante",
+   "Caixa-d'água residencial"
+  ],
+  "valores": [
+   "5 ml",
+   "190 ml",
+   "2 litros",
+   "1.000 litros"
+  ]
+ },
+ {
+  "id": "or-curiosidades-007",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Do mais leve para o mais pesado.",
+  "itens": [
+   "Moeda de um real",
+   "Ovo de galinha",
+   "Tijolo furado",
+   "Geladeira"
+  ],
+  "valores": [
+   "7 g",
+   "cerca de 55 g",
+   "cerca de 2 kg",
+   "cerca de 60 kg"
+  ]
+ },
+ {
+  "id": "or-curiosidades-008",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Da menor para a maior quantidade no corpo humano adulto.",
+  "itens": [
+   "Dedos das mãos",
+   "Dentes",
+   "Ossos",
+   "Músculos"
+  ],
+  "valores": [
+   "10",
+   "32",
+   "206",
+   "cerca de 600"
+  ]
+ },
+ {
+  "id": "or-curiosidades-009",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Da invenção mais antiga para a mais recente.",
+  "itens": [
+   "Roda",
+   "Papel",
+   "Óculos",
+   "Zíper"
+  ],
+  "valores": [
+   "cerca de 3500 a.C.",
+   "cerca de 105 d.C.",
+   "cerca de 1286",
+   "1913"
+  ]
+ },
+ {
+  "id": "or-curiosidades-010",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "enunciado": "Do animal mais alto para o mais baixo.",
+  "itens": [
+   "Girafa",
+   "Elefante-africano",
+   "Cavalo",
+   "Gato"
+  ],
+  "valores": [
+   "cerca de 5,5 m",
+   "cerca de 3,3 m",
+   "cerca de 1,6 m",
+   "cerca de 25 cm"
+  ]
+ },
+ {
+  "id": "or-curiosidades-011",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Da nota do real de menor para a de maior valor, pelo animal.",
+  "itens": [
+   "Tartaruga-marinha",
+   "Mico-leão-dourado",
+   "Onça-pintada",
+   "Lobo-guará"
+  ],
+  "valores": [
+   "R$ 2",
+   "R$ 20",
+   "R$ 50",
+   "R$ 200"
+  ]
+ },
+ {
+  "id": "or-curiosidades-012",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Da pimenta menos ardida para a mais ardida.",
+  "itens": [
+   "Pimentão",
+   "Jalapeño",
+   "Malagueta",
+   "Carolina Reaper"
+  ],
+  "valores": [
+   "0 de ardência",
+   "cerca de 5.000",
+   "cerca de 60.000",
+   "mais de 1 milhão"
+  ]
+ },
+ {
+  "id": "or-curiosidades-013",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Do produto mais antigo para o mais recente.",
+  "itens": [
+   "Chocolate ao leite",
+   "Coca-Cola",
+   "Nutella",
+   "Red Bull"
+  ],
+  "valores": [
+   "1875",
+   "1886",
+   "1964",
+   "1987"
+  ]
+ },
+ {
+  "id": "or-curiosidades-014",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "enunciado": "Da data comemorativa mais cedo para a mais tarde no ano.",
+  "itens": [
+   "Dia da Mulher",
+   "Dia dos Namorados",
+   "Dia das Crianças",
+   "Natal"
+  ],
+  "valores": [
+   "8 de março",
+   "12 de junho",
+   "12 de outubro",
+   "25 de dezembro"
+  ]
+ },
+ {
+  "id": "or-curiosidades-015",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Do alfabeto com menos para o com mais letras.",
+  "itens": [
+   "Havaiano",
+   "Hebraico",
+   "Português",
+   "Russo"
+  ],
+  "valores": [
+   "13 letras",
+   "22 letras",
+   "26 letras",
+   "33 letras"
+  ]
+ }
+]

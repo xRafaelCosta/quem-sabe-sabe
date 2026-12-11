@@ -1,0 +1,272 @@
+[
+ {
+  "id": "es-mundo-001",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Quantos metros de altura tem a Estátua da Liberdade, do chão até a ponta da tocha?",
+  "resposta": 93,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-002",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Quantos metros de altura tem o Burj Khalifa, em Dubai?",
+  "resposta": 828,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-003",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros de extensão tem a Muralha da China, somando todos os trechos?",
+  "resposta": 21196,
+  "unidade": "km"
+ },
+ {
+  "id": "es-mundo-004",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros tem o Canal do Panamá, de um oceano ao outro?",
+  "resposta": 82,
+  "unidade": "km"
+ },
+ {
+  "id": "es-mundo-005",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros tem o Canal de Suez, no Egito?",
+  "resposta": 193,
+  "unidade": "km"
+ },
+ {
+  "id": "es-mundo-006",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de altitude tem o Monte Kilimanjaro, na Tanzânia?",
+  "resposta": 5895,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-007",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de altura tem o Salto Ángel, a maior cachoeira do mundo, na Venezuela?",
+  "resposta": 979,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-008",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros de extensão tem o Grand Canyon, nos Estados Unidos?",
+  "resposta": 446,
+  "unidade": "km"
+ },
+ {
+  "id": "es-mundo-009",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Quantos metros de altitude tem o Monte Fuji, no Japão?",
+  "resposta": 3776,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-010",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Quantos metros de altura tem o Taj Mahal, na Índia?",
+  "resposta": 73,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-011",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Quantos metros de altura tinha a Grande Pirâmide de Gizé, no Egito, quando foi construída?",
+  "resposta": 147,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-012",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Quantos metros de altura tem a torre do Big Ben, em Londres?",
+  "resposta": 96,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-013",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de altura tem a Torre de Pisa, na Itália?",
+  "resposta": 56,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-014",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros tem a ferrovia Transiberiana, de Moscou a Vladivostok?",
+  "resposta": 9289,
+  "unidade": "km"
+ },
+ {
+  "id": "es-mundo-015",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros tem o túnel sob o Canal da Mancha, entre a Inglaterra e a França?",
+  "resposta": 50,
+  "unidade": "km"
+ },
+ {
+  "id": "es-mundo-016",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros tem o túnel ferroviário de São Gotardo, na Suíça?",
+  "resposta": 57,
+  "unidade": "km"
+ },
+ {
+  "id": "es-mundo-017",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Quantos quilômetros separam Londres de Nova York, em linha reta?",
+  "resposta": 5570,
+  "unidade": "km"
+ },
+ {
+  "id": "es-mundo-018",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de comprimento tem a ponte Golden Gate, em San Francisco?",
+  "resposta": 2737,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-019",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Quantos andares tem o Empire State Building, em Nova York?",
+  "resposta": 102,
+  "unidade": "andares"
+ },
+ {
+  "id": "es-mundo-020",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros quadrados tem a Groenlândia, a maior ilha do mundo?",
+  "resposta": 2160000,
+  "unidade": "km²"
+ },
+ {
+  "id": "es-mundo-021",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros quadrados tem o deserto do Saara?",
+  "resposta": 9200000,
+  "unidade": "km²"
+ },
+ {
+  "id": "es-mundo-022",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de altura tem a Torre CN, em Toronto?",
+  "resposta": 553,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-023",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos anos durou a Guerra dos Cem Anos?",
+  "resposta": 116,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-mundo-024",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Quantos quilômetros quadrados tem a Rússia, o maior país do mundo?",
+  "resposta": 17100000,
+  "unidade": "km²"
+ },
+ {
+  "id": "es-mundo-025",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de altura tem a queda das Cataratas Vitória, entre a Zâmbia e o Zimbábue?",
+  "resposta": 108,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-026",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Quantos metros de altura tem a Tokyo Skytree, no Japão?",
+  "resposta": 634,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-027",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de altitude fica Machu Picchu, no Peru?",
+  "resposta": 2430,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-028",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros tinha a Rota 66, que ia de Chicago a Los Angeles, nos Estados Unidos?",
+  "resposta": 3940,
+  "unidade": "km"
+ },
+ {
+  "id": "es-mundo-029",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de altura tem o Monumento a Washington, na capital americana?",
+  "resposta": 169,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-030",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros de altitude tem o Monte Elbrus, no Cáucaso, na Rússia?",
+  "resposta": 5642,
+  "unidade": "metros"
+ }
+]

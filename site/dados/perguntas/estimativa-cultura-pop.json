@@ -1,0 +1,92 @@
+[
+  {
+    "id": "es-cultura-pop-001",
+    "tipo": "estimativa",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "enunciado": "Quantos minutos dura, aproximadamente, o filme Titanic?",
+    "resposta": 194,
+    "unidade": "minutos"
+  },
+  {
+    "id": "es-cultura-pop-002",
+    "tipo": "estimativa",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "enunciado": "Quantos Pokémon existiam na primeira geração dos jogos?",
+    "resposta": 151,
+    "unidade": "Pokémon"
+  },
+  {
+    "id": "es-cultura-pop-003",
+    "tipo": "estimativa",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "enunciado": "Quantos episódios teve a série Friends, somando todas as temporadas?",
+    "resposta": 236,
+    "unidade": "episódios"
+  },
+  {
+    "id": "es-cultura-pop-004",
+    "tipo": "estimativa",
+    "categoria": "cultura-pop",
+    "dificuldade": "facil",
+    "enunciado": "Quantos centímetros de altura tem a estatueta do Oscar?",
+    "resposta": 34,
+    "unidade": "cm"
+  },
+  {
+    "id": "es-cultura-pop-005",
+    "tipo": "estimativa",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "enunciado": "Quantos minutos dura, aproximadamente, o filme O Poderoso Chefão?",
+    "resposta": 175,
+    "unidade": "minutos"
+  },
+  {
+    "id": "es-cultura-pop-006",
+    "tipo": "estimativa",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "enunciado": "Quantos episódios teve a série Lost, somando todas as temporadas?",
+    "resposta": 121,
+    "unidade": "episódios"
+  },
+  {
+    "id": "es-cultura-pop-007",
+    "tipo": "estimativa",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "enunciado": "Quantos episódios teve a série Breaking Bad, somando todas as temporadas?",
+    "resposta": 62,
+    "unidade": "episódios"
+  },
+  {
+    "id": "es-cultura-pop-008",
+    "tipo": "estimativa",
+    "categoria": "cultura-pop",
+    "dificuldade": "media",
+    "enunciado": "Quantos metros de comprimento tem o letreiro de Hollywood, em Los Angeles?",
+    "resposta": 107,
+    "unidade": "metros"
+  },
+  {
+    "id": "es-cultura-pop-009",
+    "tipo": "estimativa",
+    "categoria": "cultura-pop",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos minutos dura, aproximadamente, O Senhor dos Anéis: O Retorno do Rei, na versão de cinema?",
+    "resposta": 201,
+    "unidade": "minutos"
+  },
+  {
+    "id": "es-cultura-pop-010",
+    "tipo": "estimativa",
+    "categoria": "cultura-pop",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos minutos dura, aproximadamente, o clássico E o Vento Levou?",
+    "resposta": 238,
+    "unidade": "minutos"
+  }
+]

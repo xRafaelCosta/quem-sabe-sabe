@@ -1,0 +1,137 @@
+[
+ {
+  "id": "es-comida-001",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantos litros de água são gastos, em média, para produzir 1 quilo de carne bovina?",
+  "resposta": 15000,
+  "unidade": "litros"
+ },
+ {
+  "id": "es-comida-002",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantos litros cabem em um barril de chope padrão?",
+  "resposta": 50,
+  "unidade": "litros"
+ },
+ {
+  "id": "es-comida-003",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "enunciado": "Quantas sementes tem, em média, um morango?",
+  "resposta": 200,
+  "unidade": "sementes"
+ },
+ {
+  "id": "es-comida-004",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos miligramas de sódio, no máximo, a Organização Mundial da Saúde recomenda por dia?",
+  "resposta": 2000,
+  "unidade": "miligramas"
+ },
+ {
+  "id": "es-comida-005",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantos gramas pesa uma lata de leite condensado?",
+  "resposta": 395,
+  "unidade": "gramas"
+ },
+ {
+  "id": "es-comida-006",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantas calorias tem uma barra de 100 gramas de chocolate ao leite?",
+  "resposta": 535,
+  "unidade": "calorias"
+ },
+ {
+  "id": "es-comida-007",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "enunciado": "Quantas calorias tem 100 gramas de arroz branco cozido?",
+  "resposta": 130,
+  "unidade": "calorias"
+ },
+ {
+  "id": "es-comida-008",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "enunciado": "Quantas calorias tem 100 gramas de pão francês?",
+  "resposta": 300,
+  "unidade": "calorias"
+ },
+ {
+  "id": "es-comida-009",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "enunciado": "Quantas calorias tem 100 gramas de manteiga?",
+  "resposta": 717,
+  "unidade": "calorias"
+ },
+ {
+  "id": "es-comida-010",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "enunciado": "Quantas calorias tem um ovo cozido?",
+  "resposta": 78,
+  "unidade": "calorias"
+ },
+ {
+  "id": "es-comida-011",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantas calorias tem 100 gramas de açúcar?",
+  "resposta": 387,
+  "unidade": "calorias"
+ },
+ {
+  "id": "es-comida-012",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantas calorias tem 100 gramas de mel?",
+  "resposta": 304,
+  "unidade": "calorias"
+ },
+ {
+  "id": "es-comida-013",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "enunciado": "Quantas calorias tem 100 gramas de azeite?",
+  "resposta": 884,
+  "unidade": "calorias"
+ },
+ {
+  "id": "es-comida-014",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "enunciado": "Quantos mililitros tem uma garrafa de vinho padrão?",
+  "resposta": 750,
+  "unidade": "mililitros"
+ },
+ {
+  "id": "es-comida-015",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "enunciado": "Quantos mililitros tem uma lata de refrigerante padrão?",
+  "resposta": 350,
+  "unidade": "mililitros"
+ }
+]

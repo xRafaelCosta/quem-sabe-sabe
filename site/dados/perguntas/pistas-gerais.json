@@ -1,0 +1,631 @@
+[
+  {
+    "id": "tp-gerais-001",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Imperador francês",
+      "Século XIX",
+      "Derrotado em Waterloo"
+    ],
+    "resposta": "Napoleão",
+    "aceitas": [
+      "napoleão bonaparte"
+    ]
+  },
+  {
+    "id": "tp-gerais-002",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Mercador italiano",
+      "Viajou à China",
+      "Livro das maravilhas"
+    ],
+    "resposta": "Marco Polo",
+    "aceitas": []
+  },
+  {
+    "id": "tp-gerais-003",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Rainha antiga",
+      "Amou Júlio César",
+      "Governou o Egito"
+    ],
+    "resposta": "Cleópatra",
+    "aceitas": []
+  },
+  {
+    "id": "tp-gerais-004",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Alemão",
+      "Prensa móvel",
+      "Imprimiu a Bíblia"
+    ],
+    "resposta": "Gutenberg",
+    "aceitas": [
+      "johannes gutenberg"
+    ]
+  },
+  {
+    "id": "tp-gerais-005",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Dramaturgo inglês",
+      "Romeu e Julieta",
+      "Hamlet"
+    ],
+    "resposta": "Shakespeare",
+    "aceitas": [
+      "william shakespeare"
+    ]
+  },
+  {
+    "id": "tp-gerais-006",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cientista",
+      "Teoria da relatividade",
+      "Língua de fora"
+    ],
+    "resposta": "Albert Einstein",
+    "aceitas": [
+      "einstein"
+    ]
+  },
+  {
+    "id": "tp-gerais-007",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Navegador",
+      "Ano de 1492",
+      "Descobriu a América"
+    ],
+    "resposta": "Cristóvão Colombo",
+    "aceitas": [
+      "colombo"
+    ]
+  },
+  {
+    "id": "tp-gerais-008",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Pintura",
+      "Sorriso enigmático",
+      "Museu do Louvre"
+    ],
+    "resposta": "Mona Lisa",
+    "aceitas": [
+      "gioconda",
+      "la gioconda"
+    ]
+  },
+  {
+    "id": "tp-gerais-009",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cientista italiano",
+      "Observou Júpiter",
+      "Usou luneta"
+    ],
+    "resposta": "Galileu",
+    "aceitas": [
+      "galileu galilei",
+      "galilei"
+    ]
+  },
+  {
+    "id": "tp-gerais-010",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Gênio renascentista",
+      "Inventor e pintor",
+      "A Última Ceia"
+    ],
+    "resposta": "Leonardo da Vinci",
+    "aceitas": [
+      "da vinci",
+      "leonardo"
+    ]
+  },
+  {
+    "id": "tp-gerais-011",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cientista inglês",
+      "Maçã e gravidade",
+      "Leis do movimento"
+    ],
+    "resposta": "Isaac Newton",
+    "aceitas": [
+      "newton"
+    ]
+  },
+  {
+    "id": "tp-gerais-012",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Naturalista inglês",
+      "Viagem no Beagle",
+      "A origem das espécies"
+    ],
+    "resposta": "Charles Darwin",
+    "aceitas": [
+      "darwin"
+    ]
+  },
+  {
+    "id": "tp-gerais-013",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cientista polonesa",
+      "Dois Prêmios Nobel",
+      "Radioatividade"
+    ],
+    "resposta": "Marie Curie",
+    "aceitas": [
+      "madame curie"
+    ]
+  },
+  {
+    "id": "tp-gerais-014",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Pintor espanhol",
+      "Cubismo",
+      "Guernica"
+    ],
+    "resposta": "Pablo Picasso",
+    "aceitas": [
+      "picasso"
+    ]
+  },
+  {
+    "id": "tp-gerais-015",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Pintor holandês",
+      "Girassóis",
+      "A Noite Estrelada"
+    ],
+    "resposta": "Van Gogh",
+    "aceitas": [
+      "vincent van gogh"
+    ]
+  },
+  {
+    "id": "tp-gerais-016",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Artista italiano",
+      "Teto da Capela Sistina",
+      "Escultor do Davi"
+    ],
+    "resposta": "Michelangelo",
+    "aceitas": []
+  },
+  {
+    "id": "tp-gerais-017",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Pintora mexicana",
+      "Sobrancelhas marcantes",
+      "Autorretratos"
+    ],
+    "resposta": "Frida Kahlo",
+    "aceitas": [
+      "frida"
+    ]
+  },
+  {
+    "id": "tp-gerais-018",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Pintor espanhol",
+      "Relógios derretidos",
+      "Bigode fino"
+    ],
+    "resposta": "Salvador Dalí",
+    "aceitas": [
+      "dali"
+    ]
+  },
+  {
+    "id": "tp-gerais-019",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Líder indiano",
+      "Resistência pacífica",
+      "Independência da Índia"
+    ],
+    "resposta": "Mahatma Gandhi",
+    "aceitas": [
+      "gandhi"
+    ]
+  },
+  {
+    "id": "tp-gerais-020",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Líder sul-africano",
+      "27 anos preso",
+      "Combateu o apartheid"
+    ],
+    "resposta": "Nelson Mandela",
+    "aceitas": [
+      "mandela"
+    ]
+  },
+  {
+    "id": "tp-gerais-021",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Pastor americano",
+      "Direitos civis",
+      "Eu tenho um sonho"
+    ],
+    "resposta": "Martin Luther King",
+    "aceitas": [
+      "luther king",
+      "mlk"
+    ]
+  },
+  {
+    "id": "tp-gerais-022",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Heroína francesa",
+      "Ouvia vozes",
+      "Guerra dos Cem Anos"
+    ],
+    "resposta": "Joana d'Arc",
+    "aceitas": []
+  },
+  {
+    "id": "tp-gerais-023",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Ditador romano",
+      "Atravessou o Rubicão",
+      "Traído por Brutus"
+    ],
+    "resposta": "Júlio César",
+    "aceitas": []
+  },
+  {
+    "id": "tp-gerais-024",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Rei da Macedônia",
+      "Aluno de Aristóteles",
+      "Conquistou o Império Persa"
+    ],
+    "resposta": "Alexandre, o Grande",
+    "aceitas": [
+      "alexandre magno",
+      "alexandre"
+    ]
+  },
+  {
+    "id": "tp-gerais-025",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Filósofo grego",
+      "Mestre de Platão",
+      "Condenado em Atenas"
+    ],
+    "resposta": "Sócrates",
+    "aceitas": []
+  },
+  {
+    "id": "tp-gerais-026",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Primeiro-ministro britânico",
+      "Charuto e sinal de V",
+      "Segunda Guerra"
+    ],
+    "resposta": "Winston Churchill",
+    "aceitas": [
+      "churchill"
+    ]
+  },
+  {
+    "id": "tp-gerais-027",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Presidente americano",
+      "Cartola alta",
+      "Discurso de Gettysburg"
+    ],
+    "resposta": "Abraham Lincoln",
+    "aceitas": [
+      "lincoln"
+    ]
+  },
+  {
+    "id": "tp-gerais-028",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Pioneiros da aviação",
+      "Dois irmãos americanos",
+      "Voo em Kitty Hawk"
+    ],
+    "resposta": "Irmãos Wright",
+    "aceitas": [
+      "wright brothers"
+    ]
+  },
+  {
+    "id": "tp-gerais-029",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Inventor americano",
+      "Lâmpada elétrica",
+      "Fonógrafo"
+    ],
+    "resposta": "Thomas Edison",
+    "aceitas": [
+      "edison"
+    ]
+  },
+  {
+    "id": "tp-gerais-030",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Inventor do telefone",
+      "Escocês naturalizado",
+      "Patente de 1876"
+    ],
+    "resposta": "Graham Bell",
+    "aceitas": [
+      "alexander graham bell",
+      "bell"
+    ]
+  },
+  {
+    "id": "tp-gerais-031",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Inventor sérvio",
+      "Corrente alternada",
+      "Marca de carros homônima"
+    ],
+    "resposta": "Nikola Tesla",
+    "aceitas": [
+      "tesla"
+    ]
+  },
+  {
+    "id": "tp-gerais-032",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Físico britânico",
+      "Cadeira de rodas",
+      "Uma Breve História do Tempo"
+    ],
+    "resposta": "Stephen Hawking",
+    "aceitas": [
+      "hawking"
+    ]
+  },
+  {
+    "id": "tp-gerais-033",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Fidalgo espanhol",
+      "Lutou contra moinhos",
+      "Companheiro Sancho Pança"
+    ],
+    "resposta": "Dom Quixote",
+    "aceitas": [
+      "quixote"
+    ]
+  },
+  {
+    "id": "tp-gerais-034",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Boneco de madeira",
+      "Nariz cresce",
+      "Feito por Gepeto"
+    ],
+    "resposta": "Pinóquio",
+    "aceitas": []
+  },
+  {
+    "id": "tp-gerais-035",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Personagem natalino",
+      "Barba branca",
+      "Trenó e renas"
+    ],
+    "resposta": "Papai Noel",
+    "aceitas": [
+      "noel",
+      "são nicolau"
+    ]
+  },
+  {
+    "id": "tp-gerais-036",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Ilha lendária",
+      "Citada por Platão",
+      "Engolida pelo mar"
+    ],
+    "resposta": "Atlântida",
+    "aceitas": [
+      "ilha de atlântida"
+    ]
+  },
+  {
+    "id": "tp-gerais-037",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Presente de grego",
+      "Esconde soldados",
+      "Grande estátua de madeira"
+    ],
+    "resposta": "Cavalo de Troia",
+    "aceitas": []
+  },
+  {
+    "id": "tp-gerais-038",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Atriz americana",
+      "Vestido branco ao vento",
+      "Símbolo de Hollywood"
+    ],
+    "resposta": "Marilyn Monroe",
+    "aceitas": [
+      "marilyn"
+    ]
+  },
+  {
+    "id": "tp-gerais-039",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Empresário americano",
+      "Criou o Mickey",
+      "Parques temáticos"
+    ],
+    "resposta": "Walt Disney",
+    "aceitas": [
+      "disney"
+    ]
+  },
+  {
+    "id": "tp-gerais-040",
+    "tipo": "pistas",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Rei do Olimpo",
+      "Deus grego",
+      "Lança raios"
+    ],
+    "resposta": "Zeus",
+    "aceitas": []
+  }
+]

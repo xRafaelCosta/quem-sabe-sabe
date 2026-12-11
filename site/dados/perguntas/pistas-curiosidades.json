@@ -1,0 +1,589 @@
+[
+  {
+    "id": "tp-curiosidades-001",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Brinquedo",
+      "Papel e varetas",
+      "Linha e vento"
+    ],
+    "resposta": "Pipa",
+    "aceitas": [
+      "papagaio",
+      "pandorga"
+    ]
+  },
+  {
+    "id": "tp-curiosidades-002",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Objeto portátil",
+      "Hastes e tecido",
+      "Dia de temporal"
+    ],
+    "resposta": "Guarda-chuva",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-003",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Marca as horas",
+      "Ponteiros",
+      "Pulso ou parede"
+    ],
+    "resposta": "Relógio",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-004",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Corrige a visão",
+      "Duas lentes",
+      "Fica sobre o nariz"
+    ],
+    "resposta": "Óculos",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-005",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Instrumento",
+      "Agulha magnética",
+      "Aponta o norte"
+    ],
+    "resposta": "Bússola",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-006",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "tema": "Objeto",
+    "pistas": [
+      "Brinquedo óptico",
+      "Espelhos e cacos",
+      "Imagens simétricas"
+    ],
+    "resposta": "Caleidoscópio",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-007",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "tema": "Objeto",
+    "pistas": [
+      "Instrumento musical",
+      "Marca o ritmo",
+      "Pêndulo"
+    ],
+    "resposta": "Metrônomo",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-008",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Objeto de quarto",
+      "Toca de manhã",
+      "Botão soneca"
+    ],
+    "resposta": "Despertador",
+    "aceitas": [
+      "relógio despertador"
+    ]
+  },
+  {
+    "id": "tp-curiosidades-009",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Seis faces",
+      "Jogos",
+      "Pontinhos"
+    ],
+    "resposta": "Dado",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-010",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "tema": "Objeto",
+    "pistas": [
+      "Submarino",
+      "Espelhos em tubo",
+      "Vê acima da água"
+    ],
+    "resposta": "Periscópio",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-011",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Eletrodoméstico",
+      "Conserva alimentos",
+      "Fica na cozinha"
+    ],
+    "resposta": "Geladeira",
+    "aceitas": [
+      "refrigerador"
+    ]
+  },
+  {
+    "id": "tp-curiosidades-012",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Dá sorte",
+      "Em forma de U",
+      "Cascos de cavalo"
+    ],
+    "resposta": "Ferradura",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-013",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Objeto de metal",
+      "Abre portas",
+      "Gira na fechadura"
+    ],
+    "resposta": "Chave",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-014",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Duas rodas",
+      "Pedais",
+      "Sem motor"
+    ],
+    "resposta": "Bicicleta",
+    "aceitas": [
+      "bike",
+      "bici"
+    ]
+  },
+  {
+    "id": "tp-curiosidades-015",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Fenômeno sonoro",
+      "Voz que volta",
+      "Montanhas e cavernas"
+    ],
+    "resposta": "Eco",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-016",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Marca o tempo",
+      "Vidro com areia",
+      "Duas câmaras"
+    ],
+    "resposta": "Ampulheta",
+    "aceitas": [
+      "relógio de areia"
+    ]
+  },
+  {
+    "id": "tp-curiosidades-017",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Reflete",
+      "Vidro",
+      "Mostra sua imagem"
+    ],
+    "resposta": "Espelho",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-018",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Objeto de corte",
+      "Duas lâminas",
+      "Corta papel"
+    ],
+    "resposta": "Tesoura",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-019",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "tema": "Coisa",
+    "pistas": [
+      "Divisão do planeta",
+      "Vinte e quatro faixas",
+      "Hora diferente"
+    ],
+    "resposta": "Fuso horário",
+    "aceitas": [
+      "fusos horários"
+    ]
+  },
+  {
+    "id": "tp-curiosidades-020",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Sobe e desce",
+      "Botões numerados",
+      "Prédios"
+    ],
+    "resposta": "Elevador",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-021",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Brinquedo de carretel",
+      "Sobe e desce",
+      "Preso ao dedo"
+    ],
+    "resposta": "Ioiô",
+    "aceitas": [
+      "yo-yo",
+      "yoyo"
+    ]
+  },
+  {
+    "id": "tp-curiosidades-022",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Brinquedo antigo",
+      "Gira no chão",
+      "Corda enrolada"
+    ],
+    "resposta": "Pião",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-023",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Brinquedo de parquinho",
+      "Duas pessoas",
+      "Equilíbrio no eixo"
+    ],
+    "resposta": "Gangorra",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-024",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Objeto de metal",
+      "Badalo",
+      "Igrejas"
+    ],
+    "resposta": "Sino",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-025",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Degraus que andam",
+      "Shoppings",
+      "Corrimão em movimento"
+    ],
+    "resposta": "Escada rolante",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-026",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Fecha roupas",
+      "Dentes de metal",
+      "Puxador"
+    ],
+    "resposta": "Zíper",
+    "aceitas": [
+      "fecho éclair"
+    ]
+  },
+  {
+    "id": "tp-curiosidades-027",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "tema": "Objeto",
+    "pistas": [
+      "Fecha sapatos",
+      "Gruda e desgruda",
+      "Inspirado em carrapichos"
+    ],
+    "resposta": "Velcro",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-028",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Protege portas e malas",
+      "Tem argola",
+      "Abre com chave"
+    ],
+    "resposta": "Cadeado",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-029",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Mede a febre",
+      "Coluna de mercúrio",
+      "Graus Celsius"
+    ],
+    "resposta": "Termômetro",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-030",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Mede o peso",
+      "Dois pratos",
+      "Símbolo da Justiça"
+    ],
+    "resposta": "Balança",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-031",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Vidro de aumento",
+      "Detetives usam",
+      "Cabo e lente"
+    ],
+    "resposta": "Lupa",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-032",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "tema": "Objeto",
+    "pistas": [
+      "Protege prédios",
+      "Metal pontudo",
+      "Desvia raios"
+    ],
+    "resposta": "Para-raios",
+    "aceitas": [
+      "para-raio"
+    ]
+  },
+  {
+    "id": "tp-curiosidades-033",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "tema": "Objeto",
+    "pistas": [
+      "Gira com o vento",
+      "Indica direção",
+      "Em telhados"
+    ],
+    "resposta": "Cata-vento",
+    "aceitas": [
+      "catavento"
+    ]
+  },
+  {
+    "id": "tp-curiosidades-034",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Aparece com a luz",
+      "Segue você",
+      "Mais longa no fim da tarde"
+    ],
+    "resposta": "Sombra",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-035",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Bloco de gelo",
+      "Só a ponta aparece",
+      "Afundou o Titanic"
+    ],
+    "resposta": "Iceberg",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-036",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Acende fogo",
+      "Palito de madeira",
+      "Caixinha com lixa"
+    ],
+    "resposta": "Fósforo",
+    "aceitas": [
+      "palito de fósforo"
+    ]
+  },
+  {
+    "id": "tp-curiosidades-037",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Cera e pavio",
+      "Bolo de aniversário",
+      "Apaga com sopro"
+    ],
+    "resposta": "Vela",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-038",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "tema": "Objeto",
+    "pistas": [
+      "Arma e brinquedo",
+      "Origem aborígene",
+      "Volta a quem lança"
+    ],
+    "resposta": "Bumerangue",
+    "aceitas": [
+      "boomerang"
+    ]
+  },
+  {
+    "id": "tp-curiosidades-039",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Ilumina no escuro",
+      "Usa pilhas",
+      "Acampamento"
+    ],
+    "resposta": "Lanterna",
+    "aceitas": []
+  },
+  {
+    "id": "tp-curiosidades-040",
+    "tipo": "pistas",
+    "categoria": "curiosidades",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Mostra dias e meses",
+      "Pendura na parede",
+      "Doze folhas"
+    ],
+    "resposta": "Calendário",
+    "aceitas": []
+  }
+]

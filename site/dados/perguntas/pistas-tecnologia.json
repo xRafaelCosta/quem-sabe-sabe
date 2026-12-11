@@ -1,0 +1,603 @@
+[
+  {
+    "id": "tp-tecnologia-001",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "dificil",
+    "tema": "Coisa",
+    "pistas": [
+      "Tecnologia sem fio",
+      "Curta distância",
+      "Nome de rei viking"
+    ],
+    "resposta": "Bluetooth",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-002",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Equipamento",
+      "Usa cartucho",
+      "Papel sai dela"
+    ],
+    "resposta": "Impressora",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-003",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "tema": "Marca",
+    "pistas": [
+      "Sistema operacional",
+      "Da Microsoft",
+      "Menu Iniciar"
+    ],
+    "resposta": "Windows",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-004",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "tema": "Marca",
+    "pistas": [
+      "Sistema operacional",
+      "Robozinho verde",
+      "Celulares"
+    ],
+    "resposta": "Android",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-005",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "tema": "Marca",
+    "pistas": [
+      "Marca",
+      "Maçã mordida",
+      "iPhone"
+    ],
+    "resposta": "Apple",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-006",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Periférico",
+      "Letras e números",
+      "QWERTY"
+    ],
+    "resposta": "Teclado",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-007",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "dificil",
+    "tema": "Coisa",
+    "pistas": [
+      "Linguagem das máquinas",
+      "Zeros e uns",
+      "Base dois"
+    ],
+    "resposta": "Código binário",
+    "aceitas": [
+      "binário",
+      "sistema binário"
+    ]
+  },
+  {
+    "id": "tp-tecnologia-008",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "dificil",
+    "tema": "Coisa",
+    "pistas": [
+      "Localização",
+      "Usa satélites",
+      "Indica rotas"
+    ],
+    "resposta": "GPS",
+    "aceitas": [
+      "sistema de posicionamento global"
+    ]
+  },
+  {
+    "id": "tp-tecnologia-009",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Periférico",
+      "Move a seta",
+      "Dois botões e rodinha"
+    ],
+    "resposta": "Mouse",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-010",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Marca",
+    "pistas": [
+      "Rede social",
+      "Fotos e stories",
+      "Ícone de câmera"
+    ],
+    "resposta": "Instagram",
+    "aceitas": [
+      "insta"
+    ]
+  },
+  {
+    "id": "tp-tecnologia-011",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Marca",
+    "pistas": [
+      "Plataforma",
+      "Vídeos",
+      "Botão vermelho"
+    ],
+    "resposta": "YouTube",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-012",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Marca",
+    "pistas": [
+      "Aplicativo",
+      "Mensagens",
+      "Ícone verde"
+    ],
+    "resposta": "WhatsApp",
+    "aceitas": [
+      "zap",
+      "zapzap",
+      "whats"
+    ]
+  },
+  {
+    "id": "tp-tecnologia-013",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Carinhas",
+      "Em mensagens",
+      "Origem japonesa"
+    ],
+    "resposta": "Emoji",
+    "aceitas": [
+      "emojis"
+    ]
+  },
+  {
+    "id": "tp-tecnologia-014",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Conexão sem fio",
+      "Roteador",
+      "Senha da casa"
+    ],
+    "resposta": "Wi-Fi",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-015",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "dificil",
+    "tema": "Coisa",
+    "pistas": [
+      "Sistema operacional",
+      "Pinguim",
+      "Código livre"
+    ],
+    "resposta": "Linux",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-016",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Armazenamento",
+      "Chaveiro",
+      "Entrada USB"
+    ],
+    "resposta": "Pen drive",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-017",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "tema": "Marca",
+    "pistas": [
+      "Streaming",
+      "Logo vermelho",
+      "Séries e filmes"
+    ],
+    "resposta": "Netflix",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-018",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Quadrado",
+      "Preto e branco",
+      "Aponta a câmera"
+    ],
+    "resposta": "QR Code",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-019",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Marca",
+    "pistas": [
+      "Site de busca",
+      "Mais usado do mundo",
+      "Logo colorido"
+    ],
+    "resposta": "Google",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-020",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Aparelho portátil",
+      "Faz ligações",
+      "Tela sensível ao toque"
+    ],
+    "resposta": "Celular",
+    "aceitas": [
+      "smartphone",
+      "telefone celular"
+    ]
+  },
+  {
+    "id": "tp-tecnologia-021",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Marca",
+    "pistas": [
+      "Rede social",
+      "Fundada por Zuckerberg",
+      "Botão curtir azul"
+    ],
+    "resposta": "Facebook",
+    "aceitas": [
+      "face"
+    ]
+  },
+  {
+    "id": "tp-tecnologia-022",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Marca",
+    "pistas": [
+      "Aplicativo de vídeos",
+      "Dancinhas curtas",
+      "Origem chinesa"
+    ],
+    "resposta": "TikTok",
+    "aceitas": [
+      "tik tok"
+    ]
+  },
+  {
+    "id": "tp-tecnologia-023",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Marca",
+    "pistas": [
+      "Loja virtual",
+      "Fundada por Jeff Bezos",
+      "Seta sorridente no logo"
+    ],
+    "resposta": "Amazon",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-024",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Computador portátil",
+      "Dobra ao meio",
+      "Bateria e teclado"
+    ],
+    "resposta": "Notebook",
+    "aceitas": [
+      "laptop"
+    ]
+  },
+  {
+    "id": "tp-tecnologia-025",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Menor ponto da tela",
+      "Forma a imagem",
+      "Milhões numa foto"
+    ],
+    "resposta": "Pixel",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-026",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Guarda arquivos online",
+      "Dropbox e iCloud",
+      "Acesso de qualquer lugar"
+    ],
+    "resposta": "Nuvem",
+    "aceitas": [
+      "cloud",
+      "computação em nuvem"
+    ]
+  },
+  {
+    "id": "tp-tecnologia-027",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Máquinas que aprendem",
+      "ChatGPT é exemplo",
+      "Sigla IA"
+    ],
+    "resposta": "Inteligência artificial",
+    "aceitas": [
+      "ia",
+      "ai"
+    ]
+  },
+  {
+    "id": "tp-tecnologia-028",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cofundador da Apple",
+      "Gola alta preta",
+      "Apresentou o iPhone"
+    ],
+    "resposta": "Steve Jobs",
+    "aceitas": [
+      "jobs"
+    ]
+  },
+  {
+    "id": "tp-tecnologia-029",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cofundador da Microsoft",
+      "Bilionário americano",
+      "Fundação filantrópica"
+    ],
+    "resposta": "Bill Gates",
+    "aceitas": [
+      "gates"
+    ]
+  },
+  {
+    "id": "tp-tecnologia-030",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Protege contas",
+      "Letras e números",
+      "Não se conta a ninguém"
+    ],
+    "resposta": "Senha",
+    "aceitas": [
+      "password"
+    ]
+  },
+  {
+    "id": "tp-tecnologia-031",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Mensagem digital",
+      "Tem arroba",
+      "Caixa de entrada"
+    ],
+    "resposta": "E-mail",
+    "aceitas": [
+      "correio eletrônico"
+    ]
+  },
+  {
+    "id": "tp-tecnologia-032",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Aeronave sem piloto",
+      "Várias hélices",
+      "Controle remoto"
+    ],
+    "resposta": "Drone",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-033",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Armazenamento",
+      "Disco giratório",
+      "Antes do SSD"
+    ],
+    "resposta": "HD",
+    "aceitas": [
+      "disco rígido",
+      "hard disk"
+    ]
+  },
+  {
+    "id": "tp-tecnologia-034",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Moeda digital",
+      "Criada por Satoshi Nakamoto",
+      "Blockchain"
+    ],
+    "resposta": "Bitcoin",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-035",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "dificil",
+    "tema": "Coisa",
+    "pistas": [
+      "Passo a passo",
+      "Receita para computador",
+      "Redes sociais usam"
+    ],
+    "resposta": "Algoritmo",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-036",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Gênio dos computadores",
+      "Invade sistemas",
+      "Moletom e capuz"
+    ],
+    "resposta": "Hacker",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-037",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Vai no pulso",
+      "Mede batimentos",
+      "Relógio inteligente"
+    ],
+    "resposta": "Smartwatch",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-038",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "media",
+    "tema": "Marca",
+    "pistas": [
+      "Console japonês",
+      "Marca da Sony",
+      "Triângulo, círculo, X, quadrado"
+    ],
+    "resposta": "PlayStation",
+    "aceitas": [
+      "ps"
+    ]
+  },
+  {
+    "id": "tp-tecnologia-039",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "dificil",
+    "tema": "Coisa",
+    "pistas": [
+      "Enciclopédia online",
+      "Feita por voluntários",
+      "Globo de quebra-cabeça"
+    ],
+    "resposta": "Wikipédia",
+    "aceitas": []
+  },
+  {
+    "id": "tp-tecnologia-040",
+    "tipo": "pistas",
+    "categoria": "tecnologia",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Foto de si mesmo",
+      "Braço esticado",
+      "Câmera frontal"
+    ],
+    "resposta": "Selfie",
+    "aceitas": []
+  }
+]

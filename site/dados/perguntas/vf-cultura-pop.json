@@ -1,0 +1,512 @@
+[
+ {
+  "id": "vf-cultura-pop-001",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "O Superman veio do planeta Krypton.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-002",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "A Pequena Sereia foi criada pelo escritor dinamarquês Hans Christian Andersen.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-003",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Buzz Lightyear, de Toy Story, é um cowboy.",
+  "verdadeiro": false,
+  "explicacao": "Buzz é um astronauta de brinquedo; o cowboy é o Woody."
+ },
+ {
+  "id": "vf-cultura-pop-004",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "O agente secreto James Bond é britânico.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-005",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "O Homem-Aranha é um herói da DC Comics.",
+  "verdadeiro": false,
+  "explicacao": "Ele é da Marvel."
+ },
+ {
+  "id": "vf-cultura-pop-006",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Gandalf aparece nos livros de Harry Potter.",
+  "verdadeiro": false,
+  "explicacao": "Gandalf é de O Senhor dos Anéis."
+ },
+ {
+  "id": "vf-cultura-pop-007",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "O mestre Yoda é um personagem de Star Trek.",
+  "verdadeiro": false,
+  "explicacao": "Yoda é de Star Wars."
+ },
+ {
+  "id": "vf-cultura-pop-008",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Em Star Wars, o Chewbacca é um robô.",
+  "verdadeiro": false,
+  "explicacao": "Chewbacca é um wookiee, uma criatura peluda."
+ },
+ {
+  "id": "vf-cultura-pop-009",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "Tarzan foi criado por gorilas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-010",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Em Frozen, a irmã da Elsa se chama Moana.",
+  "verdadeiro": false,
+  "explicacao": "A irmã da Elsa se chama Anna."
+ },
+ {
+  "id": "vf-cultura-pop-011",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Darth Vader é irmão de Luke Skywalker.",
+  "verdadeiro": false,
+  "explicacao": "Darth Vader é o pai de Luke; Leia é que é a irmã."
+ },
+ {
+  "id": "vf-cultura-pop-012",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "No filme Matrix, o herói escolhe entre uma pílula vermelha e uma azul.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-013",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "A Barbie é uma boneca da Disney.",
+  "verdadeiro": false,
+  "explicacao": "A Barbie é da Mattel."
+ },
+ {
+  "id": "vf-cultura-pop-014",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "O filme Avatar se passa em Marte.",
+  "verdadeiro": false,
+  "explicacao": "A história se passa em Pandora, uma lua fictícia."
+ },
+ {
+  "id": "vf-cultura-pop-015",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Chaves, o Seu Madruga vive devendo o aluguel ao Seu Barriga.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-016",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "O Pernalonga é um personagem da Disney.",
+  "verdadeiro": false,
+  "explicacao": "O Pernalonga é da Warner."
+ },
+ {
+  "id": "vf-cultura-pop-017",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Seu Madruga é o pai do Chaves.",
+  "verdadeiro": false,
+  "explicacao": "O Chaves é órfão; o Seu Madruga é pai da Chiquinha."
+ },
+ {
+  "id": "vf-cultura-pop-018",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "Nemo, o peixinho do filme, é um peixe-palhaço.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-019",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "O Pernalonga é um coelho que adora cenouras.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-020",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "Pikachu é um Pokémon do tipo elétrico.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-021",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "Homer Simpson trabalha em uma usina nuclear.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-022",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O livro O Hobbit foi escrito por C. S. Lewis.",
+  "verdadeiro": false,
+  "explicacao": "O autor é J. R. R. Tolkien."
+ },
+ {
+  "id": "vf-cultura-pop-023",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "Darth Vader é pai de Luke Skywalker.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-024",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "O Hulk fica verde quando fica com raiva.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-025",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "Thor é o deus do trovão na mitologia nórdica.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-026",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "No desenho Tom e Jerry, o Tom é o rato.",
+  "verdadeiro": false,
+  "explicacao": "O Tom é o gato; o Jerry é o rato."
+ },
+ {
+  "id": "vf-cultura-pop-027",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "O Garfield é um cachorro.",
+  "verdadeiro": false,
+  "explicacao": "O Garfield é um gato."
+ },
+ {
+  "id": "vf-cultura-pop-028",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "Os personagens de Os Simpsons têm a pele amarela.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-029",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Toy Story, o dono dos brinquedos se chama Sid.",
+  "verdadeiro": false,
+  "explicacao": "O dono se chama Andy; Sid é o vizinho malvado."
+ },
+ {
+  "id": "vf-cultura-pop-030",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "No desenho clássico, o Coiote vive perseguindo o Papa-Léguas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-031",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "O agente secreto James Bond é russo.",
+  "verdadeiro": false,
+  "explicacao": "James Bond é britânico."
+ },
+ {
+  "id": "vf-cultura-pop-032",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O Mágico de Oz é uma história escrita por Lewis Carroll.",
+  "verdadeiro": false,
+  "explicacao": "O autor é L. Frank Baum; Lewis Carroll escreveu Alice no País das Maravilhas."
+ },
+ {
+  "id": "vf-cultura-pop-033",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Harry Potter estuda na escola de magia Durmstrang.",
+  "verdadeiro": false,
+  "explicacao": "Harry estuda em Hogwarts."
+ },
+ {
+  "id": "vf-cultura-pop-034",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "O Homem de Ferro é o alter ego de Bruce Wayne.",
+  "verdadeiro": false,
+  "explicacao": "O Homem de Ferro é Tony Stark; Bruce Wayne é o Batman."
+ },
+ {
+  "id": "vf-cultura-pop-035",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Em O Rei Leão, o vilão se chama Jafar.",
+  "verdadeiro": false,
+  "explicacao": "O vilão se chama Scar; Jafar é de Aladdin."
+ },
+ {
+  "id": "vf-cultura-pop-036",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "A Mulher-Maravilha é uma heroína da Marvel.",
+  "verdadeiro": false,
+  "explicacao": "Ela é da DC Comics."
+ },
+ {
+  "id": "vf-cultura-pop-037",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O Chaves mora em uma vila, na casa de número oito.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-038",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Os Três Porquinhos construíram casas de palha, de madeira e de tijolos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-039",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Jurassic Park, os dinossauros são recriados com DNA preservado em âmbar.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-040",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "Mufasa é o pai de Simba em O Rei Leão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-041",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "O Mickey Mouse é um camundongo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-042",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Em Os Simpsons, o Bart é o filho mais novo da família.",
+  "verdadeiro": false,
+  "explicacao": "O mais novo é o bebê Maggie."
+ },
+ {
+  "id": "vf-cultura-pop-043",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "O Pateta é um gato.",
+  "verdadeiro": false,
+  "explicacao": "O Pateta é um cachorro."
+ },
+ {
+  "id": "vf-cultura-pop-044",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "Leonardo DiCaprio interpretou o Jack em Titanic.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-045",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O Scooby-Doo é da raça dogue alemão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-046",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Dorothy, de O Mágico de Oz, vive no Texas.",
+  "verdadeiro": false,
+  "explicacao": "Dorothy vive no Kansas."
+ },
+ {
+  "id": "vf-cultura-pop-047",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O filme sul-coreano Parasita ganhou o Oscar de melhor filme.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-048",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "A Branca de Neve mordeu uma pera envenenada.",
+  "verdadeiro": false,
+  "explicacao": "Era uma maçã envenenada."
+ },
+ {
+  "id": "vf-cultura-pop-049",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "A série Friends se passa em Nova York.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-050",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "A série Game of Thrones é baseada em livros de J. R. R. Tolkien.",
+  "verdadeiro": false,
+  "explicacao": "Ela é baseada nos livros de George R. R. Martin."
+ },
+ {
+  "id": "vf-cultura-pop-051",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "O Tio Patinhas é sobrinho do Pato Donald.",
+  "verdadeiro": false,
+  "explicacao": "O Tio Patinhas é tio do Donald."
+ },
+ {
+  "id": "vf-cultura-pop-052",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "O Homem-Aranha ganhou seus poderes depois da picada de uma aranha radioativa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-053",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "A Cinderela perdeu um sapatinho de ouro.",
+  "verdadeiro": false,
+  "explicacao": "O sapatinho era de cristal."
+ },
+ {
+  "id": "vf-cultura-pop-054",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O escudo do Capitão América é feito de vibranium.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-055",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "A série Stranger Things se passa nos anos 1960.",
+  "verdadeiro": false,
+  "explicacao": "A história se passa nos anos 1980."
+ },
+ {
+  "id": "vf-cultura-pop-056",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "Gandalf é um mago de O Senhor dos Anéis.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-057",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "O Coringa é inimigo do Batman.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-058",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Fred Flintstone trabalha em uma pedreira.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-059",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Em Pokémon, o Pikachu evolui para Charizard.",
+  "verdadeiro": false,
+  "explicacao": "O Pikachu evolui para Raichu."
+ },
+ {
+  "id": "vf-cultura-pop-060",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "afirmacao": "Shrek é um ogro verde.",
+  "verdadeiro": true
+ }
+]

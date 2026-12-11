@@ -1,0 +1,572 @@
+[
+ {
+  "id": "or-brasil-001",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Descobrimento do Brasil",
+   "Independência do Brasil",
+   "Inauguração de Brasília",
+   "Plano Real"
+  ],
+  "valores": [
+   "1500",
+   "1822",
+   "1960",
+   "1994"
+  ]
+ },
+ {
+  "id": "or-brasil-002",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Da cidade mais antiga para a mais nova, pela fundação.",
+  "itens": [
+   "Salvador",
+   "São Paulo",
+   "Rio de Janeiro",
+   "Belo Horizonte"
+  ],
+  "valores": [
+   "1549",
+   "1554",
+   "1565",
+   "1897"
+  ]
+ },
+ {
+  "id": "or-brasil-003",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Do maior para o menor estado em área.",
+  "itens": [
+   "Amazonas",
+   "Minas Gerais",
+   "Paraná",
+   "Rio de Janeiro"
+  ],
+  "valores": [
+   "1,56 milhão de km²",
+   "586 mil km²",
+   "199 mil km²",
+   "44 mil km²"
+  ]
+ },
+ {
+  "id": "or-brasil-004",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Do estado mais populoso para o menos populoso.",
+  "itens": [
+   "São Paulo",
+   "Bahia",
+   "Pernambuco",
+   "Acre"
+  ],
+  "valores": [
+   "cerca de 44 milhões",
+   "cerca de 14 milhões",
+   "cerca de 9 milhões",
+   "cerca de 830 mil"
+  ]
+ },
+ {
+  "id": "or-brasil-005",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Da cidade mais populosa para a menos populosa.",
+  "itens": [
+   "São Paulo",
+   "Rio de Janeiro",
+   "Brasília",
+   "Florianópolis"
+  ],
+  "valores": [
+   "cerca de 11 milhões",
+   "cerca de 6 milhões",
+   "cerca de 2,8 milhões",
+   "cerca de 540 mil"
+  ]
+ },
+ {
+  "id": "or-brasil-006",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Do rio mais longo para o mais curto.",
+  "itens": [
+   "Amazonas",
+   "São Francisco",
+   "Parnaíba",
+   "Rio Doce"
+  ],
+  "valores": [
+   "cerca de 6.400 km",
+   "cerca de 2.830 km",
+   "cerca de 1.485 km",
+   "853 km"
+  ]
+ },
+ {
+  "id": "or-brasil-007",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Da cidade mais ao norte para a mais ao sul.",
+  "itens": [
+   "Boa Vista",
+   "Salvador",
+   "Curitiba",
+   "Porto Alegre"
+  ],
+  "valores": [
+   "3° norte",
+   "13° sul",
+   "25° sul",
+   "30° sul"
+  ]
+ },
+ {
+  "id": "or-brasil-008",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Do ponto mais alto para o mais baixo.",
+  "itens": [
+   "Pico da Neblina",
+   "Pico do Jaraguá",
+   "Corcovado",
+   "Pão de Açúcar"
+  ],
+  "valores": [
+   "2.995 m",
+   "1.135 m",
+   "710 m",
+   "396 m"
+  ]
+ },
+ {
+  "id": "or-brasil-009",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Da cidade mais perto para a mais longe de São Paulo, em linha reta.",
+  "itens": [
+   "Rio de Janeiro",
+   "Brasília",
+   "Salvador",
+   "Manaus"
+  ],
+  "valores": [
+   "cerca de 360 km",
+   "cerca de 870 km",
+   "cerca de 1.450 km",
+   "cerca de 2.700 km"
+  ]
+ },
+ {
+  "id": "or-brasil-010",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Abolição da escravidão",
+   "Semana de Arte Moderna",
+   "Criação da Petrobras",
+   "Primeiro Rock in Rio"
+  ],
+  "valores": [
+   "1888",
+   "1922",
+   "1953",
+   "1985"
+  ]
+ },
+ {
+  "id": "or-brasil-011",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Do livro mais antigo para o mais recente.",
+  "itens": [
+   "Dom Casmurro",
+   "Macunaíma",
+   "Vidas Secas",
+   "Grande Sertão: Veredas"
+  ],
+  "valores": [
+   "1899",
+   "1928",
+   "1938",
+   "1956"
+  ]
+ },
+ {
+  "id": "or-brasil-012",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Da construção mais antiga para a mais recente.",
+  "itens": [
+   "Cristo Redentor",
+   "Maracanã",
+   "Ponte Rio–Niterói",
+   "Usina de Itaipu"
+  ],
+  "valores": [
+   "1931",
+   "1950",
+   "1974",
+   "1984"
+  ]
+ },
+ {
+  "id": "or-brasil-013",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Da capital mais perto para a mais longe de Brasília, em linha reta.",
+  "itens": [
+   "Goiânia",
+   "Belo Horizonte",
+   "Salvador",
+   "Manaus"
+  ],
+  "valores": [
+   "cerca de 175 km",
+   "cerca de 620 km",
+   "cerca de 1.060 km",
+   "cerca de 1.930 km"
+  ]
+ },
+ {
+  "id": "or-brasil-014",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Do maior para o menor bioma em área.",
+  "itens": [
+   "Amazônia",
+   "Cerrado",
+   "Caatinga",
+   "Pantanal"
+  ],
+  "valores": [
+   "4,2 milhões de km²",
+   "2 milhões de km²",
+   "840 mil km²",
+   "150 mil km²"
+  ]
+ },
+ {
+  "id": "or-brasil-015",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Da região mais populosa para a menos populosa.",
+  "itens": [
+   "Sudeste",
+   "Nordeste",
+   "Sul",
+   "Norte"
+  ],
+  "valores": [
+   "cerca de 85 milhões",
+   "cerca de 55 milhões",
+   "cerca de 30 milhões",
+   "cerca de 17 milhões"
+  ]
+ },
+ {
+  "id": "or-brasil-016",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Da capital mais ao norte para a mais ao sul.",
+  "itens": [
+   "Macapá",
+   "Fortaleza",
+   "Recife",
+   "Florianópolis"
+  ],
+  "valores": [
+   "0° (Equador)",
+   "4° sul",
+   "8° sul",
+   "28° sul"
+  ]
+ },
+ {
+  "id": "or-brasil-017",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Do primeiro para o último feriado do ano.",
+  "itens": [
+   "Tiradentes",
+   "Dia do Trabalho",
+   "Independência",
+   "Proclamação da República"
+  ],
+  "valores": [
+   "21 de abril",
+   "1º de maio",
+   "7 de setembro",
+   "15 de novembro"
+  ]
+ },
+ {
+  "id": "or-brasil-018",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Da usina de maior para a de menor potência.",
+  "itens": [
+   "Itaipu",
+   "Belo Monte",
+   "Tucuruí",
+   "Furnas"
+  ],
+  "valores": [
+   "14.000 MW",
+   "11.200 MW",
+   "8.370 MW",
+   "1.216 MW"
+  ]
+ },
+ {
+  "id": "or-brasil-019",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Do estado criado há mais tempo para o mais recente.",
+  "itens": [
+   "Acre",
+   "Mato Grosso do Sul",
+   "Rondônia",
+   "Tocantins"
+  ],
+  "valores": [
+   "1962",
+   "1977",
+   "1981",
+   "1988"
+  ]
+ },
+ {
+  "id": "or-brasil-020",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Do escritor mais velho para o mais novo, pelo ano de nascimento.",
+  "itens": [
+   "Machado de Assis",
+   "Monteiro Lobato",
+   "Carlos Drummond de Andrade",
+   "Jorge Amado"
+  ],
+  "valores": [
+   "1839",
+   "1882",
+   "1902",
+   "1912"
+  ]
+ },
+ {
+  "id": "or-brasil-021",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Da maior para a menor lagoa em área.",
+  "itens": [
+   "Lagoa dos Patos",
+   "Lagoa Feia",
+   "Lagoa do Paranoá",
+   "Lagoa Rodrigo de Freitas"
+  ],
+  "valores": [
+   "10.000 km²",
+   "cerca de 170 km²",
+   "48 km²",
+   "2,4 km²"
+  ]
+ },
+ {
+  "id": "or-brasil-022",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Inconfidência Mineira",
+   "Chegada da Família Real",
+   "Proclamação da República",
+   "Revolução de 1930"
+  ],
+  "valores": [
+   "1789",
+   "1808",
+   "1889",
+   "1930"
+  ]
+ },
+ {
+  "id": "or-brasil-023",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Da maior para a menor ilha em área.",
+  "itens": [
+   "Ilha de Marajó",
+   "Ilha do Bananal",
+   "Ilha de Santa Catarina",
+   "Fernando de Noronha"
+  ],
+  "valores": [
+   "40 mil km²",
+   "19 mil km²",
+   "424 km²",
+   "18 km²"
+  ]
+ },
+ {
+  "id": "or-brasil-024",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Da cidade mais antiga para a mais nova, pela fundação.",
+  "itens": [
+   "Teresina",
+   "Belo Horizonte",
+   "Brasília",
+   "Palmas"
+  ],
+  "valores": [
+   "1852",
+   "1897",
+   "1960",
+   "1989"
+  ]
+ },
+ {
+  "id": "or-brasil-025",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Do ciclo econômico mais antigo para o mais recente.",
+  "itens": [
+   "Cana-de-açúcar",
+   "Ouro",
+   "Café",
+   "Industrialização"
+  ],
+  "valores": [
+   "séculos 16 e 17",
+   "século 18",
+   "século 19",
+   "século 20"
+  ]
+ },
+ {
+  "id": "or-brasil-026",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Da capital mais a oeste para a mais a leste.",
+  "itens": [
+   "Rio Branco",
+   "Manaus",
+   "Brasília",
+   "Recife"
+  ],
+  "valores": [
+   "68° oeste",
+   "60° oeste",
+   "48° oeste",
+   "35° oeste"
+  ]
+ },
+ {
+  "id": "or-brasil-027",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Da região com mais para a com menos estados.",
+  "itens": [
+   "Nordeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "valores": [
+   "9 estados",
+   "7 estados",
+   "4 estados",
+   "3 estados"
+  ]
+ },
+ {
+  "id": "or-brasil-028",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Do país com maior para o de menor fronteira com o Brasil.",
+  "itens": [
+   "Bolívia",
+   "Colômbia",
+   "Uruguai",
+   "Suriname"
+  ],
+  "valores": [
+   "3.423 km",
+   "1.644 km",
+   "1.068 km",
+   "593 km"
+  ]
+ },
+ {
+  "id": "or-brasil-029",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Da cidade mais perto para a mais longe do Rio de Janeiro, em linha reta.",
+  "itens": [
+   "Brasília",
+   "Salvador",
+   "Fortaleza",
+   "Manaus"
+  ],
+  "valores": [
+   "cerca de 930 km",
+   "cerca de 1.200 km",
+   "cerca de 2.200 km",
+   "cerca de 2.850 km"
+  ]
+ },
+ {
+  "id": "or-brasil-030",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Primeira TV do Brasil",
+   "TV em cores",
+   "Internet comercial",
+   "Lançamento do Pix"
+  ],
+  "valores": [
+   "1950",
+   "1972",
+   "1995",
+   "2020"
+  ]
+ }
+]

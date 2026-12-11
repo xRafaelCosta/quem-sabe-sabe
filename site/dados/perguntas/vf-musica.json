@@ -1,0 +1,516 @@
+[
+ {
+  "id": "vf-musica-001",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Renato Russo era o vocalista do Capital Inicial.",
+  "verdadeiro": false,
+  "explicacao": "Renato Russo era o vocalista da Legião Urbana."
+ },
+ {
+  "id": "vf-musica-002",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O contrabaixo é o maior instrumento de cordas de uma orquestra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-003",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Noel Rosa é lembrado como um grande sambista de Vila Isabel.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-004",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Rita Lee fez parte do grupo Os Mutantes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-005",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "O choro é um dos gêneros mais antigos da música popular brasileira.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-006",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "O pandeiro é um instrumento de sopro.",
+  "verdadeiro": false,
+  "explicacao": "O pandeiro é de percussão."
+ },
+ {
+  "id": "vf-musica-007",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "A capa do álbum Abbey Road, dos Beatles, mostra a banda atravessando uma faixa de pedestres.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-008",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Paul McCartney tocava baixo nos Beatles.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-009",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "O forró é um ritmo típico do Sul do Brasil.",
+  "verdadeiro": false,
+  "explicacao": "O forró é típico do Nordeste."
+ },
+ {
+  "id": "vf-musica-010",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "O Queen é o autor da música Bohemian Rhapsody.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-011",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "John Williams compôs a trilha sonora de Star Wars.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-012",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "A bossa nova nasceu em São Paulo.",
+  "verdadeiro": false,
+  "explicacao": "A bossa nova nasceu no Rio de Janeiro."
+ },
+ {
+  "id": "vf-musica-013",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "A cantora Rihanna nasceu nos Estados Unidos.",
+  "verdadeiro": false,
+  "explicacao": "Rihanna nasceu em Barbados."
+ },
+ {
+  "id": "vf-musica-014",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "A ópera Carmen se passa na Espanha.",
+  "verdadeiro": true,
+  "explicacao": "A história acontece em Sevilha."
+ },
+ {
+  "id": "vf-musica-015",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "O Queen é uma banda americana.",
+  "verdadeiro": false,
+  "explicacao": "O Queen é inglês."
+ },
+ {
+  "id": "vf-musica-016",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O Metallica é uma banda inglesa.",
+  "verdadeiro": false,
+  "explicacao": "O Metallica é americano."
+ },
+ {
+  "id": "vf-musica-017",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Os Bee Gees eram um trio de irmãos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-018",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "Os Rolling Stones são uma banda americana.",
+  "verdadeiro": false,
+  "explicacao": "Os Rolling Stones são ingleses."
+ },
+ {
+  "id": "vf-musica-019",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "A música Parabéns pra Você é cantada em aniversários.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-020",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Chico Buarque também é escritor.",
+  "verdadeiro": true,
+  "explicacao": "Ele publicou romances, como Budapeste."
+ },
+ {
+  "id": "vf-musica-021",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "A escala musical tem sete notas: dó, ré, mi, fá, sol, lá e si.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-022",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Raul Seixas era carioca.",
+  "verdadeiro": false,
+  "explicacao": "Raul Seixas nasceu em Salvador."
+ },
+ {
+  "id": "vf-musica-023",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O Iron Maiden é uma banda americana.",
+  "verdadeiro": false,
+  "explicacao": "O Iron Maiden é inglês."
+ },
+ {
+  "id": "vf-musica-024",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Caetano Veloso nasceu em Recife.",
+  "verdadeiro": false,
+  "explicacao": "Caetano nasceu em Santo Amaro, na Bahia."
+ },
+ {
+  "id": "vf-musica-025",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "O violino é um instrumento de sopro.",
+  "verdadeiro": false,
+  "explicacao": "O violino é de cordas."
+ },
+ {
+  "id": "vf-musica-026",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Adoniran Barbosa ficou famoso por sambas que falam de São Paulo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-027",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Chico Buarque nasceu na Bahia.",
+  "verdadeiro": false,
+  "explicacao": "Chico Buarque nasceu no Rio de Janeiro."
+ },
+ {
+  "id": "vf-musica-028",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "A voz de soprano é mais grave que a de barítono.",
+  "verdadeiro": false,
+  "explicacao": "O soprano é uma voz aguda; o barítono é grave."
+ },
+ {
+  "id": "vf-musica-029",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Elis Regina nasceu em São Paulo.",
+  "verdadeiro": false,
+  "explicacao": "Elis Regina nasceu em Porto Alegre."
+ },
+ {
+  "id": "vf-musica-030",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "A bateria é um instrumento de percussão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-031",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "O saxofone é um instrumento de sopro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-032",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "A ópera é um espetáculo de dança.",
+  "verdadeiro": false,
+  "explicacao": "Na ópera, os personagens cantam a história."
+ },
+ {
+  "id": "vf-musica-033",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Johann Sebastian Bach nasceu na Itália.",
+  "verdadeiro": false,
+  "explicacao": "Bach nasceu na Alemanha."
+ },
+ {
+  "id": "vf-musica-034",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "Michael Jackson ficou famoso pelo passo de dança chamado moonwalk.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-035",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O cantor Elton John é americano.",
+  "verdadeiro": false,
+  "explicacao": "Elton John é inglês."
+ },
+ {
+  "id": "vf-musica-036",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "A cantora Celine Dion é americana.",
+  "verdadeiro": false,
+  "explicacao": "Celine Dion é canadense."
+ },
+ {
+  "id": "vf-musica-037",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O cantor Justin Bieber é inglês.",
+  "verdadeiro": false,
+  "explicacao": "Justin Bieber é canadense."
+ },
+ {
+  "id": "vf-musica-038",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Tim Maia era gaúcho.",
+  "verdadeiro": false,
+  "explicacao": "Tim Maia nasceu no Rio de Janeiro."
+ },
+ {
+  "id": "vf-musica-039",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O bandolim tem quatro pares de cordas.",
+  "verdadeiro": true,
+  "explicacao": "São oito cordas, em pares."
+ },
+ {
+  "id": "vf-musica-040",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Dorival Caymmi ficou famoso por canções sobre o mar da Bahia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-041",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "Uma orquestra sinfônica é formada apenas por instrumentos de sopro.",
+  "verdadeiro": false,
+  "explicacao": "Uma orquestra tem cordas, sopros e percussão."
+ },
+ {
+  "id": "vf-musica-042",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "Raul Seixas ficou conhecido como Maluco Beleza.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-043",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "A guitarra elétrica precisa de um amplificador para soar alto.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-044",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "A gaita é um instrumento de percussão.",
+  "verdadeiro": false,
+  "explicacao": "A gaita é de sopro."
+ },
+ {
+  "id": "vf-musica-045",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Roberto Carlos nasceu em Salvador.",
+  "verdadeiro": false,
+  "explicacao": "Roberto Carlos nasceu em Cachoeiro de Itapemirim, no Espírito Santo."
+ },
+ {
+  "id": "vf-musica-046",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O jazz nasceu entre a comunidade negra dos Estados Unidos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-047",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "O tenor é uma voz feminina.",
+  "verdadeiro": false,
+  "explicacao": "O tenor é uma voz masculina aguda."
+ },
+ {
+  "id": "vf-musica-048",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "O rock and roll ganhou força nos anos 1950.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-049",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Os Beatles se separaram em 1970.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-050",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "A Quinta Sinfonia de Beethoven começa com quatro notas famosas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-051",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O pagode é um estilo derivado do samba.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-052",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "O hip hop tem entre seus elementos o MC e o DJ.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-053",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "A cantora Madonna é britânica.",
+  "verdadeiro": false,
+  "explicacao": "Madonna é americana."
+ },
+ {
+  "id": "vf-musica-054",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Mozart compôs a Nona Sinfonia, com o Hino à Alegria.",
+  "verdadeiro": false,
+  "explicacao": "A Nona Sinfonia é de Beethoven."
+ },
+ {
+  "id": "vf-musica-055",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "O violão é um instrumento de cordas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-056",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "afirmacao": "Os Beatles eram uma banda americana.",
+  "verdadeiro": false,
+  "explicacao": "Os Beatles eram ingleses, de Liverpool."
+ },
+ {
+  "id": "vf-musica-057",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Pixinguinha foi um dos grandes nomes do choro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-058",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Vinicius de Moraes era mineiro.",
+  "verdadeiro": false,
+  "explicacao": "Vinicius nasceu no Rio de Janeiro."
+ },
+ {
+  "id": "vf-musica-059",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Rita Lee nasceu em Belo Horizonte.",
+  "verdadeiro": false,
+  "explicacao": "Rita Lee nasceu em São Paulo."
+ },
+ {
+  "id": "vf-musica-060",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Mozart começou a compor ainda criança.",
+  "verdadeiro": true,
+  "explicacao": "Ele compôs suas primeiras peças por volta dos cinco anos."
+ }
+]

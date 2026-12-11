@@ -253,5 +253,264 @@
   "afirmacao": "A Grande Muralha da China pode ser vista a olho nu da Lua.",
   "verdadeiro": false,
   "explicacao": "Da Lua, não dá para ver a muralha."
+ },
+ {
+  "id": "vf-ciencia-031",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O avestruz enterra a cabeça na areia quando sente medo.",
+  "verdadeiro": false,
+  "explicacao": "Isso é um mito; ele se abaixa ou foge correndo."
+ },
+ {
+  "id": "vf-ciencia-032",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "A abelha comum morre depois de ferroar uma pessoa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-033",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "A Terra leva trinta dias para dar uma volta em torno do Sol.",
+  "verdadeiro": false,
+  "explicacao": "A volta completa leva cerca de 365 dias, ou seja, um ano."
+ },
+ {
+  "id": "vf-ciencia-034",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "As focas são peixes.",
+  "verdadeiro": false,
+  "explicacao": "As focas são mamíferos."
+ },
+ {
+  "id": "vf-ciencia-035",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "A baleia-azul se alimenta principalmente de krill, um crustáceo minúsculo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-036",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "O gelo é mais pesado que a água líquida e afunda nela.",
+  "verdadeiro": false,
+  "explicacao": "O gelo é menos denso que a água líquida, por isso flutua."
+ },
+ {
+  "id": "vf-ciencia-037",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "A maior parte do corpo humano é água.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-038",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "A Lua mostra sempre a mesma face para a Terra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-039",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Um raio é mais quente do que a superfície do Sol.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-040",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "A Lua está se afastando lentamente da Terra.",
+  "verdadeiro": true,
+  "explicacao": "Ela se afasta alguns centímetros por ano."
+ },
+ {
+  "id": "vf-ciencia-041",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "O Sol é a maior estrela do universo.",
+  "verdadeiro": false,
+  "explicacao": "Existem estrelas gigantes, centenas de vezes maiores que o Sol."
+ },
+ {
+  "id": "vf-ciencia-042",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "A Lua é maior que a Terra.",
+  "verdadeiro": false,
+  "explicacao": "A Lua é bem menor que a Terra."
+ },
+ {
+  "id": "vf-ciencia-043",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Saturno é o único planeta do Sistema Solar com anéis.",
+  "verdadeiro": false,
+  "explicacao": "Júpiter, Urano e Netuno também têm anéis, bem mais discretos."
+ },
+ {
+  "id": "vf-ciencia-044",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "O Sol é uma estrela.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-045",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "O sapo é um réptil.",
+  "verdadeiro": false,
+  "explicacao": "O sapo é um anfíbio."
+ },
+ {
+  "id": "vf-ciencia-046",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Os cogumelos são mais parentes dos animais do que das plantas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-047",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "As baleias respiram por brânquias, como os peixes.",
+  "verdadeiro": false,
+  "explicacao": "As baleias respiram por pulmões e sobem à superfície para pegar ar."
+ },
+ {
+  "id": "vf-ciencia-048",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Marte tem duas luas.",
+  "verdadeiro": true,
+  "explicacao": "Elas se chamam Fobos e Deimos."
+ },
+ {
+  "id": "vf-ciencia-049",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O som se propaga mais rápido na água do que no ar.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-050",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Os touros ficam irritados ao ver a cor vermelha.",
+  "verdadeiro": false,
+  "explicacao": "Eles reagem ao movimento do pano, e não à cor."
+ },
+ {
+  "id": "vf-ciencia-051",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Os peixes-dourados têm memória de apenas três segundos.",
+  "verdadeiro": false,
+  "explicacao": "Eles guardam lembranças por meses."
+ },
+ {
+  "id": "vf-ciencia-052",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Uma estrela cadente é uma estrela caindo na Terra.",
+  "verdadeiro": false,
+  "explicacao": "É um meteoro: um pedacinho de rocha que pega fogo ao entrar na atmosfera."
+ },
+ {
+  "id": "vf-ciencia-053",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Os cães enxergam apenas em preto e branco.",
+  "verdadeiro": false,
+  "explicacao": "Eles enxergam algumas cores, como azul e amarelo."
+ },
+ {
+  "id": "vf-ciencia-054",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "O sangue humano é produzido dentro dos ossos.",
+  "verdadeiro": true,
+  "explicacao": "Ele nasce na medula óssea."
+ },
+ {
+  "id": "vf-ciencia-055",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "As tartarugas são mamíferos.",
+  "verdadeiro": false,
+  "explicacao": "As tartarugas são répteis."
+ },
+ {
+  "id": "vf-ciencia-056",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O arco-íris se forma quando a luz do Sol atravessa gotas de água.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-057",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "A água do mar congela em temperatura mais baixa que a água doce.",
+  "verdadeiro": true,
+  "explicacao": "O sal dissolvido baixa o ponto de congelamento."
+ },
+ {
+  "id": "vf-ciencia-058",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O sangue dentro das veias é azul.",
+  "verdadeiro": false,
+  "explicacao": "O sangue é sempre vermelho; as veias só parecem azuladas por baixo da pele."
+ },
+ {
+  "id": "vf-ciencia-059",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O polvo e a lula são moluscos, parentes do caracol.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-060",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "As plantas liberam oxigênio durante a fotossíntese.",
+  "verdadeiro": true
  }
 ]

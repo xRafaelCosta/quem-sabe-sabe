@@ -1,0 +1,706 @@
+[
+  {
+    "id": "tp-esportes-001",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Esporte",
+    "pistas": [
+      "Esporte coletivo",
+      "Rede",
+      "Saque e bloqueio"
+    ],
+    "resposta": "Vôlei",
+    "aceitas": [
+      "voleibol"
+    ]
+  },
+  {
+    "id": "tp-esportes-002",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Esporte",
+    "pistas": [
+      "Esporte aquático",
+      "Quatro estilos",
+      "Piscina olímpica"
+    ],
+    "resposta": "Natação",
+    "aceitas": []
+  },
+  {
+    "id": "tp-esportes-003",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Atacante brasileiro",
+      "Veio do Santos",
+      "Jogou no Barcelona"
+    ],
+    "resposta": "Neymar",
+    "aceitas": [
+      "neymar jr",
+      "neymar junior"
+    ]
+  },
+  {
+    "id": "tp-esportes-004",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Torneio de tênis",
+      "Quadra de grama",
+      "Roupa branca"
+    ],
+    "resposta": "Wimbledon",
+    "aceitas": []
+  },
+  {
+    "id": "tp-esportes-005",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Piloto brasileiro",
+      "Tricampeão mundial",
+      "Capacete amarelo"
+    ],
+    "resposta": "Ayrton Senna",
+    "aceitas": [
+      "senna"
+    ]
+  },
+  {
+    "id": "tp-esportes-006",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Craque argentino",
+      "Gol de mão",
+      "Copa de 1986"
+    ],
+    "resposta": "Maradona",
+    "aceitas": [
+      "diego maradona",
+      "diego armando maradona"
+    ]
+  },
+  {
+    "id": "tp-esportes-007",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Ponta-direita",
+      "Alegria do povo",
+      "Pernas tortas"
+    ],
+    "resposta": "Garrincha",
+    "aceitas": [
+      "manoel francisco dos santos"
+    ]
+  },
+  {
+    "id": "tp-esportes-008",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Evento esportivo",
+      "Medalhas de ouro",
+      "Cinco anéis"
+    ],
+    "resposta": "Olimpíadas",
+    "aceitas": [
+      "jogos olímpicos",
+      "olimpíada"
+    ]
+  },
+  {
+    "id": "tp-esportes-009",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Esporte",
+    "pistas": [
+      "Corrida",
+      "42 quilômetros",
+      "Origem grega"
+    ],
+    "resposta": "Maratona",
+    "aceitas": []
+  },
+  {
+    "id": "tp-esportes-010",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Atacante brasileiro",
+      "Artilheiro da Copa 2002",
+      "Duas Bolas de Ouro"
+    ],
+    "resposta": "Ronaldo Fenômeno",
+    "aceitas": [
+      "ronaldo",
+      "fenômeno",
+      "ronaldo nazário"
+    ]
+  },
+  {
+    "id": "tp-esportes-011",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Esporte",
+    "pistas": [
+      "Luta japonesa",
+      "Kimono",
+      "Tatame"
+    ],
+    "resposta": "Judô",
+    "aceitas": []
+  },
+  {
+    "id": "tp-esportes-012",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Tenista brasileiro",
+      "Roland Garros",
+      "Desenhou coração na quadra"
+    ],
+    "resposta": "Guga",
+    "aceitas": [
+      "gustavo kuerten",
+      "kuerten"
+    ]
+  },
+  {
+    "id": "tp-esportes-013",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Astro do basquete",
+      "Chicago Bulls",
+      "Camisa 23"
+    ],
+    "resposta": "Michael Jordan",
+    "aceitas": [
+      "jordan"
+    ]
+  },
+  {
+    "id": "tp-esportes-014",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Esporte",
+    "pistas": [
+      "Automobilismo",
+      "Pilotos",
+      "Grande Prêmio"
+    ],
+    "resposta": "Fórmula 1",
+    "aceitas": [
+      "f1",
+      "fórmula um"
+    ]
+  },
+  {
+    "id": "tp-esportes-015",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Tenista espanhol",
+      "Rei do saibro",
+      "Canhoto"
+    ],
+    "resposta": "Rafael Nadal",
+    "aceitas": [
+      "nadal",
+      "rafa nadal"
+    ]
+  },
+  {
+    "id": "tp-esportes-016",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Ciclismo",
+      "Camisa amarela",
+      "Termina em Paris"
+    ],
+    "resposta": "Tour de France",
+    "aceitas": []
+  },
+  {
+    "id": "tp-esportes-017",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Meia brasileiro",
+      "Camisa dez",
+      "Galinho de Quintino"
+    ],
+    "resposta": "Zico",
+    "aceitas": [
+      "arthur antunes coimbra"
+    ]
+  },
+  {
+    "id": "tp-esportes-018",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Craque português",
+      "Jogou no Real Madrid",
+      "Camisa sete"
+    ],
+    "resposta": "Cristiano Ronaldo",
+    "aceitas": [
+      "cr7",
+      "cristiano"
+    ]
+  },
+  {
+    "id": "tp-esportes-019",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Jogadora brasileira",
+      "Rainha do futebol",
+      "Seis vezes melhor"
+    ],
+    "resposta": "Marta",
+    "aceitas": []
+  },
+  {
+    "id": "tp-esportes-020",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Esporte",
+    "pistas": [
+      "Jogo de tabuleiro",
+      "Peões e bispos",
+      "Xeque-mate"
+    ],
+    "resposta": "Xadrez",
+    "aceitas": []
+  },
+  {
+    "id": "tp-esportes-021",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Lenda do boxe",
+      "Americano",
+      "Maior de todos"
+    ],
+    "resposta": "Muhammad Ali",
+    "aceitas": [
+      "ali",
+      "cassius clay"
+    ]
+  },
+  {
+    "id": "tp-esportes-022",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Esporte",
+    "pistas": [
+      "Esporte",
+      "Taco e bolinha",
+      "Dezoito buracos"
+    ],
+    "resposta": "Golfe",
+    "aceitas": []
+  },
+  {
+    "id": "tp-esportes-023",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Atleta jamaicano",
+      "Velocista",
+      "Pose de raio"
+    ],
+    "resposta": "Usain Bolt",
+    "aceitas": [
+      "bolt"
+    ]
+  },
+  {
+    "id": "tp-esportes-024",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Esporte",
+    "pistas": [
+      "Esporte coletivo",
+      "Cesta",
+      "Bola laranja"
+    ],
+    "resposta": "Basquete",
+    "aceitas": [
+      "basquetebol"
+    ]
+  },
+  {
+    "id": "tp-esportes-025",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Esporte",
+    "pistas": [
+      "Torneio de seleções",
+      "A cada quatro anos",
+      "Troféu dourado"
+    ],
+    "resposta": "Copa do Mundo",
+    "aceitas": [
+      "mundial de futebol",
+      "copa do mundo de futebol"
+    ]
+  },
+  {
+    "id": "tp-esportes-026",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Craque argentino",
+      "Canhoto",
+      "Passou pelo Barcelona"
+    ],
+    "resposta": "Lionel Messi",
+    "aceitas": [
+      "messi"
+    ]
+  },
+  {
+    "id": "tp-esportes-027",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Esporte",
+    "pistas": [
+      "Esporte coletivo",
+      "Onze em campo",
+      "Gol e bola"
+    ],
+    "resposta": "Futebol",
+    "aceitas": []
+  },
+  {
+    "id": "tp-esportes-028",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Craque brasileiro",
+      "Camisa dez",
+      "Rei do futebol"
+    ],
+    "resposta": "Pelé",
+    "aceitas": [
+      "edson arantes do nascimento"
+    ]
+  },
+  {
+    "id": "tp-esportes-029",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Piloto alemão",
+      "Sete títulos mundiais",
+      "Ferrari"
+    ],
+    "resposta": "Michael Schumacher",
+    "aceitas": [
+      "schumacher",
+      "schumi"
+    ]
+  },
+  {
+    "id": "tp-esportes-030",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Piloto brasileiro",
+      "Bicampeão mundial",
+      "Venceu a Indy 500"
+    ],
+    "resposta": "Emerson Fittipaldi",
+    "aceitas": [
+      "fittipaldi",
+      "emerson"
+    ]
+  },
+  {
+    "id": "tp-esportes-031",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Esporte",
+    "pistas": [
+      "Esporte com raquete",
+      "Quadra com rede",
+      "Saque e game"
+    ],
+    "resposta": "Tênis",
+    "aceitas": []
+  },
+  {
+    "id": "tp-esportes-032",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Esporte",
+    "pistas": [
+      "Esporte no mar",
+      "Prancha",
+      "Pega ondas"
+    ],
+    "resposta": "Surfe",
+    "aceitas": [
+      "surf"
+    ]
+  },
+  {
+    "id": "tp-esportes-033",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Esporte",
+    "pistas": [
+      "Prancha com rodas",
+      "Manobras",
+      "Pista de street"
+    ],
+    "resposta": "Skate",
+    "aceitas": [
+      "skateboard"
+    ]
+  },
+  {
+    "id": "tp-esportes-034",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Esporte",
+    "pistas": [
+      "Luta com luvas",
+      "Ringue",
+      "Rounds"
+    ],
+    "resposta": "Boxe",
+    "aceitas": []
+  },
+  {
+    "id": "tp-esportes-035",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Esporte",
+    "pistas": [
+      "Esporte americano",
+      "Capacete e ombreiras",
+      "Touchdown"
+    ],
+    "resposta": "Futebol americano",
+    "aceitas": []
+  },
+  {
+    "id": "tp-esportes-036",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "dificil",
+    "tema": "Esporte",
+    "pistas": [
+      "Origem inglesa",
+      "Scrum",
+      "Haka dos All Blacks"
+    ],
+    "resposta": "Rúgbi",
+    "aceitas": [
+      "rugby"
+    ]
+  },
+  {
+    "id": "tp-esportes-037",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Nadador brasileiro",
+      "Ouro em Pequim",
+      "Rei dos 50 metros"
+    ],
+    "resposta": "Cesar Cielo",
+    "aceitas": [
+      "cielo"
+    ]
+  },
+  {
+    "id": "tp-esportes-038",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Basquetebolista brasileiro",
+      "Camisa 14",
+      "Mão Santa"
+    ],
+    "resposta": "Oscar Schmidt",
+    "aceitas": [
+      "oscar"
+    ]
+  },
+  {
+    "id": "tp-esportes-039",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Ginasta brasileira",
+      "Duplo twist carpado",
+      "Movimento leva seu nome"
+    ],
+    "resposta": "Daiane dos Santos",
+    "aceitas": [
+      "daiane"
+    ]
+  },
+  {
+    "id": "tp-esportes-040",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Três degraus",
+      "Premiação",
+      "Ouro, prata e bronze"
+    ],
+    "resposta": "Pódio",
+    "aceitas": []
+  },
+  {
+    "id": "tp-esportes-041",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Cobrança no futebol",
+      "Marca de cal",
+      "Só o goleiro na frente"
+    ],
+    "resposta": "Pênalti",
+    "aceitas": []
+  },
+  {
+    "id": "tp-esportes-042",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Torneio sul-americano",
+      "Clubes",
+      "Taça famosa"
+    ],
+    "resposta": "Libertadores",
+    "aceitas": [
+      "copa libertadores"
+    ]
+  },
+  {
+    "id": "tp-esportes-043",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Esporte",
+    "pistas": [
+      "Esporte olímpico",
+      "Barras e argolas",
+      "Trave e solo"
+    ],
+    "resposta": "Ginástica artística",
+    "aceitas": []
+  },
+  {
+    "id": "tp-esportes-044",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "facil",
+    "tema": "Esporte",
+    "pistas": [
+      "Jogo de mesa",
+      "Taco e bolas",
+      "Caçapas"
+    ],
+    "resposta": "Sinuca",
+    "aceitas": [
+      "bilhar",
+      "snooker"
+    ]
+  },
+  {
+    "id": "tp-esportes-045",
+    "tipo": "pistas",
+    "categoria": "esportes",
+    "dificuldade": "media",
+    "tema": "Esporte",
+    "pistas": [
+      "Esporte no gelo",
+      "Disco",
+      "Taco curto"
+    ],
+    "resposta": "Hóquei",
+    "aceitas": [
+      "hóquei no gelo"
+    ]
+  }
+]

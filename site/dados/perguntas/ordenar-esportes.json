@@ -1,0 +1,287 @@
+[
+ {
+  "id": "or-esportes-001",
+  "tipo": "ordenar",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "enunciado": "Do primeiro para o último título mundial do Brasil.",
+  "itens": [
+   "Copa na Suécia",
+   "Copa no México",
+   "Copa nos Estados Unidos",
+   "Copa na Coreia e Japão"
+  ],
+  "valores": [
+   "1958",
+   "1970",
+   "1994",
+   "2002"
+  ]
+ },
+ {
+  "id": "or-esportes-002",
+  "tipo": "ordenar",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "enunciado": "Da Olimpíada mais antiga para a mais recente.",
+  "itens": [
+   "Seul",
+   "Atlanta",
+   "Pequim",
+   "Rio de Janeiro"
+  ],
+  "valores": [
+   "1988",
+   "1996",
+   "2008",
+   "2016"
+  ]
+ },
+ {
+  "id": "or-esportes-003",
+  "tipo": "ordenar",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Da maior para a menor altura.",
+  "itens": [
+   "Cesta de basquete",
+   "Gol de futebol",
+   "Rede de tênis (centro)",
+   "Rede de tênis de mesa"
+  ],
+  "valores": [
+   "3,05 m",
+   "2,44 m",
+   "91 cm",
+   "15 cm"
+  ]
+ },
+ {
+  "id": "or-esportes-004",
+  "tipo": "ordenar",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Do estádio mais antigo para o mais recente.",
+  "itens": [
+   "Maracanã",
+   "Morumbi",
+   "Mineirão",
+   "Arena Corinthians"
+  ],
+  "valores": [
+   "1950",
+   "1960",
+   "1965",
+   "2014"
+  ]
+ },
+ {
+  "id": "or-esportes-005",
+  "tipo": "ordenar",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "enunciado": "Do esporte com mais para o com menos jogadores por time em quadra.",
+  "itens": [
+   "Futebol",
+   "Handebol",
+   "Vôlei",
+   "Basquete"
+  ],
+  "valores": [
+   "11 jogadores",
+   "7 jogadores",
+   "6 jogadores",
+   "5 jogadores"
+  ]
+ },
+ {
+  "id": "or-esportes-006",
+  "tipo": "ordenar",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Da Copa do Mundo mais antiga para a mais recente, pelo país-sede.",
+  "itens": [
+   "Brasil",
+   "Inglaterra",
+   "Argentina",
+   "França"
+  ],
+  "valores": [
+   "1950",
+   "1966",
+   "1978",
+   "1998"
+  ]
+ },
+ {
+  "id": "or-esportes-007",
+  "tipo": "ordenar",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Da bola mais pesada para a mais leve.",
+  "itens": [
+   "Bola de boliche",
+   "Bola de basquete",
+   "Bola de futebol",
+   "Bola de tênis"
+  ],
+  "valores": [
+   "até 7 kg",
+   "cerca de 620 g",
+   "cerca de 430 g",
+   "cerca de 58 g"
+  ]
+ },
+ {
+  "id": "or-esportes-008",
+  "tipo": "ordenar",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Da competição mais antiga para a mais recente.",
+  "itens": [
+   "Jogos Olímpicos modernos",
+   "Tour de France",
+   "Copa do Mundo de futebol",
+   "Fórmula 1"
+  ],
+  "valores": [
+   "1896",
+   "1903",
+   "1930",
+   "1950"
+  ]
+ },
+ {
+  "id": "or-esportes-009",
+  "tipo": "ordenar",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "enunciado": "Do atleta que nasceu primeiro para o que nasceu por último.",
+  "itens": [
+   "Pelé",
+   "Ayrton Senna",
+   "Ronaldo Fenômeno",
+   "Neymar"
+  ],
+  "valores": [
+   "1940",
+   "1960",
+   "1976",
+   "1992"
+  ]
+ },
+ {
+  "id": "or-esportes-010",
+  "tipo": "ordenar",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Do jogo mais longo para o mais curto em tempo regulamentar.",
+  "itens": [
+   "Futebol",
+   "Rúgbi",
+   "Handebol",
+   "Basquete (NBA)"
+  ],
+  "valores": [
+   "90 minutos",
+   "80 minutos",
+   "60 minutos",
+   "48 minutos"
+  ]
+ },
+ {
+  "id": "or-esportes-011",
+  "tipo": "ordenar",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "enunciado": "Do maior para o menor comprimento.",
+  "itens": [
+   "Piscina olímpica",
+   "Quadra de basquete",
+   "Quadra de vôlei",
+   "Trave de ginástica"
+  ],
+  "valores": [
+   "50 m",
+   "28 m",
+   "18 m",
+   "5 m"
+  ]
+ },
+ {
+  "id": "or-esportes-012",
+  "tipo": "ordenar",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "enunciado": "Do torneio de tênis mais antigo para o mais recente.",
+  "itens": [
+   "Wimbledon",
+   "US Open",
+   "Roland Garros",
+   "Australian Open"
+  ],
+  "valores": [
+   "1877",
+   "1881",
+   "1891",
+   "1905"
+  ]
+ },
+ {
+  "id": "or-esportes-013",
+  "tipo": "ordenar",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "enunciado": "Da categoria mais leve para a mais pesada do boxe.",
+  "itens": [
+   "Peso-mosca",
+   "Peso-pena",
+   "Peso-médio",
+   "Peso-pesado"
+  ],
+  "valores": [
+   "cerca de 51 kg",
+   "cerca de 57 kg",
+   "cerca de 73 kg",
+   "acima de 90 kg"
+  ]
+ },
+ {
+  "id": "or-esportes-014",
+  "tipo": "ordenar",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "enunciado": "Do lance que vale menos para o que vale mais pontos.",
+  "itens": [
+   "Lance livre no basquete",
+   "Cesta de dois",
+   "Cesta de três",
+   "Touchdown no futebol americano"
+  ],
+  "valores": [
+   "1 ponto",
+   "2 pontos",
+   "3 pontos",
+   "6 pontos"
+  ]
+ },
+ {
+  "id": "or-esportes-015",
+  "tipo": "ordenar",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "enunciado": "Da prova mais curta para a mais longa.",
+  "itens": [
+   "100 metros rasos",
+   "1.500 metros",
+   "Meia maratona",
+   "Maratona"
+  ],
+  "valores": [
+   "100 m",
+   "1.500 m",
+   "21.097 m",
+   "42.195 m"
+  ]
+ }
+]

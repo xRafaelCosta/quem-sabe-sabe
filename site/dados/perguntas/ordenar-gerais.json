@@ -1,0 +1,287 @@
+[
+  {
+    "id": "or-gerais-001",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "enunciado": "Da menor para a maior medida.",
+    "itens": [
+      "Polegada",
+      "Pé",
+      "Jarda",
+      "Milha"
+    ],
+    "valores": [
+      "2,54 cm",
+      "30,5 cm",
+      "91,4 cm",
+      "1,6 km"
+    ]
+  },
+  {
+    "id": "or-gerais-002",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "enunciado": "Do pintor que nasceu primeiro para o que nasceu por último.",
+    "itens": [
+      "Rembrandt",
+      "Goya",
+      "Van Gogh",
+      "Picasso"
+    ],
+    "valores": [
+      "1606",
+      "1746",
+      "1853",
+      "1881"
+    ]
+  },
+  {
+    "id": "or-gerais-003",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "enunciado": "Da menor para a maior unidade de tempo.",
+    "itens": [
+      "Lustro",
+      "Década",
+      "Século",
+      "Milênio"
+    ],
+    "valores": [
+      "5 anos",
+      "10 anos",
+      "100 anos",
+      "1.000 anos"
+    ]
+  },
+  {
+    "id": "or-gerais-004",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "enunciado": "Do menor para o maior número.",
+    "itens": [
+      "XIV",
+      "XIX",
+      "XL",
+      "XC"
+    ],
+    "valores": [
+      "14",
+      "19",
+      "40",
+      "90"
+    ]
+  },
+  {
+    "id": "or-gerais-005",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "enunciado": "Da era mais antiga para a mais recente.",
+    "itens": [
+      "Idade da Pedra",
+      "Idade do Bronze",
+      "Idade Média",
+      "Idade Contemporânea"
+    ],
+    "valores": [
+      "Até cerca de 3300 a.C.",
+      "3300 a 1200 a.C.",
+      "476 a 1453",
+      "Desde 1789"
+    ]
+  },
+  {
+    "id": "or-gerais-006",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "enunciado": "Do menor para o maior período de tempo.",
+    "itens": [
+      "Semana",
+      "Quinzena",
+      "Bimestre",
+      "Semestre"
+    ],
+    "valores": [
+      "7 dias",
+      "15 dias",
+      "2 meses",
+      "6 meses"
+    ]
+  },
+  {
+    "id": "or-gerais-007",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "enunciado": "Da pessoa que nasceu primeiro para a que nasceu por último.",
+    "itens": [
+      "Leonardo da Vinci",
+      "Shakespeare",
+      "Napoleão",
+      "Albert Einstein"
+    ],
+    "valores": [
+      "1452",
+      "1564",
+      "1769",
+      "1879"
+    ]
+  },
+  {
+    "id": "or-gerais-008",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "enunciado": "Do livro mais antigo para o mais recente.",
+    "itens": [
+      "Dom Quixote",
+      "Frankenstein",
+      "Os Miseráveis",
+      "O Pequeno Príncipe"
+    ],
+    "valores": [
+      "1605",
+      "1818",
+      "1862",
+      "1943"
+    ]
+  },
+  {
+    "id": "or-gerais-009",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "enunciado": "Na ordem das cores do arco-íris, a partir do vermelho.",
+    "itens": [
+      "Vermelho",
+      "Amarelo",
+      "Verde",
+      "Violeta"
+    ],
+    "valores": [
+      "1ª cor",
+      "3ª cor",
+      "4ª cor",
+      "7ª cor"
+    ]
+  },
+  {
+    "id": "or-gerais-010",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "enunciado": "Do menor para o maior número, pelos zeros.",
+    "itens": [
+      "Mil",
+      "Milhão",
+      "Bilhão",
+      "Trilhão"
+    ],
+    "valores": [
+      "3 zeros",
+      "6 zeros",
+      "9 zeros",
+      "12 zeros"
+    ]
+  },
+  {
+    "id": "or-gerais-011",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "enunciado": "Do mais lento para o mais rápido.",
+    "itens": [
+      "Caminhada",
+      "Bicicleta",
+      "Carro em rodovia",
+      "Avião comercial"
+    ],
+    "valores": [
+      "Cerca de 5 km/h",
+      "Cerca de 20 km/h",
+      "Cerca de 100 km/h",
+      "Cerca de 900 km/h"
+    ]
+  },
+  {
+    "id": "or-gerais-012",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "enunciado": "Na ordem em que as estações começam, a partir do verão.",
+    "itens": [
+      "Verão",
+      "Outono",
+      "Inverno",
+      "Primavera"
+    ],
+    "valores": [
+      "Dezembro",
+      "Março",
+      "Junho",
+      "Setembro"
+    ]
+  },
+  {
+    "id": "or-gerais-013",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "enunciado": "Da civilização mais antiga para a mais recente.",
+    "itens": [
+      "Egito Antigo",
+      "Roma Antiga",
+      "Povo viking",
+      "Império Asteca"
+    ],
+    "valores": [
+      "Cerca de 3100 a.C.",
+      "Fundada em 753 a.C.",
+      "Era viking a partir de 793",
+      "Cidade fundada em 1325"
+    ]
+  },
+  {
+    "id": "or-gerais-014",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "enunciado": "Da peça de xadrez que vale menos para a que vale mais.",
+    "itens": [
+      "Peão",
+      "Cavalo",
+      "Torre",
+      "Rainha"
+    ],
+    "valores": [
+      "1 ponto",
+      "3 pontos",
+      "5 pontos",
+      "9 pontos"
+    ]
+  },
+  {
+    "id": "or-gerais-015",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "enunciado": "Das bodas mais cedo para as mais tardias.",
+    "itens": [
+      "Bodas de papel",
+      "Bodas de madeira",
+      "Bodas de prata",
+      "Bodas de ouro"
+    ],
+    "valores": [
+      "1 ano",
+      "5 anos",
+      "25 anos",
+      "50 anos"
+    ]
+  }
+]

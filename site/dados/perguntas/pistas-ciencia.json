@@ -1,0 +1,721 @@
+[
+  {
+    "id": "tp-ciencia-001",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Animal",
+    "pistas": [
+      "Animal extinto",
+      "Fósseis",
+      "Jurassic Park"
+    ],
+    "resposta": "Dinossauro",
+    "aceitas": [
+      "dinossauros"
+    ]
+  },
+  {
+    "id": "tp-ciencia-002",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Animal",
+    "pistas": [
+      "Inseto",
+      "Poliniza flores",
+      "Produz mel"
+    ],
+    "resposta": "Abelha",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-003",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Animal",
+    "pistas": [
+      "Mamífero",
+      "Tromba",
+      "Maior animal terrestre"
+    ],
+    "resposta": "Elefante",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-004",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "dificil",
+    "tema": "Coisa",
+    "pistas": [
+      "Quadro de química",
+      "Mendeleev",
+      "Elementos organizados"
+    ],
+    "resposta": "Tabela periódica",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-005",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Animal",
+    "pistas": [
+      "Peixe predador",
+      "Barbatana no mar",
+      "Filme de Spielberg"
+    ],
+    "resposta": "Tubarão",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-006",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "dificil",
+    "tema": "Lugar",
+    "pistas": [
+      "Supercontinente",
+      "Milhões de anos",
+      "Todos os continentes juntos"
+    ],
+    "resposta": "Pangeia",
+    "aceitas": [
+      "pangea"
+    ]
+  },
+  {
+    "id": "tp-ciencia-007",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Líquido",
+      "Essencial à vida",
+      "Fórmula H2O"
+    ],
+    "resposta": "Água",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-008",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Planeta",
+      "Mais quente de todos",
+      "Deusa do amor"
+    ],
+    "resposta": "Vênus",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-009",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "dificil",
+    "tema": "Coisa",
+    "pistas": [
+      "Aquecimento do planeta",
+      "Gases na atmosfera",
+      "Retém o calor"
+    ],
+    "resposta": "Efeito estufa",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-010",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "dificil",
+    "tema": "Coisa",
+    "pistas": [
+      "Origem do universo",
+      "Teoria científica",
+      "Série com Sheldon"
+    ],
+    "resposta": "Big Bang",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-011",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "dificil",
+    "tema": "Coisa",
+    "pistas": [
+      "Antigo nono planeta",
+      "Hoje é planeta-anão",
+      "Descoberto em 1930"
+    ],
+    "resposta": "Plutão",
+    "aceitas": [
+      "pluto"
+    ]
+  },
+  {
+    "id": "tp-ciencia-012",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Animal",
+    "pistas": [
+      "Animal marinho",
+      "Oito braços",
+      "Solta tinta"
+    ],
+    "resposta": "Polvo",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-013",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Satélite natural",
+      "Orbita a Terra",
+      "Tem fases"
+    ],
+    "resposta": "Lua",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-014",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Aplicada com agulha",
+      "Cria imunidade",
+      "Previne doenças"
+    ],
+    "resposta": "Vacina",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-015",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Corpo celeste",
+      "Gelo e poeira",
+      "Tem cauda brilhante"
+    ],
+    "resposta": "Cometa",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-016",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "dificil",
+    "tema": "Coisa",
+    "pistas": [
+      "Célula",
+      "Sistema nervoso",
+      "Transmite impulsos"
+    ],
+    "resposta": "Neurônio",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-017",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Fenômeno natural",
+      "Placas tectônicas",
+      "Escala Richter"
+    ],
+    "resposta": "Terremoto",
+    "aceitas": [
+      "sismo",
+      "tremor de terra"
+    ]
+  },
+  {
+    "id": "tp-ciencia-018",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Processo das plantas",
+      "Usa luz do sol",
+      "Produz oxigênio"
+    ],
+    "resposta": "Fotossíntese",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-019",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Estrela",
+      "Luz e calor",
+      "Centro do nosso sistema"
+    ],
+    "resposta": "Sol",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-020",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Animal",
+    "pistas": [
+      "Felino",
+      "Vive na savana",
+      "Rei da selva"
+    ],
+    "resposta": "Leão",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-021",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "dificil",
+    "tema": "Coisa",
+    "pistas": [
+      "Proteína",
+      "Dentro das hemácias",
+      "Transporta oxigênio"
+    ],
+    "resposta": "Hemoglobina",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-022",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Animal",
+    "pistas": [
+      "Vive no deserto",
+      "Transporte de caravanas",
+      "Duas corcovas"
+    ],
+    "resposta": "Camelo",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-023",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Atrai o ferro",
+      "Tem dois polos",
+      "Fica na geladeira"
+    ],
+    "resposta": "Ímã",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-024",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Animal",
+    "pistas": [
+      "Dorme muito",
+      "Come eucalipto",
+      "Marsupial australiano"
+    ],
+    "resposta": "Coala",
+    "aceitas": [
+      "koala"
+    ]
+  },
+  {
+    "id": "tp-ciencia-025",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Animal",
+    "pistas": [
+      "Mamífero voador",
+      "Ativo à noite",
+      "Dorme de ponta-cabeça"
+    ],
+    "resposta": "Morcego",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-026",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Planeta gasoso",
+      "Segundo maior",
+      "Famosos anéis"
+    ],
+    "resposta": "Saturno",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-027",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Planta",
+      "Tem espinhos",
+      "Vive no deserto"
+    ],
+    "resposta": "Cacto",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-028",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Planta",
+      "Flor amarela",
+      "Pintada por Van Gogh"
+    ],
+    "resposta": "Girassol",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-029",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Planeta",
+      "Cor avermelhada",
+      "Deus romano da guerra"
+    ],
+    "resposta": "Marte",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-030",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Animal",
+    "pistas": [
+      "Savana africana",
+      "Pescoço longo",
+      "Manchas"
+    ],
+    "resposta": "Girafa",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-031",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Galáxia",
+      "Onde está a Terra",
+      "Nome lembra leite"
+    ],
+    "resposta": "Via Láctea",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-032",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Animal",
+    "pistas": [
+      "Ave",
+      "Não voa",
+      "Vive no gelo"
+    ],
+    "resposta": "Pinguim",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-033",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Animal",
+    "pistas": [
+      "Vive na China",
+      "Preto e branco",
+      "Come bambu"
+    ],
+    "resposta": "Panda",
+    "aceitas": [
+      "panda gigante"
+    ]
+  },
+  {
+    "id": "tp-ciencia-034",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Palavra japonesa",
+      "Vem do oceano",
+      "Onda gigante"
+    ],
+    "resposta": "Tsunami",
+    "aceitas": [
+      "maremoto"
+    ]
+  },
+  {
+    "id": "tp-ciencia-035",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Órgão do corpo",
+      "Dois no peito",
+      "Enche de ar"
+    ],
+    "resposta": "Pulmão",
+    "aceitas": [
+      "pulmões"
+    ]
+  },
+  {
+    "id": "tp-ciencia-036",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Força natural",
+      "Ligada a Newton",
+      "Faz tudo cair"
+    ],
+    "resposta": "Gravidade",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-037",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "dificil",
+    "tema": "Coisa",
+    "pistas": [
+      "Caverna",
+      "Pende do teto",
+      "Calcário gotejante"
+    ],
+    "resposta": "Estalactite",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-038",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Espaço",
+      "Gravidade extrema",
+      "Nem a luz escapa"
+    ],
+    "resposta": "Buraco negro",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-039",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Órgão",
+      "Dentro do crânio",
+      "Controla o corpo"
+    ],
+    "resposta": "Cérebro",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-040",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Gás invisível",
+      "Essencial para respirar",
+      "Símbolo O"
+    ],
+    "resposta": "Oxigênio",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-041",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Molécula",
+      "Dupla hélice",
+      "Código genético"
+    ],
+    "resposta": "DNA",
+    "aceitas": [
+      "ácido desoxirribonucleico"
+    ]
+  },
+  {
+    "id": "tp-ciencia-042",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Animal",
+    "pistas": [
+      "Oito patas",
+      "Faz teia",
+      "Caça insetos"
+    ],
+    "resposta": "Aranha",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-043",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "dificil",
+    "tema": "Coisa",
+    "pistas": [
+      "Parte da célula",
+      "Produz energia",
+      "Usina celular"
+    ],
+    "resposta": "Mitocôndria",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-044",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Animal",
+    "pistas": [
+      "Marsupial",
+      "Austrália",
+      "Pula e tem bolsa"
+    ],
+    "resposta": "Canguru",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-045",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Órgão",
+      "Bate",
+      "Bombeia sangue"
+    ],
+    "resposta": "Coração",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-046",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Animal",
+    "pistas": [
+      "Réptil",
+      "Muda de cor",
+      "Língua comprida"
+    ],
+    "resposta": "Camaleão",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-047",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Fenômeno da natureza",
+      "Chuva e sol",
+      "Sete cores"
+    ],
+    "resposta": "Arco-íris",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-048",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Montanha",
+      "Lava",
+      "Entra em erupção"
+    ],
+    "resposta": "Vulcão",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-049",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "dificil",
+    "tema": "Animal",
+    "pistas": [
+      "Mamífero",
+      "Põe ovos",
+      "Bico de pato"
+    ],
+    "resposta": "Ornitorrinco",
+    "aceitas": []
+  },
+  {
+    "id": "tp-ciencia-050",
+    "tipo": "pistas",
+    "categoria": "ciencia",
+    "dificuldade": "media",
+    "tema": "Animal",
+    "pistas": [
+      "Mamífero marinho",
+      "Maior animal conhecido",
+      "Tem cor no nome"
+    ],
+    "resposta": "Baleia-azul",
+    "aceitas": []
+  }
+]

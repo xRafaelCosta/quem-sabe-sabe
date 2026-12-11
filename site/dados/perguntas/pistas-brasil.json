@@ -1,0 +1,759 @@
+[
+  {
+    "id": "tp-brasil-001",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Estádio famoso",
+      "Zona norte carioca",
+      "Final de 1950"
+    ],
+    "resposta": "Maracanã",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-002",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Animal",
+    "pistas": [
+      "Mamífero amazônico",
+      "Rosado",
+      "Golfinho de rio"
+    ],
+    "resposta": "Boto-cor-de-rosa",
+    "aceitas": [
+      "boto"
+    ]
+  },
+  {
+    "id": "tp-brasil-003",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Festa popular",
+      "Quadrilha",
+      "Fogueira e bandeirinhas"
+    ],
+    "resposta": "Festa junina",
+    "aceitas": [
+      "são joão",
+      "festa de são joão"
+    ]
+  },
+  {
+    "id": "tp-brasil-004",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "dificil",
+    "tema": "Lugar",
+    "pistas": [
+      "Ponto mais alto",
+      "Do Brasil",
+      "Fronteira com Venezuela"
+    ],
+    "resposta": "Pico da Neblina",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-005",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Cartão-postal carioca",
+      "Morro",
+      "Bondinho"
+    ],
+    "resposta": "Pão de Açúcar",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-006",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Folclore",
+      "Pés virados para trás",
+      "Protege a floresta"
+    ],
+    "resposta": "Curupira",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-007",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Minas Gerais",
+      "Cidade histórica",
+      "Barroco"
+    ],
+    "resposta": "Ouro Preto",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-008",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Inventor brasileiro",
+      "14-Bis",
+      "Pai da aviação"
+    ],
+    "resposta": "Santos Dumont",
+    "aceitas": [
+      "alberto santos dumont"
+    ]
+  },
+  {
+    "id": "tp-brasil-009",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Luta e dança",
+      "Berimbau",
+      "Origem africana"
+    ],
+    "resposta": "Capoeira",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-010",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Escritor baiano",
+      "Gabriela",
+      "Dona Flor"
+    ],
+    "resposta": "Jorge Amado",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-011",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Imperador",
+      "Gritou Independência",
+      "Às margens do Ipiranga"
+    ],
+    "resposta": "Dom Pedro I",
+    "aceitas": [
+      "dom pedro primeiro",
+      "pedro i"
+    ]
+  },
+  {
+    "id": "tp-brasil-012",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "dificil",
+    "tema": "Lugar",
+    "pistas": [
+      "Bahia",
+      "Cachoeiras e grutas",
+      "Parque nacional"
+    ],
+    "resposta": "Chapada Diamantina",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-013",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Capital baiana",
+      "Primeira capital do Brasil",
+      "Pelourinho"
+    ],
+    "resposta": "Salvador",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-014",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Mártir da Inconfidência",
+      "Minas Gerais",
+      "Dia 21 de abril"
+    ],
+    "resposta": "Tiradentes",
+    "aceitas": [
+      "joaquim josé da silva xavier"
+    ]
+  },
+  {
+    "id": "tp-brasil-015",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Cidade maravilhosa",
+      "Já foi capital",
+      "Praias famosas"
+    ],
+    "resposta": "Rio de Janeiro",
+    "aceitas": [
+      "rio"
+    ]
+  },
+  {
+    "id": "tp-brasil-016",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "dificil",
+    "tema": "Lugar",
+    "pistas": [
+      "Maranhão",
+      "Dunas",
+      "Lagoas de chuva"
+    ],
+    "resposta": "Lençóis Maranhenses",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-017",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Paraná",
+      "Fronteira com Argentina",
+      "Queda d'água"
+    ],
+    "resposta": "Cataratas do Iguaçu",
+    "aceitas": [
+      "iguaçu",
+      "cataratas de iguaçu"
+    ]
+  },
+  {
+    "id": "tp-brasil-018",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Navegador português",
+      "Ano de 1500",
+      "Chegou à Bahia"
+    ],
+    "resposta": "Pedro Álvares Cabral",
+    "aceitas": [
+      "cabral"
+    ]
+  },
+  {
+    "id": "tp-brasil-019",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Maior cidade do Brasil",
+      "Avenida Paulista",
+      "Terra da garoa"
+    ],
+    "resposta": "São Paulo",
+    "aceitas": [
+      "sp"
+    ]
+  },
+  {
+    "id": "tp-brasil-020",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Capital amazônica",
+      "Ópera na selva",
+      "Encontro das águas"
+    ],
+    "resposta": "Manaus",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-021",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "dificil",
+    "tema": "Lugar",
+    "pistas": [
+      "Mercado a céu aberto",
+      "Belém do Pará",
+      "Beira da baía"
+    ],
+    "resposta": "Ver-o-Peso",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-022",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Floresta tropical",
+      "Maior do mundo",
+      "Norte do Brasil"
+    ],
+    "resposta": "Amazônia",
+    "aceitas": [
+      "floresta amazônica"
+    ]
+  },
+  {
+    "id": "tp-brasil-023",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Rio de Janeiro",
+      "Corcovado",
+      "Braços abertos"
+    ],
+    "resposta": "Cristo Redentor",
+    "aceitas": [
+      "cristo",
+      "redentor"
+    ]
+  },
+  {
+    "id": "tp-brasil-024",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Marca",
+    "pistas": [
+      "Marca brasileira",
+      "Chinelo",
+      "Tiras coloridas"
+    ],
+    "resposta": "Havaianas",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-025",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Festa popular",
+      "Escolas de samba",
+      "Fantasias e confete"
+    ],
+    "resposta": "Carnaval",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-026",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Capital federal",
+      "Inaugurada em 1960",
+      "Projeto de Niemeyer"
+    ],
+    "resposta": "Brasília",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-027",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Rio brasileiro",
+      "Atravessa o Nordeste",
+      "Nasce em Minas"
+    ],
+    "resposta": "Rio São Francisco",
+    "aceitas": [
+      "são francisco",
+      "velho chico"
+    ]
+  },
+  {
+    "id": "tp-brasil-028",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Bioma",
+      "Planície alagável",
+      "Mato Grosso do Sul"
+    ],
+    "resposta": "Pantanal",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-029",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Praia carioca",
+      "Calçadão ondulado",
+      "Réveillon famoso"
+    ],
+    "resposta": "Copacabana",
+    "aceitas": [
+      "praia de copacabana"
+    ]
+  },
+  {
+    "id": "tp-brasil-030",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Ilha",
+      "Pernambuco",
+      "Golfinhos e praias"
+    ],
+    "resposta": "Fernando de Noronha",
+    "aceitas": [
+      "noronha"
+    ]
+  },
+  {
+    "id": "tp-brasil-031",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Animal",
+    "pistas": [
+      "Felino",
+      "Maior das Américas",
+      "Manchas em roseta"
+    ],
+    "resposta": "Onça-pintada",
+    "aceitas": [
+      "jaguar"
+    ]
+  },
+  {
+    "id": "tp-brasil-032",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Compositor",
+      "Maestro brasileiro",
+      "Bachianas"
+    ],
+    "resposta": "Villa-Lobos",
+    "aceitas": [
+      "heitor villa-lobos"
+    ]
+  },
+  {
+    "id": "tp-brasil-033",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Arquiteto",
+      "Curvas de concreto",
+      "Projetou a capital"
+    ],
+    "resposta": "Oscar Niemeyer",
+    "aceitas": [
+      "niemeyer"
+    ]
+  },
+  {
+    "id": "tp-brasil-034",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Animal",
+    "pistas": [
+      "Ave",
+      "Bico grande e colorido",
+      "Floresta tropical"
+    ],
+    "resposta": "Tucano",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-035",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cantora",
+      "Chapéu de frutas",
+      "Hollywood"
+    ],
+    "resposta": "Carmen Miranda",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-036",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "dificil",
+    "tema": "Lugar",
+    "pistas": [
+      "Mato Grosso do Sul",
+      "Rios cristalinos",
+      "Flutuação"
+    ],
+    "resposta": "Bonito",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-037",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Escultor barroco",
+      "Minas Gerais",
+      "Profetas de Congonhas"
+    ],
+    "resposta": "Aleijadinho",
+    "aceitas": [
+      "antônio francisco lisboa"
+    ]
+  },
+  {
+    "id": "tp-brasil-038",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Escritor carioca",
+      "Autor de Dom Casmurro",
+      "Fundou a ABL"
+    ],
+    "resposta": "Machado de Assis",
+    "aceitas": [
+      "machado"
+    ]
+  },
+  {
+    "id": "tp-brasil-039",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "dificil",
+    "tema": "Lugar",
+    "pistas": [
+      "Serra gaúcha",
+      "Cidade turística",
+      "Festival de cinema"
+    ],
+    "resposta": "Gramado",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-040",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Folclore",
+      "Uma perna só",
+      "Gorro vermelho"
+    ],
+    "resposta": "Saci-Pererê",
+    "aceitas": [
+      "saci"
+    ]
+  },
+  {
+    "id": "tp-brasil-041",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Imperador brasileiro",
+      "Barba branca",
+      "Último monarca do país"
+    ],
+    "resposta": "Dom Pedro II",
+    "aceitas": [
+      "pedro ii"
+    ]
+  },
+  {
+    "id": "tp-brasil-042",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Regente do Império",
+      "Assinou a Lei Áurea",
+      "Filha do imperador"
+    ],
+    "resposta": "Princesa Isabel",
+    "aceitas": [
+      "isabel"
+    ]
+  },
+  {
+    "id": "tp-brasil-043",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Fruta amazônica",
+      "Semente com olhos",
+      "Vira refrigerante"
+    ],
+    "resposta": "Guaraná",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-044",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cangaceiro nordestino",
+      "Chapéu de couro",
+      "Companheiro de Maria Bonita"
+    ],
+    "resposta": "Lampião",
+    "aceitas": [
+      "virgulino ferreira"
+    ]
+  },
+  {
+    "id": "tp-brasil-045",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Papagaio brasileiro",
+      "Personagem da Disney",
+      "Malandro carioca"
+    ],
+    "resposta": "Zé Carioca",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-046",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "dificil",
+    "tema": "Personagem",
+    "pistas": [
+      "Heroína indígena",
+      "Romance de Alencar",
+      "Anagrama de América"
+    ],
+    "resposta": "Iracema",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-047",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Destilado brasileiro",
+      "Feita de cana",
+      "Base da caipirinha"
+    ],
+    "resposta": "Cachaça",
+    "aceitas": [
+      "pinga"
+    ]
+  },
+  {
+    "id": "tp-brasil-048",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "dificil",
+    "tema": "Lugar",
+    "pistas": [
+      "Centro histórico",
+      "Casarões coloridos",
+      "Salvador"
+    ],
+    "resposta": "Pelourinho",
+    "aceitas": []
+  },
+  {
+    "id": "tp-brasil-049",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Líder quilombola",
+      "Quilombo dos Palmares",
+      "Dia da Consciência Negra"
+    ],
+    "resposta": "Zumbi dos Palmares",
+    "aceitas": [
+      "zumbi"
+    ]
+  },
+  {
+    "id": "tp-brasil-050",
+    "tipo": "pistas",
+    "categoria": "brasil",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Carro popular",
+      "Fabricado no Brasil",
+      "Formato de besouro"
+    ],
+    "resposta": "Fusca",
+    "aceitas": [
+      "volkswagen fusca"
+    ]
+  }
+]

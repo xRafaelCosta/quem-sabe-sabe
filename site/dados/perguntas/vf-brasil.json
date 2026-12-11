@@ -1,0 +1,517 @@
+[
+ {
+  "id": "vf-brasil-001",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Pantanal ocupa parte de Mato Grosso e de Mato Grosso do Sul.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-002",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Dom Pedro II nasceu em Portugal.",
+  "verdadeiro": false,
+  "explicacao": "Dom Pedro II nasceu no Rio de Janeiro."
+ },
+ {
+  "id": "vf-brasil-003",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O bumba meu boi é uma festa típica do Sul do Brasil.",
+  "verdadeiro": false,
+  "explicacao": "É uma tradição do Maranhão e de outras partes do Norte e Nordeste."
+ },
+ {
+  "id": "vf-brasil-004",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "O forró é um ritmo típico do Nordeste.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-005",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Teatro Amazonas foi construído com a riqueza do ouro.",
+  "verdadeiro": false,
+  "explicacao": "Ele foi construído com a riqueza da borracha."
+ },
+ {
+  "id": "vf-brasil-006",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Machado de Assis foi um dos fundadores da Academia Brasileira de Letras.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-007",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Brasil foi o último país das Américas a abolir a escravidão.",
+  "verdadeiro": true,
+  "explicacao": "A abolição foi em 1888."
+ },
+ {
+  "id": "vf-brasil-008",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Brasil tem vinte e seis estados e o Distrito Federal.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-009",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "A Floresta Amazônica fica na região Sul do Brasil.",
+  "verdadeiro": false,
+  "explicacao": "Ela fica principalmente na região Norte."
+ },
+ {
+  "id": "vf-brasil-010",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Revolta da Chibata foi uma rebelião de soldados do Exército.",
+  "verdadeiro": false,
+  "explicacao": "Foi uma rebelião de marinheiros da Marinha, em 1910."
+ },
+ {
+  "id": "vf-brasil-011",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "Os bandeirantes partiam de São Paulo para explorar o interior do Brasil.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-012",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Brasil fica inteiro no hemisfério sul.",
+  "verdadeiro": false,
+  "explicacao": "Parte do norte do país fica acima da linha do Equador."
+ },
+ {
+  "id": "vf-brasil-013",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "Minas Gerais tem litoral.",
+  "verdadeiro": false,
+  "explicacao": "Minas Gerais fica no interior do país."
+ },
+ {
+  "id": "vf-brasil-014",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Dom Pedro II era neto de Dom João VI.",
+  "verdadeiro": true,
+  "explicacao": "Dom Pedro II era filho de Dom Pedro I, que era filho de Dom João VI."
+ },
+ {
+  "id": "vf-brasil-015",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Gramado fica no Rio Grande do Sul.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-016",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "O Acre fica na região Norte do Brasil.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-017",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Clarice Lispector nasceu na Ucrânia.",
+  "verdadeiro": true,
+  "explicacao": "Ela veio bebê para o Brasil, e cresceu em Recife."
+ },
+ {
+  "id": "vf-brasil-018",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "O Pão de Açúcar fica no Rio de Janeiro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-019",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "O Cristo Redentor fica no alto do Pão de Açúcar.",
+  "verdadeiro": false,
+  "explicacao": "Ele fica no alto do morro do Corcovado."
+ },
+ {
+  "id": "vf-brasil-020",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "A Floresta Amazônica se estende por vários países.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-021",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "Brasília fica no estado de Goiás.",
+  "verdadeiro": false,
+  "explicacao": "Brasília fica no Distrito Federal."
+ },
+ {
+  "id": "vf-brasil-022",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Rio Grande do Sul faz fronteira com o Uruguai.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-023",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "O acarajé é um prato típico do Rio Grande do Sul.",
+  "verdadeiro": false,
+  "explicacao": "O acarajé é típico da Bahia."
+ },
+ {
+  "id": "vf-brasil-024",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "A Chapada Diamantina fica na Bahia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-025",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Foz do Iguaçu faz fronteira com o Uruguai.",
+  "verdadeiro": false,
+  "explicacao": "Foz do Iguaçu faz fronteira com o Paraguai e a Argentina."
+ },
+ {
+  "id": "vf-brasil-026",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "A capital do Ceará é Natal.",
+  "verdadeiro": false,
+  "explicacao": "A capital do Ceará é Fortaleza."
+ },
+ {
+  "id": "vf-brasil-027",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Rio Amazonas nasce nos Andes, no Peru.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-028",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "A bandeira do Brasil tem um sol no centro.",
+  "verdadeiro": false,
+  "explicacao": "O centro tem um círculo azul com estrelas e a faixa Ordem e Progresso."
+ },
+ {
+  "id": "vf-brasil-029",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O livro Os Sertões, de Euclides da Cunha, conta a Guerra de Canudos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-030",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "A capital da Paraíba é Campina Grande.",
+  "verdadeiro": false,
+  "explicacao": "A capital é João Pessoa."
+ },
+ {
+  "id": "vf-brasil-031",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O pão de queijo é uma receita típica do Nordeste.",
+  "verdadeiro": false,
+  "explicacao": "O pão de queijo é típico de Minas Gerais."
+ },
+ {
+  "id": "vf-brasil-032",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "O Rio Grande do Sul é o estado mais ao sul do Brasil.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-033",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Jorge Amado nasceu na Bahia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-034",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Carmen Miranda nasceu no Brasil.",
+  "verdadeiro": false,
+  "explicacao": "Ela nasceu em Portugal e veio para o Brasil ainda bebê."
+ },
+ {
+  "id": "vf-brasil-035",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "A capital do Espírito Santo é Vila Velha.",
+  "verdadeiro": false,
+  "explicacao": "A capital é Vitória."
+ },
+ {
+  "id": "vf-brasil-036",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O litoral brasileiro tem mais de sete mil quilômetros.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-037",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "A Lagoa dos Patos fica no Rio Grande do Sul.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-038",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "O boto-cor-de-rosa vive nos rios da Amazônia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-039",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "A Inconfidência Mineira aconteceu em Minas Gerais.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-040",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "A bandeira do Brasil tem uma estrela para cada estado e para o Distrito Federal.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-041",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Floresta Amazônica produz a maior parte do oxigênio do planeta.",
+  "verdadeiro": false,
+  "explicacao": "A maior parte do oxigênio vem dos oceanos; a floresta consome quase o que produz."
+ },
+ {
+  "id": "vf-brasil-042",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Getúlio Vargas governou o Brasil por mais de quinze anos.",
+  "verdadeiro": true,
+  "explicacao": "Foram dois períodos, entre 1930 e 1954."
+ },
+ {
+  "id": "vf-brasil-043",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "O Brasil teve dois imperadores.",
+  "verdadeiro": true,
+  "explicacao": "Dom Pedro I e Dom Pedro II."
+ },
+ {
+  "id": "vf-brasil-044",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "A capital de Santa Catarina é Joinville.",
+  "verdadeiro": false,
+  "explicacao": "A capital é Florianópolis."
+ },
+ {
+  "id": "vf-brasil-045",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "O Brasil foi colonizado pelos espanhóis.",
+  "verdadeiro": false,
+  "explicacao": "O Brasil foi colonizado pelos portugueses."
+ },
+ {
+  "id": "vf-brasil-046",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Os desfiles das escolas de samba do Rio acontecem no Anhembi.",
+  "verdadeiro": false,
+  "explicacao": "Eles acontecem na Marquês de Sapucaí, o Sambódromo; o Anhembi fica em São Paulo."
+ },
+ {
+  "id": "vf-brasil-047",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Santos Dumont nasceu em Minas Gerais.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-048",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "A praia de Ipanema fica em São Paulo.",
+  "verdadeiro": false,
+  "explicacao": "Ipanema fica no Rio de Janeiro."
+ },
+ {
+  "id": "vf-brasil-049",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "O Rio Amazonas desemboca no Oceano Pacífico.",
+  "verdadeiro": false,
+  "explicacao": "A foz do Amazonas fica no Oceano Atlântico."
+ },
+ {
+  "id": "vf-brasil-050",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Dom Pedro I nasceu em Portugal.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-051",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "O Brasil é dividido em seis regiões.",
+  "verdadeiro": false,
+  "explicacao": "O Brasil tem cinco regiões."
+ },
+ {
+  "id": "vf-brasil-052",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "O Rio de Janeiro fica na região Nordeste.",
+  "verdadeiro": false,
+  "explicacao": "O Rio de Janeiro fica no Sudeste."
+ },
+ {
+  "id": "vf-brasil-053",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O português é o único idioma falado no Brasil.",
+  "verdadeiro": false,
+  "explicacao": "Também são falados idiomas indígenas, de imigrantes e a Libras."
+ },
+ {
+  "id": "vf-brasil-054",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "O Cristo Redentor é uma das sete maravilhas do mundo antigo.",
+  "verdadeiro": false,
+  "explicacao": "Ele foi eleito uma das novas sete maravilhas, em 2007."
+ },
+ {
+  "id": "vf-brasil-055",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Rio São Francisco atravessa a região Sul do Brasil.",
+  "verdadeiro": false,
+  "explicacao": "Ele passa por Minas Gerais e pelo Nordeste."
+ },
+ {
+  "id": "vf-brasil-056",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "afirmacao": "O açaí vem de uma palmeira da Amazônia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-057",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Jericoacoara fica no litoral da Bahia.",
+  "verdadeiro": false,
+  "explicacao": "Jericoacoara fica no Ceará."
+ },
+ {
+  "id": "vf-brasil-058",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Bonito, famosa pelas águas cristalinas, fica em Mato Grosso do Sul.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-059",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Machado de Assis nasceu em Portugal.",
+  "verdadeiro": false,
+  "explicacao": "Machado nasceu no Rio de Janeiro."
+ },
+ {
+  "id": "vf-brasil-060",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Rio São Francisco nasce em Minas Gerais.",
+  "verdadeiro": true
+ }
+]

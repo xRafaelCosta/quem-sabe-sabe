@@ -4,89 +4,269 @@
   "tipo": "estimativa",
   "categoria": "brasil",
   "dificuldade": "facil",
-  "enunciado": "Quantos estados tem o Brasil, sem contar o Distrito Federal?",
-  "resposta": 26,
-  "unidade": "estados"
+  "enunciado": "Quantos quilômetros tem a viagem de carro entre Rio de Janeiro e São Paulo?",
+  "resposta": 430,
+  "unidade": "km"
  },
  {
   "id": "es-brasil-002",
   "tipo": "estimativa",
   "categoria": "brasil",
   "dificuldade": "facil",
-  "enunciado": "Quantas regiões tem o Brasil?",
-  "resposta": 5,
-  "unidade": "regiões"
+  "enunciado": "Quantos metros de altura tem o Cristo Redentor, contando o pedestal?",
+  "resposta": 38,
+  "unidade": "metros"
  },
  {
   "id": "es-brasil-003",
   "tipo": "estimativa",
   "categoria": "brasil",
-  "dificuldade": "media",
-  "enunciado": "Com quantos países o Brasil faz fronteira?",
-  "resposta": 10,
-  "unidade": "países"
+  "dificuldade": "dificil",
+  "enunciado": "Quantas toneladas pesa a estátua do Cristo Redentor?",
+  "resposta": 635,
+  "unidade": "toneladas"
  },
  {
   "id": "es-brasil-004",
   "tipo": "estimativa",
   "categoria": "brasil",
-  "dificuldade": "media",
-  "enunciado": "Quantas estrelas tem a bandeira do Brasil?",
-  "resposta": 27,
-  "unidade": "estrelas"
+  "dificuldade": "facil",
+  "enunciado": "Quantos metros de altura tem o Pão de Açúcar, no Rio de Janeiro?",
+  "resposta": 396,
+  "unidade": "metros"
  },
  {
   "id": "es-brasil-005",
   "tipo": "estimativa",
   "categoria": "brasil",
-  "dificuldade": "facil",
-  "enunciado": "Em que ano os portugueses chegaram ao Brasil?",
-  "resposta": 1500,
-  "unidade": ""
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de altura tem o Corcovado, o morro do Cristo Redentor?",
+  "resposta": 710,
+  "unidade": "metros"
  },
  {
   "id": "es-brasil-006",
   "tipo": "estimativa",
   "categoria": "brasil",
   "dificuldade": "media",
-  "enunciado": "Em que ano foi inaugurada Brasília?",
-  "resposta": 1960,
-  "unidade": ""
+  "enunciado": "Quantos metros de altura tem a Pedra da Gávea, no Rio de Janeiro?",
+  "resposta": 842,
+  "unidade": "metros"
  },
  {
   "id": "es-brasil-007",
   "tipo": "estimativa",
   "categoria": "brasil",
   "dificuldade": "facil",
-  "enunciado": "Em que ano foi declarada a Independência do Brasil?",
-  "resposta": 1822,
-  "unidade": ""
+  "enunciado": "Quantos quilômetros tem a viagem de carro entre São Paulo e Belo Horizonte?",
+  "resposta": 586,
+  "unidade": "km"
  },
  {
   "id": "es-brasil-008",
   "tipo": "estimativa",
   "categoria": "brasil",
-  "dificuldade": "media",
-  "enunciado": "Em que ano foi lançado o Plano Real?",
-  "resposta": 1994,
-  "unidade": ""
+  "dificuldade": "facil",
+  "enunciado": "Quantos quilômetros de estrada separam Brasília de Goiânia?",
+  "resposta": 209,
+  "unidade": "km"
  },
  {
   "id": "es-brasil-009",
   "tipo": "estimativa",
   "categoria": "brasil",
-  "dificuldade": "dificil",
-  "enunciado": "Em que ano o Brasil ganhou sua primeira Copa do Mundo?",
-  "resposta": 1958,
-  "unidade": ""
+  "dificuldade": "facil",
+  "enunciado": "Quantos metros de comprimento tem a Ponte Rio-Niterói?",
+  "resposta": 13290,
+  "unidade": "metros"
  },
  {
   "id": "es-brasil-010",
   "tipo": "estimativa",
   "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de comprimento tem a Ponte Hercílio Luz, em Florianópolis?",
+  "resposta": 819,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-brasil-011",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de altitude tem o Pico da Neblina, o ponto mais alto do Brasil?",
+  "resposta": 2995,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-brasil-012",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros de altura tem a barragem da usina de Itaipu?",
+  "resposta": 196,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-brasil-013",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos megawatts a usina de Itaipu gera com todas as turbinas funcionando?",
+  "resposta": 14000,
+  "unidade": "megawatts"
+ },
+ {
+  "id": "es-brasil-014",
+  "tipo": "estimativa",
+  "categoria": "brasil",
   "dificuldade": "facil",
-  "enunciado": "Em que ano o Rio de Janeiro sediou as Olimpíadas?",
-  "resposta": 2016,
-  "unidade": ""
+  "enunciado": "Quantos metros de comprimento tem a Avenida Paulista, em São Paulo?",
+  "resposta": 2800,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-brasil-015",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros tem o Rio Tietê, da nascente até a foz?",
+  "resposta": 1150,
+  "unidade": "km"
+ },
+ {
+  "id": "es-brasil-016",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Quantos quilômetros quadrados tem o território do Brasil?",
+  "resposta": 8500000,
+  "unidade": "km²"
+ },
+ {
+  "id": "es-brasil-017",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros quadrados tem a cidade de São Paulo?",
+  "resposta": 1521,
+  "unidade": "km²"
+ },
+ {
+  "id": "es-brasil-018",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros tem a Praia do Cassino, no Rio Grande do Sul?",
+  "resposta": 254,
+  "unidade": "km"
+ },
+ {
+  "id": "es-brasil-019",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Quantos municípios tem o Brasil?",
+  "resposta": 5570,
+  "unidade": "municípios"
+ },
+ {
+  "id": "es-brasil-020",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos degraus tem a Escadaria Selarón, no Rio de Janeiro?",
+  "resposta": 215,
+  "unidade": "degraus"
+ },
+ {
+  "id": "es-brasil-021",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros tem a pista do Sambódromo do Rio, a Marquês de Sapucaí?",
+  "resposta": 700,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-brasil-022",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Quantos andares tem cada prédio do Congresso Nacional, em Brasília?",
+  "resposta": 28,
+  "unidade": "andares"
+ },
+ {
+  "id": "es-brasil-023",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros há, em linha reta, do ponto mais ao norte ao mais ao sul do Brasil?",
+  "resposta": 4394,
+  "unidade": "km"
+ },
+ {
+  "id": "es-brasil-024",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Quantos metros de largura tem a frente das Cataratas do Iguaçu?",
+  "resposta": 2700,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-brasil-025",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros quadrados tem a Ilha de Marajó?",
+  "resposta": 40000,
+  "unidade": "km²"
+ },
+ {
+  "id": "es-brasil-026",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos apartamentos tem o Edifício Copan, em São Paulo?",
+  "resposta": 1160,
+  "unidade": "apartamentos"
+ },
+ {
+  "id": "es-brasil-027",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos hectares tem o Parque Ibirapuera, em São Paulo?",
+  "resposta": 158,
+  "unidade": "hectares"
+ },
+ {
+  "id": "es-brasil-028",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros de altitude tem o Dedo de Deus, em Teresópolis?",
+  "resposta": 1692,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-brasil-029",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros quadrados tem a Lagoa dos Patos, no Rio Grande do Sul?",
+  "resposta": 10000,
+  "unidade": "km²"
+ },
+ {
+  "id": "es-brasil-030",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Quantos quilômetros tem o Rio São Francisco, da nascente até a foz?",
+  "resposta": 2830,
+  "unidade": "km"
  }
 ]

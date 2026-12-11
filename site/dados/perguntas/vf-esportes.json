@@ -1,0 +1,513 @@
+[
+ {
+  "id": "vf-esportes-001",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "No xadrez, a rainha anda apenas uma casa por vez.",
+  "verdadeiro": false,
+  "explicacao": "A rainha anda quantas casas quiser, em linha reta."
+ },
+ {
+  "id": "vf-esportes-002",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Os Jogos Pan-Americanos acontecem a cada dois anos.",
+  "verdadeiro": false,
+  "explicacao": "Eles acontecem a cada quatro anos."
+ },
+ {
+  "id": "vf-esportes-003",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O futebol americano é jogado principalmente com os pés.",
+  "verdadeiro": false,
+  "explicacao": "O jogo é jogado principalmente com as mãos."
+ },
+ {
+  "id": "vf-esportes-004",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "A Corrida de São Silvestre acontece no fim do ano, em São Paulo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-005",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "O surfe é praticado sobre pranchas, em ondas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-006",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O Grande Prêmio de Mônaco de Fórmula 1 é disputado nas ruas da cidade.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-007",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O Sport é um clube de Salvador.",
+  "verdadeiro": false,
+  "explicacao": "O Sport é de Recife."
+ },
+ {
+  "id": "vf-esportes-008",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Ayrton Senna nasceu no Rio de Janeiro.",
+  "verdadeiro": false,
+  "explicacao": "Senna nasceu em São Paulo."
+ },
+ {
+  "id": "vf-esportes-009",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "Pelé nasceu no Rio de Janeiro.",
+  "verdadeiro": false,
+  "explicacao": "Pelé nasceu em Três Corações, Minas Gerais."
+ },
+ {
+  "id": "vf-esportes-010",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "No judô, os atletas usam quimono.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-011",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "O Barcelona é um clube da Itália.",
+  "verdadeiro": false,
+  "explicacao": "O Barcelona é da Espanha."
+ },
+ {
+  "id": "vf-esportes-012",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O Mundial de Clubes é disputado entre seleções nacionais.",
+  "verdadeiro": false,
+  "explicacao": "Ele reúne os clubes campeões de cada continente."
+ },
+ {
+  "id": "vf-esportes-013",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "No futebol, o goleiro pode pegar a bola com as mãos fora da área.",
+  "verdadeiro": false,
+  "explicacao": "Fora da área, o goleiro só pode usar os pés, como os outros jogadores."
+ },
+ {
+  "id": "vf-esportes-014",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "Nas provas de revezamento do atletismo, os corredores passam um bastão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-015",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "A Copa Libertadores é o principal torneio de clubes da América do Sul.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-016",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "No golfe, vence quem completa o percurso com menos tacadas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-017",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "No futebol, o goleiro pode pegar a bola com as mãos dentro da área.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-018",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O futsal é jogado com onze jogadores de cada lado.",
+  "verdadeiro": false,
+  "explicacao": "O futsal é jogado com cinco jogadores de cada lado."
+ },
+ {
+  "id": "vf-esportes-019",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "Pelé jogou toda a carreira no Santos.",
+  "verdadeiro": false,
+  "explicacao": "Ele também jogou no New York Cosmos, nos Estados Unidos."
+ },
+ {
+  "id": "vf-esportes-020",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Wimbledon, os tenistas jogam de branco.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-021",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "O boxe é disputado em um ringue.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-022",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O surfe foi inventado na Austrália.",
+  "verdadeiro": false,
+  "explicacao": "O surfe nasceu entre os povos da Polinésia, e depois ficou famoso no Havaí."
+ },
+ {
+  "id": "vf-esportes-023",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Cristiano Ronaldo é espanhol.",
+  "verdadeiro": false,
+  "explicacao": "Cristiano Ronaldo é português."
+ },
+ {
+  "id": "vf-esportes-024",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Uma partida de basquete é dividida em três tempos.",
+  "verdadeiro": false,
+  "explicacao": "O jogo é dividido em quatro períodos."
+ },
+ {
+  "id": "vf-esportes-025",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Wimbledon é disputado em quadras de saibro.",
+  "verdadeiro": false,
+  "explicacao": "Wimbledon é disputado em quadras de grama."
+ },
+ {
+  "id": "vf-esportes-026",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O tenista Gustavo Kuerten nasceu em São Paulo.",
+  "verdadeiro": false,
+  "explicacao": "Guga nasceu em Florianópolis."
+ },
+ {
+  "id": "vf-esportes-027",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O Bayern de Munique é um clube inglês.",
+  "verdadeiro": false,
+  "explicacao": "O Bayern é um clube alemão."
+ },
+ {
+  "id": "vf-esportes-028",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O skate nasceu no Brasil.",
+  "verdadeiro": false,
+  "explicacao": "O skate nasceu na Califórnia, nos Estados Unidos."
+ },
+ {
+  "id": "vf-esportes-029",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "A Copa do Mundo masculina de futebol acontece a cada quatro anos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-030",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "Lionel Messi é argentino.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-031",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "O Vasco da Gama é um clube de São Paulo.",
+  "verdadeiro": false,
+  "explicacao": "O Vasco é do Rio de Janeiro."
+ },
+ {
+  "id": "vf-esportes-032",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "No golfe, a bola é rebatida com uma raquete.",
+  "verdadeiro": false,
+  "explicacao": "No golfe, a bola é rebatida com tacos."
+ },
+ {
+  "id": "vf-esportes-033",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "No xadrez, o cavalo anda em linha reta.",
+  "verdadeiro": false,
+  "explicacao": "O cavalo anda em L."
+ },
+ {
+  "id": "vf-esportes-034",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "A Fórmula 1 começou em 1950.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-035",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "A Champions League é disputada por clubes sul-americanos.",
+  "verdadeiro": false,
+  "explicacao": "A Champions League reúne clubes europeus."
+ },
+ {
+  "id": "vf-esportes-036",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O Cruzeiro é um clube de Porto Alegre.",
+  "verdadeiro": false,
+  "explicacao": "O Cruzeiro é de Belo Horizonte."
+ },
+ {
+  "id": "vf-esportes-037",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Nos 100 metros rasos, os atletas pulam barreiras.",
+  "verdadeiro": false,
+  "explicacao": "As barreiras ficam em outras provas; os 100 metros rasos são sem obstáculos."
+ },
+ {
+  "id": "vf-esportes-038",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "No futebol, o cartão de advertência é azul.",
+  "verdadeiro": false,
+  "explicacao": "O cartão de advertência é amarelo."
+ },
+ {
+  "id": "vf-esportes-039",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "No vôlei, cada time pode dar até três toques antes de passar a bola.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-040",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "A bola de rúgbi é redonda.",
+  "verdadeiro": false,
+  "explicacao": "A bola de rúgbi é oval."
+ },
+ {
+  "id": "vf-esportes-041",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O polo aquático é jogado dentro da piscina.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-042",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Garrincha jogou no Botafogo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-043",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "O clássico entre Grêmio e Internacional se chama Gre-Nal.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-044",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "O vôlei de praia é disputado em duplas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-045",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "A Eurocopa é disputada por seleções europeias.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-046",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "No xadrez, o peão pode andar para trás.",
+  "verdadeiro": false,
+  "explicacao": "O peão só anda para a frente."
+ },
+ {
+  "id": "vf-esportes-047",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "A tocha olímpica é acesa na Grécia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-048",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "A seleção brasileira de futebol é chamada de Canarinho por causa da camisa azul.",
+  "verdadeiro": false,
+  "explicacao": "O apelido vem da camisa amarela."
+ },
+ {
+  "id": "vf-esportes-049",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "Zico foi um dos maiores ídolos do Flamengo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-050",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "A camisa amarela da seleção brasileira foi criada depois da Copa de 1950.",
+  "verdadeiro": true,
+  "explicacao": "Antes disso, a camisa da seleção era branca."
+ },
+ {
+  "id": "vf-esportes-051",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "No xadrez, o bispo anda em linha reta, na vertical.",
+  "verdadeiro": false,
+  "explicacao": "O bispo anda na diagonal."
+ },
+ {
+  "id": "vf-esportes-052",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "A primeira Copa do Mundo feminina de futebol foi disputada em 1991.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-053",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "A natação tem quatro estilos: crawl, costas, peito e borboleta.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-054",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O skate foi esporte olímpico pela primeira vez nos Jogos de Tóquio.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-055",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O Dream Team do basquete dos Estados Unidos estreou nos Jogos de 1992.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-056",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "No vôlei, cada time pode dar quatro toques antes de passar a bola.",
+  "verdadeiro": false,
+  "explicacao": "São no máximo três toques."
+ },
+ {
+  "id": "vf-esportes-057",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "Hortência e Paula foram craques do basquete feminino brasileiro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-058",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "A maratona tem esse nome por causa de uma lenda da Grécia antiga.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-059",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "afirmacao": "O clássico entre Barcelona e Real Madrid é chamado de El Clásico.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-060",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O decatlo é uma prova de atletismo com dez modalidades.",
+  "verdadeiro": true
+ }
+]
