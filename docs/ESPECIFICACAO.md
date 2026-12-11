@@ -73,8 +73,12 @@ cenário ou apresentador real**: tudo é original.
 - Tom **zoeiro leve**: zoa erro, último lugar, sequência de erros e chute; **sem palavrão
   nem ofensa**.
 - **Voz lendo tudo**: perguntas, alternativas, pistas e comentários. Áudio **gerado antes**
-  (arquivo por fala), para soar igual em qualquer TV. Voz escolhida pelo Rafael a partir
-  de amostras.
+  (arquivo por fala), para soar igual em qualquer TV.
+- **Voz escolhida (10/12/2026): Gemini TTS, voz pronta "Sadachbia"**, com a instrução de
+  estilo de apresentador de auditório brasileiro (texto em `ferramentas/voz-estilo.txt`).
+  Gerada na cota grátis, em lotes de várias falas por pedido, ao longo de vários dias se
+  preciso. Enquanto não houver áudio, o jogo mostra a fala em balão e segue no tempo de
+  leitura.
 - **Não fala o nome dos jogadores**: diz "olha quem errou de novo..." e a TV mostra o nome.
 
 ## 8. Personagens

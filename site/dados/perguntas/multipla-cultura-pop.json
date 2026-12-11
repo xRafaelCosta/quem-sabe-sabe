@@ -1,0 +1,1752 @@
+[
+ {
+  "id": "mc-cultura-pop-001",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem interpretou Hermione nos filmes de Harry Potter?",
+  "alternativas": [
+   "Emma Watson",
+   "Emma Stone",
+   "Keira Knightley",
+   "Natalie Portman"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-002",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual série espanhola tem assaltantes de macacão vermelho e máscara de Dalí?",
+  "alternativas": [
+   "Elite",
+   "La Casa de Papel",
+   "Narcos",
+   "Vis a Vis"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-003",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual papagaio brasileiro é personagem da Disney?",
+  "alternativas": [
+   "Louro José",
+   "Rio",
+   "Zé Carioca",
+   "Paulo Pardal"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-004",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do namorado da Barbie?",
+  "alternativas": [
+   "Max",
+   "Steve",
+   "Alex",
+   "Ken"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-005",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem criou o Sítio do Picapau Amarelo?",
+  "alternativas": [
+   "Monteiro Lobato",
+   "Machado de Assis",
+   "José de Alencar",
+   "Ziraldo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-006",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Quantos amigos formam a turma principal de Friends?",
+  "alternativas": [
+   "Cinco",
+   "Seis",
+   "Quatro",
+   "Sete"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-007",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do caipira da Turma da Mônica?",
+  "alternativas": [
+   "Zé Lelé",
+   "Xaveco",
+   "Chico Bento",
+   "Zeca"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-008",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual novela de 2012 tinha a vilã Carminha, vivida por Adriana Esteves?",
+  "alternativas": [
+   "Salve Jorge",
+   "Fina Estampa",
+   "Cheias de Charme",
+   "Avenida Brasil"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-009",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quais são os sobrinhos do Pato Donald?",
+  "alternativas": [
+   "Huguinho, Zezinho e Luizinho",
+   "Peninha, Gastão e Margarida",
+   "Tico e Teco",
+   "Mickey, Pluto e Pateta"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-010",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual banda tinha Freddie Mercury como vocalista?",
+  "alternativas": [
+   "Led Zeppelin",
+   "Queen",
+   "The Who",
+   "Kiss"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-011",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome da rainha do gelo no filme Frozen?",
+  "alternativas": [
+   "Ana",
+   "Moana",
+   "Elsa",
+   "Rapunzel"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-012",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual programa de bate-papo da Microsoft era febre nos anos 2000?",
+  "alternativas": [
+   "ICQ",
+   "WhatsApp",
+   "Telegram",
+   "MSN Messenger"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-013",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Onde vive o Bob Esponja?",
+  "alternativas": [
+   "Fenda do Biquíni",
+   "Atlântida",
+   "Cidade Submersa",
+   "Ilha do Coral"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-014",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual personagem de videogame é um encanador de macacão vermelho?",
+  "alternativas": [
+   "Sonic",
+   "Mario",
+   "Link",
+   "Pac-Man"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-015",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator interpretou Don Corleone no primeiro O Poderoso Chefão?",
+  "alternativas": [
+   "Al Pacino",
+   "Robert De Niro",
+   "Marlon Brando",
+   "Robert Duvall"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-016",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "De qual país vêm os brinquedos de montar Lego?",
+  "alternativas": [
+   "Suécia",
+   "Alemanha",
+   "Japão",
+   "Dinamarca"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-017",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do bruxo de cicatriz na testa criado por J. K. Rowling?",
+  "alternativas": [
+   "Harry Potter",
+   "Merlin",
+   "Gandalf",
+   "Percy Jackson"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-018",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem interpretou o Superman no filme de 1978?",
+  "alternativas": [
+   "Henry Cavill",
+   "Christopher Reeve",
+   "Brandon Routh",
+   "George Reeves"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-019",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual super-herói tem o alter ego Bruce Wayne?",
+  "alternativas": [
+   "Superman",
+   "Flash",
+   "Batman",
+   "Lanterna Verde"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-020",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "No seriado Chaves, qual é o nome do filho da Dona Florinda?",
+  "alternativas": [
+   "Nhonho",
+   "Pópis",
+   "Godinez",
+   "Quico"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-021",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpretou o Homem de Ferro nos filmes da Marvel?",
+  "alternativas": [
+   "Robert Downey Jr.",
+   "Chris Evans",
+   "Chris Hemsworth",
+   "Mark Ruffalo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-022",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual desenho mostra uma família da Idade da Pedra, com Fred e Wilma?",
+  "alternativas": [
+   "Os Jetsons",
+   "Os Flintstones",
+   "Manda-Chuva",
+   "Zé Colmeia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-023",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Quem criou o Mickey Mouse?",
+  "alternativas": [
+   "Hanna e Barbera",
+   "Tex Avery",
+   "Walt Disney",
+   "Chuck Jones"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-024",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Quem é conhecida como a Rainha dos Baixinhos?",
+  "alternativas": [
+   "Angélica",
+   "Eliana",
+   "Sandy",
+   "Xuxa"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-025",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual país é famoso pelo cinema chamado Bollywood?",
+  "alternativas": [
+   "Índia",
+   "Egito",
+   "Japão",
+   "Nigéria"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-026",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual emissora criou o Jornal Nacional, em 1969?",
+  "alternativas": [
+   "SBT",
+   "Globo",
+   "Record",
+   "Band"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-027",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual frase ficou famosa na boca do Chacrinha?",
+  "alternativas": [
+   "Quem sabe faz ao vivo",
+   "Vamos nessa",
+   "Eu vim para confundir, não para explicar",
+   "Alô, Fátima"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-028",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual personagem caipira foi imortalizado nos filmes de Mazzaropi?",
+  "alternativas": [
+   "Chico Bento",
+   "Zé Colmeia",
+   "Pedro Malasartes",
+   "Jeca Tatu"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-029",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem criou a saga Star Wars?",
+  "alternativas": [
+   "George Lucas",
+   "Steven Spielberg",
+   "James Cameron",
+   "Peter Jackson"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-030",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do vizinho religioso e bonzinho dos Simpsons?",
+  "alternativas": [
+   "Moe Szyslak",
+   "Ned Flanders",
+   "Apu",
+   "Seu Barriga"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-031",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpretou Forrest Gump?",
+  "alternativas": [
+   "Tom Cruise",
+   "Kevin Costner",
+   "Tom Hanks",
+   "Robin Williams"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-032",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual loja online de Jeff Bezos começou vendendo livros?",
+  "alternativas": [
+   "eBay",
+   "Mercado Livre",
+   "Alibaba",
+   "Amazon"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-033",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano estreou Toy Story, o primeiro longa feito só em computação gráfica?",
+  "alternativas": [
+   "1995",
+   "1989",
+   "1999",
+   "1991"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-034",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual estúdio criou Toy Story?",
+  "alternativas": [
+   "DreamWorks",
+   "Pixar",
+   "Disney Clássico",
+   "Illumination"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-035",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o melhor amigo do Bob Esponja?",
+  "alternativas": [
+   "Lula Molusco",
+   "Sandy Bochechas",
+   "Patrick Estrela",
+   "Siri Cascudo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-036",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do robô dourado de Star Wars?",
+  "alternativas": [
+   "R2-D2",
+   "BB-8",
+   "WALL-E",
+   "C-3PO"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-037",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual novela tinha a vilã Nazaré Tedesco, vivida por Renata Sorrah?",
+  "alternativas": [
+   "Senhora do Destino",
+   "Avenida Brasil",
+   "A Favorita",
+   "Duas Caras"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-038",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem apresentava o Show do Milhão, do SBT?",
+  "alternativas": [
+   "Gugu Liberato",
+   "Silvio Santos",
+   "Faustão",
+   "Ratinho"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-039",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual série tem o Trono de Ferro e a família Stark?",
+  "alternativas": [
+   "The Witcher",
+   "Vikings",
+   "Game of Thrones",
+   "Round 6"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-040",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual enciclopédia online é escrita por voluntários?",
+  "alternativas": [
+   "Britannica",
+   "Encarta",
+   "Wikileaks",
+   "Wikipédia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-041",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual rede social lançada em 2010 é focada em fotos?",
+  "alternativas": [
+   "Instagram",
+   "Snapchat",
+   "Pinterest",
+   "Tumblr"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-042",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual é a casa de Hogwarts do Harry Potter?",
+  "alternativas": [
+   "Sonserina",
+   "Grifinória",
+   "Corvinal",
+   "Lufa-Lufa"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-043",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama a escola de bruxos de Harry Potter?",
+  "alternativas": [
+   "Beauxbatons",
+   "Durmstrang",
+   "Hogwarts",
+   "Ilvermorny"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-044",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual vídeo foi o primeiro do YouTube a passar de um bilhão de visualizações, em 2012?",
+  "alternativas": [
+   "Baby",
+   "Call Me Maybe",
+   "Despacito",
+   "Gangnam Style"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-045",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade vivem Os Simpsons?",
+  "alternativas": [
+   "Springfield",
+   "Shelbyville",
+   "Quahog",
+   "South Park"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-046",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual jogo de 2016 levou as pessoas às ruas para caçar monstrinhos com o celular?",
+  "alternativas": [
+   "Angry Birds",
+   "Pokémon GO",
+   "Candy Crush",
+   "Clash Royale"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-047",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a comida preferida do gato Garfield?",
+  "alternativas": [
+   "Pizza",
+   "Hambúrguer",
+   "Lasanha",
+   "Peixe"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-048",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem interpretou Harry Potter nos cinemas?",
+  "alternativas": [
+   "Rupert Grint",
+   "Tom Felton",
+   "Elijah Wood",
+   "Daniel Radcliffe"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-049",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Quem é conhecido como o Rei do Rock?",
+  "alternativas": [
+   "Elvis Presley",
+   "Chuck Berry",
+   "Mick Jagger",
+   "Little Richard"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-050",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual novela de 2001 se passava em parte no Marrocos?",
+  "alternativas": [
+   "Esperança",
+   "O Clone",
+   "Terra Nostra",
+   "Laços de Família"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-051",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual série tem o professor de química Walter White?",
+  "alternativas": [
+   "Lost",
+   "House",
+   "Breaking Bad",
+   "Dexter"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-052",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual personagem da Turma da Mônica não gosta de tomar banho?",
+  "alternativas": [
+   "Cebolinha",
+   "Chico Bento",
+   "Franjinha",
+   "Cascão"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-053",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem leva o Anel até a Montanha da Perdição?",
+  "alternativas": [
+   "Frodo",
+   "Gandalf",
+   "Aragorn",
+   "Legolas"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-054",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano estreou o Big Brother Brasil?",
+  "alternativas": [
+   "1998",
+   "2002",
+   "2005",
+   "2010"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-055",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome da bebê da família Simpson?",
+  "alternativas": [
+   "Lisa",
+   "Bart",
+   "Maggie",
+   "Marge"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-056",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Quem é conhecida como a Rainha do Pop?",
+  "alternativas": [
+   "Cher",
+   "Whitney Houston",
+   "Tina Turner",
+   "Madonna"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-057",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu o filme brasileiro Cidade de Deus, de 2002?",
+  "alternativas": [
+   "Fernando Meirelles",
+   "Walter Salles",
+   "José Padilha",
+   "Hector Babenco"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-058",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da cidade onde o Batman vive?",
+  "alternativas": [
+   "Metrópolis",
+   "Gotham",
+   "Star City",
+   "Central City"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-059",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual programa dominical da Globo estreou em 1973?",
+  "alternativas": [
+   "Domingão",
+   "Altas Horas",
+   "Fantástico",
+   "Globo Repórter"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-060",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual jogo de blocos foi criado pelo sueco Markus Persson?",
+  "alternativas": [
+   "Roblox",
+   "Fortnite",
+   "Terraria",
+   "Minecraft"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-061",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Quem é conhecido como o Rei do Pop?",
+  "alternativas": [
+   "Michael Jackson",
+   "Prince",
+   "Elvis Presley",
+   "Justin Timberlake"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-062",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano foi criado o YouTube?",
+  "alternativas": [
+   "1999",
+   "2005",
+   "2009",
+   "2012"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-063",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano aconteceu o primeiro Rock in Rio?",
+  "alternativas": [
+   "1979",
+   "1991",
+   "1985",
+   "2001"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-064",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem interpretou a Mulher-Maravilha no filme de 2017?",
+  "alternativas": [
+   "Margot Robbie",
+   "Scarlett Johansson",
+   "Zoe Saldana",
+   "Gal Gadot"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-065",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual super-herói tem o alter ego Clark Kent?",
+  "alternativas": [
+   "Superman",
+   "Batman",
+   "Aquaman",
+   "Flash"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-066",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual emissora exibiu a novela Pantanal, em 1990?",
+  "alternativas": [
+   "Globo",
+   "Manchete",
+   "SBT",
+   "Band"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-067",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual diretor fez Tubarão, E.T. e Jurassic Park?",
+  "alternativas": [
+   "George Lucas",
+   "James Cameron",
+   "Steven Spielberg",
+   "Tim Burton"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-068",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano foi criado o Mickey Mouse, em Steamboat Willie?",
+  "alternativas": [
+   "1915",
+   "1937",
+   "1940",
+   "1928"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-069",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem é o dono do cachorro Snoopy?",
+  "alternativas": [
+   "Charlie Brown",
+   "Linus",
+   "Lucy",
+   "Schroeder"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-070",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual personagem de videogame é um ouriço azul muito veloz?",
+  "alternativas": [
+   "Knuckles",
+   "Sonic",
+   "Tails",
+   "Shadow"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-071",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual sitcom tem o personagem Sheldon Cooper?",
+  "alternativas": [
+   "Friends",
+   "Seinfeld",
+   "The Big Bang Theory",
+   "How I Met Your Mother"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-072",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual filme de 1982 conta a história de um alienígena que quer voltar para casa?",
+  "alternativas": [
+   "Tubarão",
+   "Gremlins",
+   "Alien",
+   "E.T."
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-073",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu o filme O Poderoso Chefão?",
+  "alternativas": [
+   "Francis Ford Coppola",
+   "Martin Scorsese",
+   "Brian De Palma",
+   "Stanley Kubrick"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-074",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a cor do Pikachu?",
+  "alternativas": [
+   "Vermelho",
+   "Amarelo",
+   "Azul",
+   "Laranja"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-075",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro longa animado de Walt Disney, lançado em 1937?",
+  "alternativas": [
+   "Pinóquio",
+   "Bambi",
+   "Branca de Neve e os Sete Anões",
+   "Dumbo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-076",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual prêmio de cinema entrega estatuetas douradas em Los Angeles?",
+  "alternativas": [
+   "Emmy",
+   "Grammy",
+   "Cannes",
+   "Oscar"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-077",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do irmão do Mario?",
+  "alternativas": [
+   "Luigi",
+   "Wario",
+   "Yoshi",
+   "Toad"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-078",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme brasileiro de 1998 rendeu uma indicação ao Oscar a Fernanda Montenegro?",
+  "alternativas": [
+   "Cidade de Deus",
+   "Central do Brasil",
+   "Tropa de Elite",
+   "O Quatrilho"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-079",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou o livro O Menino Maluquinho?",
+  "alternativas": [
+   "Monteiro Lobato",
+   "Mauricio de Sousa",
+   "Ziraldo",
+   "Ruth Rocha"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-080",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Em qual emissora brasileira o Chaves foi exibido por décadas?",
+  "alternativas": [
+   "Globo",
+   "Record",
+   "Band",
+   "SBT"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-081",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Quem criou o Facebook?",
+  "alternativas": [
+   "Mark Zuckerberg",
+   "Bill Gates",
+   "Steve Jobs",
+   "Jeff Bezos"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-082",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem apresentava o Programa do Chacrinha?",
+  "alternativas": [
+   "Flávio Cavalcanti",
+   "Chacrinha",
+   "Sílvio Luiz",
+   "Raul Gil"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-083",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem interpretou o Coringa em O Cavaleiro das Trevas, de 2008?",
+  "alternativas": [
+   "Joaquin Phoenix",
+   "Jack Nicholson",
+   "Heath Ledger",
+   "Jared Leto"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-084",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual seriado mexicano tem os personagens Chaves, Chiquinha e Quico?",
+  "alternativas": [
+   "Chapolin",
+   "Chespirito",
+   "Vila Sésamo",
+   "Chaves"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-085",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem escreveu O Senhor dos Anéis?",
+  "alternativas": [
+   "J. R. R. Tolkien",
+   "C. S. Lewis",
+   "J. K. Rowling",
+   "George R. R. Martin"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-086",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual site de busca foi criado por Larry Page e Sergey Brin?",
+  "alternativas": [
+   "Yahoo",
+   "Google",
+   "Bing",
+   "Altavista"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-087",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual desenho japonês da Manchete mostrava cavaleiros de armaduras sagradas?",
+  "alternativas": [
+   "Dragon Ball",
+   "Pokémon",
+   "Os Cavaleiros do Zodíaco",
+   "Sailor Moon"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-088",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual série se passa na cidade fictícia de Hawkins?",
+  "alternativas": [
+   "Dark",
+   "Riverdale",
+   "Wandinha",
+   "Stranger Things"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-089",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do dono do cachorro Scooby-Doo?",
+  "alternativas": [
+   "Salsicha",
+   "Fred",
+   "Velma",
+   "Daphne"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-090",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual empresa criou o Mario?",
+  "alternativas": [
+   "Sega",
+   "Nintendo",
+   "Atari",
+   "Sony"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-091",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual personagem da Turma da Mônica troca o R pelo L?",
+  "alternativas": [
+   "Cascão",
+   "Magali",
+   "Cebolinha",
+   "Chico Bento"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-092",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano estreou o primeiro filme de Star Wars?",
+  "alternativas": [
+   "1969",
+   "1983",
+   "1980",
+   "1977"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-093",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual festival de cinema entrega a Palma de Ouro?",
+  "alternativas": [
+   "Festival de Cannes",
+   "Festival de Veneza",
+   "Festival de Berlim",
+   "Festival de Sundance"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-094",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ave de desenho é famosa por uma risada característica?",
+  "alternativas": [
+   "Patolino",
+   "Pica-Pau",
+   "Piu-Piu",
+   "Frajola"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-095",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Em Friends, qual é o nome da cafeteria onde os amigos se encontram?",
+  "alternativas": [
+   "Starbucks",
+   "Cheers",
+   "Central Perk",
+   "Joe's Café"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-096",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual ator interpretou Jack Sparrow em Piratas do Caribe?",
+  "alternativas": [
+   "Orlando Bloom",
+   "Brad Pitt",
+   "Tom Cruise",
+   "Johnny Depp"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-097",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual novela de 1988 tinha a vilã Odete Roitman?",
+  "alternativas": [
+   "Vale Tudo",
+   "Roque Santeiro",
+   "Pantanal",
+   "Mulheres de Areia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-098",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do leão protagonista de O Rei Leão?",
+  "alternativas": [
+   "Mufasa",
+   "Simba",
+   "Scar",
+   "Nala"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-099",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem é chamado de Rei na música brasileira?",
+  "alternativas": [
+   "Tim Maia",
+   "Erasmo Carlos",
+   "Roberto Carlos",
+   "Jorge Ben Jor"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-100",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Quem dirigiu Titanic, em 1997?",
+  "alternativas": [
+   "Steven Spielberg",
+   "George Lucas",
+   "Ridley Scott",
+   "James Cameron"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-101",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país criou o jogo Tetris, em 1984?",
+  "alternativas": [
+   "União Soviética",
+   "Japão",
+   "Estados Unidos",
+   "Alemanha"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-102",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do martelo do herói Thor?",
+  "alternativas": [
+   "Excalibur",
+   "Mjölnir",
+   "Stormbreaker",
+   "Gungnir"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-103",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual pato da Disney veste roupa de marinheiro?",
+  "alternativas": [
+   "Tio Patinhas",
+   "Patolino",
+   "Pato Donald",
+   "Pato Lucas"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-104",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual apresentador comandou o talk show Programa do Jô?",
+  "alternativas": [
+   "Faustão",
+   "Gugu Liberato",
+   "Serginho Groisman",
+   "Jô Soares"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-105",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual é o protagonista pirata de chapéu de palha de One Piece?",
+  "alternativas": [
+   "Monkey D. Luffy",
+   "Zoro",
+   "Sanji",
+   "Usopp"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-106",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual filme de 1975 mostra um tubarão que ataca uma praia?",
+  "alternativas": [
+   "Piranha",
+   "Tubarão",
+   "Mar Aberto",
+   "Abyss"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-107",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual banda de Liverpool tinha John, Paul, George e Ringo?",
+  "alternativas": [
+   "Rolling Stones",
+   "Queen",
+   "Beatles",
+   "Pink Floyd"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-108",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem interpretou o Capitão Nascimento em Tropa de Elite?",
+  "alternativas": [
+   "Rodrigo Santoro",
+   "Selton Mello",
+   "Lázaro Ramos",
+   "Wagner Moura"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-109",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual super-herói tem o alter ego Peter Parker?",
+  "alternativas": [
+   "Homem-Aranha",
+   "Homem de Ferro",
+   "Batman",
+   "Super-Homem"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-110",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual anime tem o herói Goku?",
+  "alternativas": [
+   "Naruto",
+   "Dragon Ball",
+   "One Piece",
+   "Cavaleiros do Zodíaco"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-111",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual rede social do Google foi febre no Brasil nos anos 2000?",
+  "alternativas": [
+   "MySpace",
+   "Fotolog",
+   "Orkut",
+   "Twitter"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-112",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual emissora Silvio Santos fundou em 1981?",
+  "alternativas": [
+   "Globo",
+   "Record",
+   "Manchete",
+   "SBT"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-113",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos Oscars o filme Titanic ganhou?",
+  "alternativas": [
+   "Onze",
+   "Nove",
+   "Treze",
+   "Sete"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-114",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual novela de 1976 mostrava a história da escrava Isaura?",
+  "alternativas": [
+   "Xica da Silva",
+   "A Escrava Isaura",
+   "Dona Beija",
+   "Sinhá Moça"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-115",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do herói da série de jogos The Legend of Zelda?",
+  "alternativas": [
+   "Zelda",
+   "Ganon",
+   "Link",
+   "Mario"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-116",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual reality show da Globo confina pessoas em uma casa vigiada por câmeras?",
+  "alternativas": [
+   "A Fazenda",
+   "Casa dos Artistas",
+   "Power Couple",
+   "Big Brother Brasil"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-117",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dupla sertaneja gravou o sucesso Evidências, em 1990?",
+  "alternativas": [
+   "Chitãozinho e Xororó",
+   "Zezé Di Camargo e Luciano",
+   "Leandro e Leonardo",
+   "Milionário e José Rico"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-118",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do coelhinho azul de pelúcia da Mônica?",
+  "alternativas": [
+   "Floquinho",
+   "Sansão",
+   "Bidu",
+   "Horácio"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-119",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Quem criou a Turma da Mônica?",
+  "alternativas": [
+   "Ziraldo",
+   "Maurício Kubrusly",
+   "Mauricio de Sousa",
+   "Henfil"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-120",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou o Chaves e o Chapolin Colorado?",
+  "alternativas": [
+   "Cantinflas",
+   "Silvio Santos",
+   "Carlos Villagrán",
+   "Roberto Gómez Bolaños"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-121",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual personagem de desenho tem o nariz crescendo quando mente?",
+  "alternativas": [
+   "Pinóquio",
+   "Peter Pan",
+   "Aladdin",
+   "Pateta"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-122",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do cowboy de Toy Story?",
+  "alternativas": [
+   "Buzz",
+   "Woody",
+   "Rex",
+   "Slinky"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-123",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da boneca de pano do Sítio do Picapau Amarelo?",
+  "alternativas": [
+   "Narizinho",
+   "Tia Nastácia",
+   "Emília",
+   "Cuca"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-124",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual personagem amarelo come pontos e foge de fantasmas?",
+  "alternativas": [
+   "Mario",
+   "Kirby",
+   "Pikachu",
+   "Pac-Man"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-125",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do vilão que não deve ser nomeado em Harry Potter?",
+  "alternativas": [
+   "Voldemort",
+   "Draco Malfoy",
+   "Snape",
+   "Dumbledore"
+  ],
+  "correta": 0
+ }
+]

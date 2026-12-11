@@ -1,0 +1,1762 @@
+[
+ {
+  "id": "mc-brasil-001",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Entre 1864 e 1870, o Brasil lutou em guerra contra qual país?",
+  "alternativas": [
+   "Paraguai",
+   "Argentina",
+   "Uruguai",
+   "Bolívia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-002",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro monte avistado pela frota de Cabral?",
+  "alternativas": [
+   "Pão de Açúcar",
+   "Monte Pascoal",
+   "Corcovado",
+   "Monte Roraima"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-003",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o menor estado do Brasil em área?",
+  "alternativas": [
+   "Alagoas",
+   "Espírito Santo",
+   "Sergipe",
+   "Rio de Janeiro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-004",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Em qual estado ficam os Lençóis Maranhenses?",
+  "alternativas": [
+   "Piauí",
+   "Ceará",
+   "Bahia",
+   "Maranhão"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-005",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ave é considerada o símbolo do Pantanal?",
+  "alternativas": [
+   "Tuiuiú",
+   "Tucano",
+   "Arara-azul",
+   "Garça-branca"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-006",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o maior roedor do mundo, muito comum no Brasil?",
+  "alternativas": [
+   "Paca",
+   "Capivara",
+   "Cutia",
+   "Preá"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-007",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Quais são os dois únicos países da América do Sul que não têm fronteira com o Brasil?",
+  "alternativas": [
+   "Peru e Bolívia",
+   "Paraguai e Uruguai",
+   "Chile e Equador",
+   "Chile e Argentina"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-008",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital do Tocantins?",
+  "alternativas": [
+   "Araguaína",
+   "Goiânia",
+   "Boa Vista",
+   "Palmas"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-009",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual cidade é chamada de Cidade Maravilhosa?",
+  "alternativas": [
+   "Rio de Janeiro",
+   "Salvador",
+   "São Paulo",
+   "Recife"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-010",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Quem escreveu o romance O Guarani?",
+  "alternativas": [
+   "Castro Alves",
+   "José de Alencar",
+   "Gonçalves Dias",
+   "Aluísio Azevedo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-011",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual presidente construiu Brasília?",
+  "alternativas": [
+   "Getúlio Vargas",
+   "Jânio Quadros",
+   "Juscelino Kubitschek",
+   "Eurico Dutra"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-012",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade do Amazonas acontece o festival dos bois Garantido e Caprichoso?",
+  "alternativas": [
+   "Manacapuru",
+   "Itacoatiara",
+   "Tefé",
+   "Parintins"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-013",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual ritmo nasceu nos morros do Rio de Janeiro e é símbolo do carnaval?",
+  "alternativas": [
+   "Samba",
+   "Forró",
+   "Maracatu",
+   "Lundu"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-014",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade acontece o Círio de Nazaré, uma das maiores procissões do país?",
+  "alternativas": [
+   "Salvador",
+   "Belém",
+   "Aparecida",
+   "Recife"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-015",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual destes países faz fronteira com o Brasil?",
+  "alternativas": [
+   "Chile",
+   "Equador",
+   "Suriname",
+   "Panamá"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-016",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade fica o mercado Ver-o-Peso?",
+  "alternativas": [
+   "Manaus",
+   "São Luís",
+   "Fortaleza",
+   "Belém"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-017",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano o Brasil declarou guerra à Alemanha na Segunda Guerra Mundial?",
+  "alternativas": [
+   "1942",
+   "1939",
+   "1945",
+   "1941"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-018",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual líder do Quilombo dos Palmares morreu em 20 de novembro de 1695?",
+  "alternativas": [
+   "Ganga Zumba",
+   "Zumbi",
+   "Tiradentes",
+   "Antônio Conselheiro"
+  ],
+  "correta": 1,
+  "curiosidade": "Por isso 20 de novembro é o Dia da Consciência Negra."
+ },
+ {
+  "id": "mc-brasil-019",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Em que ano o Real passou a ser a moeda do Brasil?",
+  "alternativas": [
+   "1986",
+   "1990",
+   "1994",
+   "1998"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-020",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Em que ano o Brasil ganhou a sua primeira Copa do Mundo?",
+  "alternativas": [
+   "1950",
+   "1962",
+   "1970",
+   "1958"
+  ],
+  "correta": 3,
+  "curiosidade": "O time tinha um garoto de 17 anos chamado Pelé."
+ },
+ {
+  "id": "mc-brasil-021",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Quem proclamou a Independência do Brasil em 1822?",
+  "alternativas": [
+   "Dom Pedro I",
+   "Dom Pedro II",
+   "Tiradentes",
+   "Deodoro da Fonseca"
+  ],
+  "correta": 0,
+  "curiosidade": "O grito foi dado às margens do rio Ipiranga, em São Paulo."
+ },
+ {
+  "id": "mc-brasil-022",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual estado fica a Ponta do Seixas, o ponto mais a leste do Brasil continental?",
+  "alternativas": [
+   "Rio Grande do Norte",
+   "Paraíba",
+   "Pernambuco",
+   "Ceará"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-023",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a capital de Sergipe?",
+  "alternativas": [
+   "Maceió",
+   "Natal",
+   "Aracaju",
+   "João Pessoa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-024",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "O carimbó é um ritmo típico de qual estado?",
+  "alternativas": [
+   "Bahia",
+   "Maranhão",
+   "Ceará",
+   "Pará"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-025",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano aconteceu a Semana de Arte Moderna, em São Paulo?",
+  "alternativas": [
+   "1922",
+   "1889",
+   "1936",
+   "1950"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-026",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem escreveu o livro A Hora da Estrela?",
+  "alternativas": [
+   "Cecília Meireles",
+   "Clarice Lispector",
+   "Rachel de Queiroz",
+   "Lygia Fagundes Telles"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-027",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital de Goiás?",
+  "alternativas": [
+   "Anápolis",
+   "Palmas",
+   "Goiânia",
+   "Cuiabá"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-028",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a capital do Amapá?",
+  "alternativas": [
+   "Santarém",
+   "Boa Vista",
+   "Belém",
+   "Macapá"
+  ],
+  "correta": 3,
+  "curiosidade": "A cidade é cortada pela linha do Equador."
+ },
+ {
+  "id": "mc-brasil-029",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cientista brasileiro descobriu, em 1909, a doença que leva seu nome?",
+  "alternativas": [
+   "Carlos Chagas",
+   "Oswaldo Cruz",
+   "Adolfo Lutz",
+   "Vital Brazil"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-030",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual oceano banha o litoral brasileiro?",
+  "alternativas": [
+   "Pacífico",
+   "Atlântico",
+   "Índico",
+   "Ártico"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-031",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual bebida brasileira é destilada do caldo de cana?",
+  "alternativas": [
+   "Uísque",
+   "Conhaque",
+   "Cachaça",
+   "Tequila"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-032",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual feijão é a base do acarajé?",
+  "alternativas": [
+   "Feijão-preto",
+   "Feijão-carioca",
+   "Feijão-verde",
+   "Feijão-fradinho"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-033",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cidade fica o Pelourinho, famoso centro histórico?",
+  "alternativas": [
+   "Salvador",
+   "Olinda",
+   "Recife",
+   "São Luís"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-034",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual peixe gigante de água doce é símbolo da Amazônia?",
+  "alternativas": [
+   "Tambaqui",
+   "Pirarucu",
+   "Dourado",
+   "Tucunaré"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-035",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Em que ano Brasília foi inaugurada?",
+  "alternativas": [
+   "1956",
+   "1964",
+   "1960",
+   "1970"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-036",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a capital do Paraná?",
+  "alternativas": [
+   "Londrina",
+   "Florianópolis",
+   "Porto Alegre",
+   "Curitiba"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-037",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "De qual região brasileira é originário o guaraná?",
+  "alternativas": [
+   "Amazônia",
+   "Sul",
+   "Nordeste",
+   "Pantanal"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-038",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Quem escreveu o romance Capitães da Areia?",
+  "alternativas": [
+   "Érico Veríssimo",
+   "Jorge Amado",
+   "Machado de Assis",
+   "Lima Barreto"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-039",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual ritmo é típico do carnaval de Pernambuco?",
+  "alternativas": [
+   "Axé",
+   "Carimbó",
+   "Frevo",
+   "Samba-enredo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-040",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Como eram chamados os soldados brasileiros que lutaram na Itália em 1944?",
+  "alternativas": [
+   "Cangaceiros",
+   "Bandeirantes",
+   "Fuzileiros",
+   "Pracinhas"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-041",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Quem pintou o quadro Abaporu?",
+  "alternativas": [
+   "Tarsila do Amaral",
+   "Anita Malfatti",
+   "Candido Portinari",
+   "Di Cavalcanti"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-042",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Em que ano a corte portuguesa chegou ao Brasil, fugindo de Napoleão?",
+  "alternativas": [
+   "1789",
+   "1808",
+   "1822",
+   "1500"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-043",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Em que ano o Brasil se tornou independente de Portugal?",
+  "alternativas": [
+   "1808",
+   "1889",
+   "1822",
+   "1500"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-044",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a cidade mais populosa do Brasil?",
+  "alternativas": [
+   "Rio de Janeiro",
+   "Brasília",
+   "Salvador",
+   "São Paulo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-045",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Quem foi o primeiro astronauta brasileiro a ir ao espaço?",
+  "alternativas": [
+   "Marcos Pontes",
+   "Santos-Dumont",
+   "Carlos Chagas",
+   "Oswaldo Cruz"
+  ],
+  "correta": 0,
+  "curiosidade": "Ele viajou em 2006."
+ },
+ {
+  "id": "mc-brasil-046",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem foi a primeira imperatriz do Brasil?",
+  "alternativas": [
+   "Teresa Cristina",
+   "Leopoldina",
+   "Princesa Isabel",
+   "Carlota Joaquina"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-047",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual animal aparece na nota de dois reais?",
+  "alternativas": [
+   "Garça",
+   "Beija-flor",
+   "Tartaruga-marinha",
+   "Onça-pintada"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-048",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital do Piauí?",
+  "alternativas": [
+   "Parnaíba",
+   "São Luís",
+   "Natal",
+   "Teresina"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-049",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem compôs a música do Hino Nacional Brasileiro?",
+  "alternativas": [
+   "Francisco Manuel da Silva",
+   "Carlos Gomes",
+   "Villa-Lobos",
+   "Chiquinha Gonzaga"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-050",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual região do Brasil é a mais populosa?",
+  "alternativas": [
+   "Nordeste",
+   "Sudeste",
+   "Sul",
+   "Norte"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-051",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Em qual estado ficou o auge da corrida do ouro no século 18?",
+  "alternativas": [
+   "Rio Grande do Sul",
+   "Pernambuco",
+   "Minas Gerais",
+   "Ceará"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-052",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Fernando de Noronha pertence a qual estado?",
+  "alternativas": [
+   "Bahia",
+   "Rio Grande do Norte",
+   "Ceará",
+   "Pernambuco"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-053",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Quantas Copas do Mundo masculinas a seleção brasileira ganhou até 2002?",
+  "alternativas": [
+   "Cinco",
+   "Quatro",
+   "Três",
+   "Seis"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-054",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual rio é chamado de Velho Chico?",
+  "alternativas": [
+   "Tocantins",
+   "São Francisco",
+   "Paraná",
+   "Madeira"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-055",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a capital do Brasil?",
+  "alternativas": [
+   "Rio de Janeiro",
+   "São Paulo",
+   "Brasília",
+   "Salvador"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-056",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Quantas vezes Ayrton Senna foi campeão mundial de Fórmula 1?",
+  "alternativas": [
+   "Duas",
+   "Quatro",
+   "Cinco",
+   "Três"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-057",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade fica o Teatro Amazonas, famoso casa de ópera?",
+  "alternativas": [
+   "Manaus",
+   "Belém",
+   "Porto Velho",
+   "Santarém"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-058",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "De qual árvore vem o nome do Brasil?",
+  "alternativas": [
+   "Ipê",
+   "Pau-brasil",
+   "Jacarandá",
+   "Castanheira"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-059",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual estádio recebeu as decisões das Copas de 1950 e de 2014?",
+  "alternativas": [
+   "Morumbi",
+   "Mineirão",
+   "Maracanã",
+   "Mané Garrincha"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-060",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a flor símbolo do Brasil?",
+  "alternativas": [
+   "Orquídea",
+   "Vitória-régia",
+   "Girassol",
+   "Ipê-amarelo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-061",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual navegador comandou a frota que chegou ao Brasil em 1500?",
+  "alternativas": [
+   "Pedro Álvares Cabral",
+   "Vasco da Gama",
+   "Cristóvão Colombo",
+   "Fernão de Magalhães"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-062",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi a primeira capital do Brasil?",
+  "alternativas": [
+   "Rio de Janeiro",
+   "Salvador",
+   "Olinda",
+   "São Paulo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-063",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual lema aparece escrito na bandeira do Brasil?",
+  "alternativas": [
+   "Paz e Amor",
+   "Liberdade e União",
+   "Ordem e Progresso",
+   "Deus e Pátria"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-064",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o maior rio do Brasil?",
+  "alternativas": [
+   "Rio São Francisco",
+   "Rio Paraná",
+   "Rio Tocantins",
+   "Rio Amazonas"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-065",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual presidente criou a CLT, a lei que reúne os direitos dos trabalhadores?",
+  "alternativas": [
+   "Getúlio Vargas",
+   "Juscelino Kubitschek",
+   "Eurico Dutra",
+   "Washington Luís"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-066",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Quais artistas lideraram o movimento da Tropicália?",
+  "alternativas": [
+   "Chico Buarque e Vinicius",
+   "Caetano Veloso e Gilberto Gil",
+   "Roberto e Erasmo Carlos",
+   "Tom Jobim e João Gilberto"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-067",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade é conhecida como Terra da Garoa?",
+  "alternativas": [
+   "Curitiba",
+   "Porto Alegre",
+   "São Paulo",
+   "Florianópolis"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-068",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual festa popular de junho tem quadrilha, fogueira e milho?",
+  "alternativas": [
+   "Carnaval",
+   "Círio de Nazaré",
+   "Folia de Reis",
+   "São João"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-069",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual pequeno primata alaranjado vive na Mata Atlântica e é ameaçado de extinção?",
+  "alternativas": [
+   "Mico-leão-dourado",
+   "Macaco-prego",
+   "Bugio",
+   "Sagui-de-tufo-branco"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-070",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "De qual raiz é feita a tapioca?",
+  "alternativas": [
+   "Batata-doce",
+   "Mandioca",
+   "Inhame",
+   "Cará"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-071",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Em que ano o Rio de Janeiro sediou os Jogos Olímpicos?",
+  "alternativas": [
+   "2012",
+   "2008",
+   "2016",
+   "2020"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-072",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem escreveu a carta ao rei de Portugal descrevendo a nova terra em 1500?",
+  "alternativas": [
+   "Gaspar de Lemos",
+   "Américo Vespúcio",
+   "Duarte Pacheco Pereira",
+   "Pero Vaz de Caminha"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-073",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual movimento musical dos anos 1950 misturou samba e jazz?",
+  "alternativas": [
+   "Bossa Nova",
+   "Tropicália",
+   "Jovem Guarda",
+   "Mangue Beat"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-074",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Quem foi o último imperador do Brasil?",
+  "alternativas": [
+   "Dom Pedro I",
+   "Dom Pedro II",
+   "Dom João VI",
+   "Dom Sebastião"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-075",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade foi capital do Brasil de 1763 até 1960?",
+  "alternativas": [
+   "Salvador",
+   "São Paulo",
+   "Rio de Janeiro",
+   "Belo Horizonte"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-076",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cidade fica o Cristo Redentor?",
+  "alternativas": [
+   "São Paulo",
+   "Salvador",
+   "Brasília",
+   "Rio de Janeiro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-077",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade fica o bairro da Liberdade, famoso pela cultura japonesa?",
+  "alternativas": [
+   "São Paulo",
+   "Curitiba",
+   "Londrina",
+   "Rio de Janeiro"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-078",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o maior estado brasileiro em área?",
+  "alternativas": [
+   "Pará",
+   "Amazonas",
+   "Mato Grosso",
+   "Minas Gerais"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-079",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a capital de Roraima?",
+  "alternativas": [
+   "Macapá",
+   "Rio Branco",
+   "Boa Vista",
+   "Porto Velho"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-080",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a capital do Amazonas?",
+  "alternativas": [
+   "Belém",
+   "Porto Velho",
+   "Macapá",
+   "Manaus"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-081",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade foi formada a banda Legião Urbana?",
+  "alternativas": [
+   "Brasília",
+   "Rio de Janeiro",
+   "São Paulo",
+   "Belo Horizonte"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-082",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Em que ano foi proclamada a República no Brasil?",
+  "alternativas": [
+   "1822",
+   "1889",
+   "1888",
+   "1930"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-083",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a língua oficial do Brasil?",
+  "alternativas": [
+   "Espanhol",
+   "Tupi",
+   "Português",
+   "Inglês"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-084",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o estado mais populoso do Brasil?",
+  "alternativas": [
+   "Minas Gerais",
+   "Rio de Janeiro",
+   "Bahia",
+   "São Paulo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-085",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a cor do círculo no centro da bandeira do Brasil?",
+  "alternativas": [
+   "Azul",
+   "Verde",
+   "Amarelo",
+   "Branco"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-086",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual campanha popular dos anos 1980 pedia eleições diretas para presidente?",
+  "alternativas": [
+   "Caras-pintadas",
+   "Diretas Já",
+   "Revolta da Vacina",
+   "Tenentismo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-087",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade é a porta de entrada para as Cataratas do Iguaçu?",
+  "alternativas": [
+   "Cascavel",
+   "Maringá",
+   "Foz do Iguaçu",
+   "Ponta Grossa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-088",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual escritor é autor de Grande Sertão: Veredas?",
+  "alternativas": [
+   "Graciliano Ramos",
+   "José de Alencar",
+   "Jorge Amado",
+   "Guimarães Rosa"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-089",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual prato típico do Pará usa folha de mandioca moída?",
+  "alternativas": [
+   "Maniçoba",
+   "Tacacá",
+   "Vatapá",
+   "Baião de dois"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-090",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Ouro Preto, cidade histórica, fica em qual estado?",
+  "alternativas": [
+   "Bahia",
+   "Minas Gerais",
+   "Goiás",
+   "Rio de Janeiro"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-091",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual brasileiro voou no 14-Bis em Paris, em 1906?",
+  "alternativas": [
+   "Carlos Chagas",
+   "Oswaldo Cruz",
+   "Santos-Dumont",
+   "Vital Brazil"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-092",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Quem foi o primeiro presidente do Brasil?",
+  "alternativas": [
+   "Getúlio Vargas",
+   "Floriano Peixoto",
+   "Prudente de Morais",
+   "Deodoro da Fonseca"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-093",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Quem é conhecido como o Rei do Baião?",
+  "alternativas": [
+   "Luiz Gonzaga",
+   "Jackson do Pandeiro",
+   "Dominguinhos",
+   "Gilberto Gil"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-094",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual mártir da Inconfidência Mineira foi enforcado em 1792?",
+  "alternativas": [
+   "Zumbi dos Palmares",
+   "Tiradentes",
+   "Dom Pedro I",
+   "Frei Caneca"
+  ],
+  "correta": 1,
+  "curiosidade": "O feriado de 21 de abril lembra a sua morte."
+ },
+ {
+  "id": "mc-brasil-095",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual usina hidrelétrica fica na fronteira entre Brasil e Paraguai?",
+  "alternativas": [
+   "Tucuruí",
+   "Belo Monte",
+   "Itaipu",
+   "Furnas"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-096",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a capital de Minas Gerais?",
+  "alternativas": [
+   "Uberlândia",
+   "Juiz de Fora",
+   "Contagem",
+   "Belo Horizonte"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-097",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cidade fica a Avenida Paulista?",
+  "alternativas": [
+   "São Paulo",
+   "Rio de Janeiro",
+   "Curitiba",
+   "Belo Horizonte"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-098",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual região do Brasil é considerada a maior planície alagável do planeta?",
+  "alternativas": [
+   "Pampa",
+   "Pantanal",
+   "Caatinga",
+   "Mata Atlântica"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-099",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a cor do losango na bandeira do Brasil?",
+  "alternativas": [
+   "Azul",
+   "Branco",
+   "Amarelo",
+   "Verde"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-100",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Em que ano os portugueses chegaram ao Brasil, com Pedro Álvares Cabral?",
+  "alternativas": [
+   "1492",
+   "1530",
+   "1822",
+   "1500"
+  ],
+  "correta": 3,
+  "curiosidade": "Cabral desembarcou na Bahia, perto de Porto Seguro."
+ },
+ {
+  "id": "mc-brasil-101",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "As Cataratas do Iguaçu ficam em qual estado brasileiro?",
+  "alternativas": [
+   "Paraná",
+   "Santa Catarina",
+   "Rio Grande do Sul",
+   "Mato Grosso do Sul"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-102",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade fica o Elevador Lacerda?",
+  "alternativas": [
+   "Rio de Janeiro",
+   "Salvador",
+   "Recife",
+   "Santos"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-103",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual prato típico leva feijão preto e carnes de porco?",
+  "alternativas": [
+   "Moqueca",
+   "Vatapá",
+   "Feijoada",
+   "Acarajé"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-104",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual região brasileira tem o maior número de estados?",
+  "alternativas": [
+   "Norte",
+   "Sudeste",
+   "Sul",
+   "Nordeste"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-105",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a montanha mais alta do Brasil?",
+  "alternativas": [
+   "Pico da Neblina",
+   "Pico da Bandeira",
+   "Monte Roraima",
+   "Pedra Azul"
+  ],
+  "correta": 0,
+  "curiosidade": "Fica no Amazonas, na fronteira com a Venezuela."
+ },
+ {
+  "id": "mc-brasil-106",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o maior felino das Américas?",
+  "alternativas": [
+   "Puma",
+   "Onça-pintada",
+   "Jaguatirica",
+   "Gato-do-mato"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-107",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Em que dia se comemora a Independência do Brasil?",
+  "alternativas": [
+   "21 de abril",
+   "15 de novembro",
+   "7 de setembro",
+   "12 de outubro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-108",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual bioma ocupa a maior área do território brasileiro?",
+  "alternativas": [
+   "Cerrado",
+   "Mata Atlântica",
+   "Caatinga",
+   "Amazônia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-109",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Quem escreveu o romance Vidas Secas?",
+  "alternativas": [
+   "Graciliano Ramos",
+   "Guimarães Rosa",
+   "Rachel de Queiroz",
+   "José Lins do Rego"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-110",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual bebida feita de erva-mate é símbolo do Rio Grande do Sul?",
+  "alternativas": [
+   "Guaraná",
+   "Chimarrão",
+   "Caipirinha",
+   "Mate gelado"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-111",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da residência oficial do presidente da República em Brasília?",
+  "alternativas": [
+   "Palácio do Planalto",
+   "Palácio do Jaburu",
+   "Palácio da Alvorada",
+   "Palácio Itamaraty"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-112",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual arquiteto desenhou o Congresso Nacional e a Catedral de Brasília?",
+  "alternativas": [
+   "Burle Marx",
+   "Vilanova Artigas",
+   "Le Corbusier",
+   "Oscar Niemeyer"
+  ],
+  "correta": 3,
+  "curiosidade": "O urbanista do Plano Piloto foi Lúcio Costa."
+ },
+ {
+  "id": "mc-brasil-113",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual cangaceiro era conhecido como Rei do Cangaço?",
+  "alternativas": [
+   "Lampião",
+   "Corisco",
+   "Antônio Silvino",
+   "Jesuíno Brilhante"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-114",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome de batismo de Pelé?",
+  "alternativas": [
+   "Artur Antunes Coimbra",
+   "Edson Arantes do Nascimento",
+   "Manuel dos Santos",
+   "Ronaldo Nazário"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-115",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem escreveu o livro Macunaíma?",
+  "alternativas": [
+   "Oswald de Andrade",
+   "Manuel Bandeira",
+   "Mário de Andrade",
+   "Carlos Drummond de Andrade"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-116",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem foi o primeiro presidente eleito pelo voto direto depois da ditadura militar?",
+  "alternativas": [
+   "Tancredo Neves",
+   "José Sarney",
+   "Itamar Franco",
+   "Fernando Collor"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-117",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a capital de Pernambuco?",
+  "alternativas": [
+   "Recife",
+   "Olinda",
+   "Natal",
+   "Maceió"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-118",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual doce brasileiro leva o nome de um candidato à presidência em 1945?",
+  "alternativas": [
+   "Beijinho",
+   "Brigadeiro",
+   "Cajuzinho",
+   "Bem-casado"
+  ],
+  "correta": 1,
+  "curiosidade": "Eduardo Gomes, o brigadeiro, perdeu a eleição, mas deu nome ao doce."
+ },
+ {
+  "id": "mc-brasil-119",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Em que dia se comemora a Proclamação da República?",
+  "alternativas": [
+   "7 de setembro",
+   "21 de abril",
+   "15 de novembro",
+   "1º de maio"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-120",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade aconteceu a Revolta da Vacina, em 1904?",
+  "alternativas": [
+   "São Paulo",
+   "Salvador",
+   "Recife",
+   "Rio de Janeiro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-121",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual lei aboliu a escravidão no Brasil, em 1888?",
+  "alternativas": [
+   "Lei Áurea",
+   "Lei do Ventre Livre",
+   "Lei Eusébio de Queirós",
+   "Lei dos Sexagenários"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-122",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital do Mato Grosso do Sul?",
+  "alternativas": [
+   "Cuiabá",
+   "Campo Grande",
+   "Dourados",
+   "Corumbá"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-123",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cantora ficou conhecida como a Pequena Notável?",
+  "alternativas": [
+   "Elis Regina",
+   "Dalva de Oliveira",
+   "Carmen Miranda",
+   "Aracy de Almeida"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-124",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual bioma existe só no Brasil e predomina no sertão nordestino?",
+  "alternativas": [
+   "Pampa",
+   "Pantanal",
+   "Cerrado",
+   "Caatinga"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-125",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "pergunta": "Qual princesa assinou a Lei Áurea?",
+  "alternativas": [
+   "Princesa Isabel",
+   "Carlota Joaquina",
+   "Leopoldina",
+   "Maria I"
+  ],
+  "correta": 0
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "es-brasil-001",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Quantos estados tem o Brasil, sem contar o Distrito Federal?",
+  "resposta": 26,
+  "unidade": "estados"
+ },
+ {
+  "id": "es-brasil-002",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Quantas regiões tem o Brasil?",
+  "resposta": 5,
+  "unidade": "regiões"
+ },
+ {
+  "id": "es-brasil-003",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Com quantos países o Brasil faz fronteira?",
+  "resposta": 10,
+  "unidade": "países"
+ },
+ {
+  "id": "es-brasil-004",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantas estrelas tem a bandeira do Brasil?",
+  "resposta": 27,
+  "unidade": "estrelas"
+ },
+ {
+  "id": "es-brasil-005",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Em que ano os portugueses chegaram ao Brasil?",
+  "resposta": 1500,
+  "unidade": ""
+ },
+ {
+  "id": "es-brasil-006",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Em que ano foi inaugurada Brasília?",
+  "resposta": 1960,
+  "unidade": ""
+ },
+ {
+  "id": "es-brasil-007",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Em que ano foi declarada a Independência do Brasil?",
+  "resposta": 1822,
+  "unidade": ""
+ },
+ {
+  "id": "es-brasil-008",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Em que ano foi lançado o Plano Real?",
+  "resposta": 1994,
+  "unidade": ""
+ },
+ {
+  "id": "es-brasil-009",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Em que ano o Brasil ganhou sua primeira Copa do Mundo?",
+  "resposta": 1958,
+  "unidade": ""
+ },
+ {
+  "id": "es-brasil-010",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Em que ano o Rio de Janeiro sediou as Olimpíadas?",
+  "resposta": 2016,
+  "unidade": ""
+ }
+]

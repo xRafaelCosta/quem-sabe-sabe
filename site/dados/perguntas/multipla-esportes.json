@@ -1,0 +1,1752 @@
+[
+ {
+  "id": "mc-esportes-001",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual seleção venceu a Copa do Mundo de 2002?",
+  "alternativas": [
+   "Brasil",
+   "Alemanha",
+   "Turquia",
+   "Coreia do Sul"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-002",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual seleção venceu a Copa do Mundo de 2006?",
+  "alternativas": [
+   "França",
+   "Itália",
+   "Alemanha",
+   "Portugal"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-003",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual seleção venceu a Copa do Mundo de 2010?",
+  "alternativas": [
+   "Holanda",
+   "Alemanha",
+   "Espanha",
+   "Uruguai"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-004",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual seleção venceu a Copa do Mundo de 2014?",
+  "alternativas": [
+   "Argentina",
+   "Holanda",
+   "Brasil",
+   "Alemanha"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-005",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual seleção venceu a Copa do Mundo de 1998?",
+  "alternativas": [
+   "França",
+   "Brasil",
+   "Croácia",
+   "Itália"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-006",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual seleção venceu a Copa do Mundo de 1994, nos Estados Unidos?",
+  "alternativas": [
+   "Itália",
+   "Brasil",
+   "Suécia",
+   "Holanda"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-007",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual seleção venceu a Copa do Mundo de 1986?",
+  "alternativas": [
+   "Alemanha Ocidental",
+   "Bélgica",
+   "Argentina",
+   "França"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-008",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual seleção venceu a Copa do Mundo de 2022?",
+  "alternativas": [
+   "França",
+   "Croácia",
+   "Marrocos",
+   "Argentina"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-009",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual país sediou a Copa do Mundo de 2022?",
+  "alternativas": [
+   "Catar",
+   "Arábia Saudita",
+   "Emirados Árabes Unidos",
+   "Rússia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-010",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual país sediou a Copa do Mundo de 2010?",
+  "alternativas": [
+   "Egito",
+   "África do Sul",
+   "Marrocos",
+   "Nigéria"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-011",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quais países sediaram juntos a Copa do Mundo de 2002?",
+  "alternativas": [
+   "China e Japão",
+   "Austrália e Japão",
+   "Japão e Coreia do Sul",
+   "Coreia do Sul e China"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-012",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país foi disputada a Copa de 1970, vencida pelo Brasil?",
+  "alternativas": [
+   "Argentina",
+   "Chile",
+   "Estados Unidos",
+   "México"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-013",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país sediou a primeira Copa do Mundo, em 1930?",
+  "alternativas": [
+   "Uruguai",
+   "Brasil",
+   "Argentina",
+   "Itália"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-014",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual seleção venceu a Copa do Mundo de 1950, no Maracanã?",
+  "alternativas": [
+   "Brasil",
+   "Uruguai",
+   "Espanha",
+   "Suécia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-015",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual jogador argentino marcou o gol da Mão de Deus, em 1986?",
+  "alternativas": [
+   "Messi",
+   "Batistuta",
+   "Maradona",
+   "Kempes"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-016",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual jogador foi o artilheiro da Copa de 2002, com oito gols?",
+  "alternativas": [
+   "Rivaldo",
+   "Miroslav Klose",
+   "Michael Ballack",
+   "Ronaldo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-017",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual goleiro alemão foi eleito o melhor jogador da Copa de 2002?",
+  "alternativas": [
+   "Oliver Kahn",
+   "Gianluigi Buffon",
+   "Iker Casillas",
+   "Fabien Barthez"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-018",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual seleção venceu a Eurocopa de 2004?",
+  "alternativas": [
+   "Portugal",
+   "Grécia",
+   "República Tcheca",
+   "Dinamarca"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-019",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual seleção venceu a Eurocopa de 2016?",
+  "alternativas": [
+   "França",
+   "Alemanha",
+   "Portugal",
+   "Espanha"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-020",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual seleção venceu a primeira Eurocopa, em 1960?",
+  "alternativas": [
+   "Iugoslávia",
+   "Espanha",
+   "França",
+   "União Soviética"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-021",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual jogador é o único tricampeão mundial de futebol?",
+  "alternativas": [
+   "Pelé",
+   "Garrincha",
+   "Ronaldo",
+   "Cafu"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-022",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quem era o capitão do Brasil no tetra, em 1994?",
+  "alternativas": [
+   "Taffarel",
+   "Dunga",
+   "Bebeto",
+   "Romário"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-023",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual atacante, apelidado de Furacão, brilhou na Copa de 1970?",
+  "alternativas": [
+   "Tostão",
+   "Rivelino",
+   "Jairzinho",
+   "Gérson"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-024",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quem era o técnico do Brasil no penta, em 2002?",
+  "alternativas": [
+   "Carlos Alberto Parreira",
+   "Zagallo",
+   "Telê Santana",
+   "Luiz Felipe Scolari"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-025",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Quem era o técnico do Brasil no tricampeonato, em 1970?",
+  "alternativas": [
+   "Zagallo",
+   "Telê Santana",
+   "Vicente Feola",
+   "Parreira"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-026",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos gols Pelé fez na final da Copa de 1958, contra a Suécia?",
+  "alternativas": [
+   "Um",
+   "Dois",
+   "Três",
+   "Nenhum"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-027",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual seleção venceu o Brasil por 7 a 1 na Copa de 2014?",
+  "alternativas": [
+   "Argentina",
+   "Holanda",
+   "Alemanha",
+   "Espanha"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-028",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Quem marcou o gol do título alemão na final da Copa de 2014?",
+  "alternativas": [
+   "Thomas Müller",
+   "Miroslav Klose",
+   "Toni Kroos",
+   "Mario Götze"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-029",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual jogador brasileiro é chamado de Fenômeno?",
+  "alternativas": [
+   "Ronaldo",
+   "Romário",
+   "Rivaldo",
+   "Adriano"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-030",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual jogador é chamado de Rei do Futebol?",
+  "alternativas": [
+   "Zico",
+   "Pelé",
+   "Maradona",
+   "Ronaldinho"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-031",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual craque brasileiro era conhecido como Galinho de Quintino?",
+  "alternativas": [
+   "Romário",
+   "Rivelino",
+   "Zico",
+   "Falcão"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-032",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual craque era conhecido como Anjo das Pernas Tortas?",
+  "alternativas": [
+   "Pelé",
+   "Jairzinho",
+   "Zizinho",
+   "Garrincha"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-033",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual craque era chamado de Doutor, no Corinthians?",
+  "alternativas": [
+   "Sócrates",
+   "Zico",
+   "Falcão",
+   "Casagrande"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-034",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual brasileiro foi eleito o melhor do mundo pela Bola de Ouro em 2007?",
+  "alternativas": [
+   "Ronaldinho Gaúcho",
+   "Kaká",
+   "Ronaldo",
+   "Robinho"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-035",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Em qual clube Pelé jogou a maior parte da carreira?",
+  "alternativas": [
+   "Flamengo",
+   "Palmeiras",
+   "Santos",
+   "Corinthians"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-036",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual clube brasileiro foi o primeiro campeão da Libertadores?",
+  "alternativas": [
+   "Flamengo",
+   "Palmeiras",
+   "Cruzeiro",
+   "Santos"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-037",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual clube venceu o Mundial de Clubes de 2012, em Yokohama?",
+  "alternativas": [
+   "Corinthians",
+   "São Paulo",
+   "Internacional",
+   "Santos"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-038",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual clube venceu o Mundial de Clubes de 2006, contra o Barcelona?",
+  "alternativas": [
+   "São Paulo",
+   "Internacional",
+   "Corinthians",
+   "Santos"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-039",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual clube venceu o Mundial de Clubes de 2005, contra o Liverpool?",
+  "alternativas": [
+   "Internacional",
+   "Corinthians",
+   "São Paulo",
+   "Palmeiras"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-040",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual clube venceu a Libertadores de 2013, a primeira de sua história?",
+  "alternativas": [
+   "Botafogo",
+   "Cruzeiro",
+   "Grêmio",
+   "Atlético Mineiro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-041",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual clube joga no estádio Santiago Bernabéu?",
+  "alternativas": [
+   "Real Madrid",
+   "Barcelona",
+   "Atlético de Madrid",
+   "Sevilla"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-042",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual clube joga em Old Trafford?",
+  "alternativas": [
+   "Manchester City",
+   "Manchester United",
+   "Liverpool",
+   "Chelsea"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-043",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual clube italiano é chamado de Velha Senhora?",
+  "alternativas": [
+   "Milan",
+   "Inter de Milão",
+   "Juventus",
+   "Roma"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-044",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual clube de Buenos Aires joga na Bombonera?",
+  "alternativas": [
+   "River Plate",
+   "Independiente",
+   "San Lorenzo",
+   "Boca Juniors"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-045",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual clube carioca tem uma estrela solitária no escudo?",
+  "alternativas": [
+   "Botafogo",
+   "Vasco",
+   "Fluminense",
+   "Flamengo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-046",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual clube brasileiro é chamado de Timão?",
+  "alternativas": [
+   "Palmeiras",
+   "Corinthians",
+   "Santos",
+   "São Paulo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-047",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual clube brasileiro é conhecido como Verdão?",
+  "alternativas": [
+   "Cruzeiro",
+   "Corinthians",
+   "Palmeiras",
+   "Grêmio"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-048",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual clube brasileiro é chamado de Galo?",
+  "alternativas": [
+   "Botafogo",
+   "Fortaleza",
+   "Ceará",
+   "Atlético Mineiro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-049",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual clube brasileiro é chamado de Peixe?",
+  "alternativas": [
+   "Santos",
+   "Vasco",
+   "Bahia",
+   "Sport"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-050",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Como é chamado o clássico entre Flamengo e Fluminense?",
+  "alternativas": [
+   "Gre-Nal",
+   "Fla-Flu",
+   "Choque-Rei",
+   "Clássico dos Milhões"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-051",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual país tem o campeonato chamado Premier League?",
+  "alternativas": [
+   "Espanha",
+   "Itália",
+   "Inglaterra",
+   "França"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-052",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual craque holandês foi o símbolo do futebol total de 1974?",
+  "alternativas": [
+   "Marco van Basten",
+   "Ruud Gullit",
+   "Dennis Bergkamp",
+   "Johan Cruyff"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-053",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual meia francês marcou dois gols de cabeça na final de 1998?",
+  "alternativas": [
+   "Zinedine Zidane",
+   "Thierry Henry",
+   "Emmanuel Petit",
+   "Youri Djorkaeff"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-054",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual italiano chutou para fora o pênalti decisivo da final de 1994?",
+  "alternativas": [
+   "Franco Baresi",
+   "Roberto Baggio",
+   "Paolo Maldini",
+   "Alessandro Del Piero"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-055",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quem era o capitão do Brasil no penta, em 2002?",
+  "alternativas": [
+   "Roberto Carlos",
+   "Ronaldo",
+   "Cafu",
+   "Lúcio"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-056",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Quem fez o quarto gol do Brasil na final de 1970, contra a Itália?",
+  "alternativas": [
+   "Pelé",
+   "Jairzinho",
+   "Gérson",
+   "Carlos Alberto Torres"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-057",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual seleção é conhecida como Azzurra?",
+  "alternativas": [
+   "Itália",
+   "França",
+   "Argentina",
+   "Grécia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-058",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual seleção é chamada de Les Bleus?",
+  "alternativas": [
+   "Itália",
+   "França",
+   "Islândia",
+   "Bélgica"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-059",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual seleção é conhecida como Bafana Bafana?",
+  "alternativas": [
+   "Nigéria",
+   "Gana",
+   "África do Sul",
+   "Camarões"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-060",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "A que distância do gol é batido o pênalti no futebol?",
+  "alternativas": [
+   "9 metros",
+   "12 metros",
+   "10 metros",
+   "11 metros"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-061",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Quantos minutos tem um jogo de futebol, sem prorrogação?",
+  "alternativas": [
+   "90",
+   "80",
+   "100",
+   "120"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-062",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual cartão indica a expulsão de um jogador?",
+  "alternativas": [
+   "Amarelo",
+   "Vermelho",
+   "Azul",
+   "Branco"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-063",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a largura de um gol de futebol?",
+  "alternativas": [
+   "6,50 metros",
+   "7,00 metros",
+   "7,32 metros",
+   "8,00 metros"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-064",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cidade foram disputados os Jogos Olímpicos de 2012?",
+  "alternativas": [
+   "Pequim",
+   "Atenas",
+   "Sydney",
+   "Londres"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-065",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade foram disputados os Jogos Olímpicos de 2004?",
+  "alternativas": [
+   "Atenas",
+   "Sydney",
+   "Pequim",
+   "Londres"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-066",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade foram disputados os Jogos Olímpicos de 1988?",
+  "alternativas": [
+   "Tóquio",
+   "Seul",
+   "Pequim",
+   "Moscou"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-067",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade foram disputados os Jogos Olímpicos de 1984?",
+  "alternativas": [
+   "Moscou",
+   "Montreal",
+   "Los Angeles",
+   "Munique"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-068",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cidade foram disputados os Jogos Olímpicos de 2024?",
+  "alternativas": [
+   "Londres",
+   "Los Angeles",
+   "Tóquio",
+   "Paris"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-069",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual nadador americano ganhou oito medalhas de ouro em Pequim 2008?",
+  "alternativas": [
+   "Michael Phelps",
+   "Ian Thorpe",
+   "Mark Spitz",
+   "Ryan Lochte"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-070",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Quem venceu a prova dos 100 metros rasos em Pequim 2008?",
+  "alternativas": [
+   "Tyson Gay",
+   "Usain Bolt",
+   "Asafa Powell",
+   "Justin Gatlin"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-071",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "De qual país é o velocista Usain Bolt?",
+  "alternativas": [
+   "Estados Unidos",
+   "Quênia",
+   "Jamaica",
+   "Etiópia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-072",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual brasileiro ganhou o ouro no salto triplo em 1952 e 1956?",
+  "alternativas": [
+   "João do Pulo",
+   "Nelson Prudêncio",
+   "Joaquim Cruz",
+   "Adhemar Ferreira da Silva"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-073",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual brasileiro ganhou o ouro nos 800 metros em 1984?",
+  "alternativas": [
+   "Joaquim Cruz",
+   "Robson Caetano",
+   "Zequinha Barbosa",
+   "Vanderlei Cordeiro"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-074",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual esporte pratica a brasileira Daiane dos Santos?",
+  "alternativas": [
+   "Judô",
+   "Ginástica artística",
+   "Natação",
+   "Atletismo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-075",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual brasileira ganhou o ouro no solo da ginástica em Paris 2024?",
+  "alternativas": [
+   "Flávia Saraiva",
+   "Jade Barbosa",
+   "Rebeca Andrade",
+   "Daiane dos Santos"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-076",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual esporte pratica o brasileiro Robert Scheidt?",
+  "alternativas": [
+   "Remo",
+   "Natação",
+   "Hipismo",
+   "Vela"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-077",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quantas vezes Gustavo Kuerten venceu Roland Garros?",
+  "alternativas": [
+   "Três",
+   "Duas",
+   "Quatro",
+   "Uma"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-078",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Em qual edição dos Jogos o futebol masculino do Brasil ganhou o primeiro ouro olímpico?",
+  "alternativas": [
+   "Londres 2012",
+   "Rio 2016",
+   "Atenas 2004",
+   "Seul 1988"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-079",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade o vôlei masculino brasileiro ganhou seu primeiro ouro olímpico?",
+  "alternativas": [
+   "Atlanta",
+   "Atenas",
+   "Barcelona",
+   "Sydney"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-080",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Quem foi o técnico do vôlei masculino brasileiro no ouro de 2004?",
+  "alternativas": [
+   "José Roberto Guimarães",
+   "Bebeto de Freitas",
+   "Radamés Lattari",
+   "Bernardinho"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-081",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quem foi o técnico do vôlei feminino brasileiro nos ouros de 2008 e 2012?",
+  "alternativas": [
+   "José Roberto Guimarães",
+   "Bernardinho",
+   "Luizomar de Moura",
+   "Paulo Coco"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-082",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o jogador especialista em defesa no vôlei, de camisa diferente?",
+  "alternativas": [
+   "Ponteiro",
+   "Líbero",
+   "Levantador",
+   "Central"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-083",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Quem formou dupla com Emanuel e ganhou o ouro no vôlei de praia em 2004?",
+  "alternativas": [
+   "Loiola",
+   "Pedro Cunha",
+   "Ricardo",
+   "Márcio Araújo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-084",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Quantos pontos vale uma cesta de longe, no basquete?",
+  "alternativas": [
+   "Dois",
+   "Quatro",
+   "Um",
+   "Três"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-085",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual astro do basquete usava a camisa 23 do Chicago Bulls?",
+  "alternativas": [
+   "Michael Jordan",
+   "Kobe Bryant",
+   "Magic Johnson",
+   "Larry Bird"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-086",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quantos títulos da NBA o Chicago Bulls ganhou nos anos 1990?",
+  "alternativas": [
+   "Quatro",
+   "Seis",
+   "Cinco",
+   "Sete"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-087",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual era o apelido de Oscar Schmidt, grande nome do basquete brasileiro?",
+  "alternativas": [
+   "Rei do Garrafão",
+   "Bola de Fogo",
+   "Mão Santa",
+   "Pé de Anjo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-088",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Em qual time da NBA jogou Kobe Bryant?",
+  "alternativas": [
+   "Celtics",
+   "Bulls",
+   "Knicks",
+   "Lakers"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-089",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quanto tempo dura uma partida da NBA, sem prorrogação?",
+  "alternativas": [
+   "48 minutos",
+   "40 minutos",
+   "60 minutos",
+   "90 minutos"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-090",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual é o piso de quadra de Roland Garros?",
+  "alternativas": [
+   "Grama",
+   "Saibro",
+   "Quadra dura",
+   "Carpete"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-091",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cidade acontece o torneio de Roland Garros?",
+  "alternativas": [
+   "Londres",
+   "Nova York",
+   "Paris",
+   "Melbourne"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-092",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Depois de 30 pontos, qual é o próximo ponto no tênis?",
+  "alternativas": [
+   "Quarenta e cinco",
+   "Trinta e cinco",
+   "Cinquenta",
+   "Quarenta"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-093",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual palavra em inglês indica o zero na contagem do tênis?",
+  "alternativas": [
+   "Love",
+   "Nil",
+   "Duck",
+   "Blank"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-094",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "De qual país é o tenista Roger Federer?",
+  "alternativas": [
+   "Áustria",
+   "Suíça",
+   "Alemanha",
+   "Suécia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-095",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual tenista espanhol é conhecido como Rei do Saibro?",
+  "alternativas": [
+   "Carlos Moyá",
+   "David Ferrer",
+   "Rafael Nadal",
+   "Pablo Carreño"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-096",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual tenista americana ganhou 23 títulos de Grand Slam em simples?",
+  "alternativas": [
+   "Venus Williams",
+   "Steffi Graf",
+   "Martina Navratilova",
+   "Serena Williams"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-097",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quantos jogadores um time de handebol coloca em quadra, contando o goleiro?",
+  "alternativas": [
+   "Sete",
+   "Seis",
+   "Cinco",
+   "Oito"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-098",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual país é o berço do sumô?",
+  "alternativas": [
+   "China",
+   "Japão",
+   "Coreia do Sul",
+   "Mongólia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-099",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual país é o berço do taekwondo?",
+  "alternativas": [
+   "Japão",
+   "China",
+   "Coreia do Sul",
+   "Tailândia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-100",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "No golfe, como se chama terminar o buraco uma tacada abaixo do par?",
+  "alternativas": [
+   "Eagle",
+   "Bogey",
+   "Albatroz",
+   "Birdie"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-101",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual esporte tem as jogadas chamadas strike e spare?",
+  "alternativas": [
+   "Boliche",
+   "Beisebol",
+   "Golfe",
+   "Sinuca"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-102",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Em qual esporte se marca um home run?",
+  "alternativas": [
+   "Críquete",
+   "Beisebol",
+   "Rúgbi",
+   "Hóquei"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-103",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual esporte tem a final chamada Super Bowl?",
+  "alternativas": [
+   "Basquete",
+   "Beisebol",
+   "Futebol americano",
+   "Hóquei no gelo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-104",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual é o comprimento de uma piscina olímpica?",
+  "alternativas": [
+   "25 metros",
+   "100 metros",
+   "75 metros",
+   "50 metros"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-105",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual estilo de natação lembra as asas de uma ave?",
+  "alternativas": [
+   "Borboleta",
+   "Costas",
+   "Peito",
+   "Crawl"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-106",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Quantas modalidades tem o triatlo?",
+  "alternativas": [
+   "Duas",
+   "Três",
+   "Quatro",
+   "Cinco"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-107",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Em qual esporte acontece o Tour de France?",
+  "alternativas": [
+   "Atletismo",
+   "Automobilismo",
+   "Ciclismo",
+   "Triatlo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-108",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual é a cor da camisa do líder do Tour de France?",
+  "alternativas": [
+   "Verde",
+   "Branca",
+   "Rosa",
+   "Amarela"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-109",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual esporte se joga no gelo com taco e disco?",
+  "alternativas": [
+   "Hóquei no gelo",
+   "Curling",
+   "Patinação",
+   "Bobsled"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-110",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos jogadores tem cada time no rúgbi union, em campo?",
+  "alternativas": [
+   "Onze",
+   "Quinze",
+   "Treze",
+   "Sete"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-111",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual seleção é famosa por dançar o haka antes dos jogos?",
+  "alternativas": [
+   "Austrália",
+   "Inglaterra",
+   "Nova Zelândia",
+   "África do Sul"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-112",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual brasileiro foi campeão de Fórmula 1 em 1972 e em 1974?",
+  "alternativas": [
+   "Nelson Piquet",
+   "Rubens Barrichello",
+   "Felipe Massa",
+   "Emerson Fittipaldi"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-113",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual brasileiro foi campeão de Fórmula 1 em 1981, 1983 e 1987?",
+  "alternativas": [
+   "Nelson Piquet",
+   "Emerson Fittipaldi",
+   "Ayrton Senna",
+   "Carlos Pace"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-114",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Por qual equipe Ayrton Senna ganhou seus três títulos de Fórmula 1?",
+  "alternativas": [
+   "Ferrari",
+   "McLaren",
+   "Williams",
+   "Lotus"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-115",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual piloto alemão ganhou sete títulos mundiais de Fórmula 1?",
+  "alternativas": [
+   "Sebastian Vettel",
+   "Nico Rosberg",
+   "Michael Schumacher",
+   "Ralf Schumacher"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-116",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual equipe italiana de Fórmula 1 é famosa pelos carros vermelhos?",
+  "alternativas": [
+   "McLaren",
+   "Williams",
+   "Lotus",
+   "Ferrari"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-117",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Em qual país fica o circuito de rua de Monte Carlo?",
+  "alternativas": [
+   "Mônaco",
+   "Itália",
+   "França",
+   "Espanha"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-118",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cidade acontece o GP do Brasil de Fórmula 1, em Interlagos?",
+  "alternativas": [
+   "Rio de Janeiro",
+   "São Paulo",
+   "Curitiba",
+   "Brasília"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-119",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual piloto britânico foi campeão de Fórmula 1 em 2008, pela McLaren?",
+  "alternativas": [
+   "Jenson Button",
+   "Damon Hill",
+   "Lewis Hamilton",
+   "Nigel Mansell"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-120",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual piloto finlandês foi campeão de Fórmula 1 em 2007, pela Ferrari?",
+  "alternativas": [
+   "Mika Häkkinen",
+   "Valtteri Bottas",
+   "Keke Rosberg",
+   "Kimi Räikkönen"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-121",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual brasileiro perdeu o título de 2008 por um ponto, em Interlagos?",
+  "alternativas": [
+   "Felipe Massa",
+   "Rubens Barrichello",
+   "Bruno Senna",
+   "Felipe Nasr"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-122",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual finlandês foi campeão de Fórmula 1 em 1998 e 1999, pela McLaren?",
+  "alternativas": [
+   "Kimi Räikkönen",
+   "Mika Häkkinen",
+   "Keke Rosberg",
+   "Valtteri Bottas"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-123",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual piloto francês, apelidado de Professor, foi tetracampeão de Fórmula 1?",
+  "alternativas": [
+   "Jean Alesi",
+   "Didier Pironi",
+   "Alain Prost",
+   "René Arnoux"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-124",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual equipe de Fórmula 1 é ligada a uma bebida energética e tem um touro no logotipo?",
+  "alternativas": [
+   "Mercedes",
+   "Alpine",
+   "Haas",
+   "Red Bull"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-125",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "pergunta": "Qual bandeira encerra a corrida no automobilismo?",
+  "alternativas": [
+   "Quadriculada",
+   "Verde",
+   "Branca",
+   "Preta"
+  ],
+  "correta": 0
+ }
+]

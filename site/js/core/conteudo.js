@@ -1,0 +1,55 @@
+// Catálogo do conteúdo: tipos de pergunta, categorias e limites de texto.
+// Módulo puro (sem DOM): usado pelo jogo no navegador e pelos scripts/testes no Node.
+
+/** Tipos de pergunta guardados no banco (arquivos em site/dados/perguntas/). */
+export const TIPOS_BANCO = ['multipla', 'vf', 'pistas', 'ordenar', 'estimativa', 'logica'];
+
+/** Tipos gerados pelo código na hora (não ficam no banco). */
+export const TIPOS_GERADOS = ['memoria', 'conta'];
+
+/** Tipos de rodada que o diretor escolhe na configuração. */
+export const RODADAS = {
+  multipla: { nome: 'Múltipla escolha', tipos: ['multipla'] },
+  pistas: { nome: 'Três pistas', tipos: ['pistas'] },
+  raciocinio: { nome: 'Raciocínio', tipos: ['ordenar', 'memoria', 'conta', 'estimativa', 'logica'] },
+  vf: { nome: 'Verdadeiro ou falso', tipos: ['vf'] },
+};
+
+export const CATEGORIAS = {
+  'gerais': 'Conhecimentos gerais',
+  'brasil': 'Brasil',
+  'mundo': 'Mundo',
+  'cultura-pop': 'Cultura pop e TV',
+  'musica': 'Música',
+  'esportes': 'Esportes',
+  'comida': 'Comida e dia a dia',
+  'ciencia': 'Ciência e natureza',
+  'tecnologia': 'Tecnologia',
+  'portugues': 'Língua portuguesa',
+  'curiosidades': 'Curiosidades',
+};
+
+export const DIFICULDADES = ['facil', 'media', 'dificil'];
+
+/** Temas da rodada Três pistas (mostrados na TV antes da 1ª pista). */
+export const TEMAS_PISTAS = [
+  'Pessoa', 'Personagem', 'Lugar', 'Animal', 'Comida', 'Objeto',
+  'Filme ou série', 'Música ou banda', 'Esporte', 'Profissão', 'Marca', 'Coisa',
+];
+
+/** Limites de tamanho para caber na TV e não cansar a voz. */
+export const LIMITES = {
+  pergunta: 140,
+  alternativa: 42,
+  afirmacao: 130,
+  pista: 32,
+  resposta: 40,
+  enunciado: 150,
+  item: 32,
+  explicacao: 200,
+};
+
+/** Prefixo do id por tipo: id = `${prefixo}-${categoria}-${nnn}`. */
+export const PREFIXO_ID = {
+  multipla: 'mc', vf: 'vf', pistas: 'tp', ordenar: 'or', estimativa: 'es', logica: 'lg',
+};

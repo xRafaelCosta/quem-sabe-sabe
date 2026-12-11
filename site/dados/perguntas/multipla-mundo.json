@@ -1,0 +1,1753 @@
+[
+ {
+  "id": "mc-mundo-001",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Em qual país fica o Teatro de Ópera de Sydney?",
+  "alternativas": [
+   "Austrália",
+   "Nova Zelândia",
+   "Canadá",
+   "África do Sul"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-002",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital da Índia?",
+  "alternativas": [
+   "Mumbai",
+   "Nova Délhi",
+   "Calcutá",
+   "Bangalore"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-003",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual canal liga o Oceano Atlântico ao Pacífico?",
+  "alternativas": [
+   "Canal de Suez",
+   "Canal da Mancha",
+   "Canal do Panamá",
+   "Canal de Corinto"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-004",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual país abriga a Grande Muralha?",
+  "alternativas": [
+   "Japão",
+   "Mongólia",
+   "Índia",
+   "China"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-005",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade fica a basílica da Sagrada Família?",
+  "alternativas": [
+   "Barcelona",
+   "Madri",
+   "Sevilha",
+   "Valência"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-006",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a única bandeira nacional que não é retangular?",
+  "alternativas": [
+   "Suíça",
+   "Nepal",
+   "Vaticano",
+   "Butão"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-007",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Em qual país fica a Torre de Pisa?",
+  "alternativas": [
+   "França",
+   "Espanha",
+   "Itália",
+   "Grécia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-008",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rio atravessa Roma?",
+  "alternativas": [
+   "Pó",
+   "Arno",
+   "Sena",
+   "Tibre"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-009",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país fica a cidade medieval de Dubrovnik?",
+  "alternativas": [
+   "Croácia",
+   "Itália",
+   "Grécia",
+   "Eslovênia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-010",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Quantas estrelas tem a bandeira dos Estados Unidos?",
+  "alternativas": [
+   "48",
+   "50",
+   "52",
+   "13"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-011",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Em qual país ficam as Pirâmides de Gizé?",
+  "alternativas": [
+   "México",
+   "Sudão",
+   "Egito",
+   "Peru"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-012",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade fica o Museu Hermitage?",
+  "alternativas": [
+   "Moscou",
+   "Viena",
+   "Varsóvia",
+   "São Petersburgo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-013",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Em qual país vivem cangurus em estado selvagem?",
+  "alternativas": [
+   "Austrália",
+   "Nova Zelândia",
+   "África do Sul",
+   "Índia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-014",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital da Tailândia?",
+  "alternativas": [
+   "Phuket",
+   "Bangcoc",
+   "Hanói",
+   "Jacarta"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-015",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a capital da Rússia?",
+  "alternativas": [
+   "São Petersburgo",
+   "Kiev",
+   "Moscou",
+   "Minsk"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-016",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Em que ano começou a Primeira Guerra Mundial?",
+  "alternativas": [
+   "1905",
+   "1918",
+   "1939",
+   "1914"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-017",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Quem liderou a luta pela independência da Índia com a não violência?",
+  "alternativas": [
+   "Mahatma Gandhi",
+   "Jawaharlal Nehru",
+   "Buda",
+   "Rabindranath Tagore"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-018",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital da Polônia?",
+  "alternativas": [
+   "Cracóvia",
+   "Varsóvia",
+   "Praga",
+   "Berlim"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-019",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual país era chamado de Pérsia até 1935?",
+  "alternativas": [
+   "Iraque",
+   "Turquia",
+   "Irã",
+   "Afeganistão"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-020",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Quem pintou o quadro Guernica?",
+  "alternativas": [
+   "Salvador Dalí",
+   "Joan Miró",
+   "Henri Matisse",
+   "Pablo Picasso"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-021",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o maior país da América do Sul?",
+  "alternativas": [
+   "Brasil",
+   "Argentina",
+   "Peru",
+   "Colômbia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-022",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Quem pintou o quadro A Noite Estrelada?",
+  "alternativas": [
+   "Claude Monet",
+   "Vincent van Gogh",
+   "Paul Cézanne",
+   "Salvador Dalí"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-023",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade fica a sede da ONU?",
+  "alternativas": [
+   "Genebra",
+   "Paris",
+   "Nova York",
+   "Washington"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-024",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a capital da Arábia Saudita?",
+  "alternativas": [
+   "Meca",
+   "Jidá",
+   "Dubai",
+   "Riade"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-025",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a capital dos Emirados Árabes Unidos?",
+  "alternativas": [
+   "Abu Dhabi",
+   "Dubai",
+   "Doha",
+   "Mascate"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-026",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade era chamada de Nova Amsterdã?",
+  "alternativas": [
+   "Boston",
+   "Nova York",
+   "Filadélfia",
+   "Washington"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-027",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital do Marrocos?",
+  "alternativas": [
+   "Casablanca",
+   "Marrakech",
+   "Rabat",
+   "Túnis"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-028",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cidade americana fica Hollywood?",
+  "alternativas": [
+   "Nova York",
+   "Las Vegas",
+   "São Francisco",
+   "Los Angeles"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-029",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a capital da Alemanha?",
+  "alternativas": [
+   "Berlim",
+   "Munique",
+   "Frankfurt",
+   "Hamburgo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-030",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual canal liga o Mar Mediterrâneo ao Mar Vermelho?",
+  "alternativas": [
+   "Canal do Panamá",
+   "Canal de Suez",
+   "Canal da Mancha",
+   "Canal de Kiel"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-031",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o maior país da África em área?",
+  "alternativas": [
+   "Sudão",
+   "Congo",
+   "Argélia",
+   "Líbia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-032",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a capital do Egito?",
+  "alternativas": [
+   "Alexandria",
+   "Luxor",
+   "Gizé",
+   "Cairo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-033",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade sediou os primeiros Jogos Olímpicos modernos, em 1896?",
+  "alternativas": [
+   "Atenas",
+   "Paris",
+   "Londres",
+   "Roma"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-034",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Em qual país ficam a ilha de Santorini e as ruínas de Delfos?",
+  "alternativas": [
+   "Itália",
+   "Grécia",
+   "Turquia",
+   "Croácia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-035",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a capital dos Estados Unidos?",
+  "alternativas": [
+   "Nova York",
+   "Los Angeles",
+   "Washington",
+   "Chicago"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-036",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade fica a sede da FIFA?",
+  "alternativas": [
+   "Paris",
+   "Londres",
+   "Berlim",
+   "Zurique"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-037",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Em qual país fica o Monte Fuji?",
+  "alternativas": [
+   "Japão",
+   "China",
+   "Coreia do Sul",
+   "Tailândia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-038",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual país é famoso por moinhos de vento e campos de tulipas?",
+  "alternativas": [
+   "Bélgica",
+   "Holanda",
+   "Dinamarca",
+   "Suécia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-039",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual estreito separa a Europa e a Ásia na cidade de Istambul?",
+  "alternativas": [
+   "Gibraltar",
+   "Dardanelos",
+   "Bósforo",
+   "Malaca"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-040",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual navegador chegou à América em 1492?",
+  "alternativas": [
+   "Vasco da Gama",
+   "Pedro Álvares Cabral",
+   "Marco Polo",
+   "Cristóvão Colombo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-041",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade fica a Cidade Proibida?",
+  "alternativas": [
+   "Pequim",
+   "Xangai",
+   "Tóquio",
+   "Seul"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-042",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual rio atravessa Paris?",
+  "alternativas": [
+   "Rio Reno",
+   "Rio Sena",
+   "Rio Tâmisa",
+   "Rio Danúbio"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-043",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país era chamado de Ceilão até 1972?",
+  "alternativas": [
+   "Bangladesh",
+   "Maldivas",
+   "Sri Lanka",
+   "Nepal"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-044",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a única das sete maravilhas do mundo antigo ainda de pé?",
+  "alternativas": [
+   "Farol de Alexandria",
+   "Colosso de Rodes",
+   "Jardins da Babilônia",
+   "Pirâmide de Gizé"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-045",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Quem inventou a prensa de tipos móveis, na Europa do século 15?",
+  "alternativas": [
+   "Johannes Gutenberg",
+   "Leonardo da Vinci",
+   "Galileu Galilei",
+   "Isaac Newton"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-046",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual povo construiu a cidade de Chichén Itzá?",
+  "alternativas": [
+   "Incas",
+   "Maias",
+   "Astecas",
+   "Toltecas"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-047",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é o idioma falado por mais pessoas como língua materna?",
+  "alternativas": [
+   "Inglês",
+   "Espanhol",
+   "Mandarim",
+   "Hindi"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-048",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade fica o Museu do Prado?",
+  "alternativas": [
+   "Barcelona",
+   "Lisboa",
+   "Paris",
+   "Madri"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-049",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Quem pintou o teto da Capela Sistina?",
+  "alternativas": [
+   "Michelangelo",
+   "Rafael",
+   "Leonardo da Vinci",
+   "Botticelli"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-050",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual país tem uma folha de bordo na bandeira?",
+  "alternativas": [
+   "Suécia",
+   "Canadá",
+   "Noruega",
+   "Finlândia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-051",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual estado americano fica o Grand Canyon?",
+  "alternativas": [
+   "Califórnia",
+   "Nevada",
+   "Arizona",
+   "Utah"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-052",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital da Suíça?",
+  "alternativas": [
+   "Zurique",
+   "Genebra",
+   "Basileia",
+   "Berna"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-053",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cordilheira fica o Monte Everest?",
+  "alternativas": [
+   "Himalaia",
+   "Andes",
+   "Alpes",
+   "Cáucaso"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-054",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual mar é famoso por fazer as pessoas boiarem facilmente?",
+  "alternativas": [
+   "Mar Vermelho",
+   "Mar Morto",
+   "Mar Negro",
+   "Mar Báltico"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-055",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade fica o Kremlin?",
+  "alternativas": [
+   "São Petersburgo",
+   "Kiev",
+   "Moscou",
+   "Varsóvia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-056",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade americana fica a ponte Golden Gate?",
+  "alternativas": [
+   "Los Angeles",
+   "Seattle",
+   "San Diego",
+   "São Francisco"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-057",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a montanha mais alta do mundo acima do nível do mar?",
+  "alternativas": [
+   "Monte Everest",
+   "K2",
+   "Kilimanjaro",
+   "Mont Blanc"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-058",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "O Lago Titicaca fica na fronteira entre quais países?",
+  "alternativas": [
+   "Chile e Argentina",
+   "Peru e Bolívia",
+   "Brasil e Paraguai",
+   "Equador e Colômbia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-059",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade romana ficou soterrada pela erupção do Vesúvio em 79 d.C.?",
+  "alternativas": [
+   "Cartago",
+   "Esparta",
+   "Pompeia",
+   "Troia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-060",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país era chamado de Sião até 1939?",
+  "alternativas": [
+   "Camboja",
+   "Birmânia",
+   "Laos",
+   "Tailândia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-061",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital do Vietnã?",
+  "alternativas": [
+   "Hanói",
+   "Ho Chi Minh",
+   "Bangcoc",
+   "Manila"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-062",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a capital da Nigéria?",
+  "alternativas": [
+   "Lagos",
+   "Abuja",
+   "Acra",
+   "Nairóbi"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-063",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a capital da China?",
+  "alternativas": [
+   "Xangai",
+   "Hong Kong",
+   "Pequim",
+   "Cantão"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-064",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual navegador português chegou à Índia por mar em 1498?",
+  "alternativas": [
+   "Bartolomeu Dias",
+   "Pedro Álvares Cabral",
+   "Fernão de Magalhães",
+   "Vasco da Gama"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-065",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual país é formado por Inglaterra, Escócia, Gales e Irlanda do Norte?",
+  "alternativas": [
+   "Reino Unido",
+   "Irlanda",
+   "Holanda",
+   "Bélgica"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-066",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital da Suécia?",
+  "alternativas": [
+   "Oslo",
+   "Estocolmo",
+   "Copenhague",
+   "Helsinque"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-067",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cidade fica o Partenon, templo da Grécia Antiga?",
+  "alternativas": [
+   "Roma",
+   "Delfos",
+   "Atenas",
+   "Esparta"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-068",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país africano fica o Monte Kilimanjaro?",
+  "alternativas": [
+   "Quênia",
+   "Etiópia",
+   "Uganda",
+   "Tanzânia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-069",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a capital da Espanha?",
+  "alternativas": [
+   "Madri",
+   "Barcelona",
+   "Sevilha",
+   "Lisboa"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-070",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cidade fica a Estátua da Liberdade?",
+  "alternativas": [
+   "Washington",
+   "Nova York",
+   "Boston",
+   "Chicago"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-071",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cidade fica o relógio Big Ben?",
+  "alternativas": [
+   "Dublin",
+   "Edimburgo",
+   "Londres",
+   "Paris"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-072",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade sediou os Jogos Olímpicos de 2008?",
+  "alternativas": [
+   "Atenas",
+   "Londres",
+   "Tóquio",
+   "Pequim"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-073",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual continente não tem população fixa?",
+  "alternativas": [
+   "Antártida",
+   "Oceania",
+   "Ártico",
+   "Europa"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-074",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é o menor continente do mundo em área?",
+  "alternativas": [
+   "Europa",
+   "Oceania",
+   "Antártida",
+   "América do Sul"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-075",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual deserto do Chile é considerado um dos mais secos do planeta?",
+  "alternativas": [
+   "Gobi",
+   "Kalahari",
+   "Atacama",
+   "Namib"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-076",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Em que ano terminou a Segunda Guerra Mundial?",
+  "alternativas": [
+   "1939",
+   "1941",
+   "1950",
+   "1945"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-077",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Quem foi coroado imperador dos franceses em 1804?",
+  "alternativas": [
+   "Napoleão Bonaparte",
+   "Luís XIV",
+   "Carlos Magno",
+   "Charles de Gaulle"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-078",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Em qual país foram criadas as regras do futebol moderno?",
+  "alternativas": [
+   "Brasil",
+   "Inglaterra",
+   "Alemanha",
+   "França"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-079",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual ilha Napoleão passou seus últimos anos de vida?",
+  "alternativas": [
+   "Elba",
+   "Córsega",
+   "Santa Helena",
+   "Malta"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-080",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a capital do Peru?",
+  "alternativas": [
+   "Cusco",
+   "Quito",
+   "Bogotá",
+   "Lima"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-081",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o continente com mais habitantes?",
+  "alternativas": [
+   "Ásia",
+   "África",
+   "Europa",
+   "América do Sul"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-082",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cidade fica o Coliseu?",
+  "alternativas": [
+   "Atenas",
+   "Roma",
+   "Florença",
+   "Milão"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-083",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o maior país do mundo em área?",
+  "alternativas": [
+   "Canadá",
+   "China",
+   "Rússia",
+   "Estados Unidos"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-084",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual líder passou 27 anos preso e depois virou presidente da África do Sul?",
+  "alternativas": [
+   "Desmond Tutu",
+   "Kofi Annan",
+   "Steve Biko",
+   "Nelson Mandela"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-085",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a capital de Portugal?",
+  "alternativas": [
+   "Lisboa",
+   "Porto",
+   "Madri",
+   "Coimbra"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-086",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Joana d'Arc lutou por qual país?",
+  "alternativas": [
+   "Inglaterra",
+   "França",
+   "Espanha",
+   "Itália"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-087",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual rainha britânica reinou de 1952 a 2022?",
+  "alternativas": [
+   "Vitória",
+   "Elizabeth I",
+   "Elizabeth II",
+   "Ana"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-088",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a capital do Japão?",
+  "alternativas": [
+   "Osaka",
+   "Quioto",
+   "Pequim",
+   "Tóquio"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-089",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Quem pintou o quadro O Grito?",
+  "alternativas": [
+   "Edvard Munch",
+   "Gustav Klimt",
+   "Paul Gauguin",
+   "Egon Schiele"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-090",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual presidente americano liderou o país durante a Guerra Civil?",
+  "alternativas": [
+   "George Washington",
+   "Abraham Lincoln",
+   "Theodore Roosevelt",
+   "Ulysses Grant"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-091",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual povo construiu Machu Picchu?",
+  "alternativas": [
+   "Maias",
+   "Astecas",
+   "Incas",
+   "Olmecas"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-092",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Em que ano os Estados Unidos declararam sua independência?",
+  "alternativas": [
+   "1789",
+   "1812",
+   "1865",
+   "1776"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-093",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a maior ilha do mundo, sem contar continentes?",
+  "alternativas": [
+   "Groenlândia",
+   "Madagascar",
+   "Bornéu",
+   "Nova Guiné"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-094",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rio atravessa Budapeste?",
+  "alternativas": [
+   "Reno",
+   "Danúbio",
+   "Elba",
+   "Volga"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-095",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade sediou os Jogos Olímpicos de 1992?",
+  "alternativas": [
+   "Atlanta",
+   "Seul",
+   "Barcelona",
+   "Sydney"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-096",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país ficam as ilhas Galápagos?",
+  "alternativas": [
+   "Chile",
+   "Peru",
+   "Panamá",
+   "Equador"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-097",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital da Grécia?",
+  "alternativas": [
+   "Atenas",
+   "Salônica",
+   "Esparta",
+   "Creta"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-098",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Quem esculpiu a famosa estátua O Pensador?",
+  "alternativas": [
+   "Michelangelo",
+   "Auguste Rodin",
+   "Donatello",
+   "Camille Claudel"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-099",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital da Áustria?",
+  "alternativas": [
+   "Salzburgo",
+   "Praga",
+   "Viena",
+   "Budapeste"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-100",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Em que ano caiu o Muro de Berlim?",
+  "alternativas": [
+   "1961",
+   "1975",
+   "1991",
+   "1989"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-101",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Em qual país fica o Taj Mahal?",
+  "alternativas": [
+   "Índia",
+   "Paquistão",
+   "Tailândia",
+   "Irã"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-102",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a capital do México?",
+  "alternativas": [
+   "Guadalajara",
+   "Cidade do México",
+   "Cancún",
+   "Monterrey"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-103",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Em qual país fica a cidade de Marrakech?",
+  "alternativas": [
+   "Egito",
+   "Tunísia",
+   "Marrocos",
+   "Argélia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-104",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade era chamada de Saigon?",
+  "alternativas": [
+   "Hanói",
+   "Bangcoc",
+   "Phnom Penh",
+   "Ho Chi Minh"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-105",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual rio banha a cidade de Nova York?",
+  "alternativas": [
+   "Hudson",
+   "Mississippi",
+   "Potomac",
+   "Colorado"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-106",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a cidade mais populosa dos Estados Unidos?",
+  "alternativas": [
+   "Los Angeles",
+   "Nova York",
+   "Chicago",
+   "Houston"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-107",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade era chamada de Constantinopla?",
+  "alternativas": [
+   "Ancara",
+   "Atenas",
+   "Istambul",
+   "Alexandria"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-108",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade fica o Burj Khalifa?",
+  "alternativas": [
+   "Abu Dhabi",
+   "Riade",
+   "Doha",
+   "Dubai"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-109",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Em que ano começou a Revolução Francesa?",
+  "alternativas": [
+   "1789",
+   "1776",
+   "1815",
+   "1848"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-110",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital do Chile?",
+  "alternativas": [
+   "Valparaíso",
+   "Santiago",
+   "Lima",
+   "Quito"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-111",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual rio atravessa Londres?",
+  "alternativas": [
+   "Rio Sena",
+   "Rio Tejo",
+   "Rio Tâmisa",
+   "Rio Tibre"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-112",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual deserto cobre parte da Mongólia e do norte da China?",
+  "alternativas": [
+   "Atacama",
+   "Kalahari",
+   "Saara",
+   "Gobi"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-113",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual país sul-americano é famoso pelo formato longo e estreito?",
+  "alternativas": [
+   "Chile",
+   "Peru",
+   "Equador",
+   "Bolívia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-114",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual país ocupa sozinho todo um continente?",
+  "alternativas": [
+   "Groenlândia",
+   "Austrália",
+   "Islândia",
+   "Madagascar"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-115",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual rio atravessa o Egito de ponta a ponta?",
+  "alternativas": [
+   "Níger",
+   "Congo",
+   "Nilo",
+   "Zambeze"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-116",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o lago mais profundo do mundo?",
+  "alternativas": [
+   "Vitória",
+   "Titicaca",
+   "Tanganica",
+   "Baikal"
+  ],
+  "correta": 3,
+  "curiosidade": "Fica na Sibéria, na Rússia."
+ },
+ {
+  "id": "mc-mundo-117",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual destes lugares foi eleito uma das novas sete maravilhas do mundo em 2007?",
+  "alternativas": [
+   "Chichén Itzá",
+   "Torre Eiffel",
+   "Stonehenge",
+   "Sagrada Família"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-118",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual rainha egípcia se aliou a Júlio César e a Marco Antônio?",
+  "alternativas": [
+   "Nefertiti",
+   "Cleópatra",
+   "Hatshepsut",
+   "Isis"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-119",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Quem foi o primeiro presidente dos Estados Unidos?",
+  "alternativas": [
+   "Abraham Lincoln",
+   "Thomas Jefferson",
+   "George Washington",
+   "Benjamin Franklin"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-120",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual era a capital do Império Asteca?",
+  "alternativas": [
+   "Cusco",
+   "Machu Picchu",
+   "Tikal",
+   "Tenochtitlán"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-121",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país fica a cidade de Petra, esculpida na rocha?",
+  "alternativas": [
+   "Jordânia",
+   "Egito",
+   "Israel",
+   "Síria"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-122",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital do Uruguai?",
+  "alternativas": [
+   "Punta del Este",
+   "Montevidéu",
+   "Assunção",
+   "Santiago"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-123",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a capital do Reino Unido?",
+  "alternativas": [
+   "Manchester",
+   "Liverpool",
+   "Londres",
+   "Edimburgo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-124",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país fica o complexo de templos de Angkor Wat?",
+  "alternativas": [
+   "Tailândia",
+   "Vietnã",
+   "Índia",
+   "Camboja"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-125",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a cordilheira mais extensa do mundo?",
+  "alternativas": [
+   "Andes",
+   "Himalaia",
+   "Alpes",
+   "Montanhas Rochosas"
+  ],
+  "correta": 0
+ }
+]

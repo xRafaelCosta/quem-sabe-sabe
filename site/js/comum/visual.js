@@ -1,0 +1,69 @@
+// Peças visuais usadas na TV e no celular.
+import { html } from '../../vendor/preact-htm.js';
+import { personagem } from '../core/personagens.js';
+
+/** Liga quando as artes de site/img/ estiverem prontas. */
+export const ARTES = { personagens: false, apresentador: false };
+
+/** Marcador provisório de cada personagem até chegar a arte. */
+const EMOJI = {
+  'vovo-roqueira': '👵', 'capivara': '🦫', 'pao-de-queijo': '🧀', 'nerdao': '🤓',
+  'marombeiro': '💪', 'diva-karaoke': '🎤', 'gato-preguica': '🐱', 'papagaio': '🦜',
+  'controle-remoto': '📺', 'coxinha': '🍗', 'tia-do-zap': '📱', 'tiozao-churrasco': '🍖',
+  'astronauta': '🚀', 'caramelo': '🐶', 'robozinho': '🤖', 'bruxinha': '🧹',
+  'pirata': '🏴‍☠️', 'abacaxi-surfista': '🍍', 'galinha-caipira': '🐔', 'peao-rodeio': '🤠',
+};
+
+export const CORES_RESPOSTA = ['#ef476f', '#f7b801', '#06b6d4', '#8b5cf6'];
+export const LETRAS = ['A', 'B', 'C', 'D'];
+
+export function Avatar({ id, tamanho = '96px', classe = '' }) {
+  const p = personagem(id);
+  const estilo = `width:${tamanho};height:${tamanho};background:${p?.cor ?? '#5b4b8a'};font-size:calc(${tamanho} * .55)`;
+  return html`<div class=${`avatar ${classe}`} style=${estilo} title=${p?.nome ?? ''}>
+    ${ARTES.personagens && p
+      ? html`<img src=${`img/personagens/${p.id}.png`} alt=${p.nome} />`
+      : html`<span class="avatar-emoji">${p ? EMOJI[p.id] : '❔'}</span>`}
+  </div>`;
+}
+
+/** Zé Holofote provisório (desenho simples) até chegar a arte. */
+export function Apresentador({ falando = false }) {
+  if (ARTES.apresentador) return html`<img class="ze" src="img/ze-holofote.png" alt="Zé Holofote" />`;
+  return html`<svg class=${`ze ${falando ? 'falando' : ''}`} viewBox="0 0 200 240" aria-label="Zé Holofote">
+    <defs><radialGradient id="luz" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="#fff6c2" stop-opacity=".9"/><stop offset="1" stop-color="#fff6c2" stop-opacity="0"/></radialGradient></defs>
+    <path d="M60 0 L140 0 L200 240 L0 240 Z" fill="url(#luz)" opacity=".35"/>
+    <path d="M40 240 Q40 170 100 165 Q160 170 160 240 Z" fill="#c81d4e"/>
+    <path d="M85 168 L100 200 L115 168 Z" fill="#fff"/>
+    <path d="M78 178 L100 188 L78 198 Z M122 178 L100 188 L122 198 Z" fill="#ffd23f"/>
+    <circle cx="100" cy="188" r="6" fill="#ffd23f"/>
+    <ellipse cx="100" cy="110" rx="52" ry="58" fill="#f2b48a"/>
+    <path d="M48 98 Q50 45 100 44 Q152 45 152 98 Q140 66 100 64 Q62 66 48 98 Z" fill="#2b2118"/>
+    <path d="M60 60 Q100 20 140 60" stroke="#2b2118" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <circle cx="80" cy="104" r="9" fill="#fff"/><circle cx="120" cy="104" r="9" fill="#fff"/>
+    <circle cx="82" cy="106" r="5" fill="#2b2118"/><circle cx="122" cy="106" r="5" fill="#2b2118"/>
+    <path d="M68 88 Q80 80 92 88 M108 88 Q120 80 132 88" stroke="#2b2118" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M74 132 Q100 120 126 132 Q112 126 100 130 Q88 126 74 132 Z" fill="#2b2118"/>
+    <path class="boca" d="M82 140 Q100 162 118 140 Z" fill="#7a1f2b"/>
+    <circle cx="48" cy="112" r="9" fill="#f2b48a"/><circle cx="152" cy="112" r="9" fill="#f2b48a"/>
+  </svg>`;
+}
+
+export function Logo({ classe = '' }) {
+  return html`<div class=${`logo ${classe}`}><span class="logo-1">Quem Sabe,</span><span class="logo-2">Sabe!</span></div>`;
+}
+
+export function pontos(n) {
+  return Number(n || 0).toLocaleString('pt-BR');
+}
+
+export function ordinal(n) {
+  return `${n}º`;
+}
+
+export const COMO_JOGAR = {
+  multipla: 'Leia a pergunta na TV e toque a letra certa no celular. Quanto mais rápido, mais pontos.',
+  pistas: 'As pistas aparecem uma a uma. Digite o palpite no celular: uma chance só, e quem acerta com menos pistas ganha mais.',
+  raciocinio: 'Ordenar, memória, conta, estimativa e lógica. Cada pergunta diz como responder.',
+  vf: 'Cinco segundos por frase: verdadeiro ou falso? Acertos seguidos multiplicam os pontos.',
+};

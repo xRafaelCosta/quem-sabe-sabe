@@ -1,0 +1,301 @@
+[
+  {
+    "id": "tp-comida-001",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Prato brasileiro",
+      "Feijão preto",
+      "Carne de porco"
+    ],
+    "resposta": "Feijoada",
+    "aceitas": [
+      "feijoada completa"
+    ]
+  },
+  {
+    "id": "tp-comida-002",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Doce de festa",
+      "Leite condensado",
+      "Chocolate granulado"
+    ],
+    "resposta": "Brigadeiro",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-003",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "dificil",
+    "tema": "Comida",
+    "pistas": [
+      "Nordeste",
+      "Goma de mandioca",
+      "Doce ou salgado"
+    ],
+    "resposta": "Tapioca",
+    "aceitas": [
+      "beiju"
+    ]
+  },
+  {
+    "id": "tp-comida-004",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Origem italiana",
+      "Massa redonda",
+      "Queijo e molho"
+    ],
+    "resposta": "Pizza",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-005",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Japão",
+      "Arroz temperado",
+      "Peixe cru"
+    ],
+    "resposta": "Sushi",
+    "aceitas": [
+      "suchi"
+    ]
+  },
+  {
+    "id": "tp-comida-006",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Salgado de festa",
+      "Formato de gota",
+      "Recheio de frango"
+    ],
+    "resposta": "Coxinha",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-007",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Cinema",
+      "Milho estourado",
+      "Balde"
+    ],
+    "resposta": "Pipoca",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-008",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Domingo em família",
+      "Carne na brasa",
+      "Espeto e grelha"
+    ],
+    "resposta": "Churrasco",
+    "aceitas": [
+      "churras"
+    ]
+  },
+  {
+    "id": "tp-comida-009",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Fruta da Amazônia",
+      "Roxo",
+      "Tigela com granola"
+    ],
+    "resposta": "Açaí",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-010",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Bebida quente",
+      "Grão torrado",
+      "Passado no coador"
+    ],
+    "resposta": "Café",
+    "aceitas": [
+      "cafezinho"
+    ]
+  },
+  {
+    "id": "tp-comida-011",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "dificil",
+    "tema": "Comida",
+    "pistas": [
+      "Festa junina",
+      "Milho verde",
+      "Embrulhada na palha"
+    ],
+    "resposta": "Pamonha",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-012",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Sanduíche",
+      "Pão redondo",
+      "Carne moída"
+    ],
+    "resposta": "Hambúrguer",
+    "aceitas": [
+      "hamburger",
+      "burger"
+    ]
+  },
+  {
+    "id": "tp-comida-013",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Origem italiana",
+      "Camadas de massa",
+      "Molho e queijo"
+    ],
+    "resposta": "Lasanha",
+    "aceitas": [
+      "lasagna"
+    ]
+  },
+  {
+    "id": "tp-comida-014",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "dificil",
+    "tema": "Comida",
+    "pistas": [
+      "Acompanhamento",
+      "Farinha de mandioca",
+      "Feita na manteiga"
+    ],
+    "resposta": "Farofa",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-015",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "dificil",
+    "tema": "Comida",
+    "pistas": [
+      "Bahia",
+      "Bolinho frito",
+      "Massa de feijão-fradinho"
+    ],
+    "resposta": "Acarajé",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-016",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Comida",
+    "pistas": [
+      "Feira livre",
+      "Massa fina frita",
+      "Com caldo de cana"
+    ],
+    "resposta": "Pastel",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-017",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "facil",
+    "tema": "Comida",
+    "pistas": [
+      "Doce",
+      "Feito de cacau",
+      "Ovo de Páscoa"
+    ],
+    "resposta": "Chocolate",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-018",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Talher",
+      "Tem pontas",
+      "Espeta a comida"
+    ],
+    "resposta": "Garfo",
+    "aceitas": []
+  },
+  {
+    "id": "tp-comida-019",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "dificil",
+    "tema": "Objeto",
+    "pistas": [
+      "Utensílio de cozinha",
+      "Apita",
+      "Cozinha rápido"
+    ],
+    "resposta": "Panela de pressão",
+    "aceitas": [
+      "panela pressao"
+    ]
+  },
+  {
+    "id": "tp-comida-020",
+    "tipo": "pistas",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "tema": "Profissão",
+    "pistas": [
+      "Acorda de madrugada",
+      "Trabalha com forno",
+      "Faz pão"
+    ],
+    "resposta": "Padeiro",
+    "aceitas": [
+      "padeira"
+    ]
+  }
+]

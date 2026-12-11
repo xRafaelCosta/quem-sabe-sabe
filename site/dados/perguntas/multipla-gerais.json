@@ -1,0 +1,1762 @@
+[
+ {
+  "id": "mc-gerais-001",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quantos lados tem um hexágono?",
+  "alternativas": [
+   "Cinco",
+   "Sete",
+   "Oito",
+   "Seis"
+  ],
+  "correta": 3,
+  "curiosidade": "A palavra vem do grego e significa seis ângulos."
+ },
+ {
+  "id": "mc-gerais-002",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o maior oceano do mundo?",
+  "alternativas": [
+   "Atlântico",
+   "Pacífico",
+   "Índico",
+   "Ártico"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-003",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o planeta mais próximo do Sol?",
+  "alternativas": [
+   "Mercúrio",
+   "Vênus",
+   "Marte",
+   "Terra"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-004",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem pintou a Mona Lisa?",
+  "alternativas": [
+   "Michelangelo",
+   "Rembrandt",
+   "Leonardo da Vinci",
+   "Pablo Picasso"
+  ],
+  "correta": 2,
+  "curiosidade": "O quadro está no museu do Louvre, em Paris."
+ },
+ {
+  "id": "mc-gerais-005",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Em que ano o ser humano pisou na Lua pela primeira vez?",
+  "alternativas": [
+   "1969",
+   "1961",
+   "1965",
+   "1972"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-006",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual metal tem o símbolo químico Au?",
+  "alternativas": [
+   "Prata",
+   "Ouro",
+   "Alumínio",
+   "Cobre"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-007",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o maior animal terrestre?",
+  "alternativas": [
+   "Girafa",
+   "Rinoceronte",
+   "Elefante-africano",
+   "Hipopótamo"
+  ],
+  "correta": 2,
+  "curiosidade": "A girafa é a mais alta, mas o elefante é o mais pesado."
+ },
+ {
+  "id": "mc-gerais-008",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quantos jogadores um time de vôlei tem em quadra?",
+  "alternativas": [
+   "Cinco",
+   "Sete",
+   "Oito",
+   "Seis"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-009",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a capital da Argentina?",
+  "alternativas": [
+   "Montevidéu",
+   "Buenos Aires",
+   "Santiago",
+   "Assunção"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-010",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual país tem o formato de uma bota?",
+  "alternativas": [
+   "Itália",
+   "Grécia",
+   "Espanha",
+   "Portugal"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-011",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quantos dias tem um ano bissexto?",
+  "alternativas": [
+   "365 dias",
+   "364 dias",
+   "366 dias",
+   "360 dias"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-012",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual é o maior deserto quente do mundo?",
+  "alternativas": [
+   "Gobi",
+   "Atacama",
+   "Kalahari",
+   "Saara"
+  ],
+  "correta": 3,
+  "curiosidade": "O Saara ocupa boa parte do norte da África."
+ },
+ {
+  "id": "mc-gerais-013",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem escreveu o romance Dom Casmurro?",
+  "alternativas": [
+   "José de Alencar",
+   "Machado de Assis",
+   "Monteiro Lobato",
+   "Graciliano Ramos"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-014",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual é o menor país do mundo em área?",
+  "alternativas": [
+   "Mônaco",
+   "San Marino",
+   "Vaticano",
+   "Liechtenstein"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-015",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quantas cordas tem um violão comum?",
+  "alternativas": [
+   "Seis",
+   "Quatro",
+   "Cinco",
+   "Oito"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-016",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cidade fica a Torre Eiffel?",
+  "alternativas": [
+   "Londres",
+   "Roma",
+   "Berlim",
+   "Paris"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-017",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual é o osso mais longo do corpo humano?",
+  "alternativas": [
+   "Tíbia",
+   "Fêmur",
+   "Úmero",
+   "Fíbula"
+  ],
+  "correta": 1,
+  "curiosidade": "Fica na coxa."
+ },
+ {
+  "id": "mc-gerais-018",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Quem descobriu a penicilina?",
+  "alternativas": [
+   "Louis Pasteur",
+   "Marie Curie",
+   "Alexander Fleming",
+   "Isaac Newton"
+  ],
+  "correta": 2,
+  "curiosidade": "A descoberta foi em 1928."
+ },
+ {
+  "id": "mc-gerais-019",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a moeda do Japão?",
+  "alternativas": [
+   "Iene",
+   "Won",
+   "Yuan",
+   "Rupia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-020",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quantos anéis tem a bandeira olímpica?",
+  "alternativas": [
+   "Quatro",
+   "Seis",
+   "Sete",
+   "Cinco"
+  ],
+  "correta": 3,
+  "curiosidade": "Eles representam os cinco continentes."
+ },
+ {
+  "id": "mc-gerais-021",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital do Canadá?",
+  "alternativas": [
+   "Toronto",
+   "Montreal",
+   "Ottawa",
+   "Vancouver"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-022",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Que gás as plantas absorvem na fotossíntese?",
+  "alternativas": [
+   "Oxigênio",
+   "Gás carbônico",
+   "Nitrogênio",
+   "Hidrogênio"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-023",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quem escreveu O Pequeno Príncipe?",
+  "alternativas": [
+   "Victor Hugo",
+   "Júlio Verne",
+   "Alexandre Dumas",
+   "Antoine de Saint-Exupéry"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-024",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o maior planeta do Sistema Solar?",
+  "alternativas": [
+   "Júpiter",
+   "Saturno",
+   "Netuno",
+   "Urano"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-025",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Em que país fica a cidade de Machu Picchu?",
+  "alternativas": [
+   "Peru",
+   "Bolívia",
+   "Chile",
+   "Equador"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-026",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "A que temperatura a água ferve ao nível do mar?",
+  "alternativas": [
+   "90 graus",
+   "100 graus",
+   "80 graus",
+   "120 graus"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-027",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Quem foi o primeiro ser humano a ir ao espaço?",
+  "alternativas": [
+   "Neil Armstrong",
+   "Buzz Aldrin",
+   "Iuri Gagarin",
+   "Alan Shepard"
+  ],
+  "correta": 2,
+  "curiosidade": "Foi em 1961, a bordo da nave Vostok 1."
+ },
+ {
+  "id": "mc-gerais-028",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual é o único mamífero capaz de voar de verdade?",
+  "alternativas": [
+   "Esquilo-voador",
+   "Gambá",
+   "Lêmure",
+   "Morcego"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-029",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a capital da Austrália?",
+  "alternativas": [
+   "Sydney",
+   "Melbourne",
+   "Camberra",
+   "Brisbane"
+  ],
+  "correta": 2,
+  "curiosidade": "Muita gente erra e responde Sydney."
+ },
+ {
+  "id": "mc-gerais-030",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a capital da Turquia?",
+  "alternativas": [
+   "Istambul",
+   "Izmir",
+   "Antália",
+   "Ancara"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-031",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Quem escreveu o romance Guerra e Paz?",
+  "alternativas": [
+   "Dostoiévski",
+   "Liev Tolstói",
+   "Tchekhov",
+   "Púchkin"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-032",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quem criou o detetive Sherlock Holmes?",
+  "alternativas": [
+   "Arthur Conan Doyle",
+   "Agatha Christie",
+   "Edgar Allan Poe",
+   "Charles Dickens"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-033",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o elemento químico mais abundante no universo?",
+  "alternativas": [
+   "Oxigênio",
+   "Hidrogênio",
+   "Hélio",
+   "Carbono"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-034",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a capital da Nova Zelândia?",
+  "alternativas": [
+   "Auckland",
+   "Christchurch",
+   "Sydney",
+   "Wellington"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-035",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quantos bits tem um byte?",
+  "alternativas": [
+   "Quatro",
+   "Seis",
+   "Oito",
+   "Dezesseis"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-036",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Quem compôs As Quatro Estações?",
+  "alternativas": [
+   "Antonio Vivaldi",
+   "Mozart",
+   "Bach",
+   "Beethoven"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-037",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos corações tem um polvo?",
+  "alternativas": [
+   "Um",
+   "Três",
+   "Dois",
+   "Oito"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-038",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual é o maior órgão do corpo humano?",
+  "alternativas": [
+   "Fígado",
+   "Pulmão",
+   "Pele",
+   "Coração"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-039",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quem escreveu o romance Dom Quixote?",
+  "alternativas": [
+   "Miguel de Cervantes",
+   "Lope de Vega",
+   "García Márquez",
+   "Fernando Pessoa"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-040",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade é conhecida como a Cidade Eterna?",
+  "alternativas": [
+   "Atenas",
+   "Paris",
+   "Veneza",
+   "Roma"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-041",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual é a distância aproximada de uma maratona?",
+  "alternativas": [
+   "42 quilômetros",
+   "21 quilômetros",
+   "10 quilômetros",
+   "50 quilômetros"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-042",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou a tabela periódica dos elementos?",
+  "alternativas": [
+   "Marie Curie",
+   "Dmitri Mendeleiev",
+   "Antoine Lavoisier",
+   "Niels Bohr"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-043",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual planeta é famoso por seus anéis?",
+  "alternativas": [
+   "Netuno",
+   "Marte",
+   "Saturno",
+   "Terra"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-044",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual gás precisamos respirar para viver?",
+  "alternativas": [
+   "Hélio",
+   "Nitrogênio",
+   "Hidrogênio",
+   "Oxigênio"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-045",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quantas cartas tem um baralho comum, sem coringas?",
+  "alternativas": [
+   "52",
+   "48",
+   "54",
+   "40"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-046",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem descobriu a lei da gravidade, segundo a lenda da maçã?",
+  "alternativas": [
+   "Albert Einstein",
+   "Isaac Newton",
+   "Charles Darwin",
+   "Nikola Tesla"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-047",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual célula do sangue transporta o oxigênio?",
+  "alternativas": [
+   "Glóbulos brancos",
+   "Plaquetas",
+   "Glóbulos vermelhos",
+   "Linfócitos"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-048",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quem foi o primeiro homem a pisar na Lua?",
+  "alternativas": [
+   "Buzz Aldrin",
+   "Iuri Gagarin",
+   "John Glenn",
+   "Neil Armstrong"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-049",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o valor aproximado do número pi?",
+  "alternativas": [
+   "3,14",
+   "2,72",
+   "1,61",
+   "4,13"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-050",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual ave é o símbolo dos Estados Unidos?",
+  "alternativas": [
+   "Falcão",
+   "Águia-careca",
+   "Coruja",
+   "Condor"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-051",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Em qual esporte se joga o torneio de Wimbledon?",
+  "alternativas": [
+   "Golfe",
+   "Críquete",
+   "Tênis",
+   "Polo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-052",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o animal de pescoço mais longo?",
+  "alternativas": [
+   "Camelo",
+   "Avestruz",
+   "Alpaca",
+   "Girafa"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-053",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual elemento químico tem o símbolo Fe?",
+  "alternativas": [
+   "Ferro",
+   "Flúor",
+   "Fósforo",
+   "Frâncio"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-054",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quantos graus tem um ângulo reto?",
+  "alternativas": [
+   "45",
+   "90",
+   "180",
+   "60"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-055",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos ossos tem o corpo de um adulto?",
+  "alternativas": [
+   "150",
+   "240",
+   "206",
+   "300"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-056",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual metal tem o símbolo Ag?",
+  "alternativas": [
+   "Alumínio",
+   "Argônio",
+   "Arsênio",
+   "Prata"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-057",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem formulou a teoria da relatividade?",
+  "alternativas": [
+   "Albert Einstein",
+   "Isaac Newton",
+   "Galileu Galilei",
+   "Stephen Hawking"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-058",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quantos jogadores de cada time ficam em quadra no basquete?",
+  "alternativas": [
+   "Seis",
+   "Cinco",
+   "Sete",
+   "Quatro"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-059",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual camada de gás protege a Terra dos raios ultravioleta?",
+  "alternativas": [
+   "Troposfera",
+   "Ionosfera",
+   "Camada de ozônio",
+   "Termosfera"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-060",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quem fundou a Apple ao lado de Steve Wozniak?",
+  "alternativas": [
+   "Bill Gates",
+   "Larry Page",
+   "Jeff Bezos",
+   "Steve Jobs"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-061",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quanto é a raiz quadrada de 81?",
+  "alternativas": [
+   "9",
+   "8",
+   "7",
+   "11"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-062",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual vitamina o corpo produz com a luz do sol?",
+  "alternativas": [
+   "Vitamina C",
+   "Vitamina D",
+   "Vitamina A",
+   "Vitamina B12"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-063",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Qual gás é o mais abundante no ar que respiramos?",
+  "alternativas": [
+   "Oxigênio",
+   "Gás carbônico",
+   "Nitrogênio",
+   "Argônio"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-064",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o único número primo que é par?",
+  "alternativas": [
+   "4",
+   "6",
+   "0",
+   "2"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-065",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual animal é chamado de Rei da Selva?",
+  "alternativas": [
+   "Leão",
+   "Tigre",
+   "Gorila",
+   "Elefante"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-066",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quanto é 15% de 200?",
+  "alternativas": [
+   "15",
+   "30",
+   "20",
+   "45"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-067",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual é o menor oceano do mundo?",
+  "alternativas": [
+   "Índico",
+   "Atlântico",
+   "Ártico",
+   "Antártico"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-068",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual é a maior ave do mundo?",
+  "alternativas": [
+   "Emu",
+   "Condor",
+   "Albatroz",
+   "Avestruz"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-069",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quantos dentes tem um adulto, contando os sisos?",
+  "alternativas": [
+   "32",
+   "28",
+   "30",
+   "36"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-070",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Quem foi o primeiro imperador de Roma?",
+  "alternativas": [
+   "Júlio César",
+   "Augusto",
+   "Nero",
+   "Calígula"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-071",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o planeta mais quente do Sistema Solar?",
+  "alternativas": [
+   "Mercúrio",
+   "Marte",
+   "Vênus",
+   "Júpiter"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-072",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual compositor continuou a compor mesmo ficando surdo?",
+  "alternativas": [
+   "Mozart",
+   "Bach",
+   "Chopin",
+   "Beethoven"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-073",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Qual elemento químico tem o símbolo Na?",
+  "alternativas": [
+   "Sódio",
+   "Níquel",
+   "Nitrogênio",
+   "Neônio"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-074",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual planeta é conhecido como Planeta Vermelho?",
+  "alternativas": [
+   "Vênus",
+   "Marte",
+   "Júpiter",
+   "Mercúrio"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-075",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual inseto produz mel?",
+  "alternativas": [
+   "Vespa",
+   "Formiga",
+   "Abelha",
+   "Borboleta"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-076",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual metal é líquido à temperatura ambiente?",
+  "alternativas": [
+   "Chumbo",
+   "Alumínio",
+   "Zinco",
+   "Mercúrio"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-077",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quantos graus tem uma volta completa?",
+  "alternativas": [
+   "360",
+   "180",
+   "90",
+   "270"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-078",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quantos jogadores de cada time ficam em campo no futebol?",
+  "alternativas": [
+   "9",
+   "11",
+   "10",
+   "12"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-079",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual ave não voa e vive em regiões geladas do hemisfério sul?",
+  "alternativas": [
+   "Albatroz",
+   "Gaivota",
+   "Pinguim",
+   "Tucano"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-080",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual empresa fabrica o iPhone?",
+  "alternativas": [
+   "Samsung",
+   "Microsoft",
+   "Nokia",
+   "Apple"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-081",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual é o animal terrestre mais rápido do mundo?",
+  "alternativas": [
+   "Guepardo",
+   "Leão",
+   "Antílope",
+   "Cavalo"
+  ],
+  "correta": 0,
+  "curiosidade": "Ele chega a mais de 100 quilômetros por hora em arrancadas curtas."
+ },
+ {
+  "id": "mc-gerais-082",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quantos planetas tem o Sistema Solar hoje?",
+  "alternativas": [
+   "Nove",
+   "Oito",
+   "Sete",
+   "Dez"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-083",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual animal australiano tem bico de pato e vive na água?",
+  "alternativas": [
+   "Equidna",
+   "Coala",
+   "Ornitorrinco",
+   "Canguru"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-084",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Em qual país nasceu o judô?",
+  "alternativas": [
+   "China",
+   "Coreia do Sul",
+   "Tailândia",
+   "Japão"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-085",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Qual telescópio espacial foi lançado em 1990?",
+  "alternativas": [
+   "Hubble",
+   "Kepler",
+   "Spitzer",
+   "Chandra"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-086",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quantas pernas tem um inseto?",
+  "alternativas": [
+   "Quatro",
+   "Seis",
+   "Oito",
+   "Dez"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-087",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual instrumento serve para medir a temperatura?",
+  "alternativas": [
+   "Barômetro",
+   "Cronômetro",
+   "Termômetro",
+   "Pluviômetro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-088",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quem fundou a Microsoft ao lado de Paul Allen?",
+  "alternativas": [
+   "Steve Jobs",
+   "Mark Zuckerberg",
+   "Elon Musk",
+   "Bill Gates"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-089",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rei inglês teve seis esposas?",
+  "alternativas": [
+   "Henrique VIII",
+   "Ricardo III",
+   "Jorge III",
+   "Eduardo I"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-090",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual compositor escreveu a ópera A Flauta Mágica?",
+  "alternativas": [
+   "Verdi",
+   "Mozart",
+   "Wagner",
+   "Brahms"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-091",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Quem escreveu A Divina Comédia?",
+  "alternativas": [
+   "Petrarca",
+   "Boccaccio",
+   "Dante Alighieri",
+   "Virgílio"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-092",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o maior mamífero do mundo?",
+  "alternativas": [
+   "Elefante-africano",
+   "Tubarão-baleia",
+   "Cachalote",
+   "Baleia-azul"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-093",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Qual astrônomo propôs que a Terra gira em torno do Sol?",
+  "alternativas": [
+   "Nicolau Copérnico",
+   "Ptolomeu",
+   "Aristóteles",
+   "Tycho Brahe"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-094",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Em que dia se comemora o Natal?",
+  "alternativas": [
+   "24 de dezembro",
+   "25 de dezembro",
+   "1º de janeiro",
+   "6 de janeiro"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-095",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor russo escreveu O Lago dos Cisnes?",
+  "alternativas": [
+   "Stravinsky",
+   "Rachmaninoff",
+   "Tchaikovsky",
+   "Prokofiev"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-096",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual esporte usa taco e bolinha com buracos no gramado?",
+  "alternativas": [
+   "Críquete",
+   "Beisebol",
+   "Hóquei",
+   "Golfe"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-097",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Quem escreveu o poema épico A Odisseia?",
+  "alternativas": [
+   "Homero",
+   "Sófocles",
+   "Platão",
+   "Virgílio"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-098",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quantas patas tem uma aranha?",
+  "alternativas": [
+   "Seis",
+   "Oito",
+   "Dez",
+   "Quatro"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-099",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a galáxia onde fica o Sistema Solar?",
+  "alternativas": [
+   "Andrômeda",
+   "Órion",
+   "Via Láctea",
+   "Magalhães"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-100",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quanto somam os ângulos internos de um triângulo?",
+  "alternativas": [
+   "90 graus",
+   "360 graus",
+   "270 graus",
+   "180 graus"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-101",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Qual animal é considerado o mais veloz do planeta, em mergulho?",
+  "alternativas": [
+   "Falcão-peregrino",
+   "Águia-real",
+   "Andorinha",
+   "Beija-flor"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-102",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual estação do ano vem logo depois do verão?",
+  "alternativas": [
+   "Inverno",
+   "Outono",
+   "Primavera",
+   "Seca"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-103",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual civilização antiga criou os Jogos Olímpicos?",
+  "alternativas": [
+   "Romana",
+   "Egípcia",
+   "Grega",
+   "Persa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-104",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quantos anos tem um século?",
+  "alternativas": [
+   "Dez",
+   "Mil",
+   "Cinquenta",
+   "Cem"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-105",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quantos dias tem fevereiro em um ano comum?",
+  "alternativas": [
+   "28",
+   "29",
+   "30",
+   "31"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-106",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quantas letras tem o alfabeto da língua portuguesa?",
+  "alternativas": [
+   "23",
+   "26",
+   "24",
+   "28"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-107",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Quem escreveu A Metamorfose, em que um homem vira inseto?",
+  "alternativas": [
+   "Thomas Mann",
+   "Albert Camus",
+   "Franz Kafka",
+   "Jean-Paul Sartre"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-108",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Quem foi o primeiro-ministro britânico durante boa parte da Segunda Guerra?",
+  "alternativas": [
+   "Neville Chamberlain",
+   "Margaret Thatcher",
+   "Tony Blair",
+   "Winston Churchill"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-109",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Qual tipo de sangue é o doador universal de hemácias?",
+  "alternativas": [
+   "O negativo",
+   "A positivo",
+   "B negativo",
+   "AB positivo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-110",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quantas casas tem um tabuleiro de xadrez?",
+  "alternativas": [
+   "32",
+   "64",
+   "81",
+   "100"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-111",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Qual pintor surrealista ficou famoso por relógios derretidos?",
+  "alternativas": [
+   "René Magritte",
+   "Joan Miró",
+   "Salvador Dalí",
+   "Max Ernst"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-112",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual cor resulta da mistura de azul com amarelo?",
+  "alternativas": [
+   "Roxo",
+   "Laranja",
+   "Marrom",
+   "Verde"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-113",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual instrumento tem teclas brancas e pretas?",
+  "alternativas": [
+   "Piano",
+   "Violino",
+   "Flauta",
+   "Bateria"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-114",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quem propôs a teoria da evolução por seleção natural?",
+  "alternativas": [
+   "Gregor Mendel",
+   "Charles Darwin",
+   "Louis Pasteur",
+   "Isaac Newton"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-115",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem escreveu Romeu e Julieta?",
+  "alternativas": [
+   "Charles Dickens",
+   "Oscar Wilde",
+   "William Shakespeare",
+   "Lord Byron"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-116",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cientista descobriu as quatro maiores luas de Júpiter, em 1610?",
+  "alternativas": [
+   "Isaac Newton",
+   "Johannes Kepler",
+   "Edmund Halley",
+   "Galileu Galilei"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-117",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "A que temperatura a água congela, ao nível do mar?",
+  "alternativas": [
+   "0 grau Celsius",
+   "10 graus Celsius",
+   "5 graus negativos",
+   "32 graus Celsius"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-118",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual órgão bombeia o sangue pelo corpo?",
+  "alternativas": [
+   "Pulmão",
+   "Coração",
+   "Fígado",
+   "Rim"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-119",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual povo antigo escrevia com hieróglifos?",
+  "alternativas": [
+   "Gregos",
+   "Romanos",
+   "Egípcios",
+   "Fenícios"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-120",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Quem escreveu o romance 1984?",
+  "alternativas": [
+   "Aldous Huxley",
+   "Ray Bradbury",
+   "H. G. Wells",
+   "George Orwell"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-121",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual século começou a Revolução Industrial?",
+  "alternativas": [
+   "Século 18",
+   "Século 16",
+   "Século 20",
+   "Século 14"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-gerais-122",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o menor osso do corpo humano?",
+  "alternativas": [
+   "Martelo",
+   "Estribo",
+   "Falange",
+   "Cóccix"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-gerais-123",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chamou o primeiro satélite artificial, lançado em 1957?",
+  "alternativas": [
+   "Apollo",
+   "Hubble",
+   "Sputnik",
+   "Explorer"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-gerais-124",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "pergunta": "Em qual país foi inventado o basquete?",
+  "alternativas": [
+   "Canadá",
+   "Inglaterra",
+   "Brasil",
+   "Estados Unidos"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-gerais-125",
+  "tipo": "multipla",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "pergunta": "Quem foi a primeira mulher a ganhar um Prêmio Nobel?",
+  "alternativas": [
+   "Marie Curie",
+   "Rosalind Franklin",
+   "Madre Teresa",
+   "Ada Lovelace"
+  ],
+  "correta": 0
+ }
+]

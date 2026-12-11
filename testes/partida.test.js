@@ -1,0 +1,368 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { Partida, MAX_JOGADORES } from '../site/js/core/partida.js';
+import { montarRodadas } from '../site/js/core/selecao.js';
+import { criarRng } from '../site/js/core/aleatorio.js';
+import { vistaCelular } from '../site/js/core/vista.js';
+
+function bancoTeste() {
+  const banco = [];
+  const cats = ['gerais', 'brasil'];
+  for (const cat of cats) {
+    for (let i = 1; i <= 30; i += 1) {
+      const n = String(i).padStart(3, '0');
+      banco.push({ id: `mc-${cat}-${n}`, tipo: 'multipla', categoria: cat, dificuldade: 'media', pergunta: `P ${cat} ${i}?`, alternativas: ['a', 'b', 'c', 'd'], correta: i % 4 });
+      banco.push({ id: `vf-${cat}-${n}`, tipo: 'vf', categoria: cat, dificuldade: 'facil', afirmacao: `A ${cat} ${i}`, verdadeiro: i % 2 === 0, explicacao: 'x' });
+      banco.push({ id: `tp-${cat}-${n}`, tipo: 'pistas', categoria: cat, dificuldade: 'media', tema: 'Coisa', pistas: ['um', 'dois', 'tres'], resposta: `Resposta ${i}`, aceitas: [] });
+      banco.push({ id: `or-${cat}-${n}`, tipo: 'ordenar', categoria: cat, dificuldade: 'media', enunciado: 'Ordene', itens: ['w', 'x', 'y', 'z'], valores: ['1', '2', '3', '4'] });
+      banco.push({ id: `es-${cat}-${n}`, tipo: 'estimativa', categoria: cat, dificuldade: 'media', enunciado: 'Quanto?', resposta: 1000, unidade: 'km' });
+      banco.push({ id: `lg-${cat}-${n}`, tipo: 'logica', categoria: cat, dificuldade: 'media', enunciado: 'L?', alternativas: ['1', '2', '3', '4'], correta: 0, explicacao: 'x' });
+    }
+  }
+  return banco;
+}
+
+function novaPartida(semente = 1) {
+  return new Partida({ banco: bancoTeste(), rng: criarRng(semente), historico: new Set() });
+}
+
+/** Resposta certa no formato que o celular mandaria. */
+function respostaCerta(q) {
+  switch (q.tipo) {
+    case 'multipla': case 'logica': case 'memoria': return q.correta;
+    case 'vf': return q.verdadeiro;
+    case 'pistas': return q.resposta;
+    case 'ordenar': return [0, 1, 2, 3].map((i) => q.exibicao.indexOf(i));
+    default: return q.resposta;
+  }
+}
+
+function respostaErrada(q) {
+  switch (q.tipo) {
+    case 'multipla': case 'logica': case 'memoria': return (q.correta + 1) % 4;
+    case 'vf': return !q.verdadeiro;
+    case 'pistas': return 'zzzz';
+    case 'ordenar': return [0, 1, 2, 3];
+    default: return q.resposta * 10 + 7;
+  }
+}
+
+test('lobby: diretor é o 1º conectado e passa adiante se ele sair', () => {
+  const p = novaPartida();
+  p.entrar('a', 'Leo');
+  p.entrar('b', 'Bia');
+  assert.equal(p.diretor, 'a');
+  assert.equal(p.configurar('b', { pacote: 'rapida' }).ok, false);
+  p.desconectar('a');
+  assert.equal(p.diretor, 'b');
+  assert.equal(p.jogador('a').conectado, false, 'no lobby, quem cai fica esmaecido');
+  assert.ok(p.entrar('a', 'Leo').reconectou);
+  assert.equal(p.diretor, 'a', 'volta a dirigir ao reconectar');
+  p.desconectar('a');
+  p.iniciar('b');
+  assert.ok(!p.jogador('a'), 'quem não está conectado no início sai da partida');
+});
+
+test('sala cheia com gente desconectada no lobby libera vaga', () => {
+  const p = novaPartida();
+  for (let i = 0; i < MAX_JOGADORES; i += 1) p.entrar(`j${i}`, `J${i}`);
+  p.desconectar('j3');
+  assert.ok(p.entrar('novo', 'Novo').ok);
+  assert.ok(!p.jogador('j3'));
+});
+
+test('nomes repetidos ganham número; personagem não pode repetir', () => {
+  const p = novaPartida();
+  p.entrar('a', 'Ana');
+  p.entrar('b', 'ana');
+  assert.equal(p.jogador('b').nome, 'ana 2');
+  assert.ok(p.escolherPersonagem('a', 'capivara').ok);
+  assert.equal(p.escolherPersonagem('b', 'capivara').ok, false);
+  assert.ok(!p.personagensLivres('b').includes('capivara'));
+});
+
+test('sala cheia recusa o 17º', () => {
+  const p = novaPartida();
+  for (let i = 0; i < MAX_JOGADORES; i += 1) assert.ok(p.entrar(`j${i}`, `J${i}`).ok);
+  assert.equal(p.entrar('extra', 'X').erro, 'sala-cheia');
+});
+
+test('seleção: sem repetir na partida, respeita categoria e histórico', () => {
+  const banco = bancoTeste();
+  const historico = new Set(banco.filter((q) => q.id.endsWith('-001')).map((q) => q.id));
+  const cfg = { rodadas: [{ tipo: 'multipla', perguntas: 15 }, { tipo: 'multipla', perguntas: 10 }], tempo: 'normal', categorias: ['brasil'] };
+  const { rodadas, usadas } = montarRodadas(cfg, banco, historico, criarRng(3));
+  const ids = rodadas.flatMap((r) => r.perguntas.map((q) => q.id));
+  assert.equal(ids.length, 25);
+  assert.equal(new Set(ids).size, 25);
+  assert.ok(ids.every((id) => id.startsWith('mc-brasil')), 'só brasil enquanto houver');
+  assert.ok(!ids.includes('mc-brasil-001'), 'histórico evitado');
+  assert.deepEqual(new Set(usadas), new Set(ids));
+  assert.equal(rodadas[1].dobro, true);
+  assert.equal(rodadas[0].dobro, false);
+});
+
+test('seleção: alternativas ficam na ordem do banco (a voz lê nessa ordem)', () => {
+  const banco = bancoTeste();
+  const cfg = { rodadas: [{ tipo: 'multipla', perguntas: 15 }], tempo: 'normal', categorias: ['gerais'] };
+  const { rodadas } = montarRodadas(cfg, banco, new Set(), criarRng(9));
+  for (const q of rodadas[0].perguntas) {
+    const original = banco.find((b) => b.id === q.id);
+    assert.equal(q.alternativas[q.correta], original.alternativas[original.correta]);
+  }
+});
+
+test('seleção: raciocínio mistura subtipos e completa com gerada se faltar banco', () => {
+  const cfg = { rodadas: [{ tipo: 'raciocinio', perguntas: 10 }], tempo: 'normal', categorias: ['gerais'] };
+  const { rodadas } = montarRodadas(cfg, [], new Set(), criarRng(5));
+  assert.equal(rodadas[0].perguntas.length, 10);
+  assert.ok(rodadas[0].perguntas.every((q) => q.tipo === 'memoria' || q.tipo === 'conta'));
+  const cheio = montarRodadas(cfg, bancoTeste(), new Set(), criarRng(5));
+  const tipos = new Set(cheio.rodadas[0].perguntas.map((q) => q.tipo));
+  assert.deepEqual(tipos, new Set(['ordenar', 'memoria', 'conta', 'estimativa', 'logica']));
+});
+
+test('partida inteira: acerto rápido, sequência, dobro na última e pódio', () => {
+  const p = novaPartida(11);
+  p.entrar('a', 'Leo');
+  p.entrar('b', 'Bia');
+  p.configurar('a', { rodadas: [{ tipo: 'multipla', perguntas: 3 }, { tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
+  assert.ok(p.iniciar('a').ok);
+  assert.ok(p.jogador('b').personagem, 'personagem sorteado para quem não escolheu');
+  let t = 1000;
+  const ganhosA = [];
+  while (p.fase !== 'podio') {
+    if (p.fase === 'lendo') {
+      p.abrirRespostas(t);
+      const q = p.pergunta;
+      p.responder('a', respostaCerta(q), t);          // na hora: 1000
+      p.responder('b', respostaErrada(q), t + 500);   // erra
+      assert.equal(p.fase, 'revelando', 'todos responderam -> fecha sozinho');
+      ganhosA.push(p.resultado.porJogador.a.pontos);
+      assert.equal(p.resultado.porJogador.b.pontos, 0);
+    } else {
+      p.avancar();
+    }
+    t += 10000;
+  }
+  // rodada 1: 1000, 1100, 1200 ; rodada 2 (dobro): (1300)*2, (1400)*2
+  assert.deepEqual(ganhosA, [1000, 1100, 1200, 2600, 2800]);
+  assert.equal(p.jogador('a').pontos, 8700);
+  assert.equal(p.ranking()[0].id, 'a');
+  assert.equal(vistaCelular(p, 'a').podio[0].nome, 'Leo');
+});
+
+test('tempo esgotado fecha a pergunta; quem não respondeu leva 0 e perde a sequência', () => {
+  const p = novaPartida(2);
+  p.entrar('a', 'A');
+  p.entrar('b', 'B');
+  p.configurar('a', { rodadas: [{ tipo: 'multipla', perguntas: 3 }, { tipo: 'vf', perguntas: 5 }], tempo: 'normal', categorias: ['gerais'] });
+  p.iniciar('a');
+  p.avancar();
+  p.abrirRespostas(0);
+  p.responder('a', respostaCerta(p.pergunta), 10000);
+  assert.equal(p.fase, 'respondendo');
+  assert.equal(p.tique(19999), false);
+  assert.equal(p.tique(20000), true);
+  assert.equal(p.fase, 'revelando');
+  assert.equal(p.resultado.porJogador.a.pontos, 750);
+  assert.equal(p.resultado.porJogador.b.respondeu, false);
+  assert.equal(p.responder('b', 0, 20001).erro, 'fora-de-hora');
+});
+
+test('V ou F: acertos seguidos multiplicam e não há ranking entre afirmações', () => {
+  const p = novaPartida(4);
+  p.entrar('a', 'A');
+  p.configurar('a', { rodadas: [{ tipo: 'vf', perguntas: 6 }], tempo: 'normal', categorias: ['gerais'] });
+  p.iniciar('a');
+  p.avancar();
+  const ganhos = [];
+  let t = 0;
+  for (let i = 0; i < 6; i += 1) {
+    assert.equal(p.fase, 'lendo');
+    p.abrirRespostas(t);
+    p.responder('a', i === 3 ? respostaErrada(p.pergunta) : respostaCerta(p.pergunta), t + 1000);
+    ganhos.push(p.resultado.porJogador.a.pontos);
+    p.avancar();
+    t += 7000;
+  }
+  // única rodada = última = dobro
+  assert.deepEqual(ganhos, [400, 800, 1200, 0, 400, 800]);
+  assert.equal(p.fase, 'fimRodada');
+});
+
+test('três pistas: vale mais quem acerta na 1ª pista; resposta digitada com erro conta', () => {
+  const p = novaPartida(6);
+  p.entrar('a', 'A');
+  p.entrar('b', 'B');
+  p.configurar('a', { rodadas: [{ tipo: 'pistas', perguntas: 2 }, { tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
+  p.iniciar('a');
+  p.avancar();
+  p.abrirRespostas(0);
+  p.responder('a', p.pergunta.resposta.toUpperCase().replace('RESPOSTA', 'RESPSOTA'), 1000);
+  p.tique(8000);
+  assert.equal(p.pistaIdx, 1);
+  p.tique(16500);
+  assert.equal(p.pistaIdx, 2);
+  p.responder('b', p.pergunta.resposta, 17000);
+  assert.equal(p.resultado.porJogador.a.pontos, 1000);
+  assert.equal(p.resultado.porJogador.b.pontos, 400);
+});
+
+test('ordenar: o celular manda posições de tela e o motor converte', () => {
+  const p = novaPartida(8);
+  p.entrar('a', 'A');
+  p.configurar('a', { rodadas: [{ tipo: 'raciocinio', perguntas: 10 }, { tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
+  p.iniciar('a');
+  const idx = p.rodada.perguntas.findIndex((q) => q.tipo === 'ordenar');
+  p.avancar();
+  let t = 0;
+  for (let i = 0; i < idx; i += 1) { p.abrirRespostas(t); p.responder('a', respostaErrada(p.pergunta), t); p.avancar(); p.avancar(); t += 1000; }
+  assert.equal(p.pergunta.tipo, 'ordenar');
+  const v = vistaCelular(p, 'a', t);
+  assert.deepEqual(v.pergunta.itens, p.pergunta.exibicao.map((i) => p.pergunta.itens[i]));
+  p.abrirRespostas(t);
+  p.responder('a', respostaCerta(p.pergunta), t);
+  assert.equal(p.resultado.porJogador.a.acertou, true);
+});
+
+test('estimativa: mais perto ganha bônus', () => {
+  const p = novaPartida(10);
+  p.entrar('a', 'A');
+  p.entrar('b', 'B');
+  p.configurar('a', { rodadas: [{ tipo: 'raciocinio', perguntas: 10 }, { tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
+  p.iniciar('a');
+  const idx = p.rodada.perguntas.findIndex((q) => q.tipo === 'estimativa');
+  p.avancar();
+  let t = 0;
+  for (let i = 0; i < idx; i += 1) { p.abrirRespostas(t); p.avancar(); p.fecharRespostas(t); p.avancar(); p.avancar(); t += 1000; }
+  if (p.fase !== 'lendo') p.avancar();
+  assert.equal(p.pergunta.tipo, 'estimativa');
+  p.abrirRespostas(t);
+  p.responder('a', '900', t);
+  p.responder('b', 600, t);
+  assert.equal(p.resultado.porJogador.a.pontos, 800 + 200 + 0);
+  assert.equal(p.resultado.porJogador.b.pontos, 200);
+  assert.deepEqual(p.resultado.maisPerto, ['a']);
+});
+
+test('empate no 1º lugar vai para o desempate por estimativa', () => {
+  const p = novaPartida(12);
+  p.entrar('a', 'A');
+  p.entrar('b', 'B');
+  p.entrar('c', 'C');
+  p.configurar('a', { rodadas: [{ tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
+  p.iniciar('a');
+  p.avancar();
+  let t = 0;
+  while (p.fase !== 'lendo' || !p.desempate) {
+    if (p.fase === 'lendo') {
+      p.abrirRespostas(t);
+      p.responder('a', respostaCerta(p.pergunta), t);
+      p.responder('b', respostaCerta(p.pergunta), t);
+      p.responder('c', respostaErrada(p.pergunta), t);
+    } else p.avancar();
+    t += 1000;
+    if (p.fase === 'podio') assert.fail('deveria ter desempate');
+  }
+  assert.deepEqual(p.desempate.ids.sort(), ['a', 'b']);
+  p.abrirRespostas(t);
+  assert.equal(p.responder('c', 5, t).erro, 'nao-participa');
+  const certa = p.pergunta.resposta;
+  p.responder('a', certa * 1.5, t);
+  p.responder('b', certa * 1.1, t);
+  assert.equal(p.fase, 'revelando');
+  assert.equal(p.jogador('a').pontos, p.jogador('b').pontos, 'desempate não mexe nos pontos');
+  p.avancar();
+  assert.equal(p.fase, 'podio');
+  assert.equal(p.ranking()[0].id, 'b');
+});
+
+test('quem entra no meio só joga a partir da próxima rodada', () => {
+  const p = novaPartida(13);
+  p.entrar('a', 'A');
+  p.configurar('a', { rodadas: [{ tipo: 'multipla', perguntas: 2 }, { tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
+  p.iniciar('a');
+  p.avancar();
+  p.entrar('n', 'Novo');
+  assert.equal(p.jogador('n').ativo, false);
+  p.abrirRespostas(0);
+  assert.equal(p.responder('n', 0, 1).erro, 'nao-participa');
+  p.responder('a', 0, 1);
+  p.avancar(); p.avancar();
+  p.abrirRespostas(10); p.responder('a', 0, 11);
+  p.avancar();
+  assert.equal(p.fase, 'fimRodada');
+  p.avancar();
+  assert.equal(p.jogador('n').ativo, true);
+  assert.equal(p.jogador('n').pontos, 0);
+});
+
+test('reconexão mantém pontos; desconectado não trava o fechamento', () => {
+  const p = novaPartida(14);
+  p.entrar('a', 'A');
+  p.entrar('b', 'B');
+  p.configurar('a', { rodadas: [{ tipo: 'multipla', perguntas: 3 }], tempo: 'normal', categorias: ['gerais'] });
+  p.iniciar('a');
+  p.avancar();
+  p.abrirRespostas(0);
+  p.responder('a', respostaCerta(p.pergunta), 0);
+  p.responder('b', respostaCerta(p.pergunta), 0);
+  const pontosB = p.jogador('b').pontos;
+  p.desconectar('b');
+  p.avancar(); p.avancar();
+  p.abrirRespostas(1000);
+  p.responder('a', 0, 1000);
+  assert.equal(p.fase, 'revelando', 'só faltava o desconectado');
+  assert.ok(p.entrar('b', 'B').reconectou);
+  assert.equal(p.jogador('b').pontos, pontosB);
+});
+
+test('pausa congela o cronômetro; pular fecha a pergunta', () => {
+  const p = novaPartida(15);
+  p.entrar('a', 'A');
+  p.entrar('b', 'B');
+  p.configurar('a', { rodadas: [{ tipo: 'multipla', perguntas: 3 }], tempo: 'normal', categorias: ['gerais'] });
+  p.iniciar('a');
+  p.avancar();
+  p.abrirRespostas(0);
+  p.pausar('a', 5000);
+  assert.equal(p.tique(60000), false);
+  assert.equal(p.responder('a', 0, 60000).erro, 'fora-de-hora');
+  p.retomar('a', 65000);
+  assert.equal(p.prazo, 80000);
+  p.responder('a', respostaCerta(p.pergunta), 70000);
+  assert.equal(p.respostas.get('a').ms, 10000, 'tempo pausado não conta');
+  assert.equal(p.pular('b', 70000).ok, false, 'só o diretor pula');
+  p.pular('a', 70000);
+  assert.equal(p.fase, 'revelando');
+});
+
+test('vista do celular não entrega a resposta antes da revelação', () => {
+  const p = novaPartida(16);
+  p.entrar('a', 'A');
+  p.configurar('a', { rodadas: [{ tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
+  p.iniciar('a');
+  p.avancar();
+  p.abrirRespostas(0);
+  const v = vistaCelular(p, 'a', 5000);
+  assert.equal(v.pergunta.restanteMs, 15000);
+  assert.ok(!JSON.stringify(v).includes('"correta"'));
+  assert.equal(v.resultado, undefined);
+  p.responder('a', respostaCerta(p.pergunta), 6000);
+  assert.equal(vistaCelular(p, 'a', 6000).resultado.acertou, true);
+});
+
+test('nova partida volta ao lobby, zera pontos e guarda o histórico', () => {
+  const p = novaPartida(17);
+  p.entrar('a', 'A');
+  p.configurar('a', { rodadas: [{ tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
+  p.iniciar('a');
+  const usadas = [...p.usadas];
+  p.encerrar('a');
+  assert.equal(p.fase, 'podio');
+  p.novaPartida('a');
+  assert.equal(p.fase, 'lobby');
+  assert.equal(p.jogador('a').pontos, 0);
+  assert.ok(usadas.every((u) => p.historico.has(u)));
+});

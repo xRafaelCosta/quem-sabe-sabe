@@ -1,0 +1,182 @@
+[
+ {
+  "id": "lg-gerais-001",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "enunciado": "Qual número vem a seguir? 2, 4, 8, 16, ...",
+  "alternativas": [
+   "24",
+   "30",
+   "34",
+   "32"
+  ],
+  "correta": 3,
+  "explicacao": "Cada número é o dobro do anterior."
+ },
+ {
+  "id": "lg-gerais-002",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Qual número vem a seguir? 1, 4, 9, 16, ...",
+  "alternativas": [
+   "20",
+   "24",
+   "36",
+   "25"
+  ],
+  "correta": 3,
+  "explicacao": "São os quadrados: 1, 2, 3, 4 e agora 5 vezes 5."
+ },
+ {
+  "id": "lg-gerais-003",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Qual número vem a seguir? 1, 1, 2, 3, 5, 8, ...",
+  "alternativas": [
+   "13",
+   "11",
+   "12",
+   "16"
+  ],
+  "correta": 0,
+  "explicacao": "Cada número é a soma dos dois anteriores: 5 mais 8."
+ },
+ {
+  "id": "lg-gerais-004",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Qual letra vem a seguir? J, F, M, A, M, J, ...",
+  "alternativas": [
+   "A",
+   "J",
+   "S",
+   "N"
+  ],
+  "correta": 1,
+  "explicacao": "São as iniciais dos meses. Depois de junho vem julho."
+ },
+ {
+  "id": "lg-gerais-005",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "enunciado": "Qual destes é o intruso? Maçã, banana, cenoura, uva.",
+  "alternativas": [
+   "Maçã",
+   "Banana",
+   "Cenoura",
+   "Uva"
+  ],
+  "correta": 2,
+  "explicacao": "A cenoura é uma raiz comestível. As outras são frutas."
+ },
+ {
+  "id": "lg-gerais-006",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Qual destes é o intruso? Baleia, morcego, golfinho, tubarão.",
+  "alternativas": [
+   "Tubarão",
+   "Baleia",
+   "Morcego",
+   "Golfinho"
+  ],
+  "correta": 0,
+  "explicacao": "O tubarão é peixe. Os outros três são mamíferos."
+ },
+ {
+  "id": "lg-gerais-007",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Qual destes é o intruso? 7, 11, 13, 15.",
+  "alternativas": [
+   "7",
+   "11",
+   "13",
+   "15"
+  ],
+  "correta": 3,
+  "explicacao": "Sete, onze e treze são primos. Quinze se divide por 3 e por 5."
+ },
+ {
+  "id": "lg-gerais-008",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "enunciado": "Qual destas não é cidade do Brasil? Recife, Curitiba, Lima, Manaus.",
+  "alternativas": [
+   "Recife",
+   "Curitiba",
+   "Lima",
+   "Manaus"
+  ],
+  "correta": 2,
+  "explicacao": "Lima é a capital do Peru."
+ },
+ {
+  "id": "lg-gerais-009",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Tem pescoço, mas não tem cabeça. O que é?",
+  "alternativas": [
+   "Garrafa",
+   "Relógio",
+   "Espelho",
+   "Lápis"
+  ],
+  "correta": 0,
+  "explicacao": "A garrafa tem gargalo, que é chamado de pescoço."
+ },
+ {
+  "id": "lg-gerais-010",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "enunciado": "Quanto mais se tira, maior fica. O que é?",
+  "alternativas": [
+   "Balão",
+   "Buraco",
+   "Rio",
+   "Sombra"
+  ],
+  "correta": 1,
+  "explicacao": "Quanto mais terra se tira, maior fica o buraco."
+ },
+ {
+  "id": "lg-gerais-011",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quanto mais seca, mais molhada fica. O que é?",
+  "alternativas": [
+   "Chuva",
+   "Areia",
+   "Toalha",
+   "Papel"
+  ],
+  "correta": 2,
+  "explicacao": "A toalha vai ficando molhada à medida que seca o corpo."
+ },
+ {
+  "id": "lg-gerais-012",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Um homem tem quatro filhas. Cada filha tem um irmão. Quantos filhos ele tem?",
+  "alternativas": [
+   "Quatro",
+   "Cinco",
+   "Oito",
+   "Nove"
+  ],
+  "correta": 1,
+  "explicacao": "O irmão é o mesmo para todas: quatro filhas mais um filho."
+ }
+]

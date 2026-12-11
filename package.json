@@ -1,0 +1,11 @@
+{
+  "name": "quem-sabe-sabe",
+  "private": true,
+  "type": "module",
+  "description": "Quiz de auditório na TV com o celular como controle. Sem dependências: o site em site/ roda direto no navegador.",
+  "scripts": {
+    "test": "node --test \"testes/*.test.js\"",
+    "validar": "node ferramentas/validar-banco.mjs && node ferramentas/indexar-banco.mjs",
+    "servir": "python -m http.server 8765 --directory site"
+  }
+}

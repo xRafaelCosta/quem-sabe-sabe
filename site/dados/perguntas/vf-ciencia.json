@@ -1,0 +1,257 @@
+[
+ {
+  "id": "vf-ciencia-001",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "A baleia é um peixe.",
+  "verdadeiro": false,
+  "explicacao": "A baleia é um mamífero."
+ },
+ {
+  "id": "vf-ciencia-002",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Os camelos guardam água nas corcovas.",
+  "verdadeiro": false,
+  "explicacao": "As corcovas guardam gordura, não água."
+ },
+ {
+  "id": "vf-ciencia-003",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Os pinguins vivem no Polo Norte.",
+  "verdadeiro": false,
+  "explicacao": "Os pinguins vivem no hemisfério sul, e não no Polo Norte."
+ },
+ {
+  "id": "vf-ciencia-004",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "Os golfinhos são mamíferos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-005",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O corpo de um adulto tem 206 ossos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-006",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "A Terra é o planeta mais próximo do Sol.",
+  "verdadeiro": false,
+  "explicacao": "O mais próximo do Sol é Mercúrio."
+ },
+ {
+  "id": "vf-ciencia-007",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O diamante é feito de carbono.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-008",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "As aranhas não são insetos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-009",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "O Monte Everest fica na África.",
+  "verdadeiro": false,
+  "explicacao": "O Everest fica na Ásia, na cordilheira do Himalaia."
+ },
+ {
+  "id": "vf-ciencia-010",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "O Sol gira em torno da Terra.",
+  "verdadeiro": false,
+  "explicacao": "A Terra é que gira em torno do Sol."
+ },
+ {
+  "id": "vf-ciencia-011",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "A Terra gira ao redor do Sol.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-012",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O hidrogênio é o elemento químico mais leve.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-013",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O coração humano tem quatro cavidades.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-014",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "O pinguim é uma ave.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-015",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Os morcegos são mamíferos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-016",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Os seres humanos usam apenas dez por cento do cérebro.",
+  "verdadeiro": false,
+  "explicacao": "Usamos o cérebro todo, em momentos diferentes."
+ },
+ {
+  "id": "vf-ciencia-017",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Os vulcões só existem em terra firme.",
+  "verdadeiro": false,
+  "explicacao": "Existem muitos vulcões no fundo do mar."
+ },
+ {
+  "id": "vf-ciencia-018",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Nos cavalos-marinhos, é o macho que fica grávido.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-019",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "O ferro é atraído por ímãs.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-020",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "A Lua produz a própria luz.",
+  "verdadeiro": false,
+  "explicacao": "A Lua apenas reflete a luz do Sol."
+ },
+ {
+  "id": "vf-ciencia-021",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "A luz do Sol leva cerca de oito minutos para chegar à Terra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-022",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "Os tubarões são peixes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-023",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O som não se propaga no vácuo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-024",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "A água ferve a 100 graus Celsius ao nível do mar.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-025",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "afirmacao": "O som viaja mais rápido que a luz.",
+  "verdadeiro": false,
+  "explicacao": "A luz é muito mais rápida que o som."
+ },
+ {
+  "id": "vf-ciencia-026",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Os seres humanos conviveram com os dinossauros.",
+  "verdadeiro": false,
+  "explicacao": "Os dinossauros sumiram milhões de anos antes dos humanos."
+ },
+ {
+  "id": "vf-ciencia-027",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Um raio nunca cai duas vezes no mesmo lugar.",
+  "verdadeiro": false,
+  "explicacao": "Raios caem várias vezes no mesmo lugar, como em prédios altos."
+ },
+ {
+  "id": "vf-ciencia-028",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Os morcegos são cegos.",
+  "verdadeiro": false,
+  "explicacao": "Os morcegos enxergam, e alguns enxergam bem."
+ },
+ {
+  "id": "vf-ciencia-029",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "O ser humano tem trinta pares de cromossomos.",
+  "verdadeiro": false,
+  "explicacao": "O ser humano tem vinte e três pares de cromossomos."
+ },
+ {
+  "id": "vf-ciencia-030",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "A Grande Muralha da China pode ser vista a olho nu da Lua.",
+  "verdadeiro": false,
+  "explicacao": "Da Lua, não dá para ver a muralha."
+ }
+]

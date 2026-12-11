@@ -1,0 +1,1752 @@
+[
+ {
+  "id": "mc-ciencia-001",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Quantos pulmões tem o ser humano?",
+  "alternativas": [
+   "Dois",
+   "Um",
+   "Três",
+   "Quatro"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-002",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual órgão filtra o sangue e produz a urina?",
+  "alternativas": [
+   "Fígado",
+   "Rim",
+   "Pâncreas",
+   "Baço"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-003",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual órgão do corpo produz a bile?",
+  "alternativas": [
+   "Pâncreas",
+   "Estômago",
+   "Fígado",
+   "Rim"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-004",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual célula do sangue combate infecções?",
+  "alternativas": [
+   "Glóbulo vermelho",
+   "Plaqueta",
+   "Hemoglobina",
+   "Glóbulo branco"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-005",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual parte colorida do olho controla a entrada de luz?",
+  "alternativas": [
+   "Íris",
+   "Córnea",
+   "Retina",
+   "Cristalino"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-006",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual vitamina presente na cenoura ajuda a enxergar melhor?",
+  "alternativas": [
+   "Vitamina C",
+   "Vitamina A",
+   "Vitamina D",
+   "Vitamina K"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-007",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual vitamina evita o escorbuto?",
+  "alternativas": [
+   "Vitamina A",
+   "Vitamina D",
+   "Vitamina C",
+   "Vitamina B12"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-008",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual mineral ajuda a formar ossos e dentes?",
+  "alternativas": [
+   "Ferro",
+   "Sódio",
+   "Potássio",
+   "Cálcio"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-009",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual mineral é essencial para a hemoglobina do sangue?",
+  "alternativas": [
+   "Ferro",
+   "Cálcio",
+   "Zinco",
+   "Magnésio"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-010",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual órgão produz a insulina?",
+  "alternativas": [
+   "Fígado",
+   "Pâncreas",
+   "Rim",
+   "Estômago"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-011",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual tipo de sangue é considerado receptor universal?",
+  "alternativas": [
+   "O negativo",
+   "A positivo",
+   "AB positivo",
+   "B negativo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-012",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Quantos dentes de leite tem uma criança, quando todos nascem?",
+  "alternativas": [
+   "24",
+   "28",
+   "32",
+   "20"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-013",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual osso protege o cérebro?",
+  "alternativas": [
+   "Crânio",
+   "Esterno",
+   "Fêmur",
+   "Escápula"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-014",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o maior músculo do corpo humano?",
+  "alternativas": [
+   "Bíceps",
+   "Glúteo máximo",
+   "Quadríceps",
+   "Peitoral"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-015",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual osso fica na parte da frente da perna, abaixo do joelho?",
+  "alternativas": [
+   "Fêmur",
+   "Fíbula",
+   "Tíbia",
+   "Rótula"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-016",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual proteína forma os cabelos e as unhas?",
+  "alternativas": [
+   "Melanina",
+   "Insulina",
+   "Colágeno",
+   "Queratina"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-017",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual célula do sangue ajuda na coagulação?",
+  "alternativas": [
+   "Plaqueta",
+   "Glóbulo branco",
+   "Glóbulo vermelho",
+   "Linfócito"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-018",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual sentido usa as papilas gustativas?",
+  "alternativas": [
+   "Olfato",
+   "Paladar",
+   "Tato",
+   "Audição"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-019",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama a célula que transmite os impulsos nervosos?",
+  "alternativas": [
+   "Plaqueta",
+   "Hemácia",
+   "Neurônio",
+   "Osteócito"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-020",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual formato tem a molécula de DNA?",
+  "alternativas": [
+   "Espiral simples",
+   "Círculo",
+   "Zigue-zague",
+   "Dupla hélice"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-021",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual parte do cérebro controla o equilíbrio e a coordenação dos movimentos?",
+  "alternativas": [
+   "Cerebelo",
+   "Hipotálamo",
+   "Lobo frontal",
+   "Bulbo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-022",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Edward Jenner criou a primeira vacina contra qual doença?",
+  "alternativas": [
+   "Sarampo",
+   "Varíola",
+   "Raiva",
+   "Poliomielite"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-023",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual animal listrado de preto e branco vive na África?",
+  "alternativas": [
+   "Girafa",
+   "Rinoceronte",
+   "Zebra",
+   "Gazela"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-024",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual ave bota os maiores ovos?",
+  "alternativas": [
+   "Ema",
+   "Pinguim",
+   "Águia",
+   "Avestruz"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-025",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual inseto produz a seda?",
+  "alternativas": [
+   "Bicho-da-seda",
+   "Abelha",
+   "Formiga",
+   "Aranha"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-026",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama o filhote da vaca?",
+  "alternativas": [
+   "Potro",
+   "Bezerro",
+   "Cordeiro",
+   "Cabrito"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-027",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama o filhote do cavalo?",
+  "alternativas": [
+   "Bezerro",
+   "Cordeiro",
+   "Potro",
+   "Leitão"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-028",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama o filhote da ovelha?",
+  "alternativas": [
+   "Cabrito",
+   "Bezerro",
+   "Potro",
+   "Cordeiro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-029",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual animal marinho se orienta por ecolocalização, como os morcegos?",
+  "alternativas": [
+   "Golfinho",
+   "Tubarão",
+   "Polvo",
+   "Tartaruga"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-030",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual animal muda de cor para se camuflar?",
+  "alternativas": [
+   "Jacaré",
+   "Camaleão",
+   "Iguana",
+   "Lagartixa"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-031",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é o maior felino do mundo?",
+  "alternativas": [
+   "Leão",
+   "Onça-pintada",
+   "Tigre",
+   "Leopardo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-032",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual animal é o símbolo da organização WWF?",
+  "alternativas": [
+   "Tigre",
+   "Baleia",
+   "Gorila",
+   "Panda"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-033",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual animal brasileiro é conhecido por se mover bem devagar?",
+  "alternativas": [
+   "Preguiça",
+   "Tatu",
+   "Capivara",
+   "Tamanduá"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-034",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a principal comida do panda-gigante?",
+  "alternativas": [
+   "Peixe",
+   "Bambu",
+   "Frutas",
+   "Mel"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-035",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual inseto passa por uma metamorfose, saindo de uma lagarta?",
+  "alternativas": [
+   "Formiga",
+   "Barata",
+   "Borboleta",
+   "Grilo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-036",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual peixe nada contra a correnteza dos rios para desovar?",
+  "alternativas": [
+   "Atum",
+   "Sardinha",
+   "Bacalhau",
+   "Salmão"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-037",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual ave consegue girar a cabeça quase por completo?",
+  "alternativas": [
+   "Coruja",
+   "Pombo",
+   "Papagaio",
+   "Tucano"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-038",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual ave é símbolo da paz?",
+  "alternativas": [
+   "Gaivota",
+   "Pomba",
+   "Águia",
+   "Pardal"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-039",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é a única ave que consegue voar para trás?",
+  "alternativas": [
+   "Andorinha",
+   "Falcão",
+   "Beija-flor",
+   "Pardal"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-040",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual animal australiano carrega o filhote numa bolsa?",
+  "alternativas": [
+   "Coala",
+   "Ornitorrinco",
+   "Emu",
+   "Canguru"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-041",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual animal australiano, parecido com um ursinho, come folhas de eucalipto?",
+  "alternativas": [
+   "Coala",
+   "Canguru",
+   "Panda",
+   "Tamanduá"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-042",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o maior réptil vivo do mundo?",
+  "alternativas": [
+   "Sucuri",
+   "Crocodilo-de-água-salgada",
+   "Dragão-de-komodo",
+   "Jacaré-açu"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-043",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é o maior primata do mundo?",
+  "alternativas": [
+   "Orangotango",
+   "Chimpanzé",
+   "Gorila",
+   "Babuíno"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-044",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual animal tem o maior cérebro entre todos os seres vivos?",
+  "alternativas": [
+   "Elefante",
+   "Golfinho",
+   "Ser humano",
+   "Cachalote"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-045",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o estudo dos insetos?",
+  "alternativas": [
+   "Entomologia",
+   "Ornitologia",
+   "Herpetologia",
+   "Ictiologia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-046",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual animal é famoso por hibernar no inverno?",
+  "alternativas": [
+   "Leão",
+   "Urso",
+   "Girafa",
+   "Elefante"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-047",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual ave brasileira tem um bico enorme e colorido?",
+  "alternativas": [
+   "Arara",
+   "Papagaio",
+   "Tucano",
+   "Gavião"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-048",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ave tem a maior envergadura de asas?",
+  "alternativas": [
+   "Condor",
+   "Águia",
+   "Pelicano",
+   "Albatroz"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-049",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual grande ave australiana não voa e é parente do avestruz?",
+  "alternativas": [
+   "Emu",
+   "Kiwi",
+   "Tucano",
+   "Gaivota"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-050",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual parte da planta absorve a água do solo?",
+  "alternativas": [
+   "Folha",
+   "Raiz",
+   "Flor",
+   "Caule"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-051",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual pigmento dá a cor verde às plantas?",
+  "alternativas": [
+   "Melanina",
+   "Hemoglobina",
+   "Clorofila",
+   "Caroteno"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-052",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é a maior árvore do mundo em altura?",
+  "alternativas": [
+   "Baobá",
+   "Eucalipto",
+   "Pinheiro",
+   "Sequoia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-053",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual planta carnívora fecha suas folhas sobre os insetos?",
+  "alternativas": [
+   "Dioneia",
+   "Orquídea",
+   "Samambaia",
+   "Bromélia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-054",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual planta do deserto guarda água no caule?",
+  "alternativas": [
+   "Samambaia",
+   "Cacto",
+   "Bambu",
+   "Orquídea"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-055",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual flor amarela acompanha o movimento do Sol?",
+  "alternativas": [
+   "Rosa",
+   "Margarida",
+   "Girassol",
+   "Tulipa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-056",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual árvore produz o látex usado para fazer borracha?",
+  "alternativas": [
+   "Castanheira",
+   "Palmeira",
+   "Ipê",
+   "Seringueira"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-057",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual árvore do Sul do Brasil dá o pinhão?",
+  "alternativas": [
+   "Araucária",
+   "Pinheiro-bravo",
+   "Cedro",
+   "Eucalipto"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-058",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "A água é formada por hidrogênio e qual outro elemento?",
+  "alternativas": [
+   "Carbono",
+   "Oxigênio",
+   "Nitrogênio",
+   "Hélio"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-059",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual elemento químico tem o símbolo K?",
+  "alternativas": [
+   "Cálcio",
+   "Criptônio",
+   "Potássio",
+   "Carbono"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-060",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual elemento químico tem o símbolo Pb?",
+  "alternativas": [
+   "Platina",
+   "Fósforo",
+   "Prata",
+   "Chumbo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-061",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual elemento químico tem o símbolo Cu?",
+  "alternativas": [
+   "Cobre",
+   "Cálcio",
+   "Cobalto",
+   "Cromo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-062",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual gás enche balões que flutuam, além do hidrogênio?",
+  "alternativas": [
+   "Oxigênio",
+   "Hélio",
+   "Nitrogênio",
+   "Argônio"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-063",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual gás é produzido pelas vacas e contribui para o efeito estufa?",
+  "alternativas": [
+   "Oxigênio",
+   "Hélio",
+   "Metano",
+   "Neônio"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-064",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual gás tem cheiro de ovo podre?",
+  "alternativas": [
+   "Metano",
+   "Amônia",
+   "Cloro",
+   "Gás sulfídrico"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-065",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o metal mais leve?",
+  "alternativas": [
+   "Lítio",
+   "Alumínio",
+   "Magnésio",
+   "Ferro"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-066",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é a substância natural mais dura que existe?",
+  "alternativas": [
+   "Ferro",
+   "Diamante",
+   "Quartzo",
+   "Granito"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-067",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual unidade mede a força?",
+  "alternativas": [
+   "Joule",
+   "Watt",
+   "Newton",
+   "Pascal"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-068",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual unidade mede a tensão elétrica?",
+  "alternativas": [
+   "Ampère",
+   "Ohm",
+   "Watt",
+   "Volt"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-069",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual unidade mede a resistência elétrica?",
+  "alternativas": [
+   "Ohm",
+   "Volt",
+   "Ampère",
+   "Hertz"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-070",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual unidade mede a frequência?",
+  "alternativas": [
+   "Watt",
+   "Hertz",
+   "Newton",
+   "Volt"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-071",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cientista dá nome à escala de temperatura que começa no zero absoluto?",
+  "alternativas": [
+   "Celsius",
+   "Fahrenheit",
+   "Kelvin",
+   "Newton"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-072",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Quem descobriu os raios X, em 1895?",
+  "alternativas": [
+   "Marie Curie",
+   "Albert Einstein",
+   "Niels Bohr",
+   "Wilhelm Röntgen"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-073",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Quem descobriu a radioatividade, em 1896?",
+  "alternativas": [
+   "Henri Becquerel",
+   "Ernest Rutherford",
+   "Max Planck",
+   "Michael Faraday"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-074",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é, aproximadamente, a velocidade da luz?",
+  "alternativas": [
+   "30 mil km por segundo",
+   "300 mil km por segundo",
+   "3 milhões km por segundo",
+   "3 mil km por segundo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-075",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual força nos mantém no chão?",
+  "alternativas": [
+   "Magnetismo",
+   "Atrito",
+   "Gravidade",
+   "Inércia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-076",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama a passagem direta do estado sólido para o gasoso?",
+  "alternativas": [
+   "Fusão",
+   "Condensação",
+   "Solidificação",
+   "Sublimação"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-077",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é a cor resultante da mistura de todas as cores de luz?",
+  "alternativas": [
+   "Branca",
+   "Preta",
+   "Cinza",
+   "Marrom"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-078",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Quantas cores tem o arco-íris, segundo a tradição?",
+  "alternativas": [
+   "Cinco",
+   "Sete",
+   "Seis",
+   "Oito"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-079",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual instrumento mede a pressão atmosférica?",
+  "alternativas": [
+   "Termômetro",
+   "Higrômetro",
+   "Barômetro",
+   "Anemômetro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-080",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual instrumento registra os terremotos?",
+  "alternativas": [
+   "Barômetro",
+   "Cronômetro",
+   "Pluviômetro",
+   "Sismógrafo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-081",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual instrumento mede a velocidade do vento?",
+  "alternativas": [
+   "Anemômetro",
+   "Barômetro",
+   "Higrômetro",
+   "Pluviômetro"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-082",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual instrumento permite ver seres minúsculos, impossíveis de ver a olho nu?",
+  "alternativas": [
+   "Telescópio",
+   "Microscópio",
+   "Periscópio",
+   "Estetoscópio"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-083",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ácido existe no suco gástrico do estômago?",
+  "alternativas": [
+   "Ácido sulfúrico",
+   "Ácido cítrico",
+   "Ácido clorídrico",
+   "Ácido acético"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-084",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é o principal componente do sal de cozinha?",
+  "alternativas": [
+   "Cloreto de potássio",
+   "Carbonato de cálcio",
+   "Bicarbonato de sódio",
+   "Cloreto de sódio"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-085",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual liga metálica é feita de cobre e estanho?",
+  "alternativas": [
+   "Bronze",
+   "Latão",
+   "Aço",
+   "Ouro branco"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-086",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual liga metálica é feita de cobre e zinco?",
+  "alternativas": [
+   "Bronze",
+   "Latão",
+   "Aço",
+   "Peltre"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-087",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é o principal metal que compõe o aço?",
+  "alternativas": [
+   "Cobre",
+   "Alumínio",
+   "Ferro",
+   "Estanho"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-088",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a menor partícula de um elemento químico?",
+  "alternativas": [
+   "Molécula",
+   "Célula",
+   "Cristal",
+   "Átomo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-089",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual partícula do átomo tem carga elétrica negativa?",
+  "alternativas": [
+   "Elétron",
+   "Próton",
+   "Nêutron",
+   "Quark"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-090",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual estrela está no centro do Sistema Solar?",
+  "alternativas": [
+   "Sirius",
+   "Sol",
+   "Estrela Polar",
+   "Betelgeuse"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-091",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama o satélite natural da Terra?",
+  "alternativas": [
+   "Fobos",
+   "Europa",
+   "Lua",
+   "Titã"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-092",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Quantas luas naturais tem a Terra?",
+  "alternativas": [
+   "Duas",
+   "Três",
+   "Nenhuma",
+   "Uma"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-093",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual planeta tem a Grande Mancha Vermelha?",
+  "alternativas": [
+   "Júpiter",
+   "Marte",
+   "Saturno",
+   "Netuno"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-094",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é o planeta mais distante do Sol?",
+  "alternativas": [
+   "Urano",
+   "Netuno",
+   "Saturno",
+   "Plutão"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-095",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual planeta gira praticamente deitado de lado?",
+  "alternativas": [
+   "Netuno",
+   "Saturno",
+   "Urano",
+   "Vênus"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-096",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Em 2006, qual astro deixou de ser considerado planeta?",
+  "alternativas": [
+   "Éris",
+   "Ceres",
+   "Lua",
+   "Plutão"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-097",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a estrela mais próxima da Terra depois do Sol?",
+  "alternativas": [
+   "Proxima Centauri",
+   "Sirius",
+   "Betelgeuse",
+   "Vega"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-098",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual astro é o principal responsável pelas marés?",
+  "alternativas": [
+   "Sol",
+   "Lua",
+   "Marte",
+   "Júpiter"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-099",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual eclipse acontece quando a Lua passa entre a Terra e o Sol?",
+  "alternativas": [
+   "Eclipse lunar",
+   "Solstício",
+   "Eclipse solar",
+   "Equinócio"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-100",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual veículo da NASA pousou em Marte em 2021?",
+  "alternativas": [
+   "Spirit",
+   "Opportunity",
+   "Pathfinder",
+   "Perseverance"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-101",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual animal foi o primeiro a orbitar a Terra, em 1957?",
+  "alternativas": [
+   "Laika, uma cadela",
+   "Albert, um macaco",
+   "Ham, um chimpanzé",
+   "Belka, uma coelha"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-102",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Quantos planetas do Sistema Solar são rochosos?",
+  "alternativas": [
+   "Dois",
+   "Quatro",
+   "Seis",
+   "Oito"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-103",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a galáxia grande mais próxima da Via Láctea?",
+  "alternativas": [
+   "Triângulo",
+   "Sombrero",
+   "Andrômeda",
+   "Redemoinho"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-104",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Em qual constelação ficam as Três Marias?",
+  "alternativas": [
+   "Escorpião",
+   "Cruzeiro do Sul",
+   "Touro",
+   "Órion"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-105",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual constelação aparece na bandeira do Brasil?",
+  "alternativas": [
+   "Cruzeiro do Sul",
+   "Órion",
+   "Escorpião",
+   "Ursa Maior"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-106",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual planeta é o mais brilhante no céu, visto da Terra?",
+  "alternativas": [
+   "Júpiter",
+   "Vênus",
+   "Marte",
+   "Saturno"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-107",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o maior satélite natural de Júpiter?",
+  "alternativas": [
+   "Europa",
+   "Io",
+   "Ganimedes",
+   "Calisto"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-108",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o maior continente do mundo?",
+  "alternativas": [
+   "África",
+   "América",
+   "Europa",
+   "Ásia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-109",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é o ponto mais profundo dos oceanos?",
+  "alternativas": [
+   "Fossa das Marianas",
+   "Fossa de Porto Rico",
+   "Fossa do Japão",
+   "Mar Morto"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-110",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é a camada central da Terra?",
+  "alternativas": [
+   "Manto",
+   "Núcleo",
+   "Crosta",
+   "Litosfera"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-111",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "O que a escala Richter mede?",
+  "alternativas": [
+   "Vulcões",
+   "Furacões",
+   "Terremotos",
+   "Ventos"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-112",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual linha imaginária divide a Terra nos hemisférios norte e sul?",
+  "alternativas": [
+   "Meridiano de Greenwich",
+   "Trópico de Capricórnio",
+   "Círculo Polar",
+   "Equador"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-113",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o maior deserto do mundo, contando os polares?",
+  "alternativas": [
+   "Antártica",
+   "Saara",
+   "Gobi",
+   "Arábia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-114",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual camada da atmosfera ocorrem as nuvens e o clima?",
+  "alternativas": [
+   "Estratosfera",
+   "Troposfera",
+   "Mesosfera",
+   "Exosfera"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-115",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o aquecimento anormal das águas do Pacífico que muda o clima?",
+  "alternativas": [
+   "La Niña",
+   "Monção",
+   "El Niño",
+   "Tornado"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-116",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual tipo de nuvem forma as tempestades com trovoadas?",
+  "alternativas": [
+   "Cirrus",
+   "Estrato",
+   "Altocúmulo",
+   "Cumulonimbus"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-117",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "O que chega primeiro até nós: o relâmpago ou o trovão?",
+  "alternativas": [
+   "O relâmpago",
+   "O trovão",
+   "Os dois ao mesmo tempo",
+   "Depende da chuva"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-118",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "O que causa as estações do ano?",
+  "alternativas": [
+   "Distância da Terra ao Sol",
+   "Inclinação do eixo da Terra",
+   "Fases da Lua",
+   "Manchas solares"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-119",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a maior floresta tropical do mundo?",
+  "alternativas": [
+   "Congo",
+   "Mata Atlântica",
+   "Amazônica",
+   "Floresta Negra"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-120",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Em qual oceano fica o Triângulo das Bermudas?",
+  "alternativas": [
+   "Pacífico",
+   "Índico",
+   "Ártico",
+   "Atlântico"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-121",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é o rio mais extenso da África?",
+  "alternativas": [
+   "Nilo",
+   "Congo",
+   "Zambeze",
+   "Níger"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-122",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o maior lago do mundo em área de água doce?",
+  "alternativas": [
+   "Lago Vitória",
+   "Lago Superior",
+   "Lago Baikal",
+   "Lago Tanganica"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-123",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a estação do ano mais fria?",
+  "alternativas": [
+   "Outono",
+   "Primavera",
+   "Inverno",
+   "Verão"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-124",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o processo em que as plantas produzem alimento usando a luz do Sol?",
+  "alternativas": [
+   "Respiração",
+   "Digestão",
+   "Germinação",
+   "Fotossíntese"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-125",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "pergunta": "Qual agência espacial americana enviou astronautas à Lua?",
+  "alternativas": [
+   "NASA",
+   "ESA",
+   "Roscosmos",
+   "SpaceX"
+  ],
+  "correta": 0
+ }
+]

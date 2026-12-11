@@ -1,0 +1,57 @@
+{
+  "total": 1082,
+  "arquivos": [
+    {
+      "nome": "estimativa-brasil.json",
+      "quantidade": 10
+    },
+    {
+      "nome": "logica-gerais.json",
+      "quantidade": 12
+    },
+    {
+      "nome": "multipla-brasil.json",
+      "quantidade": 125
+    },
+    {
+      "nome": "multipla-ciencia.json",
+      "quantidade": 125
+    },
+    {
+      "nome": "multipla-comida.json",
+      "quantidade": 125
+    },
+    {
+      "nome": "multipla-cultura-pop.json",
+      "quantidade": 125
+    },
+    {
+      "nome": "multipla-esportes.json",
+      "quantidade": 125
+    },
+    {
+      "nome": "multipla-gerais.json",
+      "quantidade": 125
+    },
+    {
+      "nome": "multipla-mundo.json",
+      "quantidade": 125
+    },
+    {
+      "nome": "multipla-musica.json",
+      "quantidade": 125
+    },
+    {
+      "nome": "ordenar-mundo.json",
+      "quantidade": 10
+    },
+    {
+      "nome": "pistas-comida.json",
+      "quantidade": 20
+    },
+    {
+      "nome": "vf-ciencia.json",
+      "quantidade": 30
+    }
+  ]
+}

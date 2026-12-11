@@ -1,0 +1,192 @@
+[
+ {
+  "id": "or-mundo-001",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Colombo chega à América",
+   "Revolução Francesa",
+   "Início da Primeira Guerra",
+   "Homem na Lua"
+  ],
+  "valores": [
+   "1492",
+   "1789",
+   "1914",
+   "1969"
+  ]
+ },
+ {
+  "id": "or-mundo-002",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Do menor para o maior planeta.",
+  "itens": [
+   "Mercúrio",
+   "Marte",
+   "Vênus",
+   "Terra"
+  ],
+  "valores": [
+   "4.900 km",
+   "6.800 km",
+   "12.100 km",
+   "12.700 km"
+  ]
+ },
+ {
+  "id": "or-mundo-003",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Do mais perto para o mais longe do Sol.",
+  "itens": [
+   "Terra",
+   "Marte",
+   "Júpiter",
+   "Saturno"
+  ],
+  "valores": [
+   "150 milhões de km",
+   "228 milhões de km",
+   "778 milhões de km",
+   "1,4 bilhão de km"
+  ]
+ },
+ {
+  "id": "or-mundo-004",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Do maior para o menor país em área.",
+  "itens": [
+   "Rússia",
+   "Canadá",
+   "Brasil",
+   "Austrália"
+  ],
+  "valores": [
+   "17 milhões de km²",
+   "10 milhões de km²",
+   "8,5 milhões de km²",
+   "7,7 milhões de km²"
+  ]
+ },
+ {
+  "id": "or-mundo-005",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Da montanha mais alta para a mais baixa.",
+  "itens": [
+   "Everest",
+   "Aconcágua",
+   "Kilimanjaro",
+   "Monte Fuji"
+  ],
+  "valores": [
+   "8.849 m",
+   "6.961 m",
+   "5.895 m",
+   "3.776 m"
+  ]
+ },
+ {
+  "id": "or-mundo-006",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Pirâmide de Gizé",
+   "Primeiros Jogos Olímpicos",
+   "Fim do Império Romano",
+   "Chegada ao Brasil"
+  ],
+  "valores": [
+   "cerca de 2500 a.C.",
+   "776 a.C.",
+   "476 d.C.",
+   "1500"
+  ]
+ },
+ {
+  "id": "or-mundo-007",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Telefone",
+   "Cinema dos Lumière",
+   "Primeiro voo dos Wright",
+   "Descoberta da penicilina"
+  ],
+  "valores": [
+   "1876",
+   "1895",
+   "1903",
+   "1928"
+  ]
+ },
+ {
+  "id": "or-mundo-008",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Do maior para o menor oceano.",
+  "itens": [
+   "Pacífico",
+   "Atlântico",
+   "Índico",
+   "Ártico"
+  ],
+  "valores": [
+   "165 milhões de km²",
+   "106 milhões de km²",
+   "70 milhões de km²",
+   "14 milhões de km²"
+  ]
+ },
+ {
+  "id": "or-mundo-009",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Da edição mais antiga para a mais recente das Olimpíadas.",
+  "itens": [
+   "Londres",
+   "Tóquio",
+   "Los Angeles",
+   "Atenas"
+  ],
+  "valores": [
+   "1948",
+   "1964",
+   "1984",
+   "2004"
+  ]
+ },
+ {
+  "id": "or-mundo-010",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Da cidade mais ao norte para a mais ao sul.",
+  "itens": [
+   "Oslo",
+   "Roma",
+   "Cairo",
+   "Nairóbi"
+  ],
+  "valores": [
+   "60° norte",
+   "42° norte",
+   "30° norte",
+   "1° sul"
+  ]
+ }
+]

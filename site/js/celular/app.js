@@ -1,0 +1,360 @@
+// O celular: entra na sala, escolhe personagem, responde e (se for o diretor)
+// configura e controla a partida. Só desenha o que a TV manda.
+import { html, render, useState, useEffect, useRef } from '../../vendor/preact-htm.js';
+import { conectar, idDoAparelho } from '../rede/controle.js';
+import { PERSONAGENS, personagem } from '../core/personagens.js';
+import { RODADAS, CATEGORIAS } from '../core/conteudo.js';
+import { PACOTES, LIMITES_CONFIG, configDoPacote } from '../core/config.js';
+import { PONTOS } from '../core/pontuacao.js';
+import { TAMANHO_NOME } from '../core/partida.js';
+import { Avatar, Logo, CORES_RESPOSTA, LETRAS, COMO_JOGAR, pontos, ordinal } from '../comum/visual.js';
+
+// ?j=2 simula outro aparelho no mesmo navegador (testes)
+const SUFIXO = (new URLSearchParams(location.search).get('j') || '').replace(/\W/g, '').slice(0, 8);
+const CHAVE_NOME = `qss-nome${SUFIXO ? `-${SUFIXO}` : ''}`;
+let rede = null;
+
+function acao(nome, dados) {
+  return rede ? rede.acao(nome, dados) : false;
+}
+
+function vibrar(ms = 40) {
+  try { navigator.vibrate?.(ms); } catch { /* sem vibração */ }
+}
+
+// ------------------------------------------------------------ entrada
+
+function Entrada({ codigoInicial, aoEntrar }) {
+  const [codigo, setCodigo] = useState(codigoInicial ?? '');
+  const [nome, setNome] = useState(() => localStorage.getItem(CHAVE_NOME) ?? '');
+  const valido = /^[A-Z]{4}$/.test(codigo) && nome.trim().length > 0;
+  const enviar = (e) => {
+    e.preventDefault();
+    if (!valido) return;
+    localStorage.setItem(CHAVE_NOME, nome.trim());
+    aoEntrar(codigo, nome.trim());
+  };
+  return html`<form class="cel-entrada" onSubmit=${enviar}>
+    <${Logo} classe="medio" />
+    ${!codigoInicial ? html`<label>Código da sala
+      <input class="campo-codigo" value=${codigo} maxlength="4" autocapitalize="characters" autocomplete="off"
+        onInput=${(e) => setCodigo(e.target.value.toUpperCase().replace(/[^A-Z]/g, ''))} placeholder="ABCD" />
+    </label>` : html`<p class="sala-info">Sala <b>${codigo}</b></p>`}
+    <label>Seu nome
+      <input value=${nome} maxlength=${TAMANHO_NOME} autocomplete="nickname"
+        onInput=${(e) => setNome(e.target.value)} placeholder="Como quer aparecer na TV" />
+    </label>
+    <button class="botao grande" type="submit" disabled=${!valido}>Entrar no jogo</button>
+  </form>`;
+}
+
+// ------------------------------------------------------------ lobby
+
+function EscolherPersonagem({ v }) {
+  const livres = new Set(v.livres ?? []);
+  return html`<div class="escolher">
+    <h2>Escolha seu personagem</h2>
+    <div class="grade-personagens">
+      ${PERSONAGENS.map((p) => {
+        const meu = v.eu.personagem === p.id;
+        const pode = livres.has(p.id) || meu;
+        return html`<button class=${`op-personagem ${meu ? 'meu' : ''}`} disabled=${!pode}
+            onClick=${() => { vibrar(); acao('personagem', { personagem: p.id }); }}>
+          <${Avatar} id=${p.id} tamanho="17vw" />
+          <span>${p.nome}</span>
+        </button>`;
+      })}
+    </div>
+  </div>`;
+}
+
+function Passo({ valor, min, max, aoMudar }) {
+  return html`<span class="passo">
+    <button type="button" disabled=${valor <= min} onClick=${() => aoMudar(valor - 1)}>−</button>
+    <b>${valor}</b>
+    <button type="button" disabled=${valor >= max} onClick=${() => aoMudar(valor + 1)}>+</button>
+  </span>`;
+}
+
+function Configurar({ cfg }) {
+  const [aberto, setAberto] = useState(cfg.pacote === 'personalizado');
+  const L = LIMITES_CONFIG;
+  const mandar = (novo) => acao('config', { config: novo });
+  const personal = (mudanca) => mandar({ ...cfg, ...mudanca, pacote: 'personalizado' });
+  const mudarRodada = (i, r) => personal({ rodadas: cfg.rodadas.map((x, k) => (k === i ? r : x)) });
+  const mover = (i, d) => {
+    const rs = cfg.rodadas.slice();
+    [rs[i], rs[i + d]] = [rs[i + d], rs[i]];
+    personal({ rodadas: rs });
+  };
+  return html`<div class="config">
+    <h2>Escolha a partida</h2>
+    <div class="pacotes">
+      ${Object.entries(PACOTES).map(([k, p]) => html`<button class=${`pacote ${cfg.pacote === k ? 'sel' : ''}`}
+          onClick=${() => { setAberto(false); mandar({ ...configDoPacote(k), tempo: cfg.tempo, categorias: cfg.categorias }); }}>
+        <b>${p.nome}</b><small>~${p.minutos} min</small></button>`)}
+      <button class=${`pacote ${cfg.pacote === 'personalizado' || aberto ? 'sel' : ''}`} onClick=${() => setAberto(!aberto)}>
+        <b>Personalizar</b><small>${aberto ? 'fechar' : 'do seu jeito'}</small></button>
+    </div>
+    <ol class="lista-rodadas">${cfg.rodadas.map((r, i) => html`<li>
+      ${aberto ? html`<select value=${r.tipo} onChange=${(e) => mudarRodada(i, { tipo: e.target.value, perguntas: e.target.value === 'vf' ? 10 : 5 })}>
+          ${Object.entries(RODADAS).map(([k, d]) => html`<option value=${k}>${d.nome}</option>`)}
+        </select>
+        <${Passo} valor=${r.perguntas} min=${r.tipo === 'vf' ? L.vfMin : L.perguntasMin} max=${r.tipo === 'vf' ? L.vfMax : L.perguntasMax}
+          aoMudar=${(n) => mudarRodada(i, { ...r, perguntas: n })} />
+        <span class="mover">
+          <button type="button" disabled=${i === 0} onClick=${() => mover(i, -1)}>↑</button>
+          <button type="button" disabled=${i === cfg.rodadas.length - 1} onClick=${() => mover(i, 1)}>↓</button>
+          <button type="button" disabled=${cfg.rodadas.length <= L.rodadasMin} onClick=${() => personal({ rodadas: cfg.rodadas.filter((_, k) => k !== i) })}>✕</button>
+        </span>`
+        : html`<span>${RODADAS[r.tipo].nome}</span><small>${r.perguntas} ${r.tipo === 'vf' ? 'frases' : 'perguntas'}</small>`}
+    </li>`)}</ol>
+    ${aberto ? html`
+      ${cfg.rodadas.length < L.rodadasMax ? html`<button class="botao fino" onClick=${() => personal({ rodadas: [...cfg.rodadas, { tipo: 'multipla', perguntas: 5 }] })}>+ Rodada</button>` : ''}
+      <h3>Tempo para responder</h3>
+      <div class="segmentos">${[['curto', 'Curto'], ['normal', 'Normal'], ['longo', 'Longo']].map(([k, n]) => html`
+        <button class=${cfg.tempo === k ? 'sel' : ''} onClick=${() => personal({ tempo: k })}>${n}</button>`)}</div>
+      <h3>Temas</h3>
+      <div class="temas">${Object.entries(CATEGORIAS).map(([k, n]) => {
+        const sel = cfg.categorias.includes(k);
+        return html`<button class=${`tema ${sel ? 'sel' : ''}`}
+          onClick=${() => personal({ categorias: sel ? cfg.categorias.filter((c) => c !== k) : [...cfg.categorias, k] })}>${n}</button>`;
+      })}</div>` : ''}
+  </div>`;
+}
+
+function Lobby({ v }) {
+  const [trocar, setTrocar] = useState(false);
+  const escolher = !v.eu.personagem || trocar;
+  useEffect(() => { setTrocar(false); }, [v.eu.personagem]);
+  return html`<div class="cel-lobby">
+    ${escolher ? html`<${EscolherPersonagem} v=${v} />` : html`<div class="meu-perfil">
+      <${Avatar} id=${v.eu.personagem} tamanho="24vw" />
+      <div class="perfil-info"><b>${personagem(v.eu.personagem)?.nome}</b><button class="botao fino" onClick=${() => setTrocar(true)}>Trocar</button></div>
+    </div>`}
+    <p class="na-sala">Na sala: ${v.lobby.jogadores.map((j) => j.nome).join(', ')}</p>
+    ${v.souDiretor ? html`
+      <${Configurar} cfg=${v.lobby.config} />
+      <button class="botao grande comecar" onClick=${() => { vibrar(60); acao('iniciar'); }}>Começar o jogo!</button>`
+      : html`<div class="aguarde">Aguardando quem dirige escolher a partida e começar…</div>`}
+  </div>`;
+}
+
+// ------------------------------------------------------------ respostas
+
+function Escolha({ aoResponder }) {
+  return html`<div class="botoes-resposta">${LETRAS.map((l, i) => html`
+    <button class="resp" style=${`--cor:${CORES_RESPOSTA[i]}`} onClick=${() => aoResponder(i, l)}>${l}</button>`)}</div>`;
+}
+
+function VF({ aoResponder }) {
+  return html`<div class="botoes-vf">
+    <button class="resp verdadeiro" onClick=${() => aoResponder(true, 'Verdadeiro')}>Verdadeiro</button>
+    <button class="resp falso" onClick=${() => aoResponder(false, 'Falso')}>Falso</button>
+  </div>`;
+}
+
+function Texto({ aoResponder, pistaIdx }) {
+  const [txt, setTxt] = useState('');
+  const ref = useRef();
+  useEffect(() => { ref.current?.focus(); }, []);
+  return html`<form class="digitar" onSubmit=${(e) => { e.preventDefault(); if (txt.trim()) aoResponder(txt.trim(), txt.trim()); }}>
+    <div class="valendo">Pista ${pistaIdx + 1} de 3 · valendo <b>${PONTOS.pistas[pistaIdx]}</b></div>
+    <input ref=${ref} value=${txt} maxlength="40" autocomplete="off" autocorrect="off" spellcheck="false"
+      onInput=${(e) => setTxt(e.target.value)} placeholder="Seu palpite" />
+    <button class="botao grande" type="submit" disabled=${!txt.trim()}>Enviar palpite</button>
+    <small>Uma chance só!</small>
+  </form>`;
+}
+
+function NumeroDigitado({ aoResponder, unidade }) {
+  const [txt, setTxt] = useState('');
+  const ref = useRef();
+  useEffect(() => { ref.current?.focus(); }, []);
+  return html`<form class="digitar" onSubmit=${(e) => { e.preventDefault(); if (txt.trim()) aoResponder(txt.trim(), `${txt.trim()} ${unidade}`); }}>
+    <div class="numero-linha">
+      <input ref=${ref} value=${txt} inputmode="decimal" maxlength="15" autocomplete="off"
+        onInput=${(e) => setTxt(e.target.value.replace(/[^\d.,\s-]/g, ''))} placeholder="0" />
+      ${unidade ? html`<span>${unidade}</span>` : ''}
+    </div>
+    <button class="botao grande" type="submit" disabled=${!/\d/.test(txt)}>Enviar</button>
+  </form>`;
+}
+
+function Ordenar({ itens, aoResponder }) {
+  const [ordem, setOrdem] = useState([]);
+  const tocar = (k) => {
+    vibrar(20);
+    setOrdem(ordem.includes(k) ? ordem.filter((x) => x !== k) : [...ordem, k]);
+  };
+  return html`<div class="ordenar-cel">
+    <p>Toque na ordem certa (toque de novo para desfazer)</p>
+    ${itens.map((it, k) => {
+      const n = ordem.indexOf(k);
+      return html`<button class=${`item-ord ${n >= 0 ? 'marcado' : ''}`} style=${`--cor:${CORES_RESPOSTA[k]}`} onClick=${() => tocar(k)}>
+        <b>${n >= 0 ? `${n + 1}º` : LETRAS[k]}</b><span>${it}</span></button>`;
+    })}
+    <button class="botao grande" disabled=${ordem.length !== itens.length}
+      onClick=${() => aoResponder(ordem, ordem.map((k) => itens[k]).join(' → '))}>Enviar ordem</button>
+  </div>`;
+}
+
+function Responder({ v }) {
+  const p = v.pergunta;
+  const [enviado, setEnviado] = useState(null);
+  useEffect(() => { setEnviado(null); vibrar(50); }, [p.n]);
+  const responder = (valor, rotulo) => {
+    if (acao('responder', { valor })) { vibrar(30); setEnviado(rotulo); }
+  };
+  if (!p.participa) {
+    return html`<div class="aviso-cel">${v.desempate ? 'Desempate entre os líderes. Assista na TV!' : 'Você entra na próxima rodada. Assista na TV!'}</div>`;
+  }
+  if (p.respondi || enviado != null) {
+    return html`<div class="enviado"><div class="check">✔</div><b>Resposta enviada!</b>${enviado != null ? html`<span>${enviado}</span>` : ''}<small>Aguarde os outros…</small></div>`;
+  }
+  switch (p.tipo) {
+    case 'multipla': case 'logica': case 'memoria': return html`<${Escolha} aoResponder=${responder} />`;
+    case 'vf': return html`<${VF} aoResponder=${responder} />`;
+    case 'pistas': return html`<${Texto} aoResponder=${responder} pistaIdx=${p.pistaIdx ?? 0} />`;
+    case 'ordenar': return html`<${Ordenar} itens=${p.itens} aoResponder=${responder} />`;
+    default: return html`<${NumeroDigitado} aoResponder=${responder} unidade=${p.unidade ?? ''} />`;
+  }
+}
+
+function Relogio({ v }) {
+  const [, setN] = useState(0);
+  const estado = useRef({ n: null, v: null, total: 1, fim: 0 });
+  const p = v.pergunta;
+  if (p?.restanteMs != null) {
+    const e = estado.current;
+    if (e.n !== p.n) { e.n = p.n; e.total = Math.max(1, p.restanteMs); }
+    if (e.v !== v.v) { e.v = v.v; e.fim = Date.now() + p.restanteMs; }
+  }
+  useEffect(() => {
+    const t = setInterval(() => setN((n) => n + 1), 200);
+    return () => clearInterval(t);
+  }, []);
+  if (v.fase !== 'respondendo' || p?.restanteMs == null) return null;
+  const e = estado.current;
+  const resta = v.pausado ? p.restanteMs : Math.max(0, e.fim - Date.now());
+  return html`<div class="relogio-cel"><div style=${`width:${Math.min(100, (resta / e.total) * 100)}%`}></div><span>${Math.ceil(resta / 1000)}</span></div>`;
+}
+
+function Resultado({ v }) {
+  const r = v.resultado;
+  if (!r) return html`<div class="aviso-cel">Olhe a TV…</div>`;
+  const classe = r.acertou ? 'acertou' : r.respondeu ? 'errou' : 'nao';
+  const titulo = r.acertou ? 'Acertou!' : !r.respondeu ? 'Não respondeu' : (v.pergunta?.tipo === 'estimativa' && r.pontos ? 'Chegou perto!' : 'Errou!');
+  return html`<div class=${`resultado ${classe}`}>
+    <div class="res-titulo">${titulo}</div>
+    ${r.pontos ? html`<div class="res-pontos">+${pontos(r.pontos)}</div>` : ''}
+    ${r.maisPerto ? html`<div class="selo">Mais perto de todos!</div>` : ''}
+    ${r.sequencia >= 2 && r.acertou ? html`<div class="selo">🔥 ${r.sequencia} seguidas</div>` : ''}
+    <div class="res-certo">Resposta: <b>${r.certo}</b></div>
+  </div>`;
+}
+
+function Posicao({ v }) {
+  return html`<div class="posicao">
+    <div class="pos-num">${ordinal(v.eu.posicao)}<small> de ${v.eu.total}</small></div>
+    <div class="pos-pts">${pontos(v.eu.pontos)} pontos</div>
+  </div>`;
+}
+
+// ------------------------------------------------------------ jogo
+
+function Diretor({ v }) {
+  const [confirmar, setConfirmar] = useState(false);
+  useEffect(() => { if (confirmar) { const t = setTimeout(() => setConfirmar(false), 3000); return () => clearTimeout(t); } return undefined; }, [confirmar]);
+  if (!v.souDiretor || v.fase === 'lobby') return null;
+  if (v.fase === 'podio') {
+    return html`<div class="barra-diretor"><button class="botao" onClick=${() => acao('novaPartida')}>Nova partida</button></div>`;
+  }
+  return html`<div class="barra-diretor">
+    ${v.pausado
+      ? html`<button class="botao" onClick=${() => acao('continuar')}>▶ Continuar</button>`
+      : html`<button class="botao" onClick=${() => acao('pausar')}>⏸ Pausar</button>`}
+    <button class="botao" onClick=${() => acao('pular')}>⏭ Pular</button>
+    <button class=${`botao ${confirmar ? 'perigo' : ''}`} onClick=${() => (confirmar ? acao('encerrar') : setConfirmar(true))}>
+      ${confirmar ? 'Toque de novo' : '⏹ Encerrar'}</button>
+  </div>`;
+}
+
+function Jogo({ v }) {
+  useEffect(() => { window.scrollTo(0, 0); }, [v.fase, v.pergunta?.n]);
+  let corpo;
+  switch (v.fase) {
+    case 'lobby': corpo = html`<${Lobby} v=${v} />`; break;
+    case 'aberturaRodada':
+      corpo = html`<div class="cel-rodada">
+        <small>Rodada ${v.rodada.idx + 1} de ${v.rodada.total}</small>
+        <h1>${v.rodada.nome}</h1>
+        ${v.rodada.dobro && v.rodada.total > 1 ? html`<div class="selo-dobro">Vale dobro!</div>` : ''}
+        <p>${COMO_JOGAR[v.rodada.tipo]}</p>
+      </div>`;
+      break;
+    case 'lendo':
+      corpo = html`<div class="aviso-cel olhe">
+        ${v.desempate ? html`<b>Desempate!</b>` : html`<small>Pergunta ${v.rodada?.pergunta}</small>`}
+        <div class="olho">👀</div>Olhe para a TV
+      </div>`;
+      break;
+    case 'respondendo': corpo = html`<${Relogio} v=${v} /><${Responder} v=${v} />`; break;
+    case 'revelando': corpo = html`<${Resultado} v=${v} />`; break;
+    case 'ranking': case 'fimRodada': corpo = html`<${Posicao} v=${v} />`; break;
+    case 'podio':
+      corpo = html`<div class="cel-podio">
+        <h1>Fim de jogo!</h1>
+        <${Posicao} v=${v} />
+        <ol>${v.podio.map((j) => html`<li><${Avatar} id=${j.personagem} tamanho="12vw" /> ${j.nome} <b>${pontos(j.pontos)}</b></li>`)}</ol>
+      </div>`;
+      break;
+    default: corpo = html`<div class="aviso-cel">Reconectando…</div>`;
+  }
+  return html`<div class="cel-jogo">
+    <header class="cel-topo">
+      <${Avatar} id=${v.eu?.personagem} tamanho="11vw" />
+      <span class="cel-nome">${v.eu?.nome}${v.souDiretor ? ' 👑' : ''}</span>
+      <b class="cel-pts">${pontos(v.eu?.pontos)}</b>
+    </header>
+    <main class="cel-corpo">${corpo}</main>
+    <${Diretor} v=${v} />
+    ${v.pausado ? html`<div class="cel-pausa">Jogo pausado</div>` : ''}
+  </div>`;
+}
+
+const MENSAGENS = {
+  conectando: 'Conectando na TV…',
+  'sem-sala': 'Sala não encontrada. Confira o código na TV.',
+  recusado: 'A TV recusou a entrada.',
+};
+
+function App({ codigoInicial }) {
+  const [entrou, setEntrou] = useState(null);
+  const [vista, setVista] = useState(null);
+  const [status, setStatus] = useState(null);
+
+  const entrar = (codigo, nome) => {
+    setEntrou({ codigo, nome });
+    try { navigator.wakeLock?.request('screen').catch(() => {}); } catch { /* sem suporte */ }
+    rede = conectar(codigo, {
+      id: idDoAparelho(SUFIXO),
+      nome: () => nome,
+      aoVista: (v) => setVista(v),
+      aoStatus: (s, detalhe) => setStatus({ s, detalhe }),
+    });
+    history.replaceState(null, '', `?s=${codigo}${SUFIXO ? `&j=${SUFIXO}` : ''}`);
+  };
+
+  if (!entrou) return html`<${Entrada} codigoInicial=${codigoInicial} aoEntrar=${entrar} />`;
+  const faixa = status && status.s !== 'conectado'
+    ? html`<div class=${`faixa-status ${status.s}`}>${status.detalhe || MENSAGENS[status.s]}
+        ${status.s === 'recusado' || status.s === 'sem-sala' ? html` <button class="botao fino" onClick=${() => location.assign(location.pathname)}>Voltar</button>` : ''}</div>`
+    : null;
+  return html`${faixa}${vista ? html`<${Jogo} v=${vista} />` : html`<div class="aviso-cel">Conectando na sala ${entrou.codigo}…</div>`}`;
+}
+
+export function iniciarCelular(raiz, codigo) {
+  document.body.classList.add('modo-celular');
+  render(html`<${App} codigoInicial=${codigo} />`, raiz);
+}
