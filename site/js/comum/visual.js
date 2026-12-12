@@ -112,6 +112,10 @@ export const COMO_JOGAR = {
   pensou: 'A TV mostra um tema e você digita o que a maioria vai escrever. Quanto mais gente escrever igual a você, mais pontos.',
   aposta: 'Antes de cada pergunta você vê o tema e escolhe quanto apostar. Acertou, ganha o dobro; errou, perde a aposta.',
   bomba: 'O balão passa de mão em mão. Com ele, você chuta o número até acertar em cheio: o jogo diz se é mais ou menos. Acertou, passa adiante (+300). Estourou na sua mão, perde 600!',
+  campainha: 'A pergunta aparece na TV e o celular vira uma campainha. Quem apertar primeiro responde sozinho: acertou, +800; errou, −300 e a vez passa.',
+  antesdepois: 'Duas coisas na tela: toque na que veio primeiro. Poucos segundos cada, e acertos seguidos multiplicam os pontos.',
+  ultimo: 'Errou, está fora da rodada (se todos errarem, ninguém sai). Cada acerto vale 200, e quem ficar de pé até o fim leva +1000.',
+  ladrao: 'Múltipla escolha valendo pontos. Quem acertar mais rápido escolhe de quem roubar 300 pontos.',
   berlinda: 'Cada pessoa vai para a berlinda e responde sozinha. Os outros apostam se ela vai acertar ou errar: quem adivinhar ganha 500, e ela ganha 1000 se acertar.',
 };
 

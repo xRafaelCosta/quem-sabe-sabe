@@ -47,6 +47,59 @@ function escolher(tipo, porTipo, categorias, historico, usadasAgora, rng) {
   return pool ? sortear(pool, rng) : null;
 }
 
+// Antes ou Depois: só pares com pelo menos esta distância em anos (perto demais é chute)
+const DISTANCIA_ANTES_DEPOIS = 5;
+const ORDEM_DIFICULDADE = { facil: 0, media: 1, dificil: 2 };
+
+/**
+ * Antes ou Depois: todos os pares "o que veio primeiro?" tirados das perguntas de Ordenar
+ * que são linha do tempo (4 anos em ordem crescente). Item com o ano escrito fica de fora.
+ */
+export function paresAntesDepois(banco) {
+  const pares = [];
+  for (const q of banco) {
+    if (q.tipo !== 'ordenar' || !/antig/i.test(q.enunciado ?? '')) continue;
+    const anos = (q.valores ?? []).map((v) => (/^\d{3,4}$/.test(String(v).trim()) ? Number(v) : NaN));
+    if (anos.length !== 4 || anos.some((a) => !Number.isFinite(a))) continue;
+    if (anos.some((a, i) => i && a < anos[i - 1])) continue;
+    for (let i = 0; i < 4; i += 1) {
+      for (let j = i + 1; j < 4; j += 1) {
+        const [a, b] = [q.itens[i], q.itens[j]];
+        if (anos[j] - anos[i] < DISTANCIA_ANTES_DEPOIS || /\d{4}/.test(a + b)) continue;
+        pares.push({
+          id: `ad-${q.id}-${i}${j}`, origem: q.id, tipo: 'antesdepois', categoria: q.categoria,
+          dificuldade: q.dificuldade, enunciado: 'O que veio primeiro?', opcoes: [a, b], anos: [anos[i], anos[j]], correta: 0,
+          // o critério da pergunta de origem ("pela fundação", "das Olimpíadas") dá o contexto
+          criterio: /^Do mais antigo para o mais recente\.?$/i.test(q.enunciado.trim()) ? null : q.enunciado.trim(),
+        });
+      }
+    }
+  }
+  return pares;
+}
+
+/** Sorteia n pares (um por pergunta de origem, se der) e embaralha a ordem de cada dupla. */
+function escolherAntesDepois(n, pares, categorias, historico, usadasAgora, rng) {
+  const origens = new Set();
+  const escolhidos = [];
+  const livres = () => pares.filter((q) => !usadasAgora.has(q.id));
+  const filtros = [
+    (q) => categorias.has(q.categoria) && !historico.has(q.id) && !origens.has(q.origem),
+    (q) => !historico.has(q.id) && !origens.has(q.origem),
+    (q) => !origens.has(q.origem),
+    () => true,
+  ];
+  while (escolhidos.length < n) {
+    const pool = filtros.map((f) => livres().filter(f)).find((t) => t.length);
+    if (!pool) break;
+    const q = sortear(pool, rng);
+    usadasAgora.add(q.id);
+    origens.add(q.origem);
+    escolhidos.push(rng() < 0.5 ? q : { ...q, opcoes: [q.opcoes[1], q.opcoes[0]], anos: [q.anos[1], q.anos[0]], correta: 1 });
+  }
+  return escolhidos;
+}
+
 /**
  * Na Berlinda e nas Três Pistas a configuração diz quantas vezes cada um joga: a rodada tem
  * um múltiplo do número de jogadores, para ninguém jogar (ou começar o duelo) mais que os outros.
@@ -94,6 +147,10 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
       const dobroB = idx === config.rodadas.length - 1;
       return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: dobroB, perguntas: baloes };
     }
+    if (r.tipo === 'antesdepois') {
+      const pares = escolherAntesDepois(n, paresAntesDepois(banco), categorias, historico, usadasAgora, rng);
+      return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: idx === config.rodadas.length - 1, perguntas: pares };
+    }
     if (r.tipo === 'raciocinio') {
       tipos = [];
       while (tipos.length < n) tipos.push(...embaralhar(CICLO_RACIOCINIO, rng));
@@ -112,6 +169,8 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
       }
       if (q) perguntas.push(prepararPergunta(q, rng));
     }
+    // Último de Pé: fica mais difícil a cada pergunta
+    if (r.tipo === 'ultimo') perguntas.sort((a, b) => (ORDEM_DIFICULDADE[a.dificuldade] ?? 1) - (ORDEM_DIFICULDADE[b.dificuldade] ?? 1));
     // a última vale o dobro; na Aposta quem decide o valor é o jogador
     const dobro = idx === config.rodadas.length - 1 && r.tipo !== 'aposta';
     return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro, perguntas };

@@ -163,9 +163,77 @@ export const FALAS = {
     'Acabou essa rodada! Quem está atrás ainda pode virar.',
     'Rodada encerrada! E a próxima promete.',
   ],
+  // na última rodada não tem "próxima": vem o pódio (ou o desempate)
+  fimUltimaRodada: [
+    'Acabou a última rodada! Hora de conhecer o campeão.',
+    'Fim das rodadas! Agora é a hora da verdade.',
+  ],
   podio: [
     'Fim de jogo! Aplausos para o campeão lá no topo do pódio!',
     'Temos um campeão! Quem sabe, sabe... e quem não sabe pede revanche!',
+  ],
+  campainha: [
+    'Mão na Campainha! Leu a pergunta e sabe a resposta? Aperta primeiro! Mas cuidado: errou, perde ponto.',
+    'Campainha na mão! Só responde quem apertar primeiro. Acertou, leva oitocentos. Errou, perde trezentos!',
+  ],
+  campainhaAbriu: [
+    'Valendo! Quem sabe, aperta!',
+    'Campainha liberada!',
+  ],
+  campainhaErrou: [
+    'Errou! Perdeu ponto, e a vez passa!',
+    'Não é essa! Quem será o próximo?',
+    'Errou! A campainha está livre de novo!',
+  ],
+  campainhaAcertou: [
+    'Apertou e acertou! Mão rápida e cabeça boa!',
+    'Na mosca! Valeu a pressa!',
+  ],
+  campainhaNinguem: [
+    'Ninguém acertou essa! A campainha ficou com vergonha.',
+    'Sem acerto nenhum! Essa ficou para a plateia.',
+  ],
+  antesdepois: [
+    'Antes ou Depois! Duas coisas na tela: toque na que veio primeiro. É rapidinho, e acerto seguido multiplica os pontos!',
+    'Antes ou Depois, valendo! O que nasceu primeiro? Poucos segundos para cada uma, e a sequência multiplica!',
+  ],
+  antesDepoisLeitura: [
+    'O que veio primeiro?',
+    'Qual veio antes?',
+  ],
+  ultimo: [
+    'Último de Pé! Errou, está fora da rodada. Quem ficar de pé até o fim leva mil pontos de bônus!',
+    'Rodada Último de Pé! As perguntas vão ficando difíceis. Errou, caiu. Sobreviva!',
+  ],
+  ultimoCaiu: [
+    'Quem errou, caiu fora!',
+    'Opa! Teve gente caindo!',
+  ],
+  ultimoTodosErraram: [
+    'Todo mundo errou! Então ninguém cai: todos de pé!',
+    'Erro geral! Ninguém sai dessa vez.',
+  ],
+  ultimoVencedor: [
+    'Temos o último de pé! Mil pontos de bônus!',
+    'Sobreviveu a tudo! O bônus é seu!',
+  ],
+  ultimoVarios: [
+    'Acabaram as perguntas e ainda tem gente de pé! Todo mundo que sobrou leva o bônus!',
+  ],
+  ladrao: [
+    'Ladrão de Pontos! Quem acertar mais rápido escolhe de quem roubar trezentos pontos!',
+    'Cuidado com o bolso! Acertou primeiro, rouba de quem quiser!',
+  ],
+  rouboEscolha: [
+    'Quem acertou mais rápido, escolha: de quem você vai roubar?',
+    'Hora do assalto! Escolha a vítima no celular!',
+  ],
+  rouboFeito: [
+    'Roubado! Os pontos mudaram de dono!',
+    'Lá se foram os pontinhos! Que maldade!',
+  ],
+  rouboSozinho: [
+    'Demorou para escolher? Então eu escolho: roubo de quem tem mais!',
   ],
   pausa: ['Intervalo! Já voltamos.'],
   // dicas do Balão-Bomba: frases fixas para terem voz gravada (o Fire TV não tem voz do sistema)

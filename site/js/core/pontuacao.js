@@ -1,4 +1,5 @@
-// Regras de pontuação (spec seção 5). Erro nunca tira ponto, exceto na Aposta e no Balão-Bomba.
+// Regras de pontuação (spec seção 5). Erro nunca tira ponto, exceto na Aposta, no Balão-Bomba,
+// na Mão na Campainha (quem aperta e erra) e no Ladrão de Pontos (quem é roubado).
 
 export const PONTOS = {
   maximo: 1000,
@@ -16,7 +17,17 @@ export const PONTOS = {
   bombaEstouro: 600,
   bombaPavioMin: 35,
   bombaPavioMax: 90,
+  campainhaAcerto: 800,
+  campainhaErro: 300,
+  ultimoSobreviveu: 200,
+  ultimoBonus: 1000,
+  roubo: 300,
 };
+
+/** Perda que nunca deixa o placar negativo (dobra na última rodada). */
+export function perdaLimitada(valor, pontosAtuais, dobro = false) {
+  return Math.min(Math.max(0, pontosAtuais), valor * (dobro ? 2 : 1));
+}
 
 /** Balão-Bomba: quem está com o balão quando estoura perde (sem passar de zero). */
 export function perdaEstouro(pontosAtuais, dobro = false) {

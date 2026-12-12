@@ -19,6 +19,8 @@ const VINHETA = {
   corte: { entra: 430, fica: 60 },
 };
 const SAIDA_VINHETA = 700;
+/** V ou F e Antes ou Depois: perguntas relâmpago que emendam uma na outra. */
+const relampago = (q) => q?.tipo === 'vf' || q?.tipo === 'antesdepois';
 
 class Cancelado extends Error {}
 
@@ -72,6 +74,13 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       if (mexe) mudarCena({ falando: false });
     }
     if (f.bolha && cena.bolha === f.texto) mudarCena({ bolha: null });
+  }
+
+  /** Fala sem segurar o roteiro (o jogo segue); se a fase trocar no meio, o balão some. */
+  function falarSolto(t, f, ms = 1800) {
+    falar(t, f, { semVozMs: ms }).catch(() => {
+      if (f?.bolha && cena.bolha === f.texto) mudarCena({ bolha: null, falando: false });
+    });
   }
 
   async function tocar(t, f, v, semVozMs) {
@@ -327,9 +336,16 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         await falar(t, fala('desempate'));
       } else {
         descobrir();
-        som.musica(q.tipo === 'vf' ? 'relampago' : null);
-        som.efeito(q.tipo === 'vf' ? 'zap' : 'whoosh');
-        await esperar(t, q.tipo === 'vf' ? 350 : 700);
+        som.musica(relampago(q) ? 'relampago' : null);
+        som.efeito(relampago(q) ? 'zap' : 'whoosh');
+        await esperar(t, relampago(q) ? 350 : 700);
+      }
+      // Antes ou Depois: as duas coisas estão na tela; o Zé só pergunta na primeira
+      if (q.tipo === 'antesdepois') {
+        if (partida.perguntaIdx === 0) await falar(t, { ...fala('antesDepoisLeitura'), bolha: false });
+        else await esperar(t, 450);
+        partida.abrirRespostas(Date.now());
+        return;
       }
       if (q.tipo === 'memoria') {
         mudarCena({ humor: 'suspense' });
@@ -353,7 +369,28 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       let pista = -1;
       let tic = null;
       let respostas = partida.respostas.size;
+      let vez = null;
+      let tentativas = 0;
+      if (partida.campainha) {
+        som.efeito('sino');
+        if (partida.perguntaIdx === 0) falarSolto(t, fala('campainhaAbriu'));
+      }
       for (;;) {
+        // Mão na Campainha: plim quando alguém aperta, buzina quando erra
+        const c = partida.campainha;
+        if (c) {
+          if (c.tentativas.length > tentativas) {
+            tentativas = c.tentativas.length;
+            som.efeito(c.tentativas[tentativas - 1].valor == null ? 'tempo' : 'erro');
+            mudarCena({ humor: 'surpresa' });
+            falarSolto(t, fala('campainhaErrou'));
+          }
+          if (c.vez !== vez) {
+            vez = c.vez;
+            tic = null;
+            if (vez) { som.efeito('sino'); mudarCena({ humor: 'suspense' }); }
+          }
+        }
         if (q.tipo === 'pistas' && partida.pistaIdx !== pista) {
           pista = partida.pistaIdx;
           const anterior = partida.duelo?.tentativas[pista - 1];
@@ -372,7 +409,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
           som.efeito('resposta');
         }
         const resta = Math.ceil((partida.prazo - Date.now()) / 1000);
-        if (!partida.pausa && resta >= 1 && resta <= 5 && resta !== tic && q.tipo !== 'vf') {
+        if (!partida.pausa && resta >= 1 && resta <= 5 && resta !== tic && !relampago(q)) {
           tic = resta;
           som.efeito('tic');
         }
@@ -384,11 +421,11 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       if (partida.bomba && partida.resultado?.bomba) return BOMBA.revelando(t);
       const q = partida.pergunta;
       const r = partida.resultado;
-      const relampago = q.tipo === 'vf';
+      const rapida = relampago(q);
       descobrir();
-      if (!relampago) som.musica(null);
+      if (!rapida) som.musica(null);
       mudarCena({ detalhe: false, humor: 'suspense' });
-      if (relampago) {
+      if (rapida) {
         await esperar(t, 300);
       } else {
         som.efeito('tempo');
@@ -401,7 +438,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       const total = r.berlinda ? 1 : partida.desempate ? Object.keys(r.porJogador).length : partida.participantes().length;
       mudarCena({
         detalhe: true,
-        flash: relampago ? cena.flash : cena.flash + 1,
+        flash: rapida ? cena.flash : cena.flash + 1,
         humor: partida.desempate ? 'surpresa' : humorDoResultado(acertos, total),
       });
       som.efeito(acertos ? 'acerto' : 'erro');
@@ -427,17 +464,25 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         partida.avancar();
         return;
       }
-      if (relampago) {
-        if (!q.verdadeiro) {
+      if (rapida) {
+        if (q.tipo === 'vf' && !q.verdadeiro) {
           await falar(t, trecho(q, 'r', textoRevelacao(q)), { semVozMs: Math.min(4500, 1200 + (q.explicacao?.length ?? 0) * 30) });
         }
+        // Antes ou Depois: um respiro para ver os dois anos
+        if (q.tipo === 'antesdepois') await esperar(t, 1500);
         if (Object.values(r.porJogador).some((x) => x.sequencia === 3)) comentario = fala('sequenciaVF');
       } else {
         await falar(t, trecho(q, 'r', textoRevelacao(q)), { semVozMs: 1200 });
         if (q.tipo === 'estimativa') comentario = fala('maisPerto');
         else if (r.berlinda) comentario = fala(r.berlinda.acertou ? 'berlindaAcertou' : 'berlindaErrou');
         else if (r.duelo) comentario = fala(r.duelo.vencedor ? 'dueloAcertou' : 'dueloNinguem');
-        else {
+        else if (r.campainha) comentario = fala(r.campainha.vencedor ? 'campainhaAcertou' : 'campainhaNinguem');
+        else if (r.ultimo) {
+          const u = r.ultimo;
+          if (u.fim && u.campeoes.length) comentario = fala(u.campeoes.length > 1 ? 'ultimoVarios' : 'ultimoVencedor');
+          else if (u.todosErraram) comentario = fala('ultimoTodosErraram');
+          else if (u.eliminados.length) comentario = fala('ultimoCaiu');
+        } else {
           comentario = comentarioResultado(r, partida.participantes().length);
           const marcante = acertos === 0 || acertos === partida.participantes().length || acertos === 1;
           if (!marcante && Math.random() < 0.5) comentario = null;
@@ -445,14 +490,45 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       }
       // sem a tela de ranking a cada pergunta: o Zé avisa quando o líder muda
       const lider = partida.ranking()[0];
-      if (!comentario && !relampago && lider?.pontos > 0 && ultimoLider && lider.id !== ultimoLider) comentario = fala('liderMudou');
+      if (!comentario && !rapida && lider?.pontos > 0 && ultimoLider && lider.id !== ultimoLider) comentario = fala('liderMudou');
       if (lider?.pontos > 0) ultimoLider = lider.id;
       if (comentario) await falar(t, comentario);
-      const extra = !relampago && (q.curiosidade || q.explicacao);
+      const extra = !rapida && (q.curiosidade || q.explicacao);
       // um respiro a mais para ver o placar mudar de lugar
-      await esperar(t, extra ? Math.min(7000, Math.max(2800, extra.length * 45)) : (relampago ? 900 : 2300));
-      // no V ou F as frases emendam direto; o resto passa pela vinheta
-      if (!relampago || partida.ultimaDaRodada) await cobrir(t, 'corte', quadroDaTela(partida));
+      await esperar(t, extra ? Math.min(7000, Math.max(2800, extra.length * 45)) : (rapida ? 900 : 2300));
+      // no relâmpago as frases emendam direto; o resto passa pela vinheta (o roubo vem sem corte)
+      const vemRoubo = r.roubo && !r.roubo.feito;
+      if (!vemRoubo && (!rapida || partida.ultimaDaRodada)) await cobrir(t, 'corte', quadroDaTela(partida));
+      partida.avancar();
+    },
+
+    // Ladrão de Pontos: quem acertou mais rápido escolhe a vítima; depois, as moedas voam
+    async roubando(t) {
+      descobrir();
+      som.musica('misterio');
+      mudarCena({ detalhe: false, humor: 'piscando' });
+      partida.abrirRoubo(Date.now());
+      let aviso = null;
+      if (!partida.resultado.roubo.feito) {
+        aviso = falar(t, fala('rouboEscolha')).catch(() => {});
+        let tic = null;
+        while (!partida.resultado.roubo.feito) {
+          const resta = partida.prazo ? Math.ceil((partida.prazo - Date.now()) / 1000) : null;
+          if (!partida.pausa && resta != null && resta >= 1 && resta <= 5 && resta !== tic) {
+            tic = resta;
+            som.efeito('tic');
+          }
+          await esperar(t, PASSO);
+        }
+      }
+      await aviso; // não fala por cima do aviso
+      som.musica(null);
+      som.efeito('roubo');
+      mudarCena({ detalhe: true, humor: 'zoando', flash: cena.flash + 1 });
+      await esperar(t, 900);
+      await falar(t, fala(partida.resultado.roubo.automatico ? 'rouboSozinho' : 'rouboFeito'));
+      await esperar(t, 2000);
+      await cobrir(t, 'corte', quadroDaTela(partida));
       partida.avancar();
     },
 
@@ -487,7 +563,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       await esperar(t, 600);
       mudarCena({ animarRanking: true });
       ultimoLider = partida.ranking()[0]?.id ?? null;
-      await falar(t, fala('fimRodada'));
+      await falar(t, fala(partida.rodadaIdx >= partida.rodadas.length - 1 ? 'fimUltimaRodada' : 'fimRodada'));
       await esperar(t, 4300);
       await cobrir(t, 'quadro', quadroDepoisDoFimRodada(partida));
       partida.avancar();

@@ -3,9 +3,9 @@
 export const LETRAS = ['A', 'B', 'C', 'D'];
 const ORDINAIS = ['Primeira', 'Segunda', 'Terceira'];
 
-/** Perguntas geradas na hora (memória, conta) não têm áudio gravado. */
+/** Perguntas geradas na hora (memória, conta, Antes ou Depois) não têm áudio gravado. */
 export function temAudio(q) {
-  return Boolean(q.id) && !q.id.startsWith('gerada');
+  return Boolean(q.id) && !q.id.startsWith('gerada') && q.tipo !== 'antesdepois';
 }
 
 export function chaveAudio(q, parte = '') {
@@ -23,8 +23,14 @@ export function textoLeitura(q) {
     case 'vf': return q.afirmacao;
     case 'pistas': return `O tema é: ${q.tema}.`;
     case 'pensou': return `${q.tema}. O que a maioria vai escrever?`;
+    case 'antesdepois': return `O que veio primeiro: ${q.opcoes[0]}, ou ${q.opcoes[1]}?`;
     default: return q.enunciado;
   }
+}
+
+/** Antes ou Depois: os dois anos, para a revelação ("Telefone: 1876 · Cinema: 1895"). */
+export function textoAnos(q) {
+  return q.opcoes.map((o, i) => `${o}: ${q.anos[i]}`).join(' · ');
 }
 
 /** Pensou Igual: o que o apresentador diz ao mostrar os grupos. */
@@ -50,6 +56,7 @@ export function textoResposta(q) {
     case 'vf': return q.verdadeiro ? 'Verdadeiro' : 'Falso';
     case 'pistas': return q.resposta;
     case 'pensou': return q.grupos?.[0]?.[0] ?? '';
+    case 'antesdepois': return q.opcoes[q.correta];
     case 'ordenar': return q.itens.join(', ');
     default: return `${formatarNumero(q.resposta)}${q.unidade ? ` ${q.unidade}` : ''}`;
   }
@@ -62,6 +69,7 @@ export function textoValor(q, valor) {
     case 'multipla': case 'logica': case 'memoria': return `${LETRAS[valor]} · ${q.alternativas[valor]}`;
     case 'vf': return valor ? 'Verdadeiro' : 'Falso';
     case 'pistas': case 'pensou': return String(valor);
+    case 'antesdepois': return q.opcoes[valor] ?? '';
     case 'ordenar': return valor.map((i) => q.itens[i]).join(', ');
     default: return `${formatarNumero(valor)}${q.unidade ? ` ${q.unidade}` : ''}`;
   }
@@ -70,6 +78,7 @@ export function textoValor(q, valor) {
 export function textoRevelacao(q) {
   if (q.tipo === 'vf') return q.verdadeiro ? 'Verdadeiro!' : `Falso! ${q.explicacao ?? ''}`.trim();
   if (q.tipo === 'ordenar') return `A ordem certa é: ${q.itens.join(', ')}.`;
+  if (q.tipo === 'antesdepois') return `${q.opcoes[q.correta]} veio primeiro!`;
   if (q.tipo === 'multipla' || q.tipo === 'logica' || q.tipo === 'memoria') {
     return `A resposta certa é a ${LETRAS[q.correta]}: ${q.alternativas[q.correta]}!`;
   }

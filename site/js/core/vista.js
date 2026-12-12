@@ -1,6 +1,6 @@
 // O que cada celular precisa mostrar. A TV manda isto a cada mudança; o celular
 // só desenha. Nunca inclui a resposta certa antes da revelação.
-import { textoResposta, textoValor, formatarNumero } from './leitura.js';
+import { textoResposta, textoValor, formatarNumero, textoAnos } from './leitura.js';
 import { CATEGORIAS } from './conteudo.js';
 
 /** O texto que a TV mostra como pergunta (quem joga de longe lê no celular). */
@@ -9,6 +9,7 @@ function textoNaTela(q) {
     case 'multipla': return q.pergunta ?? q.enunciado;
     case 'vf': return q.afirmacao;
     case 'pensou': return q.tema;
+    case 'antesdepois': return q.criterio ? `O que veio primeiro? (${q.criterio.replace(/\.$/, '')})` : 'O que veio primeiro?';
     case 'pistas': return null; // o duelo manda tema e pistas à parte
     default: return q.enunciado ?? null;
   }
@@ -27,6 +28,7 @@ function controles(p, id, agora) {
     categoria: CATEGORIAS[q.categoria] ?? null,
   };
   if (['multipla', 'logica', 'memoria'].includes(q.tipo)) c.alternativas = q.alternativas.slice();
+  if (q.tipo === 'antesdepois') c.opcoes = q.opcoes.slice();
   // a sequência da memória só vai enquanto a TV ainda está mostrando
   if (q.tipo === 'memoria' && p.fase === 'lendo') c.sequencia = q.sequencia.slice();
   if (q.tipo === 'ordenar') c.itens = q.exibicao.map((i) => q.itens[i]);
@@ -109,6 +111,41 @@ export function vistaCelular(p, id, agora = 0) {
       erros: d.tentativas.filter((t) => !t.acertou).map((t) => ({ nome: p.jogador(t.id).nome, valor: t.valor })),
     };
   }
+  // Mão na Campainha: quem está respondendo, quem já errou e se eu ainda posso apertar
+  if (p.campainha && p.pergunta) {
+    const c = p.campainha;
+    const tentei = c.tentativas.find((t) => t.id === id);
+    const vez = c.vez ? p.jogador(c.vez) : null;
+    v.campainha = {
+      vez: vez ? { nome: vez.nome, personagem: vez.personagem } : null,
+      minhaVez: c.vez === id,
+      naFila: c.fila.includes(id),
+      tentei: Boolean(tentei),
+      podeApertar: p.fase === 'respondendo' && p.participantes().includes(id) && !tentei && c.vez !== id && !c.fila.includes(id),
+      erros: c.tentativas.filter((t) => !t.acertou).map((t) => ({ nome: p.jogador(t.id).nome, valor: t.valor })),
+    };
+  }
+  // Último de Pé: ainda estou na rodada? quantos sobram?
+  if (p.modo === 'ultimo' && p.vivos) {
+    v.ultimo = { vivo: p.vivos.includes(id), vivos: p.participantes().length, inicio: p.inicioUltimo };
+  }
+  // Ladrão de Pontos: quem rouba, os alvos (só para o ladrão) e, depois, quem foi roubado
+  const rb = p.resultado?.roubo;
+  if (p.fase === 'roubando' && rb) {
+    const l = p.jogador(rb.ladrao);
+    const vit = rb.vitima ? p.jogador(rb.vitima) : null;
+    v.roubo = {
+      ladrao: { nome: l.nome, personagem: l.personagem },
+      souLadrao: rb.ladrao === id,
+      alvos: rb.ladrao === id && !rb.feito ? rb.alvos.map((x) => ({ nome: p.jogador(x).nome, personagem: p.jogador(x).personagem, pontos: p.jogador(x).pontos })) : null,
+      feito: rb.feito,
+      vitima: vit ? { nome: vit.nome, personagem: vit.personagem } : null,
+      souVitima: rb.vitima === id,
+      valor: rb.valor,
+      automatico: Boolean(rb.automatico),
+      restanteMs: p.prazo != null ? Math.max(0, p.prazo - agora) : null,
+    };
+  }
   const fasePergunta = ['apostando', 'lendo', 'respondendo', 'revelando'].includes(p.fase);
   if (p.pergunta && fasePergunta) v.pergunta = controles(p, id, agora);
   // Aposta e Berlinda: o que o celular precisa para apostar e para lembrar a aposta
@@ -140,7 +177,13 @@ export function vistaCelular(p, id, agora = 0) {
       sorteadoAcertou: b ? b.acertou : null,
       respostaSorteado: doSorteado?.respondeu ? textoValor(q, doSorteado.valor) : null,
       // o comentário que a TV mostra depois da resposta
-      extra: q.tipo === 'vf' ? (q.verdadeiro ? null : q.explicacao ?? null) : (q.curiosidade || q.explicacao || null),
+      extra: q.tipo === 'vf' ? (q.verdadeiro ? null : q.explicacao ?? null)
+        : q.tipo === 'antesdepois' ? textoAnos(q) : (q.curiosidade || q.explicacao || null),
+      bonus: meu.bonus ?? 0,
+      eliminado: Boolean(p.resultado.ultimo?.eliminados.includes(id)),
+      campeaoUltimo: Boolean(p.resultado.ultimo?.campeoes.includes(id)),
+      apertou: Boolean(meu.apertou),
+      campainhaRodada: Boolean(p.resultado.campainha),
     };
     if (rb) {
       const quem = rb.estourou ? p.jogador(rb.estourou) : null;
@@ -155,7 +198,7 @@ export function vistaCelular(p, id, agora = 0) {
     }
   }
   // placar para quem está longe (o celular só mostra depois que a TV revela)
-  if (['revelando', 'ranking', 'fimRodada'].includes(p.fase)) {
+  if (['revelando', 'roubando', 'ranking', 'fimRodada'].includes(p.fase)) {
     v.placar = rank.map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos, eu: x.id === id }));
   }
   if (p.fase === 'podio') v.podio = rank.slice(0, 3).map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos }));

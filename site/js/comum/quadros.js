@@ -52,6 +52,26 @@ export const QUADROS = {
     slogan: 'Acerte o número e passe o balão antes que estoure!',
     cores: ['#3d0a14', '#ff4d6d', '#ffd23f'], musica: 'relampago', cenario: 'vf',
   },
+  campainha: {
+    nome: 'Mão na Campainha', linhas: ['Mão na', 'Campainha'], icone: 'sino',
+    slogan: 'Só responde quem apertar primeiro. Errou, perde ponto!',
+    cores: ['#3d1a00', '#ff9f1c', '#2ec4b6'], musica: 'coracao', cenario: 'multipla',
+  },
+  antesdepois: {
+    nome: 'Antes ou Depois', linhas: ['Antes ou', 'Depois'], icone: 'ampulheta',
+    slogan: 'O que veio primeiro? Responda rápido!',
+    cores: ['#0b3954', '#00b4d8', '#ffd166'], musica: 'relampago', cenario: 'raciocinio',
+  },
+  ultimo: {
+    nome: 'Último de Pé', linhas: ['Último', 'de Pé'], icone: 'pedestal',
+    slogan: 'Errou, está fora. Quem ficar de pé leva o bônus.',
+    cores: ['#2b0a3d', '#e63946', '#ffd23f'], musica: 'coracao', cenario: 'desempate',
+  },
+  ladrao: {
+    nome: 'Ladrão de Pontos', linhas: ['Ladrão de', 'Pontos'], icone: 'saco',
+    slogan: 'Acertou mais rápido? Escolha de quem roubar!',
+    cores: ['#16112b', '#8338ec', '#ffbe0b'], musica: 'misterio', cenario: 'podio',
+  },
   desempate: {
     nome: 'Desempate', linhas: ['Desempate'], icone: 'espadas',
     slogan: 'Empate no topo. Só um sai daqui campeão.',
@@ -111,6 +131,17 @@ const ICONES = {
   balao: html`<svg viewBox="0 0 100 110"><path d="M50 4 C25 4 12 24 12 44 C12 66 32 80 46 84 L42 92 H58 L54 84 C68 80 88 66 88 44 C88 24 75 4 50 4 Z" />
     <path d="M34 22 C27 28 24 36 24 44" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".6" />
     <path d="M50 92 C42 98 58 102 50 110" fill="none" stroke="currentColor" stroke-width="4" /></svg>`,
+  sino: html`<svg viewBox="0 0 100 100"><path d="M50 8 C47 8 45 10 45 13 V16 C31 19 23 31 23 46 V62 L14 74 H86 L77 62 V46 C77 31 69 19 55 16 V13 C55 10 53 8 50 8 Z" />
+    <circle cx="50" cy="84" r="9" /><path d="M33 40 C34 31 39 26 46 24" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".6" />
+    <path d="M10 30 C8 38 8 46 10 54 M90 30 C92 38 92 46 90 54" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" opacity=".7" /></svg>`,
+  ampulheta: html`<svg viewBox="0 0 100 100"><rect x="18" y="4" width="64" height="10" rx="4" /><rect x="18" y="86" width="64" height="10" rx="4" />
+    <path d="M26 14 H74 C74 34 58 42 54 50 C58 58 74 66 74 86 H26 C26 66 42 58 46 50 C42 42 26 34 26 14 Z" opacity=".45" />
+    <path d="M34 22 H66 C64 32 54 38 50 46 C46 38 36 32 34 22 Z M30 82 C32 70 44 64 50 58 C56 64 68 70 70 82 Z" /></svg>`,
+  pedestal: html`<svg viewBox="0 0 100 100"><circle cx="50" cy="15" r="10" /><path d="M38 30 H62 L66 58 H57 L55 74 H45 L43 58 H34 Z" />
+    <rect x="26" y="76" width="48" height="20" rx="3" /><path d="M14 92 l-8 -10 M86 92 l8 -10" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".6" /></svg>`,
+  saco: html`<svg viewBox="0 0 100 100"><path d="M38 6 H62 L56 22 H44 Z" /><path d="M42 24 H58 C80 34 92 54 88 74 C85 90 70 96 50 96 C30 96 15 90 12 74 C8 54 20 34 42 24 Z" />
+    <path d="M36 16 C42 22 58 22 64 16" fill="none" stroke="currentColor" stroke-width="6" />
+    <text x="50" y="78" text-anchor="middle" font-size="40" font-weight="900" fill="#fff">$</text></svg>`,
   trofeu: html`<svg viewBox="0 0 100 100"><path d="M27 8 H73 V30 C73 48 63 58 50 60 C37 58 27 48 27 30 Z" />
     <path d="M28 15 H12 C12 33 20 40 31 43 M72 15 H88 C88 33 80 40 69 43" fill="none" stroke="currentColor" stroke-width="7" />
     <rect x="44" y="59" width="12" height="17" /><rect x="31" y="75" width="38" height="10" rx="3" /><rect x="24" y="87" width="52" height="10" rx="3" /></svg>`,

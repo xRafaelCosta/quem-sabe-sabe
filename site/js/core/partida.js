@@ -12,13 +12,20 @@
 // Quem está com o balão chuta até acertar o valor exato (o jogo diz "mais" ou "menos");
 // acertou, o balão passa para o próximo com outra pergunta. O pavio é sorteado e secreto:
 // quando acaba, o balão estoura e quem está com ele perde pontos.
+// Mão na Campainha: múltipla escolha em que só quem aperta primeiro responde; errou (ou
+// demorou), perde pontos e a vez passa ao próximo da fila de quem apertou.
+// Último de Pé: quem erra sai da rodada; se todos erram, ninguém sai. O último leva o bônus.
+// Ladrão de Pontos: depois da resposta ("roubando"), quem acertou mais rápido rouba de alguém.
 import { IDS_PERSONAGENS } from './personagens.js';
-import { configDoPacote, normalizarConfig, tempoRespostaMs, tempoApostaMs, pavioMs } from './config.js';
+import {
+  configDoPacote, normalizarConfig, tempoRespostaMs, tempoApostaMs, pavioMs, segundosMs,
+  TEMPO_CAMPAINHA, TEMPO_REABRE_CAMPAINHA, TEMPO_VEZ_CAMPAINHA, TEMPO_ROUBO,
+} from './config.js';
 import { montarRodadas, perguntaDesempate } from './selecao.js';
 import { confereTexto, lerNumero, ordemCerta, agruparRespostas } from './respostas.js';
 import {
   PONTOS, pontosVelocidade, bonusSequencia, pontosPistas, pontosVF, pontosEstimativa, erroRelativo,
-  opcoesAposta, resultadoAposta, pontosPensou, perdaEstouro,
+  opcoesAposta, resultadoAposta, pontosPensou, perdaEstouro, perdaLimitada,
 } from './pontuacao.js';
 import { embaralhar } from './aleatorio.js';
 
@@ -62,6 +69,10 @@ export class Partida {
     this.bomba = null;
     this.ordemBomba = [];
     this.vezBomba = 0;
+    this.campainha = null;
+    this.vivos = null;
+    this.inicioUltimo = 0;
+    this.ultimaVitima = null;
     this.versao = 0;
   }
 
@@ -92,6 +103,7 @@ export class Partida {
     if (this.duelo) return this.duelo.ids.slice();
     if (this.bomba) return this.bomba.dono ? [this.bomba.dono] : [];
     if (this.sorteado) return [this.sorteado];
+    if (this.modo === 'ultimo' && this.vivos) return this.vivos.filter((id) => this.jogadores.get(id)?.ativo);
     return this.ativos();
   }
 
@@ -246,6 +258,8 @@ export class Partida {
     this.duracao = null;
     this.duelo = null;
     this.bomba = null;
+    this.campainha = this.modo === 'campainha' && pergunta.tipo === 'multipla'
+      ? { fila: [], vez: null, tentativas: [] } : null;
     if (this.modo === 'berlinda') this.sorteado = this.sortearBerlinda();
     if (pergunta.tipo === 'bomba') {
       this.bomba = this.montarBalao(pergunta);
@@ -388,7 +402,7 @@ export class Partida {
     if (this.fase !== 'lendo') return false;
     if (this.bomba) return this.acenderPavio(agora);
     this.abertura = agora;
-    this.duracao = this.limiteMs();
+    this.duracao = this.campainha ? segundosMs(TEMPO_CAMPAINHA, this.config.tempo) : this.limiteMs();
     this.prazo = agora + this.duracao;
     this.pistaIdx = 0;
     if (this.duelo) this.duelo.vez = 0;
@@ -487,6 +501,7 @@ export class Partida {
     const q = this.pergunta;
     if (ESCOLHA.has(q.tipo)) return Number.isInteger(valor) && valor >= 0 && valor <= 3 ? valor : undefined;
     if (q.tipo === 'vf') return typeof valor === 'boolean' ? valor : undefined;
+    if (q.tipo === 'antesdepois') return valor === 0 || valor === 1 ? valor : undefined;
     if (q.tipo === 'pistas' || q.tipo === 'pensou') {
       const s = String(valor ?? '').trim().slice(0, 40);
       return s ? s : undefined;
@@ -509,6 +524,7 @@ export class Partida {
     if (!this.participantes().includes(id)) return { ok: false, erro: 'nao-participa' };
     if (this.duelo) return this.responderDuelo(id, valor, agora);
     if (this.bomba) return this.responderBomba(id, valor, agora);
+    if (this.campainha) return this.responderCampainha(id, valor, agora);
     if (this.respostas.has(id)) return { ok: false, erro: 'ja-respondeu' };
     const v = this.lerValor(valor);
     if (v === undefined) return { ok: false, erro: 'invalido' };
@@ -545,12 +561,138 @@ export class Partida {
     this.mudou();
   }
 
+  // ------------------------------------------------------------ Mão na Campainha
+
+  /** Aperta a campainha. O primeiro responde; quem aperta enquanto outro responde entra na fila. */
+  apertar(id, agora) {
+    const c = this.campainha;
+    if (!c || this.fase !== 'respondendo' || this.pausa) return { ok: false, erro: 'fora-de-hora' };
+    if (!this.participantes().includes(id)) return { ok: false, erro: 'nao-participa' };
+    if (c.vez === id || c.fila.includes(id) || c.tentativas.some((t) => t.id === id)) return { ok: false, erro: 'ja-apertou' };
+    c.fila.push(id);
+    if (!c.vez) this.darVez(agora);
+    this.mudou();
+    return { ok: true, vez: c.vez === id };
+  }
+
+  /** O próximo da fila (que está na sala) responde; sem fila, a campainha reabre por uns segundos. */
+  darVez(agora) {
+    const c = this.campainha;
+    c.fila = c.fila.filter((x) => this.jogadores.get(x)?.conectado);
+    c.vez = c.fila.shift() ?? null;
+    this.duracao = segundosMs(c.vez ? TEMPO_VEZ_CAMPAINHA : TEMPO_REABRE_CAMPAINHA, this.config.tempo);
+    this.prazo = agora + this.duracao;
+  }
+
+  /** Todos os que estão na sala já tentaram: não sobra ninguém para apertar. */
+  campainhaEsgotada() {
+    const c = this.campainha;
+    return this.participantes()
+      .filter((x) => this.jogadores.get(x).conectado)
+      .every((x) => c.tentativas.some((t) => t.id === x));
+  }
+
+  responderCampainha(id, valor, agora) {
+    const c = this.campainha;
+    if (id !== c.vez) return { ok: false, erro: 'nao-e-sua-vez' };
+    const v = this.lerValor(valor);
+    if (v === undefined) return { ok: false, erro: 'invalido' };
+    const acertou = v === this.pergunta.correta;
+    c.tentativas.push({ id, valor: v, acertou });
+    c.vez = null;
+    if (acertou || this.campainhaEsgotada()) this.fecharRespostas(agora);
+    else { this.darVez(agora); this.mudou(); }
+    return { ok: true, acertou, fechou: this.fase === 'revelando' };
+  }
+
+  /** Mão na Campainha: quem acertou ganha; cada um que apertou e errou (ou demorou) perde. */
+  fecharCampainha() {
+    const c = this.campainha;
+    const dobro = this.rodada?.dobro;
+    const certa = c.tentativas.find((t) => t.acertou) ?? null;
+    const porJogador = {};
+    for (const id of this.participantes()) {
+      const j = this.jogadores.get(id);
+      const t = c.tentativas.find((x) => x.id === id);
+      let pontos = 0;
+      if (t?.acertou) pontos = PONTOS.campainhaAcerto * (dobro ? 2 : 1);
+      else if (t) pontos = -perdaLimitada(PONTOS.campainhaErro, j.pontos, dobro) || 0; // sem "−0"
+      j.pontos += pontos;
+      porJogador[id] = {
+        respondeu: t?.valor != null, valor: t?.valor ?? null, acertou: Boolean(t?.acertou), pontos, apertou: Boolean(t), sequencia: j.sequencia,
+      };
+    }
+    const distribuicao = [0, 0, 0, 0];
+    for (const t of c.tentativas) if (t.valor != null) distribuicao[t.valor] += 1;
+    this.resultado = {
+      porJogador, distribuicao, maisPerto: [], berlinda: null,
+      campainha: { tentativas: c.tentativas.map((t) => ({ ...t })), vencedor: certa?.id ?? null },
+    };
+    c.vez = null;
+    c.fila = [];
+    this.prazo = null;
+    this.duracao = null;
+    this.fase = 'revelando';
+    this.mudou();
+    return true;
+  }
+
+  // ------------------------------------------------------------ Ladrão de Pontos
+
+  /** O ladrão tem alguns segundos para escolher de quem roubar. */
+  abrirRoubo(agora) {
+    const r = this.resultado?.roubo;
+    if (this.fase !== 'roubando' || this.prazo != null || !r || r.feito) return false;
+    this.duracao = segundosMs(TEMPO_ROUBO, this.config.tempo);
+    this.prazo = agora + this.duracao;
+    this.mudou();
+    return true;
+  }
+
+  /** O ladrão escolhe a vítima pela posição dela na lista de alvos. */
+  roubar(id, alvo) {
+    const r = this.resultado?.roubo;
+    if (this.fase !== 'roubando' || this.pausa || !r || r.feito) return { ok: false, erro: 'fora-de-hora' };
+    if (id !== r.ladrao) return { ok: false, erro: 'nao-e-sua-vez' };
+    const vitima = r.alvos[alvo];
+    if (!vitima) return { ok: false, erro: 'invalido' };
+    this.executarRoubo(vitima);
+    return { ok: true };
+  }
+
+  executarRoubo(vitima) {
+    const r = this.resultado.roubo;
+    const v = this.jogadores.get(vitima);
+    const valor = perdaLimitada(PONTOS.roubo, v.pontos, this.rodada?.dobro);
+    v.pontos -= valor;
+    this.jogadores.get(r.ladrao).pontos += valor;
+    Object.assign(r, { vitima, valor, feito: true });
+    this.ultimaVitima = vitima;
+    this.prazo = null;
+    this.duracao = null;
+    this.mudou();
+  }
+
+  /** Acabou o tempo (ou o diretor pulou): o jogo rouba de quem tem mais pontos. */
+  roubarSozinho() {
+    const r = this.resultado?.roubo;
+    if (!r || r.feito) return false;
+    const vitima = r.alvos.slice().sort((a, b) => this.jogadores.get(b).pontos - this.jogadores.get(a).pontos)[0];
+    r.automatico = true;
+    this.executarRoubo(vitima);
+    return true;
+  }
+
   /** Chamar a cada ~200 ms na TV: fecha quando acaba o tempo (no duelo, passa a vez). */
   tique(agora) {
     if (this.pausa) return false;
     if (this.fase === 'apostando') {
       if (this.prazo == null || agora < this.prazo) return false;
       return this.fecharApostas();
+    }
+    if (this.fase === 'roubando') {
+      if (this.prazo == null || agora < this.prazo) return false;
+      return this.roubarSozinho();
     }
     if (this.fase !== 'respondendo') return false;
     if (this.bomba) {
@@ -569,6 +711,17 @@ export class Partida {
       return false;
     }
     if (agora < this.prazo) return false;
+    if (this.campainha) {
+      const c = this.campainha;
+      if (!c.vez) return this.fecharRespostas(agora);
+      // apertou e não respondeu a tempo: conta como erro e a vez passa
+      c.tentativas.push({ id: c.vez, valor: null, acertou: false });
+      c.vez = null;
+      if (this.campainhaEsgotada()) return this.fecharRespostas(agora);
+      this.darVez(agora);
+      this.mudou();
+      return true;
+    }
     if (this.duelo) {
       this.duelo.tentativas.push({ id: this.daVez, valor: null, pista: this.duelo.vez, acertou: false });
       this.proximaVez(agora);
@@ -587,6 +740,8 @@ export class Partida {
         return { acertou: r.valor === q.correta, base: pontosVelocidade(r.ms, limite) };
       case 'vf':
         return { acertou: r.valor === q.verdadeiro, base: 0 };
+      case 'antesdepois':
+        return { acertou: r.valor === q.correta, base: 0 };
       case 'pistas':
         return { acertou: confereTexto(r.valor, [q.resposta, ...(q.aceitas ?? [])]), base: pontosPistas(r.pistaIdx) };
       case 'ordenar':
@@ -613,6 +768,7 @@ export class Partida {
       const i = rank.indexOf(j.id);
       j.posicaoAntes = i === -1 ? null : i;
     }
+    if (this.campainha) return this.fecharCampainha();
     if (q.tipo === 'pensou' && !this.desempate) return this.fecharPensou(ids);
     if (this.duelo) return this.fecharDuelo();
     const modo = this.modo;
@@ -642,7 +798,9 @@ export class Partida {
         pontos = resultadoAposta(this.apostas.get(id) ?? 0, acertou, j.pontos);
       } else if (modo === 'berlinda') {
         pontos = acertou ? PONTOS.berlindaSorteado : 0;
-      } else if (q.tipo === 'vf') {
+      } else if (modo === 'ultimo') {
+        pontos = acertou ? PONTOS.ultimoSobreviveu : 0;
+      } else if (q.tipo === 'vf' || q.tipo === 'antesdepois') {
         j.sequenciaVF = acertou ? j.sequenciaVF + 1 : 0;
         pontos = acertou ? pontosVF(j.sequenciaVF) : 0;
       } else if (q.tipo === 'estimativa') {
@@ -663,9 +821,39 @@ export class Partida {
         acertou,
         pontos,
         maisPerto: maisPerto.includes(id),
-        sequencia: q.tipo === 'vf' ? j.sequenciaVF : j.sequencia,
+        sequencia: q.tipo === 'vf' || q.tipo === 'antesdepois' ? j.sequenciaVF : j.sequencia,
         aposta: modo === 'aposta' ? (this.apostas.get(id) ?? 0) : null,
       };
+    }
+
+    // Último de Pé: quem errou sai (se todos erraram, ninguém sai); o último leva o bônus
+    let ultimo = null;
+    if (modo === 'ultimo' && this.vivos && !this.desempate) {
+      const todosErraram = !ids.some((id) => porJogador[id].acertou);
+      const eliminados = todosErraram ? [] : ids.filter((id) => !porJogador[id].acertou);
+      this.vivos = this.vivos.filter((id) => !eliminados.includes(id));
+      const vivos = this.participantes();
+      const fim = (this.inicioUltimo >= 2 && vivos.length <= 1) || this.perguntaIdx >= this.rodada.perguntas.length - 1;
+      const campeoes = fim ? vivos : [];
+      const bonus = PONTOS.ultimoBonus * (this.rodada?.dobro ? 2 : 1);
+      for (const id of campeoes) {
+        this.jogadores.get(id).pontos += bonus;
+        porJogador[id].pontos += bonus;
+        porJogador[id].bonus = bonus;
+      }
+      ultimo = { eliminados, vivos, todosErraram, fim, campeoes };
+    }
+
+    // Ladrão de Pontos: quem acertou mais rápido rouba de alguém que tem pontos
+    let roubo = null;
+    if (modo === 'ladrao' && !this.desempate) {
+      const ladrao = ids.filter((id) => porJogador[id].acertou).sort((a, b) => porJogador[a].ms - porJogador[b].ms)[0];
+      if (ladrao) {
+        let alvos = this.ativos().filter((id) => id !== ladrao && this.jogadores.get(id).pontos > 0);
+        // ninguém é roubado duas vezes seguidas (se houver outra opção)
+        if (alvos.length > 1) alvos = alvos.filter((id) => id !== this.ultimaVitima);
+        if (alvos.length) roubo = { ladrao, alvos, vitima: null, valor: 0, feito: false };
+      }
     }
 
     // Berlinda: quem apostou no que aconteceu com o sorteado ganha
@@ -689,11 +877,11 @@ export class Partida {
     }
 
     let distribuicao = null;
-    if (ESCOLHA.has(q.tipo) || q.tipo === 'vf') {
-      distribuicao = q.tipo === 'vf' ? { true: 0, false: 0 } : [0, 0, 0, 0];
+    if (ESCOLHA.has(q.tipo) || q.tipo === 'vf' || q.tipo === 'antesdepois') {
+      distribuicao = q.tipo === 'vf' ? { true: 0, false: 0 } : q.tipo === 'antesdepois' ? [0, 0] : [0, 0, 0, 0];
       for (const r of this.respostas.values()) distribuicao[r.valor] += 1;
     }
-    this.resultado = { porJogador, distribuicao, maisPerto, berlinda };
+    this.resultado = { porJogador, distribuicao, maisPerto, berlinda, ultimo, roubo };
     this.prazo = null;
     this.duracao = null;
     this.fase = 'revelando';
@@ -763,6 +951,7 @@ export class Partida {
   }
 
   get ultimaDaRodada() {
+    if (this.modo === 'ultimo' && this.resultado?.ultimo?.fim) return true;
     return this.perguntaIdx >= (this.rodada?.perguntas.length ?? 0) - 1;
   }
 
@@ -771,13 +960,25 @@ export class Partida {
     switch (this.fase) {
       case 'aberturaRodada':
         this.perguntaIdx = 0;
+        if (this.rodada.tipo === 'ultimo') {
+          this.vivos = this.ativos().filter((id) => this.jogadores.get(id).conectado);
+          this.inicioUltimo = this.vivos.length;
+        }
         this.carregar(this.rodada.perguntas[0]);
         break;
       // o placar ao vivo fica na tela: o ranking inteiro só aparece no fim da rodada
       case 'revelando':
-        if (this.desempate) this.fase = 'podio';
-        else if (this.ultimaDaRodada) this.fase = 'fimRodada';
-        else { this.perguntaIdx += 1; this.carregar(this.rodada.perguntas[this.perguntaIdx]); }
+        // Ladrão de Pontos: antes da próxima pergunta, o roubo
+        if (this.resultado?.roubo && !this.resultado.roubo.feito) {
+          this.fase = 'roubando';
+          this.prazo = null;
+          break;
+        }
+        this.seguir();
+        break;
+      case 'roubando':
+        if (!this.resultado?.roubo?.feito) return false;
+        this.seguir();
         break;
       case 'ranking':
         this.perguntaIdx += 1;
@@ -793,6 +994,9 @@ export class Partida {
           this.ordemDuelo = [];
           this.bomba = null;
           this.ordemBomba = [];
+          this.campainha = null;
+          this.vivos = null;
+          this.ultimaVitima = null;
           this.ativarTodos();
           this.fase = 'aberturaRodada';
         } else {
@@ -804,6 +1008,13 @@ export class Partida {
     }
     this.mudou();
     return true;
+  }
+
+  /** Depois da resposta: próxima pergunta, fim da rodada ou (no desempate) o pódio. */
+  seguir() {
+    if (this.desempate) this.fase = 'podio';
+    else if (this.ultimaDaRodada) this.fase = 'fimRodada';
+    else { this.perguntaIdx += 1; this.carregar(this.rodada.perguntas[this.perguntaIdx]); }
   }
 
   /** Ids empatados no 1º lugar (dois ou mais, com pontos); vazio se não há empate. */
@@ -834,6 +1045,7 @@ export class Partida {
     if (id !== this.diretor) return { ok: false, erro: 'nao-pode' };
     if (this.pausa) this.retomar(id, agora);
     if (this.fase === 'apostando') return { ok: this.fecharApostas() };
+    if (this.fase === 'roubando' && !this.resultado?.roubo?.feito) return { ok: this.roubarSozinho() };
     if (this.fase === 'lendo') this.abrirRespostas(agora);
     if (this.fase === 'respondendo') { this.fecharRespostas(agora); return { ok: true }; }
     return { ok: this.avancar() };
@@ -883,6 +1095,7 @@ export class Partida {
       desempate: null, pausa: null, numeroPergunta: 0,
       apostas: new Map(), sorteado: null, filaBerlinda: [], ultimoSorteado: null, duracao: null,
       duelo: null, ordemDuelo: [], bomba: null, ordemBomba: [], vezBomba: 0,
+      campainha: null, vivos: null, inicioUltimo: 0, ultimaVitima: null,
     });
     this.mudou();
     return { ok: true };

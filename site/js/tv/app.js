@@ -70,8 +70,12 @@ function Cenario({ q }) {
   </div>`;
 }
 
+// os quadros novos reaproveitam a cenografia de um parecido
+const CENOGRAFIA_DE = { campainha: 'multipla', antesdepois: 'raciocinio', ultimo: 'desempate', ladrao: 'aposta' };
+
 /** Elementos de cenário de cada quadro, atrás do conteúdo e longe do centro. */
-function Cenografia({ q }) {
+function Cenografia({ q: quadro }) {
+  const q = CENOGRAFIA_DE[quadro] ?? quadro;
   switch (q) {
     case 'multipla':
       return html`<div class="cenografia cg-multipla" key=${q}>
@@ -148,7 +152,7 @@ function plano() {
   switch (partida.fase) {
     case 'aberturaRodada': return 'abertura';
     case 'apostando': case 'lendo': return 'leitura';
-    case 'respondendo': return 'resposta';
+    case 'respondendo': case 'roubando': return 'resposta';
     case 'revelando': return c.detalhe ? 'revela' : 'suspense';
     case 'ranking': case 'fimRodada': return 'placar';
     case 'podio': return c.podioPasso >= 3 ? 'campeao' : 'podio';
@@ -264,7 +268,7 @@ function AberturaRodada() {
 // ------------------------------------------------------------ pergunta
 
 function Cronometro() {
-  if (!['respondendo', 'apostando'].includes(partida.fase) || partida.prazo == null) return html`<div class="cronometro parado"></div>`;
+  if (!['respondendo', 'apostando', 'roubando'].includes(partida.fase) || partida.prazo == null) return html`<div class="cronometro parado"></div>`;
   const agora = partida.pausa ? partida.pausa.inicio : Date.now();
   const resta = Math.max(0, partida.prazo - agora);
   const seg = Math.ceil(resta / 1000);
@@ -323,6 +327,20 @@ function VerdadeiroFalso({ q, revelado }) {
       <div class=${`vf-op falso ${classe(false)}`}><span>Falso</span>${revelado ? html`<${Marcaram} valor=${false} />` : ''}</div>
     </div>
     ${revelado && !q.verdadeiro && q.explicacao ? html`<div class="explicacao">${q.explicacao}</div>` : ''}`;
+}
+
+/** Antes ou Depois: as duas cartas; na revelação aparecem os anos. */
+function AntesDepois({ q, revelado }) {
+  return html`<div class="ad-titulo">O que veio primeiro?${q.criterio ? html`<small>${q.criterio}</small>` : ''}</div>
+    <div class="ad-cartas">
+      ${q.opcoes.map((o, i) => html`<div class=${`ad-carta c${i} ${revelado ? (i === q.correta ? 'certa' : 'errada') : ''}`} key=${i}>
+        <span class="ad-texto">${o}</span>
+        ${revelado ? html`<b class="ad-ano">${q.anos[i]}</b>` : ''}
+        ${revelado ? html`<${Marcaram} valor=${i} />` : ''}
+        ${revelado && i === q.correta ? html`<i class="selo-certo">✔</i>` : ''}
+      </div>`)}
+      <span class="ad-ou">ou</span>
+    </div>`;
 }
 
 function Pistas({ q, revelado }) {
@@ -408,11 +426,16 @@ function Numero({ q, revelado }) {
 
 /** Na revelação, o que cada um respondeu, embaixo do personagem. */
 function RespostaJogador({ q, r }) {
+  if (partida.resultado?.campainha) {
+    if (!r?.apertou) return html`<span class="faixa-resp nada">não apertou</span>`;
+    if (!r.respondeu) return html`<span class="faixa-resp nada">demorou</span>`;
+  }
   if (!r?.respondeu) return html`<span class="faixa-resp nada">não respondeu</span>`;
   const certo = r.acertou || r.pontos > 0 || r.maisPerto ? 'certa' : 'errada';
   if (['multipla', 'logica', 'memoria'].includes(q.tipo)) {
     return html`<span class=${`faixa-resp letra ${certo}`} style=${`--cor:${CORES_RESPOSTA[r.valor]}`}>${LETRAS[r.valor]}</span>`;
   }
+  if (q.tipo === 'antesdepois') return html`<span class=${`faixa-resp ${certo}`}>${r.valor === 0 ? '◀' : '▶'}</span>`;
   if (q.tipo === 'ordenar') {
     // a ordem que a pessoa tocou, pelo número de cada item na ordem certa
     return html`<span class=${`faixa-resp ordem ${certo}`}>${r.valor.map((i, k) => html`<b class=${i === k ? 'ok' : ''}>${i + 1}</b>`)}</span>`;
@@ -422,9 +445,13 @@ function RespostaJogador({ q, r }) {
 
 /** Os jogadores embaixo da pergunta: balançam, pulam ao responder e reagem na revelação. */
 function Faixa() {
-  const ids = partida.participantes();
+  const respondem = partida.participantes();
+  // Último de Pé: quem caiu continua na faixa, apagado
+  const ids = partida.modo === 'ultimo' && partida.vivos && !partida.desempate ? partida.ativos() : respondem;
   const revelado = partida.fase === 'revelando' && roteiro.cena.detalhe;
   const res = partida.resultado?.porJogador;
+  const c = partida.campainha;
+  const u = partida.resultado?.ultimo;
   // com pouca gente os personagens aparecem maiores
   const tam = ids.length <= 4 ? 156 : ids.length <= 8 ? 122 : ids.length <= 12 ? 90 : 72;
   return html`<div class="faixa" style=${`--tam:${tam}px`}>
@@ -433,19 +460,76 @@ function Faixa() {
       const r = res?.[id];
       // no desempate não há pontos: comemora quem chegou mais perto
       const feliz = r && (r.acertou || r.pontos > 0 || (partida.desempate && r.maisPerto));
-      const estado = revelado
+      // caiu numa pergunta anterior (não está entre os vivos nem foi eliminado agora)
+      const caiu = ids !== respondem && !respondem.includes(id) && !(revelado && u?.eliminados.includes(id));
+      let estado = revelado
         ? (feliz ? 'acertou' : r?.respondeu ? 'errou' : 'nao')
         : (partida.respostas.has(id) ? 'respondeu' : 'esperando');
+      if (c && !revelado) {
+        estado = c.vez === id ? 'vez' : c.tentativas.some((x) => x.id === id) ? 'errou'
+          : c.fila.includes(id) ? 'fila' : 'esperando';
+      }
+      if (caiu) estado = 'caiu';
       return html`<div class=${`faixa-j ${estado} ${j.conectado ? '' : 'fora'}`} key=${id} style=${defasagem(k)}>
-        <${Avatar} id=${j.personagem} tamanho=${`${tam}px`} figura humor=${revelado ? (feliz ? 'acertou' : 'errou') : null} />
+        <${Avatar} id=${j.personagem} tamanho=${`${tam}px`} figura humor=${revelado && !caiu ? (feliz ? 'acertou' : 'errou') : null} />
         ${estado === 'respondeu' ? html`<i class="faixa-ok">✔</i>` : ''}
+        ${estado === 'vez' ? html`<i class="faixa-sino"><${IconeQuadro} q="campainha" /></i>` : ''}
+        ${caiu ? html`<i class="faixa-caiu">fora</i>` : ''}
+        ${revelado && u?.eliminados.includes(id) ? html`<i class="faixa-caiu agora">caiu!</i>` : ''}
+        ${revelado && u?.campeoes.includes(id) ? html`<i class="faixa-coroa">${COROA}</i>` : ''}
         <span class="faixa-nome">${j.nome}</span>
         ${partida.modo === 'aposta' && partida.apostas.has(id) ? html`<span class="faixa-aposta">🪙 ${pontos(partida.apostas.get(id))}</span>` : ''}
         ${revelado && r && !partida.desempate ? html`<span class=${`faixa-pts ${r.pontos < 0 ? 'perda' : ''}`}>${comSinal(r.pontos)}</span>` : ''}
-        ${revelado ? html`<${RespostaJogador} q=${partida.pergunta} r=${r} />` : ''}
+        ${revelado && !caiu ? html`<${RespostaJogador} q=${partida.pergunta} r=${r} />` : ''}
       </div>`;
     })}
-    ${partida.fase === 'respondendo' ? html`<div class="faixa-cont">${partida.respostas.size}/${ids.length}</div>` : ''}
+    ${partida.fase === 'respondendo' && !c ? html`<div class="faixa-cont">${partida.respostas.size}/${respondem.length}</div>` : ''}
+    ${partida.modo === 'ultimo' && partida.vivos && !partida.desempate
+      ? html`<div class="faixa-depe"><b>${respondem.length}</b> de pé</div>` : ''}
+  </div>`;
+}
+
+/** Mão na Campainha: quem está com a vez (ou o convite para apertar). */
+function AvisoCampainha() {
+  const c = partida.campainha;
+  if (!c || partida.fase !== 'respondendo') return null;
+  const vez = c.vez ? partida.jogador(c.vez) : null;
+  return html`<div class=${`aviso-campainha ${vez ? 'com-vez' : ''}`} key=${c.vez ?? 'livre'}>
+    <span class="aviso-sino"><${IconeQuadro} q="campainha" /></span>
+    ${vez ? html`<span><b>${vez.nome}</b> apertou! Valendo…</span>`
+      : html`<span>${c.tentativas.length ? 'Campainha livre de novo!' : 'Quem sabe, aperta a campainha!'}</span>`}
+  </div>`;
+}
+
+/** Ladrão de Pontos: quem acertou mais rápido escolhe de quem roubar; as moedas voam. */
+function TelaRoubo() {
+  const r = partida.resultado.roubo;
+  const ladrao = partida.jogador(r.ladrao);
+  return html`<div class=${`tela-roubo ${r.feito ? 'feito' : ''}`}>
+    <${Cronometro} />
+    <h1 class="titulo">${r.feito ? 'Roubado!' : html`<b>${ladrao.nome}</b> vai roubar!`}</h1>
+    <div class="roubo-palco">
+      <div class="roubo-ladrao">
+        <${Avatar} id=${ladrao.personagem} tamanho="230px" figura humor=${r.feito ? 'acertou' : null} />
+        <span class="roubo-saco"><${IconeQuadro} q="ladrao" /></span>
+        <span class="roubo-nome">${ladrao.nome}</span>
+        ${r.feito ? html`<span class="roubo-valor ganho">+${pontos(r.valor)}</span>` : ''}
+      </div>
+      <div class="roubo-alvos">
+        ${r.alvos.map((id, k) => {
+          const j = partida.jogador(id);
+          const vitima = r.vitima === id;
+          return html`<div class=${`roubo-alvo ${r.feito ? (vitima ? 'vitima' : 'salvo') : ''}`} key=${id} style=${defasagem(k)}>
+            <${Avatar} id=${j.personagem} tamanho="120px" figura humor=${vitima ? 'errou' : null} />
+            <span class="roubo-nome">${j.nome}</span>
+            <span class="roubo-pts">${pontos(j.pontos)}</span>
+            ${vitima ? html`<span class="roubo-valor perda">−${pontos(r.valor)}</span>` : ''}
+            ${vitima ? [0, 1, 2, 3, 4].map((i) => html`<i class="moeda" style=${`--m:${i}`}></i>`) : ''}
+          </div>`;
+        })}
+      </div>
+    </div>
+    <p class="roubo-dica">${r.feito ? (r.automatico ? 'Demorou? O Zé escolheu: roubou de quem tinha mais.' : '') : 'Escolha no celular de quem roubar.'}</p>
   </div>`;
 }
 
@@ -788,11 +872,12 @@ function TelaPergunta() {
   else if (q.tipo === 'multipla' || q.tipo === 'logica') {
     corpo = html`<${Enunciado} texto=${q.pergunta ?? q.enunciado} /><${Alternativas} q=${q} revelado=${revelado} />`;
   } else if (q.tipo === 'vf') corpo = html`<${VerdadeiroFalso} q=${q} revelado=${revelado} />`;
+  else if (q.tipo === 'antesdepois') corpo = html`<${AntesDepois} q=${q} revelado=${revelado} />`;
   else if (q.tipo === 'pistas') corpo = html`<${Pistas} q=${q} revelado=${revelado} />`;
   else if (q.tipo === 'pensou') corpo = html`<${PensouIgual} q=${q} revelado=${revelado} />`;
   else if (q.tipo === 'ordenar') corpo = html`<${Ordenar} q=${q} revelado=${revelado} />`;
   else corpo = html`<${Numero} q=${q} revelado=${revelado} />`;
-  const extra = revelado && q.tipo !== 'vf' ? (q.curiosidade || q.explicacao) : null;
+  const extra = revelado && q.tipo !== 'vf' && q.tipo !== 'antesdepois' ? (q.curiosidade || q.explicacao) : null;
   return html`<div class=${`tela-pergunta tipo-${q.tipo} ${revelado ? 'revelado' : ''}`}>
     <div class="pergunta-cabecalho">
       ${partida.desempate ? html`<span class="chip ouro">Desempate</span><${Duelo} />` : ''}
@@ -800,7 +885,7 @@ function TelaPergunta() {
       ${partida.desempate ? '' : html`<${PlacarAoVivo} />`}
     </div>
     <${Cronometro} />
-    <div class="pergunta-corpo">${corpo}${extra ? html`<div class="curiosidade">💡 ${extra}</div>` : ''}</div>
+    <div class="pergunta-corpo">${corpo}${extra ? html`<div class="curiosidade">💡 ${extra}</div>` : ''}<${AvisoCampainha} /></div>
     ${partida.modo === 'berlinda' && partida.sorteado ? html`<${PainelBerlinda} />`
       : partida.duelo ? html`<${PainelDuelo} />` : html`<${Faixa} />`}
   </div>`;
@@ -903,6 +988,7 @@ function Tela() {
     case 'lendo': case 'respondendo': case 'revelando':
       if (partida.bomba) return html`<${TelaBomba} key=${`b-${partida.numeroPergunta}`} />`;
       return html`<${TelaPergunta} key=${`p-${partida.numeroPergunta}`} />`;
+    case 'roubando': return html`<${TelaRoubo} key=${`roubo-${partida.numeroPergunta}`} />`;
     case 'ranking': return html`<${TelaRanking} key=${`r-${partida.numeroPergunta}`} />`;
     case 'fimRodada': return html`<${TelaFimRodada} key=${`f-${partida.rodadaIdx}`} />`;
     case 'podio': return html`<${Podio} />`;
@@ -915,7 +1001,7 @@ function App() {
   useEffect(() => { redesenhar = () => setN((n) => n + 1); }, []);
   const q = quadroDaTela(partida);
   const tenso = partida.fase === 'respondendo' && !partida.pausa && partida.prazo
-    && partida.prazo - Date.now() < 5000 && partida.pergunta?.tipo !== 'vf';
+    && partida.prazo - Date.now() < 5000 && !['vf', 'antesdepois'].includes(partida.pergunta?.tipo);
   const classes = ['palco', `fase-${partida.fase}`, `plano-${plano()}`, tenso ? 'tenso' : '', partida.pausa ? 'pausado' : ''];
   // a escala vai junto no estilo: o Preact reescreve o atributo inteiro a cada troca de quadro
   const estilo = `${coresQuadro(q)};transform:translate(-50%,-50%) scale(${escala})`;
@@ -961,6 +1047,8 @@ function tratarAcao(id, m) {
       if (diretor && partida.fase === 'podio') roteiro.trocarComVinheta('lobby', () => partida.novaPartida(id).ok);
       break;
     case 'responder': partida.responder(id, m.valor, agora); break;
+    case 'apertar': partida.apertar(id, agora); break;
+    case 'roubar': partida.roubar(id, m.alvo); break;
     case 'apostar': partida.apostar(id, m.valor); break;
     case 'pausar': partida.pausar(id, agora); break;
     case 'continuar': partida.retomar(id, agora); break;

@@ -13,7 +13,16 @@ export const TEMPOS = {
   pistas: 20,
   vf: 5,
   pensou: 25,
+  antesdepois: 6,
 };
+
+/** Mão na Campainha: segundos para apertar (e para reabrir depois de um erro) e para responder. */
+export const TEMPO_CAMPAINHA = 15;
+export const TEMPO_REABRE_CAMPAINHA = 8;
+export const TEMPO_VEZ_CAMPAINHA = 8;
+
+/** Ladrão de Pontos: segundos para escolher de quem roubar. */
+export const TEMPO_ROUBO = 12;
 
 /** Segundos para apostar (Aposta e Na Berlinda). */
 export const TEMPO_APOSTA = 12;
@@ -32,6 +41,7 @@ export const LIMITES_CONFIG = {
   perguntasBerlindaMax: 30,
   baloesMin: 1,
   baloesMax: 6,
+  ultimoMin: 4,
 };
 
 /** Rodadas em que a quantidade é "por pessoa" (cada um joga o mesmo número de vezes). */
@@ -39,7 +49,8 @@ export const POR_PESSOA = new Set(['berlinda', 'pistas']);
 
 /** Quantidade padrão ao escolher o tipo de rodada (Berlinda e Três Pistas: vezes por pessoa). */
 export function qtdPadrao(tipo) {
-  if (tipo === 'vf') return 10;
+  if (tipo === 'vf' || tipo === 'antesdepois') return 10;
+  if (tipo === 'ultimo') return 8;
   if (tipo === 'bomba') return 3;
   if (POR_PESSOA.has(tipo)) return 1;
   return 5;
@@ -47,7 +58,8 @@ export function qtdPadrao(tipo) {
 
 export function limitesQtd(tipo) {
   const L = LIMITES_CONFIG;
-  if (tipo === 'vf') return { min: L.vfMin, max: L.vfMax };
+  if (tipo === 'vf' || tipo === 'antesdepois') return { min: L.vfMin, max: L.vfMax };
+  if (tipo === 'ultimo') return { min: L.ultimoMin, max: L.perguntasMax };
   if (POR_PESSOA.has(tipo)) return { min: L.voltasMin, max: L.voltasMax };
   if (tipo === 'bomba') return { min: L.baloesMin, max: L.baloesMax };
   return { min: L.perguntasMin, max: L.perguntasMax };
@@ -60,6 +72,8 @@ export function rotuloQtd(r) {
   if (POR_PESSOA.has(r.tipo)) return `${n} por pessoa`;
   if (r.tipo === 'bomba') return n === 1 ? '1 balão' : `${n} balões`;
   if (r.tipo === 'pensou') return `${n} temas`;
+  if (r.tipo === 'antesdepois') return `${n} duplas`;
+  if (r.tipo === 'ultimo') return `até ${n} perguntas`;
   return `${n} perguntas`;
 }
 
@@ -148,6 +162,11 @@ export function normalizarConfig(entrada) {
     : base.categorias;
   if (!categorias.length) categorias = base.categorias;
   return { pacote: entrada.pacote in PACOTES ? entrada.pacote : 'personalizado', rodadas, tempo, categorias };
+}
+
+/** Segundos do tipo × fator do tempo escolhido, em ms. */
+export function segundosMs(seg, tempo = 'normal') {
+  return Math.round(seg * (FATORES_TEMPO[tempo] ?? 1) * 1000);
 }
 
 /** Milissegundos para responder esta pergunta (pistas: cada vez do duelo). */

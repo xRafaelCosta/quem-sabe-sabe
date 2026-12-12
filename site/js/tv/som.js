@@ -236,6 +236,35 @@ const EFEITOS = {
     chiado(t, 0.55, { vol: 0.5, freq: 300 });
     chiado(t + 0.02, 0.25, { vol: 0.3, freq: 3000 });
   },
+  // Mão na Campainha: "plim" de campainha de balcão
+  sino: (t) => {
+    nota(hz(midi('E6')), t, 0.6, { tipo: 'sine', vol: 0.32 });
+    nota(hz(midi('E6')) * 2.76, t, 0.35, { tipo: 'sine', vol: 0.08 });
+    nota(hz(midi('B6')), t + 0.005, 0.5, { tipo: 'triangle', vol: 0.08 });
+  },
+  // Ladrão de Pontos: moedas tilintando
+  roubo: (t) => {
+    for (let i = 0; i < 7; i += 1) nota(hz(midi(['E6', 'G6', 'B6', 'E7'][i % 4])), t + i * 0.06, 0.12, { tipo: 'square', vol: 0.08 });
+    chiado(t, 0.4, { vol: 0.08, freq: 6000 });
+  },
+  'jingle-campainha': (t) => {
+    [0, 0.18, 0.36].forEach((x) => nota(hz(midi('E6')), t + x, 0.3, { tipo: 'sine', vol: 0.28 }));
+    arpejo(['C5', 'E5', 'G5', 'C6'], t + 0.55, 0.06, { tipo: 'square', vol: 0.13 });
+  },
+  'jingle-antesdepois': (t) => {
+    nota(1800, t, 0.12, { tipo: 'sawtooth', vol: 0.08, deslize: 400 });
+    nota(400, t + 0.15, 0.12, { tipo: 'sawtooth', vol: 0.08, deslize: 1800 });
+    arpejo(['A4', 'C#5', 'E5', 'A5'], t + 0.32, 0.06, { tipo: 'square', vol: 0.13 });
+  },
+  'jingle-ultimo': (t) => {
+    [0, 0.3].forEach((x) => bumbo(t + x, canalEfeitos, 0.9));
+    arpejo(['A3', 'C4', 'E4', 'A4', 'C5'], t + 0.55, 0.09, { tipo: 'sawtooth', vol: 0.12 });
+  },
+  'jingle-ladrao': (t) => {
+    arpejo(['E4', 'F4', 'E4', 'D#4'], t, 0.14, { tipo: 'triangle', vol: 0.3 });
+    nota(hz(midi('E5')), t + 0.6, 0.5, { tipo: 'triangle', vol: 0.25 });
+    chiado(t + 0.6, 0.3, { vol: 0.1, freq: 6000 });
+  },
   mais: (t) => arpejo(['C5', 'G5'], t, 0.06, { tipo: 'triangle', vol: 0.2 }),
   menos: (t) => arpejo(['G5', 'C5'], t, 0.06, { tipo: 'triangle', vol: 0.2 }),
 };

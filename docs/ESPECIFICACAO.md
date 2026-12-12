@@ -62,13 +62,18 @@ cenário ou apresentador real**: tudo é original.
 | **Aposta** | Antes de cada pergunta (múltipla escolha) o jogador vê o tema e escolhe quanto apostar: acertou, ganha o dobro; errou, perde a aposta (nunca abaixo de zero). |
 | **Na Berlinda** | Um jogador por vez responde sozinho; os outros apostam se ele vai acertar ou errar. Quem adivinhar ganha 500; ele ganha 1000 se acertar. Cada um vai à berlinda o mesmo número de vezes. |
 | **Balão-Bomba** | O balão passa de mão em mão. Quem está com ele recebe uma pergunta de **número exato** e chuta até acertar; a cada chute o jogo diz **mais** ou **menos**. Acertou em cheio: +300 e o balão vai para o próximo, com pergunta nova. O balão estoura numa hora **secreta** (35 a 90 s): quem estiver com ele perde 600 (nunca abaixo de zero). Cada rodada tem 1 a 6 balões; o próximo balão começa com quem vem depois de quem estourou. Se o diretor pular, ninguém perde. Na TV, o personagem de quem está com o balão aparece grande segurando o barbante; o balão cresce com o tempo, fica vermelho e apavorado, e o personagem treme; no estouro, explosão com pedaços de borracha e a tela chacoalha. |
+| **Mão na Campainha** | Múltipla escolha em que o celular vira uma **campainha**. Quem apertar primeiro responde sozinho (8 s): acertou, +800; errou ou demorou, −300 (nunca abaixo de zero) e a vez passa a quem apertou em seguida (a fila). Sem fila, a campainha reabre por 8 s; quem já tentou não aperta de novo. A pergunta acaba no primeiro acerto, quando todos tentaram ou quando ninguém aperta (15 s). |
+| **Antes ou Depois** | Relâmpago com duas coisas na tela: toque na que **veio primeiro** (6 s cada). Os pares saem das perguntas de Ordenar que são linha do tempo, com pelo menos 5 anos de diferença; na revelação aparecem os anos. Acertos seguidos multiplicam, como no V ou F. |
+| **Último de Pé** | Múltipla escolha que fica mais difícil a cada pergunta. Cada acerto vale 200; **quem erra (ou não responde) sai da rodada**, mas se todos errarem ninguém sai. A rodada acaba quando sobra um (ou nas perguntas configuradas) e quem ficou de pé leva +1000. Quem saiu assiste com o personagem apagado na faixa. |
+| **Ladrão de Pontos** | Múltipla escolha normal; quem **acertou mais rápido** escolhe no celular de quem roubar 300 pontos (12 s; o roubo nunca passa do que a vítima tem). Demorou, o jogo rouba de quem tem mais. Ninguém é roubado duas vezes seguidas, se houver outra opção. Sem acerto ou sem ninguém com pontos, não tem roubo. |
 
 ## 5. Pontuação
 
 - Acerto vale pontos, com bônus por velocidade (até 1000 por pergunta).
-- **Erro não tira ponto**, com duas exceções combinadas: na **Aposta** quem erra perde o que
-  apostou, e no **Balão-Bomba** quem está com o balão quando ele estoura perde 600. Em
-  nenhum caso o placar fica negativo.
+- **Erro não tira ponto**, com exceções combinadas: na **Aposta** quem erra perde o que
+  apostou; no **Balão-Bomba** quem está com o balão quando ele estoura perde 600; na **Mão na
+  Campainha** quem aperta e erra perde 300; no **Ladrão de Pontos** a vítima perde o que foi
+  roubado. Em nenhum caso o placar fica negativo.
 - **Bônus por sequência** de acertos em todas as rodadas (no V ou F é o multiplicador).
 - **Última rodada vale o dobro.**
 - **Desempate súbito**: empate no 1º lugar no fim → uma pergunta de estimativa; quem chegar

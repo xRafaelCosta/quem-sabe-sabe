@@ -17,6 +17,10 @@ export const RODADAS = {
   aposta: { nome: 'Aposta', tipos: ['multipla'] },
   berlinda: { nome: 'Na Berlinda', tipos: ['multipla'] },
   bomba: { nome: 'Balão-Bomba', tipos: ['bomba'] },
+  campainha: { nome: 'Mão na Campainha', tipos: ['multipla'] },
+  antesdepois: { nome: 'Antes ou Depois', tipos: ['antesdepois'] },
+  ultimo: { nome: 'Último de Pé', tipos: ['multipla'] },
+  ladrao: { nome: 'Ladrão de Pontos', tipos: ['multipla'] },
 };
 
 export const CATEGORIAS = {
