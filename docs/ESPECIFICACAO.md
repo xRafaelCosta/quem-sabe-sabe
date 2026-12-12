@@ -25,6 +25,12 @@ cenário ou apresentador real**: tudo é original.
 
 - Pergunta e alternativas aparecem **só na TV**; o celular mostra **botões grandes de cor
   e forma**.
+- **Jogar de longe (11/12/2026):** quem não está vendo a TV marca **"Estou longe"** no celular
+  (ou entra pelo botão **"Convidar quem está longe"**, que manda o link com `&longe=1`). Aí o
+  celular mostra o que a TV mostra: pergunta, alternativas no próprio botão, sequência da
+  memória, pistas do duelo, resposta certa com a curiosidade, placar e pódio. Dá para trocar
+  a qualquer hora pelo botão 📺/📱 no topo. A conexão passa pela internet (PeerJS, com
+  servidor de retransmissão quando a rede bloqueia a ligação direta).
 - Ponto = acerto + **velocidade**. O cronômetro começa **depois que o apresentador termina
   de ler**.
 - Na revelação, a TV mostra **o que cada jogador respondeu** ao lado da resposta certa.
@@ -83,11 +89,13 @@ cenário ou apresentador real**: tudo é original.
   nem ofensa**.
 - **Voz lendo tudo**: perguntas, alternativas, pistas e comentários. Áudio **gerado antes**
   (arquivo por fala), para soar igual em qualquer TV.
-- **Voz escolhida (10/12/2026): Gemini TTS, voz pronta "Sadachbia"**, com a instrução de
-  estilo de apresentador de auditório brasileiro (texto em `ferramentas/voz-estilo.txt`).
-  Gerada na cota grátis, em lotes de várias falas por pedido, ao longo de vários dias se
-  preciso. Enquanto não houver áudio, o jogo mostra a fala em balão e segue no tempo de
-  leitura.
+- **Voz gravada (11/12/2026): voz neural da Microsoft "Antonio"** (a do "ler em voz alta"
+  do Edge), sem custo, gravada com `ferramentas/gerar-voz-edge.py`: falas do Zé e todos os
+  trechos das perguntas do banco. Motivo: o navegador do Fire TV **não tem voz do sistema**,
+  então lá só a voz gravada narra; e a cota grátis do Gemini (voz "Sadachbia", escolhida em
+  10/12) levaria cerca de um mês para gravar tudo. Onde há mp3, ele toca em qualquer
+  aparelho; o resto (perguntas geradas na hora, temas, nomes do Pensou Igual) sai na voz do
+  sistema, se o aparelho tiver, ou só no balão.
 - **Não fala o nome dos jogadores**: diz "olha quem errou de novo..." e a TV mostra o nome.
 
 ## 8. Personagens

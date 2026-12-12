@@ -226,13 +226,14 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
           qIdx = partida.bomba.qIdx;
           chutes = partida.bomba.chutes.length;
           const q = partida.perguntaBomba;
-          falar(t, dito(`${q.enunciado} Entre ${q.min} e ${q.max}.`), { semVozMs: 0 }).catch(() => {});
+          // do banco tem voz gravada (só o enunciado); a gerada na hora lê com a faixa
+          falar(t, temAudio(q) ? trecho(q, '', q.enunciado) : dito(`${q.enunciado} Entre ${q.min} e ${q.max}.`), { semVozMs: 0 }).catch(() => {});
         }
         if (partida.bomba.chutes.length > chutes) {
           chutes = partida.bomba.chutes.length;
           const dica = partida.bomba.chutes[chutes - 1].dica;
           som.efeito(dica);
-          falar(t, dito(dica === 'mais' ? 'Mais!' : 'Menos!'), { semVozMs: 0 }).catch(() => {});
+          falar(t, { ...fala(dica === 'mais' ? 'dicaMais' : 'dicaMenos'), bolha: false }, { semVozMs: 0 }).catch(() => {});
         }
         // o rangido acelera conforme enche
         const agora = performance.now();
@@ -259,7 +260,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         mudarCena({ detalhe: true, humor: 'feliz' });
         await falar(t, fala('balaoRecolhido'));
       }
-      if (rb.pergunta) await falar(t, dito(`A resposta era ${formatarNumero(rb.pergunta.resposta)}${rb.pergunta.unidade ? ` ${rb.pergunta.unidade}` : ''}.`), { semVozMs: 1800 });
+      if (rb.pergunta) await falar(t, trecho(rb.pergunta, 'r', textoRevelacao({ tipo: 'bomba', ...rb.pergunta })), { semVozMs: 1800 });
       await esperar(t, 2200);
       await cobrir(t, 'corte', quadroDaTela(partida));
       partida.avancar();

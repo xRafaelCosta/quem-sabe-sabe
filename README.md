@@ -19,9 +19,9 @@ Balão-Bomba. A última rodada vale dobro; empate no topo vai para o Desempate p
 
 ## Na TV (Fire TV, smart TV)
 
-- **Testar o som**, na tela inicial, toca um efeito e fala uma frase: mostra se os efeitos
-  estão ligados e qual voz em português o aparelho tem. Sem voz em português, o
-  apresentador fala pelo balão.
+- **Testar o som**, na tela inicial, toca um efeito e uma fala gravada do apresentador:
+  mostra se os efeitos e a narração gravada estão funcionando. A narração é gravada em
+  arquivo, então funciona até no Fire TV, cujo navegador não tem leitor de voz.
 - Se a TV segurar o som, o lobby avisa; qualquer tecla do controle destrava.
 - O jogo tenta manter a tela acordada (Wake Lock e um vídeo mudo minúsculo). Se a proteção
   de tela ainda aparecer, desligue no aparelho. No Fire TV: Configurações › Tela e sons ›
@@ -41,13 +41,14 @@ Site estático, sem build: `site/` é publicado pelo GitHub Pages a cada push na
     node --test testes/partida.test.js testes/*.test.js   # testes do motor
     node ferramentas/validar-banco.mjs                     # confere o banco de perguntas
     node ferramentas/indexar-banco.mjs                     # refaz site/dados/indice.json
-    node ferramentas/gerar-voz.mjs --contar                # voz do apresentador (Gemini TTS)
+    python ferramentas/gerar-voz-edge.py --contar          # voz do apresentador (Microsoft, grátis)
 
 - Especificação: [docs/ESPECIFICACAO.md](docs/ESPECIFICACAO.md)
 - Formato do banco: [docs/BANCO-DE-PERGUNTAS.md](docs/BANCO-DE-PERGUNTAS.md)
-- Voz: `ferramentas/gerar-voz.mjs` lê a chave da variável `GEMINI_API_KEY` (nunca no
-  repositório), gera os MP3 em `site/audio/` e atualiza `site/audio/manifesto.json`. Sem
-  áudio, o apresentador fala só pelo balão.
+- Voz: `ferramentas/gerar-voz-edge.py` (precisa de `pip install edge-tts` e ffmpeg) grava
+  o que falta em `site/audio/` e atualiza `site/audio/manifesto.json`; rodar de novo depois
+  de mudar falas ou o banco grava só o que é novo. `ferramentas/gerar-voz.mjs` é a
+  alternativa no Gemini TTS (chave em `GEMINI_API_KEY`, nunca no repositório).
 
 Bibliotecas de terceiros em `site/vendor/`: Preact + htm (MIT), PeerJS (MIT) e
 qrcode-generator de Kazuhiko Arase (MIT).

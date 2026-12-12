@@ -57,12 +57,28 @@ export function estadoSom() {
 }
 
 /** Botão "Testar o som": efeito, música curta e a voz, para conferir tudo de uma vez. */
+let gravadaTocou = false;
+const CHAVE_TESTE = 'f/boasVindas-1';
+
 export function testarSom() {
   vozComecou = false;
+  gravadaTocou = false;
   destravarSom();
   efeito('jingle-podio');
+  // com voz gravada, o teste toca a gravada: é ela que narra o jogo (e a única no Fire TV)
+  if (manifesto.has(CHAVE_TESTE)) {
+    const a = new Audio(`${BASE_AUDIO}${CHAVE_TESTE}.mp3`);
+    a.addEventListener('playing', () => { gravadaTocou = true; });
+    a.play().catch(() => {});
+    return { efeitos: estadoSom(), gravada: true };
+  }
   const v = vozDoSistema('Som ligado! Bem-vindos ao Quem Sabe, Sabe!');
   return { efeitos: estadoSom(), voz: nomeDaVozSistema(), falando: Boolean(v) };
+}
+
+/** Voz gravada: quantos áudios há e se o teste conseguiu tocar um. */
+export function infoGravada() {
+  return { total: manifesto.size, tocou: gravadaTocou };
 }
 
 export async function carregarManifesto() {

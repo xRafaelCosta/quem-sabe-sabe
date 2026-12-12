@@ -168,6 +168,9 @@ export const FALAS = {
     'Temos um campeão! Quem sabe, sabe... e quem não sabe pede revanche!',
   ],
   pausa: ['Intervalo! Já voltamos.'],
+  // dicas do Balão-Bomba: frases fixas para terem voz gravada (o Fire TV não tem voz do sistema)
+  dicaMais: ['Mais!'],
+  dicaMenos: ['Menos!'],
 };
 
 /** Monta a fala sorteando uma variação. */

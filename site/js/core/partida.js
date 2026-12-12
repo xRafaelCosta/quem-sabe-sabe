@@ -470,7 +470,7 @@ export class Partida {
         estourou: comPerda ? (dono?.id ?? null) : null,
         dono: dono?.id ?? null,
         perda,
-        pergunta: q ? { enunciado: q.enunciado, resposta: q.resposta, unidade: q.unidade ?? '' } : null,
+        pergunta: q ? { id: q.id, enunciado: q.enunciado, resposta: q.resposta, unidade: q.unidade ?? '' } : null,
         chutes: b.chutes.slice(),
         passes: b.passes.slice(),
       },
