@@ -4,7 +4,7 @@
 // "câmera" que se aproxima, afasta e dá o tranco da revelação), o conteúdo na frente,
 // o Zé no canto e a vinheta por cima de tudo nas trocas de tela.
 /* global qrcode */
-import { html, render, useState, useEffect, useRef } from '../../vendor/preact-htm.js';
+import { html, render, useState, useEffect, useLayoutEffect, useRef } from '../../vendor/preact-htm.js';
 import { Partida, MAX_JOGADORES } from '../core/partida.js';
 import { vistaCelular } from '../core/vista.js';
 import { RODADAS, CATEGORIAS } from '../core/conteudo.js';
@@ -161,12 +161,16 @@ function plano() {
 function Topo({ q }) {
   const r = partida.rodada;
   const mostrarRodada = r && !['lobby', 'podio'].includes(partida.fase);
+  // "Pergunta 2 de 5" fica aqui em cima: a linha de baixo é do placar ao vivo
+  const naPergunta = ['apostando', 'lendo', 'respondendo', 'revelando'].includes(partida.fase) && !partida.desempate && r;
+  const numeroPergunta = naPergunta ? `${partida.bomba ? 'Balão' : 'Pergunta'} ${partida.perguntaIdx + 1} de ${r.perguntas.length}` : null;
   return html`<header class="topo">
     <${Logo} classe="pequeno" />
     <div class="topo-meio">
       ${mostrarRodada ? html`
         ${!partida.desempate ? html`<span class="topo-rodada">Rodada ${partida.rodadaIdx + 1} de ${partida.rodadas.length}</span>` : ''}
         <${LogoQuadro} q=${q} mini />
+        ${numeroPergunta ? html`<span class="topo-rodada">${numeroPergunta}</span>` : ''}
         ${r.dobro && partida.rodadas.length > 1 && !partida.desempate ? html`<span class="selo-dobro">vale dobro</span>` : ''}` : ''}
     </div>
     <div class="topo-sala">${codigo ? html`Entre na sala <b>${codigo}</b>` : 'Abrindo sala…'}</div>
@@ -444,6 +448,48 @@ function Faixa() {
   </div>`;
 }
 
+/**
+ * Placar ao vivo no alto da tela, em ordem de pontos. Até a resposta aparecer ele mostra
+ * os pontos de antes (sem estragar a surpresa); na revelação os cartões trocam de lugar.
+ */
+function PlacarAoVivo() {
+  const caixa = useRef(null);
+  const antes = useRef(new Map());
+  const revelado = partida.fase === 'revelando' && roteiro.cena.detalhe;
+  const res = partida.fase === 'revelando' && !revelado && !partida.bomba ? partida.resultado?.porJogador : null;
+  const lista = partida.ranking()
+    .map((j, k) => ({ j, k, pts: j.pontos - (res?.[j.id]?.pontos ?? 0) }))
+    .sort((a, b) => b.pts - a.pts || a.k - b.k);
+  const compacto = lista.length > 8;
+  const mostra = lista.length > 10 ? lista.slice(0, 9) : lista;
+  const resto = lista.length - mostra.length;
+  useLayoutEffect(() => {
+    const el = caixa.current;
+    if (!el) return;
+    const agora = new Map();
+    for (const c of el.querySelectorAll('[data-id]')) {
+      const id = c.dataset.id;
+      const x = c.getBoundingClientRect().left;
+      const pts = Number(c.dataset.pts);
+      const velho = antes.current.get(id);
+      if (velho && c.animate) {
+        const dx = velho.x - x;
+        if (Math.abs(dx) > 1) c.animate([{ transform: `translateX(${dx}px)` }, { transform: 'none' }], { duration: 700, easing: 'cubic-bezier(.2,.8,.2,1)' });
+        if (pts > velho.pts) c.animate([{ transform: 'scale(1.18)', filter: 'brightness(1.6)' }, { transform: 'none', filter: 'none' }], { duration: 650, easing: 'ease-out' });
+      }
+      agora.set(id, { x, pts });
+    }
+    antes.current = agora;
+  });
+  return html`<div class=${`placar-vivo ${compacto ? 'compacto' : ''}`} ref=${caixa}>
+    ${mostra.map(({ j, pts }, i) => html`<span class=${`pv-j ${i < 3 && pts > 0 ? `pos${i + 1}` : ''} ${j.conectado ? '' : 'fora'}`} key=${j.id} data-id=${j.id} data-pts=${pts}>
+      <${Avatar} id=${j.personagem} tamanho=${compacto ? '38px' : '52px'} />
+      <b>${pontos(pts)}</b>
+    </span>`)}
+    ${resto ? html`<span class="pv-resto">+${resto}</span>` : ''}
+  </div>`;
+}
+
 /** "+500", "−300" ou "0". */
 function comSinal(n) {
   if (!n) return '0';
@@ -518,7 +564,7 @@ function TelaApostas() {
   const ids = partida.apostadores();
   const tam = ids.length <= 4 ? 150 : ids.length <= 8 ? 118 : ids.length <= 12 ? 90 : 72;
   return html`<div class=${`tela-apostas ${b ? 'modo-berlinda' : 'modo-aposta'}`}>
-    <div class="pergunta-cabecalho"><span class="chip">Pergunta ${partida.perguntaIdx + 1} de ${partida.rodada.perguntas.length}</span></div>
+    <div class="pergunta-cabecalho"><${PlacarAoVivo} /></div>
     <${Cronometro} />
     <div class="apostas-corpo">
       ${b ? html`<div class="berlinda-holofote">
@@ -587,8 +633,7 @@ function TelaBomba() {
   const ganho = (id) => partida.resultado?.porJogador?.[id]?.pontos;
   return html`<div class=${`tela-bomba ${revelado ? 'revelado' : ''}`}>
     <div class="pergunta-cabecalho">
-      <span class="chip">Balão ${partida.perguntaIdx + 1} de ${partida.rodada.perguntas.length}</span>
-      ${b.passes.length ? html`<span class="chip">Já passou ${b.passes.length} ${b.passes.length === 1 ? 'vez' : 'vezes'}</span>` : ''}
+      <${PlacarAoVivo} />
     </div>
     <div class="bomba-corpo">
       <div class="palco-balao">
@@ -645,10 +690,9 @@ function TelaPergunta() {
   const extra = revelado && q.tipo !== 'vf' ? (q.curiosidade || q.explicacao) : null;
   return html`<div class=${`tela-pergunta tipo-${q.tipo} ${revelado ? 'revelado' : ''}`}>
     <div class="pergunta-cabecalho">
-      ${partida.desempate
-        ? html`<span class="chip ouro">Desempate</span><${Duelo} />`
-        : html`<span class="chip">Pergunta ${partida.perguntaIdx + 1} de ${partida.rodada.perguntas.length}</span>`}
+      ${partida.desempate ? html`<span class="chip ouro">Desempate</span><${Duelo} />` : ''}
       ${CATEGORIAS[q.categoria] && q.tipo !== 'pensou' ? html`<span class="chip">${CATEGORIAS[q.categoria]}</span>` : ''}
+      ${partida.desempate ? '' : html`<${PlacarAoVivo} />`}
     </div>
     <${Cronometro} />
     <div class="pergunta-corpo">${corpo}${extra ? html`<div class="curiosidade">💡 ${extra}</div>` : ''}</div>

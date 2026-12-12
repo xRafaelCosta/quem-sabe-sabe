@@ -773,11 +773,11 @@ export class Partida {
         this.perguntaIdx = 0;
         this.carregar(this.rodada.perguntas[0]);
         break;
+      // o placar ao vivo fica na tela: o ranking inteiro só aparece no fim da rodada
       case 'revelando':
         if (this.desempate) this.fase = 'podio';
         else if (this.ultimaDaRodada) this.fase = 'fimRodada';
-        else if (this.rodada.tipo === 'vf') { this.perguntaIdx += 1; this.carregar(this.rodada.perguntas[this.perguntaIdx]); }
-        else this.fase = 'ranking';
+        else { this.perguntaIdx += 1; this.carregar(this.rodada.perguntas[this.perguntaIdx]); }
         break;
       case 'ranking':
         this.perguntaIdx += 1;

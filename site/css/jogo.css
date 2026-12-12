@@ -260,6 +260,7 @@ body.modo-celular { min-height: 100dvh; font-size: 17px; }
 .cel-topo .avatar { border-width: 2px; }
 .cel-nome { flex: 1; font-weight: 800; font-size: 18px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .cel-pts { color: var(--ouro); font-size: 20px; }
+.cel-pos { margin-left: 8px; padding: 1px 8px; border-radius: 999px; background: rgba(255,255,255,.15); color: #fff; font-size: 15px; }
 .cel-corpo { flex: 1; padding: 14px; display: flex; flex-direction: column; gap: 14px; }
 
 .faixa-status { position: sticky; top: 0; z-index: 9; padding: 10px 14px; background: #f97316; font-weight: 700; text-align: center; }
@@ -535,3 +536,17 @@ body.modo-celular { min-height: 100dvh; font-size: 17px; }
 .rastro-bomba .passou { display: inline-flex; align-items: center; gap: 6px; color: #4ade80; }
 .rastro-bomba .proximo { display: inline-flex; align-items: center; gap: 8px; background: rgba(0,0,0,.35); padding: 4px 16px 4px 10px; border-radius: 999px; }
 .tela-bomba .resposta-grande { align-self: flex-start; }
+
+/* Placar ao vivo no alto das telas de pergunta */
+.placar-vivo { margin-left: auto; display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.pergunta-cabecalho .chip { flex-shrink: 0; }
+.pv-j { flex-shrink: 0; display: inline-flex; align-items: center; gap: 8px; padding: 2px 14px 2px 2px; border-radius: 999px;
+  background: rgba(0,0,0,.5); border: 2px solid rgba(255,255,255,.2); font-size: 29px; white-space: nowrap; }
+.pv-j b { font-weight: 900; }
+.pv-j.pos1 { background: linear-gradient(180deg, #ffe27a, #e0a800); border-color: #fff6c9; color: #3a2400; }
+.pv-j.pos2 { background: linear-gradient(180deg, #eef2f7, #a9b4c2); border-color: #fff; color: #1d2430; }
+.pv-j.pos3 { background: linear-gradient(180deg, #f2b27a, #b5672b); border-color: #ffd9b8; color: #2e1400; }
+.pv-j.fora { opacity: .45; }
+.placar-vivo.compacto { gap: 6px; }
+.placar-vivo.compacto .pv-j { font-size: 21px; gap: 7px; padding-right: 12px; }
+.pv-resto { font-size: 22px; font-weight: 900; padding: 6px 12px; border-radius: 999px; background: rgba(0,0,0,.45); }

@@ -441,9 +441,14 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
           if (!marcante && Math.random() < 0.5) comentario = null;
         }
       }
+      // sem a tela de ranking a cada pergunta: o Zé avisa quando o líder muda
+      const lider = partida.ranking()[0];
+      if (!comentario && !relampago && lider?.pontos > 0 && ultimoLider && lider.id !== ultimoLider) comentario = fala('liderMudou');
+      if (lider?.pontos > 0) ultimoLider = lider.id;
       if (comentario) await falar(t, comentario);
       const extra = !relampago && (q.curiosidade || q.explicacao);
-      await esperar(t, extra ? Math.min(7000, Math.max(2500, extra.length * 45)) : (relampago ? 900 : 1500));
+      // um respiro a mais para ver o placar mudar de lugar
+      await esperar(t, extra ? Math.min(7000, Math.max(2800, extra.length * 45)) : (relampago ? 900 : 2300));
       // no V ou F as frases emendam direto; o resto passa pela vinheta
       if (!relampago || partida.ultimaDaRodada) await cobrir(t, 'corte', quadroDaTela(partida));
       partida.avancar();

@@ -28,7 +28,9 @@ cenário ou apresentador real**: tudo é original.
 - Ponto = acerto + **velocidade**. O cronômetro começa **depois que o apresentador termina
   de ler**.
 - Na revelação, a TV mostra **o que cada jogador respondeu** ao lado da resposta certa.
-- **Ranking animado** depois de cada pergunta; **pódio** dos 3 primeiros no fim.
+- **Placar ao vivo** no alto da tela durante as perguntas, em ordem de pontos (ouro, prata e
+  bronze para os três primeiros); muda de lugar quando a resposta aparece. O **ranking
+  completo** aparece só no **fim de cada rodada**; **pódio** dos 3 primeiros no fim.
 - Celular mostra o próprio personagem, pontos e posição depois de cada pergunta.
 
 ## 3. Estrutura da partida

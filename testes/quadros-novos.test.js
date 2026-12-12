@@ -220,8 +220,7 @@ test('Balão-Bomba: estourou, quem está com ele perde (sem passar de zero); o p
   assert.equal(p.resultado.porJogador[d2].pontos, -450);
   const v = vistaCelular(p, d2, 0);
   assert.equal(v.resultado.bomba.estourouComigo, true);
-  p.avancar(); // ranking
-  p.avancar(); // próximo balão
+  p.avancar(); // direto para o próximo balão (sem tela de ranking no meio)
   assert.equal(p.fase, 'lendo');
   const ordem = p.ordemBomba;
   assert.equal(p.bomba.dono, ordem[(ordem.indexOf(d2) + 1) % ordem.length]);
@@ -240,4 +239,18 @@ test('Balão-Bomba: pausa segura o pavio e o diretor pode pular sem castigo', ()
   assert.equal(p.fase, 'revelando');
   assert.equal(p.resultado.bomba.estourou, null);
   assert.equal(p.jogador(dono).pontos, 800);
+});
+
+test('sem ranking a cada pergunta: da revelação vai direto para a próxima, e o ranking fica para o fim da rodada', () => {
+  const p = partidaCom([{ tipo: 'multipla', perguntas: 2 }, { tipo: 'multipla', perguntas: 2 }]);
+  p.abrirRespostas(0);
+  p.fecharRespostas(1000);
+  assert.equal(p.fase, 'revelando');
+  p.avancar();
+  assert.equal(p.fase, 'lendo');
+  assert.equal(p.perguntaIdx, 1);
+  p.abrirRespostas(2000);
+  p.fecharRespostas(3000);
+  p.avancar();
+  assert.equal(p.fase, 'fimRodada');
 });

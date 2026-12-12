@@ -531,11 +531,15 @@ function Jogo({ v }) {
       break;
     default: corpo = html`<div class="aviso-cel">Reconectando…</div>`;
   }
+  // pontos e posição no topo só mudam quando a TV mostra a resposta (sem estragar a surpresa)
+  const suspense = v.fase === 'revelando' && !v.tv?.revelado;
+  const ptsTopo = (v.eu?.pontos ?? 0) - (suspense && !v.bomba ? (v.resultado?.pontos ?? 0) : 0);
+  const mostraPos = v.eu?.posicao && v.eu.total > 1 && !suspense && !['lobby', 'podio'].includes(v.fase);
   return html`<div class="cel-jogo" style=${coresQuadro(quadroDoCelular(v))}>
     <header class="cel-topo">
       <${Avatar} id=${v.eu?.personagem} tamanho="11vw" />
       <span class="cel-nome">${v.eu?.nome}${v.souDiretor ? ' 👑' : ''}</span>
-      <b class="cel-pts">${pontos(v.eu?.pontos)}</b>
+      <b class="cel-pts">${pontos(ptsTopo)}${mostraPos ? html`<small class="cel-pos">${ordinal(v.eu.posicao)}</small>` : ''}</b>
     </header>
     <main class="cel-corpo">${corpo}</main>
     <${Diretor} v=${v} />
