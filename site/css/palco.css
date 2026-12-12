@@ -1,0 +1,138 @@
+/* =================================================================== palco vivo
+   Jeito de cada personagem se mexer, suspense do fim do tempo, fogo da sequência,
+   coroa do líder, close da revelação, emotes/frases da plateia e dancinha do placar.
+   Só anima transform e opacity. No ?leve=1 os movimentos contínuos param. */
+
+/* ------------------------------------------------ jeito de cada um (faixa e lobby) */
+.faixa-j.esperando[class*="mov-"] .avatar, .cartao-jogador[class*="mov-"] .avatar { animation-delay: var(--atraso, 0s); }
+.faixa-j.esperando.mov-quica .avatar, .cartao-jogador.mov-quica .avatar { animation: mv-quica 1.1s ease-in-out infinite; transform-origin: 50% 100%; }
+.faixa-j.esperando.mov-flutua .avatar, .cartao-jogador.mov-flutua .avatar { animation: mv-flutua 4s ease-in-out infinite; }
+.faixa-j.esperando.mov-voa .avatar, .cartao-jogador.mov-voa .avatar { animation: mv-voa 2.4s ease-in-out infinite; }
+.faixa-j.esperando.mov-abana .avatar, .cartao-jogador.mov-abana .avatar { animation: mv-abana .9s ease-in-out infinite; transform-origin: 50% 100%; }
+.faixa-j.esperando.mov-pulinho .avatar, .cartao-jogador.mov-pulinho .avatar { animation: mv-pulinho 1.6s ease-out infinite; }
+.faixa-j.esperando.mov-robo .avatar, .cartao-jogador.mov-robo .avatar { animation: mv-robo 1.6s steps(1, end) infinite; transform-origin: 50% 100%; }
+.faixa-j.esperando.mov-requebra .avatar, .cartao-jogador.mov-requebra .avatar { animation: mv-requebra 1.2s ease-in-out infinite; transform-origin: 50% 100%; }
+.faixa-j.esperando.mov-surfa .avatar, .cartao-jogador.mov-surfa .avatar { animation: mv-surfa 2.6s ease-in-out infinite; transform-origin: 50% 100%; }
+.faixa-j.esperando.mov-rock .avatar, .cartao-jogador.mov-rock .avatar { animation: mv-rock 1s ease-in-out infinite; transform-origin: 50% 100%; }
+.faixa-j.esperando.mov-preguica .avatar, .cartao-jogador.mov-preguica .avatar { animation: mv-preguica 4.5s ease-in-out infinite; transform-origin: 50% 100%; }
+@keyframes mv-quica { 0%, 100% { transform: translateY(0) scale(1.07, .93); } 18% { transform: translateY(-4px) scale(1); } 50% { transform: translateY(-18px) scale(.98, 1.03); } 82% { transform: translateY(-4px) scale(1); } }
+@keyframes mv-flutua { 0%, 100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-13px) rotate(3deg); } }
+@keyframes mv-voa { 0%, 100% { transform: translate(-7px, 0) rotate(-11deg); } 50% { transform: translate(7px, -11px) rotate(-4deg); } }
+@keyframes mv-abana { 0%, 100% { transform: rotate(-7deg); } 50% { transform: rotate(7deg); } }
+@keyframes mv-pulinho { 0%, 55%, 100% { transform: translateY(0); } 66% { transform: translateY(-15px); } 77% { transform: translateY(0); } 84% { transform: translateY(-6px); } 91% { transform: translateY(0); } }
+@keyframes mv-robo { 0%, 100% { transform: rotate(0) translateY(0); } 25% { transform: rotate(-6deg) translateY(-3px); } 50% { transform: rotate(0) translateY(0); } 75% { transform: rotate(6deg) translateY(-3px); } }
+@keyframes mv-requebra { 0%, 100% { transform: translateX(-7px) rotate(-5deg); } 50% { transform: translateX(7px) rotate(5deg); } }
+@keyframes mv-surfa { 0%, 100% { transform: rotate(-7deg) translateY(0); } 25% { transform: rotate(0) translateY(-7px); } 50% { transform: rotate(7deg) translateY(0); } 75% { transform: rotate(0) translateY(-7px); } }
+@keyframes mv-rock { 0%, 40%, 100% { transform: rotate(0) translateY(0); } 15% { transform: rotate(9deg) translateY(4px); } 28% { transform: rotate(-3deg); } }
+@keyframes mv-preguica { 0%, 100% { transform: scale(1) translateY(0); } 50% { transform: scale(1.05, .96) translateY(2px); } }
+
+/* ------------------------------------------------ pensando e aflito (E04) */
+.pensando { position: absolute; top: -6px; right: 2px; z-index: 3; display: flex; gap: 5px; padding: 7px 10px; border-radius: 999px; background: #fff; box-shadow: 0 3px 0 rgba(0,0,0,.25); font-style: normal; }
+.pensando::after { content: ""; position: absolute; left: 6px; bottom: -9px; width: 9px; height: 9px; border-radius: 50%; background: #fff; }
+.pensando b { width: 8px; height: 8px; border-radius: 50%; background: #5b3a9a; animation: pensa-ponto 1.2s ease-in-out infinite; }
+.pensando b:nth-child(2) { animation-delay: .2s; }
+.pensando b:nth-child(3) { animation-delay: .4s; }
+@keyframes pensa-ponto { 0%, 60%, 100% { opacity: .25; transform: translateY(0); } 30% { opacity: 1; transform: translateY(-4px); } }
+.faixa-j.esperando.aflito { opacity: .95; }
+.faixa-j.esperando.aflito .avatar { animation: aflito .16s linear infinite; }
+@keyframes aflito { 0%, 100% { transform: translateX(0) rotate(0); } 25% { transform: translateX(-4px) rotate(-2deg); } 75% { transform: translateX(4px) rotate(2deg); } }
+.suor { position: absolute; inset: 0; z-index: 3; pointer-events: none; font-style: normal; }
+.suor b { position: absolute; top: 12%; width: 14px; height: 20px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: linear-gradient(#bfe9ff, #3aa0ff); box-shadow: 0 0 0 2px #fff; animation: gota .8s ease-in infinite; }
+.suor b:nth-child(1) { left: 10%; }
+.suor b:nth-child(2) { right: 12%; animation-delay: .4s; }
+@keyframes gota { 0% { opacity: 0; transform: translateY(-6px) scale(.6); } 20% { opacity: 1; } 100% { opacity: 0; transform: translateY(46px) scale(1); } }
+
+/* ------------------------------------------------ sequência pegando fogo (E05) */
+.faixa-j > .avatar { position: relative; z-index: 1; }
+.fogo { position: absolute; left: 50%; top: calc(var(--tam, 120px) * -.75); width: calc(var(--tam, 120px) * 1.6); height: calc(var(--tam, 120px) * 1.8); margin-left: calc(var(--tam, 120px) * -.8); z-index: 0; pointer-events: none; font-style: normal; animation: fogo-acende .5s cubic-bezier(.2, 1.4, .4, 1); }
+.fogo b { position: absolute; bottom: 0; left: 50%; width: 70%; height: 100%; margin-left: -35%; border-radius: 50% 50% 45% 45% / 65% 65% 35% 35%;
+  background: radial-gradient(ellipse at 50% 85%, #fff6b0 0%, #ffd23f 22%, #ff8a00 48%, rgba(255, 61, 0, .85) 66%, rgba(255, 61, 0, 0) 76%);
+  transform-origin: 50% 100%; animation: chama 0.9s ease-in-out infinite alternate; }
+.fogo b:nth-child(2) { left: 28%; width: 50%; height: 78%; animation-duration: .7s; animation-delay: -.3s; }
+.fogo b:nth-child(3) { left: 72%; width: 50%; height: 70%; animation-duration: .8s; animation-delay: -.5s; }
+.fogo.n5 { transform: scale(1.18); }
+.fogo.n7 { transform: scale(1.36); filter: saturate(1.4) brightness(1.1); }
+@keyframes chama { from { transform: scale(1, .92) skewX(-3deg); opacity: .85; } to { transform: scale(.94, 1.08) skewX(4deg); opacity: 1; } }
+@keyframes fogo-acende { from { opacity: 0; transform: scale(.2); } }
+.fumaca { position: absolute; left: 50%; top: 0; z-index: 4; pointer-events: none; font-style: normal; }
+.fumaca b { position: absolute; width: 46px; height: 46px; margin-left: -23px; border-radius: 50%; background: radial-gradient(circle, rgba(220, 220, 230, .9), rgba(160, 160, 175, 0) 70%); opacity: 0; animation: fumaca-sobe 1.6s ease-out forwards; }
+.fumaca b:nth-child(2) { margin-left: -50px; animation-delay: .15s; }
+.fumaca b:nth-child(3) { margin-left: 6px; animation-delay: .3s; }
+@keyframes fumaca-sobe { 0% { opacity: .9; transform: translateY(10px) scale(.5); } 100% { opacity: 0; transform: translateY(-90px) scale(1.8); } }
+
+/* ------------------------------------------------ coroa do líder (E06) */
+.coroa-palco { position: absolute; top: calc(var(--tam, 120px) * -.2); right: calc(var(--tam, 120px) * -.12); z-index: 6; width: calc(var(--tam, 120px) * .5); max-width: 70px; min-width: 38px; color: var(--ouro);
+  transform: rotate(22deg); filter: drop-shadow(0 3px 0 rgba(0,0,0,.45)); animation: coroa-pousa .5s cubic-bezier(.2, 1.6, .4, 1); }
+.coroa-palco svg, .coroa-voo svg { display: block; width: 100%; fill: currentColor; }
+@keyframes coroa-pousa { from { transform: translateY(-30px) rotate(22deg) scale(1.6); opacity: 0; } }
+.coroa-voo { position: absolute; z-index: 65; width: 90px; margin: -50px 0 0 -45px; color: var(--ouro); pointer-events: none; filter: drop-shadow(0 0 22px rgba(255, 210, 63, .95)) drop-shadow(0 4px 0 rgba(0,0,0,.4)); }
+
+/* ------------------------------------------------ close da revelação (E07) */
+.destaque-close { position: absolute; right: 70px; top: 150px; width: 540px; height: 760px; z-index: 40; pointer-events: none; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding-bottom: 40px;
+  animation: destaque-vida 3.4s ease forwards; }
+@keyframes destaque-vida { 0% { opacity: 0; transform: scale(.6); } 10% { opacity: 1; transform: scale(1.05); } 16% { transform: scale(1); } 86% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: translateY(-20px) scale(.96); } }
+.destaque-luz { position: absolute; inset: -150px 40px 0; background: linear-gradient(rgba(255, 246, 200, .55), rgba(255, 246, 200, .08)); clip-path: polygon(42% 0, 58% 0, 100% 100%, 0 100%); }
+.destaque-luz::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 120px; background: radial-gradient(ellipse at 50% 70%, rgba(255, 240, 180, .7), transparent 70%); }
+.destaque-figura { position: relative; animation: comemora .8s cubic-bezier(.2, 1.4, .4, 1) .3s 2; }
+.destaque-carimbo { position: relative; margin-top: 10px; padding: 10px 34px; border-radius: 20px; background: var(--rosa); color: #fff; font-family: var(--fonte-forte); font-size: 56px; text-transform: uppercase; white-space: nowrap;
+  transform: rotate(-6deg); box-shadow: 0 0 0 6px #fff, 0 10px 0 rgba(0,0,0,.35); animation: carimbo-ok .45s cubic-bezier(.2, 1.6, .4, 1) .35s backwards; }
+.destaque-legenda { position: relative; margin-top: 18px; padding: 4px 22px; border-radius: 999px; background: rgba(0,0,0,.55); font-size: 28px; font-weight: 800; }
+.destaque-confete { position: absolute; left: 50%; top: 52%; }
+.destaque-confete i { position: absolute; width: 14px; height: 22px; border-radius: 3px; opacity: 0; animation: confete-estoura 1.6s cubic-bezier(.2, .8, .4, 1) .25s forwards; }
+@keyframes confete-estoura { 0% { opacity: 1; transform: translate(0, 0) rotate(0); } 55% { opacity: 1; transform: translate(calc(var(--x) * 2.3), var(--y)) rotate(var(--r)); } 100% { opacity: 0; transform: translate(calc(var(--x) * 2.8), calc(var(--y) + 300px)) rotate(calc(var(--r) * 2)); } }
+
+/* ------------------------------------------------ emotes, frases e combo (E01-E03) */
+.camada-reacoes { position: absolute; inset: 0; z-index: 70; pointer-events: none; overflow: hidden; }
+.emote-voo { position: absolute; display: flex; flex-direction: column; align-items: center; transform: translate(-50%, -100%); animation: emote-sobe 2.2s ease-out forwards; }
+.emote-voo span { font-size: 88px; line-height: 1; filter: drop-shadow(0 6px 8px rgba(0,0,0,.45)); }
+.emote-voo small { margin-top: 4px; padding: 2px 12px; border-radius: 999px; background: rgba(0,0,0,.6); font-size: 22px; font-weight: 800; white-space: nowrap; }
+@keyframes emote-sobe { 0% { opacity: 0; transform: translate(-50%, -60%) scale(.3); } 12% { opacity: 1; transform: translate(-50%, -115%) scale(1.15); } 70% { opacity: 1; } 100% { opacity: 0; transform: translate(calc(-50% + var(--desvio, 0px)), -270%) scale(.9); } }
+.frase-balao { --tx: -24%; position: absolute; margin-top: -28px; padding: 12px 26px; border-radius: 28px; background: #fff; color: #24104f; font-size: 36px; font-weight: 900; white-space: nowrap;
+  box-shadow: 0 8px 0 rgba(0,0,0,.28); transform-origin: 24% 100%; animation: balao-vida 3s ease forwards; }
+.frase-balao.esq { --tx: -76%; transform-origin: 76% 100%; }
+.frase-balao::after { content: ""; position: absolute; left: 20%; bottom: -16px; border: 12px solid transparent; border-top: 18px solid #fff; border-bottom: 0; }
+.frase-balao.esq::after { left: auto; right: 20%; }
+.frase-balao small { display: block; font-size: 20px; font-weight: 800; color: #7a5cb8; }
+@keyframes balao-vida { 0% { opacity: 0; transform: translate(var(--tx), -100%) scale(.4); } 10% { opacity: 1; transform: translate(var(--tx), -100%) scale(1.08); } 16% { transform: translate(var(--tx), -100%) scale(1); } 85% { opacity: 1; transform: translate(var(--tx), -100%) scale(1); } 100% { opacity: 0; transform: translate(var(--tx), -115%) scale(.95); } }
+.combo-chuva { position: absolute; inset: 0; }
+.combo-chuva i { position: absolute; top: -170px; font-style: normal; line-height: 1; animation: chuva-cai 2.4s linear forwards; }
+@keyframes chuva-cai { from { transform: translateY(0) rotate(-20deg); } to { transform: translateY(1350px) rotate(40deg); } }
+.combo-selo { position: absolute; top: 38%; left: 50%; font-family: var(--fonte-forte); font-size: 128px; color: #fff; white-space: nowrap;
+  text-shadow: 0 8px 0 rgba(0,0,0,.45), 0 0 50px var(--rosa); animation: combo-pulsa 2.8s ease forwards; }
+.combo-selo span { color: var(--ouro); }
+@keyframes combo-pulsa { 0% { opacity: 0; transform: translate(-50%, -50%) rotate(-6deg) scale(.3); } 12% { opacity: 1; transform: translate(-50%, -50%) rotate(-6deg) scale(1.15); } 20% { transform: translate(-50%, -50%) rotate(-6deg) scale(1); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -60%) rotate(-6deg) scale(1.05); } }
+
+/* ------------------------------------------------ dancinha do placar (E10) */
+.ranking-avatar .danca { display: inline-block; }
+.tela-fim-rodada .ranking-avatar .danca, .tela-ranking .ranking-avatar .danca { animation: danca-placar .5s ease-in-out infinite alternate; animation-delay: calc(var(--i, 0) * -.13s); transform-origin: 50% 100%; }
+.tela-fim-rodada .ranking-avatar .danca.giro, .tela-ranking .ranking-avatar .danca.giro { animation: danca-giro .8s cubic-bezier(.3, 1.3, .5, 1); }
+.tela-fim-rodada .ranking-avatar .danca.pulo, .tela-ranking .ranking-avatar .danca.pulo { animation: danca-pulo .7s cubic-bezier(.3, 1.4, .5, 1); }
+@keyframes danca-placar { from { transform: rotate(-8deg) translateY(0); } to { transform: rotate(8deg) translateY(-5px); } }
+@keyframes danca-giro { from { transform: rotate(0) scale(1); } 50% { transform: rotate(200deg) scale(1.3); } to { transform: rotate(360deg) scale(1); } }
+@keyframes danca-pulo { 0%, 100% { transform: translateY(0) scale(1); } 40% { transform: translateY(-46px) scale(1.15, .9); } 70% { transform: translateY(0) scale(1.1, .9); } }
+
+/* ------------------------------------------------ modo leve */
+.leve .faixa-j.esperando[class*="mov-"] .avatar, .leve .cartao-jogador[class*="mov-"] .avatar { animation: none !important; }
+.leve .pensando b, .leve .fogo b, .leve .coroa-palco { animation: none !important; }
+.leve .tela-fim-rodada .ranking-avatar .danca:not(.giro):not(.pulo), .leve .tela-ranking .ranking-avatar .danca:not(.giro):not(.pulo) { animation: none; }
+.leve .faixa-j.esperando.aflito .avatar { animation: aflito .3s linear infinite !important; }
+
+/* ------------------------------------------------ celular: emotes, frases e Dançar */
+.cel-rodape { position: sticky; bottom: 0; z-index: 4; margin-top: auto; }
+.cel-rodape .barra-diretor { position: static; }
+.reacoes-cel { background: rgba(10, 4, 30, .82); border-top: 2px solid rgba(255,255,255,.12); padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 0px)); }
+.emotes-cel { display: grid; grid-template-columns: repeat(9, 1fr); gap: 3px; }
+.emotes-cel button { min-height: 44px; padding: 0; border: 0; border-radius: 12px; background: rgba(255,255,255,.08); font-size: 25px; line-height: 1; touch-action: manipulation; transition: transform .1s, opacity .2s; }
+.emotes-cel button:active:not(:disabled) { transform: scale(1.3); }
+.emotes-cel.espera button:not(.btn-frases) { opacity: .35; }
+.emotes-cel .btn-frases.aberto { background: var(--q2, #ff3d7f); }
+.frases-cel { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding-bottom: 6px; }
+.frases-cel button { min-height: 44px; border: 0; border-radius: 12px; background: #fff; color: #24104f; font: 800 16px var(--fonte); touch-action: manipulation; }
+.frases-cel button:disabled { opacity: .45; }
+body.digitando .reacoes-cel { display: none; }
+.botao-dancar { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%; margin-top: 18px; padding: 22px 10px; border: 0; border-radius: 22px;
+  background: linear-gradient(135deg, var(--q2, #ff3d7f), #ffb703); color: #fff; font: 900 32px var(--fonte-forte); box-shadow: 0 6px 0 rgba(0,0,0,.3); animation: danca-toque .35s ease-out; touch-action: manipulation; }
+@keyframes danca-toque { 40% { transform: scale(.95) rotate(-2deg); } }
+.botao-dancar small { font: 700 14px var(--fonte); opacity: .9; }
+.botao-dancar:active { transform: translateY(3px); box-shadow: 0 3px 0 rgba(0,0,0,.3); }
+.rabisco-palavra-lendo { display: block; margin: 6px 0; font-family: var(--fonte-forte); font-size: 40px; color: var(--ouro); text-transform: uppercase; }

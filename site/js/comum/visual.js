@@ -20,6 +20,26 @@ const EMOJI = {
 
 export const CORES_RESPOSTA = ['#ef476f', '#f7b801', '#06b6d4', '#8b5cf6'];
 export const LETRAS = ['A', 'B', 'C', 'D'];
+// reações que o celular manda para a TV (emotes e frases prontas: sem texto livre)
+export const EMOTES = ['😂', '👏', '😱', '🔥', '😭', '🤔', '💪', '😴'];
+export const FRASES = ['Essa é minha!', 'Tá fácil!', 'Chutei!', 'Socorro!', 'Duvido!', 'Ihhh...', 'Bora!', 'Pensa rápido!'];
+
+// o jeito de cada personagem se mexer no palco (classe mov-<nome>)
+const MOVIMENTOS = {
+  quica: ['bola-futebol', 'pao-de-queijo'],
+  flutua: ['astronauta', 'coruja-dj'],
+  voa: ['bruxinha', 'papagaio'],
+  abana: ['caramelo', 'tiozao-churrasco'],
+  pulinho: ['coxinha', 'galinha-caipira', 'acai'],
+  robo: ['controle-remoto', 'robozinho', 'nerdao'],
+  requebra: ['diva-karaoke', 'tia-do-zap'],
+  surfa: ['abacaxi-surfista', 'pirata', 'peao-rodeio'],
+  rock: ['vovo-roqueira', 'marombeiro'],
+  preguica: ['gato-preguica', 'capivara', 'vovo-domino'],
+};
+const MOVIMENTO_DE = Object.fromEntries(Object.entries(MOVIMENTOS).flatMap(([m, ids]) => ids.map((id) => [id, m])));
+export const movimento = (personagemId) => `mov-${MOVIMENTO_DE[personagemId] ?? 'quica'}`;
+
 // Lorota: até 9 definições na votação (8 inventadas + a verdadeira)
 export const LETRAS_9 = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I'];
 export const CORES_9 = [...CORES_RESPOSTA, '#10b981', '#f97316', '#6366f1', '#ec4899', '#0ea5e9'];

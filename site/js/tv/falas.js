@@ -146,6 +146,16 @@ export const FALAS = {
     'Olha a sequência pegando fogo!',
     'Acertando em série! O multiplicador está trabalhando!',
   ],
+  fogo: [
+    'Tá pegando fogo! Que sequência!',
+    'Alguém chama os bombeiros, que tem gente embalada!',
+    'Não erra uma! O fogo tá alto!',
+    'Sequência quente! Quem vai apagar esse fogo?',
+  ],
+  fogoApagou: [
+    'Ihhh, apagou o fogo!',
+    'Acabou a sequência! Água fria no embalo!',
+  ],
   liderMudou: [
     'Virada no placar! Temos um novo líder!',
     'Mudou tudo! Tem gente nova no topo!',

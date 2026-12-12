@@ -36,7 +36,15 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     vinheta: { estado: 'fora', tipo: 'corte', quadro: 'lobby' },
     flash: 0,
     podioPasso: 0,
+    // palco: quem usa a coroa, a coroa voando, a sequência de acertos de cada um e o close
+    lider: null,
+    coroaVoo: null,
+    sequencias: new Map(),
+    apagados: null,
+    destaque: null,
   };
+  // sequência de acertos já mostrada (para saber quando acende e quando apaga o fogo)
+  const seqAntes = new Map();
   let token = 0;
   let chave = '';
   let ultimoLider = null;
@@ -160,6 +168,59 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
   // ------------------------------------------------------------ apoio
 
   /** Cara do Zé depois de revelar a resposta. */
+  /** Quem usa a coroa: o primeiro do placar; no empate fica quem chegou lá antes. */
+  function liderDoPalco() {
+    const rk = partida.ranking().filter((j) => j.pontos > 0);
+    if (!rk.length) return null;
+    const max = rk[0].pontos;
+    if (cena.lider && rk.some((j) => j.id === cena.lider && j.pontos === max)) return cena.lider;
+    return rk[0].id;
+  }
+
+  /** Troca a coroa de dono (voando de um para o outro). Devolve true se houve virada. */
+  function atualizarLider() {
+    const novo = liderDoPalco();
+    if (novo === cena.lider) return false;
+    const antes = cena.lider;
+    mudarCena({ lider: novo, coroaVoo: antes && novo ? { de: antes, para: novo, k: Date.now() } : null });
+    if (!antes || !novo) return false;
+    som.efeito('virada');
+    setTimeout(() => { if (cena.coroaVoo?.para === novo) mudarCena({ coroaVoo: null }); }, 1500);
+    return true;
+  }
+
+  /** Sequência de acertos: acende o fogo em 3, 5 e 7 seguidas; apaga quando erra. */
+  function atualizarFogo(r) {
+    let acendeu = false;
+    const apagados = new Set();
+    for (const id of Object.keys(r?.porJogador ?? {})) {
+      const antes = seqAntes.get(id) ?? 0;
+      const agora = partida.jogador(id)?.sequencia ?? 0;
+      if (agora > antes && [3, 5, 7].includes(agora)) acendeu = true;
+      if (antes >= 3 && agora < antes) apagados.add(id);
+      seqAntes.set(id, agora);
+    }
+    mudarCena({ sequencias: new Map(seqAntes), apagados: apagados.size ? { ids: apagados, k: Date.now() } : null });
+    if (acendeu) som.efeito('fogo');
+    else if (apagados.size) som.efeito('apagou');
+    return { acendeu, apagou: apagados.size > 0 };
+  }
+
+  /** Close da revelação: quem acertou sozinho, ou bem mais rápido que o segundo. */
+  const TIPOS_DESTAQUE = new Set(['multipla', 'logica', 'memoria', 'ditado', 'emoji', 'pistas', 'ordenar', 'conta', 'rabisco']);
+  function destaqueDa(r, q) {
+    if (!TIPOS_DESTAQUE.has(q.tipo) || r.berlinda || r.duelo || r.campainha || r.ultimo || r.bomba || r.roubo || partida.desempate) return null;
+    const jogam = Object.entries(r.porJogador).filter(([, x]) => !x.desenhista && !x.apostador);
+    if (jogam.length < 2) return null;
+    const certos = jogam.filter(([, x]) => x.acertou);
+    if (certos.length === 1 && jogam.length >= 3) return { id: certos[0][0], tipo: 'so' };
+    if (certos.length >= 2) {
+      const tempos = certos.map(([id]) => ({ id, ms: partida.respostas.get(id)?.ms ?? Infinity })).sort((a, b) => a.ms - b.ms);
+      if (tempos[1].ms - tempos[0].ms >= 1500) return { id: tempos[0].id, tipo: 'rapido', ms: tempos[0].ms };
+    }
+    return null;
+  }
+
   function humorDoResultado(acertos, total) {
     if (total === 0 || acertos === 0) return 'decepcionado';
     if (acertos === total) return 'comemorando';
@@ -279,6 +340,8 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
 
   const ROTEIROS = {
     async lobby(t) {
+      seqAntes.clear();
+      mudarCena({ lider: null, coroaVoo: null, sequencias: new Map(), apagados: null, destaque: null });
       descobrir();
       ultimoLider = null;
       som.musica('lobby');
@@ -328,7 +391,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     async lendo(t) {
       if (partida.bomba) return BOMBA.lendo(t);
       const q = partida.pergunta;
-      mudarCena({ bolha: null, detalhe: false, memoria: 'antes', humor: partida.desempate ? 'suspense' : 'feliz' });
+      mudarCena({ bolha: null, detalhe: false, memoria: 'antes', destaque: null, humor: partida.desempate ? 'suspense' : 'feliz' });
       if (partida.desempate) {
         som.musica(null);
         await apresentarQuadro(t, 'desempate');
@@ -443,6 +506,10 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         }
         const resta = Math.ceil((partida.prazo - Date.now()) / 1000);
         if (!partida.pausa && resta >= 1 && resta <= 5 && resta !== tic && !relampago(q)) {
+          // últimos segundos com gente sem responder: o Zé faz cara de suspense (sem dizer quem)
+          if (tic === null || tic > 5) {
+            if (partida.respostas.size < partida.participantes().length && !partida.bomba) mudarCena({ humor: 'suspense' });
+          }
           tic = resta;
           som.efeito('tic');
         }
@@ -485,12 +552,14 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       }
 
       let comentario = null;
+      let destaque = null;
       if (q.tipo === 'pensou') {
         const grupos = r.grupos ?? [];
         await falar(t, dito(textoRevelacaoPensou(grupos)), { semVozMs: 1500 });
         const n = partida.participantes().length;
         if (n > 1 && grupos[0]?.ids.length === n) comentario = fala('pensouTodos');
         else if (n > 2 && grupos.every((g) => g.ids.length < 2)) comentario = fala('pensouNinguem');
+        if (atualizarLider() && !comentario) comentario = fala('liderMudou');
         if (comentario) await falar(t, comentario);
         await esperar(t, Math.min(7000, 2500 + grupos.length * 450));
         await cobrir(t, 'corte', quadroDaTela(partida));
@@ -502,7 +571,10 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         await falar(t, fala('lorotaRevela'));
         await falar(t, trecho(q, 'r', textoRevelacao(q)), { semVozMs: 2500 });
         const enganou = r.lorota.opcoes.some((o) => !o.verdadeira && !o.casa && o.eleitores.length);
+        atualizarFogo(r);
+        const virouL = atualizarLider();
         await falar(t, fala(enganou ? 'lorotaEnganou' : 'lorotaNinguem'));
+        if (virouL) await falar(t, fala('liderMudou'));
         await esperar(t, 4200);
         await cobrir(t, 'corte', quadroDaTela(partida));
         partida.avancar();
@@ -520,6 +592,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
           else if (usadas === 1) comentario = fala('fujaTodosIguais');
         } else if (r.provavel.maisVotados.length > 1) comentario = fala('provavelEmpate');
         else if (!r.provavel.maisVotados.length) comentario = fala('provavelNinguem');
+        if (atualizarLider() && !comentario) comentario = fala('liderMudou');
         if (comentario) await falar(t, comentario);
         await esperar(t, 3800);
         await cobrir(t, 'corte', quadroDaTela(partida));
@@ -537,6 +610,11 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         // Onde Fica?: primeiro os pinos caem no mapa, depois o Zé diz onde fica
         if (q.tipo === 'local') await falar(t, fala('ondeficaRevela'));
         await falar(t, trecho(q, 'r', textoRevelacao(q)), { semVozMs: 1200 });
+        destaque = destaqueDa(r, q);
+        if (destaque) {
+          som.efeito('vitoria');
+          mudarCena({ destaque: { ...destaque, k: Date.now() }, humor: 'comemorando' });
+        }
         if (q.tipo === 'estimativa') comentario = fala('maisPerto');
         else if (q.tipo === 'local') comentario = Object.values(r.porJogador).some((x) => x.km != null && x.km <= ESCALA_LOCAL[q.mapa].perto) ? fala('ondeficaNaMosca') : null;
         else if (r.rabisco) {
@@ -557,16 +635,21 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
           if (!marcante && Math.random() < 0.5) comentario = null;
         }
       }
+      // a coroa troca de dono e o fogo de quem está embalado acende (ou apaga)
+      const fogo = atualizarFogo(r);
+      const virou = atualizarLider();
+      if (virou) ultimoLider = cena.lider;
       // sem a tela de ranking a cada pergunta: o Zé avisa quando o líder muda
-      const lider = partida.ranking()[0];
-      if (!comentario && !rapida && lider?.pontos > 0 && ultimoLider && lider.id !== ultimoLider) comentario = fala('liderMudou');
-      if (lider?.pontos > 0) ultimoLider = lider.id;
+      if (!rapida && virou) comentario = comentario && Math.random() < 0.5 ? comentario : fala('liderMudou');
+      if (!comentario && !rapida && fogo.acendeu) comentario = fala('fogo');
+      if (!comentario && !rapida && fogo.apagou) comentario = fala('fogoApagou');
       if (comentario) await falar(t, comentario);
       const extra = !rapida && (q.curiosidade || q.explicacao || q.significado);
       // um respiro a mais para ver o placar mudar de lugar
       await esperar(t, extra ? Math.min(7000, Math.max(2800, extra.length * 45)) : (rapida ? 900 : 2300));
       // no relâmpago as frases emendam direto; o resto passa pela vinheta (o roubo vem sem corte)
       const vemRoubo = r.roubo && !r.roubo.feito;
+      if (destaque) mudarCena({ destaque: null });
       if (!vemRoubo && (!rapida || partida.ultimaDaRodada)) await cobrir(t, 'corte', quadroDaTela(partida));
       partida.avancar();
     },
@@ -612,11 +695,11 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       if (rk.length > 1 && rk[0].pontos === rk[1].pontos && rk[0].pontos > 0) {
         comentario = fala('empateTopo');
         mudarCena({ humor: 'suspense' });
-      } else if (ultimoLider && rk[0] && rk[0].id !== ultimoLider) {
+      } else if (atualizarLider()) {
         comentario = fala('liderMudou');
         mudarCena({ humor: 'surpresa' });
       } else if (Math.random() < 0.3) comentario = fala('placar');
-      ultimoLider = rk[0]?.id ?? null;
+      ultimoLider = cena.lider;
       await esperar(t, 1100);
       if (comentario) await falar(t, comentario);
       await esperar(t, 2400);
@@ -631,7 +714,8 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ animarRanking: false, humor: 'piscando' });
       await esperar(t, 600);
       mudarCena({ animarRanking: true });
-      ultimoLider = partida.ranking()[0]?.id ?? null;
+      atualizarLider();
+      ultimoLider = cena.lider;
       await falar(t, fala(partida.rodadaIdx >= partida.rodadas.length - 1 ? 'fimUltimaRodada' : 'fimRodada'));
       await esperar(t, 4300);
       await cobrir(t, 'quadro', quadroDepoisDoFimRodada(partida));

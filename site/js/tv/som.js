@@ -298,6 +298,21 @@ const EFEITOS = {
     [0, 0.12, 0.24].forEach((x, i) => nota(hz(midi(['G5', 'A5', 'B5'][i])), t + x, 0.08, { tipo: 'square', vol: 0.1 }));
     arpejo(['D5', 'G5', 'B5', 'D6'], t + 0.42, 0.07, { tipo: 'triangle', vol: 0.22 });
   },
+  // reações do palco: emote/frase (bolhinha), combo da plateia (palmas e "uhuu"), coroa trocando de dono
+  pop: (t) => nota(hz(midi('A5')), t, 0.07, { tipo: 'sine', vol: 0.12, deslize: hz(midi('E6')) }),
+  plateia: (t) => {
+    for (let i = 0; i < 46; i += 1) chiado(t + Math.random() * 1.5, 0.05 + Math.random() * 0.04, { vol: 0.05 + Math.random() * 0.06, freq: 1400 + Math.random() * 2200 });
+    nota(hz(midi('C5')), t + 0.1, 0.9, { tipo: 'triangle', vol: 0.07, deslize: hz(midi('G5')) });
+  },
+  virada: (t) => {
+    arpejo(['G4', 'C5', 'E5', 'G5', 'C6'], t, 0.06, { tipo: 'square', vol: 0.11 });
+    nota(hz(midi('C6')), t + 0.32, 0.4, { tipo: 'triangle', vol: 0.18 });
+  },
+  fogo: (t) => {
+    varrida(t, 0.5, 300, 2600, 0.16);
+    arpejo(['E5', 'G#5', 'B5'], t + 0.25, 0.05, { tipo: 'triangle', vol: 0.15 });
+  },
+  apagou: (t) => varrida(t, 0.6, 2400, 300, 0.12),
   // Rabisco: alguém acertou o desenho
   adivinhou: (t) => arpejo(['E5', 'G5', 'C6'], t, 0.06, { tipo: 'triangle', vol: 0.22 }),
   // Emojinário: a dica aparece

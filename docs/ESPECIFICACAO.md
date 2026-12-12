@@ -121,6 +121,28 @@ sorteia Lorota nem Rabisco, que são mais demorados.
   pão de queijo). **Só visuais**: cor própria, animação de acerto/erro, bordão.
 - Cada jogador digita o nome e escolhe um personagem livre.
 
+### Palco vivo
+
+- **Jeito de mexer**: cada personagem tem um dos 10 movimentos (quica, flutua, voa torto,
+  abana, pulinho, robô, requebra, surfa, rock, preguiça) no lobby e na faixa da pergunta.
+- **Emotes e frases**: o rodapé do celular tem 8 emojis e 8 frases prontas (sem texto livre).
+  O emoji sobe do personagem na TV; a frase aparece num balão por 3 s (no máximo 3 na tela).
+  Limite de 1 emote a cada 1,5 s por pessoa. Some quando o teclado está aberto e para quem
+  desenha no Rabisco.
+- **Combo da plateia**: 3 ou mais pessoas com o mesmo emoji em 3 s viram uma chuva desse
+  emoji na tela inteira, com "COMBO x4" e palmas.
+- **Suspense**: quem não respondeu mostra um balão "..."; nos últimos 5 s treme e sua, e o Zé
+  faz cara de suspense (sem dizer nomes). Não vale no relâmpago.
+- **Pegando fogo**: 3, 5 e 7 acertos seguidos acendem (e aumentam) um fogo atrás do
+  personagem; quando erra, apaga com fumaça. O Zé comenta sem dizer quem.
+- **Coroa do líder**: o primeiro do placar usa coroa; quando a liderança muda ela voa do antigo
+  para o novo, com som de virada. No empate fica com quem chegou primeiro.
+- **Close da revelação**: quem acertou sozinho ("Só Bia!") ou foi bem mais rápido que o segundo
+  (1,5 s ou mais) aparece grande, com holofote, confete e carimbo.
+- **Dancinha**: no placar os personagens balançam no ritmo; o celular mostra "Dançar!" e cada
+  toque faz o personagem girar ou pular na TV.
+- No `?leve=1` os movimentos contínuos param.
+
 ## 9. Visual e som
 
 - Ilustração **cartoon** num estilo único, gerada no Nano Banana (skill `gerar-imagem`, sem

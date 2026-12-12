@@ -19,8 +19,9 @@ import { abrirSala } from '../rede/sala.js';
 import { carregarBanco, lerHistorico, gravarHistorico } from './banco.js';
 import { criarRoteiro } from './roteiro.js';
 import * as som from './som.js';
+import * as palco from './palco.js';
 import {
-  Avatar, Apresentador, Logo, CORES_RESPOSTA, LETRAS, CORES_9, LETRAS_9, pontos, ordinal, precarregar, srcPersonagem,
+  Avatar, Apresentador, Logo, CORES_RESPOSTA, LETRAS, CORES_9, LETRAS_9, pontos, ordinal, precarregar, srcPersonagem, movimento,
 } from '../comum/visual.js';
 import { QUADROS, quadroDaTela, coresQuadro, cenarioDoQuadro, LogoQuadro, IconeQuadro } from '../comum/quadros.js';
 
@@ -238,7 +239,7 @@ function Lobby() {
     <div class="lobby-dir">
       <h2>Jogadores <small>${jogadores.length} de ${MAX_JOGADORES}</small></h2>
       <div class="grade-jogadores">
-        ${jogadores.map((j, k) => html`<div class=${`cartao-jogador ${j.conectado ? '' : 'fora'}`} key=${j.id} style=${defasagem(k)}>
+        ${jogadores.map((j, k) => html`<div class=${`cartao-jogador ${movimento(j.personagem)} ${j.conectado ? '' : 'fora'}`} key=${j.id} style=${defasagem(k)} data-jogador=${j.id}>
           <i class="foco-chegada"></i>
           <${Avatar} id=${j.personagem} tamanho=${`${tam}px`} figura />
           <span class="nome">${j.nome}</span>
@@ -601,6 +602,8 @@ function Faixa() {
   const res = partida.resultado?.porJogador;
   const c = partida.campainha;
   const u = partida.resultado?.ultimo;
+  const apertado = partida.fase === 'respondendo' && !partida.pausa && partida.prazo
+    && partida.prazo - Date.now() < 5000 && !c && !partida.bomba && !['vf', 'antesdepois'].includes(partida.pergunta?.tipo);
   // com pouca gente os personagens aparecem maiores
   // no Onde Fica? o mapa precisa de altura: a faixa fica compacta (os pinos já mostram cada um)
   const tam = partida.pergunta?.tipo === 'local'
@@ -628,8 +631,19 @@ function Faixa() {
           : c.fila.includes(id) ? 'fila' : 'esperando';
       }
       if (caiu) estado = 'caiu';
-      return html`<div class=${`faixa-j ${estado} ${j.conectado ? '' : 'fora'}`} key=${id} style=${defasagem(k)}>
+      // últimos 5 segundos: quem ainda não respondeu treme e sua (no relâmpago, não)
+      const aflito = estado === 'esperando' && apertado;
+      const seq = roteiro.cena.sequencias.get(id) ?? 0;
+      const fogo = seq >= 7 ? 7 : seq >= 5 ? 5 : seq >= 3 ? 3 : 0;
+      const apagou = roteiro.cena.apagados?.ids.has(id);
+      const coroa = roteiro.cena.lider === id && roteiro.cena.coroaVoo?.para !== id && !caiu;
+      return html`<div class=${`faixa-j ${estado} ${movimento(j.personagem)} ${aflito ? 'aflito' : ''} ${j.conectado ? '' : 'fora'}`} key=${id} style=${`${defasagem(k)};--tam:${tam}px`} data-jogador=${id}>
+        ${fogo ? html`<i class=${`fogo n${fogo}`} key=${`f${fogo}`}><b></b><b></b><b></b></i>` : ''}
+        ${apagou ? html`<i class="fumaca" key=${roteiro.cena.apagados.k}><b></b><b></b><b></b></i>` : ''}
         <${Avatar} id=${j.personagem} tamanho=${`${tam}px`} figura humor=${revelado && !caiu ? (feliz ? 'acertou' : 'errou') : null} />
+        ${coroa ? html`<i class="coroa-palco">${COROA}</i>` : ''}
+        ${estado === 'esperando' && partida.fase === 'respondendo' && !c ? html`<i class="pensando"><b></b><b></b><b></b></i>` : ''}
+        ${aflito ? html`<i class="suor"><b></b><b></b></i>` : ''}
         ${estado === 'respondeu' ? html`<i class="faixa-ok">✔</i>` : ''}
         ${estado === 'vez' ? html`<i class="faixa-sino"><${IconeQuadro} q="campainha" /></i>` : ''}
         ${desenha ? html`<i class="faixa-lapis"><${IconeQuadro} q="rabisco" /></i>` : ''}
@@ -1079,14 +1093,15 @@ function Ranking({ ganhos }) {
       const lin = pos % porColuna;
       const mov = partida.numeroPergunta <= 1 ? '' : antes > idx ? 'subiu' : antes < idx ? 'caiu' : '';
       const ganho = res?.[j.id]?.pontos;
+      const danca = palco.dancaDe(j.id);
       let humor = null;
       if (ganhos) humor = ganho > 0 ? 'acertou' : 'errou';
       else if (idx === 0) humor = 'acertou';
       return html`<div class=${`linha-ranking ${idx === 0 ? 'lider' : ''}`} key=${j.id}
           style=${`top:${lin * altura}px;left:${col * 50}%;--i:${antes}`}>
         <span class="pos">${ordinal(idx + 1)}</span>
-        <span class="ranking-avatar">
-          <${Avatar} id=${j.personagem} tamanho="64px" figura humor=${humor} />
+        <span class="ranking-avatar" data-jogador=${j.id}>
+          <span class=${`danca ${danca ? (danca.giro ? 'giro' : 'pulo') : ''}`} key=${danca?.k ?? 0}><${Avatar} id=${j.personagem} tamanho="64px" figura humor=${humor} /></span>
           ${idx === 0 && animar ? html`<i class="coroa-lider">${COROA}</i>` : ''}
         </span>
         <span class="nome">${j.nome}</span>
@@ -1186,7 +1201,10 @@ function App() {
     </div>
     ${partida.fase !== 'lobby' ? html`<${Topo} q=${q} />` : ''}
     <div class="tensao"></div>
+    <${Destaque} />
     <${Ze} />
+    <${CoroaVoo} />
+    <${palco.CamadaReacoes} />
     ${roteiro.cena.flash ? html`<div class="flash" key=${roteiro.cena.flash}></div>` : ''}
     <${Vinheta} />
     ${partida.pausa ? html`<div class="pausa"><div>Pausado</div><small>Quem dirige continua pelo celular.</small></div>` : ''}
@@ -1196,6 +1214,49 @@ function App() {
 
 function medirEscala() {
   escala = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+}
+
+function infoPalco(id) {
+  return { nome: partida.jogador(id)?.nome ?? '', ids: [...partida.jogadores.keys()] };
+}
+
+/** A coroa do líder voando do antigo para o novo (os dois personagens estão na faixa). */
+function CoroaVoo() {
+  const v = roteiro.cena.coroaVoo;
+  const ref = useRef(null);
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!v || !el) return;
+    const para = palco.posicaoDe(v.para);
+    if (!para) { el.style.display = 'none'; return; }
+    const de = palco.posicaoDe(v.de) ?? { x: 960, y: -120 };
+    el.style.left = `${para.x}px`;
+    el.style.top = `${para.y}px`;
+    const dx = de.x - para.x;
+    const dy = de.y - para.y;
+    el.animate?.([
+      { transform: `translate(${dx}px, ${dy}px) scale(1) rotate(0deg)` },
+      { transform: `translate(${dx / 2}px, ${dy / 2 - 300}px) scale(2) rotate(200deg)`, offset: 0.5 },
+      { transform: 'translate(0, 0) scale(1) rotate(360deg)' },
+    ], { duration: 1300, easing: 'ease-in-out', fill: 'both' });
+  }, [v?.k]);
+  if (!v) return null;
+  return html`<div class="coroa-voo" key=${v.k} ref=${ref}>${COROA}</div>`;
+}
+
+/** Close da revelação: o personagem de quem brilhou, com holofote, confete e carimbo. */
+function Destaque() {
+  const d = roteiro.cena.destaque;
+  const j = d ? partida.jogador(d.id) : null;
+  if (!d || !j || partida.fase !== 'revelando') return null;
+  const seg = d.ms != null ? (d.ms / 1000).toFixed(1).replace('.', ',') : null;
+  return html`<div class="destaque-close" key=${d.k}>
+    <div class="destaque-luz"></div>
+    <div class="destaque-confete">${Array.from({ length: 26 }, (_, i) => html`<i style=${`--x:${((i * 53) % 200) - 100}px;--y:${-120 - ((i * 37) % 260)}px;--r:${(i * 67) % 360}deg;background:${CORES_RESPOSTA[i % 4]};animation-delay:${(i % 6) * 0.04}s`}></i>`)}</div>
+    <div class="destaque-figura"><${Avatar} id=${j.personagem} tamanho="300px" figura humor="acertou" /></div>
+    <div class="destaque-carimbo">${d.tipo === 'so' ? `Só ${j.nome}!` : 'Mais rápido!'}</div>
+    <div class="destaque-legenda">${d.tipo === 'so' ? 'única resposta certa' : `${j.nome} · ${seg} s`}</div>
+  </div>`;
 }
 
 function tratarAcao(id, m) {
@@ -1221,6 +1282,18 @@ function tratarAcao(id, m) {
     case 'rabisco': partida.rabiscar(id, m.dados); break;
     case 'trocarPalavra': partida.trocarPalavra(id); break;
     case 'longe': partida.marcarLonge(id, m.longe); break;
+    // reações do palco: não mudam a partida, só a TV
+    case 'reagir': {
+      const r = palco.emote(id, m.emoji, infoPalco(id));
+      if (r) { som.efeito(r === 'combo' ? 'plateia' : 'pop'); redesenhar(); }
+      break;
+    }
+    case 'frase':
+      if (palco.frase(id, m.i, infoPalco(id))) { som.efeito('pop'); redesenhar(); }
+      break;
+    case 'dancar':
+      if (['ranking', 'fimRodada'].includes(partida.fase) && palco.dancar(id)) redesenhar();
+      break;
     case 'roubar': partida.roubar(id, m.alvo); break;
     case 'apostar': partida.apostar(id, m.valor); break;
     case 'pausar': partida.pausar(id, agora); break;
@@ -1286,10 +1359,10 @@ export async function iniciarTV(raiz) {
     }
     // o celular só mostra acerto e colocação quando a TV revela (não estraga o suspense)
     const tv = { revelado: Boolean(roteiro.cena.detalhe), podioRevelado: roteiro.cena.podioPasso >= 3, memoria: roteiro.cena.memoria };
-    const palco = `${tv.revelado}|${tv.podioRevelado}|${tv.memoria}`;
-    if (partida.versao !== versaoEnviada || palco !== palcoEnviado) {
+    const estado = `${tv.revelado}|${tv.podioRevelado}|${tv.memoria}`;
+    if (partida.versao !== versaoEnviada || estado !== palcoEnviado) {
       versaoEnviada = partida.versao;
-      palcoEnviado = palco;
+      palcoEnviado = estado;
       for (const id of sala.conectados()) sala.enviar(id, { t: 'vista', vista: { ...vistaCelular(partida, id, agora), tv } });
       redesenhar();
     } else if (partida.fase === 'respondendo') {
@@ -1300,10 +1373,10 @@ export async function iniciarTV(raiz) {
         }
       }
       redesenhar();
-    }
+    } else if (palco.haReacoes(agora)) redesenhar(); // emotes e frases somem sozinhos
     desenhoEnviado = partida.versaoDesenho;
   }, 100);
 
   // para testes no navegador
-  window.qss = { partida, sala, roteiro };
+  window.qss = { partida, sala, roteiro, palco };
 }

@@ -8,7 +8,7 @@ import { PACOTES, LIMITES_CONFIG, configDoPacote, qtdPadrao, limitesQtd, rotuloQ
 import { PONTOS } from '../core/pontuacao.js';
 import { TAMANHO_NOME } from '../core/partida.js';
 import {
-  Avatar, Logo, CORES_RESPOSTA, LETRAS, CORES_9, LETRAS_9, COMO_JOGAR, pontos, ordinal, precarregar, srcPersonagem,
+  Avatar, Logo, CORES_RESPOSTA, LETRAS, CORES_9, LETRAS_9, COMO_JOGAR, EMOTES, FRASES, pontos, ordinal, precarregar, srcPersonagem,
 } from '../comum/visual.js';
 import { coresQuadro, LogoQuadro } from '../comum/quadros.js';
 import { LIMITES } from '../core/conteudo.js';
@@ -755,9 +755,43 @@ function Resultado({ v }) {
   </div>`;
 }
 
+/** Emotes e frases prontas que aparecem saindo do seu personagem na TV. */
+function BarraReacoes({ v }) {
+  const [ate, setAte] = useState(0);
+  const [frases, setFrases] = useState(false);
+  useEffect(() => {
+    if (!ate) return undefined;
+    const t = setTimeout(() => setAte(0), Math.max(0, ate - Date.now()));
+    return () => clearTimeout(t);
+  }, [ate]);
+  // sem personagem não há quem mostrar na TV; quem desenha no Rabisco precisa da tela inteira
+  if (!v.eu?.personagem) return null;
+  if (v.pergunta?.souDesenhista && ['lendo', 'respondendo'].includes(v.fase)) return null;
+  const espera = ate > Date.now();
+  const mandar = (nome, dados, ms) => {
+    if (espera) return;
+    if (acao(nome, dados)) { vibrar(15); setAte(Date.now() + ms); setFrases(false); }
+  };
+  return html`<div class="reacoes-cel">
+    ${frases ? html`<div class="frases-cel">${FRASES.map((f, i) => html`
+      <button disabled=${espera} onClick=${() => mandar('frase', { i }, 2500)}>${f}</button>`)}</div>` : ''}
+    <div class=${`emotes-cel ${espera ? 'espera' : ''}`}>
+      ${EMOTES.map((e) => html`<button disabled=${espera} onClick=${() => mandar('reagir', { emoji: e }, 1500)}>${e}</button>`)}
+      <button class=${`btn-frases ${frases ? 'aberto' : ''}`} aria-label="Frases" onClick=${() => setFrases(!frases)}>💬</button>
+    </div>
+  </div>`;
+}
+
+/** Placar entre rodadas: cada toque faz o seu personagem girar ou pular na TV. */
+function Dancar() {
+  const [n, setN] = useState(0);
+  return html`<button class="botao-dancar" key=${n} onClick=${() => { if (acao('dancar')) { vibrar(20); setN(n + 1); } }}>
+    💃 Dançar!<small>Toque e veja seu personagem na TV</small></button>`;
+}
+
 function Posicao({ v }) {
   return html`<div class="posicao">
-    <div class="pos-num">${ordinal(v.eu.posicao)}<small> de ${v.eu.total}</small></div>
+    <div class="pos-num">${v.eu.posicao ? ordinal(v.eu.posicao) : '–'}<small> de ${v.eu.total}</small></div>
     <div class="pos-pts">${pontos(v.eu.pontos)} pontos</div>
   </div>`;
 }
@@ -834,6 +868,13 @@ function Jogo({ v }) {
         </div>`;
         break;
       }
+      if (v.pergunta?.tipo === 'rabisco') {
+        const p = v.pergunta;
+        corpo = p.souDesenhista
+          ? html`<div class="aviso-cel olhe"><small>Sua vez de desenhar!</small><div class="olho">✏️</div>A palavra é<b class="rabisco-palavra-lendo">${p.palavra}</b>Prepare o dedo!</div>`
+          : html`<div class="aviso-cel olhe"><small>Rabisco</small><${Avatar} id=${p.desenhista?.personagem} tamanho="22vw" /><b>${p.desenhista?.nome ?? ''}</b> vai desenhar. Prepare os chutes!</div>`;
+        break;
+      }
       if (v.longe) {
         corpo = html`<div class="cel-lendo">
           ${v.desempate ? html`<b>Desempate!</b>` : html`<small>Pergunta ${v.rodada?.pergunta} de ${v.rodada?.perguntas}</small>`}
@@ -859,7 +900,7 @@ function Jogo({ v }) {
         : html`<${Resultado} v=${v} />${v.longe ? html`<${PlacarCel} v=${v} titulo="Placar" />` : ''}`;
       break;
     case 'ranking': case 'fimRodada':
-      corpo = html`<${Posicao} v=${v} />${v.longe ? html`<${PlacarCel} v=${v} titulo=${v.fase === 'fimRodada' ? `Fim da rodada ${(v.rodada?.idx ?? 0) + 1}` : ''} />` : ''}`;
+      corpo = html`<${Posicao} v=${v} />${v.longe ? '' : html`<${Dancar} />`}${v.longe ? html`<${PlacarCel} v=${v} titulo=${v.fase === 'fimRodada' ? `Fim da rodada ${(v.rodada?.idx ?? 0) + 1}` : ''} />` : ''}`;
       break;
     case 'podio':
       if (v.tv && !v.tv.podioRevelado) {
@@ -888,7 +929,10 @@ function Jogo({ v }) {
         onClick=${() => v.mudarLonge(!v.longe)}>${v.longe ? '📱' : '📺'}</button>` : ''}
     </header>
     <main class="cel-corpo">${corpo}</main>
-    <${Diretor} v=${v} />
+    <footer class="cel-rodape">
+      <${BarraReacoes} v=${v} />
+      <${Diretor} v=${v} />
+    </footer>
     ${v.pausado ? html`<div class="cel-pausa">Jogo pausado</div>` : ''}
   </div>`;
 }
@@ -909,6 +953,9 @@ function manterTelaAcesa() {
   } catch { /* sem suporte */ }
 }
 document.addEventListener('visibilitychange', () => { if (rede) manterTelaAcesa(); });
+// com o teclado aberto a fileira de emotes some (não cobre o campo de resposta)
+document.addEventListener('focusin', (e) => { if (e.target.matches?.('input, textarea')) document.body.classList.add('digitando'); });
+document.addEventListener('focusout', () => document.body.classList.remove('digitando'));
 
 function App({ codigoInicial }) {
   const [entrou, setEntrou] = useState(null);
