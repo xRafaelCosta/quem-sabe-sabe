@@ -284,6 +284,22 @@ const EFEITOS = {
     arpejo(['E5', 'G5', 'B5', 'E6'], t + 0.42, 0.07, { tipo: 'square', vol: 0.12 });
     nota(hz(midi('E6')), t + 0.75, 0.4, { tipo: 'sine', vol: 0.18 });
   },
+  'jingle-lorota': (t) => {
+    arpejo(['B3', 'D4', 'F4', 'G#4'], t, 0.12, { tipo: 'triangle', vol: 0.24 });
+    nota(hz(midi('G#4')), t + 0.5, 0.35, { tipo: 'square', vol: 0.12, deslize: hz(midi('B4')) });
+    nota(hz(midi('E5')), t + 0.85, 0.3, { tipo: 'sine', vol: 0.2 });
+  },
+  'jingle-ondefica': (t) => {
+    arpejo(['C5', 'E5', 'G5'], t, 0.08, { tipo: 'sine', vol: 0.22 });
+    nota(hz(midi('C6')), t + 0.3, 0.5, { tipo: 'triangle', vol: 0.2, deslize: hz(midi('G5')) });
+    bumbo(t + 0.8, canalEfeitos, 0.6);
+  },
+  'jingle-rabisco': (t) => {
+    [0, 0.12, 0.24].forEach((x, i) => nota(hz(midi(['G5', 'A5', 'B5'][i])), t + x, 0.08, { tipo: 'square', vol: 0.1 }));
+    arpejo(['D5', 'G5', 'B5', 'D6'], t + 0.42, 0.07, { tipo: 'triangle', vol: 0.22 });
+  },
+  // Rabisco: alguém acertou o desenho
+  adivinhou: (t) => arpejo(['E5', 'G5', 'C6'], t, 0.06, { tipo: 'triangle', vol: 0.22 }),
   // Emojinário: a dica aparece
   dica: (t) => arpejo(['A5', 'E6'], t, 0.09, { tipo: 'sine', vol: 0.22 }),
   mais: (t) => arpejo(['C5', 'G5'], t, 0.06, { tipo: 'triangle', vol: 0.2 }),

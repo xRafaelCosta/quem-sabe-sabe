@@ -1,5 +1,5 @@
 {
-  "total": 4885,
+  "total": 5485,
   "arquivos": [
     {
       "nome": "bomba-gerais.json",
@@ -90,8 +90,20 @@
       "quantidade": 29
     },
     {
+      "nome": "local-brasil.json",
+      "quantidade": 91
+    },
+    {
+      "nome": "local-mundo.json",
+      "quantidade": 59
+    },
+    {
       "nome": "logica-gerais.json",
       "quantidade": 300
+    },
+    {
+      "nome": "lorota-portugues.json",
+      "quantidade": 150
     },
     {
       "nome": "maioria-gerais.json",
@@ -276,6 +288,34 @@
     {
       "nome": "provavel-gerais.json",
       "quantidade": 80
+    },
+    {
+      "nome": "rabisco-biblia.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "rabisco-ciencia.json",
+      "quantidade": 60
+    },
+    {
+      "nome": "rabisco-comida.json",
+      "quantidade": 50
+    },
+    {
+      "nome": "rabisco-esportes.json",
+      "quantidade": 25
+    },
+    {
+      "nome": "rabisco-gerais.json",
+      "quantidade": 120
+    },
+    {
+      "nome": "rabisco-musica.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "rabisco-tecnologia.json",
+      "quantidade": 15
     },
     {
       "nome": "vf-biblia.json",

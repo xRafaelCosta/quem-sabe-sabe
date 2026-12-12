@@ -20,19 +20,29 @@
 // Fuja da Maioria: opinião sem resposta certa; ganha quem fica na opção menos escolhida.
 // Complete o Ditado: múltipla escolha com o fim do ditado.
 // Quem é Mais Provável?: cada um vota em alguém da sala; ganha quem votou no mais votado.
+// Lorota: duas etapas na mesma pergunta. Todos inventam uma definição para a palavra rara;
+// depois votam em qual é a verdadeira (misturada com as inventadas). Acertou ganha; quem
+// enganou ganha por voto recebido. Com pouca gente entram as "lorotas da casa" do banco.
+// Onde Fica?: cada um toca no mapa; pontos pela distância (o mais perto leva bônus).
+// Rabisco: um por vez desenha a palavra secreta no celular; os outros chutam até acertar.
+// Quem acerta mais cedo ganha mais, e quem desenhou ganha por cada um que acertou.
 import { IDS_PERSONAGENS } from './personagens.js';
 import {
   configDoPacote, normalizarConfig, tempoRespostaMs, tempoApostaMs, pavioMs, segundosMs, ajustarAoGrupo,
   TEMPO_CAMPAINHA, TEMPO_REABRE_CAMPAINHA, TEMPO_VEZ_CAMPAINHA, TEMPO_ROUBO, DICA_EMOJI, CHANCES_EMOJI,
+  TEMPO_VOTO_LOROTA, DICA_RABISCO,
 } from './config.js';
 import { montarRodadas, perguntaDesempate } from './selecao.js';
 import { confereTexto, lerNumero, ordemCerta, agruparRespostas } from './respostas.js';
 import {
   PONTOS, pontosVelocidade, bonusSequencia, pontosPistas, pontosVF, pontosEstimativa, erroRelativo,
   opcoesAposta, resultadoAposta, pontosPensou, perdaEstouro, perdaLimitada,
-  pontosEmoji, resultadoFuja, maisVotados,
+  pontosEmoji, resultadoFuja, maisVotados, pontosRabisco,
 } from './pontuacao.js';
 import { embaralhar } from './aleatorio.js';
+import { LIMITES } from './conteudo.js';
+import { distanciaKm, pontosLocal, dentroDoMapa } from './mapa.js';
+import { aplicarAcao } from '../comum/rabisco.js';
 
 export const MAX_JOGADORES = 16;
 export const TAMANHO_NOME = 14;
@@ -78,6 +88,11 @@ export class Partida {
     this.vivos = null;
     this.inicioUltimo = 0;
     this.ultimaVitima = null;
+    this.lorota = null;
+    this.rabisco = null;
+    this.ordemRabisco = [];
+    // o desenho muda muitas vezes por segundo: conta à parte para não reenviar tudo a todos
+    this.versaoDesenho = 0;
     this.versao = 0;
   }
 
@@ -154,6 +169,7 @@ export class Partida {
       conectado: true,
       ativo: this.fase === 'lobby',
       posicaoAntes: null,
+      longe: false,
     });
     this.ordem.push(id);
     this.mudou();
@@ -184,6 +200,14 @@ export class Partida {
         this.ordem = this.ordem.filter((x) => x !== id);
       }
     }
+  }
+
+  /** O celular avisa se está longe da TV (aí recebe o desenho do Rabisco, que a TV mostra). */
+  marcarLonge(id, longe) {
+    const j = this.jogadores.get(id);
+    if (!j || j.longe === Boolean(longe)) return;
+    j.longe = Boolean(longe);
+    this.mudou();
   }
 
   escolherPersonagem(id, personagemId) {
@@ -270,6 +294,8 @@ export class Partida {
     this.dicaEmoji = false;
     // Quem é Mais Provável?: a lista de quem pode receber voto fica fixa durante a pergunta
     this.candidatos = pergunta.tipo === 'provavel' ? this.ativos() : null;
+    this.lorota = pergunta.tipo === 'lorota' ? { etapa: 'escrever', opcoes: null, votos: new Map(), recusadas: new Set() } : null;
+    this.rabisco = pergunta.tipo === 'rabisco' ? this.montarRabisco() : null;
     if (this.modo === 'berlinda') this.sorteado = this.sortearBerlinda();
     if (pergunta.tipo === 'bomba') {
       this.bomba = this.montarBalao(pergunta);
@@ -278,6 +304,54 @@ export class Partida {
     if (this.modo === 'pistas' && pergunta.tipo === 'pistas') this.duelo = this.montarDuelo();
     const aposta = this.modo === 'aposta' || (this.modo === 'berlinda' && this.sorteado);
     this.fase = aposta && this.apostadores().length ? 'apostando' : 'lendo';
+  }
+
+  /** Rabisco: a ordem de quem desenha é sorteada no início da rodada; quem saiu é pulado. */
+  montarRabisco() {
+    const conectados = this.ativos().filter((id) => this.jogadores.get(id).conectado);
+    if (this.perguntaIdx <= 0 || !this.ordemRabisco.length) this.ordemRabisco = embaralhar(conectados, this.rng);
+    const n = this.ordemRabisco.length;
+    let desenhista = null;
+    for (let k = 0; k < n && !desenhista; k += 1) {
+      const c = this.ordemRabisco[(Math.max(0, this.perguntaIdx) + k) % n];
+      if (conectados.includes(c)) desenhista = c;
+    }
+    // geracao: sobe a cada desfazer/limpar, para a TV redesenhar do zero
+    return { desenhista: desenhista ?? conectados[0] ?? null, tracos: [], geracao: 0, chutes: [], trocou: false, dica: false };
+  }
+
+  /** Rabisco: o desenhista manda um pedaço de traço, desfaz ou limpa. */
+  rabiscar(id, acao) {
+    const R = this.rabisco;
+    if (!R || id !== R.desenhista || this.fase !== 'respondendo' || this.pausa) return { ok: false, erro: 'fora-de-hora' };
+    const novo = aplicarAcao(R.tracos, acao);
+    if (novo !== R.tracos) {
+      R.tracos = novo;
+      if (acao?.op !== 'traco') R.geracao += 1;
+      this.versaoDesenho += 1;
+    }
+    return { ok: true };
+  }
+
+  /** Rabisco: o desenhista pode trocar a palavra uma vez (o desenho recomeça). */
+  trocarPalavra(id) {
+    const R = this.rabisco;
+    if (!R || id !== R.desenhista || R.trocou || !['lendo', 'respondendo'].includes(this.fase) || this.pausa) return { ok: false, erro: 'fora-de-hora' };
+    const categorias = new Set(this.config.categorias);
+    const usadas = new Set([...this.usadas, ...this.historico]);
+    const livres = this.banco.filter((q) => q.tipo === 'rabisco' && q.id !== this.pergunta.id && !usadas.has(q.id));
+    const daqui = livres.filter((q) => categorias.has(q.categoria));
+    const pool = daqui.length ? daqui : livres;
+    if (!pool.length) return { ok: false, erro: 'sem-palavras' };
+    const nova = pool[Math.floor(this.rng() * pool.length)];
+    this.pergunta = nova;
+    if (!this.usadas.includes(nova.id)) this.usadas.push(nova.id);
+    R.trocou = true;
+    R.tracos = [];
+    R.chutes = [];
+    this.versaoDesenho += 1;
+    this.mudou();
+    return { ok: true };
   }
 
   /** Na Berlinda todo mundo vai uma vez antes de alguém repetir (e nunca duas seguidas). */
@@ -514,7 +588,17 @@ export class Partida {
     if (q.tipo === 'antesdepois') return valor === 0 || valor === 1 ? valor : undefined;
     if (q.tipo === 'maioria') return Number.isInteger(valor) && valor >= 0 && valor < q.opcoes.length ? valor : undefined;
     if (q.tipo === 'provavel') return Number.isInteger(valor) ? (this.candidatos?.[valor] ?? undefined) : undefined;
-    if (q.tipo === 'pistas' || q.tipo === 'pensou' || q.tipo === 'emoji') {
+    if (q.tipo === 'local') {
+      const lat = Number(valor?.lat);
+      const lon = Number(valor?.lon);
+      if (!Number.isFinite(lat) || !Number.isFinite(lon) || !dentroDoMapa(q.mapa, lat, lon)) return undefined;
+      return { lat: Math.round(lat * 1000) / 1000, lon: Math.round(lon * 1000) / 1000 };
+    }
+    if (q.tipo === 'lorota') {
+      const s = String(valor ?? '').replace(/\s+/g, ' ').trim().slice(0, LIMITES.definicao);
+      return s.length >= 3 ? s : undefined;
+    }
+    if (q.tipo === 'pistas' || q.tipo === 'pensou' || q.tipo === 'emoji' || q.tipo === 'rabisco') {
       const s = String(valor ?? '').trim().slice(0, 40);
       return s ? s : undefined;
     }
@@ -537,6 +621,8 @@ export class Partida {
     if (this.duelo) return this.responderDuelo(id, valor, agora);
     if (this.bomba) return this.responderBomba(id, valor, agora);
     if (this.campainha) return this.responderCampainha(id, valor, agora);
+    if (this.lorota) return this.responderLorota(id, valor, agora);
+    if (this.rabisco) return this.responderRabisco(id, valor, agora);
     if (this.respostas.has(id)) return { ok: false, erro: 'ja-respondeu' };
     if (this.pergunta.tipo === 'emoji') return this.responderEmoji(id, valor, agora);
     const v = this.lerValor(valor);
@@ -548,6 +634,153 @@ export class Partida {
       .every((x) => this.respostas.has(x));
     if (todos) this.fecharRespostas(agora);
     return { ok: true, fechou: todos };
+  }
+
+  /** Lorota: primeiro cada um escreve uma definição inventada; depois vota na verdadeira. */
+  responderLorota(id, valor, agora) {
+    const L = this.lorota;
+    const conectados = this.participantes().filter((x) => this.jogadores.get(x).conectado);
+    if (L.etapa === 'escrever') {
+      if (this.respostas.has(id)) return { ok: false, erro: 'ja-respondeu' };
+      const v = this.lerValor(valor);
+      if (v === undefined) return { ok: false, erro: 'invalido' };
+      // escreveu a verdadeira (ou quase): não vale, tem de inventar
+      if (confereTexto(v, [this.pergunta.definicao])) {
+        L.recusadas.add(id);
+        this.mudou();
+        return { ok: false, erro: 'verdadeira' };
+      }
+      this.respostas.set(id, { valor: v, ms: Math.max(0, agora - this.abertura) });
+      this.mudou();
+      if (conectados.every((x) => this.respostas.has(x))) this.abrirVotacao(agora);
+      return { ok: true, fechou: false };
+    }
+    if (L.votos.has(id)) return { ok: false, erro: 'ja-respondeu' };
+    const o = Number.isInteger(valor) ? L.opcoes[valor] : null;
+    if (!o) return { ok: false, erro: 'invalido' };
+    if (o.autores.includes(id)) return { ok: false, erro: 'propria' };
+    L.votos.set(id, valor);
+    this.mudou();
+    const todos = conectados.every((x) => L.votos.has(x));
+    if (todos) this.fecharRespostas(agora);
+    return { ok: true, fechou: todos };
+  }
+
+  /** Lorota: junta as inventadas (iguais viram uma só), a verdadeira e, se faltar, as da casa. */
+  abrirVotacao(agora) {
+    const L = this.lorota;
+    const q = this.pergunta;
+    const inventadas = [];
+    for (const [id, r] of this.respostas) {
+      const igual = inventadas.find((o) => confereTexto(r.valor, [o.texto]));
+      if (igual) igual.autores.push(id);
+      else if (inventadas.length < 8) inventadas.push({ texto: r.valor, autores: [id], verdadeira: false, casa: false });
+    }
+    const daCasa = Math.max(0, 4 - (inventadas.length + 1));
+    const opcoes = [
+      { texto: q.definicao, autores: [], verdadeira: true, casa: false },
+      ...inventadas,
+      ...(q.falsas ?? []).slice(0, daCasa).map((t) => ({ texto: t, autores: [], verdadeira: false, casa: true })),
+    ];
+    L.opcoes = embaralhar(opcoes, this.rng);
+    L.etapa = 'votar';
+    this.abertura = agora;
+    this.duracao = segundosMs(TEMPO_VOTO_LOROTA, this.config.tempo);
+    this.prazo = agora + this.duracao;
+    this.mudou();
+    return true;
+  }
+
+  /** Lorota: acertou a verdadeira +500; cada um que caiu na sua mentira +300 para você. */
+  fecharLorota(ids) {
+    const L = this.lorota;
+    const dobro = this.rodada?.dobro ? 2 : 1;
+    const certa = L.opcoes.findIndex((o) => o.verdadeira);
+    const eleitores = L.opcoes.map(() => []);
+    for (const [id, i] of L.votos) eleitores[i].push(id);
+    const porJogador = {};
+    for (const id of ids) {
+      const j = this.jogadores.get(id);
+      const voto = L.votos.has(id) ? L.votos.get(id) : null;
+      const acertou = voto === certa;
+      const minha = L.opcoes.findIndex((o) => o.autores.includes(id));
+      const enganou = minha >= 0 ? eleitores[minha].filter((x) => x !== id).length : 0;
+      const pontos = ((acertou ? PONTOS.lorotaAcerto : 0) + enganou * PONTOS.lorotaEngano) * dobro;
+      j.sequencia = acertou ? j.sequencia + 1 : 0;
+      j.pontos += pontos;
+      porJogador[id] = {
+        respondeu: voto != null, valor: voto, acertou, pontos, enganou, minha: minha >= 0 ? minha : null, sequencia: j.sequencia,
+      };
+    }
+    this.resultado = {
+      porJogador, distribuicao: null, maisPerto: [], berlinda: null,
+      lorota: { certa, opcoes: L.opcoes.map((o, i) => ({ ...o, eleitores: eleitores[i] })) },
+    };
+    this.prazo = null;
+    this.duracao = null;
+    this.fase = 'revelando';
+    this.mudou();
+    return true;
+  }
+
+  /** Rabisco: quem não desenha chuta quantas vezes quiser; o primeiro acerto fica valendo. */
+  responderRabisco(id, valor, agora) {
+    const R = this.rabisco;
+    if (id === R.desenhista) return { ok: false, erro: 'desenhista' };
+    if (this.respostas.has(id)) return { ok: false, erro: 'ja-respondeu' };
+    const v = this.lerValor(valor);
+    if (v === undefined) return { ok: false, erro: 'invalido' };
+    const q = this.pergunta;
+    if (!confereTexto(v, [q.palavra, ...(q.aceitas ?? [])])) {
+      R.chutes.push({ id, texto: v });
+      if (R.chutes.length > 40) R.chutes.shift();
+      this.mudou();
+      return { ok: true, acertou: false };
+    }
+    this.respostas.set(id, { valor: v, ms: Math.max(0, agora - this.abertura), acertou: true });
+    this.mudou();
+    const faltam = this.participantes()
+      .filter((x) => x !== R.desenhista && this.jogadores.get(x).conectado && !this.respostas.has(x));
+    if (!faltam.length) this.fecharRespostas(agora);
+    return { ok: true, acertou: true, fechou: this.fase === 'revelando' };
+  }
+
+  /** Rabisco: pontos pela rapidez; o desenhista ganha por cada um que acertou. */
+  fecharRabisco(ids) {
+    const R = this.rabisco;
+    const dobro = this.rodada?.dobro ? 2 : 1;
+    const limite = this.limiteMs();
+    const porJogador = {};
+    let acertaram = 0;
+    for (const id of ids) {
+      if (id === R.desenhista) continue;
+      const j = this.jogadores.get(id);
+      const r = this.respostas.get(id);
+      const acertou = Boolean(r?.acertou);
+      if (acertou) acertaram += 1;
+      const pontos = acertou ? pontosRabisco(r.ms, limite) * dobro : 0;
+      j.pontos += pontos;
+      const chutes = R.chutes.filter((c) => c.id === id);
+      porJogador[id] = {
+        respondeu: acertou || chutes.length > 0, valor: r?.valor ?? chutes.at(-1)?.texto ?? null, ms: r?.ms ?? null, acertou, pontos, sequencia: j.sequencia,
+      };
+    }
+    const d = R.desenhista ? this.jogadores.get(R.desenhista) : null;
+    if (d) {
+      const pontos = acertaram * PONTOS.rabiscoDesenhista * dobro;
+      d.pontos += pontos;
+      porJogador[d.id] = { respondeu: true, acertou: acertaram > 0, pontos, desenhista: true, acertaram, sequencia: d.sequencia };
+    }
+    const ordem = [...this.respostas.entries()].filter(([, r]) => r.acertou).sort((a, b) => a[1].ms - b[1].ms).map(([x]) => x);
+    this.resultado = {
+      porJogador, distribuicao: null, maisPerto: [], berlinda: null,
+      rabisco: { desenhista: R.desenhista, acertaram, ordem },
+    };
+    this.prazo = null;
+    this.duracao = null;
+    this.fase = 'revelando';
+    this.mudou();
+    return true;
   }
 
   /** Emojinário: cada um chuta até acertar ou gastar as chances; a resposta fica valendo. */
@@ -748,6 +981,16 @@ export class Partida {
       }
       return false;
     }
+    if (this.rabisco) {
+      const R = this.rabisco;
+      // sem desenhista não tem como adivinhar: acaba sem pontos para ninguém
+      if (!R.desenhista || !this.jogadores.get(R.desenhista)?.conectado) return this.fecharRespostas(agora);
+      if (!R.dica && agora >= this.abertura + this.duracao * DICA_RABISCO) {
+        R.dica = true;
+        this.mudou();
+        if (agora < this.prazo) return true;
+      }
+    }
     if (this.pergunta?.tipo === 'emoji' && !this.dicaEmoji && agora >= this.abertura + this.dicaEmojiMs()) {
       this.dicaEmoji = true;
       this.mudou();
@@ -783,6 +1026,11 @@ export class Partida {
         return { acertou: r.valor === q.correta, base: pontosVelocidade(r.ms, limite) };
       case 'emoji':
         return { acertou: Boolean(r.acertou), base: pontosEmoji(r.ms, this.dicaEmojiMs(), limite) };
+      case 'local': {
+        const km = distanciaKm(r.valor.lat, r.valor.lon, q.lat, q.lon);
+        const base = pontosLocal(km, q.mapa);
+        return { acertou: base >= 500, base, km: Math.round(km) };
+      }
       case 'vf':
         return { acertou: r.valor === q.verdadeiro, base: 0 };
       case 'antesdepois':
@@ -806,6 +1054,8 @@ export class Partida {
   fecharRespostas(agora) {
     if (this.fase !== 'respondendo') return false;
     if (this.bomba) return this.estourar(false); // o diretor pulou: acaba o balão sem castigo
+    // Lorota: acabou o tempo de escrever (ou todos escreveram): agora é votar
+    if (this.lorota?.etapa === 'escrever') return this.abrirVotacao(agora);
     const q = this.pergunta;
     const ids = this.participantes();
     const rank = this.ranking().map((j) => j.id);
@@ -823,12 +1073,20 @@ export class Partida {
       }
     }
     if (q.tipo === 'provavel') return this.fecharProvavel(ids);
+    if (this.lorota) return this.fecharLorota(ids);
+    if (this.rabisco) return this.fecharRabisco(ids);
     if (this.duelo) return this.fecharDuelo();
     const modo = this.modo;
     const porJogador = {};
 
     // mais perto na estimativa (quem respondeu)
     let maisPerto = [];
+    if (q.tipo === 'local' && !this.desempate) {
+      const dist = ids.filter((id) => this.respostas.has(id))
+        .map((id) => ({ id, km: this.avaliar(this.respostas.get(id)).km }));
+      const menor = Math.min(...dist.map((e) => e.km));
+      maisPerto = dist.filter((e) => e.km === menor).map((e) => e.id);
+    }
     if (q.tipo === 'estimativa' || this.desempate) {
       const erros = ids.filter((id) => this.respostas.has(id))
         .map((id) => ({ id, erro: Math.abs(this.respostas.get(id).valor - q.resposta) }));
@@ -843,7 +1101,7 @@ export class Partida {
     for (const id of ids) {
       const j = this.jogadores.get(id);
       const r = this.respostas.get(id);
-      const { acertou, base } = this.avaliar(r);
+      const { acertou, base, km } = this.avaliar(r);
       let pontos = 0;
       if (this.desempate) {
         pontos = 0;
@@ -856,6 +1114,10 @@ export class Partida {
       } else if (q.tipo === 'vf' || q.tipo === 'antesdepois') {
         j.sequenciaVF = acertou ? j.sequenciaVF + 1 : 0;
         pontos = acertou ? pontosVF(j.sequenciaVF) : 0;
+      } else if (q.tipo === 'local') {
+        pontos = base + (maisPerto.includes(id) && base > 0 ? PONTOS.localMaisPerto : 0);
+        j.sequencia = acertou ? j.sequencia + 1 : 0;
+        if (acertou) pontos += bonusSequencia(j.sequencia);
       } else if (q.tipo === 'estimativa') {
         pontos = base + (maisPerto.includes(id) ? PONTOS.estimativaMaisPerto : 0);
         j.sequencia = acertou ? j.sequencia + 1 : 0;
@@ -872,6 +1134,7 @@ export class Partida {
         ms: r ? r.ms : null,
         pistaIdx: r ? r.pistaIdx : null,
         comDica: r?.comDica ?? false,
+        km: km ?? null,
         acertou,
         pontos,
         maisPerto: maisPerto.includes(id),

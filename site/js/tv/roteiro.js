@@ -11,6 +11,7 @@ import { temAudio, chaveAudio, textoLeitura, textoPista, textoRevelacao, textoRe
 import { PONTOS } from '../core/pontuacao.js';
 import { FATORES_TEMPO } from '../core/config.js';
 import { CATEGORIAS } from '../core/conteudo.js';
+import { ESCALA_LOCAL } from '../core/mapa.js';
 import { QUADROS, quadroDaTela, quadroDepoisDoFimRodada } from '../comum/quadros.js';
 
 const PASSO = 100;
@@ -355,15 +356,16 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         som.efeito('whoosh');
         mudarCena({ memoria: 'depois', humor: 'feliz' });
       }
-      // Emojinário: os emojis não se leem; o Zé só chama a charada
-      if (q.tipo === 'emoji') {
-        await falar(t, { ...fala('emojiLeitura'), bolha: false });
+      // Emojinário: os emojis não se leem; o Zé só chama a charada (no Rabisco, a palavra é segredo)
+      if (q.tipo === 'emoji' || q.tipo === 'rabisco') {
+        await falar(t, { ...fala(q.tipo === 'emoji' ? 'emojiLeitura' : 'rabiscoLeitura'), bolha: false });
         partida.abrirRespostas(Date.now());
         return;
       }
       const texto = textoLeitura(q);
       await falar(t, trecho(q, '', texto), { semVozMs: Math.min(7000, Math.max(2500, texto.length * 40)) });
       partida.abrirRespostas(Date.now());
+      if (q.tipo === 'lorota') falarSolto(t, fala('lorotaEscrevam'));
     },
 
     async respondendo(t) {
@@ -378,6 +380,8 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       let vez = null;
       let tentativas = 0;
       let dica = partida.dicaEmoji;
+      let etapa = partida.lorota?.etapa ?? null;
+      let dicaRabisco = partida.rabisco?.dica ?? false;
       if (partida.campainha) {
         som.efeito('sino');
         if (partida.perguntaIdx === 0) falarSolto(t, fala('campainhaAbriu'));
@@ -405,6 +409,20 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
           mudarCena({ humor: 'piscando' });
           falarSolto(t, falaDicaEmoji(q.dica));
         }
+        // Lorota: acabou a escrita, agora é votar na verdadeira
+        if (partida.lorota && partida.lorota.etapa !== etapa) {
+          etapa = partida.lorota.etapa;
+          tic = null;
+          som.efeito('whoosh');
+          mudarCena({ humor: 'piscando' });
+          falarSolto(t, fala('lorotaVotem'));
+        }
+        // Rabisco: a primeira letra aparece
+        if (partida.rabisco && partida.rabisco.dica && !dicaRabisco) {
+          dicaRabisco = true;
+          som.efeito('dica');
+          falarSolto(t, fala('rabiscoDica'));
+        }
         if (q.tipo === 'pistas' && partida.pistaIdx !== pista) {
           pista = partida.pistaIdx;
           const anterior = partida.duelo?.tentativas[pista - 1];
@@ -418,9 +436,10 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
           }
           falar(t, trecho(q, `p${pista + 1}`, textoPista(q, pista)), { semVozMs: 0 }).catch(() => {});
         }
-        if (partida.respostas.size !== respostas) {
-          respostas = partida.respostas.size;
-          som.efeito('resposta');
+        const nResp = partida.lorota?.etapa === 'votar' ? partida.lorota.votos.size : partida.respostas.size;
+        if (nResp !== respostas) {
+          respostas = nResp;
+          som.efeito(partida.rabisco ? 'adivinhou' : 'resposta');
         }
         const resta = Math.ceil((partida.prazo - Date.now()) / 1000);
         if (!partida.pausa && resta >= 1 && resta <= 5 && resta !== tic && !relampago(q)) {
@@ -478,6 +497,17 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         partida.avancar();
         return;
       }
+      // Lorota: o Zé lê a definição verdadeira e comenta quem enganou
+      if (r.lorota) {
+        await falar(t, fala('lorotaRevela'));
+        await falar(t, trecho(q, 'r', textoRevelacao(q)), { semVozMs: 2500 });
+        const enganou = r.lorota.opcoes.some((o) => !o.verdadeira && !o.casa && o.eleitores.length);
+        await falar(t, fala(enganou ? 'lorotaEnganou' : 'lorotaNinguem'));
+        await esperar(t, 4200);
+        await cobrir(t, 'corte', quadroDaTela(partida));
+        partida.avancar();
+        return;
+      }
       // rodadas de votar: não tem resposta certa para ler; o Zé comenta o que a turma fez
       if (r.fuja || r.provavel) {
         if (r.provavel) await falar(t, fala('provavelRevela'));
@@ -504,8 +534,15 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         if (q.tipo === 'antesdepois') await esperar(t, 1500);
         if (Object.values(r.porJogador).some((x) => x.sequencia === 3)) comentario = fala('sequenciaVF');
       } else {
+        // Onde Fica?: primeiro os pinos caem no mapa, depois o Zé diz onde fica
+        if (q.tipo === 'local') await falar(t, fala('ondeficaRevela'));
         await falar(t, trecho(q, 'r', textoRevelacao(q)), { semVozMs: 1200 });
         if (q.tipo === 'estimativa') comentario = fala('maisPerto');
+        else if (q.tipo === 'local') comentario = Object.values(r.porJogador).some((x) => x.km != null && x.km <= ESCALA_LOCAL[q.mapa].perto) ? fala('ondeficaNaMosca') : null;
+        else if (r.rabisco) {
+          const chutadores = Object.values(r.porJogador).filter((x) => !x.desenhista).length;
+          comentario = r.rabisco.acertaram === 0 ? fala('rabiscoNinguem') : r.rabisco.acertaram === chutadores && chutadores > 1 ? fala('rabiscoTodos') : null;
+        }
         else if (r.berlinda) comentario = fala(r.berlinda.acertou ? 'berlindaAcertou' : 'berlindaErrou');
         else if (r.duelo) comentario = fala(r.duelo.vencedor ? 'dueloAcertou' : 'dueloNinguem');
         else if (r.campainha) comentario = fala(r.campainha.vencedor ? 'campainhaAcertou' : 'campainhaNinguem');

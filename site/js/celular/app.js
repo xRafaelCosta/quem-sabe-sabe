@@ -8,9 +8,13 @@ import { PACOTES, LIMITES_CONFIG, configDoPacote, qtdPadrao, limitesQtd, rotuloQ
 import { PONTOS } from '../core/pontuacao.js';
 import { TAMANHO_NOME } from '../core/partida.js';
 import {
-  Avatar, Logo, CORES_RESPOSTA, LETRAS, COMO_JOGAR, pontos, ordinal, precarregar, srcPersonagem,
+  Avatar, Logo, CORES_RESPOSTA, LETRAS, CORES_9, LETRAS_9, COMO_JOGAR, pontos, ordinal, precarregar, srcPersonagem,
 } from '../comum/visual.js';
 import { coresQuadro, LogoQuadro } from '../comum/quadros.js';
+import { LIMITES } from '../core/conteudo.js';
+import { MapaCel } from './mapa-cel.js';
+import { Prancheta } from './prancheta.js';
+import { QuadroDesenho } from '../tv/quadro-desenho.js';
 
 // ?j=2 simula outro aparelho no mesmo navegador (testes)
 const SUFIXO = (new URLSearchParams(location.search).get('j') || '').replace(/\W/g, '').slice(0, 8);
@@ -118,7 +122,8 @@ function Configurar({ cfg }) {
         <${Passo} valor=${r.perguntas} min=${limitesQtd(r.tipo).min} max=${limitesQtd(r.tipo).max}
           aoMudar=${(n) => mudarRodada(i, { ...r, perguntas: n })} />
         ${r.tipo === 'berlinda' || r.tipo === 'pistas' ? html`<small class="qtd-obs">por pessoa</small>` : ''}
-        ${r.tipo === 'fuja' || r.tipo === 'provavel' ? html`<small class="qtd-obs">3+ jogadores</small>` : ''}
+        ${r.tipo === 'fuja' || r.tipo === 'provavel' || r.tipo === 'lorota' ? html`<small class="qtd-obs">3+ jogadores</small>` : ''}
+        ${r.tipo === 'rabisco' ? html`<small class="qtd-obs">por pessoa · 2+</small>` : ''}
         <span class="mover">
           <button type="button" disabled=${i === 0} onClick=${() => mover(i, -1)}>↑</button>
           <button type="button" disabled=${i === cfg.rodadas.length - 1} onClick=${() => mover(i, 1)}>↓</button>
@@ -331,6 +336,87 @@ function EmojiCel({ v }) {
     </form>${erros}`;
 }
 
+/** Lorota: primeiro escreve a mentira; depois vota na definição verdadeira. */
+function LorotaCel({ v }) {
+  const p = v.pergunta;
+  const [txt, setTxt] = useState('');
+  const ref = useRef();
+  useEffect(() => { setTxt(''); }, [p.n]);
+  useEffect(() => { if (p.etapa === 'escrever') ref.current?.focus(); }, [p.n, p.etapa]);
+  const topo = html`<div class="lorota-cel">O que significa <b>${p.palavra}?</b></div>`;
+  if (p.etapa === 'escrever') {
+    if (p.minhaMentira) {
+      return html`${topo}<div class="enviado"><div class="check">🤥</div><b>Lorota enviada!</b><span>${p.minhaMentira}</span><small>Aguarde os outros…</small></div>`;
+    }
+    const enviar = (e) => {
+      e.preventDefault();
+      const t = txt.trim();
+      if (t.length < 3) return;
+      if (acao('responder', { valor: t })) vibrar(30);
+    };
+    return html`${topo}
+      <form class="digitar lorota-form" onSubmit=${enviar}>
+        <div class="valendo">Invente um significado <b>com cara de verdade</b></div>
+        <textarea ref=${ref} value=${txt} maxlength=${LIMITES.definicao} rows="3" autocomplete="off" spellcheck="true"
+          onInput=${(e) => setTxt(e.target.value.replace(/\n/g, ' '))} placeholder="Ex.: Espécie de peixe de água doce."></textarea>
+        <small class="lorota-conta">${txt.length}/${LIMITES.definicao}</small>
+        <button class="botao grande" type="submit" disabled=${txt.trim().length < 3}>Enviar lorota</button>
+        ${p.recusada ? html`<small class="aviso-erro">Essa é a verdadeira! Invente outra.</small>` : html`<small>Se escrever a verdadeira, não vale: tem que inventar!</small>`}
+      </form>`;
+  }
+  if (p.respondi) {
+    return html`${topo}<div class="enviado"><div class="check">✔</div><b>Voto enviado!</b><span>${p.opcoes?.[p.meuVoto] ?? ''}</span><small>Aguarde os outros…</small></div>`;
+  }
+  return html`${topo}
+    <div class="lorota-votar"><small>Qual é a <b>verdadeira</b>?</small>
+      ${(p.opcoes ?? []).map((o, i) => html`<button class=${`resp lorota-op-cel ${i === p.minha ? 'minha' : ''}`} style=${`--cor:${CORES_9[i]}`}
+        disabled=${i === p.minha} onClick=${() => { if (acao('responder', { valor: i })) vibrar(30); }}>
+        <b>${LETRAS_9[i]}</b><span>${o}</span>${i === p.minha ? html`<small>sua lorota</small>` : ''}</button>`)}
+    </div>`;
+}
+
+/** Onde Fica?: o mapa para tocar, aproximar e confirmar. */
+function LocalCel({ v }) {
+  const p = v.pergunta;
+  if (p.respondi) return html`<div class="enviado"><div class="check">📍</div><b>Pino no mapa!</b><small>Aguarde os outros…</small></div>`;
+  return html`<div class="local-cel">Onde fica <b>${p.lugar}?</b></div>
+    <${MapaCel} key=${p.n} mapa=${p.mapa} aoResponder=${(valor) => { if (acao('responder', { valor })) vibrar(30); }} />`;
+}
+
+/** Rabisco: quem desenha ganha a prancheta; os outros chutam até acertar. */
+function RabiscoCel({ v }) {
+  const p = v.pergunta;
+  const [txt, setTxt] = useState('');
+  const ref = useRef();
+  useEffect(() => { setTxt(''); ref.current?.focus(); }, [p.n, p.meusChutes?.length]);
+  if (p.souDesenhista) {
+    return html`<${Prancheta} key=${`${p.n}-${p.palavra}`} palavra=${p.palavra} aoAcao=${(dados) => acao('rabisco', { dados })} />
+      <div class="rabisco-rodape">
+        ${p.podeTrocar ? html`<button class="botao fino" onClick=${() => { if (acao('trocarPalavra')) vibrar(20); }}>🔄 Trocar a palavra (1 vez)</button>` : ''}
+        <small>${p.acertaram ? `${p.acertaram} já ${p.acertaram === 1 ? 'acertou' : 'acertaram'}!` : 'Não escreva letras: só desenho!'}</small>
+      </div>`;
+  }
+  const quem = p.desenhista ? html`<div class="rabisco-quem"><${Avatar} id=${p.desenhista.personagem} tamanho="12vw" /><span><b>${p.desenhista.nome}</b> está desenhando</span></div>` : '';
+  const desenho = p.tracos ? html`<div class="rabisco-cel-quadro"><${QuadroDesenho} key=${p.n} tracos=${p.tracos} geracao=${p.geracao} /></div>` : '';
+  const mascara = html`<div class="rabisco-mascara">${p.mascara}</div>`;
+  if (p.acertei) {
+    return html`${quem}${desenho}<div class="enviado"><div class="check">✔</div><b>Acertou!</b><small>Quanto mais cedo, mais pontos.</small></div>`;
+  }
+  const enviar = (e) => {
+    e.preventDefault();
+    const t = txt.trim();
+    if (t && acao('responder', { valor: t })) vibrar(30);
+  };
+  const erros = p.meusChutes?.length ? html`<ul class="chutes-cel">${p.meusChutes.map((c) => html`<li>✖ ${c}</li>`)}</ul>` : '';
+  return html`${quem}${desenho}${mascara}
+    <form class="digitar" onSubmit=${enviar}>
+      <input ref=${ref} value=${txt} maxlength="40" autocomplete="off" autocorrect="off" spellcheck="false"
+        onInput=${(e) => setTxt(e.target.value)} placeholder="O que é o desenho?" />
+      <button class="botao grande" type="submit" disabled=${!txt.trim()}>Chutar</button>
+      <small>Pode chutar quantas vezes quiser.${p.tracos ? '' : ' Olhe o desenho na TV!'}</small>
+    </form>${erros}`;
+}
+
 /** Quem é Mais Provável?: um botão para cada pessoa da sala (pode votar em si mesmo). */
 function VotoCel({ candidatos, aoResponder }) {
   return html`<div class="votar-cel"><small>Vote em alguém da sala</small>
@@ -539,6 +625,9 @@ function Responder({ v }) {
   }
   if (v.campainha) return html`<${CampainhaCel} v=${v} aoResponder=${(valor) => { if (acao('responder', { valor })) vibrar(30); }} />`;
   if (p.tipo === 'emoji') return html`<${EmojiCel} v=${v} />`;
+  if (p.tipo === 'lorota') return html`<${LorotaCel} v=${v} />`;
+  if (p.tipo === 'local') return html`<${LocalCel} v=${v} />`;
+  if (p.tipo === 'rabisco') return html`<${RabiscoCel} v=${v} />`;
   if (p.respondi || enviado != null) {
     return html`<div class="enviado"><div class="check">✔</div><b>Resposta enviada!</b>${enviado != null ? html`<span>${enviado}</span>` : ''}<small>Aguarde os outros…</small></div>
       ${v.longe && !['multipla', 'logica', 'memoria', 'ditado', 'maioria'].includes(p.tipo) ? html`<${CartaoPergunta} v=${v} />` : ''}`;
@@ -625,6 +714,23 @@ function Resultado({ v }) {
     titulo = r.acertou ? 'Votou com a turma!' : !r.respondeu ? 'Não votou' : pv.ninguem ? 'Cada um votou num diferente!' : 'A turma pensou diferente!';
     linha = html`${r.minha ? html`Você votou em: <b>${r.minha}</b><br />` : ''}${pv.ninguem ? 'Ninguém recebeu mais de um voto'
       : html`${pv.empate ? 'Empate: ' : 'Mais votado: '}<b>${topo.map((x) => (x.eu ? 'você' : x.nome)).join(' e ')}</b> (${topo[0].n} votos)`}`;
+  } else if (r.lorota) {
+    const lo = r.lorota;
+    titulo = r.acertou && lo.enganou ? 'Acertou e ainda enganou!' : r.acertou ? 'Achou a verdadeira!' : lo.enganou ? 'Sua lorota colou!' : !r.respondeu ? 'Não votou' : 'Caiu na lorota!';
+    linha = html`${lo.enganou ? html`Caíram na sua lorota: <b>${lo.enganou} ${lo.enganou === 1 ? 'pessoa' : 'pessoas'}</b><br />` : ''}${!r.acertou && r.respondeu
+      ? html`Você caiu ${lo.caiNaCasa ? 'numa lorota da casa' : html`na lorota de <b>${lo.autoresDoMeuVoto.join(' e ')}</b>`}<br />` : ''}Verdade: <b>${r.certo}</b>`;
+  } else if (r.rabisco) {
+    const rb = r.rabisco;
+    if (rb.souDesenhista) {
+      titulo = rb.acertaram ? `${rb.acertaram} ${rb.acertaram === 1 ? 'pessoa acertou' : 'pessoas acertaram'} seu desenho!` : 'Ninguém acertou seu desenho!';
+      linha = html`A palavra era <b>${r.certo}</b>`;
+    } else {
+      titulo = r.acertou ? (rb.posicao === 1 ? 'Acertou primeiro!' : 'Acertou!') : !r.respondeu ? 'Não chutou' : 'Não acertou!';
+      linha = html`Desenho de <b>${rb.desenhista}</b><br />A palavra era <b>${r.certo}</b>`;
+    }
+  } else if (tipo === 'local') {
+    titulo = r.pontos >= 900 ? 'Na mosca!' : r.pontos >= 500 ? 'Pertinho!' : r.pontos > 0 ? 'Chegou perto!' : !r.respondeu ? 'Não respondeu' : 'Longe demais!';
+    linha = html`${r.minha ? html`Seu pino ficou a <b>${r.minha}</b><br />` : ''}Fica em: <b>${r.certo}</b>`;
   } else if (tipo === 'emoji') {
     titulo = r.acertou ? (r.comDica ? 'Acertou com a dica!' : 'Acertou antes da dica!') : !r.respondeu ? 'Não respondeu' : 'Errou!';
   } else if (tipo === 'pensou') {
@@ -638,7 +744,7 @@ function Resultado({ v }) {
     ${r.pontos < 0 ? html`<div class="res-pontos perda">−${pontos(-r.pontos)}</div>` : ''}
     ${r.aposta ? html`<div class="selo">Aposta: ${pontos(r.aposta)}</div>` : ''}
     ${r.maisPerto ? html`<div class="selo">Mais perto de todos!</div>` : ''}
-    ${r.sequencia >= 2 && r.acertou && !r.apostador && !['pensou', 'maioria', 'provavel'].includes(tipo) && !r.aposta && !r.campainhaRodada && !v.ultimo ? html`<div class="selo">🔥 ${r.sequencia} seguidas</div>` : ''}
+    ${r.sequencia >= 2 && r.acertou && !r.apostador && !['pensou', 'maioria', 'provavel', 'rabisco'].includes(tipo) && !r.aposta && !r.campainhaRodada && !v.ultimo ? html`<div class="selo">🔥 ${r.sequencia} seguidas</div>` : ''}
     ${r.provavel?.souMaisVotado ? html`<div class="selo">😅 A turma escolheu você!</div>` : ''}
     ${r.campeaoUltimo ? html`<div class="selo">🏆 Bônus de quem ficou de pé: +${pontos(r.bonus)}</div>` : ''}
     ${r.eliminado ? html`<div class="selo perda">Você caiu da rodada</div>` : ''}
@@ -815,6 +921,7 @@ function App({ codigoInicial }) {
   const [longe, setLonge] = useState(lerLonge);
   const mudarLonge = (sim) => {
     setLonge(sim);
+    acao('longe', { longe: sim });
     try { localStorage.setItem(CHAVE_LONGE, sim ? '1' : '0'); } catch { /* sem armazenamento */ }
     vibrar(20);
   };
@@ -827,7 +934,11 @@ function App({ codigoInicial }) {
       id: idDoAparelho(SUFIXO),
       nome: () => nome,
       aoVista: (v) => setVista(v),
-      aoStatus: (s, detalhe) => setStatus({ s, detalhe }),
+      aoStatus: (s, detalhe) => {
+        setStatus({ s, detalhe });
+        // a TV precisa saber quem joga longe (no Rabisco, o desenho vai para o celular)
+        if (s === 'conectado' && lerLonge()) acao('longe', { longe: true });
+      },
     });
     history.replaceState(null, '', `?s=${codigo}${SUFIXO ? `&j=${SUFIXO}` : ''}`);
   };

@@ -27,7 +27,19 @@ export const PONTOS = {
   fujaMinoria: 600,
   fujaSozinho: 1000,
   provavelMaioria: 500,
+  lorotaAcerto: 500,
+  lorotaEngano: 300,
+  localMaisPerto: 200,
+  rabiscoAcerto: [1000, 300],
+  rabiscoDesenhista: 250,
 };
+
+/** Rabisco: quem adivinha mais cedo ganha mais (de 1000 a 300, múltiplos de 10). */
+export function pontosRabisco(ms, limiteMs) {
+  const [de, ate] = PONTOS.rabiscoAcerto;
+  const f = Math.min(Math.max(ms / Math.max(1, limiteMs), 0), 1);
+  return Math.round((de - (de - ate) * f) / 10) * 10;
+}
 
 /** Emojinário: de 1000 a 700 antes da dica; depois dela, de 500 a 200 (múltiplos de 10). */
 export function pontosEmoji(ms, dicaMs, limiteMs) {

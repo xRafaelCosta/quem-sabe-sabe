@@ -281,6 +281,59 @@ export const FALAS = {
   provavelNinguem: [
     'Cada um votou num diferente! Ninguém pontua dessa vez.',
   ],
+  lorota: [
+    'Rodada Lorota! Eu mostro uma palavra difícil e vocês inventam o significado. Depois, todo mundo tenta achar a verdadeira. Quem enganar mais, ganha mais!',
+    'Lorota! Hora de mentir com cara séria. Invente uma definição bem convincente, e não caia na mentira dos outros!',
+  ],
+  lorotaEscrevam: [
+    'Inventem uma definição bem convincente!',
+    'Escrevam uma mentira com cara de verdade!',
+    'Caprichem na lorota!',
+  ],
+  lorotaVotem: [
+    'Agora, qual delas é a verdadeira? Votem no celular!',
+    'Hora de votar! Só uma dessas é verdade. Qual?',
+  ],
+  lorotaRevela: [
+    'E a verdadeira era...',
+    'O significado certo é...',
+  ],
+  lorotaEnganou: [
+    'Teve gente caindo na lorota!',
+    'Que mentira bem contada! Enganou a turma!',
+  ],
+  lorotaNinguem: [
+    'Ninguém caiu em lorota nenhuma! Turma esperta!',
+  ],
+  ondefica: [
+    'Onde Fica? Eu digo um lugar e vocês tocam no mapa do celular. Quem chegar mais perto leva mais pontos!',
+    'Rodada Onde Fica! Prepare o dedo, que a resposta é no mapa. Quanto mais perto, melhor!',
+  ],
+  ondeficaRevela: [
+    'Vamos ver no mapa!',
+    'Olha onde fica!',
+  ],
+  ondeficaNaMosca: [
+    'Na mosca! Teve gente que acertou em cheio!',
+  ],
+  rabisco: [
+    'Rodada Rabisco! Cada um vai desenhar uma vez. Quem desenha vê a palavra secreta no celular, e o resto chuta! Valendo!',
+    'Rabisco! Solte o artista que existe em você! Um desenha, a turma adivinha no celular.',
+  ],
+  rabiscoLeitura: [
+    'Atenção, artista: a palavra secreta está no seu celular! Pode começar!',
+    'Lápis na mão! Quem desenha já sabe a palavra. O resto, chuta no celular!',
+    'Vez de um novo artista! Capricha no desenho!',
+  ],
+  rabiscoDica: [
+    'Dica: olhem a primeira letra!',
+  ],
+  rabiscoTodos: [
+    'Todo mundo acertou! Que artista!',
+  ],
+  rabiscoNinguem: [
+    'Ninguém acertou! Esse desenho vai para o museu do mistério.',
+  ],
   // Emojinário: a dica de cada tipo de charada (frases fixas para terem voz gravada)
   dicaEmojiFilme: ['Dica: é um filme!'],
   dicaEmojiSerie: ['Dica: é uma série!'],

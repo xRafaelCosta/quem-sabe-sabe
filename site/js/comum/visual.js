@@ -20,6 +20,9 @@ const EMOJI = {
 
 export const CORES_RESPOSTA = ['#ef476f', '#f7b801', '#06b6d4', '#8b5cf6'];
 export const LETRAS = ['A', 'B', 'C', 'D'];
+// Lorota: até 9 definições na votação (8 inventadas + a verdadeira)
+export const LETRAS_9 = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I'];
+export const CORES_9 = [...CORES_RESPOSTA, '#10b981', '#f97316', '#6366f1', '#ec4899', '#0ea5e9'];
 
 /** Arte do personagem; `humor` 'acertou' ou 'errou' troca pela reação. */
 export function srcPersonagem(id, humor = null) {
@@ -119,6 +122,9 @@ export const COMO_JOGAR = {
   emoji: 'Os emojis na TV contam um filme, uma música, um ditado... Digite o que é: você tem 3 chances. Antes da dica vale até 1000; depois, até 500.',
   fuja: 'Pergunta de opinião, sem resposta certa. Ganha quem ficar na opção que MENOS gente escolheu: +600, ou +1000 se ficar sozinho. Empatou tudo, ninguém ganha.',
   ditado: 'O Zé começa um ditado e você escolhe o final certo entre quatro. Cuidado com os finais inventados! Quanto mais rápido, mais pontos.',
+  lorota: 'A TV mostra uma palavra rara. Invente no celular um significado com cara de verdade. Depois todos votam na definição verdadeira: acertou, +500; cada um que cair na sua mentira dá +300 para você.',
+  ondefica: 'A TV pergunta onde fica um lugar. Toque no mapa do celular (dá para aproximar) e confirme. Quanto mais perto, mais pontos; o mais perto de todos ganha bônus.',
+  rabisco: 'Cada um desenha uma vez. Quem desenha vê a palavra secreta no celular e desenha com o dedo; os outros chutam no celular. Quem acerta antes ganha mais, e quem desenhou ganha por cada acerto.',
   provavel: 'A TV pergunta "quem é mais provável de..." e cada um vota em alguém da sala. Votou no mais votado, +500. Quem recebe os votos não perde nada.',
   berlinda: 'Cada pessoa vai para a berlinda e responde sozinha. Os outros apostam se ela vai acertar ou errar: quem adivinhar ganha 500, e ela ganha 1000 se acertar.',
 };

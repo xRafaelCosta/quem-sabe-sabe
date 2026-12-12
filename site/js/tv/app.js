@@ -12,12 +12,15 @@ import { PACOTES, rotuloQtd, FATORES_TEMPO } from '../core/config.js';
 import { PONTOS } from '../core/pontuacao.js';
 import { formatarNumero, textoValor } from '../core/leitura.js';
 import { PERSONAGENS } from '../core/personagens.js';
+import { mascaraPalavra } from '../core/leitura.js';
+import { MapaTV } from './mapa-tv.js';
+import { QuadroDesenho } from './quadro-desenho.js';
 import { abrirSala } from '../rede/sala.js';
 import { carregarBanco, lerHistorico, gravarHistorico } from './banco.js';
 import { criarRoteiro } from './roteiro.js';
 import * as som from './som.js';
 import {
-  Avatar, Apresentador, Logo, CORES_RESPOSTA, LETRAS, pontos, ordinal, precarregar, srcPersonagem,
+  Avatar, Apresentador, Logo, CORES_RESPOSTA, LETRAS, CORES_9, LETRAS_9, pontos, ordinal, precarregar, srcPersonagem,
 } from '../comum/visual.js';
 import { QUADROS, quadroDaTela, coresQuadro, cenarioDoQuadro, LogoQuadro, IconeQuadro } from '../comum/quadros.js';
 
@@ -74,6 +77,7 @@ function Cenario({ q }) {
 const CENOGRAFIA_DE = {
   campainha: 'multipla', antesdepois: 'raciocinio', ultimo: 'desempate', ladrao: 'aposta',
   emoji: 'pistas', fuja: 'pensou', ditado: 'multipla', provavel: 'berlinda',
+  lorota: 'pistas', ondefica: 'raciocinio', rabisco: 'pensou',
 };
 
 /** Elementos de cenário de cada quadro, atrás do conteúdo e longe do centro. */
@@ -403,6 +407,69 @@ function MaisProvavel({ q, revelado }) {
     </div>`;
 }
 
+/** Lorota: a palavra; depois as definições para votar; na revelação, quem inventou e quem caiu. */
+function Lorota({ q, revelado }) {
+  const L = partida.lorota;
+  const lr = partida.resultado?.lorota;
+  const palavra = html`<div class="lorota-palavra"><small>O que significa</small><b>${q.palavra}</b></div>`;
+  if (!L || L.etapa === 'escrever' || !L.opcoes) {
+    return html`${palavra}<div class="dica">Invente no celular um significado com <b>cara de verdade</b></div>`;
+  }
+  const opcoes = revelado && lr ? lr.opcoes : L.opcoes;
+  return html`${palavra}
+    <div class=${`lorota-opcoes n${opcoes.length} ${revelado ? 'revelado' : ''}`}>
+      ${opcoes.map((o, i) => {
+        const cls = revelado ? `${o.verdadeira ? 'verdadeira' : o.casa ? 'casa' : 'mentira'} ${!o.verdadeira && o.eleitores?.length ? 'colou' : ''}` : '';
+        return html`<div class=${`lorota-op ${cls}`} style=${`--cor:${CORES_9[i]};--i:${i}`} key=${i}>
+          <b class="alt-letra">${LETRAS_9[i]}</b>
+          <span class="alt-texto">${o.texto}</span>
+          ${revelado ? html`<span class="lorota-quem">
+            ${o.verdadeira ? html`<i class="lorota-selo">verdade!</i>`
+              : o.casa ? html`<i class="lorota-selo casa">lorota da casa</i>`
+                : o.autores.map((id) => html`<${Avatar} id=${partida.jogador(id)?.personagem} tamanho="46px" />`)}
+            ${o.eleitores?.length ? html`<span class="lorota-caiu">${o.verdadeira ? 'acertaram' : 'caíram'}: ${o.eleitores.map((id) => html`<${Avatar} id=${partida.jogador(id)?.personagem} tamanho="34px" />`)}</span>` : ''}
+          </span>` : ''}
+        </div>`;
+      })}
+    </div>
+    ${!revelado ? html`<div class="dica">Vote no celular na definição <b>verdadeira</b></div>` : ''}`;
+}
+
+/** Onde Fica?: o mapa vazio enquanto respondem; na revelação, a estrela e o pino de cada um. */
+function OndeFica({ q, revelado }) {
+  const res = partida.resultado?.porJogador;
+  const pinos = revelado && res ? Object.entries(res).filter(([id]) => partida.respostas.has(id)).map(([id, r]) => {
+    const j = partida.jogador(id);
+    const v = partida.respostas.get(id).valor;
+    return { id, lat: v.lat, lon: v.lon, km: r.km, nome: j?.nome, src: srcPersonagem(j?.personagem, r.pontos > 0 ? 'acertou' : null) };
+  }) : [];
+  return html`<div class="local-titulo">Onde fica <b>${q.lugar}</b>?${revelado ? html` <span class="local-onde">${q.onde}</span>` : ''}</div>
+    <div class=${`local-mapa mapa-${q.mapa}`}><${MapaTV} mapa=${q.mapa} certo=${revelado ? { lat: q.lat, lon: q.lon } : null} pinos=${pinos} /></div>
+`;
+}
+
+/** Rabisco: o desenho ao vivo, a palavra escondida e os chutes errados passando. */
+function Rabisco({ q, revelado }) {
+  const R = partida.rabisco;
+  if (!R) return null;
+  const des = R.desenhista ? partida.jogador(R.desenhista) : null;
+  const fim = partida.fase === 'revelando';
+  const chutes = R.chutes.slice(-6).reverse();
+  return html`<div class="rabisco-tv">
+    <div class="rabisco-tv-quadro"><${QuadroDesenho} key=${q.id} tracos=${R.tracos} geracao=${R.geracao} /></div>
+    <div class="rabisco-tv-lado">
+      ${des ? html`<div class="rabisco-tv-artista"><${Avatar} id=${des.personagem} tamanho="96px" figura humor=${revelado ? (partida.resultado?.rabisco?.acertaram ? 'acertou' : 'errou') : null} />
+        <span><small>Quem desenha</small><b>${des.nome}</b></span></div>` : ''}
+      <div class=${`rabisco-tv-palavra ${fim ? 'aberta' : ''}`}>${fim ? q.palavra : mascaraPalavra(q.palavra, R.dica)}</div>
+      ${!fim ? html`<div class="rabisco-tv-chutes">
+        ${chutes.length ? chutes.map((c, k) => html`<div class="rabisco-chute" key=${R.chutes.length - k}>
+          <${Avatar} id=${partida.jogador(c.id)?.personagem} tamanho="40px" /><s>${c.texto}</s></div>`)
+          : html`<div class="rabisco-chute vazio">Chute no celular!</div>`}
+      </div>` : ''}
+    </div>
+  </div>`;
+}
+
 function Pistas({ q, revelado }) {
   const fase = partida.fase;
   const d = partida.duelo;
@@ -485,7 +552,7 @@ function Numero({ q, revelado }) {
 }
 
 /** Na revelação, o que cada um respondeu, embaixo do personagem. */
-function RespostaJogador({ q, r }) {
+function RespostaJogador({ q, r, id }) {
   if (partida.resultado?.campainha) {
     if (!r?.apertou) return html`<span class="faixa-resp nada">não apertou</span>`;
     if (!r.respondeu) return html`<span class="faixa-resp nada">demorou</span>`;
@@ -501,11 +568,28 @@ function RespostaJogador({ q, r }) {
     return html`<span class=${`faixa-resp voto-em ${certo}`}><${Avatar} id=${alvo?.personagem} tamanho="34px" />${alvo?.nome ?? ''}</span>`;
   }
   if (q.tipo === 'antesdepois') return html`<span class=${`faixa-resp ${certo}`}>${r.valor === 0 ? '◀' : '▶'}</span>`;
+  if (q.tipo === 'local') return html`<span class=${`faixa-resp ${certo} ${r.maisPerto ? 'perto' : ''}`}>${formatarNumero(r.km)} km</span>`;
+  if (q.tipo === 'lorota') {
+    return html`<span class=${`faixa-resp letra ${r.acertou ? 'certa' : 'errada'}`} style=${`--cor:${CORES_9[r.valor]}`}>${LETRAS_9[r.valor]}</span>
+      ${r.enganou ? html`<span class="faixa-resp enganou">enganou ${r.enganou}</span>` : ''}`;
+  }
+  if (q.tipo === 'rabisco') {
+    if (r.desenhista) return html`<span class="faixa-resp desenhou">🎨 ${r.acertaram} ${r.acertaram === 1 ? 'acerto' : 'acertos'}</span>`;
+    const pos = partida.resultado?.rabisco?.ordem.indexOf(id) ?? -1;
+    return html`<span class=${`faixa-resp ${certo}`}>${r.acertou ? `✔ ${ordinal(pos + 1)}` : r.valor}</span>`;
+  }
   if (q.tipo === 'ordenar') {
     // a ordem que a pessoa tocou, pelo número de cada item na ordem certa
     return html`<span class=${`faixa-resp ordem ${certo}`}>${r.valor.map((i, k) => html`<b class=${i === k ? 'ok' : ''}>${i + 1}</b>`)}</span>`;
   }
   return html`<span class=${`faixa-resp ${certo} ${r.maisPerto ? 'perto' : ''}`}>${textoValor(q, r.valor)}</span>`;
+}
+
+/** "3/5" embaixo dos personagens: na Lorota conta votos; no Rabisco, só quem chuta. */
+function contagemFaixa(respondem) {
+  if (partida.lorota?.etapa === 'votar') return `${partida.lorota.votos.size}/${respondem.length}`;
+  if (partida.rabisco) return `${partida.respostas.size}/${Math.max(0, respondem.length - 1)}`;
+  return `${partida.respostas.size}/${respondem.length}`;
 }
 
 /** Os jogadores embaixo da pergunta: balançam, pulam ao responder e reagem na revelação. */
@@ -518,7 +602,10 @@ function Faixa() {
   const c = partida.campainha;
   const u = partida.resultado?.ultimo;
   // com pouca gente os personagens aparecem maiores
-  const tam = ids.length <= 4 ? 156 : ids.length <= 8 ? 122 : ids.length <= 12 ? 90 : 72;
+  // no Onde Fica? o mapa precisa de altura: a faixa fica compacta (os pinos já mostram cada um)
+  const tam = partida.pergunta?.tipo === 'local'
+    ? (ids.length <= 4 ? 96 : ids.length <= 8 ? 80 : 64)
+    : ids.length <= 4 ? 156 : ids.length <= 8 ? 122 : ids.length <= 12 ? 90 : 72;
   return html`<div class="faixa" style=${`--tam:${tam}px`}>
     ${ids.map((id, k) => {
       const j = partida.jogador(id);
@@ -532,6 +619,10 @@ function Faixa() {
         : (partida.respostas.has(id) ? 'respondeu' : 'esperando');
       // Emojinário: acertou já ganha o ✔; quem gastou as 3 chances fica de cara feia
       if (!revelado && partida.pergunta?.tipo === 'emoji' && partida.respostas.has(id) && !partida.respostas.get(id).acertou) estado = 'errou';
+      // Lorota votando: o ✔ é de quem já votou
+      if (!revelado && partida.lorota?.etapa === 'votar') estado = partida.lorota.votos.has(id) ? 'respondeu' : 'esperando';
+      const desenha = partida.rabisco?.desenhista === id;
+      if (!revelado && desenha) estado = 'desenhando';
       if (c && !revelado) {
         estado = c.vez === id ? 'vez' : c.tentativas.some((x) => x.id === id) ? 'errou'
           : c.fila.includes(id) ? 'fila' : 'esperando';
@@ -541,16 +632,17 @@ function Faixa() {
         <${Avatar} id=${j.personagem} tamanho=${`${tam}px`} figura humor=${revelado && !caiu ? (feliz ? 'acertou' : 'errou') : null} />
         ${estado === 'respondeu' ? html`<i class="faixa-ok">✔</i>` : ''}
         ${estado === 'vez' ? html`<i class="faixa-sino"><${IconeQuadro} q="campainha" /></i>` : ''}
+        ${desenha ? html`<i class="faixa-lapis"><${IconeQuadro} q="rabisco" /></i>` : ''}
         ${caiu ? html`<i class="faixa-caiu">fora</i>` : ''}
         ${revelado && u?.eliminados.includes(id) ? html`<i class="faixa-caiu agora">caiu!</i>` : ''}
         ${revelado && u?.campeoes.includes(id) ? html`<i class="faixa-coroa">${COROA}</i>` : ''}
         <span class="faixa-nome">${j.nome}</span>
         ${partida.modo === 'aposta' && partida.apostas.has(id) ? html`<span class="faixa-aposta">🪙 ${pontos(partida.apostas.get(id))}</span>` : ''}
         ${revelado && r && !partida.desempate ? html`<span class=${`faixa-pts ${r.pontos < 0 ? 'perda' : ''}`}>${comSinal(r.pontos)}</span>` : ''}
-        ${revelado && !caiu ? html`<${RespostaJogador} q=${partida.pergunta} r=${r} />` : ''}
+        ${revelado && !caiu ? html`<${RespostaJogador} q=${partida.pergunta} r=${r} id=${id} />` : ''}
       </div>`;
     })}
-    ${partida.fase === 'respondendo' && !c ? html`<div class="faixa-cont">${partida.respostas.size}/${respondem.length}</div>` : ''}
+    ${partida.fase === 'respondendo' && !c ? html`<div class="faixa-cont">${contagemFaixa(respondem)}</div>` : ''}
     ${partida.modo === 'ultimo' && partida.vivos && !partida.desempate
       ? html`<div class="faixa-depe"><b>${respondem.length}</b> de pé</div>` : ''}
   </div>`;
@@ -945,6 +1037,9 @@ function TelaPergunta() {
   else if (q.tipo === 'emoji') corpo = html`<${Emojinario} q=${q} revelado=${revelado} />`;
   else if (q.tipo === 'maioria') corpo = html`<${FujaMaioria} q=${q} revelado=${revelado} />`;
   else if (q.tipo === 'provavel') corpo = html`<${MaisProvavel} q=${q} revelado=${revelado} />`;
+  else if (q.tipo === 'lorota') corpo = html`<${Lorota} q=${q} revelado=${revelado} />`;
+  else if (q.tipo === 'local') corpo = html`<${OndeFica} q=${q} revelado=${revelado} />`;
+  else if (q.tipo === 'rabisco') corpo = html`<${Rabisco} q=${q} revelado=${revelado} />`;
   else if (q.tipo === 'ditado') {
     corpo = html`<div class="ditado-titulo">Complete o ditado</div><${Enunciado} texto=${`${q.inicio}…`} grande /><${Alternativas} q=${q} revelado=${revelado} />`;
   }
@@ -952,7 +1047,7 @@ function TelaPergunta() {
   else corpo = html`<${Numero} q=${q} revelado=${revelado} />`;
   const extra = revelado && q.tipo !== 'vf' && q.tipo !== 'antesdepois' ? (q.curiosidade || q.explicacao || q.significado) : null;
   // nas rodadas de opinião e de votar a categoria não diz nada
-  const semCategoria = ['pensou', 'maioria', 'provavel'].includes(q.tipo);
+  const semCategoria = ['pensou', 'maioria', 'provavel', 'lorota'].includes(q.tipo);
   return html`<div class=${`tela-pergunta tipo-${q.tipo} ${revelado ? 'revelado' : ''}`}>
     <div class="pergunta-cabecalho">
       ${partida.desempate ? html`<span class="chip ouro">Desempate</span><${Duelo} />` : ''}
@@ -1123,6 +1218,9 @@ function tratarAcao(id, m) {
       break;
     case 'responder': partida.responder(id, m.valor, agora); break;
     case 'apertar': partida.apertar(id, agora); break;
+    case 'rabisco': partida.rabiscar(id, m.dados); break;
+    case 'trocarPalavra': partida.trocarPalavra(id); break;
+    case 'longe': partida.marcarLonge(id, m.longe); break;
     case 'roubar': partida.roubar(id, m.alvo); break;
     case 'apostar': partida.apostar(id, m.valor); break;
     case 'pausar': partida.pausar(id, agora); break;
@@ -1175,6 +1273,7 @@ export async function iniciarTV(raiz) {
   window.addEventListener('resize', () => { medirEscala(); redesenhar(); });
 
   let versaoEnviada = -1;
+  let desenhoEnviado = 0;
   let palcoEnviado = '';
   let pausado = false;
   setInterval(() => {
@@ -1194,8 +1293,15 @@ export async function iniciarTV(raiz) {
       for (const id of sala.conectados()) sala.enviar(id, { t: 'vista', vista: { ...vistaCelular(partida, id, agora), tv } });
       redesenhar();
     } else if (partida.fase === 'respondendo') {
+      // Rabisco: o desenho novo só vai para quem joga longe da TV
+      if (partida.versaoDesenho !== desenhoEnviado) {
+        for (const id of sala.conectados()) {
+          if (partida.jogador(id)?.longe) sala.enviar(id, { t: 'vista', vista: { ...vistaCelular(partida, id, agora), tv } });
+        }
+      }
       redesenhar();
     }
+    desenhoEnviado = partida.versaoDesenho;
   }, 100);
 
   // para testes no navegador

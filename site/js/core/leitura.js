@@ -27,6 +27,9 @@ export function textoLeitura(q) {
     case 'ditado': return `${q.inicio}... ${alternativas(q)}`;
     case 'maioria': case 'provavel': return q.pergunta;
     case 'emoji': return 'Que charada é essa?'; // os emojis não se leem: o Zé fala a dica depois
+    case 'lorota': return `O que significa ${q.palavra}?`;
+    case 'local': return `Onde fica ${q.lugar}?`;
+    case 'rabisco': return 'Hora de desenhar!'; // a palavra é segredo: o Zé fala uma frase fixa
     default: return q.enunciado;
   }
 }
@@ -59,11 +62,25 @@ export function textoResposta(q) {
     case 'vf': return q.verdadeiro ? 'Verdadeiro' : 'Falso';
     case 'pistas': case 'emoji': return q.resposta;
     case 'maioria': case 'provavel': return '';
+    case 'lorota': return q.definicao;
+    case 'local': return q.onde;
+    case 'rabisco': return q.palavra;
     case 'pensou': return q.grupos?.[0]?.[0] ?? '';
     case 'antesdepois': return q.opcoes[q.correta];
     case 'ordenar': return q.itens.join(', ');
     default: return `${formatarNumero(q.resposta)}${q.unidade ? ` ${q.unidade}` : ''}`;
   }
+}
+
+/**
+ * Rabisco: a palavra escondida, uma marca por letra ("_ _ _ _"); espaço e hífen aparecem.
+ * Com `primeira`, mostra a primeira letra de cada palavra (a dica do meio do tempo).
+ */
+export function mascaraPalavra(palavra, primeira = false) {
+  return String(palavra).split(' ').map((p) => [...p].map((ch, i) => {
+    if (ch === '-') return '-';
+    return primeira && i === 0 ? ch.toUpperCase() : '_';
+  }).join(' ')).join('   ');
 }
 
 /** O que um jogador respondeu, em texto curto (revelação no celular e na TV). */
@@ -73,7 +90,8 @@ export function textoValor(q, valor) {
     case 'multipla': case 'logica': case 'memoria': case 'ditado': return `${LETRAS[valor]} · ${q.alternativas[valor]}`;
     case 'maioria': return q.opcoes[valor] ?? '';
     case 'vf': return valor ? 'Verdadeiro' : 'Falso';
-    case 'pistas': case 'pensou': case 'emoji': case 'provavel': return String(valor);
+    case 'pistas': case 'pensou': case 'emoji': case 'provavel': case 'rabisco': case 'lorota': return String(valor);
+    case 'local': return valor.km != null ? `${formatarNumero(valor.km)} km` : '';
     case 'antesdepois': return q.opcoes[valor] ?? '';
     case 'ordenar': return valor.map((i) => q.itens[i]).join(', ');
     default: return `${formatarNumero(valor)}${q.unidade ? ` ${q.unidade}` : ''}`;
@@ -85,6 +103,9 @@ export function textoRevelacao(q) {
   if (q.tipo === 'ordenar') return `A ordem certa é: ${q.itens.join(', ')}.`;
   if (q.tipo === 'antesdepois') return `${q.opcoes[q.correta]} veio primeiro!`;
   if (q.tipo === 'ditado') return `${q.completo}!`;
+  if (q.tipo === 'lorota') return `${q.palavra}: ${q.definicao}`;
+  if (q.tipo === 'local') return `${q.lugar}: ${q.onde}!`;
+  if (q.tipo === 'rabisco') return `A palavra era: ${q.palavra}!`;
   if (q.tipo === 'multipla' || q.tipo === 'logica' || q.tipo === 'memoria') {
     return `A resposta certa é a ${LETRAS[q.correta]}: ${q.alternativas[q.correta]}!`;
   }
@@ -94,7 +115,8 @@ export function textoRevelacao(q) {
 /** Todos os trechos com áudio de uma pergunta do banco: [{chave, texto}]. */
 export function trechosDaPergunta(q) {
   // no Emojinário a leitura é uma fala fixa do Zé (os emojis não se leem): só a resposta grava
-  const t = q.tipo === 'emoji' ? [] : [{ chave: chaveAudio(q), texto: textoLeitura(q) }];
+  // no Rabisco a palavra é segredo: também só grava a revelação
+  const t = q.tipo === 'emoji' || q.tipo === 'rabisco' ? [] : [{ chave: chaveAudio(q), texto: textoLeitura(q) }];
   if (q.tipo === 'pistas') q.pistas.forEach((_, i) => t.push({ chave: chaveAudio(q, `p${i + 1}`), texto: textoPista(q, i) }));
   // no Pensou Igual e nas rodadas de votar a revelação depende da turma (falas fixas)
   const semRevelacao = ['pensou', 'maioria', 'provavel'].includes(q.tipo) || (q.tipo === 'vf' && q.verdadeiro);

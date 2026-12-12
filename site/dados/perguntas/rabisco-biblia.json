@@ -1,0 +1,17 @@
+[
+ {"id": "rb-biblia-001", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "facil", "palavra": "Bíblia", "aceitas": ["bíblia sagrada"]},
+ {"id": "rb-biblia-002", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "facil", "palavra": "Ovelha", "aceitas": []},
+ {"id": "rb-biblia-003", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "dificil", "palavra": "Milagre", "aceitas": []},
+ {"id": "rb-biblia-004", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "facil", "palavra": "Igreja", "aceitas": ["capela"]},
+ {"id": "rb-biblia-005", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "facil", "palavra": "Coroa", "aceitas": []},
+ {"id": "rb-biblia-006", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "media", "palavra": "Pastor", "aceitas": ["pastor de ovelhas"]},
+ {"id": "rb-biblia-007", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "media", "palavra": "Videira", "aceitas": ["parreira"]},
+ {"id": "rb-biblia-008", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "facil", "palavra": "Pomba", "aceitas": ["pombinha"]},
+ {"id": "rb-biblia-009", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "facil", "palavra": "Anjo", "aceitas": []},
+ {"id": "rb-biblia-010", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "media", "palavra": "Camelo", "aceitas": ["dromedário"]},
+ {"id": "rb-biblia-011", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "media", "palavra": "Manjedoura", "aceitas": ["presépio"]},
+ {"id": "rb-biblia-012", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "facil", "palavra": "Harpa", "aceitas": []},
+ {"id": "rb-biblia-013", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "facil", "palavra": "Estrela de Belém", "aceitas": ["estrela guia", "estrela de belem"]},
+ {"id": "rb-biblia-014", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "media", "palavra": "Escada de Jacó", "aceitas": []},
+ {"id": "rb-biblia-015", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "facil", "palavra": "Arca de Noé", "aceitas": ["arca", "arca de noe"]}
+]

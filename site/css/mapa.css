@@ -1,0 +1,30 @@
+/* Onde Fica?: mapas na TV e no celular */
+.mapa-svg { display: block; width: 100%; touch-action: none; user-select: none; -webkit-user-select: none; }
+/* bordas com a mesma espessura na tela, com ou sem aproximação */
+.mapa-svg .mapa-terra, .mapa-svg .mapa-vizinhos, .mapa-svg .mapa-estados path, .mapa-svg .mapa-destaque { vector-effect: non-scaling-stroke; }
+.mapa-svg .mapa-terra { fill: #f1e3c6; stroke: #fff; stroke-width: 1; stroke-linejoin: round; }
+.mapa-svg .mapa-vizinhos { fill: #e6d3a3; stroke: #f7ecd2; stroke-width: 1; stroke-linejoin: round; }
+.mapa-svg .mapa-estados path { fill: #f1e3c6; stroke: #fff; stroke-width: 1.2; stroke-linejoin: round; }
+.mapa-svg .mapa-destaque { fill: #ffd23f; fill-opacity: .55; stroke: #fff; stroke-width: 2.5; stroke-linejoin: round; pointer-events: none; }
+.mapa-svg .mapa-tv-camada, .mapa-svg .mapa-pino-cel { pointer-events: none; }
+
+/* Celular */
+.mapa-cel { width: 100%; }
+.mapa-cel .mapa-svg { border-radius: 14px; overflow: hidden; box-shadow: 0 4px 14px rgba(0,0,0,.35); }
+.mapa-dica { margin: 10px 4px 8px; text-align: center; font-size: 15px; opacity: .85; }
+.mapa-botoes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.mapa-btn { min-height: 56px; font-size: 18px; font-weight: 800; border: 0; border-radius: 14px; color: #fff; background: #3b82f6; box-shadow: 0 4px 0 rgba(0,0,0,.3); touch-action: manipulation; }
+.mapa-btn:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 2px 0 rgba(0,0,0,.3); }
+.mapa-btn:disabled { opacity: .4; }
+.mapa-btn.mapa-confirmar { grid-column: 1 / -1; min-height: 64px; font-size: 22px; background: #16a34a; }
+
+/* TV */
+.mapa-tv { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
+.mapa-tv .mapa-svg { width: 100%; height: 100%; touch-action: auto; }
+.mapa-estrela { animation: mapa-cair-estrela .8s cubic-bezier(.3, 1.4, .5, 1) both; }
+.mapa-pino-tv { opacity: 0; animation: mapa-surgir-pino .35s cubic-bezier(.3, 1.5, .5, 1) forwards; }
+.mapa-linha { stroke: #fff; stroke-linecap: round; opacity: 0; animation: mapa-aparecer .4s ease forwards; }
+.mapa-etiqueta { fill: #fff; font-family: inherit; font-weight: 800; }
+@keyframes mapa-cair-estrela { from { transform: translateY(-500px) rotate(-200deg) scale(.4); opacity: 0; } 60% { opacity: 1; } to { transform: none; opacity: 1; } }
+@keyframes mapa-surgir-pino { from { transform: translateY(-30px) scale(.3); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes mapa-aparecer { to { opacity: .9; } }

@@ -16,7 +16,8 @@ controle (QR code). Roda no navegador: Firestick, smart TV ou notebook ligado na
 Quadros: Múltipla Escolha, Três Pistas (duelo de dois), Raciocínio (ordenar, memória,
 conta, estimativa, lógica), V ou F Relâmpago, Pensou Igual, Aposta, Na Berlinda,
 Balão-Bomba, Mão na Campainha, Antes ou Depois, Último de Pé, Ladrão de Pontos, Emojinário,
-Fuja da Maioria, Complete o Ditado e Quem é Mais Provável?. A última rodada vale dobro; empate no topo vai para o Desempate por estimativa.
+Fuja da Maioria, Complete o Ditado, Quem é Mais Provável?, Lorota, Onde Fica? e Rabisco.
+A última rodada vale dobro; empate no topo vai para o Desempate por estimativa.
 
 ## Na TV (Fire TV, smart TV)
 
@@ -53,3 +54,6 @@ Site estático, sem build: `site/` é publicado pelo GitHub Pages a cada push na
 
 Bibliotecas de terceiros em `site/vendor/`: Preact + htm (MIT), PeerJS (MIT) e
 qrcode-generator de Kazuhiko Arase (MIT).
+
+Mapas do Onde Fica? (`site/js/comum/mapas.js`, gerado por `ferramentas/gerar-mapas.mjs`):
+malha das UFs do IBGE e países do Natural Earth (domínio público).

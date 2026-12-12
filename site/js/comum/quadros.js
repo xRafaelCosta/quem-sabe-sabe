@@ -92,6 +92,21 @@ export const QUADROS = {
     slogan: 'A turma vota em alguém da sala. Vote com a maioria!',
     cores: ['#4a0e4e', '#ff70a6', '#70d6ff'], musica: 'coracao', cenario: 'desempate',
   },
+  lorota: {
+    nome: 'Lorota', linhas: ['Lorota'], icone: 'mascara',
+    slogan: 'Invente o significado e engane a turma!',
+    cores: ['#2b0f54', '#f15bb5', '#fee440'], musica: 'misterio', cenario: 'pistas',
+  },
+  ondefica: {
+    nome: 'Onde Fica?', linhas: ['Onde', 'Fica?'], icone: 'alfinete',
+    slogan: 'Toque no mapa. Quem chegar mais perto leva!',
+    cores: ['#03045e', '#00b4d8', '#ffd166'], musica: 'engrenagem', cenario: 'raciocinio',
+  },
+  rabisco: {
+    nome: 'Rabisco', linhas: ['Rabisco'], icone: 'lapis',
+    slogan: 'Um desenha, a turma adivinha!',
+    cores: ['#1b4332', '#52b788', '#ffd166'], musica: 'pensando', cenario: 'lobby',
+  },
   desempate: {
     nome: 'Desempate', linhas: ['Desempate'], icone: 'espadas',
     slogan: 'Empate no topo. Só um sai daqui campeão.',
@@ -174,6 +189,13 @@ const ICONES = {
   urna: html`<svg viewBox="0 0 100 100"><path d="M34 6 H66 V40 H34 Z" fill="#fff" stroke="currentColor" stroke-width="4" />
     <path d="M40 16 H60 M40 26 H54" stroke="currentColor" stroke-width="4" stroke-linecap="round" />
     <path d="M12 40 H88 L82 94 H18 Z" /><rect x="28" y="36" width="44" height="8" rx="3" fill="#fff" opacity=".85" /></svg>`,
+  mascara: html`<svg viewBox="0 0 100 100"><path d="M10 18 C30 10 70 10 90 18 C92 52 76 84 50 92 C24 84 8 52 10 18 Z" />
+    <path d="M24 40 C29 33 38 33 43 40 M57 40 C62 33 71 33 76 40" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" />
+    <path d="M32 60 C42 72 58 72 68 60 C60 64 40 64 32 60 Z" fill="#fff" /></svg>`,
+  alfinete: html`<svg viewBox="0 0 100 100"><path d="M50 96 C40 76 18 58 18 36 A32 32 0 0 1 82 36 C82 58 60 76 50 96 Z" />
+    <circle cx="50" cy="36" r="13" fill="#fff" /></svg>`,
+  lapis: html`<svg viewBox="0 0 100 100"><path d="M68 8 L92 32 L36 88 L12 88 L12 64 Z" />
+    <path d="M12 64 L36 88 L12 88 Z" fill="#fff" opacity=".85" /><path d="M58 18 L82 42" stroke="#fff" stroke-width="6" opacity=".7" /></svg>`,
   trofeu: html`<svg viewBox="0 0 100 100"><path d="M27 8 H73 V30 C73 48 63 58 50 60 C37 58 27 48 27 30 Z" />
     <path d="M28 15 H12 C12 33 20 40 31 43 M72 15 H88 C88 33 80 40 69 43" fill="none" stroke="currentColor" stroke-width="7" />
     <rect x="44" y="59" width="12" height="17" /><rect x="31" y="75" width="38" height="10" rx="3" /><rect x="24" y="87" width="52" height="10" rx="3" /></svg>`,

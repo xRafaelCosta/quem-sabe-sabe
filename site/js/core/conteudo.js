@@ -4,7 +4,7 @@
 /** Tipos de pergunta guardados no banco (arquivos em site/dados/perguntas/). */
 export const TIPOS_BANCO = [
   'multipla', 'vf', 'pistas', 'ordenar', 'estimativa', 'logica', 'pensou', 'bomba',
-  'emoji', 'maioria', 'ditado', 'provavel',
+  'emoji', 'maioria', 'ditado', 'provavel', 'lorota', 'local', 'rabisco',
 ];
 
 /** Tipos gerados pelo código na hora (não ficam no banco). */
@@ -28,6 +28,9 @@ export const RODADAS = {
   fuja: { nome: 'Fuja da Maioria', tipos: ['maioria'] },
   ditado: { nome: 'Complete o Ditado', tipos: ['ditado'] },
   provavel: { nome: 'Quem é Mais Provável?', tipos: ['provavel'] },
+  lorota: { nome: 'Lorota', tipos: ['lorota'] },
+  ondefica: { nome: 'Onde Fica?', tipos: ['local'] },
+  rabisco: { nome: 'Rabisco', tipos: ['rabisco'] },
 };
 
 export const CATEGORIAS = {
@@ -79,10 +82,22 @@ export const LIMITES = {
   variante: 30,
   emojis: 24,
   inicioDitado: 100,
+  palavra: 24,
+  definicao: 80,
+  lugar: 40,
+};
+
+/**
+ * Onde Fica?: área de cada mapa (graus). O mapa é desenhado em projeção equirretangular
+ * (x = longitude, y = latitude, com a largura corrigida pelo cosseno da latitude do meio).
+ */
+export const MAPAS = {
+  brasil: { oeste: -74.3, leste: -32.2, norte: 5.6, sul: -34.0 },
+  mundo: { oeste: -180, leste: 180, norte: 84, sul: -58 },
 };
 
 /** Prefixo do id por tipo: id = `${prefixo}-${categoria}-${nnn}`. */
 export const PREFIXO_ID = {
   multipla: 'mc', vf: 'vf', pistas: 'tp', ordenar: 'or', estimativa: 'es', logica: 'lg', pensou: 'pi', bomba: 'bb',
-  emoji: 'em', maioria: 'fm', ditado: 'cd', provavel: 'qp',
+  emoji: 'em', maioria: 'fm', ditado: 'cd', provavel: 'qp', lorota: 'lo', local: 'of', rabisco: 'rb',
 };

@@ -107,6 +107,36 @@ e engraçadas, que ninguém se ofenda de ser o mais votado.
  "pergunta":"Quem é mais provável de esquecer o aniversário de alguém?"}
 ```
 
+**lorota** (Lorota) — `palavra` rara mas real (até 24 caracteres), `definicao` verdadeira
+(até 80, curta e com ponto final) e `falsas`: 2 definições inventadas, no mesmo estilo e
+tamanho da verdadeira, plausíveis. As falsas só entram na votação quando a turma inventou
+pouco. A palavra não pode ser conhecida demais (senão ninguém cai na mentira).
+
+```json
+{"id":"lo-portugues-001","tipo":"lorota","categoria":"portugues","dificuldade":"media",
+ "palavra":"Bilboquê","definicao":"Brinquedo com uma bola presa a uma haste, que se tenta encaixar.",
+ "falsas":["Pequena sineta de metal que se agita para chamar criados.","Boneca de pano que fica em pé mesmo quando é derrubada."]}
+```
+
+**local** (Onde Fica?) — `lugar` (até 40), `onde` (estado ou país, lido na revelação),
+`mapa` (`brasil` ou `mundo`; a categoria `brasil` usa sempre o mapa do Brasil), `lat` e
+`lon` em graus decimais, dentro do mapa. Lugares conhecidos e com um ponto só (cidade,
+monumento, parque); nada que se espalhe por centenas de quilômetros.
+
+```json
+{"id":"of-brasil-001","tipo":"local","categoria":"brasil","dificuldade":"media",
+ "lugar":"Diamantina","onde":"Minas Gerais","mapa":"brasil","lat":-18.24,"lon":-43.6}
+```
+
+**rabisco** (Rabisco) — `palavra` que dá para desenhar em um minuto (objeto, bicho,
+comida, lugar, ação) e `aceitas` com outros nomes da mesma coisa. Fácil = um traço
+resolve; difícil = precisa de cena.
+
+```json
+{"id":"rb-gerais-002","tipo":"rabisco","categoria":"gerais","dificuldade":"facil",
+ "palavra":"Chapéu","aceitas":[]}
+```
+
 ## Regras de qualidade
 
 1. **Fato certo e verificável.** Na dúvida, não escreva a pergunta.
@@ -150,6 +180,9 @@ e engraçadas, que ninguém se ofenda de ser o mais votado.
 | maioria | gerais 100 |
 | ditado | portugues 120 |
 | provavel | gerais 80 |
+| lorota | portugues 150 |
+| local | brasil 90 (todos os estados), mundo 60 |
+| rabisco | gerais 120, ciencia 60, comida 50, esportes 25, musica 15, tecnologia 15, biblia 15 |
 
 Na **Bíblia**, só o que o texto diz: nada de doutrina, nada que divida católicos e
 evangélicos (total de livros, livros que só uma tradição aceita). No **Fitness**, nada de

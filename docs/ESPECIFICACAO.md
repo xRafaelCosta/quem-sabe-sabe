@@ -70,10 +70,14 @@ cenário ou apresentador real**: tudo é original.
 | **Fuja da Maioria** | Pergunta de **opinião**, sem resposta certa, com 2 a 4 opções (12 s). Ganha quem ficou na opção **menos escolhida**: +600, ou +1000 se ficou sozinho nela. Se as opções escolhidas empatam, ou todos vão na mesma, ninguém ganha. Precisa de 3 jogadores ou mais. |
 | **Complete o Ditado** | O Zé lê o começo de um ditado popular e cada um escolhe o final entre 4 (o certo e 3 inventados, engraçados). Pontua como a múltipla escolha; na revelação o Zé fala o ditado inteiro e a TV mostra o que ele quer dizer. |
 | **Quem é Mais Provável?** | "Quem é mais provável de...": cada um vota em alguém da sala, inclusive em si mesmo (15 s). Quem votou no **mais votado** ganha +500; empate no topo vale para os dois lados; se ninguém recebeu mais de um voto, ninguém pontua. Quem recebe os votos não perde nada. A TV mostra os nomes e os votos; o Zé não fala nomes. Precisa de 3 jogadores ou mais. |
+| **Lorota** | A TV mostra uma palavra rara. Cada um **inventa um significado** no celular (50 s; escrever a verdadeira não vale). Depois todos votam em qual é a **verdadeira**, entre ela e as inventadas (25 s; não dá para votar na própria). Acertou: +500. Cada um que caiu na sua mentira: +300 para você. Mentiras iguais viram uma só, dos dois autores. Com pouca mentira entram as "lorotas da casa" do banco. Precisa de 3 jogadores ou mais. |
+| **Onde Fica?** | "Onde fica...?": cada um toca no mapa do celular (Brasil ou mundo, dá para aproximar) e confirma (25 s). Pontos pela distância: em cheio 1000, caindo com a distância; o mais perto de todos leva +200. Na revelação a TV aproxima o mapa, a estrela cai no lugar certo e aparece o pino de cada um, com os quilômetros. |
+| **Rabisco** | Cada um desenha uma vez (a rodada tem uma vez por pessoa). Quem desenha vê a palavra no celular e desenha com o dedo (cores, espessuras, desfazer, limpar; pode trocar a palavra uma vez). Os outros chutam no celular quantas vezes quiserem (70 s); o chute errado passa na TV. Na metade do tempo aparece a primeira letra. Acertar vale de 1000 a 300, conforme a rapidez; quem desenhou ganha +250 por acerto. Quem joga longe da TV vê o desenho no celular. Precisa de 2 jogadores ou mais. |
 
 **Partidas prontas** (Rápida, Normal, Festa, Longa) fixam só o número de rodadas; os quadros
-são sorteados, sem repetir, a cada escolha. Com menos de 3 jogadores, Fuja da Maioria e Quem
-é Mais Provável? são trocados por outros quadros ao começar.
+são sorteados, sem repetir, a cada escolha. Com menos de 3 jogadores, Fuja da Maioria, Quem
+é Mais Provável? e Lorota são trocados por outros quadros ao começar. A Partida Rápida não
+sorteia Lorota nem Rabisco, que são mais demorados.
 
 ## 5. Pontuação
 

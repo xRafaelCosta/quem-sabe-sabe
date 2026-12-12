@@ -1,0 +1,17 @@
+[
+ {"id": "rb-musica-001", "tipo": "rabisco", "categoria": "musica", "dificuldade": "facil", "palavra": "Guitarra", "aceitas": []},
+ {"id": "rb-musica-002", "tipo": "rabisco", "categoria": "musica", "dificuldade": "media", "palavra": "Sanfona", "aceitas": ["acordeão", "acordeon"]},
+ {"id": "rb-musica-003", "tipo": "rabisco", "categoria": "musica", "dificuldade": "media", "palavra": "Caixa de som", "aceitas": ["alto-falante"]},
+ {"id": "rb-musica-004", "tipo": "rabisco", "categoria": "musica", "dificuldade": "facil", "palavra": "Piano", "aceitas": []},
+ {"id": "rb-musica-005", "tipo": "rabisco", "categoria": "musica", "dificuldade": "media", "palavra": "Maestro", "aceitas": []},
+ {"id": "rb-musica-006", "tipo": "rabisco", "categoria": "musica", "dificuldade": "facil", "palavra": "Fone de ouvido", "aceitas": ["fones de ouvido", "fones", "headphone"]},
+ {"id": "rb-musica-007", "tipo": "rabisco", "categoria": "musica", "dificuldade": "facil", "palavra": "Tambor", "aceitas": []},
+ {"id": "rb-musica-008", "tipo": "rabisco", "categoria": "musica", "dificuldade": "facil", "palavra": "Bateria", "aceitas": []},
+ {"id": "rb-musica-009", "tipo": "rabisco", "categoria": "musica", "dificuldade": "facil", "palavra": "Microfone", "aceitas": []},
+ {"id": "rb-musica-010", "tipo": "rabisco", "categoria": "musica", "dificuldade": "media", "palavra": "Trombeta", "aceitas": ["trompete"]},
+ {"id": "rb-musica-011", "tipo": "rabisco", "categoria": "musica", "dificuldade": "facil", "palavra": "Violino", "aceitas": []},
+ {"id": "rb-musica-012", "tipo": "rabisco", "categoria": "musica", "dificuldade": "facil", "palavra": "Violão", "aceitas": []},
+ {"id": "rb-musica-013", "tipo": "rabisco", "categoria": "musica", "dificuldade": "dificil", "palavra": "Serenata", "aceitas": []},
+ {"id": "rb-musica-014", "tipo": "rabisco", "categoria": "musica", "dificuldade": "facil", "palavra": "Flauta", "aceitas": []},
+ {"id": "rb-musica-015", "tipo": "rabisco", "categoria": "musica", "dificuldade": "dificil", "palavra": "Coro", "aceitas": ["coral"]}
+]

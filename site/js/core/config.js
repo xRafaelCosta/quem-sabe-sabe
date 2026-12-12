@@ -18,14 +18,26 @@ export const TEMPOS = {
   maioria: 12,
   ditado: 20,
   provavel: 15,
+  lorota: 50,
+  local: 25,
+  rabisco: 70,
 };
+
+/** Lorota: segundos para votar em qual definição é a verdadeira. */
+export const TEMPO_VOTO_LOROTA = 25;
+
+/** Rabisco: a primeira letra aparece nesta fração do tempo. */
+export const DICA_RABISCO = 0.5;
 
 /** Emojinário: a dica aparece depois destes segundos; cada um tem estas chances de chutar. */
 export const DICA_EMOJI = 10;
 export const CHANCES_EMOJI = 3;
 
 /** Rodadas de votar na sala: com menos gente que isto não tem graça (cara ou coroa). */
-export const MIN_JOGADORES = { fuja: 3, provavel: 3 };
+export const MIN_JOGADORES = { fuja: 3, provavel: 3, lorota: 3, rabisco: 2 };
+
+/** Rodadas compridas (cada pergunta passa de um minuto): ficam fora da partida Rápida. */
+export const DEMORADAS = new Set(['lorota', 'rabisco']);
 
 /** Mão na Campainha: segundos para apertar (e para reabrir depois de um erro) e para responder. */
 export const TEMPO_CAMPAINHA = 15;
@@ -56,13 +68,14 @@ export const LIMITES_CONFIG = {
 };
 
 /** Rodadas em que a quantidade é "por pessoa" (cada um joga o mesmo número de vezes). */
-export const POR_PESSOA = new Set(['berlinda', 'pistas']);
+export const POR_PESSOA = new Set(['berlinda', 'pistas', 'rabisco']);
 
 /** Quantidade padrão ao escolher o tipo de rodada (Berlinda e Três Pistas: vezes por pessoa). */
 export function qtdPadrao(tipo) {
   if (tipo === 'vf' || tipo === 'antesdepois') return 10;
   if (tipo === 'ultimo') return 8;
   if (tipo === 'bomba') return 3;
+  if (tipo === 'lorota') return 4;
   if (POR_PESSOA.has(tipo)) return 1;
   return 5;
 }
@@ -100,7 +113,8 @@ export const PACOTES = {
 /** Sorteia os quadros de uma partida pronta, cada um com a quantidade padrão dele. */
 export function sortearRodadas(pacote, rng = Math.random, nJogadores = Infinity) {
   const p = PACOTES[pacote] ?? PACOTES.normal;
-  const tipos = Object.keys(RODADAS).filter((t) => (MIN_JOGADORES[t] ?? 1) <= nJogadores);
+  const tipos = Object.keys(RODADAS)
+    .filter((t) => (MIN_JOGADORES[t] ?? 1) <= nJogadores && !(pacote === 'rapida' && DEMORADAS.has(t)));
   for (let i = tipos.length - 1; i > 0; i -= 1) {
     const k = Math.floor(rng() * (i + 1));
     [tipos[i], tipos[k]] = [tipos[k], tipos[i]];

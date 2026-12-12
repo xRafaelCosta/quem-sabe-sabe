@@ -1,0 +1,17 @@
+[
+ {"id": "rb-tecnologia-001", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "facil", "palavra": "Celular", "aceitas": ["telefone", "smartphone"]},
+ {"id": "rb-tecnologia-002", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Impressora", "aceitas": []},
+ {"id": "rb-tecnologia-003", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "facil", "palavra": "Lanterna", "aceitas": []},
+ {"id": "rb-tecnologia-004", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "facil", "palavra": "Computador", "aceitas": ["pc"]},
+ {"id": "rb-tecnologia-005", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "facil", "palavra": "Robô", "aceitas": ["robo"]},
+ {"id": "rb-tecnologia-006", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Satélite", "aceitas": []},
+ {"id": "rb-tecnologia-007", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "facil", "palavra": "Controle remoto", "aceitas": ["controle"]},
+ {"id": "rb-tecnologia-008", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "dificil", "palavra": "Eletricidade", "aceitas": ["energia", "energia elétrica"]},
+ {"id": "rb-tecnologia-009", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "dificil", "palavra": "Internet", "aceitas": ["rede", "wifi", "wi-fi"]},
+ {"id": "rb-tecnologia-010", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Mouse", "aceitas": []},
+ {"id": "rb-tecnologia-011", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "facil", "palavra": "Câmera", "aceitas": ["máquina fotográfica", "câmera fotográfica"]},
+ {"id": "rb-tecnologia-012", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "facil", "palavra": "Videogame", "aceitas": ["video game", "jogo eletrônico"]},
+ {"id": "rb-tecnologia-013", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "facil", "palavra": "Teclado", "aceitas": []},
+ {"id": "rb-tecnologia-014", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Drone", "aceitas": []},
+ {"id": "rb-tecnologia-015", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "facil", "palavra": "Foguete", "aceitas": []}
+]

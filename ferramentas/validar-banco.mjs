@@ -4,7 +4,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
-  TIPOS_BANCO, CATEGORIAS, DIFICULDADES, TEMAS_PISTAS, LIMITES, PREFIXO_ID, TEMAS_EMOJI, INICIO_PROVAVEL,
+  TIPOS_BANCO, CATEGORIAS, DIFICULDADES, TEMAS_PISTAS, LIMITES, PREFIXO_ID, TEMAS_EMOJI, INICIO_PROVAVEL, MAPAS,
 } from '../site/js/core/conteudo.js';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -54,6 +54,29 @@ const posicoesCertas = {};
 const separarEmojis = new Intl.Segmenter('pt', { granularity: 'grapheme' });
 
 const validadores = {
+  lorota(q, onde) {
+    texto(q, 'palavra', LIMITES.palavra, onde);
+    texto(q, 'definicao', LIMITES.definicao, onde);
+    lista(q, 'falsas', 2, LIMITES.definicao, onde);
+    if (Array.isArray(q.falsas) && q.falsas.some((f) => normalizar(f) === normalizar(q.definicao))) erros.push(`${onde}: uma lorota da casa é igual à definição`);
+    if (/[.!?]$/.test(q.definicao || '') === false) avisos.push(`${onde}: definição sem ponto final`);
+    registrarTexto(`lorota ${q.palavra}`, onde);
+  },
+  local(q, onde) {
+    texto(q, 'lugar', LIMITES.lugar, onde);
+    texto(q, 'onde', LIMITES.lugar, onde);
+    const m = MAPAS[q.mapa];
+    if (!m) { erros.push(`${onde}: "mapa" deve ser ${Object.keys(MAPAS).join(' ou ')}`); return; }
+    if ((q.categoria === 'brasil') !== (q.mapa === 'brasil')) erros.push(`${onde}: categoria brasil usa o mapa brasil (e só ela)`);
+    if (typeof q.lat !== 'number' || typeof q.lon !== 'number') { erros.push(`${onde}: "lat" e "lon" devem ser números`); return; }
+    if (q.lat > m.norte || q.lat < m.sul || q.lon < m.oeste || q.lon > m.leste) erros.push(`${onde}: ${q.lat}, ${q.lon} fica fora do mapa ${q.mapa}`);
+    registrarTexto(`local ${q.lugar} ${q.onde}`, onde);
+  },
+  rabisco(q, onde) {
+    texto(q, 'palavra', LIMITES.palavra, onde);
+    if (!Array.isArray(q.aceitas)) erros.push(`${onde}: "aceitas" deve ser lista (pode ser vazia)`);
+    registrarTexto(`rabisco ${q.palavra}`, onde);
+  },
   emoji(q, onde) {
     const e = q.emojis;
     if (typeof e !== 'string' || !e.trim()) { erros.push(`${onde}: "emojis" vazio`); return; }

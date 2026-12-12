@@ -512,3 +512,93 @@
 @keyframes barra-cresce { from { width: 0; } }
 .faixa-resp.voto-em { display: inline-flex; align-items: center; gap: 6px; }
 .faixa-resp.voto-em .avatar { border-width: 2px; }
+
+/* ------------------------------------------------------------ Lorota, Onde Fica?, Rabisco */
+.palco[data-quadro="lorota"] .cen-tinta { background: linear-gradient(rgba(43, 15, 84, .55), rgba(18, 5, 36, .9)); }
+.palco[data-quadro="ondefica"] .cen-tinta { background: linear-gradient(rgba(3, 4, 94, .5), rgba(1, 2, 40, .88)); }
+.palco[data-quadro="rabisco"] .cen-tinta { background: linear-gradient(rgba(27, 67, 50, .55), rgba(8, 28, 20, .9)); }
+
+/* Lorota */
+.lorota-palavra { align-self: center; display: flex; flex-direction: column; align-items: center; padding: 18px 64px 24px; border-radius: 34px; background: rgba(255,255,255,.96); color: #2b0f54; box-shadow: 0 10px 0 rgba(0,0,0,.28); animation: carimbo-ok .45s cubic-bezier(.2, 1.4, .4, 1); }
+.lorota-palavra small { font-size: 30px; font-weight: 700; opacity: .7; }
+.lorota-palavra b { font-family: var(--fonte-forte); font-size: 92px; line-height: 1.05; letter-spacing: .02em; }
+.lorota-opcoes .lorota-palavra, .lorota-opcoes ~ .lorota-palavra { padding: 10px 40px; }
+.tipo-lorota .lorota-opcoes ~ .dica { font-size: 28px; }
+.lorota-opcoes { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 22px; }
+.lorota-opcoes.n2 { grid-template-columns: 1fr; }
+.lorota-op { position: relative; display: flex; align-items: center; gap: 18px; min-height: 96px; padding: 12px 22px; border-radius: 22px; background: var(--cor); font-size: 30px; font-weight: 800; line-height: 1.15;
+  box-shadow: 0 7px 0 rgba(0,0,0,.3); animation: alt-entra .45s cubic-bezier(.2, 1.2, .4, 1) backwards; animation-delay: calc(.2s + var(--i) * .08s); transition: opacity .3s, transform .3s, filter .3s; }
+.lorota-opcoes.n7 .lorota-op, .lorota-opcoes.n8 .lorota-op, .lorota-opcoes.n9 .lorota-op { min-height: 76px; font-size: 25px; }
+.lorota-op:nth-child(odd) { --de: -110px; }
+.lorota-op:nth-child(even) { --de: 110px; }
+.lorota-op .alt-letra { flex: none; }
+.lorota-op .alt-texto { flex: 1; }
+.lorota-op.mentira, .lorota-op.casa { opacity: .5; filter: grayscale(.5); transform: scale(.97); }
+.lorota-op.colou { opacity: 1; filter: none; transform: none; box-shadow: 0 0 0 5px var(--rosa), 0 7px 0 rgba(0,0,0,.3); }
+.revelado .lorota-palavra { padding: 6px 40px 10px; }
+.revelado .lorota-palavra small { display: none; }
+.revelado .lorota-palavra b { font-size: 62px; }
+.lorota-opcoes.revelado { gap: 14px 20px; }
+.lorota-opcoes.revelado .lorota-op { min-height: 80px; padding: 8px 18px; font-size: 25px; }
+.lorota-op.verdadeira { transform: scale(1.03); box-shadow: 0 0 0 7px #fff, 0 0 60px 10px rgba(255,255,255,.55); z-index: 1; }
+.lorota-quem { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 6px; flex: none; max-width: 46%; }
+.lorota-quem > .avatar { margin-left: -10px; }
+.lorota-selo { background: var(--verde); border-radius: 999px; padding: 2px 16px; font-style: normal; font-size: 22px; font-weight: 900; text-transform: uppercase; box-shadow: 0 3px 0 rgba(0,0,0,.3);
+  animation: carimbo-ok .4s cubic-bezier(.2, 1.4, .4, 1) .3s backwards; }
+.lorota-selo.casa { background: rgba(0,0,0,.45); text-transform: none; font-size: 18px; }
+.lorota-caiu { display: flex; align-items: center; gap: 4px; font-size: 17px; font-weight: 800; background: rgba(0,0,0,.35); border-radius: 999px; padding: 2px 8px 2px 12px; }
+.lorota-caiu .avatar { border-width: 2px; }
+.faixa-resp.enganou { background: var(--rosa); border-color: #fff; font-size: 18px; margin-top: 4px; }
+
+/* Onde Fica? */
+.tipo-local .pergunta-corpo { gap: 10px; padding-top: 6px; }
+.local-titulo { text-align: center; font-family: var(--fonte-forte); font-size: 46px; line-height: 1.1; text-shadow: 0 5px 0 rgba(0,0,0,.35); }
+.local-titulo b { color: var(--ouro); }
+.local-onde { display: inline-block; margin-left: 18px; padding: 2px 26px; border-radius: 999px; background: var(--ouro); color: #3a2400; font-size: 40px; text-shadow: none; vertical-align: middle; animation: carimbo-ok .4s cubic-bezier(.2, 1.4, .4, 1) .9s backwards; }
+.local-mapa { flex: 1; min-height: 0; display: flex; justify-content: center; }
+.local-mapa .mapa-tv { width: auto; max-width: 100%; aspect-ratio: var(--asp, 1); }
+.local-mapa.mapa-brasil .mapa-tv { --asp: 1000 / 970; }
+.local-mapa.mapa-mundo .mapa-tv { --asp: 2.05; }
+.local-mapa .mapa-svg { border-radius: 26px; box-shadow: 0 12px 30px rgba(0,0,0,.45); }
+
+/* Rabisco */
+.tipo-rabisco .pergunta-corpo { padding-top: 6px; }
+.rabisco-tv { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 440px; gap: 28px; }
+.rabisco-tv-quadro { min-height: 0; display: flex; }
+.rabisco-tv-lado { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.rabisco-tv-artista { display: flex; align-items: center; gap: 14px; padding: 10px 18px; border-radius: 24px; background: rgba(0,0,0,.35); }
+.rabisco-tv-artista span { display: flex; flex-direction: column; min-width: 0; }
+.rabisco-tv-artista small { font-size: 22px; opacity: .8; }
+.rabisco-tv-artista b { font-size: 36px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rabisco-tv-palavra { padding: 14px 18px; border-radius: 22px; background: rgba(255,255,255,.96); color: #1b4332; text-align: center; font-family: var(--fonte-forte); font-size: 40px; letter-spacing: .06em; white-space: pre-wrap; word-break: break-word; box-shadow: 0 8px 0 rgba(0,0,0,.28); }
+.rabisco-tv-palavra.aberta { background: var(--ouro); color: #3a2400; font-size: 52px; letter-spacing: .02em; animation: carimbo-ok .45s cubic-bezier(.2, 1.4, .4, 1); }
+.rabisco-tv-chutes { display: flex; flex-direction: column; gap: 8px; min-height: 0; overflow: hidden; }
+.rabisco-chute { display: flex; align-items: center; gap: 10px; padding: 6px 14px; border-radius: 16px; background: rgba(0,0,0,.35); font-size: 28px; font-weight: 700; animation: alt-entra .3s ease-out backwards; --de: 60px; }
+.rabisco-chute s { text-decoration-color: var(--vermelho); text-decoration-thickness: 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rabisco-chute.vazio { justify-content: center; opacity: .7; font-weight: 600; }
+.rabisco-chute .avatar { border-width: 2px; flex: none; }
+.faixa-j.desenhando { transform: translateY(-10px); }
+.faixa-j.desenhando .avatar { border-color: #52b788; box-shadow: 0 0 0 5px rgba(82, 183, 136, .5); }
+.faixa-lapis { position: absolute; top: -12px; right: -6px; width: 46px; height: 46px; padding: 8px; border-radius: 50%; background: #52b788; color: #fff; box-shadow: 0 3px 0 rgba(0,0,0,.3); animation: lapis-rabisca 1s ease-in-out infinite; }
+.faixa-lapis svg { display: block; width: 100%; height: 100%; fill: currentColor; }
+@keyframes lapis-rabisca { 0%, 100% { transform: rotate(-12deg); } 50% { transform: rotate(14deg) translateY(-3px); } }
+.faixa-resp.desenhou { background: #52b788; border-color: #fff; }
+
+/* celular */
+.lorota-cel, .local-cel { text-align: center; font-size: 6vw; font-weight: 700; margin: 2vw 0 3vw; }
+.lorota-cel b, .local-cel b { display: block; font-family: var(--fonte-forte); font-size: 9vw; color: var(--ouro); line-height: 1.1; }
+.local-cel b { font-size: 7vw; }
+.lorota-form textarea { width: 100%; box-sizing: border-box; font: 700 5vw var(--fonte); padding: 3vw; border-radius: 4vw; border: 0; resize: none; }
+.lorota-conta { align-self: flex-end; opacity: .7; }
+.aviso-erro { color: #fff; background: var(--vermelho); border-radius: 999px; padding: 1.5vw 4vw; font-weight: 800; }
+.lorota-votar { display: flex; flex-direction: column; gap: 2.5vw; }
+.lorota-votar > small { text-align: center; font-size: 4.5vw; }
+.resp.lorota-op-cel { display: flex; align-items: center; gap: 3vw; min-height: 16vw; padding: 2.5vw 4vw; text-align: left; font-size: 4.6vw; line-height: 1.2; background: var(--cor); }
+.resp.lorota-op-cel b { flex: none; font-size: 6vw; }
+.resp.lorota-op-cel small { margin-left: auto; font-size: 3.4vw; opacity: .9; }
+.resp.lorota-op-cel.minha { opacity: .45; }
+.rabisco-rodape { display: flex; flex-direction: column; align-items: center; gap: 2vw; margin-top: 2vw; }
+.rabisco-quem { display: flex; align-items: center; justify-content: center; gap: 3vw; font-size: 4.6vw; margin-bottom: 2vw; }
+.rabisco-mascara { text-align: center; font-family: var(--fonte-forte); font-size: 6.5vw; letter-spacing: .08em; white-space: pre-wrap; margin: 2vw 0; }
+.rabisco-cel-quadro { width: 100%; aspect-ratio: 4 / 3; margin-bottom: 2vw; }
+.rabisco-cel-quadro .rabisco-tv-canvas { border-radius: 4vw; }

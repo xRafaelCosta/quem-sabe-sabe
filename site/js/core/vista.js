@@ -1,6 +1,6 @@
 // O que cada celular precisa mostrar. A TV manda isto a cada mudança; o celular
 // só desenha. Nunca inclui a resposta certa antes da revelação.
-import { textoResposta, textoValor, formatarNumero, textoAnos } from './leitura.js';
+import { textoResposta, textoValor, formatarNumero, textoAnos, mascaraPalavra } from './leitura.js';
 import { CATEGORIAS } from './conteudo.js';
 import { CHANCES_EMOJI } from './config.js';
 
@@ -15,6 +15,9 @@ function textoNaTela(q) {
     case 'ditado': return `${q.inicio}…`;
     case 'maioria': case 'provavel': return q.pergunta;
     case 'emoji': return 'Que charada é essa?';
+    case 'lorota': return `O que significa ${q.palavra}?`;
+    case 'local': return `Onde fica ${q.lugar}?`;
+    case 'rabisco': return null;
     default: return q.enunciado ?? null;
   }
 }
@@ -45,6 +48,46 @@ function controles(p, id, agora) {
     c.chutes = (p.chutesEmoji.get(id) ?? []).filter((x) => !r?.acertou || x !== r.valor);
     c.chances = CHANCES_EMOJI - (p.chutesEmoji.get(id)?.length ?? 0);
     c.acertei = Boolean(r?.acertou);
+  }
+  if (q.tipo === 'local') {
+    c.mapa = q.mapa;
+    c.lugar = q.lugar;
+  }
+  if (q.tipo === 'lorota') {
+    const L = p.lorota;
+    c.palavra = q.palavra;
+    c.etapa = L?.etapa ?? 'escrever';
+    c.minhaMentira = p.respostas.get(id)?.valor ?? null;
+    // escreveu a definição verdadeira: o celular avisa para inventar outra
+    c.recusada = !c.minhaMentira && Boolean(L?.recusadas.has(id));
+    if (c.etapa === 'votar' && L?.opcoes) {
+      c.opcoes = L.opcoes.map((o) => o.texto);
+      const minha = L.opcoes.findIndex((o) => o.autores.includes(id));
+      c.minha = minha >= 0 ? minha : null;
+      c.meuVoto = L.votos.has(id) ? L.votos.get(id) : null;
+      c.respondi = L.votos.has(id);
+    }
+  }
+  if (q.tipo === 'rabisco' && p.rabisco) {
+    const R = p.rabisco;
+    const des = R.desenhista ? p.jogador(R.desenhista) : null;
+    c.desenhista = des ? { nome: des.nome, personagem: des.personagem } : null;
+    c.souDesenhista = R.desenhista === id;
+    if (c.souDesenhista) {
+      c.palavra = q.palavra;
+      c.podeTrocar = !R.trocou;
+      c.acertaram = p.respostas.size;
+      c.respondi = true;
+    } else {
+      c.mascara = mascaraPalavra(q.palavra, R.dica);
+      c.acertei = p.respostas.has(id);
+      c.meusChutes = R.chutes.filter((x) => x.id === id).map((x) => x.texto).slice(-4);
+      // quem está longe não vê a TV: o desenho vai junto (perto da TV não precisa)
+      if (p.jogador(id)?.longe) {
+        c.tracos = R.tracos;
+        c.geracao = R.geracao;
+      }
+    }
   }
   if (q.tipo === 'antesdepois') c.opcoes = q.opcoes.slice();
   // a sequência da memória só vai enquanto a TV ainda está mostrando
@@ -192,7 +235,10 @@ export function vistaCelular(p, id, agora = 0) {
         : rb ? (rb.pergunta ? `${formatarNumero(rb.pergunta.resposta)}${rb.pergunta.unidade ? ` ${rb.pergunta.unidade}` : ''}` : '')
           : textoResposta(q),
       minha: meu.respondeu && !meu.apostador
-        ? (q.tipo === 'provavel' ? p.jogador(meu.valor)?.nome ?? '' : textoValor(q, meu.valor)) : null,
+        ? (q.tipo === 'provavel' ? p.jogador(meu.valor)?.nome ?? ''
+          : q.tipo === 'lorota' ? p.resultado.lorota?.opcoes[meu.valor]?.texto ?? ''
+            : q.tipo === 'local' ? textoValor(q, { km: meu.km })
+              : meu.desenhista ? null : textoValor(q, meu.valor)) : null,
       sorteadoAcertou: b ? b.acertou : null,
       respostaSorteado: doSorteado?.respondeu ? textoValor(q, doSorteado.valor) : null,
       // o comentário que a TV mostra depois da resposta
@@ -212,6 +258,26 @@ export function vistaCelular(p, id, agora = 0) {
       v.resultado.fuja = {
         ...p.resultado.fuja,
         opcoes: q.opcoes.map((o, i) => ({ texto: o, n: p.resultado.distribuicao[i] })),
+      };
+    }
+    // Lorota: quantos caíram na minha mentira
+    if (p.resultado.lorota) {
+      const lr = p.resultado.lorota;
+      v.resultado.lorota = {
+        enganou: meu.enganou ?? 0,
+        minhaMentira: meu.minha != null ? lr.opcoes[meu.minha]?.texto ?? null : null,
+        caiNaCasa: meu.valor != null && Boolean(lr.opcoes[meu.valor]?.casa),
+        autoresDoMeuVoto: meu.valor != null ? lr.opcoes[meu.valor].autores.map((x) => p.jogador(x)?.nome ?? '') : [],
+      };
+    }
+    // Rabisco: quem desenhou e quantos acertaram
+    if (p.resultado.rabisco) {
+      const rr = p.resultado.rabisco;
+      v.resultado.rabisco = {
+        desenhista: p.jogador(rr.desenhista)?.nome ?? '',
+        souDesenhista: rr.desenhista === id,
+        acertaram: rr.acertaram,
+        posicao: rr.ordem.indexOf(id) + 1,
       };
     }
     // Quem é Mais Provável?: o mais votado (nomes: quem está longe não vê a TV)
