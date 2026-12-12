@@ -58,6 +58,7 @@ export function estadoSom() {
 
 /** Botão "Testar o som": efeito, música curta e a voz, para conferir tudo de uma vez. */
 export function testarSom() {
+  vozComecou = false;
   destravarSom();
   efeito('jingle-podio');
   const v = vozDoSistema('Som ligado! Bem-vindos ao Quem Sabe, Sabe!');
@@ -389,10 +390,16 @@ let falaDaVez = 0;
 // o Chrome perde o evento 'end' se a fala for recolhida da memória: segura a da vez aqui
 let falaViva = null;
 let vozDestravada = false;
+// Fire TV e outros Android: a lista de vozes pode vir vazia mesmo com voz no aparelho.
+// Aí tenta a voz padrão (em pt-BR); se ela não começar a falar, desiste de vez.
+let padraoOk = false;
+let padraoFalhou = false;
+let vozComecou = false;
 
 /** Nota de cada voz: português do Brasil primeiro, e as neurais/online antes das antigas. */
 function notaDaVoz(v) {
-  const lingua = (v.lang || '').toLowerCase().replace('_', '-');
+  // alguns Android dizem "por-BRA" (código de 3 letras) em vez de "pt-BR"
+  const lingua = (v.lang || '').toLowerCase().replace('_', '-').replace(/^por(?=-|$)/, 'pt').replace(/-bra$/, '-br');
   let p;
   if (lingua === 'pt-br') p = 100;
   else if (lingua.startsWith('pt')) p = 40;
@@ -423,7 +430,16 @@ if (synth) {
 export function nomeDaVozSistema() {
   if (!vozSistemaLigada || !synth) return null;
   if (vozSistema === undefined) vozSistema = escolherVozSistema();
-  return vozSistema ? vozSistema.name : null;
+  if (vozSistema) return vozSistema.name;
+  if (vozSistema === undefined && !padraoFalhou) return 'voz padrão do aparelho';
+  return null;
+}
+
+/** Para o "Testar o som": quantas vozes o aparelho lista, em que línguas, e se a narração saiu. */
+export function infoVozes() {
+  if (!synth) return { api: false, total: 0, linguas: [], falou: false };
+  const vozes = synth.getVoices();
+  return { api: true, total: vozes.length, linguas: [...new Set(vozes.map((v) => v.lang))].slice(0, 6), falou: vozComecou };
 }
 
 /** O Chrome só libera a fala depois de um clique: fala um nada no clique de abrir. */
@@ -441,7 +457,8 @@ function destravarVozSistema() {
 function vozDoSistema(texto) {
   if (!vozSistemaLigada || !synth || !texto) return null;
   if (vozSistema === undefined) vozSistema = escolherVozSistema();
-  if (!vozSistema) return null;
+  const semLista = vozSistema === undefined; // nenhuma voz listada: tenta a padrão do aparelho
+  if (vozSistema === null || (semLista && padraoFalhou)) return null;
   const frases = frasesParaVoz(texto);
   if (!frases.length) return null;
   const minha = ++falaDaVez;
@@ -465,8 +482,12 @@ function vozDoSistema(texto) {
     if (minha !== falaDaVez || i >= frases.length) { acabar(); return; }
     const minhaRodada = ++rodada;
     const u = new SpeechSynthesisUtterance(frases[i]);
-    u.voice = vozSistema;
-    u.lang = vozSistema.lang || 'pt-BR';
+    if (vozSistema) {
+      u.voice = vozSistema;
+      u.lang = vozSistema.lang || 'pt-BR';
+    } else {
+      u.lang = 'pt-BR';
+    }
     u.rate = 1.1;
     const proxima = () => {
       if (minhaRodada !== rodada || pausada || !resolver) return;
@@ -478,10 +499,26 @@ function vozDoSistema(texto) {
     u.onerror = proxima;
     // rede de segurança se o navegador esquecer o 'end' (folgada: vozes lentas levam
     // ~110 ms por letra) ou nem começar a falar
-    const desistir = () => { if (minhaRodada === rodada && !pausada) { synth.cancel(); proxima(); } };
-    u.onstart = () => { clearTimeout(vigia); vigia = setTimeout(desistir, 4000 + frases[i].length * 170); };
+    const desistir = () => {
+      if (minhaRodada !== rodada || pausada) return;
+      synth.cancel();
+      if (semLista && !padraoOk) {
+        // a voz padrão não saiu: daqui em diante o apresentador fala só pelo balão
+        padraoFalhou = true;
+        acabar();
+        window.dispatchEvent(new Event('som-mudou'));
+        return;
+      }
+      proxima();
+    };
+    u.onstart = () => {
+      vozComecou = true;
+      if (semLista) padraoOk = true;
+      clearTimeout(vigia);
+      vigia = setTimeout(desistir, 4000 + frases[i].length * 170);
+    };
     clearTimeout(vigia);
-    vigia = setTimeout(desistir, 5000);
+    vigia = setTimeout(desistir, semLista && !padraoOk ? 7000 : 5000);
     falaViva = u;
     synth.speak(u);
   };

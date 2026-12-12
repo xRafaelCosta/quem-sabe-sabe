@@ -1,6 +1,6 @@
 // Porta de entrada: com ?s=CODIGO vira controle de celular; sem, mostra a tela
 // inicial (a TV aperta "Abrir o jogo nesta TV").
-import { iniciarAudio, destravarSom, testarSom, estadoSom, nomeDaVozSistema } from './tv/som.js';
+import { iniciarAudio, destravarSom, testarSom, estadoSom, nomeDaVozSistema, infoVozes } from './tv/som.js';
 
 const raiz = document.getElementById('app');
 const codigo = (new URLSearchParams(location.search).get('s') || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4);
@@ -73,14 +73,22 @@ function mostrarInicio() {
   const btn = document.getElementById('btn-tv');
   btn.addEventListener('click', abrirTV);
   document.getElementById('btn-som').addEventListener('click', () => {
-    const r = testarSom();
-    // a lista de vozes pode chegar um instante depois: confere de novo
-    const mostrar = (x) => {
-      document.getElementById('res-som').textContent = `${x.efeitos === 'ok' ? 'Efeitos e música: ligados' : 'Efeitos e música: travados (aperte de novo)'} · ${
-        x.voz ? `Voz: ${x.voz}` : 'Sem voz em português neste aparelho (o apresentador fala pelo balão)'}`;
+    testarSom();
+    const res = document.getElementById('res-som');
+    // a lista de vozes e o começo da fala chegam um instante depois: confere de novo
+    const mostrar = (final) => {
+      const v = infoVozes();
+      const nome = nomeDaVozSistema();
+      const efeitos = estadoSom() === 'ok' ? 'Música e efeitos: ligados' : 'Música e efeitos: travados (aperte de novo)';
+      const lista = !v.api ? 'este navegador não tem leitor de voz'
+        : `vozes no aparelho: ${v.total}${v.linguas.length ? ` (${v.linguas.join(', ')})` : ''}`;
+      const narracao = !final ? 'testando a narração…'
+        : v.falou ? `Narração: funcionando${nome ? ` (${nome})` : ''}`
+          : 'Narração: o aparelho não falou (o apresentador fala pelo balão)';
+      res.textContent = `${efeitos} · ${narracao} · ${lista}`;
     };
-    mostrar(r);
-    setTimeout(() => mostrar({ efeitos: estadoSom(), voz: nomeDaVozSistema() }), 1500);
+    mostrar(false);
+    setTimeout(() => mostrar(true), 8000);
   });
   document.getElementById('btn-cel').addEventListener('click', () => abrirCelular(null));
   btn.focus();
