@@ -1,0 +1,92 @@
+[
+  {
+    "id": "es-jogos-001",
+    "tipo": "estimativa",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "enunciado": "Quantos quadradinhos tem o campo de jogo do Tetris clássico?",
+    "resposta": 200,
+    "unidade": "quadradinhos"
+  },
+  {
+    "id": "es-jogos-002",
+    "tipo": "estimativa",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "enunciado": "Quantas bolinhas, contando as grandes, há no labirinto do Pac-Man?",
+    "resposta": 244,
+    "unidade": "bolinhas"
+  },
+  {
+    "id": "es-jogos-003",
+    "tipo": "estimativa",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "enunciado": "Quantas peças de letras tem um jogo de Scrabble em inglês?",
+    "resposta": 100,
+    "unidade": "peças"
+  },
+  {
+    "id": "es-jogos-004",
+    "tipo": "estimativa",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "enunciado": "Quantas peças tem um jogo de dominó duplo-doze?",
+    "resposta": 91,
+    "unidade": "peças"
+  },
+  {
+    "id": "es-jogos-005",
+    "tipo": "estimativa",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos territórios tem o tabuleiro do War?",
+    "resposta": 42,
+    "unidade": "territórios"
+  },
+  {
+    "id": "es-jogos-006",
+    "tipo": "estimativa",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "enunciado": "Quantas bolinhas há em um jogo de dominó completo, somando todas as peças?",
+    "resposta": 168,
+    "unidade": "bolinhas"
+  },
+  {
+    "id": "es-jogos-007",
+    "tipo": "estimativa",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos pixels de largura tinha a tela do Nintendinho?",
+    "resposta": 256,
+    "unidade": "pixels"
+  },
+  {
+    "id": "es-jogos-008",
+    "tipo": "estimativa",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos pixels de largura tinha a tela do Game Boy original?",
+    "resposta": 160,
+    "unidade": "pixels"
+  },
+  {
+    "id": "es-jogos-009",
+    "tipo": "estimativa",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos invasores aparecem na tela do Space Invaders original, no começo?",
+    "resposta": 55,
+    "unidade": "invasores"
+  },
+  {
+    "id": "es-jogos-010",
+    "tipo": "estimativa",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "enunciado": "Quantas cartas tem o baralho usado no truco?",
+    "resposta": 40,
+    "unidade": "cartas"
+  }
+]

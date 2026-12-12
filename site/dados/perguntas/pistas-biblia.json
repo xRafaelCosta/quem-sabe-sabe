@@ -1,0 +1,499 @@
+[
+  {
+    "id": "tp-biblia-001",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Construiu uma arca",
+      "Dilúvio",
+      "Quarenta dias de chuva"
+    ],
+    "resposta": "Noé",
+    "aceitas": [
+      "Noe"
+    ]
+  },
+  {
+    "id": "tp-biblia-002",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Salvo no rio",
+      "Sarça ardente",
+      "Abriu o mar"
+    ],
+    "resposta": "Moisés",
+    "aceitas": [
+      "Moises"
+    ]
+  },
+  {
+    "id": "tp-biblia-003",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Pastor de ovelhas",
+      "Tocava harpa",
+      "Venceu Golias"
+    ],
+    "resposta": "Davi",
+    "aceitas": [
+      "Rei Davi"
+    ]
+  },
+  {
+    "id": "tp-biblia-004",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Gigante",
+      "Filisteu",
+      "Vencido por Davi"
+    ],
+    "resposta": "Golias",
+    "aceitas": [
+      "Golias de Gate"
+    ]
+  },
+  {
+    "id": "tp-biblia-005",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Força enorme",
+      "Cabelos longos",
+      "Dalila"
+    ],
+    "resposta": "Sansão",
+    "aceitas": [
+      "Sansao"
+    ]
+  },
+  {
+    "id": "tp-biblia-006",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Rei sábio",
+      "Filho de Davi",
+      "Construiu o Templo"
+    ],
+    "resposta": "Salomão",
+    "aceitas": [
+      "Salomao",
+      "Rei Salomão"
+    ]
+  },
+  {
+    "id": "tp-biblia-007",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Pescador",
+      "Irmão de André",
+      "Negou Jesus"
+    ],
+    "resposta": "Pedro",
+    "aceitas": [
+      "Simão Pedro",
+      "Simão",
+      "Simao Pedro"
+    ]
+  },
+  {
+    "id": "tp-biblia-008",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Um dos doze",
+      "Trinta moedas",
+      "Traiu Jesus"
+    ],
+    "resposta": "Judas Iscariotes",
+    "aceitas": [
+      "Judas",
+      "Judas Iscariote"
+    ]
+  },
+  {
+    "id": "tp-biblia-009",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Antes chamado Saulo",
+      "Estrada de Damasco",
+      "Escreveu cartas"
+    ],
+    "resposta": "Paulo",
+    "aceitas": [
+      "Saulo",
+      "Paulo de Tarso",
+      "Apóstolo Paulo"
+    ]
+  },
+  {
+    "id": "tp-biblia-010",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Primeira mulher",
+      "Jardim do Éden",
+      "Fruto proibido"
+    ],
+    "resposta": "Eva",
+    "aceitas": []
+  },
+  {
+    "id": "tp-biblia-011",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Marido de Sara",
+      "Pai de Isaque",
+      "Saiu de Ur"
+    ],
+    "resposta": "Abraão",
+    "aceitas": [
+      "Abraao",
+      "Abrão",
+      "Abrao"
+    ]
+  },
+  {
+    "id": "tp-biblia-012",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Profeta",
+      "Foi a Nínive",
+      "Dentro do peixe"
+    ],
+    "resposta": "Jonas",
+    "aceitas": [
+      "Profeta Jonas"
+    ]
+  },
+  {
+    "id": "tp-biblia-013",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Profeta na Babilônia",
+      "Cova",
+      "Leões"
+    ],
+    "resposta": "Daniel",
+    "aceitas": [
+      "Profeta Daniel"
+    ]
+  },
+  {
+    "id": "tp-biblia-014",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Rainha",
+      "Persa",
+      "Salvou seu povo"
+    ],
+    "resposta": "Ester",
+    "aceitas": [
+      "Hadassa",
+      "Rainha Ester"
+    ]
+  },
+  {
+    "id": "tp-biblia-015",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Viúva",
+      "Sogra Noemi",
+      "Colhia espigas"
+    ],
+    "resposta": "Rute",
+    "aceitas": [
+      "Ruth"
+    ]
+  },
+  {
+    "id": "tp-biblia-016",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Túnica colorida",
+      "Vendido pelos irmãos",
+      "Intérprete de sonhos"
+    ],
+    "resposta": "José do Egito",
+    "aceitas": [
+      "José",
+      "Jose",
+      "Jose do Egito"
+    ]
+  },
+  {
+    "id": "tp-biblia-017",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Cidade santa",
+      "Capital de Davi",
+      "Templo de Salomão"
+    ],
+    "resposta": "Jerusalém",
+    "aceitas": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "tp-biblia-018",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Cidade de Davi",
+      "Nasceu Jesus",
+      "Magos visitaram"
+    ],
+    "resposta": "Belém",
+    "aceitas": [
+      "Belem"
+    ]
+  },
+  {
+    "id": "tp-biblia-019",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Cidade de José",
+      "Na Galileia",
+      "Infância de Jesus"
+    ],
+    "resposta": "Nazaré",
+    "aceitas": [
+      "Nazare"
+    ]
+  },
+  {
+    "id": "tp-biblia-020",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Águas abertas",
+      "Fuga do Egito",
+      "Moisés"
+    ],
+    "resposta": "Mar Vermelho",
+    "aceitas": [
+      "Mar dos Juncos"
+    ]
+  },
+  {
+    "id": "tp-biblia-021",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Rio de Israel",
+      "Josué atravessou",
+      "Jesus foi batizado"
+    ],
+    "resposta": "Rio Jordão",
+    "aceitas": [
+      "Jordão",
+      "Jordao",
+      "Rio Jordao"
+    ]
+  },
+  {
+    "id": "tp-biblia-022",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Primeiro lar",
+      "Duas árvores",
+      "Serpente"
+    ],
+    "resposta": "Jardim do Éden",
+    "aceitas": [
+      "Éden",
+      "Eden",
+      "Jardim do Eden"
+    ]
+  },
+  {
+    "id": "tp-biblia-023",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Montanha",
+      "Moisés subiu",
+      "Dez Mandamentos"
+    ],
+    "resposta": "Monte Sinai",
+    "aceitas": [
+      "Sinai",
+      "Horebe",
+      "Monte Horebe"
+    ]
+  },
+  {
+    "id": "tp-biblia-024",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Cidade murada",
+      "Josué",
+      "Muralhas caíram"
+    ],
+    "resposta": "Jericó",
+    "aceitas": [
+      "Jerico"
+    ]
+  },
+  {
+    "id": "tp-biblia-025",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Torre",
+      "Muitas línguas",
+      "Chegar ao céu"
+    ],
+    "resposta": "Torre de Babel",
+    "aceitas": [
+      "Babel"
+    ]
+  },
+  {
+    "id": "tp-biblia-026",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "tema": "Objeto",
+    "pistas": [
+      "Caixa dourada",
+      "Dois querubins",
+      "Tábuas dentro"
+    ],
+    "resposta": "Arca da Aliança",
+    "aceitas": [
+      "Arca do Pacto",
+      "Arca do Testemunho",
+      "Arca da Alianca"
+    ]
+  },
+  {
+    "id": "tp-biblia-027",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Arma de pastor",
+      "Couro e pedra",
+      "Davi usou"
+    ],
+    "resposta": "Funda",
+    "aceitas": []
+  },
+  {
+    "id": "tp-biblia-028",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "tema": "Animal",
+    "pistas": [
+      "Jardim do Éden",
+      "Enganou Eva",
+      "Rasteja"
+    ],
+    "resposta": "Serpente",
+    "aceitas": [
+      "Cobra"
+    ]
+  },
+  {
+    "id": "tp-biblia-029",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "tema": "Animal",
+    "pistas": [
+      "Ave",
+      "Ramo de oliveira",
+      "Solta por Noé"
+    ],
+    "resposta": "Pomba",
+    "aceitas": [
+      "Pombinha"
+    ]
+  },
+  {
+    "id": "tp-biblia-030",
+    "tipo": "pistas",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "tema": "Animal",
+    "pistas": [
+      "Felino",
+      "Daniel",
+      "Cova"
+    ],
+    "resposta": "Leões",
+    "aceitas": [
+      "Leão",
+      "Leao",
+      "Leoes"
+    ]
+  }
+]

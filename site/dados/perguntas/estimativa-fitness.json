@@ -1,0 +1,92 @@
+[
+ {
+  "id": "es-fitness-001",
+  "tipo": "estimativa",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros de bicicleta tem a prova completa do Ironman?",
+  "resposta": 180,
+  "unidade": "km"
+ },
+ {
+  "id": "es-fitness-002",
+  "tipo": "estimativa",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros de bicicleta tem o triatlo olímpico?",
+  "resposta": 40,
+  "unidade": "km"
+ },
+ {
+  "id": "es-fitness-003",
+  "tipo": "estimativa",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "enunciado": "Quantos segundos dura um treino Tabata completo, com oito rodadas?",
+  "resposta": 240,
+  "unidade": "segundos"
+ },
+ {
+  "id": "es-fitness-004",
+  "tipo": "estimativa",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos gramas pesa o dardo masculino das competições oficiais?",
+  "resposta": 800,
+  "unidade": "gramas"
+ },
+ {
+  "id": "es-fitness-005",
+  "tipo": "estimativa",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros de bicicleta tem a prova Ironman 70.3?",
+  "resposta": 90,
+  "unidade": "km"
+ },
+ {
+  "id": "es-fitness-006",
+  "tipo": "estimativa",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros de natação tem o triatlo sprint?",
+  "resposta": 750,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-fitness-007",
+  "tipo": "estimativa",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "enunciado": "Quantos comprimentos de piscina olímpica um nadador faz nos 1.500 metros livre?",
+  "resposta": 30,
+  "unidade": "comprimentos"
+ },
+ {
+  "id": "es-fitness-008",
+  "tipo": "estimativa",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "enunciado": "Quantas voltas na pista de 400 metros tem a prova dos 10.000 metros?",
+  "resposta": 25,
+  "unidade": "voltas"
+ },
+ {
+  "id": "es-fitness-009",
+  "tipo": "estimativa",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros somam todas as provas do Ironman completo?",
+  "resposta": 226,
+  "unidade": "km"
+ },
+ {
+  "id": "es-fitness-010",
+  "tipo": "estimativa",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos gramas pesa o disco masculino do atletismo?",
+  "resposta": 2000,
+  "unidade": "gramas"
+ }
+]

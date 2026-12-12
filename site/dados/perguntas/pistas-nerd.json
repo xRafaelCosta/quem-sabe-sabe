@@ -1,0 +1,471 @@
+[
+  {
+    "id": "tp-nerd-001",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Mago",
+      "Barba cinzenta",
+      "Terra-média"
+    ],
+    "resposta": "Gandalf",
+    "aceitas": [
+      "Gandalf o Cinzento"
+    ]
+  },
+  {
+    "id": "tp-nerd-002",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Armadura vermelha",
+      "Bilionário genial",
+      "Tony Stark"
+    ],
+    "resposta": "Homem de Ferro",
+    "aceitas": [
+      "Iron Man",
+      "Tony Stark"
+    ]
+  },
+  {
+    "id": "tp-nerd-003",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Rei africano",
+      "Wakanda",
+      "Traje felino"
+    ],
+    "resposta": "Pantera Negra",
+    "aceitas": [
+      "Black Panther",
+      "T'Challa"
+    ]
+  },
+  {
+    "id": "tp-nerd-004",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Titã",
+      "Joias do Infinito",
+      "Estalo de dedos"
+    ],
+    "resposta": "Thanos",
+    "aceitas": []
+  },
+  {
+    "id": "tp-nerd-005",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Ex-cirurgião",
+      "Mago supremo",
+      "Capa da Levitação"
+    ],
+    "resposta": "Doutor Estranho",
+    "aceitas": [
+      "Doctor Strange",
+      "Stephen Strange"
+    ]
+  },
+  {
+    "id": "tp-nerd-006",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Mercenário",
+      "Máscara vermelha",
+      "Fala com o público"
+    ],
+    "resposta": "Deadpool",
+    "aceitas": []
+  },
+  {
+    "id": "tp-nerd-007",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Velocista",
+      "Raio no peito",
+      "Traje vermelho"
+    ],
+    "resposta": "Flash",
+    "aceitas": [
+      "O Flash",
+      "Barry Allen"
+    ]
+  },
+  {
+    "id": "tp-nerd-008",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Rei dos mares",
+      "Tridente",
+      "Atlântida"
+    ],
+    "resposta": "Aquaman",
+    "aceitas": []
+  },
+  {
+    "id": "tp-nerd-009",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Contrabandista",
+      "Falcão Milenar",
+      "Amigo de Chewbacca"
+    ],
+    "resposta": "Han Solo",
+    "aceitas": []
+  },
+  {
+    "id": "tp-nerd-010",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Princesa",
+      "Alderaan",
+      "Penteado de rosca"
+    ],
+    "resposta": "Princesa Leia",
+    "aceitas": [
+      "Leia",
+      "Leia Organa"
+    ]
+  },
+  {
+    "id": "tp-nerd-011",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Elfo",
+      "Arqueiro",
+      "Companheiro de Gimli"
+    ],
+    "resposta": "Legolas",
+    "aceitas": []
+  },
+  {
+    "id": "tp-nerd-012",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Diretor",
+      "Barba comprida",
+      "Hogwarts"
+    ],
+    "resposta": "Dumbledore",
+    "aceitas": [
+      "Alvo Dumbledore"
+    ]
+  },
+  {
+    "id": "tp-nerd-013",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Ninja loiro",
+      "Raposa de nove caudas",
+      "Quer ser Hokage"
+    ],
+    "resposta": "Naruto",
+    "aceitas": [
+      "Naruto Uzumaki"
+    ]
+  },
+  {
+    "id": "tp-nerd-014",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Quadrinista",
+      "Pontas em filmes",
+      "Criou o Homem-Aranha"
+    ],
+    "resposta": "Stan Lee",
+    "aceitas": []
+  },
+  {
+    "id": "tp-nerd-015",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Anime",
+      "Guerreiras",
+      "Gata Luna"
+    ],
+    "resposta": "Sailor Moon",
+    "aceitas": []
+  },
+  {
+    "id": "tp-nerd-016",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Anime",
+      "Piratas",
+      "Chapéu de palha"
+    ],
+    "resposta": "One Piece",
+    "aceitas": []
+  },
+  {
+    "id": "tp-nerd-017",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Anime",
+      "Treinadores",
+      "Pokébola"
+    ],
+    "resposta": "Pokémon",
+    "aceitas": [
+      "Pokemon"
+    ]
+  },
+  {
+    "id": "tp-nerd-018",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Anime",
+      "Caderno",
+      "Light Yagami"
+    ],
+    "resposta": "Death Note",
+    "aceitas": []
+  },
+  {
+    "id": "tp-nerd-019",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Série britânica",
+      "Viajante do tempo",
+      "TARDIS"
+    ],
+    "resposta": "Doctor Who",
+    "aceitas": [
+      "Dr. Who"
+    ]
+  },
+  {
+    "id": "tp-nerd-020",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Espaço",
+      "Capitão Kirk",
+      "Enterprise"
+    ],
+    "resposta": "Star Trek",
+    "aceitas": [
+      "Jornada nas Estrelas"
+    ]
+  },
+  {
+    "id": "tp-nerd-021",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Viagem no tempo",
+      "Marty McFly",
+      "DeLorean"
+    ],
+    "resposta": "De Volta para o Futuro",
+    "aceitas": [
+      "Back to the Future"
+    ]
+  },
+  {
+    "id": "tp-nerd-022",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Robô assassino",
+      "Schwarzenegger",
+      "Skynet"
+    ],
+    "resposta": "O Exterminador do Futuro",
+    "aceitas": [
+      "Exterminador do Futuro",
+      "Terminator"
+    ]
+  },
+  {
+    "id": "tp-nerd-023",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "dificil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Nave Nostromo",
+      "Ripley",
+      "Oitavo passageiro"
+    ],
+    "resposta": "Alien",
+    "aceitas": [
+      "Alien, o Oitavo Passageiro"
+    ]
+  },
+  {
+    "id": "tp-nerd-024",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Deserto",
+      "Arrakis",
+      "Especiaria"
+    ],
+    "resposta": "Duna",
+    "aceitas": [
+      "Dune"
+    ]
+  },
+  {
+    "id": "tp-nerd-025",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Comédia",
+      "Físicos nerds",
+      "Sheldon"
+    ],
+    "resposta": "The Big Bang Theory",
+    "aceitas": [
+      "Big Bang Theory",
+      "Big Bang"
+    ]
+  },
+  {
+    "id": "tp-nerd-026",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Arma",
+      "Usada por Jedis",
+      "Lâmina de energia"
+    ],
+    "resposta": "Sabre de luz",
+    "aceitas": [
+      "Sabre laser",
+      "Lightsaber"
+    ]
+  },
+  {
+    "id": "tp-nerd-027",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Jogo de RPG",
+      "Acerto crítico",
+      "Vinte faces"
+    ],
+    "resposta": "Dado de vinte lados",
+    "aceitas": [
+      "d20",
+      "Dado de 20 lados",
+      "Dado d20"
+    ]
+  },
+  {
+    "id": "tp-nerd-028",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "tema": "Lugar",
+    "pistas": [
+      "Escola",
+      "Castelo",
+      "Bruxos"
+    ],
+    "resposta": "Hogwarts",
+    "aceitas": []
+  },
+  {
+    "id": "tp-nerd-029",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Fantasia",
+      "Hobbits",
+      "Mordor"
+    ],
+    "resposta": "Terra-média",
+    "aceitas": [
+      "Terra Média",
+      "Terra-Média"
+    ]
+  },
+  {
+    "id": "tp-nerd-030",
+    "tipo": "pistas",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "tema": "Lugar",
+    "pistas": [
+      "Dois sóis",
+      "Deserto",
+      "Casa de Luke"
+    ],
+    "resposta": "Tatooine",
+    "aceitas": []
+  }
+]

@@ -1,9 +1,13 @@
 {
-  "total": 3615,
+  "total": 4435,
   "arquivos": [
     {
       "nome": "bomba-gerais.json",
       "quantidade": 150
+    },
+    {
+      "nome": "estimativa-biblia.json",
+      "quantidade": 10
     },
     {
       "nome": "estimativa-brasil.json",
@@ -30,12 +34,24 @@
       "quantidade": 28
     },
     {
+      "nome": "estimativa-fitness.json",
+      "quantidade": 10
+    },
+    {
       "nome": "estimativa-gerais.json",
       "quantidade": 28
     },
     {
+      "nome": "estimativa-jogos.json",
+      "quantidade": 10
+    },
+    {
       "nome": "estimativa-mundo.json",
       "quantidade": 44
+    },
+    {
+      "nome": "estimativa-nerd.json",
+      "quantidade": 10
     },
     {
       "nome": "estimativa-tecnologia.json",
@@ -44,6 +60,10 @@
     {
       "nome": "logica-gerais.json",
       "quantidade": 300
+    },
+    {
+      "nome": "multipla-biblia.json",
+      "quantidade": 100
     },
     {
       "nome": "multipla-brasil.json",
@@ -70,8 +90,16 @@
       "quantidade": 125
     },
     {
+      "nome": "multipla-fitness.json",
+      "quantidade": 100
+    },
+    {
       "nome": "multipla-gerais.json",
       "quantidade": 125
+    },
+    {
+      "nome": "multipla-jogos.json",
+      "quantidade": 100
     },
     {
       "nome": "multipla-mundo.json",
@@ -82,12 +110,20 @@
       "quantidade": 125
     },
     {
+      "nome": "multipla-nerd.json",
+      "quantidade": 100
+    },
+    {
       "nome": "multipla-portugues.json",
       "quantidade": 125
     },
     {
       "nome": "multipla-tecnologia.json",
       "quantidade": 125
+    },
+    {
+      "nome": "ordenar-biblia.json",
+      "quantidade": 15
     },
     {
       "nome": "ordenar-brasil.json",
@@ -114,7 +150,15 @@
       "quantidade": 15
     },
     {
+      "nome": "ordenar-fitness.json",
+      "quantidade": 15
+    },
+    {
       "nome": "ordenar-gerais.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "ordenar-jogos.json",
       "quantidade": 15
     },
     {
@@ -126,12 +170,20 @@
       "quantidade": 15
     },
     {
+      "nome": "ordenar-nerd.json",
+      "quantidade": 15
+    },
+    {
       "nome": "ordenar-tecnologia.json",
       "quantidade": 15
     },
     {
       "nome": "pensou-gerais.json",
       "quantidade": 150
+    },
+    {
+      "nome": "pistas-biblia.json",
+      "quantidade": 30
     },
     {
       "nome": "pistas-brasil.json",
@@ -158,8 +210,16 @@
       "quantidade": 45
     },
     {
+      "nome": "pistas-fitness.json",
+      "quantidade": 30
+    },
+    {
       "nome": "pistas-gerais.json",
       "quantidade": 40
+    },
+    {
+      "nome": "pistas-jogos.json",
+      "quantidade": 30
     },
     {
       "nome": "pistas-mundo.json",
@@ -170,8 +230,16 @@
       "quantidade": 50
     },
     {
+      "nome": "pistas-nerd.json",
+      "quantidade": 30
+    },
+    {
       "nome": "pistas-tecnologia.json",
       "quantidade": 40
+    },
+    {
+      "nome": "vf-biblia.json",
+      "quantidade": 50
     },
     {
       "nome": "vf-brasil.json",
@@ -198,8 +266,16 @@
       "quantidade": 60
     },
     {
+      "nome": "vf-fitness.json",
+      "quantidade": 50
+    },
+    {
       "nome": "vf-gerais.json",
       "quantidade": 60
+    },
+    {
+      "nome": "vf-jogos.json",
+      "quantidade": 50
     },
     {
       "nome": "vf-mundo.json",
@@ -208,6 +284,10 @@
     {
       "nome": "vf-musica.json",
       "quantidade": 60
+    },
+    {
+      "nome": "vf-nerd.json",
+      "quantidade": 50
     },
     {
       "nome": "vf-portugues.json",

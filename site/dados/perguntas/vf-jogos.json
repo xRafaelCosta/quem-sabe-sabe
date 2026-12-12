@@ -1,0 +1,427 @@
+[
+ {
+  "id": "vf-jogos-001",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "As peças do Tetris são formadas por quatro quadradinhos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-002",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "O Luigi usa boné e camisa vermelhos, como o Mario.",
+  "verdadeiro": false,
+  "explicacao": "O Luigi usa verde. O vermelho é do Mario."
+ },
+ {
+  "id": "vf-jogos-003",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "O Pac-Man é um personagem azul.",
+  "verdadeiro": false,
+  "explicacao": "O Pac-Man é amarelo."
+ },
+ {
+  "id": "vf-jogos-004",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "A Triforce, de Zelda, é formada por três triângulos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-005",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "Os personagens de The Sims falam uma língua inventada, o simlish.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-006",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Game Boy original tinha tela colorida.",
+  "verdadeiro": false,
+  "explicacao": "A tela era em tons de verde. O colorido veio com o Game Boy Color."
+ },
+ {
+  "id": "vf-jogos-007",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "O Squirtle é um Pokémon inicial do tipo fogo.",
+  "verdadeiro": false,
+  "explicacao": "O Squirtle é do tipo água."
+ },
+ {
+  "id": "vf-jogos-008",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "No modo criativo do Minecraft, o jogador pode voar.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-009",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Nintendo Switch funciona na TV e também como portátil.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-010",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Sonic é o mascote da Nintendo.",
+  "verdadeiro": false,
+  "explicacao": "O Sonic é o mascote da Sega."
+ },
+ {
+  "id": "vf-jogos-011",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Blanka, de Street Fighter, é um lutador japonês.",
+  "verdadeiro": false,
+  "explicacao": "O Blanka é brasileiro, verde e dá choques elétricos."
+ },
+ {
+  "id": "vf-jogos-012",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Game Boy Advance foi lançado depois do Game Boy Color.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-013",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Pac-Man foi criado pelo japonês Toru Iwatani.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-014",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "O Dreamcast foi o primeiro console da Sega.",
+  "verdadeiro": false,
+  "explicacao": "O Dreamcast foi o último console da Sega, lançado em 1998."
+ },
+ {
+  "id": "vf-jogos-015",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "No xadrez, o rei é capturado e retirado do tabuleiro.",
+  "verdadeiro": false,
+  "explicacao": "A partida termina em xeque-mate. O rei nunca é capturado."
+ },
+ {
+  "id": "vf-jogos-016",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "Cloud é o protagonista de Final Fantasy VII.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-017",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "Em Among Us, os tripulantes fazem tarefas dentro da nave.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-018",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "O naipe de paus é vermelho no baralho.",
+  "verdadeiro": false,
+  "explicacao": "Paus é um naipe preto."
+ },
+ {
+  "id": "vf-jogos-019",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "No UNO, vence quem ficar com mais cartas na mão.",
+  "verdadeiro": false,
+  "explicacao": "Vence quem ficar sem cartas primeiro."
+ },
+ {
+  "id": "vf-jogos-020",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "Em Fortnite, os jogadores podem construir estruturas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-021",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "Pokémon Go usa realidade aumentada na tela do celular.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-022",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "O dominó é jogado com dados.",
+  "verdadeiro": false,
+  "explicacao": "O dominó é jogado com peças retangulares."
+ },
+ {
+  "id": "vf-jogos-023",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "O Scrabble usa peças com números no lugar de letras.",
+  "verdadeiro": false,
+  "explicacao": "As peças do Scrabble têm letras."
+ },
+ {
+  "id": "vf-jogos-024",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Super Nintendo foi lançado depois do Nintendinho.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-025",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "Toad é um personagem cogumelo do universo do Mario.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-026",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O jogo de damas brasileiro é jogado em um tabuleiro de cem casas.",
+  "verdadeiro": false,
+  "explicacao": "O tabuleiro do padrão brasileiro tem 64 casas."
+ },
+ {
+  "id": "vf-jogos-027",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "O War é um jogo sobre resolver um crime.",
+  "verdadeiro": false,
+  "explicacao": "O War é sobre conquistar territórios. O crime é do Detetive."
+ },
+ {
+  "id": "vf-jogos-028",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O bispo do xadrez fica sempre nas casas de uma mesma cor.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-029",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "As peças do dominó tradicional vão do zero ao seis.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-030",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Master System foi um console da Nintendo.",
+  "verdadeiro": false,
+  "explicacao": "O Master System foi lançado pela Sega."
+ },
+ {
+  "id": "vf-jogos-031",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "No Minecraft, o Creeper é um monstro que solta fogo pela boca.",
+  "verdadeiro": false,
+  "explicacao": "O Creeper se aproxima do jogador e explode."
+ },
+ {
+  "id": "vf-jogos-032",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "O naipe de ouros é vermelho no baralho.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-033",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O cubo mágico tradicional tem seis cores.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-034",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "A Lara Croft é a heroína da série Resident Evil.",
+  "verdadeiro": false,
+  "explicacao": "A Lara Croft é a heroína de Tomb Raider."
+ },
+ {
+  "id": "vf-jogos-035",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "O Kirby é um personagem azul.",
+  "verdadeiro": false,
+  "explicacao": "O Kirby é rosa."
+ },
+ {
+  "id": "vf-jogos-036",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O buraco é jogado com dois baralhos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-037",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O jogo de damas é jogado nas casas escuras do tabuleiro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-038",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Tetris foi criado pela primeira vez em 2001.",
+  "verdadeiro": false,
+  "explicacao": "O Tetris foi criado em 1984, na União Soviética."
+ },
+ {
+  "id": "vf-jogos-039",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro PlayStation usava cartuchos em vez de discos.",
+  "verdadeiro": false,
+  "explicacao": "O primeiro PlayStation usava CD-ROM."
+ },
+ {
+  "id": "vf-jogos-040",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "No jogo War, as batalhas são decididas com dados.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-041",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "No Banco Imobiliário, os jogadores compram propriedades.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-042",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "O Game Boy foi criado pela Sony.",
+  "verdadeiro": false,
+  "explicacao": "O Game Boy foi criado pela Nintendo."
+ },
+ {
+  "id": "vf-jogos-043",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "O Charizard é um Pokémon do tipo água.",
+  "verdadeiro": false,
+  "explicacao": "O Charizard é do tipo fogo e voador."
+ },
+ {
+  "id": "vf-jogos-044",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O UNO tem cartas de quatro cores.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-045",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "No Lig 4, vence quem alinha quatro peças da mesma cor.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-046",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Nintendo 64 foi lançado antes do Super Nintendo.",
+  "verdadeiro": false,
+  "explicacao": "O Super Nintendo veio primeiro. O Nintendo 64 saiu em 1996."
+ },
+ {
+  "id": "vf-jogos-047",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "afirmacao": "A torre do xadrez anda apenas na diagonal.",
+  "verdadeiro": false,
+  "explicacao": "A torre anda em linha reta. Quem anda na diagonal é o bispo."
+ },
+ {
+  "id": "vf-jogos-048",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "A Sega fabricou o console Saturn.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-049",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O PlayStation 3 lia discos Blu-ray.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-050",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O jogo Fortnite foi criado pela Nintendo.",
+  "verdadeiro": false,
+  "explicacao": "O Fortnite foi criado pela Epic Games."
+ }
+]

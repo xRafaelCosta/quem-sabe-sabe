@@ -1,0 +1,484 @@
+[
+  {
+    "id": "tp-fitness-001",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Academia",
+      "Barra curta",
+      "Pesos nas pontas"
+    ],
+    "resposta": "Halter",
+    "aceitas": [
+      "Halteres"
+    ]
+  },
+  {
+    "id": "tp-fitness-002",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Redonda",
+      "Ferro",
+      "Fica na barra"
+    ],
+    "resposta": "Anilha",
+    "aceitas": [
+      "Anilhas"
+    ]
+  },
+  {
+    "id": "tp-fitness-003",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Origem russa",
+      "Bola de ferro",
+      "Tem uma alça"
+    ],
+    "resposta": "Kettlebell",
+    "aceitas": [
+      "Kettle bell"
+    ]
+  },
+  {
+    "id": "tp-fitness-004",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Corrida",
+      "Sem sair do lugar",
+      "Piso rolante"
+    ],
+    "resposta": "Esteira",
+    "aceitas": [
+      "Esteira ergométrica"
+    ]
+  },
+  {
+    "id": "tp-fitness-005",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Peso extra",
+      "No tornozelo",
+      "Presa com velcro"
+    ],
+    "resposta": "Caneleira",
+    "aceitas": [
+      "Caneleiras"
+    ]
+  },
+  {
+    "id": "tp-fitness-006",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Cardio",
+      "Gira sobre a cabeça",
+      "Boxeadores usam"
+    ],
+    "resposta": "Corda de pular",
+    "aceitas": [
+      "Corda"
+    ]
+  },
+  {
+    "id": "tp-fitness-007",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Borracha",
+      "Estica",
+      "Dá resistência"
+    ],
+    "resposta": "Elástico",
+    "aceitas": [
+      "Faixa elástica",
+      "Faixa"
+    ]
+  },
+  {
+    "id": "tp-fitness-008",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Macio",
+      "Abdominais",
+      "Tapete fino"
+    ],
+    "resposta": "Colchonete",
+    "aceitas": []
+  },
+  {
+    "id": "tp-fitness-009",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Fica no alto",
+      "Se pendurar",
+      "Puxar o corpo"
+    ],
+    "resposta": "Barra fixa",
+    "aceitas": [
+      "Barra"
+    ]
+  },
+  {
+    "id": "tp-fitness-010",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Cardio",
+      "Pedais",
+      "Fica parada"
+    ],
+    "resposta": "Bicicleta ergométrica",
+    "aceitas": [
+      "Bicicleta estacionária",
+      "Bike ergométrica"
+    ]
+  },
+  {
+    "id": "tp-fitness-011",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Bola pesada",
+      "Arremessada",
+      "Treino de força"
+    ],
+    "resposta": "Medicine ball",
+    "aceitas": [
+      "Bola medicinal"
+    ]
+  },
+  {
+    "id": "tp-fitness-012",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Cilindro",
+      "Espuma",
+      "Massagem do músculo"
+    ],
+    "resposta": "Rolo de espuma",
+    "aceitas": [
+      "Foam roller"
+    ]
+  },
+  {
+    "id": "tp-fitness-013",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "tema": "Objeto",
+    "pistas": [
+      "Bola grande",
+      "Para sentar",
+      "Equilíbrio"
+    ],
+    "resposta": "Bola suíça",
+    "aceitas": [
+      "Bola de pilates",
+      "Bola de ginástica"
+    ]
+  },
+  {
+    "id": "tp-fitness-014",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Marca o tempo",
+      "Treinos e provas",
+      "Botão de iniciar"
+    ],
+    "resposta": "Cronômetro",
+    "aceitas": [
+      "Cronometro"
+    ]
+  },
+  {
+    "id": "tp-fitness-015",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "tema": "Esporte",
+    "pistas": [
+      "Índia",
+      "Posturas",
+      "Respiração e meditação"
+    ],
+    "resposta": "Yoga",
+    "aceitas": [
+      "Ioga"
+    ]
+  },
+  {
+    "id": "tp-fitness-016",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "tema": "Esporte",
+    "pistas": [
+      "WOD",
+      "Treino funcional",
+      "Box"
+    ],
+    "resposta": "CrossFit",
+    "aceitas": [
+      "Crossfit",
+      "Cross fit"
+    ]
+  },
+  {
+    "id": "tp-fitness-017",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "tema": "Esporte",
+    "pistas": [
+      "Força máxima",
+      "Três levantamentos",
+      "Supino, agachamento, terra"
+    ],
+    "resposta": "Powerlifting",
+    "aceitas": [
+      "Levantamento básico"
+    ]
+  },
+  {
+    "id": "tp-fitness-018",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "tema": "Esporte",
+    "pistas": [
+      "Olímpico",
+      "Arranco e arremesso",
+      "Levantar a barra"
+    ],
+    "resposta": "Halterofilia",
+    "aceitas": [
+      "Levantamento de peso",
+      "Levantamento olímpico"
+    ]
+  },
+  {
+    "id": "tp-fitness-019",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "tema": "Esporte",
+    "pistas": [
+      "Piscina",
+      "Aula em grupo",
+      "Água na cintura"
+    ],
+    "resposta": "Hidroginástica",
+    "aceitas": [
+      "Hidro"
+    ]
+  },
+  {
+    "id": "tp-fitness-020",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Dança",
+      "Colômbia",
+      "Aula de ritmos"
+    ],
+    "resposta": "Zumba",
+    "aceitas": []
+  },
+  {
+    "id": "tp-fitness-021",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Intervalos",
+      "Esforço intenso",
+      "Descanso curto"
+    ],
+    "resposta": "HIIT",
+    "aceitas": [
+      "Treino intervalado"
+    ]
+  },
+  {
+    "id": "tp-fitness-022",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Suplemento",
+      "Soro",
+      "Vem do leite"
+    ],
+    "resposta": "Whey protein",
+    "aceitas": [
+      "Whey",
+      "Proteína do soro do leite"
+    ]
+  },
+  {
+    "id": "tp-fitness-023",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "tema": "Coisa",
+    "pistas": [
+      "Mede energia",
+      "Rótulo de comida",
+      "kcal"
+    ],
+    "resposta": "Quilocaloria",
+    "aceitas": [
+      "Caloria",
+      "kcal"
+    ]
+  },
+  {
+    "id": "tp-fitness-024",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Início do treino",
+      "Prepara o corpo",
+      "Antes do esforço"
+    ],
+    "resposta": "Aquecimento",
+    "aceitas": []
+  },
+  {
+    "id": "tp-fitness-025",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "tema": "Coisa",
+    "pistas": [
+      "Flexibilidade",
+      "Esticar",
+      "Depois do treino"
+    ],
+    "resposta": "Alongamento",
+    "aceitas": [
+      "Alongar"
+    ]
+  },
+  {
+    "id": "tp-fitness-026",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "tema": "Coisa",
+    "pistas": [
+      "20 segundos",
+      "Esforço e descanso",
+      "Cientista japonês"
+    ],
+    "resposta": "Tabata",
+    "aceitas": [
+      "Protocolo Tabata"
+    ]
+  },
+  {
+    "id": "tp-fitness-027",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "tema": "Pessoa",
+    "pistas": [
+      "Nasceu na Prússia",
+      "Pai do fisiculturismo",
+      "Troféu leva seu nome"
+    ],
+    "resposta": "Eugen Sandow",
+    "aceitas": [
+      "Sandow"
+    ]
+  },
+  {
+    "id": "tp-fitness-028",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Nascido na Alemanha",
+      "Criou um método",
+      "Contrologia"
+    ],
+    "resposta": "Joseph Pilates",
+    "aceitas": [
+      "Pilates"
+    ]
+  },
+  {
+    "id": "tp-fitness-029",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "tema": "Profissão",
+    "pistas": [
+      "Treina um aluno",
+      "Academia",
+      "Monta seu treino"
+    ],
+    "resposta": "Personal trainer",
+    "aceitas": [
+      "Personal",
+      "Treinador pessoal"
+    ]
+  },
+  {
+    "id": "tp-fitness-030",
+    "tipo": "pistas",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "tema": "Profissão",
+    "pistas": [
+      "Atleta",
+      "Palco e poses",
+      "Mister Olympia"
+    ],
+    "resposta": "Fisiculturista",
+    "aceitas": [
+      "Bodybuilder"
+    ]
+  }
+]

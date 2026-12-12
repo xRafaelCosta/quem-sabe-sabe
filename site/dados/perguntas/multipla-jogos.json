@@ -1,0 +1,1436 @@
+[
+  {
+    "id": "mc-jogos-001",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o nome da princesa que Mario costuma resgatar?",
+    "alternativas": [
+      "Daisy",
+      "Rosalina",
+      "Zelda",
+      "Peach"
+    ],
+    "correta": 3,
+    "curiosidade": "Ela mora no Reino do Cogumelo."
+  },
+  {
+    "id": "mc-jogos-002",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Quem é o grande vilão dos jogos do Mario, o rei dos Koopas?",
+    "alternativas": [
+      "Wario",
+      "Ganon",
+      "Bowser",
+      "King Boo"
+    ],
+    "correta": 2,
+    "curiosidade": "Bowser já aparece no primeiro Super Mario Bros."
+  },
+  {
+    "id": "mc-jogos-003",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Qual item faz o Mario crescer nos jogos?",
+    "alternativas": [
+      "Flor de Fogo",
+      "Super Cogumelo",
+      "Super Estrela",
+      "Moeda de ouro"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-jogos-004",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o dinossauro verde que ajuda o Mario?",
+    "alternativas": [
+      "Yoshi",
+      "Toad",
+      "Spyro",
+      "Rex"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-005",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Que animal é o Donkey Kong?",
+    "alternativas": [
+      "Chimpanzé",
+      "Orangotango",
+      "Babuíno",
+      "Gorila"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-jogos-006",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual é o inimigo cogumelo marrom que o Mario pisa nos jogos?",
+    "alternativas": [
+      "Koopa",
+      "Boo",
+      "Goomba",
+      "Shy Guy"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-jogos-007",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual console recebeu o jogo Super Mario 64, em 1996?",
+    "alternativas": [
+      "Super Nintendo",
+      "Nintendo 64",
+      "GameCube",
+      "Game Boy"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-jogos-008",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Como se chamam as sete pedras mágicas coletadas nos jogos do Sonic?",
+    "alternativas": [
+      "Esmeraldas do Caos",
+      "Joias do Infinito",
+      "Pedras Espirituais",
+      "Cristais Sagrados"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-009",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "O que o Sonic coleta para se proteger dos inimigos?",
+    "alternativas": [
+      "Moedas",
+      "Estrelas",
+      "Cogumelos",
+      "Anéis"
+    ],
+    "correta": 3,
+    "curiosidade": "Ao ser atingido, ele perde os anéis que carrega."
+  },
+  {
+    "id": "mc-jogos-010",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual é o amigo raposa de duas caudas do Sonic?",
+    "alternativas": [
+      "Knuckles",
+      "Shadow",
+      "Tails",
+      "Amy"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-jogos-011",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual cientista de bigode é o vilão dos jogos do Sonic?",
+    "alternativas": [
+      "Doutor Wily",
+      "Doutor Robotnik",
+      "Doutor Octopus",
+      "Doutor Destino"
+    ],
+    "correta": 1,
+    "curiosidade": "No Japão, ele também é chamado de Eggman."
+  },
+  {
+    "id": "mc-jogos-012",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Qual personagem foi o mascote da Sega antes do Sonic?",
+    "alternativas": [
+      "Alex Kidd",
+      "Pac-Man",
+      "Mega Man",
+      "Kirby"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-013",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Quantas peças diferentes tem o Tetris clássico?",
+    "alternativas": [
+      "Cinco",
+      "Seis",
+      "Nove",
+      "Sete"
+    ],
+    "correta": 3,
+    "curiosidade": "Todas são formadas por quatro quadradinhos."
+  },
+  {
+    "id": "mc-jogos-014",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o fantasma vermelho do Pac-Man?",
+    "alternativas": [
+      "Pinky",
+      "Inky",
+      "Blinky",
+      "Clyde"
+    ],
+    "correta": 2,
+    "curiosidade": "Os outros três são Pinky, Inky e Clyde."
+  },
+  {
+    "id": "mc-jogos-015",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual é o nome do reino onde se passa a série Zelda?",
+    "alternativas": [
+      "Reino do Cogumelo",
+      "Hyrule",
+      "Zebes",
+      "Azeroth"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-jogos-016",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Qual vilão ameaça Hyrule nos jogos de Zelda?",
+    "alternativas": [
+      "Ganon",
+      "Bowser",
+      "Sephiroth",
+      "Wario"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-017",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Em que ano saiu o primeiro The Legend of Zelda, no Japão?",
+    "alternativas": [
+      "1983",
+      "1989",
+      "1992",
+      "1986"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-jogos-018",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Como se chama a bola de energia de Ryu, em Street Fighter?",
+    "alternativas": [
+      "Kamehameha",
+      "Rasengan",
+      "Hadouken",
+      "Chidori"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-jogos-019",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual lutadora chinesa de Street Fighter é famosa pelas pernadas?",
+    "alternativas": [
+      "Cammy",
+      "Chun-Li",
+      "Sakura",
+      "Mai Shiranui"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-jogos-020",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Qual ninja de Mortal Kombat controla o gelo?",
+    "alternativas": [
+      "Sub-Zero",
+      "Scorpion",
+      "Raiden",
+      "Liu Kang"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-021",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Quais cores deram nome aos primeiros jogos de Pokémon no Ocidente?",
+    "alternativas": [
+      "Amarelo e Verde",
+      "Ouro e Prata",
+      "Preto e Branco",
+      "Vermelho e Azul"
+    ],
+    "correta": 3,
+    "curiosidade": "No Japão, os primeiros foram Vermelho e Verde."
+  },
+  {
+    "id": "mc-jogos-022",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Qual objeto o jogador usa para capturar um Pokémon?",
+    "alternativas": [
+      "Rede",
+      "Gaiola",
+      "Pokébola",
+      "Cápsula"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-jogos-023",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Qual monstro verde explode perto do jogador no Minecraft?",
+    "alternativas": [
+      "Zumbi",
+      "Creeper",
+      "Esqueleto",
+      "Enderman"
+    ],
+    "correta": 1,
+    "curiosidade": "Ele nasceu de um erro ao tentar criar um porco no jogo."
+  },
+  {
+    "id": "mc-jogos-024",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Em Minecraft, qual chefe é um dragão que vive no End?",
+    "alternativas": [
+      "Dragão do Ender",
+      "Wither",
+      "Warden",
+      "Ghast"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-025",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é a moeda usada em The Sims?",
+    "alternativas": [
+      "Simdólar",
+      "Simcoin",
+      "Sim-real",
+      "Simoleon"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-jogos-026",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Quem criou o jogo The Sims?",
+    "alternativas": [
+      "Sid Meier",
+      "Peter Molyneux",
+      "Will Wright",
+      "Hideo Kojima"
+    ],
+    "correta": 2,
+    "curiosidade": "Ele também criou o SimCity."
+  },
+  {
+    "id": "mc-jogos-027",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Que tipo de animal é o Crash Bandicoot?",
+    "alternativas": [
+      "Roedor",
+      "Marsupial",
+      "Felino",
+      "Réptil"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-jogos-028",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual console recebeu o primeiro Crash Bandicoot, em 1996?",
+    "alternativas": [
+      "PlayStation",
+      "Nintendo 64",
+      "Sega Saturn",
+      "Mega Drive"
+    ],
+    "correta": 0,
+    "curiosidade": "Ele virou um dos mascotes do PlayStation."
+  },
+  {
+    "id": "mc-jogos-029",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "De que cor é o Kirby?",
+    "alternativas": [
+      "Azul",
+      "Amarelo",
+      "Branco",
+      "Rosa"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-jogos-030",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "O que o Kirby faz para copiar o poder dos inimigos?",
+    "alternativas": [
+      "Pula na cabeça",
+      "Toca com a mão",
+      "Engole o inimigo",
+      "Rouba a arma"
+    ],
+    "correta": 2,
+    "curiosidade": "O criador dele é Masahiro Sakurai."
+  },
+  {
+    "id": "mc-jogos-031",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual caçadora de recompensas é a heroína de Metroid?",
+    "alternativas": [
+      "Lara Croft",
+      "Samus Aran",
+      "Chun-Li",
+      "Princesa Zelda"
+    ],
+    "correta": 1,
+    "curiosidade": "Em 1986, muita gente só soube que era mulher no final do jogo."
+  },
+  {
+    "id": "mc-jogos-032",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual criatura amarela, que se pode montar, aparece em Final Fantasy?",
+    "alternativas": [
+      "Chocobo",
+      "Moogle",
+      "Cactuar",
+      "Behemoth"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-033",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual empresa criou a série Final Fantasy?",
+    "alternativas": [
+      "Capcom",
+      "Konami",
+      "Namco",
+      "Square"
+    ],
+    "correta": 3,
+    "curiosidade": "Diz-se que o nome Final veio do medo de ser o último jogo da empresa."
+  },
+  {
+    "id": "mc-jogos-034",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Em Resident Evil, qual empresa farmacêutica é a vilã da história?",
+    "alternativas": [
+      "Aperture",
+      "Shinra",
+      "Umbrella",
+      "Abstergo"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-jogos-035",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Com qual nome o Winning Eleven ficou conhecido fora do Japão?",
+    "alternativas": [
+      "International Superstar",
+      "Pro Evolution Soccer",
+      "Sensible Soccer",
+      "Football Manager"
+    ],
+    "correta": 1,
+    "curiosidade": "A série é da Konami."
+  },
+  {
+    "id": "mc-jogos-036",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual empresa produziu os jogos FIFA até 2022?",
+    "alternativas": [
+      "Electronic Arts",
+      "Konami",
+      "Sega",
+      "Ubisoft"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-037",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Em Angry Birds, os passarinhos atacam quais inimigos?",
+    "alternativas": [
+      "Lobos",
+      "Gatos",
+      "Cobras",
+      "Porcos"
+    ],
+    "correta": 3,
+    "curiosidade": "Os porcos roubam os ovos das aves."
+  },
+  {
+    "id": "mc-jogos-038",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Quantos doces iguais, no mínimo, formam uma combinação no Candy Crush?",
+    "alternativas": [
+      "Dois",
+      "Quatro",
+      "Três",
+      "Cinco"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-jogos-039",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Qual empresa criou o Candy Crush Saga?",
+    "alternativas": [
+      "Zynga",
+      "King",
+      "Rovio",
+      "Supercell"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-jogos-040",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "No Among Us, quem a tripulação tenta descobrir?",
+    "alternativas": [
+      "O impostor",
+      "O capitão",
+      "O mecânico",
+      "O piloto"
+    ],
+    "correta": 0,
+    "curiosidade": "Lançado em 2018, o jogo explodiu em popularidade em 2020."
+  },
+  {
+    "id": "mc-jogos-041",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual modo do Fortnite junta cem jogadores até sobrar só um?",
+    "alternativas": [
+      "Corrida de karts",
+      "Pega-pega",
+      "Salve o Mundo",
+      "Battle Royale"
+    ],
+    "correta": 3,
+    "curiosidade": "O Fortnite foi lançado em 2017."
+  },
+  {
+    "id": "mc-jogos-042",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Qual empresa se uniu à Estrela para trazer a Nintendo ao Brasil, nos anos 1990?",
+    "alternativas": [
+      "Tectoy",
+      "Philco",
+      "Gradiente",
+      "CCE"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-jogos-043",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Em qual console saiu o jogo brasileiro Mônica no Castelo do Dragão?",
+    "alternativas": [
+      "Super Nintendo",
+      "Master System",
+      "Atari 2600",
+      "Game Boy"
+    ],
+    "correta": 1,
+    "curiosidade": "A Tectoy lançou o jogo no começo dos anos 1990."
+  },
+  {
+    "id": "mc-jogos-044",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Qual jogo acompanhou o lançamento do Super Nintendo no Japão, em 1990?",
+    "alternativas": [
+      "Super Mario World",
+      "A Link to the Past",
+      "Donkey Kong Country",
+      "Super Metroid"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-045",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Qual era o nome do Nintendinho no Japão?",
+    "alternativas": [
+      "Super Famicom",
+      "Game & Watch",
+      "Color TV-Game",
+      "Famicom"
+    ],
+    "correta": 3,
+    "curiosidade": "Famicom vem de Family Computer."
+  },
+  {
+    "id": "mc-jogos-046",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Qual era o nome do Mega Drive nos Estados Unidos?",
+    "alternativas": [
+      "Saturn",
+      "Nomad",
+      "Genesis",
+      "Master Drive"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-jogos-047",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Como era a tela do Game Boy original?",
+    "alternativas": [
+      "Em preto e branco",
+      "Em tons de verde",
+      "Colorida",
+      "Em tons de azul"
+    ],
+    "correta": 1,
+    "curiosidade": "Os tons iam do verde-oliva ao cinza escuro."
+  },
+  {
+    "id": "mc-jogos-048",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Quantas pilhas AA o Game Boy original usava?",
+    "alternativas": [
+      "Quatro",
+      "Duas",
+      "Três",
+      "Seis"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-049",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Em que ano o primeiro PlayStation foi lançado no Japão?",
+    "alternativas": [
+      "1992",
+      "1996",
+      "1998",
+      "1994"
+    ],
+    "correta": 3,
+    "curiosidade": "Ele chegou ao Ocidente em 1995."
+  },
+  {
+    "id": "mc-jogos-050",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Qual destes símbolos aparece nos botões do controle do PlayStation?",
+    "alternativas": [
+      "Estrela",
+      "Losango",
+      "Triângulo",
+      "Coração"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-jogos-051",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Em que ano foi lançado o primeiro Xbox?",
+    "alternativas": [
+      "1999",
+      "2001",
+      "2003",
+      "2005"
+    ],
+    "correta": 1,
+    "curiosidade": "Nos Estados Unidos, saiu em novembro de 2001."
+  },
+  {
+    "id": "mc-jogos-052",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "O Master Chief é o herói de qual jogo de tiro?",
+    "alternativas": [
+      "Halo",
+      "Gears of War",
+      "Doom",
+      "Quake"
+    ],
+    "correta": 0,
+    "curiosidade": "Halo foi lançado junto com o primeiro Xbox."
+  },
+  {
+    "id": "mc-jogos-053",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o apelido do controle do Wii?",
+    "alternativas": [
+      "Joy-Con",
+      "DualShock",
+      "Gamepad",
+      "Wiimote"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-jogos-054",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Como se chamam os controles laterais removíveis do Nintendo Switch?",
+    "alternativas": [
+      "DualShock",
+      "Gamepad",
+      "Joy-Con",
+      "Nunchuk"
+    ],
+    "correta": 2,
+    "curiosidade": "O Switch funciona na TV e também como portátil."
+  },
+  {
+    "id": "mc-jogos-055",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Quem fundou a Atari, em 1972, com Ted Dabney?",
+    "alternativas": [
+      "Steve Jobs",
+      "Nolan Bushnell",
+      "Ralph Baer",
+      "Shigeru Miyamoto"
+    ],
+    "correta": 1,
+    "curiosidade": "Steve Jobs trabalhou na Atari no começo da carreira."
+  },
+  {
+    "id": "mc-jogos-056",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "O nome Sega vem de quais palavras em inglês?",
+    "alternativas": [
+      "Service Games",
+      "Super Games",
+      "Sports Gear",
+      "Sun Games"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-057",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Como se chama o primeiro console portátil da Sony?",
+    "alternativas": [
+      "PS Vita",
+      "PlayStation Go",
+      "Walkman Game",
+      "PSP"
+    ],
+    "correta": 3,
+    "curiosidade": "O PSP chegou ao mercado em 2004."
+  },
+  {
+    "id": "mc-jogos-058",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual destes jogos Shigeru Miyamoto criou, além do Mario?",
+    "alternativas": [
+      "Sonic",
+      "Pac-Man",
+      "The Legend of Zelda",
+      "Street Fighter"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-jogos-059",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Em qual cidade japonesa fica a sede da Nintendo?",
+    "alternativas": [
+      "Tóquio",
+      "Kyoto",
+      "Osaka",
+      "Nagoia"
+    ],
+    "correta": 1,
+    "curiosidade": "A Nintendo nasceu em Kyoto, em 1889."
+  },
+  {
+    "id": "mc-jogos-060",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "O que se coloca na máquina para jogar um fliperama clássico?",
+    "alternativas": [
+      "Ficha",
+      "Cartão",
+      "Chave",
+      "Cartucho"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-061",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Em que ano o Pac-Man chegou aos fliperamas?",
+    "alternativas": [
+      "1976",
+      "1984",
+      "1989",
+      "1980"
+    ],
+    "correta": 3,
+    "curiosidade": "Segundo o criador, o formato veio de uma pizza sem uma fatia."
+  },
+  {
+    "id": "mc-jogos-062",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "O que significa a sigla NPC nos jogos?",
+    "alternativas": [
+      "Nível de poder crítico",
+      "Novo jogador comum",
+      "Personagem não jogável",
+      "Número padrão de pontos"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-jogos-063",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "O que significa respawn em um jogo?",
+    "alternativas": [
+      "Salvar o jogo",
+      "Voltar a aparecer",
+      "Pausar a partida",
+      "Trocar de arma"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-jogos-064",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Como os gamers chamam o inimigo forte no fim de uma fase?",
+    "alternativas": [
+      "Boss",
+      "Noob",
+      "Bot",
+      "Tank"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-065",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "O que quer dizer GG no fim de uma partida?",
+    "alternativas": [
+      "Grande gol",
+      "Jogo geral",
+      "Gritar gol",
+      "Boa partida"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-jogos-066",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Quem transmite as próprias partidas ao vivo na internet?",
+    "alternativas": [
+      "Moderador",
+      "Treinador",
+      "Streamer",
+      "Modder"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-jogos-067",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "O que faz um speedrunner?",
+    "alternativas": [
+      "Coleciona todos os itens",
+      "Zera o jogo no menor tempo",
+      "Joga sem perder vidas",
+      "Joga de olhos vendados"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-jogos-068",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual sequência famosa de botões começa com cima, cima, baixo, baixo?",
+    "alternativas": [
+      "Código Konami",
+      "Código Sega",
+      "Código Mario",
+      "Código Atari"
+    ],
+    "correta": 0,
+    "curiosidade": "Ela surgiu no jogo Gradius, de 1986."
+  },
+  {
+    "id": "mc-jogos-069",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual jogo de fliperama se joga dançando sobre setas no chão?",
+    "alternativas": [
+      "Guitar Hero",
+      "Rock Band",
+      "Beatmania",
+      "Dance Dance Revolution"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-jogos-070",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Qual empresa tentou fazer um console com a Sony antes do PlayStation?",
+    "alternativas": [
+      "Sega",
+      "Atari",
+      "Nintendo",
+      "Philips"
+    ],
+    "correta": 2,
+    "curiosidade": "O projeto acabou, e a Sony criou o próprio PlayStation."
+  },
+  {
+    "id": "mc-jogos-071",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual jogo de Atari põe o jogador pilotando um avião sobre um rio?",
+    "alternativas": [
+      "Enduro",
+      "River Raid",
+      "Pitfall",
+      "Frogger"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-jogos-072",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Em qual jogo clássico um sapo atravessa a rua e o rio?",
+    "alternativas": [
+      "Frogger",
+      "Q*bert",
+      "Pitfall",
+      "Centipede"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-073",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual jogo da Nintendo tem vizinhos animais e o Tom Nook?",
+    "alternativas": [
+      "Pokémon",
+      "Kirby",
+      "Star Fox",
+      "Animal Crossing"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-jogos-074",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "De que cor é a armadura do Mega Man?",
+    "alternativas": [
+      "Vermelha",
+      "Verde",
+      "Azul",
+      "Amarela"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-jogos-075",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Qual carta do baralho pode substituir qualquer outra em muitos jogos?",
+    "alternativas": [
+      "Rei",
+      "Coringa",
+      "Dama",
+      "Valete"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-jogos-076",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Qual peça do xadrez anda apenas na diagonal?",
+    "alternativas": [
+      "Bispo",
+      "Torre",
+      "Cavalo",
+      "Peão"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-077",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Qual peça do xadrez anda em forma de L?",
+    "alternativas": [
+      "Bispo",
+      "Torre",
+      "Rei",
+      "Cavalo"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-jogos-078",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Como se chama o lance que vence uma partida de xadrez?",
+    "alternativas": [
+      "Xeque",
+      "Gambito",
+      "Xeque-mate",
+      "Roque"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-jogos-079",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual lance especial do xadrez move o rei e a torre na mesma jogada?",
+    "alternativas": [
+      "Gambito",
+      "Roque",
+      "Promoção",
+      "Cavalgada"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-jogos-080",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Qual peça do xadrez pode ser promovida ao chegar à última fileira?",
+    "alternativas": [
+      "Peão",
+      "Bispo",
+      "Torre",
+      "Cavalo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-081",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Quantas peças cada jogador tem no jogo de damas brasileiro?",
+    "alternativas": [
+      "Dez",
+      "Dezesseis",
+      "Vinte",
+      "Doze"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-jogos-082",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual jogo de tabuleiro, muito popular na Ásia, usa pedras pretas e brancas?",
+    "alternativas": [
+      "Gamão",
+      "Mah-jong",
+      "Go",
+      "Ludo"
+    ],
+    "correta": 2,
+    "curiosidade": "O tabuleiro do Go é um quadriculado de 19 por 19 linhas."
+  },
+  {
+    "id": "mc-jogos-083",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Como se chama, no dominó, a peça com o mesmo número nos dois lados?",
+    "alternativas": [
+      "Pedra",
+      "Carroça",
+      "Cabeça",
+      "Lasca"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-jogos-084",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Qual jogo americano deu origem ao Banco Imobiliário?",
+    "alternativas": [
+      "Monopoly",
+      "Scrabble",
+      "Risk",
+      "Cluedo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-085",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Em qual jogo de tabuleiro se disputam territórios com exércitos e dados?",
+    "alternativas": [
+      "Detetive",
+      "Banco Imobiliário",
+      "Lig 4",
+      "War"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-jogos-086",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Qual empresa lançou o War no Brasil?",
+    "alternativas": [
+      "Estrela",
+      "Mattel",
+      "Grow",
+      "Tectoy"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-jogos-087",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "O que o jogador gira para andar no Jogo da Vida?",
+    "alternativas": [
+      "Dado",
+      "Roleta",
+      "Ampulheta",
+      "Pião"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-jogos-088",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Em qual jogo de tabuleiro se descobre o culpado, a arma e o local?",
+    "alternativas": [
+      "Detetive",
+      "War",
+      "Banco Imobiliário",
+      "Scrabble"
+    ],
+    "correta": 0,
+    "curiosidade": "Nos países de língua inglesa, chama-se Clue ou Cluedo."
+  },
+  {
+    "id": "mc-jogos-089",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Qual jogo de tabuleiro usa peças com letras para formar palavras?",
+    "alternativas": [
+      "Lig 4",
+      "Jenga",
+      "Batalha Naval",
+      "Scrabble"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-jogos-090",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Qual carta do UNO faz o próximo jogador comprar quatro cartas?",
+    "alternativas": [
+      "Pular",
+      "Inverter",
+      "Coringa mais quatro",
+      "Mais dois"
+    ],
+    "correta": 2,
+    "curiosidade": "A palavra uno quer dizer um, em espanhol e italiano."
+  },
+  {
+    "id": "mc-jogos-091",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Quantas cartas cada jogador recebe no começo do UNO?",
+    "alternativas": [
+      "Cinco",
+      "Sete",
+      "Seis",
+      "Dez"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-jogos-092",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "O que se grita quando sobra uma carta na mão, no UNO?",
+    "alternativas": [
+      "Uno",
+      "Bingo",
+      "Pare",
+      "Pronto"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-093",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "No truco mineiro, qual carta fixa é a mais forte, chamada zap?",
+    "alternativas": [
+      "Sete de copas",
+      "Ás de espadas",
+      "Sete de ouros",
+      "Quatro de paus"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-jogos-094",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Quantos pontos vale uma partida de truco?",
+    "alternativas": [
+      "Dez",
+      "Quinze",
+      "Doze",
+      "Vinte e um"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-jogos-095",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Em qual jogo de tabuleiro cada jogador leva quatro peões coloridos até a chegada?",
+    "alternativas": [
+      "Damas",
+      "Ludo",
+      "War",
+      "Detetive"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-jogos-096",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Qual naipe do baralho tem o símbolo de coração?",
+    "alternativas": [
+      "Copas",
+      "Ouros",
+      "Paus",
+      "Espadas"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-jogos-097",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "pergunta": "Quantas colunas tem o tabuleiro tradicional do Lig 4?",
+    "alternativas": [
+      "Cinco",
+      "Seis",
+      "Oito",
+      "Sete"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-jogos-098",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "pergunta": "Quem inventou o cubo mágico, em 1974?",
+    "alternativas": [
+      "László Bíro",
+      "Alexey Pajitnov",
+      "Ernő Rubik",
+      "Nikola Tesla"
+    ],
+    "correta": 2,
+    "curiosidade": "Ele era um professor húngaro de arquitetura."
+  },
+  {
+    "id": "mc-jogos-099",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Em qual jogo se tenta afundar navios escondidos em um quadriculado?",
+    "alternativas": [
+      "Lig 4",
+      "Batalha Naval",
+      "Xadrez",
+      "Detetive"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-jogos-100",
+    "tipo": "multipla",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "pergunta": "Qual jogo consiste em retirar blocos de madeira de uma torre?",
+    "alternativas": [
+      "Jenga",
+      "Pega-varetas",
+      "Torre de Hanói",
+      "Genius"
+    ],
+    "correta": 0
+  }
+]

@@ -1,0 +1,287 @@
+[
+  {
+    "id": "or-jogos-001",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, pelo primeiro lançamento.",
+    "itens": [
+      "Atari 2600",
+      "Nintendinho",
+      "Mega Drive",
+      "Super Nintendo"
+    ],
+    "valores": [
+      "1977",
+      "1983",
+      "1988",
+      "1990"
+    ]
+  },
+  {
+    "id": "or-jogos-002",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+    "itens": [
+      "Game Boy",
+      "Game Boy Color",
+      "Game Boy Advance",
+      "Nintendo DS"
+    ],
+    "valores": [
+      "1989",
+      "1998",
+      "2001",
+      "2004"
+    ]
+  },
+  {
+    "id": "or-jogos-003",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+    "itens": [
+      "Nintendo 64",
+      "GameCube",
+      "Wii",
+      "Nintendo Switch"
+    ],
+    "valores": [
+      "1996",
+      "2001",
+      "2006",
+      "2017"
+    ]
+  },
+  {
+    "id": "or-jogos-004",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+    "itens": [
+      "PlayStation",
+      "PlayStation 2",
+      "PlayStation 3",
+      "PlayStation 4"
+    ],
+    "valores": [
+      "1994",
+      "2000",
+      "2006",
+      "2013"
+    ]
+  },
+  {
+    "id": "or-jogos-005",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+    "itens": [
+      "Xbox",
+      "Xbox 360",
+      "Xbox One",
+      "Xbox Series X"
+    ],
+    "valores": [
+      "2001",
+      "2005",
+      "2013",
+      "2020"
+    ]
+  },
+  {
+    "id": "or-jogos-006",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, pelo lançamento nos fliperamas.",
+    "itens": [
+      "Pong",
+      "Space Invaders",
+      "Pac-Man",
+      "Donkey Kong"
+    ],
+    "valores": [
+      "1972",
+      "1978",
+      "1980",
+      "1981"
+    ]
+  },
+  {
+    "id": "or-jogos-007",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+    "itens": [
+      "Tetris",
+      "Super Mario Bros.",
+      "The Legend of Zelda",
+      "Sonic the Hedgehog"
+    ],
+    "valores": [
+      "1984",
+      "1985",
+      "1986",
+      "1991"
+    ]
+  },
+  {
+    "id": "or-jogos-008",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+    "itens": [
+      "Street Fighter II",
+      "Doom",
+      "Final Fantasy VII",
+      "The Sims"
+    ],
+    "valores": [
+      "1991",
+      "1993",
+      "1997",
+      "2000"
+    ]
+  },
+  {
+    "id": "or-jogos-009",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+    "itens": [
+      "Angry Birds",
+      "Candy Crush",
+      "Fortnite",
+      "Among Us"
+    ],
+    "valores": [
+      "2009",
+      "2012",
+      "2017",
+      "2018"
+    ]
+  },
+  {
+    "id": "or-jogos-010",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "enunciado": "Do mais antigo para o mais recente, pelo primeiro lançamento.",
+    "itens": [
+      "Master System",
+      "Mega Drive",
+      "Saturn",
+      "Dreamcast"
+    ],
+    "valores": [
+      "1986",
+      "1988",
+      "1994",
+      "1998"
+    ]
+  },
+  {
+    "id": "or-jogos-011",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+    "itens": [
+      "Super Mario Bros.",
+      "Super Mario World",
+      "Super Mario 64",
+      "Super Mario Galaxy"
+    ],
+    "valores": [
+      "1985",
+      "1990",
+      "1996",
+      "2007"
+    ]
+  },
+  {
+    "id": "or-jogos-012",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+    "itens": [
+      "The Legend of Zelda",
+      "A Link to the Past",
+      "Ocarina of Time",
+      "Breath of the Wild"
+    ],
+    "valores": [
+      "1986",
+      "1991",
+      "1998",
+      "2017"
+    ]
+  },
+  {
+    "id": "or-jogos-013",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "enunciado": "Do mais antigo para o mais recente, pela criação.",
+    "itens": [
+      "Banco Imobiliário (EUA)",
+      "Scrabble",
+      "UNO",
+      "Cubo mágico"
+    ],
+    "valores": [
+      "1935",
+      "1938",
+      "1971",
+      "1974"
+    ]
+  },
+  {
+    "id": "or-jogos-014",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+    "itens": [
+      "Game & Watch",
+      "Game Boy",
+      "Game Gear",
+      "PlayStation Portable"
+    ],
+    "valores": [
+      "1980",
+      "1989",
+      "1990",
+      "2004"
+    ]
+  },
+  {
+    "id": "or-jogos-015",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+    "itens": [
+      "Dreamcast",
+      "PlayStation 2",
+      "GameCube",
+      "Xbox 360"
+    ],
+    "valores": [
+      "1998",
+      "2000",
+      "2001",
+      "2005"
+    ]
+  }
+]

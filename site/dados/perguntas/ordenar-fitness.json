@@ -1,0 +1,287 @@
+[
+  {
+    "id": "or-fitness-001",
+    "tipo": "ordenar",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "enunciado": "Do começo ao fim de um triatlo, na ordem das provas.",
+    "itens": [
+      "Natação",
+      "Transição para a bicicleta",
+      "Ciclismo",
+      "Corrida"
+    ],
+    "valores": [
+      "1ª prova",
+      "Troca de equipamento",
+      "2ª prova",
+      "3ª prova"
+    ]
+  },
+  {
+    "id": "or-fitness-002",
+    "tipo": "ordenar",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "enunciado": "Da menor para a maior distância de corrida.",
+    "itens": [
+      "5 km",
+      "10 km",
+      "Meia maratona",
+      "Maratona"
+    ],
+    "valores": [
+      "5 km",
+      "10 km",
+      "21,1 km",
+      "42,195 km"
+    ]
+  },
+  {
+    "id": "or-fitness-003",
+    "tipo": "ordenar",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "enunciado": "Do mais antigo para o mais recente.",
+    "itens": [
+      "Concurso de Sandow",
+      "Estúdio de Pilates em Nova York",
+      "Exercício burpee",
+      "Primeiro Mister Olympia"
+    ],
+    "valores": [
+      "1901",
+      "1926",
+      "1939",
+      "1965"
+    ]
+  },
+  {
+    "id": "or-fitness-004",
+    "tipo": "ordenar",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "enunciado": "Da prova mais curta para a mais longa do atletismo.",
+    "itens": [
+      "100 m rasos",
+      "400 m rasos",
+      "1.500 metros",
+      "5.000 metros"
+    ],
+    "valores": [
+      "100 metros",
+      "400 metros",
+      "1.500 metros",
+      "5.000 metros"
+    ]
+  },
+  {
+    "id": "or-fitness-005",
+    "tipo": "ordenar",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "enunciado": "Da menor para a maior distância dessas provas.",
+    "itens": [
+      "Natação do triatlo olímpico",
+      "Corrida do triatlo olímpico",
+      "Ciclismo do triatlo olímpico",
+      "Ciclismo do Ironman"
+    ],
+    "valores": [
+      "1,5 km",
+      "10 km",
+      "40 km",
+      "180 km"
+    ]
+  },
+  {
+    "id": "or-fitness-006",
+    "tipo": "ordenar",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "enunciado": "Pelo ano do primeiro título no Mister Olympia, do mais antigo ao mais recente.",
+    "itens": [
+      "Larry Scott",
+      "Arnold Schwarzenegger",
+      "Lee Haney",
+      "Ronnie Coleman"
+    ],
+    "valores": [
+      "1965",
+      "1970",
+      "1984",
+      "1998"
+    ]
+  },
+  {
+    "id": "or-fitness-007",
+    "tipo": "ordenar",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "enunciado": "De cima para baixo no corpo.",
+    "itens": [
+      "Deltoide",
+      "Reto abdominal",
+      "Quadríceps",
+      "Panturrilha"
+    ],
+    "valores": [
+      "Ombro",
+      "Barriga",
+      "Coxa",
+      "Perna"
+    ]
+  },
+  {
+    "id": "or-fitness-008",
+    "tipo": "ordenar",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "enunciado": "Das provas de natação, da menor para a maior distância.",
+    "itens": [
+      "50 m livre",
+      "200 m livre",
+      "400 m livre",
+      "1.500 m livre"
+    ],
+    "valores": [
+      "50 metros",
+      "200 metros",
+      "400 metros",
+      "1.500 metros"
+    ]
+  },
+  {
+    "id": "or-fitness-009",
+    "tipo": "ordenar",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "enunciado": "Da menor para a maior distância.",
+    "itens": [
+      "Piscina olímpica",
+      "Volta na pista de atletismo",
+      "Maratona",
+      "Ciclismo do Ironman"
+    ],
+    "valores": [
+      "50 m",
+      "400 m",
+      "42,195 km",
+      "180 km"
+    ]
+  },
+  {
+    "id": "or-fitness-010",
+    "tipo": "ordenar",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "enunciado": "Do menor para o maior número de provas.",
+    "itens": [
+      "Triatlo",
+      "Pentatlo moderno",
+      "Heptatlo",
+      "Decatlo"
+    ],
+    "valores": [
+      "3 provas",
+      "5 provas",
+      "7 provas",
+      "10 provas"
+    ]
+  },
+  {
+    "id": "or-fitness-011",
+    "tipo": "ordenar",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "enunciado": "Dos estilos de natação, do mais rápido para o mais lento.",
+    "itens": [
+      "Crawl",
+      "Borboleta",
+      "Costas",
+      "Peito"
+    ],
+    "valores": [
+      "Mais rápido",
+      "2º mais rápido",
+      "3º mais rápido",
+      "Mais lento"
+    ]
+  },
+  {
+    "id": "or-fitness-012",
+    "tipo": "ordenar",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "enunciado": "Dos músculos, do maior para o menor.",
+    "itens": [
+      "Glúteo máximo",
+      "Bíceps",
+      "Masseter",
+      "Estapédio"
+    ],
+    "valores": [
+      "Maior do corpo",
+      "No braço",
+      "Na mandíbula",
+      "Menor, no ouvido"
+    ]
+  },
+  {
+    "id": "or-fitness-013",
+    "tipo": "ordenar",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "enunciado": "Do mais curto para o mais longo.",
+    "itens": [
+      "Protocolo Tabata",
+      "Teste de Cooper",
+      "Partida de futebol",
+      "Prova de maratona"
+    ],
+    "valores": [
+      "4 minutos",
+      "12 minutos",
+      "90 minutos",
+      "Mais de 2 horas"
+    ]
+  },
+  {
+    "id": "or-fitness-014",
+    "tipo": "ordenar",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "enunciado": "Da modalidade mais antiga para a mais recente.",
+    "itens": [
+      "Yoga",
+      "Pilates",
+      "Spinning",
+      "Zumba"
+    ],
+    "valores": [
+      "Milhares de anos",
+      "Anos 1920",
+      "Anos 1980",
+      "Anos 1990"
+    ]
+  },
+  {
+    "id": "or-fitness-015",
+    "tipo": "ordenar",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "enunciado": "Os passos de uma repetição de agachamento, na ordem.",
+    "itens": [
+      "Posição inicial em pé",
+      "Descer dobrando os joelhos",
+      "Ponto mais baixo",
+      "Subir até esticar as pernas"
+    ],
+    "valores": [
+      "1º passo",
+      "2º passo",
+      "3º passo",
+      "4º passo"
+    ]
+  }
+]

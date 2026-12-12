@@ -31,6 +31,10 @@ export const CATEGORIAS = {
   'tecnologia': 'Tecnologia',
   'portugues': 'Língua portuguesa',
   'curiosidades': 'Curiosidades',
+  'nerd': 'Mundo nerd',
+  'jogos': 'Videogames e jogos',
+  'biblia': 'Bíblia',
+  'fitness': 'Fitness',
 };
 
 export const DIFICULDADES = ['facil', 'media', 'dificil'];
@@ -38,7 +42,7 @@ export const DIFICULDADES = ['facil', 'media', 'dificil'];
 /** Temas da rodada Três pistas (mostrados na TV antes da 1ª pista). */
 export const TEMAS_PISTAS = [
   'Pessoa', 'Personagem', 'Lugar', 'Animal', 'Comida', 'Objeto',
-  'Filme ou série', 'Música ou banda', 'Esporte', 'Profissão', 'Marca', 'Coisa',
+  'Filme ou série', 'Música ou banda', 'Esporte', 'Profissão', 'Marca', 'Coisa', 'Jogo',
 ];
 
 /** Limites de tamanho para caber na TV e não cansar a voz. */

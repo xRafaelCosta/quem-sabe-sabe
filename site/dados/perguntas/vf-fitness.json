@@ -1,0 +1,427 @@
+[
+  {
+    "id": "vf-fitness-001",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "afirmacao": "O bíceps fica atrás do braço.",
+    "verdadeiro": false,
+    "explicacao": "Ele fica na frente do braço; o músculo de trás é o tríceps."
+  },
+  {
+    "id": "vf-fitness-002",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "O levantamento terra começa com a barra no chão.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-003",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "O supino trabalha principalmente as pernas.",
+    "verdadeiro": false,
+    "explicacao": "O supino trabalha sobretudo o peitoral, além de ombros e tríceps."
+  },
+  {
+    "id": "vf-fitness-004",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "afirmacao": "No pilates, o aparelho Reformer tem um carrinho que desliza.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-005",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "afirmacao": "O leg press trabalha principalmente os ombros.",
+    "verdadeiro": false,
+    "explicacao": "O leg press trabalha as pernas: coxas e glúteos."
+  },
+  {
+    "id": "vf-fitness-006",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "afirmacao": "O quadríceps fica na parte da frente da coxa.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-007",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "afirmacao": "O whey protein é feito a partir da soja.",
+    "verdadeiro": false,
+    "explicacao": "O whey vem do soro do leite."
+  },
+  {
+    "id": "vf-fitness-008",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "afirmacao": "A hidroginástica é praticada dentro da piscina.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-009",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "afirmacao": "A yoga nasceu no Japão.",
+    "verdadeiro": false,
+    "explicacao": "A yoga nasceu na Índia."
+  },
+  {
+    "id": "vf-fitness-010",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "afirmacao": "O masseter é um músculo usado para mastigar.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-011",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "O pilates foi criado por um brasileiro.",
+    "verdadeiro": false,
+    "explicacao": "O pilates foi criado pelo alemão Joseph Pilates."
+  },
+  {
+    "id": "vf-fitness-012",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "afirmacao": "O spinning é uma aula feita em bicicleta ergométrica.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-013",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "afirmacao": "As três provas do triatlo são natação, remo e corrida.",
+    "verdadeiro": false,
+    "explicacao": "As provas são natação, ciclismo e corrida."
+  },
+  {
+    "id": "vf-fitness-014",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "afirmacao": "O kettlebell tem formato de bola de ferro com alça.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-015",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "afirmacao": "A quilocaloria mede distância.",
+    "verdadeiro": false,
+    "explicacao": "A quilocaloria mede energia."
+  },
+  {
+    "id": "vf-fitness-016",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "afirmacao": "O triatlo começa com a prova de natação.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-017",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "afirmacao": "O quadríceps tem duas cabeças musculares.",
+    "verdadeiro": false,
+    "explicacao": "O nome indica quatro cabeças musculares."
+  },
+  {
+    "id": "vf-fitness-018",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "afirmacao": "O polichinelo é um exercício feito com saltos.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-019",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "afirmacao": "No Tabata, o esforço dura 10 segundos e o descanso, 20.",
+    "verdadeiro": false,
+    "explicacao": "É o contrário: 20 segundos de esforço e 10 de descanso."
+  },
+  {
+    "id": "vf-fitness-020",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "afirmacao": "O sóleo é um dos músculos da panturrilha.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-021",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "Arnold Schwarzenegger nasceu na Alemanha.",
+    "verdadeiro": false,
+    "explicacao": "Arnold nasceu na Áustria."
+  },
+  {
+    "id": "vf-fitness-022",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "O coração é um músculo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-023",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "afirmacao": "A rosca direta trabalha principalmente o tríceps.",
+    "verdadeiro": false,
+    "explicacao": "A rosca direta trabalha principalmente o bíceps."
+  },
+  {
+    "id": "vf-fitness-024",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "afirmacao": "Eugen Sandow é chamado de pai do fisiculturismo moderno.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-025",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "afirmacao": "O stiff trabalha principalmente o peitoral.",
+    "verdadeiro": false,
+    "explicacao": "O stiff trabalha a parte de trás da coxa e os glúteos."
+  },
+  {
+    "id": "vf-fitness-026",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "O CrossFit nasceu nos Estados Unidos.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-027",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "O kettlebell surgiu na Espanha.",
+    "verdadeiro": false,
+    "explicacao": "O kettlebell surgiu na Rússia."
+  },
+  {
+    "id": "vf-fitness-028",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "afirmacao": "Uma série reúne várias repetições seguidas.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-029",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "A calistenia é um treino feito só em aparelhos de academia.",
+    "verdadeiro": false,
+    "explicacao": "A calistenia usa o peso do próprio corpo."
+  },
+  {
+    "id": "vf-fitness-030",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "O deltoide cobre o ombro.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-031",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "afirmacao": "A Zumba nasceu na Espanha.",
+    "verdadeiro": false,
+    "explicacao": "A Zumba nasceu na Colômbia."
+  },
+  {
+    "id": "vf-fitness-032",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "afirmacao": "A panturrilha fica atrás da perna, abaixo do joelho.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-033",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "afirmacao": "A anilha é o acessório de peso que se prende ao tornozelo.",
+    "verdadeiro": false,
+    "explicacao": "Essa é a caneleira; a anilha é o disco encaixado na barra."
+  },
+  {
+    "id": "vf-fitness-034",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "O diafragma é um músculo importante da respiração.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-035",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "O coração é um músculo controlado pela vontade.",
+    "verdadeiro": false,
+    "explicacao": "O coração bate sem controle da vontade."
+  },
+  {
+    "id": "vf-fitness-036",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "A prova Ironman junta natação, ciclismo e corrida.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-037",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "Uma volta na pista de atletismo mede 200 metros.",
+    "verdadeiro": false,
+    "explicacao": "Uma volta na pista oficial mede 400 metros."
+  },
+  {
+    "id": "vf-fitness-038",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "Mais da metade do corpo de um adulto é água.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-039",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "afirmacao": "O heptatlo tem dez provas.",
+    "verdadeiro": false,
+    "explicacao": "O heptatlo tem sete provas; o decatlo é que tem dez."
+  },
+  {
+    "id": "vf-fitness-040",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "A prancha é um exercício isométrico, feito parado.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-041",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "afirmacao": "O primeiro Mister Olympia foi realizado em 1985.",
+    "verdadeiro": false,
+    "explicacao": "O primeiro Mister Olympia foi em 1965."
+  },
+  {
+    "id": "vf-fitness-042",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "afirmacao": "O afundo trabalha principalmente coxas e glúteos.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-043",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "facil",
+    "afirmacao": "O alongamento trabalha principalmente a velocidade.",
+    "verdadeiro": false,
+    "explicacao": "O alongamento trabalha principalmente a flexibilidade."
+  },
+  {
+    "id": "vf-fitness-044",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "afirmacao": "Joseph Pilates chamou seu método de Contrologia.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-045",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "dificil",
+    "afirmacao": "O burpee foi criado nos anos 1990.",
+    "verdadeiro": false,
+    "explicacao": "O burpee surgiu nos anos 1930, criado por Royal Burpee."
+  },
+  {
+    "id": "vf-fitness-046",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "O Mister Olympia é um campeonato de fisiculturismo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-047",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "O tendão de Aquiles liga o bíceps ao cotovelo.",
+    "verdadeiro": false,
+    "explicacao": "O tendão de Aquiles liga a panturrilha ao calcanhar."
+  },
+  {
+    "id": "vf-fitness-048",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "A proteína é formada por aminoácidos.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-fitness-049",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "A mesa flexora trabalha principalmente o peitoral.",
+    "verdadeiro": false,
+    "explicacao": "A mesa flexora trabalha a parte de trás da coxa."
+  },
+  {
+    "id": "vf-fitness-050",
+    "tipo": "vf",
+    "categoria": "fitness",
+    "dificuldade": "media",
+    "afirmacao": "No crossfit, a sigla WOD quer dizer treino do dia.",
+    "verdadeiro": true
+  }
+]

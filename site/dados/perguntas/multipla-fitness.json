@@ -1,0 +1,1432 @@
+[
+ {
+  "id": "mc-fitness-001",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Qual músculo fica na frente do braço e trabalha na rosca direta?",
+  "alternativas": [
+   "Tríceps",
+   "Bíceps",
+   "Deltoide",
+   "Trapézio"
+  ],
+  "correta": 1,
+  "curiosidade": "A palavra bíceps vem do latim e quer dizer duas cabeças."
+ },
+ {
+  "id": "mc-fitness-002",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Em qual exercício a pessoa deita no banco e empurra a barra para cima?",
+  "alternativas": [
+   "Supino",
+   "Rosca direta",
+   "Afundo",
+   "Prancha"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-003",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Qual músculo fica atrás do braço?",
+  "alternativas": [
+   "Bíceps",
+   "Deltoide",
+   "Peitoral",
+   "Tríceps"
+  ],
+  "correta": 3,
+  "curiosidade": "O nome tríceps indica que ele tem três cabeças."
+ },
+ {
+  "id": "mc-fitness-004",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Quais músculos o agachamento mais trabalha?",
+  "alternativas": [
+   "Peitoral e ombros",
+   "Bíceps e antebraços",
+   "Coxas e glúteos",
+   "Panturrilhas e pescoço"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-005",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Em qual aparelho a pessoa empurra uma plataforma com os pés?",
+  "alternativas": [
+   "Puxada alta",
+   "Leg press",
+   "Voador",
+   "Remada baixa"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-006",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Na anotação de treino 3x12, o que indica o número 12?",
+  "alternativas": [
+   "Repetições em cada série",
+   "Quilos da carga",
+   "Minutos de descanso",
+   "Dias da semana"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-007",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Qual exercício levanta a barra do chão até a altura do quadril?",
+  "alternativas": [
+   "Supino",
+   "Desenvolvimento",
+   "Rosca direta",
+   "Levantamento terra"
+  ],
+  "correta": 3,
+  "curiosidade": "Em inglês, ele se chama deadlift."
+ },
+ {
+  "id": "mc-fitness-008",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Em que parte da perna fica a panturrilha?",
+  "alternativas": [
+   "Na frente da coxa",
+   "Na lateral do quadril",
+   "Atrás, abaixo do joelho",
+   "Atrás da coxa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-009",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "O latíssimo do dorso é o nome técnico de qual músculo?",
+  "alternativas": [
+   "Trapézio",
+   "Dorsal",
+   "Peitoral",
+   "Deltoide"
+  ],
+  "correta": 1,
+  "curiosidade": "Ele ajuda a dar o formato de V às costas."
+ },
+ {
+  "id": "mc-fitness-010",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Em qual parte do corpo fica o deltoide?",
+  "alternativas": [
+   "Ombro",
+   "Coxa",
+   "Barriga",
+   "Panturrilha"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-011",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "O nome quadríceps indica quantas cabeças musculares?",
+  "alternativas": [
+   "Duas",
+   "Três",
+   "Cinco",
+   "Quatro"
+  ],
+  "correta": 3,
+  "curiosidade": "Ele fica na frente da coxa."
+ },
+ {
+  "id": "mc-fitness-012",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual músculo forma o tanquinho da barriga?",
+  "alternativas": [
+   "Oblíquo externo",
+   "Transverso do abdômen",
+   "Reto abdominal",
+   "Serrátil anterior"
+  ],
+  "correta": 2,
+  "curiosidade": "Faixas de tecido dividem o músculo e formam os gomos."
+ },
+ {
+  "id": "mc-fitness-013",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Qual exercício é feito parado, apoiado nos antebraços e na ponta dos pés?",
+  "alternativas": [
+   "Afundo",
+   "Prancha",
+   "Agachamento",
+   "Remada"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-014",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Como é um treino HIIT?",
+  "alternativas": [
+   "Alterna esforço forte e descanso curto",
+   "Mantém sempre o mesmo ritmo leve",
+   "Só tem alongamentos",
+   "Só tem exercícios de equilíbrio"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-015",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "No drop set, o que se faz ao chegar à falha?",
+  "alternativas": [
+   "Aumenta a carga",
+   "Encerra o treino",
+   "Troca de aparelho e descansa",
+   "Reduz a carga e continua"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-016",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Quantos exercícios o bi-set junta, um logo após o outro?",
+  "alternativas": [
+   "Três",
+   "Quatro",
+   "Dois",
+   "Cinco"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-017",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "O que significa chegar à falha numa série?",
+  "alternativas": [
+   "Errar a conta das repetições",
+   "Não conseguir mais uma repetição correta",
+   "Soltar a barra de propósito",
+   "Acabar o tempo da aula"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-018",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "De qual país era Joseph Pilates, criador do método?",
+  "alternativas": [
+   "Alemanha",
+   "Estados Unidos",
+   "Índia",
+   "Suécia"
+  ],
+  "correta": 0,
+  "curiosidade": "Ele chamava seu método de Contrologia."
+ },
+ {
+  "id": "mc-fitness-019",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Em qual país nasceu a yoga?",
+  "alternativas": [
+   "China",
+   "Japão",
+   "Tailândia",
+   "Índia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-020",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual destes é uma postura de yoga?",
+  "alternativas": [
+   "Gladiador",
+   "Soldado",
+   "Guerreiro",
+   "Cavaleiro"
+  ],
+  "correta": 2,
+  "curiosidade": "Existem também a postura da árvore e a da cobra."
+ },
+ {
+  "id": "mc-fitness-021",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "No crossfit, o que é o WOD?",
+  "alternativas": [
+   "Um tipo de anilha",
+   "O treino do dia",
+   "O campeonato anual",
+   "O uniforme dos atletas"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-022",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "A aula de spinning é feita em qual equipamento?",
+  "alternativas": [
+   "Bicicleta ergométrica",
+   "Esteira",
+   "Aparelho de remo",
+   "Elíptico"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-023",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Em qual equipamento a pessoa corre sem sair do lugar?",
+  "alternativas": [
+   "Remo",
+   "Step",
+   "Bicicleta ergométrica",
+   "Esteira"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-024",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual equipamento parece uma bola de ferro com alça?",
+  "alternativas": [
+   "Anilha",
+   "Halter",
+   "Kettlebell",
+   "Caneleira"
+  ],
+  "correta": 2,
+  "curiosidade": "O kettlebell surgiu na Rússia."
+ },
+ {
+  "id": "mc-fitness-025",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Qual peso é uma barra curta com pesos nas pontas, usada com uma mão?",
+  "alternativas": [
+   "Anilha",
+   "Halter",
+   "Caneleira",
+   "Elástico"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-026",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Como se chamam os discos de ferro encaixados nas pontas da barra?",
+  "alternativas": [
+   "Anilhas",
+   "Caneleiras",
+   "Elásticos",
+   "Colchonetes"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-027",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Qual acessório de peso se prende ao tornozelo?",
+  "alternativas": [
+   "Anilha",
+   "Halter",
+   "Kettlebell",
+   "Caneleira"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-028",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Quantas vezes Arnold Schwarzenegger ganhou o Mister Olympia?",
+  "alternativas": [
+   "Cinco",
+   "Nove",
+   "Sete",
+   "Três"
+  ],
+  "correta": 2,
+  "curiosidade": "Ele também foi governador da Califórnia."
+ },
+ {
+  "id": "mc-fitness-029",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Quem é chamado de pai do fisiculturismo moderno?",
+  "alternativas": [
+   "Charles Atlas",
+   "Eugen Sandow",
+   "Jack LaLanne",
+   "Larry Scott"
+  ],
+  "correta": 1,
+  "curiosidade": "Em 1901, ele organizou em Londres um concurso considerado o primeiro do esporte."
+ },
+ {
+  "id": "mc-fitness-030",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Que nome leva o troféu do campeão do Mister Olympia?",
+  "alternativas": [
+   "Sandow",
+   "Atlas",
+   "Hércules",
+   "Apolo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-031",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "As fibras musculares rápidas ajudam mais em qual esforço?",
+  "alternativas": [
+   "Numa caminhada longa",
+   "Numa maratona inteira",
+   "Num alongamento parado",
+   "Num tiro curto e explosivo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-032",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "A frequência cardíaca é medida em qual unidade?",
+  "alternativas": [
+   "Quilos por minuto",
+   "Metros por segundo",
+   "Batimentos por minuto",
+   "Litros por hora"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-033",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o menor músculo do corpo humano?",
+  "alternativas": [
+   "Abdutor do dedo mínimo",
+   "Estapédio",
+   "Orbicular da boca",
+   "Masseter"
+  ],
+  "correta": 1,
+  "curiosidade": "Ele fica dentro do ouvido."
+ },
+ {
+  "id": "mc-fitness-034",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "A quilocaloria mede qual grandeza?",
+  "alternativas": [
+   "Energia",
+   "Peso",
+   "Distância",
+   "Temperatura"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-035",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "De qual alimento vem o whey protein?",
+  "alternativas": [
+   "Soja",
+   "Ovo",
+   "Carne",
+   "Leite"
+  ],
+  "correta": 3,
+  "curiosidade": "Whey quer dizer soro do leite, em inglês."
+ },
+ {
+  "id": "mc-fitness-036",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "A palavra creatina vem do grego e quer dizer o quê?",
+  "alternativas": [
+   "Leite",
+   "Semente",
+   "Carne",
+   "Água"
+  ],
+  "correta": 2,
+  "curiosidade": "O nome lembra que ela foi achada na carne."
+ },
+ {
+  "id": "mc-fitness-037",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual nutriente é formado por aminoácidos?",
+  "alternativas": [
+   "Carboidrato",
+   "Proteína",
+   "Gordura",
+   "Fibra"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-038",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual nutriente é a principal fonte de energia rápida do corpo?",
+  "alternativas": [
+   "Carboidrato",
+   "Proteína",
+   "Vitamina",
+   "Mineral"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-039",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Qual aparelho de academia imita o movimento de remar?",
+  "alternativas": [
+   "Esteira",
+   "Elíptico",
+   "Step",
+   "Remo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-040",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual aparelho de cardio simula uma caminhada com pedais em arco?",
+  "alternativas": [
+   "Esteira",
+   "Remo",
+   "Elíptico",
+   "Bicicleta ergométrica"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-041",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Qual exercício de cardio usa uma corda girando sobre a cabeça?",
+  "alternativas": [
+   "Remada",
+   "Pular corda",
+   "Supino",
+   "Prancha"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-042",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual exercício junta agachamento, prancha e salto?",
+  "alternativas": [
+   "Burpee",
+   "Afundo",
+   "Polichinelo",
+   "Stiff"
+  ],
+  "correta": 0,
+  "curiosidade": "O nome vem de Royal Burpee, que o criou nos anos 1930."
+ },
+ {
+  "id": "mc-fitness-043",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Qual exercício de aquecimento abre e fecha braços e pernas num salto?",
+  "alternativas": [
+   "Afundo",
+   "Burpee",
+   "Prancha",
+   "Polichinelo"
+  ],
+  "correta": 3,
+  "curiosidade": "Em inglês, ele é chamado de jumping jack."
+ },
+ {
+  "id": "mc-fitness-044",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual exercício dá um passo à frente e dobra os dois joelhos?",
+  "alternativas": [
+   "Prancha",
+   "Stiff",
+   "Afundo",
+   "Supino"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-045",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual destes exercícios desce a barra com as pernas quase retas?",
+  "alternativas": [
+   "Agachamento",
+   "Stiff",
+   "Afundo",
+   "Leg press"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-046",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Onde ficam os músculos isquiotibiais?",
+  "alternativas": [
+   "Atrás da coxa",
+   "Na frente da coxa",
+   "Na panturrilha",
+   "No antebraço"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-047",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "O exercício desenvolvimento trabalha mais qual músculo?",
+  "alternativas": [
+   "Panturrilhas",
+   "Abdômen",
+   "Costas",
+   "Ombros"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-048",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Qual exercício pede que a pessoa se pendure e puxe o corpo para cima?",
+  "alternativas": [
+   "Supino",
+   "Agachamento",
+   "Barra fixa",
+   "Prancha"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-049",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Num treino A/B/C, o que as letras indicam?",
+  "alternativas": [
+   "Níveis de dificuldade",
+   "Divisões do treino em dias diferentes",
+   "Tipos de aparelho",
+   "Faixas de carga"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-050",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "O que é a volta à calma no fim do treino?",
+  "alternativas": [
+   "Exercícios leves para baixar o ritmo",
+   "A primeira série pesada",
+   "O intervalo entre séries",
+   "A troca de aparelho"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-051",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Na academia, o que é a carga?",
+  "alternativas": [
+   "O tempo de descanso",
+   "O número de séries",
+   "A hora do treino",
+   "O peso usado no exercício"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-052",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Qual qualidade física o alongamento ajuda a melhorar?",
+  "alternativas": [
+   "Força",
+   "Velocidade",
+   "Flexibilidade",
+   "Resistência"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-053",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual qualidade física uma corrida longa mais exige?",
+  "alternativas": [
+   "Flexibilidade",
+   "Resistência",
+   "Equilíbrio",
+   "Explosão"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-054",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "A aula de dança Zumba nasceu em qual país?",
+  "alternativas": [
+   "Colômbia",
+   "Espanha",
+   "México",
+   "Argentina"
+  ],
+  "correta": 0,
+  "curiosidade": "Ela foi criada nos anos 1990 pelo dançarino Beto Pérez."
+ },
+ {
+  "id": "mc-fitness-055",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Em qual país nasceu o CrossFit?",
+  "alternativas": [
+   "Rússia",
+   "Brasil",
+   "Inglaterra",
+   "Estados Unidos"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-056",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual é o estilo de natação mais rápido?",
+  "alternativas": [
+   "Peito",
+   "Costas",
+   "Crawl",
+   "Borboleta"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-057",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Qual músculo tem nome de uma figura geométrica?",
+  "alternativas": [
+   "Peitoral",
+   "Trapézio",
+   "Dorsal",
+   "Glúteo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-058",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama o principal músculo do peito?",
+  "alternativas": [
+   "Peitoral maior",
+   "Dorsal",
+   "Glúteo máximo",
+   "Sóleo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-059",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Em português, como se chama o exercício push-up?",
+  "alternativas": [
+   "Abdominal",
+   "Barra fixa",
+   "Agachamento",
+   "Flexão de braço"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-060",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Em inglês, qual exercício é o squat?",
+  "alternativas": [
+   "Afundo",
+   "Prancha",
+   "Agachamento",
+   "Supino"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-061",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Na corrida, o que é o pace?",
+  "alternativas": [
+   "Distância total da prova",
+   "Tempo gasto por quilômetro",
+   "Altura do percurso",
+   "Número de passos"
+  ],
+  "correta": 1,
+  "curiosidade": "Pace, em inglês, quer dizer ritmo."
+ },
+ {
+  "id": "mc-fitness-062",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "O que é o longão para quem corre?",
+  "alternativas": [
+   "Um treino longo de corrida",
+   "Um tênis de cano alto",
+   "Uma prova só de subida",
+   "Uma corrida em dupla"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-063",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Quantas provas tem o decatlo?",
+  "alternativas": [
+   "Oito",
+   "Doze",
+   "Sete",
+   "Dez"
+  ],
+  "correta": 3,
+  "curiosidade": "O nome vem do grego deka, que quer dizer dez."
+ },
+ {
+  "id": "mc-fitness-064",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Quantas provas tem o heptatlo?",
+  "alternativas": [
+   "Cinco",
+   "Seis",
+   "Sete",
+   "Oito"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-065",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Onde se pratica a hidroginástica?",
+  "alternativas": [
+   "Na pista de corrida",
+   "Na piscina",
+   "No tatame",
+   "Na areia da praia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-066",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual nutriente tem cerca de 9 quilocalorias por grama?",
+  "alternativas": [
+   "Gordura",
+   "Proteína",
+   "Carboidrato",
+   "Água"
+  ],
+  "correta": 0,
+  "curiosidade": "Carboidrato e proteína têm cerca de 4 por grama."
+ },
+ {
+  "id": "mc-fitness-067",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Qual destes alimentos é fonte de proteína?",
+  "alternativas": [
+   "Açúcar",
+   "Sal",
+   "Óleo",
+   "Ovo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-068",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Qual destes alimentos é rico em carboidrato?",
+  "alternativas": [
+   "Azeite",
+   "Peito de frango",
+   "Arroz",
+   "Ovo cozido"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-069",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "No Tabata, o esforço dura 20 segundos. E o descanso?",
+  "alternativas": [
+   "5 segundos",
+   "10 segundos",
+   "20 segundos",
+   "30 segundos"
+  ],
+  "correta": 1,
+  "curiosidade": "O protocolo leva o nome do cientista japonês Izumi Tabata."
+ },
+ {
+  "id": "mc-fitness-070",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano foi realizado o primeiro Mister Olympia?",
+  "alternativas": [
+   "1965",
+   "1950",
+   "1980",
+   "1995"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-071",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Quais são os três movimentos do powerlifting?",
+  "alternativas": [
+   "Agachamento, remada e rosca",
+   "Supino, terra e desenvolvimento",
+   "Terra, barra fixa e agachamento",
+   "Agachamento, supino e terra"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-072",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Quais são os dois movimentos do levantamento de peso olímpico?",
+  "alternativas": [
+   "Supino e agachamento",
+   "Terra e remada",
+   "Arranco e arremesso",
+   "Rosca e desenvolvimento"
+  ],
+  "correta": 2,
+  "curiosidade": "Em inglês, eles são o snatch e o clean and jerk."
+ },
+ {
+  "id": "mc-fitness-073",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o aumento do tamanho do músculo?",
+  "alternativas": [
+   "Atrofia",
+   "Hipertrofia",
+   "Anemia",
+   "Hérnia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-074",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "O teste de Cooper mede a distância percorrida em quantos minutos?",
+  "alternativas": [
+   "12",
+   "6",
+   "15",
+   "20"
+  ],
+  "correta": 0,
+  "curiosidade": "Foi criado pelo médico americano Kenneth Cooper, em 1968."
+ },
+ {
+  "id": "mc-fitness-075",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Quanto mede uma volta na pista oficial de atletismo?",
+  "alternativas": [
+   "200 metros",
+   "300 metros",
+   "500 metros",
+   "400 metros"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-076",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Qual tendão liga a panturrilha ao calcanhar?",
+  "alternativas": [
+   "Tendão da patela",
+   "Tendão do bíceps",
+   "Tendão de Aquiles",
+   "Tendão do ombro"
+  ],
+  "correta": 2,
+  "curiosidade": "Ele tem o nome do herói grego Aquiles."
+ },
+ {
+  "id": "mc-fitness-077",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual aparelho de pilates tem nome de uma marca de carros de luxo?",
+  "alternativas": [
+   "Reformer",
+   "Cadillac",
+   "Barrel",
+   "Chair"
+  ],
+  "correta": 1,
+  "curiosidade": "No pilates há também o reformer, o barrel e a cadeira."
+ },
+ {
+  "id": "mc-fitness-078",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual postura de yoga é feita deitado, para relaxar no fim da aula?",
+  "alternativas": [
+   "Savasana",
+   "Árvore",
+   "Cobra",
+   "Guerreiro"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-079",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o treino feito com o peso do próprio corpo?",
+  "alternativas": [
+   "Hidroginástica",
+   "Spinning",
+   "Ergometria",
+   "Calistenia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-080",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "A prancha é um exemplo de qual tipo de contração muscular?",
+  "alternativas": [
+   "Concêntrica",
+   "Excêntrica",
+   "Isométrica",
+   "Reflexa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-081",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "O coração é formado por qual tipo de músculo?",
+  "alternativas": [
+   "Liso",
+   "Cardíaco",
+   "Esquelético",
+   "Tendinoso"
+  ],
+  "correta": 1,
+  "curiosidade": "O músculo cardíaco funciona sem controle da vontade."
+ },
+ {
+  "id": "mc-fitness-082",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Qual músculo ajuda a respirar?",
+  "alternativas": [
+   "Diafragma",
+   "Bíceps",
+   "Glúteo",
+   "Sóleo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-083",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "O músculo masseter ajuda a fazer o quê?",
+  "alternativas": [
+   "Piscar",
+   "Respirar",
+   "Andar",
+   "Mastigar"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-084",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "O músculo sóleo fica em qual parte do corpo?",
+  "alternativas": [
+   "No antebraço",
+   "No ombro",
+   "Na panturrilha",
+   "No pescoço"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-085",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Onde ficam os músculos adutores?",
+  "alternativas": [
+   "Costas",
+   "Parte interna da coxa",
+   "Antebraço",
+   "Panturrilha"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-086",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual parte da perna fica o tibial anterior?",
+  "alternativas": [
+   "Na frente da canela",
+   "Atrás da panturrilha",
+   "Na parte interna da coxa",
+   "No topo da coxa"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-087",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Na academia, o que é o core?",
+  "alternativas": [
+   "Os pés",
+   "As mãos",
+   "O pescoço",
+   "A região central do tronco"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-088",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual aparelho junta os braços à frente do peito, para trabalhar o peitoral?",
+  "alternativas": [
+   "Mesa flexora",
+   "Remada baixa",
+   "Voador",
+   "Cadeira extensora"
+  ],
+  "correta": 2,
+  "curiosidade": "Em inglês, ele é chamado de pec deck."
+ },
+ {
+  "id": "mc-fitness-089",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual aparelho trabalha o quadríceps esticando os joelhos, sentado?",
+  "alternativas": [
+   "Mesa flexora",
+   "Cadeira extensora",
+   "Voador",
+   "Puxada alta"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-090",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual exercício apoia as costas no banco e sobe o quadril com uma barra?",
+  "alternativas": [
+   "Elevação pélvica",
+   "Remada",
+   "Supino",
+   "Puxada"
+  ],
+  "correta": 0,
+  "curiosidade": "Em inglês, ele se chama hip thrust."
+ },
+ {
+  "id": "mc-fitness-091",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual acessório cilíndrico de espuma é usado para massagear os músculos?",
+  "alternativas": [
+   "Anilha",
+   "Kettlebell",
+   "Caneleira",
+   "Rolo de espuma"
+  ],
+  "correta": 3,
+  "curiosidade": "Em inglês, ele se chama foam roller."
+ },
+ {
+  "id": "mc-fitness-092",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a bola pesada usada em treinos de força?",
+  "alternativas": [
+   "Bola de tênis",
+   "Bola de vôlei",
+   "Medicine ball",
+   "Bola de gude"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-093",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Qual objeto os corredores passam uns aos outros no revezamento?",
+  "alternativas": [
+   "Tocha",
+   "Bastão",
+   "Fita",
+   "Cone"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-094",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual cor tem a camisa do líder do Tour de France?",
+  "alternativas": [
+   "Amarela",
+   "Verde",
+   "Rosa",
+   "Azul"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-095",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Ao descer o peso controlando, o músculo faz qual contração?",
+  "alternativas": [
+   "Concêntrica",
+   "Isométrica",
+   "Reflexa",
+   "Excêntrica"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-096",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Na corrida, o que é um tiro?",
+  "alternativas": [
+   "Um trecho longo e lento",
+   "Uma subida sem parar",
+   "Um trecho curto e rápido",
+   "Uma parada para beber água"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-097",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual aparelho trabalha a parte de trás da coxa, dobrando os joelhos?",
+  "alternativas": [
+   "Cadeira extensora",
+   "Mesa flexora",
+   "Voador",
+   "Puxada alta"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-098",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "facil",
+  "pergunta": "Em qual região do corpo a remada trabalha mais?",
+  "alternativas": [
+   "Costas",
+   "Panturrilhas",
+   "Peito",
+   "Barriga"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-099",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual exercício trabalha a panturrilha?",
+  "alternativas": [
+   "Rosca direta",
+   "Supino",
+   "Remada curvada",
+   "Elevação de calcanhares"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-100",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual estado americano surgiu a prova Ironman?",
+  "alternativas": [
+   "Califórnia",
+   "Flórida",
+   "Havaí",
+   "Texas"
+  ],
+  "correta": 2,
+  "curiosidade": "A primeira edição teve apenas 15 competidores."
+ }
+]

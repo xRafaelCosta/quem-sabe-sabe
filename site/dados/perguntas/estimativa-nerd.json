@@ -1,0 +1,92 @@
+[
+ {
+  "id": "es-nerd-001",
+  "tipo": "estimativa",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos minutos dura O Retorno do Rei, na versão do cinema?",
+  "resposta": 201,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-nerd-002",
+  "tipo": "estimativa",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Quantos minutos dura o primeiro Star Wars, Uma Nova Esperança?",
+  "resposta": 121,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-nerd-003",
+  "tipo": "estimativa",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Quantos minutos dura Vingadores: Ultimato?",
+  "resposta": 181,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-nerd-004",
+  "tipo": "estimativa",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Quantos minutos dura o primeiro Jurassic Park?",
+  "resposta": 127,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-nerd-005",
+  "tipo": "estimativa",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Quantos minutos dura o primeiro filme de Matrix?",
+  "resposta": 136,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-nerd-006",
+  "tipo": "estimativa",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Quantos minutos dura Harry Potter e a Pedra Filosofal?",
+  "resposta": 152,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-nerd-007",
+  "tipo": "estimativa",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos minutos dura o primeiro filme dos Vingadores, de 2012?",
+  "resposta": 143,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-nerd-008",
+  "tipo": "estimativa",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Quantos episódios tem a série Game of Thrones, somando todas as temporadas?",
+  "resposta": 73,
+  "unidade": "episódios"
+ },
+ {
+  "id": "es-nerd-009",
+  "tipo": "estimativa",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos episódios tem The Big Bang Theory, somando todas as temporadas?",
+  "resposta": 279,
+  "unidade": "episódios"
+ },
+ {
+  "id": "es-nerd-010",
+  "tipo": "estimativa",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "enunciado": "Quantos Pokémon existem na primeira geração?",
+  "resposta": 151,
+  "unidade": "Pokémon"
+ }
+]

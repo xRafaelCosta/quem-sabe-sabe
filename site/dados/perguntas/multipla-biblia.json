@@ -1,0 +1,1450 @@
+[
+  {
+    "id": "mc-biblia-001",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Quem construiu uma arca para sobreviver ao dilúvio?",
+    "alternativas": [
+      "Moisés",
+      "Abraão",
+      "Davi",
+      "Noé"
+    ],
+    "correta": 3,
+    "curiosidade": "A história de Noé está em Gênesis, capítulos 6 a 9."
+  },
+  {
+    "id": "mc-biblia-002",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Quantos dias e noites choveu durante o dilúvio?",
+    "alternativas": [
+      "Sete",
+      "Doze",
+      "Quarenta",
+      "Cem"
+    ],
+    "correta": 2,
+    "curiosidade": "A chuva é descrita em Gênesis 7."
+  },
+  {
+    "id": "mc-biblia-003",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Quem foram os primeiros seres humanos, segundo o livro de Gênesis?",
+    "alternativas": [
+      "Caim e Abel",
+      "Adão e Eva",
+      "Isaque e Rebeca",
+      "Abraão e Sara"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-biblia-004",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Em que dia da criação Deus fez o homem e a mulher?",
+    "alternativas": [
+      "No sexto",
+      "No primeiro",
+      "No terceiro",
+      "No quinto"
+    ],
+    "correta": 0,
+    "curiosidade": "Está em Gênesis 1."
+  },
+  {
+    "id": "mc-biblia-005",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual animal conversou com Eva no jardim do Éden?",
+    "alternativas": [
+      "O leão",
+      "O corvo",
+      "A raposa",
+      "A serpente"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-biblia-006",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "O que Adão e Eva usaram para se cobrir depois de comer o fruto?",
+    "alternativas": [
+      "Peles de ovelha",
+      "Mantos de linho",
+      "Folhas de figueira",
+      "Ramos de palmeira"
+    ],
+    "correta": 2,
+    "curiosidade": "Gênesis 3, versículo 7."
+  },
+  {
+    "id": "mc-biblia-007",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Quem era o irmão de Caim, o pastor de ovelhas?",
+    "alternativas": [
+      "Lameque",
+      "Abel",
+      "Enoque",
+      "Jafé"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-biblia-008",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual foi o nome do gigante vencido por Davi?",
+    "alternativas": [
+      "Golias",
+      "Sísera",
+      "Nimrode",
+      "Og"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-biblia-009",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual arma Davi usou contra Golias?",
+    "alternativas": [
+      "Uma espada",
+      "Uma lança",
+      "Um arco e flechas",
+      "Uma funda e uma pedra"
+    ],
+    "correta": 3,
+    "curiosidade": "A história está em 1 Samuel 17."
+  },
+  {
+    "id": "mc-biblia-010",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Quem abriu o mar Vermelho, estendendo a mão por ordem de Deus?",
+    "alternativas": [
+      "Josué",
+      "Elias",
+      "Moisés",
+      "Aarão"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-biblia-011",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Quantos mandamentos Moisés recebeu no monte Sinai?",
+    "alternativas": [
+      "Sete",
+      "Dez",
+      "Doze",
+      "Cinco"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-biblia-012",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Quem foi lançado na cova dos leões?",
+    "alternativas": [
+      "Daniel",
+      "José",
+      "Jonas",
+      "Sadraque"
+    ],
+    "correta": 0,
+    "curiosidade": "Está em Daniel, capítulo 6."
+  },
+  {
+    "id": "mc-biblia-013",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Quem foi engolido por um grande peixe?",
+    "alternativas": [
+      "Jó",
+      "Elias",
+      "Eliseu",
+      "Jonas"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-biblia-014",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Em qual cidade Jesus nasceu?",
+    "alternativas": [
+      "Nazaré",
+      "Jerusalém",
+      "Belém",
+      "Cafarnaum"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-biblia-015",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Quantos apóstolos Jesus escolheu?",
+    "alternativas": [
+      "Setenta",
+      "Doze",
+      "Sete",
+      "Dez"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-biblia-016",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Quem traiu Jesus por trinta moedas de prata?",
+    "alternativas": [
+      "Judas Iscariotes",
+      "Pedro",
+      "Tomé",
+      "Mateus"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-biblia-017",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual apóstolo negou Jesus três vezes?",
+    "alternativas": [
+      "João",
+      "André",
+      "Tiago",
+      "Pedro"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-biblia-018",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Quais presentes os magos levaram a Jesus?",
+    "alternativas": [
+      "Ouro, prata e bronze",
+      "Incenso, mirra e vinho",
+      "Ouro, incenso e mirra",
+      "Ouro, seda e especiarias"
+    ],
+    "correta": 2,
+    "curiosidade": "Mateus 2 não diz quantos magos eram."
+  },
+  {
+    "id": "mc-biblia-019",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o primeiro livro da Bíblia?",
+    "alternativas": [
+      "Êxodo",
+      "Gênesis",
+      "Salmos",
+      "Mateus"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-biblia-020",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o último livro da Bíblia?",
+    "alternativas": [
+      "Apocalipse",
+      "Judas",
+      "Malaquias",
+      "Atos"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-biblia-021",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Com cinco pães e dois peixes, Jesus alimentou cerca de quantas mil pessoas?",
+    "alternativas": [
+      "Mil",
+      "Doze mil",
+      "Cem mil",
+      "Cinco mil"
+    ],
+    "correta": 3,
+    "curiosidade": "Está em Mateus 14 e nos outros Evangelhos."
+  },
+  {
+    "id": "mc-biblia-022",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Qual foi o primeiro milagre de Jesus, em uma festa de casamento?",
+    "alternativas": [
+      "Curar um cego",
+      "Andar sobre as águas",
+      "Transformar água em vinho",
+      "Ressuscitar Lázaro"
+    ],
+    "correta": 2,
+    "curiosidade": "Aconteceu em Caná da Galileia, em João 2."
+  },
+  {
+    "id": "mc-biblia-023",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Qual apóstolo andou sobre as águas ao encontro de Jesus?",
+    "alternativas": [
+      "João",
+      "Pedro",
+      "Tiago",
+      "Tomé"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-biblia-024",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual personagem tinha uma força enorme ligada aos seus cabelos?",
+    "alternativas": [
+      "Sansão",
+      "Gideão",
+      "Golias",
+      "Davi"
+    ],
+    "correta": 0,
+    "curiosidade": "A história está em Juízes, capítulos 13 a 16."
+  },
+  {
+    "id": "mc-biblia-025",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Qual mulher descobriu o segredo da força de Sansão?",
+    "alternativas": [
+      "Rute",
+      "Ester",
+      "Débora",
+      "Dalila"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-biblia-026",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual rei sábio construiu o Templo em Jerusalém?",
+    "alternativas": [
+      "Davi",
+      "Saul",
+      "Salomão",
+      "Ezequias"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-biblia-027",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Que rainha viajou de longe para visitar o rei Salomão?",
+    "alternativas": [
+      "Ester",
+      "A rainha de Sabá",
+      "Jezabel",
+      "Atalia"
+    ],
+    "correta": 1,
+    "curiosidade": "A visita está em 1 Reis 10."
+  },
+  {
+    "id": "mc-biblia-028",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Quem foi vendido pelos irmãos e levado para o Egito?",
+    "alternativas": [
+      "José",
+      "Benjamim",
+      "Rúben",
+      "Judá"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-biblia-029",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Quantos filhos homens teve Jacó?",
+    "alternativas": [
+      "Dez",
+      "Sete",
+      "Catorze",
+      "Doze"
+    ],
+    "correta": 3,
+    "curiosidade": "Eles deram origem às doze tribos de Israel."
+  },
+  {
+    "id": "mc-biblia-030",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "O que Jacó deu a José que causou ciúmes nos irmãos?",
+    "alternativas": [
+      "Um anel de ouro",
+      "Um rebanho",
+      "Uma túnica colorida",
+      "Uma espada"
+    ],
+    "correta": 2,
+    "curiosidade": "Gênesis 37."
+  },
+  {
+    "id": "mc-biblia-031",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Que ave voltou a Noé com um ramo de oliveira no bico?",
+    "alternativas": [
+      "A águia",
+      "A pomba",
+      "O corvo",
+      "O pardal"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-biblia-032",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Em que montes a arca de Noé pousou?",
+    "alternativas": [
+      "Ararate",
+      "Sinai",
+      "Carmelo",
+      "Sião"
+    ],
+    "correta": 0,
+    "curiosidade": "Gênesis 8, versículo 4."
+  },
+  {
+    "id": "mc-biblia-033",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Quem sucedeu Moisés e levou o povo para a terra prometida?",
+    "alternativas": [
+      "Calebe",
+      "Aarão",
+      "Gideão",
+      "Josué"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-biblia-034",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Qual cidade teve suas muralhas caídas depois que o povo marchou ao redor dela?",
+    "alternativas": [
+      "Nínive",
+      "Babilônia",
+      "Jericó",
+      "Samaria"
+    ],
+    "correta": 2,
+    "curiosidade": "Josué, capítulo 6."
+  },
+  {
+    "id": "mc-biblia-035",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Quantas voltas deu o povo ao redor de Jericó no sétimo dia?",
+    "alternativas": [
+      "Três",
+      "Sete",
+      "Doze",
+      "Quarenta"
+    ],
+    "correta": 1,
+    "curiosidade": "Josué 6, versículo 15."
+  },
+  {
+    "id": "mc-biblia-036",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Qual rainha salvou seu povo do plano de Hamã?",
+    "alternativas": [
+      "Ester",
+      "Rute",
+      "Sara",
+      "Raquel"
+    ],
+    "correta": 0,
+    "curiosidade": "Ela era rainha da Pérsia."
+  },
+  {
+    "id": "mc-biblia-037",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Qual profeta foi levado ao céu num carro de fogo?",
+    "alternativas": [
+      "Eliseu",
+      "Isaías",
+      "Daniel",
+      "Elias"
+    ],
+    "correta": 3,
+    "curiosidade": "Está em 2 Reis 2."
+  },
+  {
+    "id": "mc-biblia-038",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Quem foi o primeiro rei de Israel?",
+    "alternativas": [
+      "Davi",
+      "Salomão",
+      "Saul",
+      "Samuel"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-biblia-039",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Quem é o autor de muitos dos Salmos?",
+    "alternativas": [
+      "Salomão",
+      "Davi",
+      "Moisés",
+      "Paulo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-biblia-040",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual era o trabalho de Davi antes de ser rei?",
+    "alternativas": [
+      "Pastor de ovelhas",
+      "Soldado",
+      "Pescador",
+      "Carpinteiro"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-biblia-041",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual era a profissão de Pedro quando Jesus o chamou?",
+    "alternativas": [
+      "Carpinteiro",
+      "Cobrador de impostos",
+      "Pastor",
+      "Pescador"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-biblia-042",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Qual apóstolo era cobrador de impostos?",
+    "alternativas": [
+      "Pedro",
+      "Tomé",
+      "Mateus",
+      "Filipe"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-biblia-043",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual apóstolo só acreditou na ressurreição depois de ver as marcas nas mãos de Jesus?",
+    "alternativas": [
+      "Judas",
+      "Tomé",
+      "Tiago",
+      "Tadeu"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-biblia-044",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual destes livros é um dos quatro Evangelhos?",
+    "alternativas": [
+      "João",
+      "Atos",
+      "Romanos",
+      "Hebreus"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-biblia-045",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Qual era o outro nome do apóstolo Paulo?",
+    "alternativas": [
+      "Barnabé",
+      "Silas",
+      "Timóteo",
+      "Saulo"
+    ],
+    "correta": 3,
+    "curiosidade": "Atos 13 diz que Saulo também se chamava Paulo."
+  },
+  {
+    "id": "mc-biblia-046",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "A caminho de qual cidade Saulo viu uma luz forte do céu?",
+    "alternativas": [
+      "Antioquia",
+      "Roma",
+      "Damasco",
+      "Éfeso"
+    ],
+    "correta": 2,
+    "curiosidade": "Atos, capítulo 9."
+  },
+  {
+    "id": "mc-biblia-047",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Em qual ilha o navio de Paulo naufragou?",
+    "alternativas": [
+      "Creta",
+      "Malta",
+      "Chipre",
+      "Patmos"
+    ],
+    "correta": 1,
+    "curiosidade": "Atos 28."
+  },
+  {
+    "id": "mc-biblia-048",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Qual destes livros é uma carta escrita por Paulo?",
+    "alternativas": [
+      "Romanos",
+      "Tiago",
+      "Apocalipse",
+      "Rute"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-biblia-049",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Em qual cidade Jesus entrou montado num jumento, na semana da Páscoa?",
+    "alternativas": [
+      "Belém",
+      "Nazaré",
+      "Jericó",
+      "Jerusalém"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-biblia-050",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Em qual jardim Jesus orou na noite em que foi preso?",
+    "alternativas": [
+      "Éden",
+      "Betânia",
+      "Getsêmani",
+      "Siloé"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-biblia-051",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Quem Jesus ressuscitou, irmão de Marta e Maria?",
+    "alternativas": [
+      "Jairo",
+      "Lázaro",
+      "Pedro",
+      "Nicodemos"
+    ],
+    "correta": 1,
+    "curiosidade": "João, capítulo 11."
+  },
+  {
+    "id": "mc-biblia-052",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Qual homem de baixa estatura subiu numa árvore para ver Jesus passar?",
+    "alternativas": [
+      "Zaqueu",
+      "Nicodemos",
+      "Bartimeu",
+      "Lázaro"
+    ],
+    "correta": 0,
+    "curiosidade": "Lucas 19."
+  },
+  {
+    "id": "mc-biblia-053",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual parábola conta a história de um filho que gastou toda a herança?",
+    "alternativas": [
+      "O bom samaritano",
+      "O semeador",
+      "Os talentos",
+      "O filho pródigo"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-biblia-054",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Quem parou para ajudar o homem ferido na estrada, na parábola de Jesus?",
+    "alternativas": [
+      "O levita",
+      "O sacerdote",
+      "O samaritano",
+      "O fariseu"
+    ],
+    "correta": 2,
+    "curiosidade": "Lucas 10."
+  },
+  {
+    "id": "mc-biblia-055",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Quantos dias Jesus ficou jejuando no deserto?",
+    "alternativas": [
+      "Sete",
+      "Quarenta",
+      "Doze",
+      "Três"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-biblia-056",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Quais irmãos, filhos de Zebedeu, eram apóstolos?",
+    "alternativas": [
+      "Tiago e João",
+      "Pedro e André",
+      "Filipe e Natanael",
+      "Mateus e Levi"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-biblia-057",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Quem foi o pai de João Batista?",
+    "alternativas": [
+      "José",
+      "Simeão",
+      "Elias",
+      "Zacarias"
+    ],
+    "correta": 3,
+    "curiosidade": "Lucas 1."
+  },
+  {
+    "id": "mc-biblia-058",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Com quem José estava noivo quando o anjo falou com ele em sonho?",
+    "alternativas": [
+      "Marta",
+      "Isabel",
+      "Maria",
+      "Ana"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-biblia-059",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Onde Jesus foi colocado logo depois de nascer?",
+    "alternativas": [
+      "Num cesto de junco",
+      "Numa manjedoura",
+      "Num berço de cedro",
+      "Numa tenda"
+    ],
+    "correta": 1,
+    "curiosidade": "Lucas, capítulo 2."
+  },
+  {
+    "id": "mc-biblia-060",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "A quem Deus prometeu uma descendência tão numerosa quanto as estrelas?",
+    "alternativas": [
+      "Abraão",
+      "Noé",
+      "Isaque",
+      "Jacó"
+    ],
+    "correta": 0,
+    "curiosidade": "Gênesis 15."
+  },
+  {
+    "id": "mc-biblia-061",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual era o nome da esposa de Abraão?",
+    "alternativas": [
+      "Rebeca",
+      "Raquel",
+      "Lia",
+      "Sara"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-biblia-062",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Qual filho de Abraão e Sara nasceu quando eles já eram idosos?",
+    "alternativas": [
+      "Ismael",
+      "Jacó",
+      "Isaque",
+      "Esaú"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-biblia-063",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Esaú vendeu seus direitos de filho mais velho em troca de quê?",
+    "alternativas": [
+      "Um cordeiro",
+      "Um prato de lentilhas",
+      "Um saco de trigo",
+      "Uma túnica"
+    ],
+    "correta": 1,
+    "curiosidade": "Gênesis 25."
+  },
+  {
+    "id": "mc-biblia-064",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Por qual mulher Jacó trabalhou sete anos, e depois mais sete?",
+    "alternativas": [
+      "Raquel",
+      "Lia",
+      "Rebeca",
+      "Sara"
+    ],
+    "correta": 0,
+    "curiosidade": "Gênesis 29."
+  },
+  {
+    "id": "mc-biblia-065",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "José interpretou os sonhos de qual governante do Egito?",
+    "alternativas": [
+      "Herodes",
+      "Nabucodonosor",
+      "Ciro",
+      "O faraó"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-biblia-066",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Qual foi a primeira das dez pragas do Egito?",
+    "alternativas": [
+      "Rãs",
+      "Gafanhotos",
+      "Água em sangue",
+      "Trevas"
+    ],
+    "correta": 2,
+    "curiosidade": "Êxodo 7."
+  },
+  {
+    "id": "mc-biblia-067",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Qual destas foi uma das dez pragas do Egito?",
+    "alternativas": [
+      "Escorpiões",
+      "Rãs",
+      "Serpentes",
+      "Lobos"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-biblia-068",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Como se chama o alimento que caía do céu para o povo no deserto?",
+    "alternativas": [
+      "Maná",
+      "Mel silvestre",
+      "Lentilhas",
+      "Figos"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-biblia-069",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Quantos anos o povo de Israel viveu no deserto antes de entrar na terra prometida?",
+    "alternativas": [
+      "Sete",
+      "Doze",
+      "Setenta",
+      "Quarenta"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-biblia-070",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "De que forma Deus apareceu a Moisés no monte Horebe?",
+    "alternativas": [
+      "Num trovão",
+      "Num vento forte",
+      "Numa sarça ardente",
+      "Numa pomba"
+    ],
+    "correta": 2,
+    "curiosidade": "Êxodo 3."
+  },
+  {
+    "id": "mc-biblia-071",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Quem vigiou, à beira do rio Nilo, o cesto com o bebê Moisés?",
+    "alternativas": [
+      "A irmã dele",
+      "O pai dele",
+      "Uma criada do faraó",
+      "A avó dele"
+    ],
+    "correta": 0,
+    "curiosidade": "Êxodo 2. Mais adiante, a Bíblia chama a irmã de Moisés de Miriã."
+  },
+  {
+    "id": "mc-biblia-072",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Quem encontrou o bebê Moisés no rio?",
+    "alternativas": [
+      "A filha do faraó",
+      "A rainha de Sabá",
+      "Sara",
+      "Miriã"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-biblia-073",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Qual profetisa foi juíza de Israel e liderou o povo com Baraque?",
+    "alternativas": [
+      "Miriã",
+      "Hulda",
+      "Ana",
+      "Débora"
+    ],
+    "correta": 3,
+    "curiosidade": "Juízes 4."
+  },
+  {
+    "id": "mc-biblia-074",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Com quantos homens Gideão derrotou os midianitas?",
+    "alternativas": [
+      "Cem",
+      "Mil",
+      "Trezentos",
+      "Dez mil"
+    ],
+    "correta": 2,
+    "curiosidade": "Juízes, capítulo 7."
+  },
+  {
+    "id": "mc-biblia-075",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Em qual cidade Samuel ungiu Davi, filho de Jessé?",
+    "alternativas": [
+      "Hebrom",
+      "Belém",
+      "Silo",
+      "Jericó"
+    ],
+    "correta": 1,
+    "curiosidade": "1 Samuel 16."
+  },
+  {
+    "id": "mc-biblia-076",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Como se chamava o pai de Davi?",
+    "alternativas": [
+      "Jessé",
+      "Saul",
+      "Obede",
+      "Jônatas"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-biblia-077",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Qual filho de Saul foi grande amigo de Davi?",
+    "alternativas": [
+      "Absalão",
+      "Joabe",
+      "Abner",
+      "Jônatas"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-biblia-078",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "O que Salomão pediu a Deus quando se tornou rei?",
+    "alternativas": [
+      "Riquezas",
+      "Uma vida longa",
+      "Sabedoria",
+      "Vitória sobre os inimigos"
+    ],
+    "correta": 2,
+    "curiosidade": "1 Reis 3."
+  },
+  {
+    "id": "mc-biblia-079",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Em qual monte Elias desafiou os profetas de Baal?",
+    "alternativas": [
+      "Sinai",
+      "Carmelo",
+      "Tabor",
+      "Hermom"
+    ],
+    "correta": 1,
+    "curiosidade": "1 Reis 18."
+  },
+  {
+    "id": "mc-biblia-080",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Quais animais levavam pão e carne ao profeta Elias junto ao ribeiro?",
+    "alternativas": [
+      "Corvos",
+      "Pombas",
+      "Águias",
+      "Cabras"
+    ],
+    "correta": 0,
+    "curiosidade": "1 Reis 17."
+  },
+  {
+    "id": "mc-biblia-081",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Para qual cidade Jonas foi enviado?",
+    "alternativas": [
+      "Babilônia",
+      "Tiro",
+      "Sodoma",
+      "Nínive"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-biblia-082",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Quantos dias Jonas ficou dentro do grande peixe?",
+    "alternativas": [
+      "Sete",
+      "Quarenta",
+      "Três",
+      "Um"
+    ],
+    "correta": 2,
+    "curiosidade": "Jonas 1, versículo 17."
+  },
+  {
+    "id": "mc-biblia-083",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual personagem é lembrado pela paciência diante de grandes provações?",
+    "alternativas": [
+      "Jonas",
+      "Jó",
+      "Elias",
+      "Gideão"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-biblia-084",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual livro da Bíblia reúne cânticos e orações, como o Salmo 23?",
+    "alternativas": [
+      "Salmos",
+      "Provérbios",
+      "Lamentações",
+      "Eclesiastes"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-biblia-085",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual livro conta a saída dos hebreus do Egito?",
+    "alternativas": [
+      "Gênesis",
+      "Números",
+      "Josué",
+      "Êxodo"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-biblia-086",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Em qual ilha João recebeu as visões do Apocalipse?",
+    "alternativas": [
+      "Malta",
+      "Chipre",
+      "Patmos",
+      "Creta"
+    ],
+    "correta": 2,
+    "curiosidade": "Apocalipse 1, versículo 9."
+  },
+  {
+    "id": "mc-biblia-087",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Qual cidade ficou famosa por uma torre que chegaria ao céu?",
+    "alternativas": [
+      "Nínive",
+      "Babel",
+      "Sodoma",
+      "Jericó"
+    ],
+    "correta": 1,
+    "curiosidade": "Gênesis 11."
+  },
+  {
+    "id": "mc-biblia-088",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual animal cantou depois da terceira negação de Pedro?",
+    "alternativas": [
+      "O galo",
+      "A pomba",
+      "O corvo",
+      "A coruja"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-biblia-089",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Qual animal falou com o profeta Balaão no caminho?",
+    "alternativas": [
+      "O camelo",
+      "O cavalo",
+      "O boi",
+      "A jumenta"
+    ],
+    "correta": 3,
+    "curiosidade": "Números 22."
+  },
+  {
+    "id": "mc-biblia-090",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Qual personagem bíblico é lembrado por ter vivido 969 anos?",
+    "alternativas": [
+      "Adão",
+      "Noé",
+      "Matusalém",
+      "Enoque"
+    ],
+    "correta": 2,
+    "curiosidade": "Gênesis 5."
+  },
+  {
+    "id": "mc-biblia-091",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "O que Deus criou no primeiro dia?",
+    "alternativas": [
+      "A terra seca",
+      "A luz",
+      "Os animais",
+      "O Sol"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-biblia-092",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Do que Deus formou Adão, segundo Gênesis?",
+    "alternativas": [
+      "Da terra",
+      "Das águas",
+      "Do ar",
+      "Do fogo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-biblia-093",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "De qual parte de Adão Deus formou Eva?",
+    "alternativas": [
+      "Do braço",
+      "Do pé",
+      "Da cabeça",
+      "Da costela"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-biblia-094",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Qual mulher orou pedindo um filho e depois teve Samuel?",
+    "alternativas": [
+      "Raquel",
+      "Débora",
+      "Ana",
+      "Noemi"
+    ],
+    "correta": 2,
+    "curiosidade": "1 Samuel 1."
+  },
+  {
+    "id": "mc-biblia-095",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Qual irmã de Maria estava ocupada com a casa quando Jesus a visitou?",
+    "alternativas": [
+      "Raquel",
+      "Marta",
+      "Isabel",
+      "Ester"
+    ],
+    "correta": 1,
+    "curiosidade": "Lucas 10."
+  },
+  {
+    "id": "mc-biblia-096",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Qual era o ofício de Paulo, que trabalhava com Áquila?",
+    "alternativas": [
+      "Fazer tendas",
+      "Pescar",
+      "Carpintaria",
+      "Fazer vasos"
+    ],
+    "correta": 0,
+    "curiosidade": "Atos 18, versículo 3."
+  },
+  {
+    "id": "mc-biblia-097",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual era o ofício de José, marido de Maria?",
+    "alternativas": [
+      "Pescador",
+      "Pastor",
+      "Cobrador de impostos",
+      "Carpinteiro"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-biblia-098",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "pergunta": "Qual mulher de Jericó escondeu os espiões de Israel em sua casa?",
+    "alternativas": [
+      "Dalila",
+      "Rute",
+      "Raabe",
+      "Débora"
+    ],
+    "correta": 2,
+    "curiosidade": "Josué 2."
+  },
+  {
+    "id": "mc-biblia-099",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "pergunta": "Qual governador romano julgou Jesus?",
+    "alternativas": [
+      "Herodes",
+      "Pôncio Pilatos",
+      "Festo",
+      "Félix"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-biblia-100",
+    "tipo": "multipla",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "pergunta": "Qual sinal Deus colocou no céu depois do dilúvio?",
+    "alternativas": [
+      "O arco-íris",
+      "Uma estrela",
+      "Um cometa",
+      "Uma nuvem de fogo"
+    ],
+    "correta": 0,
+    "curiosidade": "Gênesis 9."
+  }
+]

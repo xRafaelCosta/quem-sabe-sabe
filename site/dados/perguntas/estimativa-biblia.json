@@ -1,0 +1,92 @@
+[
+  {
+    "id": "es-biblia-001",
+    "tipo": "estimativa",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos anos Noé viveu, no total, segundo Gênesis?",
+    "resposta": 950,
+    "unidade": "anos"
+  },
+  {
+    "id": "es-biblia-002",
+    "tipo": "estimativa",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "enunciado": "Qual era o comprimento da arca de Noé, em côvados?",
+    "resposta": 300,
+    "unidade": "côvados"
+  },
+  {
+    "id": "es-biblia-003",
+    "tipo": "estimativa",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "enunciado": "Quantos anos Noé tinha quando começou o dilúvio, segundo Gênesis?",
+    "resposta": 600,
+    "unidade": "anos"
+  },
+  {
+    "id": "es-biblia-004",
+    "tipo": "estimativa",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "enunciado": "Quantos capítulos tem o livro de Gênesis?",
+    "resposta": 50,
+    "unidade": "capítulos"
+  },
+  {
+    "id": "es-biblia-005",
+    "tipo": "estimativa",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos capítulos tem o livro de Isaías?",
+    "resposta": 66,
+    "unidade": "capítulos"
+  },
+  {
+    "id": "es-biblia-006",
+    "tipo": "estimativa",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos anos viveu Adão, segundo Gênesis?",
+    "resposta": 930,
+    "unidade": "anos"
+  },
+  {
+    "id": "es-biblia-007",
+    "tipo": "estimativa",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "enunciado": "Com quantos anos Moisés morreu?",
+    "resposta": 120,
+    "unidade": "anos"
+  },
+  {
+    "id": "es-biblia-008",
+    "tipo": "estimativa",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos anos Jacó viveu, segundo Gênesis?",
+    "resposta": 147,
+    "unidade": "anos"
+  },
+  {
+    "id": "es-biblia-009",
+    "tipo": "estimativa",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos peixes grandes os discípulos pescaram depois da ressurreição, em João 21?",
+    "resposta": 153,
+    "unidade": "peixes"
+  },
+  {
+    "id": "es-biblia-010",
+    "tipo": "estimativa",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "enunciado": "Cerca de quantos homens a pé saíram do Egito com Moisés?",
+    "resposta": 600000,
+    "unidade": "homens"
+  }
+]

@@ -1,0 +1,1409 @@
+[
+ {
+  "id": "mc-nerd-001",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do planeta natal de Luke Skywalker?",
+  "alternativas": [
+   "Tatooine",
+   "Alderaan",
+   "Hoth",
+   "Naboo"
+  ],
+  "correta": 0,
+  "curiosidade": "Tatooine tem dois sóis."
+ },
+ {
+  "id": "mc-nerd-002",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a nave de Han Solo e Chewbacca?",
+  "alternativas": [
+   "Executor",
+   "Tantive IV",
+   "Estrela da Morte",
+   "Millennium Falcon"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-003",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual hobbit encontrou o Um Anel na caverna de Gollum?",
+  "alternativas": [
+   "Frodo Bolseiro",
+   "Samwise Gamgi",
+   "Bilbo Bolseiro",
+   "Peregrin Tuk"
+  ],
+  "correta": 2,
+  "curiosidade": "Isso acontece no livro O Hobbit."
+ },
+ {
+  "id": "mc-nerd-004",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual esporte jogado em vassouras existe em Hogwarts?",
+  "alternativas": [
+   "Xadrez de bruxo",
+   "Quadribol",
+   "Duelo de varinhas",
+   "Corrida de caldeirões"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-005",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da coruja de Harry Potter?",
+  "alternativas": [
+   "Perebas",
+   "Edwiges",
+   "Bichento",
+   "Fawkes"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-006",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Quem é o parceiro mirim do Batman?",
+  "alternativas": [
+   "Robin",
+   "Alfred",
+   "Aqualad",
+   "Ciborgue"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-007",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do mordomo de Bruce Wayne?",
+  "alternativas": [
+   "Gordon",
+   "Lucius",
+   "Robin",
+   "Alfred"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-008",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Quem é o vilão careca e gênio inimigo do Super-Homem?",
+  "alternativas": [
+   "Charada",
+   "Doutor Octopus",
+   "Lex Luthor",
+   "Magneto"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-009",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual vilão da Marvel quer as Joias do Infinito?",
+  "alternativas": [
+   "Ultron",
+   "Loki",
+   "Thanos",
+   "Hela"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-010",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o país fictício africano do Pantera Negra?",
+  "alternativas": [
+   "Genosha",
+   "Wakanda",
+   "Latvéria",
+   "Sokovia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-011",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome verdadeiro do Capitão América?",
+  "alternativas": [
+   "Steve Rogers",
+   "Tony Stark",
+   "Bucky Barnes",
+   "Sam Wilson"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-012",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o alter ego do Hulk?",
+  "alternativas": [
+   "Reed Richards",
+   "Matt Murdock",
+   "Stephen Strange",
+   "Bruce Banner"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-013",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade fictícia o Super-Homem trabalha como repórter?",
+  "alternativas": [
+   "Smallville",
+   "Central City",
+   "Star City",
+   "Metrópolis"
+  ],
+  "correta": 3,
+  "curiosidade": "O jornal onde ele trabalha se chama Planeta Diário."
+ },
+ {
+  "id": "mc-nerd-014",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o planeta natal do vilão Thanos?",
+  "alternativas": [
+   "Asgard",
+   "Xandar",
+   "Titã",
+   "Krypton"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-015",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Quem é o irmão adotivo e rival de Thor?",
+  "alternativas": [
+   "Odin",
+   "Loki",
+   "Heimdall",
+   "Balder"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-016",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Quem é o fundador da escola dos X-Men, em cadeira de rodas?",
+  "alternativas": [
+   "Professor Xavier",
+   "Magneto",
+   "Ciclope",
+   "Wolverine"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-017",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual mutante dos X-Men controla metais?",
+  "alternativas": [
+   "Magneto",
+   "Tempestade",
+   "Fera",
+   "Mística"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-018",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpretou Batman em O Cavaleiro das Trevas?",
+  "alternativas": [
+   "Ben Affleck",
+   "Michael Keaton",
+   "Robert Pattinson",
+   "Christian Bale"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-019",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o metal indestrutível das garras do Wolverine?",
+  "alternativas": [
+   "Vibranium",
+   "Mithril",
+   "Adamantium",
+   "Kryptonita"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-020",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da ilha natal da Mulher-Maravilha?",
+  "alternativas": [
+   "Atlântida",
+   "Themyscira",
+   "Asgard",
+   "Genosha"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-021",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Em que ano estreou o primeiro filme do Homem de Ferro?",
+  "alternativas": [
+   "2005",
+   "2008",
+   "2010",
+   "2012"
+  ],
+  "correta": 1,
+  "curiosidade": "Foi o primeiro filme do universo cinematográfico da Marvel."
+ },
+ {
+  "id": "mc-nerd-022",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual lendário criador de quadrinhos fazia pontas nos filmes da Marvel?",
+  "alternativas": [
+   "Stan Lee",
+   "Alan Moore",
+   "Frank Miller",
+   "Neil Gaiman"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-023",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Quem criou o Super-Homem, em 1938?",
+  "alternativas": [
+   "Bob Kane e Bill Finger",
+   "Stan Lee e Jack Kirby",
+   "Steve Ditko e Stan Lee",
+   "Jerry Siegel e Joe Shuster"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-024",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a cor do sabre de luz de Darth Vader?",
+  "alternativas": [
+   "Azul",
+   "Verde",
+   "Vermelha",
+   "Roxa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-025",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama a estação espacial do Império que destrói planetas?",
+  "alternativas": [
+   "Cidade das Nuvens",
+   "Base Echo",
+   "Estrela da Morte",
+   "Nave-Mãe"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-026",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Quem é a princesa resgatada por Luke e Han Solo?",
+  "alternativas": [
+   "Padmé",
+   "Leia",
+   "Rey",
+   "Jyn"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-027",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o povo peludo e alto de Chewbacca?",
+  "alternativas": [
+   "Wookiees",
+   "Ewoks",
+   "Jawas",
+   "Gungans"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-028",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual ator interpretou Han Solo na trilogia original?",
+  "alternativas": [
+   "Mark Hamill",
+   "Alec Guinness",
+   "Kurt Russell",
+   "Harrison Ford"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-029",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator interpretou Obi-Wan Kenobi na trilogia original?",
+  "alternativas": [
+   "Peter Cushing",
+   "Ewan McGregor",
+   "Liam Neeson",
+   "Alec Guinness"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-030",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu O Império Contra-Ataca?",
+  "alternativas": [
+   "George Lucas",
+   "Richard Marquand",
+   "Irvin Kershner",
+   "J. J. Abrams"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-031",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "De qual saga vem a frase \"Que a Força esteja com você\"?",
+  "alternativas": [
+   "Star Trek",
+   "Star Wars",
+   "Matrix",
+   "Duna"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-032",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o verdadeiro nome do Baby Yoda, de O Mandaloriano?",
+  "alternativas": [
+   "Grogu",
+   "Yaddle",
+   "Ahsoka",
+   "Kanan"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-033",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do Senhor do Escuro em O Senhor dos Anéis?",
+  "alternativas": [
+   "Sauron",
+   "Saruman",
+   "Morgoth",
+   "Smaug"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-034",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual dragão guarda o tesouro em O Hobbit?",
+  "alternativas": [
+   "Glaurung",
+   "Drogon",
+   "Nidhogg",
+   "Smaug"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-035",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama a espada de Aragorn, forjada dos cacos de Narsil?",
+  "alternativas": [
+   "Ferroada",
+   "Glamdring",
+   "Andúril",
+   "Orcrist"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-036",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Quem dirigiu a trilogia O Senhor dos Anéis?",
+  "alternativas": [
+   "Steven Spielberg",
+   "Peter Jackson",
+   "James Cameron",
+   "Sam Raimi"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-037",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a terra natal dos hobbits?",
+  "alternativas": [
+   "Valfenda",
+   "Condado",
+   "Gondor",
+   "Mordor"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-038",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos Oscars ganhou O Retorno do Rei?",
+  "alternativas": [
+   "Onze",
+   "Sete",
+   "Nove",
+   "Treze"
+  ],
+  "correta": 0,
+  "curiosidade": "Venceu em todas as categorias em que foi indicado."
+ },
+ {
+  "id": "mc-nerd-039",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual personagem anão acompanha Legolas na Sociedade do Anel?",
+  "alternativas": [
+   "Thorin",
+   "Bifur",
+   "Balin",
+   "Gimli"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-040",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano foi publicado O Hobbit?",
+  "alternativas": [
+   "1954",
+   "1949",
+   "1937",
+   "1931"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-041",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Quem escreveu o livro Eu, Robô?",
+  "alternativas": [
+   "Arthur C. Clarke",
+   "Philip K. Dick",
+   "Isaac Asimov",
+   "Ray Bradbury"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-042",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Quantas são as leis da robótica originais de Asimov?",
+  "alternativas": [
+   "Duas",
+   "Três",
+   "Quatro",
+   "Cinco"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-043",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Quem escreveu Vinte Mil Léguas Submarinas?",
+  "alternativas": [
+   "Júlio Verne",
+   "H. G. Wells",
+   "Mary Shelley",
+   "Isaac Asimov"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-044",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o capitão do submarino Nautilus?",
+  "alternativas": [
+   "Ahab",
+   "Gancho",
+   "Kirk",
+   "Nemo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-045",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Quem escreveu A Guerra dos Mundos?",
+  "alternativas": [
+   "Júlio Verne",
+   "Isaac Asimov",
+   "Ray Bradbury",
+   "H. G. Wells"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-046",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual obra de H. G. Wells fala de uma viagem no tempo?",
+  "alternativas": [
+   "O Homem Invisível",
+   "A Ilha do Dr. Moreau",
+   "A Máquina do Tempo",
+   "Viagem ao Centro da Terra"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-047",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Quem é o protagonista de A Volta ao Mundo em 80 Dias?",
+  "alternativas": [
+   "Capitão Nemo",
+   "Phileas Fogg",
+   "Doutor Lidenbrock",
+   "Michel Strogoff"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-048",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Quem escreveu o livro Duna?",
+  "alternativas": [
+   "Frank Herbert",
+   "Isaac Asimov",
+   "Arthur C. Clarke",
+   "Robert Heinlein"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-049",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o planeta deserto onde se passa Duna?",
+  "alternativas": [
+   "Arrakis",
+   "Tatooine",
+   "Marte",
+   "Caladan"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-050",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "No Guia do Mochileiro das Galáxias, qual número responde a tudo?",
+  "alternativas": [
+   "7",
+   "100",
+   "24",
+   "42"
+  ],
+  "correta": 3,
+  "curiosidade": "A resposta é dada por um computador chamado Pensador Profundo."
+ },
+ {
+  "id": "mc-nerd-051",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual carro vira máquina do tempo em De Volta para o Futuro?",
+  "alternativas": [
+   "Ferrari",
+   "Mustang",
+   "DeLorean",
+   "Cadillac"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-052",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "A quantas milhas por hora o DeLorean precisa chegar para viajar no tempo?",
+  "alternativas": [
+   "66",
+   "88",
+   "99",
+   "100"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-053",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a cidade de Marty McFly em De Volta para o Futuro?",
+  "alternativas": [
+   "Springfield",
+   "Hill Valley",
+   "Sunnydale",
+   "Riverdale"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-054",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o personagem de Keanu Reeves em Matrix?",
+  "alternativas": [
+   "Neo",
+   "Morpheus",
+   "Trinity",
+   "Cypher"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-055",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da nave do capitão Kirk em Star Trek?",
+  "alternativas": [
+   "Voyager",
+   "Discovery",
+   "Defiant",
+   "Enterprise"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-056",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o planeta natal do Sr. Spock?",
+  "alternativas": [
+   "Marte",
+   "Romulus",
+   "Vulcano",
+   "Kronos"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-057",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano estreou a série original de Star Trek?",
+  "alternativas": [
+   "1959",
+   "1972",
+   "1966",
+   "1977"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-058",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator interpretou o Sr. Spock na série original?",
+  "alternativas": [
+   "William Shatner",
+   "Leonard Nimoy",
+   "DeForest Kelley",
+   "Patrick Stewart"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-059",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Quem dirigiu O Exterminador do Futuro, em 1984?",
+  "alternativas": [
+   "James Cameron",
+   "Ridley Scott",
+   "Steven Spielberg",
+   "John Carpenter"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-060",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual ator interpretou o Exterminador do Futuro?",
+  "alternativas": [
+   "Sylvester Stallone",
+   "Bruce Willis",
+   "Jean-Claude Van Damme",
+   "Arnold Schwarzenegger"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-061",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é a inteligência artificial vilã do Exterminador do Futuro?",
+  "alternativas": [
+   "HAL 9000",
+   "Ultron",
+   "GLaDOS",
+   "Skynet"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-062",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual atriz interpretou Ripley em Alien?",
+  "alternativas": [
+   "Linda Hamilton",
+   "Jodie Foster",
+   "Sigourney Weaver",
+   "Uma Thurman"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-063",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano estreou o primeiro filme Alien?",
+  "alternativas": [
+   "1977",
+   "1979",
+   "1982",
+   "1986"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-064",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Quem escreveu o livro que deu origem a Jurassic Park?",
+  "alternativas": [
+   "Michael Crichton",
+   "Stephen King",
+   "Dan Brown",
+   "Isaac Asimov"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-065",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual ilha fica o parque do primeiro Jurassic Park?",
+  "alternativas": [
+   "Isla Nublar",
+   "Isla Sorna",
+   "Ilha da Caveira",
+   "Ilha Mística"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-066",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Quem escreveu o livro que inspirou Blade Runner?",
+  "alternativas": [
+   "Isaac Asimov",
+   "William Gibson",
+   "Arthur C. Clarke",
+   "Philip K. Dick"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-067",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a máquina do tempo azul de Doctor Who?",
+  "alternativas": [
+   "Nautilus",
+   "Enterprise",
+   "TARDIS",
+   "Millennium Falcon"
+  ],
+  "correta": 2,
+  "curiosidade": "Por fora parece uma cabine de polícia britânica."
+ },
+ {
+  "id": "mc-nerd-068",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Quais vilões robóticos de Doctor Who gritam \"Exterminar\"?",
+  "alternativas": [
+   "Cybermen",
+   "Daleks",
+   "Anjos Chorões",
+   "Klingons"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-069",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual raposa de nove caudas vive dentro de Naruto?",
+  "alternativas": [
+   "Shukaku",
+   "Kurama",
+   "Itachi",
+   "Madara"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-070",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "De qual vila ninja Naruto faz parte?",
+  "alternativas": [
+   "Konoha",
+   "Suna",
+   "Kiri",
+   "Kumo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-071",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Quantas esferas do dragão existem em Dragon Ball?",
+  "alternativas": [
+   "Cinco",
+   "Seis",
+   "Nove",
+   "Sete"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-072",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é a raça guerreira de Goku?",
+  "alternativas": [
+   "Namekuseijin",
+   "Majin",
+   "Saiyajin",
+   "Terráqueo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-073",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou Dragon Ball?",
+  "alternativas": [
+   "Masashi Kishimoto",
+   "Eiichiro Oda",
+   "Akira Toriyama",
+   "Osamu Tezuka"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-074",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual cavaleiro de Pégaso é o protagonista dos Cavaleiros do Zodíaco?",
+  "alternativas": [
+   "Shiryu",
+   "Seiya",
+   "Hyoga",
+   "Shun"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-075",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual deusa os Cavaleiros do Zodíaco protegem?",
+  "alternativas": [
+   "Atena",
+   "Afrodite",
+   "Hera",
+   "Ártemis"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-076",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama o protagonista do anime Pokémon?",
+  "alternativas": [
+   "Gary",
+   "Brock",
+   "Misty",
+   "Ash"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-077",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual equipe de vilões tem Jessie e James no anime Pokémon?",
+  "alternativas": [
+   "Equipe Magma",
+   "Equipe Aqua",
+   "Equipe Plasma",
+   "Equipe Rocket"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-078",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o Pokémon inicial de fogo da primeira geração?",
+  "alternativas": [
+   "Squirtle",
+   "Bulbasaur",
+   "Charmander",
+   "Pidgey"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-079",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da gata conselheira de Sailor Moon?",
+  "alternativas": [
+   "Mimi",
+   "Luna",
+   "Nina",
+   "Lara"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-080",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do deus da morte que acompanha Light em Death Note?",
+  "alternativas": [
+   "Ryuk",
+   "Rem",
+   "Near",
+   "Misa"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-081",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é a fruta preferida do Ryuk em Death Note?",
+  "alternativas": [
+   "Maçã",
+   "Banana",
+   "Uva",
+   "Pera"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-082",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual estúdio japonês fez A Viagem de Chihiro?",
+  "alternativas": [
+   "Toei",
+   "Madhouse",
+   "Pixar",
+   "Ghibli"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-083",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Quem conduz a história para os jogadores em uma mesa de D&D?",
+  "alternativas": [
+   "O Bardo",
+   "O Ladino",
+   "O Mestre",
+   "O Escudeiro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-084",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "No dado de vinte lados, qual resultado costuma ser acerto crítico?",
+  "alternativas": [
+   "1",
+   "20",
+   "10",
+   "15"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-085",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano foi lançado Dungeons & Dragons?",
+  "alternativas": [
+   "1968",
+   "1974",
+   "1980",
+   "1985"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-086",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual classe de D&D lança magias e usa um grimório?",
+  "alternativas": [
+   "Mago",
+   "Bárbaro",
+   "Guerreiro",
+   "Ladino"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-087",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual monstro de D&D flutua e tem um grande olho central?",
+  "alternativas": [
+   "Mind Flayer",
+   "Cubo gelatinoso",
+   "Owlbear",
+   "Beholder"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-088",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual monstro de D&D dá nome ao da primeira temporada de Stranger Things?",
+  "alternativas": [
+   "Beholder",
+   "Tarrasque",
+   "Demogorgon",
+   "Mind Flayer"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-089",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual marca de waffles Eleven adora em Stranger Things?",
+  "alternativas": [
+   "Nutella",
+   "Oreo",
+   "Eggo",
+   "Pop-Tarts"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-090",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Que bicho Sheldon coloca no jokenpô, junto com Spock?",
+  "alternativas": [
+   "Cobra",
+   "Lagarto",
+   "Sapo",
+   "Aranha"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-091",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual animal é o símbolo da Casa Stark?",
+  "alternativas": [
+   "Lobo",
+   "Leão",
+   "Dragão",
+   "Veado"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-092",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome de um dos dragões de Daenerys?",
+  "alternativas": [
+   "Smaug",
+   "Falkor",
+   "Banguela",
+   "Drogon"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-093",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do protagonista da série O Mandaloriano?",
+  "alternativas": [
+   "Boba Fett",
+   "Jango Fett",
+   "Cassian Andor",
+   "Din Djarin"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-094",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cidade brasileira acontece a CCXP?",
+  "alternativas": [
+   "Rio de Janeiro",
+   "Belo Horizonte",
+   "São Paulo",
+   "Curitiba"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-095",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Por onde as crianças entram em Nárnia?",
+  "alternativas": [
+   "Pelo espelho",
+   "Pelo guarda-roupa",
+   "Pelo alçapão",
+   "Pelo poço"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-096",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Quem é o amigo ruivo de Harry Potter?",
+  "alternativas": [
+   "Rony",
+   "Draco",
+   "Neville",
+   "Hagrid"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-097",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Quem é o guarda-caça gigante de Hogwarts?",
+  "alternativas": [
+   "Hagrid",
+   "Dumbledore",
+   "Snape",
+   "Filch"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-098",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual herói da DC é o homem mais rápido do mundo?",
+  "alternativas": [
+   "Aquaman",
+   "Lanterna Verde",
+   "Ciborgue",
+   "Flash"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-099",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome verdadeiro da Mulher-Gato?",
+  "alternativas": [
+   "Barbara Gordon",
+   "Harleen Quinzel",
+   "Selina Kyle",
+   "Pamela Isley"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-100",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "pergunta": "Qual personagem dos Guardiões da Galáxia só diz \"Eu sou o Groot\"?",
+  "alternativas": [
+   "Rocket",
+   "Groot",
+   "Drax",
+   "Gamora"
+  ],
+  "correta": 1
+ }
+]

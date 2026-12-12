@@ -1,0 +1,458 @@
+[
+ {
+  "id": "tp-jogos-001",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "tema": "Jogo",
+  "pistas": [
+   "Peças que caem",
+   "Quatro quadradinhos",
+   "Criado na Rússia"
+  ],
+  "resposta": "Tetris",
+  "aceitas": []
+ },
+ {
+  "id": "tp-jogos-002",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "tema": "Personagem",
+  "pistas": [
+   "Muito veloz",
+   "Anéis dourados",
+   "Ouriço azul"
+  ],
+  "resposta": "Sonic",
+  "aceitas": [
+   "Sonic the Hedgehog"
+  ]
+ },
+ {
+  "id": "tp-jogos-003",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "tema": "Personagem",
+  "pistas": [
+   "Come pontinhos",
+   "Foge de fantasmas",
+   "Amarelo e redondo"
+  ],
+  "resposta": "Pac-Man",
+  "aceitas": [
+   "pacman",
+   "pac man"
+  ]
+ },
+ {
+  "id": "tp-jogos-004",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "tema": "Personagem",
+  "pistas": [
+   "Herói de Hyrule",
+   "Túnica verde",
+   "Espada Mestra"
+  ],
+  "resposta": "Link",
+  "aceitas": []
+ },
+ {
+  "id": "tp-jogos-005",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "tema": "Personagem",
+  "pistas": [
+   "Irmão encanador",
+   "Veste verde",
+   "Letra L no boné"
+  ],
+  "resposta": "Luigi",
+  "aceitas": []
+ },
+ {
+  "id": "tp-jogos-006",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "tema": "Personagem",
+  "pistas": [
+   "Rei dos Koopas",
+   "Casco com espinhos",
+   "Rapta Peach"
+  ],
+  "resposta": "Bowser",
+  "aceitas": [
+   "rei koopa"
+  ]
+ },
+ {
+  "id": "tp-jogos-007",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "tema": "Personagem",
+  "pistas": [
+   "Gorila",
+   "Gravata vermelha",
+   "Adora bananas"
+  ],
+  "resposta": "Donkey Kong",
+  "aceitas": [
+   "dk"
+  ]
+ },
+ {
+  "id": "tp-jogos-008",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "tema": "Personagem",
+  "pistas": [
+   "Rosa e redondo",
+   "Engole inimigos",
+   "Copia poderes"
+  ],
+  "resposta": "Kirby",
+  "aceitas": []
+ },
+ {
+  "id": "tp-jogos-009",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "tema": "Personagem",
+  "pistas": [
+   "Soldado espacial",
+   "Armadura verde",
+   "Herói de Halo"
+  ],
+  "resposta": "Master Chief",
+  "aceitas": [
+   "chefe master"
+  ]
+ },
+ {
+  "id": "tp-jogos-010",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "tema": "Personagem",
+  "pistas": [
+   "Dinossauro verde",
+   "Língua comprida",
+   "Amigo de Mario"
+  ],
+  "resposta": "Yoshi",
+  "aceitas": []
+ },
+ {
+  "id": "tp-jogos-011",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "tema": "Personagem",
+  "pistas": [
+   "Arqueóloga",
+   "Duas pistolas",
+   "Tomb Raider"
+  ],
+  "resposta": "Lara Croft",
+  "aceitas": [
+   "lara"
+  ]
+ },
+ {
+  "id": "tp-jogos-012",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "tema": "Personagem",
+  "pistas": [
+   "Marsupial laranja",
+   "Gira como furacão",
+   "Frutas Wumpa"
+  ],
+  "resposta": "Crash Bandicoot",
+  "aceitas": [
+   "crash"
+  ]
+ },
+ {
+  "id": "tp-jogos-013",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "tema": "Jogo",
+  "pistas": [
+   "Mundo de blocos",
+   "Cavar e construir",
+   "Tem Creeper"
+  ],
+  "resposta": "Minecraft",
+  "aceitas": []
+ },
+ {
+  "id": "tp-jogos-014",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "tema": "Jogo",
+  "pistas": [
+   "Casas e famílias",
+   "Língua inventada",
+   "Cristal verde"
+  ],
+  "resposta": "The Sims",
+  "aceitas": [
+   "sims",
+   "os sims"
+  ]
+ },
+ {
+  "id": "tp-jogos-015",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "tema": "Jogo",
+  "pistas": [
+   "Impostor",
+   "Tarefas na nave",
+   "Votação"
+  ],
+  "resposta": "Among Us",
+  "aceitas": [
+   "amongus"
+  ]
+ },
+ {
+  "id": "tp-jogos-016",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "tema": "Jogo",
+  "pistas": [
+   "Ilha com cem jogadores",
+   "Construir muros",
+   "Epic Games"
+  ],
+  "resposta": "Fortnite",
+  "aceitas": []
+ },
+ {
+  "id": "tp-jogos-017",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "tema": "Jogo",
+  "pistas": [
+   "Doces coloridos",
+   "Combinar três",
+   "Saga"
+  ],
+  "resposta": "Candy Crush",
+  "aceitas": [
+   "candy crush saga"
+  ]
+ },
+ {
+  "id": "tp-jogos-018",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "tema": "Jogo",
+  "pistas": [
+   "Estilingue",
+   "Porcos verdes",
+   "Pássaros bravos"
+  ],
+  "resposta": "Angry Birds",
+  "aceitas": []
+ },
+ {
+  "id": "tp-jogos-019",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "tema": "Objeto",
+  "pistas": [
+   "Alavanca",
+   "Fliperama",
+   "Controla o personagem"
+  ],
+  "resposta": "Joystick",
+  "aceitas": [
+   "manete"
+  ]
+ },
+ {
+  "id": "tp-jogos-020",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "tema": "Objeto",
+  "pistas": [
+   "Seis faces",
+   "Camadas giratórias",
+   "Inventor húngaro"
+  ],
+  "resposta": "Cubo mágico",
+  "aceitas": [
+   "cubo de rubik",
+   "cubo rubik"
+  ]
+ },
+ {
+  "id": "tp-jogos-021",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "tema": "Objeto",
+  "pistas": [
+   "Peças com pontos",
+   "Vinte e oito",
+   "Tem carroça"
+  ],
+  "resposta": "Dominó",
+  "aceitas": [
+   "domino"
+  ]
+ },
+ {
+  "id": "tp-jogos-022",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "tema": "Jogo",
+  "pistas": [
+   "Cartas coloridas",
+   "Quatro cores",
+   "Grita-se o nome"
+  ],
+  "resposta": "UNO",
+  "aceitas": [
+   "uno"
+  ]
+ },
+ {
+  "id": "tp-jogos-023",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "tema": "Jogo",
+  "pistas": [
+   "Tabuleiro quadriculado",
+   "Capturar pulando",
+   "Peça vira dama"
+  ],
+  "resposta": "Damas",
+  "aceitas": [
+   "jogo de damas"
+  ]
+ },
+ {
+  "id": "tp-jogos-024",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "tema": "Jogo",
+  "pistas": [
+   "Compra de ruas",
+   "Dinheiro de mentirinha",
+   "Cadeia e sorte"
+  ],
+  "resposta": "Banco Imobiliário",
+  "aceitas": [
+   "monopoly",
+   "banco imobiliario"
+  ]
+ },
+ {
+  "id": "tp-jogos-025",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "tema": "Jogo",
+  "pistas": [
+   "Conquista de territórios",
+   "Exércitos e dados",
+   "Cartas de objetivo"
+  ],
+  "resposta": "War",
+  "aceitas": []
+ },
+ {
+  "id": "tp-jogos-026",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "tema": "Marca",
+  "pistas": [
+   "Japonesa",
+   "Começou com baralhos",
+   "Criou o Switch"
+  ],
+  "resposta": "Nintendo",
+  "aceitas": []
+ },
+ {
+  "id": "tp-jogos-027",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "tema": "Marca",
+  "pistas": [
+   "Japonesa",
+   "Mega Drive",
+   "Rival da Nintendo"
+  ],
+  "resposta": "Sega",
+  "aceitas": []
+ },
+ {
+  "id": "tp-jogos-028",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "tema": "Marca",
+  "pistas": [
+   "Americana",
+   "Criou o Pong",
+   "Console 2600"
+  ],
+  "resposta": "Atari",
+  "aceitas": []
+ },
+ {
+  "id": "tp-jogos-029",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "tema": "Marca",
+  "pistas": [
+   "Brasileira",
+   "Master System",
+   "Mega Drive no Brasil"
+  ],
+  "resposta": "Tectoy",
+  "aceitas": []
+ },
+ {
+  "id": "tp-jogos-030",
+  "tipo": "pistas",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "tema": "Jogo",
+  "pistas": [
+   "Cartas de baralho",
+   "Dois baralhos",
+   "Trincas e sequências"
+  ],
+  "resposta": "Buraco",
+  "aceitas": []
+ }
+]

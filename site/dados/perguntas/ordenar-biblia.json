@@ -1,0 +1,287 @@
+[
+ {
+  "id": "or-biblia-001",
+  "tipo": "ordenar",
+  "categoria": "biblia",
+  "dificuldade": "facil",
+  "enunciado": "Na ordem em que aparecem na Bíblia.",
+  "itens": [
+   "Gênesis",
+   "Êxodo",
+   "Salmos",
+   "Isaías"
+  ],
+  "valores": [
+   "Origem do mundo",
+   "Saída do Egito",
+   "Cânticos e orações",
+   "Livro de profeta"
+  ]
+ },
+ {
+  "id": "or-biblia-002",
+  "tipo": "ordenar",
+  "categoria": "biblia",
+  "dificuldade": "facil",
+  "enunciado": "Na ordem em que aparecem na Bíblia.",
+  "itens": [
+   "Mateus",
+   "Atos",
+   "Romanos",
+   "Apocalipse"
+  ],
+  "valores": [
+   "Abre o Novo Testamento",
+   "Início da Igreja",
+   "Carta de Paulo",
+   "Fecha a Bíblia"
+  ]
+ },
+ {
+  "id": "or-biblia-003",
+  "tipo": "ordenar",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "enunciado": "Na ordem em que Deus criou, em Gênesis 1.",
+  "itens": [
+   "A luz",
+   "As plantas",
+   "O Sol e a Lua",
+   "Os seres humanos"
+  ],
+  "valores": [
+   "Primeiro dia",
+   "Terceiro dia",
+   "Quarto dia",
+   "Sexto dia"
+  ]
+ },
+ {
+  "id": "or-biblia-004",
+  "tipo": "ordenar",
+  "categoria": "biblia",
+  "dificuldade": "dificil",
+  "enunciado": "Pela ordem das pragas do Egito.",
+  "itens": [
+   "Água em sangue",
+   "Rãs",
+   "Gafanhotos",
+   "Trevas"
+  ],
+  "valores": [
+   "1ª praga",
+   "2ª praga",
+   "8ª praga",
+   "9ª praga"
+  ]
+ },
+ {
+  "id": "or-biblia-005",
+  "tipo": "ordenar",
+  "categoria": "biblia",
+  "dificuldade": "facil",
+  "enunciado": "Pela ordem em que aparecem na história.",
+  "itens": [
+   "Adão",
+   "Noé",
+   "Abraão",
+   "Moisés"
+  ],
+  "valores": [
+   "Criação",
+   "Dilúvio",
+   "Chamado a Canaã",
+   "Êxodo"
+  ]
+ },
+ {
+  "id": "or-biblia-006",
+  "tipo": "ordenar",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente, na família.",
+  "itens": [
+   "Abraão",
+   "Isaque",
+   "Jacó",
+   "José"
+  ],
+  "valores": [
+   "Pai",
+   "Filho",
+   "Neto",
+   "Bisneto"
+  ]
+ },
+ {
+  "id": "or-biblia-007",
+  "tipo": "ordenar",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "enunciado": "Pela ordem dos reis de Israel e Judá.",
+  "itens": [
+   "Saul",
+   "Davi",
+   "Salomão",
+   "Roboão"
+  ],
+  "valores": [
+   "Primeiro rei",
+   "Segundo rei",
+   "Terceiro rei",
+   "Reino dividido"
+  ]
+ },
+ {
+  "id": "or-biblia-008",
+  "tipo": "ordenar",
+  "categoria": "biblia",
+  "dificuldade": "facil",
+  "enunciado": "Pela ordem dos fatos da vida de Jesus.",
+  "itens": [
+   "Nasce em Belém",
+   "É batizado no Jordão",
+   "Entra em Jerusalém",
+   "Ressuscita"
+  ],
+  "valores": [
+   "Natal",
+   "Início do ministério",
+   "Semana da Páscoa",
+   "Terceiro dia"
+  ]
+ },
+ {
+  "id": "or-biblia-009",
+  "tipo": "ordenar",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "enunciado": "Pela ordem da história de Jonas.",
+  "itens": [
+   "Foge de barco",
+   "Tempestade no mar",
+   "Dentro do peixe",
+   "Prega em Nínive"
+  ],
+  "valores": [
+   "Jonas 1, início",
+   "Jonas 1, mar",
+   "Jonas 1 e 2",
+   "Jonas 3"
+  ]
+ },
+ {
+  "id": "or-biblia-010",
+  "tipo": "ordenar",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "enunciado": "Pela ordem dos fatos do livro de Êxodo.",
+  "itens": [
+   "Pragas no Egito",
+   "Travessia do mar",
+   "Maná no deserto",
+   "Dez Mandamentos"
+  ],
+  "valores": [
+   "Êxodo 7 a 12",
+   "Êxodo 14",
+   "Êxodo 16",
+   "Êxodo 20"
+  ]
+ },
+ {
+  "id": "or-biblia-011",
+  "tipo": "ordenar",
+  "categoria": "biblia",
+  "dificuldade": "dificil",
+  "enunciado": "Pela ordem de nascimento dos filhos de Jacó e Lia.",
+  "itens": [
+   "Rúben",
+   "Simeão",
+   "Levi",
+   "Judá"
+  ],
+  "valores": [
+   "Primeiro filho",
+   "Segundo filho",
+   "Terceiro filho",
+   "Quarto filho"
+  ]
+ },
+ {
+  "id": "or-biblia-012",
+  "tipo": "ordenar",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "enunciado": "Na ordem dos cinco primeiros livros da Bíblia.",
+  "itens": [
+   "Gênesis",
+   "Êxodo",
+   "Levítico",
+   "Números"
+  ],
+  "valores": [
+   "Origens",
+   "Saída do Egito",
+   "Leis dos sacerdotes",
+   "Anos no deserto"
+  ]
+ },
+ {
+  "id": "or-biblia-013",
+  "tipo": "ordenar",
+  "categoria": "biblia",
+  "dificuldade": "facil",
+  "enunciado": "Na ordem dos Evangelhos, no Novo Testamento.",
+  "itens": [
+   "Mateus",
+   "Marcos",
+   "Lucas",
+   "João"
+  ],
+  "valores": [
+   "Primeiro",
+   "Segundo",
+   "Terceiro",
+   "Quarto"
+  ]
+ },
+ {
+  "id": "or-biblia-014",
+  "tipo": "ordenar",
+  "categoria": "biblia",
+  "dificuldade": "dificil",
+  "enunciado": "Na ordem dos livros históricos.",
+  "itens": [
+   "Josué",
+   "Juízes",
+   "Rute",
+   "1 Samuel"
+  ],
+  "valores": [
+   "Entrada em Canaã",
+   "Tempo dos juízes",
+   "Moabita em Belém",
+   "Primeiro rei"
+  ]
+ },
+ {
+  "id": "or-biblia-015",
+  "tipo": "ordenar",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "enunciado": "Pela ordem das viagens de Paulo em Atos.",
+  "itens": [
+   "Conversão em Damasco",
+   "Primeira viagem",
+   "Naufrágio em Malta",
+   "Chegada a Roma"
+  ],
+  "valores": [
+   "Atos 9",
+   "Atos 13",
+   "Atos 27",
+   "Atos 28"
+  ]
+ }
+]

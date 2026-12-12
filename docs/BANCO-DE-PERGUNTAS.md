@@ -102,8 +102,13 @@ da estimativa, aqui vale ano e número que se sabe de cor: quem não sabe chega 
 | ordenar | mundo 30, brasil 30, ciencia 30, cultura-pop 15, esportes 15, tecnologia 15, curiosidades 15 |
 | estimativa | brasil 25, mundo 30, ciencia 35, curiosidades 30, esportes 15, comida 15 |
 | logica | gerais 300, portugues 35, curiosidades 35 |
+| temas novos (dez/2026) | nerd, jogos, biblia e fitness: multipla 100, vf 50, pistas 30, ordenar 15, estimativa 10 cada |
 | pensou | gerais 150 |
 | bomba | gerais 150 |
+
+Na **Bíblia**, só o que o texto diz: nada de doutrina, nada que divida católicos e
+evangélicos (total de livros, livros que só uma tradição aceita). No **Fitness**, nada de
+conselho de saúde ou dieta, nem fato discutido pela ciência.
 
 Cuidado redobrado em **cultura pop, música e esportes**: só fatos consagrados e datados
 (ex.: "Quem venceu a Copa de 2002?"), nunca "atual", "último" ou "mais recente".

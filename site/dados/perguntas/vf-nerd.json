@@ -1,0 +1,427 @@
+[
+  {
+    "id": "vf-nerd-001",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "Em O Império Contra-Ataca, Luke Skywalker perde uma das mãos num duelo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-002",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "Luke Skywalker é filho de Han Solo.",
+    "verdadeiro": false,
+    "explicacao": "Luke é filho de Anakin Skywalker, que se tornou Darth Vader."
+  },
+  {
+    "id": "vf-nerd-003",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "dificil",
+    "afirmacao": "O sabre de luz de Mace Windu é roxo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-004",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "dificil",
+    "afirmacao": "O planeta natal de Chewbacca é Tatooine.",
+    "verdadeiro": false,
+    "explicacao": "Chewbacca vem de Kashyyyk, o planeta dos wookiees."
+  },
+  {
+    "id": "vf-nerd-005",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "Han Solo é congelado em carbonita em Star Wars.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-006",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "Obi-Wan Kenobi usa um sabre de luz vermelho.",
+    "verdadeiro": false,
+    "explicacao": "O sabre de Obi-Wan é azul."
+  },
+  {
+    "id": "vf-nerd-007",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "Em O Hobbit, Bilbo viaja com treze anões.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-008",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "No Senhor dos Anéis, Frodo é um anão.",
+    "verdadeiro": false,
+    "explicacao": "Frodo é um hobbit."
+  },
+  {
+    "id": "vf-nerd-009",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "Hogwarts tem quatro casas.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-010",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "No Senhor dos Anéis, Gimli é um elfo.",
+    "verdadeiro": false,
+    "explicacao": "Gimli é um anão."
+  },
+  {
+    "id": "vf-nerd-011",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "dificil",
+    "afirmacao": "No quadribol, são usadas quatro bolas.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-012",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "Hagrid é o diretor de Hogwarts durante a maior parte da história.",
+    "verdadeiro": false,
+    "explicacao": "O diretor é Dumbledore. Hagrid é o guarda-caça."
+  },
+  {
+    "id": "vf-nerd-013",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "A Mulher-Maravilha é uma princesa amazona.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-014",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "Harry, Rony e Hermione pertencem à casa Corvinal.",
+    "verdadeiro": false,
+    "explicacao": "Os três são da Grifinória."
+  },
+  {
+    "id": "vf-nerd-015",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "O Flash é famoso pela supervelocidade.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-016",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "O Flash ganhou seus poderes depois de uma picada de aranha.",
+    "verdadeiro": false,
+    "explicacao": "Barry Allen foi atingido por um raio e produtos químicos."
+  },
+  {
+    "id": "vf-nerd-017",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "Lex Luthor é inimigo do Super-Homem.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-018",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "O Pantera Negra é o rei de Genosha.",
+    "verdadeiro": false,
+    "explicacao": "Ele é o rei de Wakanda."
+  },
+  {
+    "id": "vf-nerd-019",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "Thanos coleta as Joias do Infinito nos filmes da Marvel.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-020",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "O Professor Xavier é o grande vilão dos X-Men.",
+    "verdadeiro": false,
+    "explicacao": "Ele é o fundador e mentor dos X-Men."
+  },
+  {
+    "id": "vf-nerd-021",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "O Professor Xavier, dos X-Men, é telepata.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-022",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "Em Naruto, Sasuke é o irmão mais velho de Naruto.",
+    "verdadeiro": false,
+    "explicacao": "Sasuke é um colega de time, sem parentesco com Naruto."
+  },
+  {
+    "id": "vf-nerd-023",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "Em Naruto, o grande sonho do herói é se tornar Hokage.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-024",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "Em Pokémon, a líder de ginásio Misty usa Pokémon de fogo.",
+    "verdadeiro": false,
+    "explicacao": "Misty é especialista em Pokémon de água."
+  },
+  {
+    "id": "vf-nerd-025",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "Em One Piece, Luffy quer ser o Rei dos Piratas.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-026",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "Em Death Note, o caderno pertence a um anjo.",
+    "verdadeiro": false,
+    "explicacao": "O caderno pertence a um deus da morte, o Ryuk."
+  },
+  {
+    "id": "vf-nerd-027",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "Em Death Note, quem tem o nome escrito no caderno morre.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-028",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "Isaac Asimov escreveu o livro Duna.",
+    "verdadeiro": false,
+    "explicacao": "Duna foi escrito por Frank Herbert."
+  },
+  {
+    "id": "vf-nerd-029",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "dificil",
+    "afirmacao": "Em Duna, a especiaria mais valiosa se chama melange.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-030",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "Júlio Verne escreveu A Guerra dos Mundos.",
+    "verdadeiro": false,
+    "explicacao": "A Guerra dos Mundos é de H. G. Wells."
+  },
+  {
+    "id": "vf-nerd-031",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "Júlio Verne era um escritor francês.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-032",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "O dado de vinte lados de D&D se chama d12.",
+    "verdadeiro": false,
+    "explicacao": "O dado de vinte lados é o d20."
+  },
+  {
+    "id": "vf-nerd-033",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "Isaac Asimov escreveu a série Fundação.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-034",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "O Doutor, de Doctor Who, viaja no tempo em um DeLorean.",
+    "verdadeiro": false,
+    "explicacao": "Ele viaja na TARDIS, que parece uma cabine azul."
+  },
+  {
+    "id": "vf-nerd-035",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "Em D&D, usa-se um dado de vinte lados.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-036",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "O capitão Kirk comanda a nave Millennium Falcon.",
+    "verdadeiro": false,
+    "explicacao": "Kirk comanda a Enterprise. A Millennium Falcon é de Star Wars."
+  },
+  {
+    "id": "vf-nerd-037",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "Boba Fett é um caçador de recompensas em Star Wars.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-038",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "A nave do filme Alien se chama Enterprise.",
+    "verdadeiro": false,
+    "explicacao": "A nave se chama Nostromo."
+  },
+  {
+    "id": "vf-nerd-039",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "A TARDIS, de Doctor Who, é maior por dentro do que por fora.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-040",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "Em Game of Thrones, o símbolo da Casa Targaryen é um lobo.",
+    "verdadeiro": false,
+    "explicacao": "O símbolo dos Targaryen é um dragão. O lobo é dos Stark."
+  },
+  {
+    "id": "vf-nerd-041",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "O Sr. Spock, de Star Trek, é meio humano e meio vulcano.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-042",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "O Tiranossauro Rex de Jurassic Park é um dinossauro herbívoro.",
+    "verdadeiro": false,
+    "explicacao": "O T-Rex era carnívoro."
+  },
+  {
+    "id": "vf-nerd-043",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "dificil",
+    "afirmacao": "O cachorro do Doc Brown, em De Volta para o Futuro, se chama Einstein.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-044",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "facil",
+    "afirmacao": "Em Matrix, Morpheus é o vilão que persegue Neo.",
+    "verdadeiro": false,
+    "explicacao": "Morpheus é o mentor de Neo. O vilão é o Agente Smith."
+  },
+  {
+    "id": "vf-nerd-045",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "Em Stranger Things, os garotos jogam Dungeons & Dragons.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-046",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "A Viúva Negra faz parte dos X-Men.",
+    "verdadeiro": false,
+    "explicacao": "Ela é uma das Vingadoras."
+  },
+  {
+    "id": "vf-nerd-047",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "O Aquaman governa o reino de Atlântida.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-048",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "media",
+    "afirmacao": "A Sailor Moon luta em nome do Sol.",
+    "verdadeiro": false,
+    "explicacao": "Ela luta em nome da Lua."
+  },
+  {
+    "id": "vf-nerd-049",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "dificil",
+    "afirmacao": "Em Matrix, Neo escolhe tomar a pílula vermelha.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-nerd-050",
+    "tipo": "vf",
+    "categoria": "nerd",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra cosplay foi criada na Itália.",
+    "verdadeiro": false,
+    "explicacao": "O termo nasceu no Japão, nos anos 1980."
+  }
+]

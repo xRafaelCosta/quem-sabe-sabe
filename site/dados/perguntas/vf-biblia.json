@@ -1,0 +1,427 @@
+[
+  {
+    "id": "vf-biblia-001",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "afirmacao": "Noé levou animais para dentro da arca.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-002",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "afirmacao": "Davi era pastor de ovelhas antes de ser rei.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-003",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "afirmacao": "Jesus nasceu em Belém.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-004",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "afirmacao": "Jesus escolheu doze apóstolos.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-005",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Jonas pregou em Nínive depois de ser lançado à praia pelo grande peixe.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-006",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "afirmacao": "O livro de Gênesis conta a criação do mundo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-007",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "O rei Salomão construiu o Templo em Jerusalém.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-008",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Jacó teve doze filhos homens.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-009",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "afirmacao": "José, filho de Jacó, foi vendido pelos irmãos e levado ao Egito.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-010",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Daniel passou uma noite na cova dos leões sem sofrer dano.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-011",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "O apóstolo André era irmão de Simão Pedro.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-012",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Jesus transformou água em vinho numa festa de casamento em Caná.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-013",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "O apóstolo Paulo também era chamado de Saulo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-014",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "afirmacao": "O Apocalipse é o último livro da Bíblia.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-015",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "O livro de Salmos reúne 150 salmos.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-016",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "O profeta Elias foi levado ao céu num carro de fogo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-017",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Adão e Eva tiveram um filho chamado Sete.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-018",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "afirmacao": "O povo de Israel atravessou o mar Vermelho a pé.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-019",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "A rainha Ester era judia.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-020",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "afirmacao": "Jesus foi batizado no rio Jordão.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-021",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "As muralhas de Jericó caíram depois que o povo deu voltas ao redor da cidade.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-022",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Rute era viúva e foi viver em Belém com a sogra Noemi.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-023",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "afirmacao": "O povo de Israel foi alimentado com maná no deserto.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-024",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Noé tinha três filhos: Sem, Cam e Jafé.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-025",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Jesus passou a infância em Nazaré, na Galileia.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-026",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Moisés abriu o mar Vermelho com uma espada.",
+    "verdadeiro": false,
+    "explicacao": "Ele estendeu a mão sobre o mar, por ordem de Deus."
+  },
+  {
+    "id": "vf-biblia-027",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "afirmacao": "Davi enfrentou Golias armado apenas com uma espada.",
+    "verdadeiro": false,
+    "explicacao": "Davi usou uma funda e pedras do ribeiro."
+  },
+  {
+    "id": "vf-biblia-028",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "O apóstolo Pedro era cobrador de impostos.",
+    "verdadeiro": false,
+    "explicacao": "Pedro era pescador. O cobrador de impostos era Mateus."
+  },
+  {
+    "id": "vf-biblia-029",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Judas traiu Jesus por quinze moedas de prata.",
+    "verdadeiro": false,
+    "explicacao": "Foram trinta moedas de prata."
+  },
+  {
+    "id": "vf-biblia-030",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "afirmacao": "A força de Sansão estava na sua espada.",
+    "verdadeiro": false,
+    "explicacao": "Estava nos cabelos longos, que ele nunca cortou."
+  },
+  {
+    "id": "vf-biblia-031",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Abraão era filho de Noé.",
+    "verdadeiro": false,
+    "explicacao": "Abraão era descendente de Sem, filho de Noé, muitas gerações depois."
+  },
+  {
+    "id": "vf-biblia-032",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "afirmacao": "Moisés recebeu os Dez Mandamentos no monte Carmelo.",
+    "verdadeiro": false,
+    "explicacao": "Foi no monte Sinai."
+  },
+  {
+    "id": "vf-biblia-033",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Caim era o irmão mais novo de Abel.",
+    "verdadeiro": false,
+    "explicacao": "Caim era o mais velho."
+  },
+  {
+    "id": "vf-biblia-034",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Salomão foi o primeiro rei de Israel.",
+    "verdadeiro": false,
+    "explicacao": "O primeiro rei foi Saul."
+  },
+  {
+    "id": "vf-biblia-035",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "afirmacao": "Jesus escolheu sete apóstolos.",
+    "verdadeiro": false,
+    "explicacao": "Foram doze."
+  },
+  {
+    "id": "vf-biblia-036",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "José do Egito era o filho mais velho de Jacó.",
+    "verdadeiro": false,
+    "explicacao": "O mais velho era Rúben."
+  },
+  {
+    "id": "vf-biblia-037",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Os magos levaram ouro, prata e mirra a Jesus.",
+    "verdadeiro": false,
+    "explicacao": "Levaram ouro, incenso e mirra."
+  },
+  {
+    "id": "vf-biblia-038",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Paulo foi um dos doze discípulos que acompanharam Jesus na Galileia.",
+    "verdadeiro": false,
+    "explicacao": "Paulo se converteu depois, no caminho para Damasco."
+  },
+  {
+    "id": "vf-biblia-039",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Êxodo é o terceiro livro da Bíblia.",
+    "verdadeiro": false,
+    "explicacao": "Êxodo é o segundo, depois de Gênesis."
+  },
+  {
+    "id": "vf-biblia-040",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "A cidade de Nínive, para onde Jonas foi enviado, ficava no Egito.",
+    "verdadeiro": false,
+    "explicacao": "Nínive ficava na Assíria."
+  },
+  {
+    "id": "vf-biblia-041",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Ester foi rainha do Egito.",
+    "verdadeiro": false,
+    "explicacao": "Ester foi rainha da Pérsia."
+  },
+  {
+    "id": "vf-biblia-042",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Zaqueu era pescador no mar da Galileia.",
+    "verdadeiro": false,
+    "explicacao": "Zaqueu era cobrador de impostos em Jericó."
+  },
+  {
+    "id": "vf-biblia-043",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Elias desafiou os profetas de Baal no monte Tabor.",
+    "verdadeiro": false,
+    "explicacao": "O desafio foi no monte Carmelo."
+  },
+  {
+    "id": "vf-biblia-044",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "afirmacao": "Josué liderou o povo na saída do Egito.",
+    "verdadeiro": false,
+    "explicacao": "Quem liderou a saída foi Moisés."
+  },
+  {
+    "id": "vf-biblia-045",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Tomé foi o apóstolo escolhido para ficar no lugar de Judas.",
+    "verdadeiro": false,
+    "explicacao": "O escolhido foi Matias."
+  },
+  {
+    "id": "vf-biblia-046",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "A arca de Noé pousou no monte Sinai.",
+    "verdadeiro": false,
+    "explicacao": "Ela pousou nos montes de Ararate."
+  },
+  {
+    "id": "vf-biblia-047",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Jacó e Esaú eram filhos de Abraão.",
+    "verdadeiro": false,
+    "explicacao": "Eram filhos de Isaque e netos de Abraão."
+  },
+  {
+    "id": "vf-biblia-048",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "afirmacao": "João Batista batizava no rio Nilo.",
+    "verdadeiro": false,
+    "explicacao": "Ele batizava no rio Jordão."
+  },
+  {
+    "id": "vf-biblia-049",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "facil",
+    "afirmacao": "Jesus alimentou a multidão com dez pães e dois peixes.",
+    "verdadeiro": false,
+    "explicacao": "Foram cinco pães e dois peixes."
+  },
+  {
+    "id": "vf-biblia-050",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Sara era a esposa de Isaque.",
+    "verdadeiro": false,
+    "explicacao": "Sara era mãe de Isaque; a esposa dele era Rebeca."
+  }
+]

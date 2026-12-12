@@ -1,0 +1,287 @@
+[
+ {
+  "id": "or-nerd-001",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "facil",
+  "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+  "itens": [
+   "Uma Nova Esperança",
+   "O Império Contra-Ataca",
+   "O Retorno de Jedi",
+   "A Ameaça Fantasma"
+  ],
+  "valores": [
+   "1977",
+   "1980",
+   "1983",
+   "1999"
+  ]
+ },
+ {
+  "id": "or-nerd-002",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+  "itens": [
+   "Pedra Filosofal",
+   "Câmara Secreta",
+   "Prisioneiro de Azkaban",
+   "Cálice de Fogo"
+  ],
+  "valores": [
+   "2001",
+   "2002",
+   "2004",
+   "2005"
+  ]
+ },
+ {
+  "id": "or-nerd-003",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+  "itens": [
+   "A Sociedade do Anel",
+   "As Duas Torres",
+   "O Retorno do Rei",
+   "Uma Jornada Inesperada"
+  ],
+  "valores": [
+   "2001",
+   "2002",
+   "2003",
+   "2012"
+  ]
+ },
+ {
+  "id": "or-nerd-004",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+  "itens": [
+   "Homem de Ferro",
+   "Thor",
+   "Os Vingadores",
+   "Guardiões da Galáxia"
+  ],
+  "valores": [
+   "2008",
+   "2011",
+   "2012",
+   "2014"
+  ]
+ },
+ {
+  "id": "or-nerd-005",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+  "itens": [
+   "Batman, de Tim Burton",
+   "Batman Begins",
+   "O Cavaleiro das Trevas",
+   "Batman, com Pattinson"
+  ],
+  "valores": [
+   "1989",
+   "2005",
+   "2008",
+   "2022"
+  ]
+ },
+ {
+  "id": "or-nerd-006",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+  "itens": [
+   "Homem-Aranha, de Sam Raimi",
+   "O Espetacular Homem-Aranha",
+   "De Volta ao Lar",
+   "Sem Volta para Casa"
+  ],
+  "valores": [
+   "2002",
+   "2012",
+   "2017",
+   "2021"
+  ]
+ },
+ {
+  "id": "or-nerd-007",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Na ordem da história de Star Wars, do mais antigo para o mais recente.",
+  "itens": [
+   "A Ameaça Fantasma",
+   "Ataque dos Clones",
+   "A Vingança dos Sith",
+   "Uma Nova Esperança"
+  ],
+  "valores": [
+   "Episódio I",
+   "Episódio II",
+   "Episódio III",
+   "Episódio IV"
+  ]
+ },
+ {
+  "id": "or-nerd-008",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+  "itens": [
+   "2001: Uma Odisseia no Espaço",
+   "Alien",
+   "Blade Runner",
+   "O Exterminador do Futuro"
+  ],
+  "valores": [
+   "1968",
+   "1979",
+   "1982",
+   "1984"
+  ]
+ },
+ {
+  "id": "or-nerd-009",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+  "itens": [
+   "Matrix",
+   "Avatar",
+   "Interestelar",
+   "Duna"
+  ],
+  "valores": [
+   "1999",
+   "2009",
+   "2014",
+   "2021"
+  ]
+ },
+ {
+  "id": "or-nerd-010",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+  "itens": [
+   "Jurassic Park",
+   "O Mundo Perdido",
+   "Jurassic Park III",
+   "Jurassic World"
+  ],
+  "valores": [
+   "1993",
+   "1997",
+   "2001",
+   "2015"
+  ]
+ },
+ {
+  "id": "or-nerd-011",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "enunciado": "Do mais antigo para o mais recente, pelo início do mangá.",
+  "itens": [
+   "Dragon Ball",
+   "Cavaleiros do Zodíaco",
+   "One Piece",
+   "Death Note"
+  ],
+  "valores": [
+   "1984",
+   "1986",
+   "1997",
+   "2003"
+  ]
+ },
+ {
+  "id": "or-nerd-012",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "enunciado": "Do mais antigo para o mais recente, pela publicação do livro.",
+  "itens": [
+   "Frankenstein",
+   "Viagem ao Centro da Terra",
+   "Vinte Mil Léguas Submarinas",
+   "A Máquina do Tempo"
+  ],
+  "valores": [
+   "1818",
+   "1864",
+   "1870",
+   "1895"
+  ]
+ },
+ {
+  "id": "or-nerd-013",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "enunciado": "Do mais antigo para o mais recente, pela publicação do livro.",
+  "itens": [
+   "1984",
+   "Fahrenheit 451",
+   "Duna",
+   "Guia do Mochileiro das Galáxias"
+  ],
+  "valores": [
+   "1949",
+   "1953",
+   "1965",
+   "1979"
+  ]
+ },
+ {
+  "id": "or-nerd-014",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "enunciado": "Da série mais antiga para a mais nova, pela estreia.",
+  "itens": [
+   "Doctor Who",
+   "Star Trek, série original",
+   "The Big Bang Theory",
+   "Stranger Things"
+  ],
+  "valores": [
+   "1963",
+   "1966",
+   "2007",
+   "2016"
+  ]
+ },
+ {
+  "id": "or-nerd-015",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "enunciado": "Do mais antigo para o mais recente, pela estreia do anime.",
+  "itens": [
+   "Dragon Ball Z",
+   "Sailor Moon",
+   "Pokémon",
+   "Naruto"
+  ],
+  "valores": [
+   "1989",
+   "1992",
+   "1997",
+   "2002"
+  ]
+ }
+]
