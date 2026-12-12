@@ -1,0 +1,684 @@
+[
+ {
+  "id": "em-cultura-pop-001",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🦁👑",
+  "dica": "Filme",
+  "resposta": "O Rei Leão",
+  "aceitas": [
+   "rei leao",
+   "lion king"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-002",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🐠🔍",
+  "dica": "Filme",
+  "resposta": "Procurando Nemo",
+  "aceitas": [
+   "nemo",
+   "procurando o nemo"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-003",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "⛄👸",
+  "dica": "Filme",
+  "resposta": "Frozen",
+  "aceitas": [
+   "frozen uma aventura congelante"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-004",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🦇👨",
+  "dica": "Personagem",
+  "resposta": "Batman",
+  "aceitas": [
+   "homem morcego"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-005",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🤠🚀",
+  "dica": "Filme",
+  "resposta": "Toy Story",
+  "aceitas": [
+   "toystory"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-006",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🐘🎪",
+  "dica": "Filme",
+  "resposta": "Dumbo",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-007",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🐼🥋",
+  "dica": "Filme",
+  "resposta": "Kung Fu Panda",
+  "aceitas": [
+   "kungfu panda"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-008",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "👠🕛👸",
+  "dica": "Filme",
+  "resposta": "Cinderela",
+  "aceitas": [
+   "gata borralheira"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-009",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🚢🧊",
+  "dica": "Filme",
+  "resposta": "Titanic",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-010",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🦖🌴",
+  "dica": "Filme",
+  "resposta": "Jurassic Park",
+  "aceitas": [
+   "jurassic world",
+   "parque dos dinossauros"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-011",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "⚡👓🦉",
+  "dica": "Filme",
+  "resposta": "Harry Potter",
+  "aceitas": [
+   "harry"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-012",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "👹🐴🏰",
+  "dica": "Filme",
+  "resposta": "Shrek",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-013",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🚗🏁⚡",
+  "dica": "Filme",
+  "resposta": "Carros",
+  "aceitas": [
+   "cars",
+   "relampago mcqueen"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-014",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🍯🐻",
+  "dica": "Personagem",
+  "resposta": "Ursinho Pooh",
+  "aceitas": [
+   "pooh",
+   "winnie the pooh",
+   "ursinho puff"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-015",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🐭🏰",
+  "dica": "Personagem",
+  "resposta": "Mickey Mouse",
+  "aceitas": [
+   "mickey",
+   "mickey e minnie"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-016",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🍌👓😁",
+  "dica": "Personagem",
+  "resposta": "Minions",
+  "aceitas": [
+   "minion",
+   "os minions"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-017",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🔴⚪⚡🐭",
+  "dica": "Desenho",
+  "resposta": "Pokémon",
+  "aceitas": [
+   "pokemon",
+   "pikachu"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-018",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🍩💛👶",
+  "dica": "Desenho",
+  "resposta": "Os Simpsons",
+  "aceitas": [
+   "simpsons",
+   "simpson"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-019",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🐕👻🍔",
+  "dica": "Desenho",
+  "resposta": "Scooby-Doo",
+  "aceitas": [
+   "scooby",
+   "scooby doo"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-020",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🐱🐭",
+  "dica": "Desenho",
+  "resposta": "Tom e Jerry",
+  "aceitas": [
+   "tom & jerry",
+   "tom and jerry"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-021",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🐰🥕",
+  "dica": "Personagem",
+  "resposta": "Pernalonga",
+  "aceitas": [
+   "bugs bunny",
+   "coelho pernalonga"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-022",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🐱🍝😴",
+  "dica": "Personagem",
+  "resposta": "Garfield",
+  "aceitas": [
+   "gato garfield"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-023",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🦈🌊",
+  "dica": "Filme",
+  "resposta": "Tubarão",
+  "aceitas": [
+   "jaws"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-024",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🦍🏢",
+  "dica": "Filme",
+  "resposta": "King Kong",
+  "aceitas": [
+   "kingkong"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-025",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🐠👸🌊",
+  "dica": "Filme",
+  "resposta": "A Pequena Sereia",
+  "aceitas": [
+   "pequena sereia",
+   "ariel"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-026",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🍎👸🌲",
+  "dica": "Filme",
+  "resposta": "Branca de Neve",
+  "aceitas": [
+   "branca de neve e os sete anoes"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-027",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "👻🚫",
+  "dica": "Filme",
+  "resposta": "Os Caça-Fantasmas",
+  "aceitas": [
+   "caca fantasmas",
+   "ghostbusters",
+   "cacafantasmas"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-028",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "👽📞",
+  "dica": "Filme",
+  "resposta": "E.T. - O Extraterrestre",
+  "aceitas": [
+   "et",
+   "e.t.",
+   "e t",
+   "et o extraterrestre"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-029",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "💍🌋",
+  "dica": "Filme",
+  "resposta": "O Senhor dos Anéis",
+  "aceitas": [
+   "senhor dos aneis",
+   "lord of the rings",
+   "lotr"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-030",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🦜⚓💀",
+  "dica": "Filme",
+  "resposta": "Piratas do Caribe",
+  "aceitas": [
+   "piratas do caribe a maldicao do perola negra"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-031",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "😀😢😡",
+  "dica": "Filme",
+  "resposta": "Divertida Mente",
+  "aceitas": [
+   "inside out",
+   "divertidamente"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-032",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🍍🌊🍔",
+  "dica": "Desenho",
+  "resposta": "Bob Esponja",
+  "aceitas": [
+   "bob esponja calca quadrada",
+   "spongebob"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-033",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🐢🍕🐀",
+  "dica": "Desenho",
+  "resposta": "As Tartarugas Ninja",
+  "aceitas": [
+   "tartarugas ninja",
+   "tmnt"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-034",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🐷🐷🐷🐺",
+  "dica": "Livro",
+  "resposta": "Os Três Porquinhos",
+  "aceitas": [
+   "tres porquinhos",
+   "3 porquinhos"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-035",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "👧🔴🐺",
+  "dica": "Personagem",
+  "resposta": "Chapeuzinho Vermelho",
+  "aceitas": [
+   "chapeuzinho"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-036",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🐯🐻🐍🌴",
+  "dica": "Desenho",
+  "resposta": "Mogli",
+  "aceitas": [
+   "mogli o menino lobo",
+   "o livro da selva",
+   "mowgli",
+   "livro da selva"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-037",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🐶🚒🚓",
+  "dica": "Desenho",
+  "resposta": "Patrulha Canina",
+  "aceitas": [
+   "paw patrol"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-038",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "⭐🚀🌌",
+  "dica": "Filme",
+  "resposta": "Star Wars",
+  "aceitas": [
+   "guerra nas estrelas"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-039",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "👑🐉🧊",
+  "dica": "Série",
+  "resposta": "Game of Thrones",
+  "aceitas": [
+   "got",
+   "guerra dos tronos"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-040",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "👦🛢️🏠",
+  "dica": "Série",
+  "resposta": "Chaves",
+  "aceitas": [
+   "el chavo",
+   "el chavo del 8",
+   "turma do chaves"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-041",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🎠👧👦",
+  "dica": "Novela",
+  "resposta": "Carrossel",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-042",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🐊🌿🐴",
+  "dica": "Novela",
+  "resposta": "Pantanal",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-043",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🐰👧",
+  "dica": "Desenho",
+  "resposta": "Turma da Mônica",
+  "aceitas": [
+   "monica",
+   "turma da monica"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-044",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🌴🐒",
+  "dica": "Filme",
+  "resposta": "Tarzan",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-045",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "🤖🌱",
+  "dica": "Filme",
+  "resposta": "WALL-E",
+  "aceitas": [
+   "wall e",
+   "wally",
+   "wall-e"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-046",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "✈️🌴",
+  "dica": "Série",
+  "resposta": "Lost",
+  "aceitas": [
+   "perdidos"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-047",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "👑🐂",
+  "dica": "Novela",
+  "resposta": "O Rei do Gado",
+  "aceitas": [
+   "rei do gado"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-048",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "🍫🌶️",
+  "dica": "Novela",
+  "resposta": "Chocolate com Pimenta",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-049",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "🌪️🎩🦵",
+  "dica": "Personagem",
+  "resposta": "Saci-Pererê",
+  "aceitas": [
+   "saci perere",
+   "saci"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-050",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "🦗🔴",
+  "dica": "Personagem",
+  "resposta": "Chapolin Colorado",
+  "aceitas": [
+   "chapolin",
+   "el chapulin colorado"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-051",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "🐆💗",
+  "dica": "Desenho",
+  "resposta": "Pantera Cor-de-Rosa",
+  "aceitas": [
+   "pantera cor de rosa",
+   "a pantera cor de rosa"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-052",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "🐉🔮",
+  "dica": "Desenho",
+  "resposta": "Dragon Ball",
+  "aceitas": [
+   "dragonball",
+   "dragon ball z"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-053",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "🍥🦊🍜",
+  "dica": "Desenho",
+  "resposta": "Naruto",
+  "aceitas": [
+   "naruto uzumaki"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-054",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "⌚👽",
+  "dica": "Desenho",
+  "resposta": "Ben 10",
+  "aceitas": [
+   "ben ten"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-055",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "🐀🍲",
+  "dica": "Filme",
+  "resposta": "Ratatouille",
+  "aceitas": []
+ }
+]

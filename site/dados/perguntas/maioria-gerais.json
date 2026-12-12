@@ -1,0 +1,1187 @@
+[
+ {
+  "id": "fm-gerais-001",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Férias de verdade são na praia ou na montanha?",
+  "opcoes": [
+   "Praia",
+   "Montanha"
+  ]
+ },
+ {
+  "id": "fm-gerais-002",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Pizza de calabresa ou de quatro queijos?",
+  "opcoes": [
+   "Calabresa",
+   "Quatro queijos"
+  ]
+ },
+ {
+  "id": "fm-gerais-003",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Você prefere acordar cedo ou dormir até tarde?",
+  "opcoes": [
+   "Acordar cedo",
+   "Dormir até tarde"
+  ]
+ },
+ {
+  "id": "fm-gerais-004",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Café da manhã doce ou salgado?",
+  "opcoes": [
+   "Doce",
+   "Salgado"
+  ]
+ },
+ {
+  "id": "fm-gerais-005",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Você é mais cachorro ou mais gato?",
+  "opcoes": [
+   "Cachorro",
+   "Gato"
+  ]
+ },
+ {
+  "id": "fm-gerais-006",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Prefere o verão ou o inverno?",
+  "opcoes": [
+   "Verão",
+   "Inverno"
+  ]
+ },
+ {
+  "id": "fm-gerais-007",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Banho quente ou banho frio?",
+  "opcoes": [
+   "Quente",
+   "Frio"
+  ]
+ },
+ {
+  "id": "fm-gerais-008",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Filme em casa ou filme no cinema?",
+  "opcoes": [
+   "Em casa",
+   "No cinema"
+  ]
+ },
+ {
+  "id": "fm-gerais-009",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Prefere viajar de carro ou de avião?",
+  "opcoes": [
+   "Carro",
+   "Avião"
+  ]
+ },
+ {
+  "id": "fm-gerais-010",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Sorvete de chocolate ou de morango?",
+  "opcoes": [
+   "Chocolate",
+   "Morango"
+  ]
+ },
+ {
+  "id": "fm-gerais-011",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Você prefere chuva ou sol?",
+  "opcoes": [
+   "Chuva",
+   "Sol"
+  ]
+ },
+ {
+  "id": "fm-gerais-012",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Jantar fora ou comida feita em casa?",
+  "opcoes": [
+   "Jantar fora",
+   "Em casa"
+  ]
+ },
+ {
+  "id": "fm-gerais-013",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Você costuma chegar adiantado ou em cima da hora?",
+  "opcoes": [
+   "Adiantado",
+   "Em cima da hora"
+  ]
+ },
+ {
+  "id": "fm-gerais-014",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Prefere cidade grande ou cidade pequena?",
+  "opcoes": [
+   "Cidade grande",
+   "Cidade pequena"
+  ]
+ },
+ {
+  "id": "fm-gerais-015",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Ler um livro ou assistir a uma série?",
+  "opcoes": [
+   "Ler um livro",
+   "Assistir a série"
+  ]
+ },
+ {
+  "id": "fm-gerais-016",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Uma noite de jogos de tabuleiro ou de videogame?",
+  "opcoes": [
+   "Tabuleiro",
+   "Videogame"
+  ]
+ },
+ {
+  "id": "fm-gerais-017",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Prefere pão com manteiga ou pão com queijo?",
+  "opcoes": [
+   "Com manteiga",
+   "Com queijo"
+  ]
+ },
+ {
+  "id": "fm-gerais-018",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Você prefere ficar em casa no fim de semana ou sair?",
+  "opcoes": [
+   "Ficar em casa",
+   "Sair"
+  ]
+ },
+ {
+  "id": "fm-gerais-019",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Ovo mexido ou ovo frito?",
+  "opcoes": [
+   "Mexido",
+   "Frito"
+  ]
+ },
+ {
+  "id": "fm-gerais-020",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Prefere pipoca doce ou pipoca salgada?",
+  "opcoes": [
+   "Doce",
+   "Salgada"
+  ]
+ },
+ {
+  "id": "fm-gerais-021",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Você mora melhor em casa ou em apartamento?",
+  "opcoes": [
+   "Casa",
+   "Apartamento"
+  ]
+ },
+ {
+  "id": "fm-gerais-022",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Ouvir música alta ou em volume baixinho?",
+  "opcoes": [
+   "Alta",
+   "Baixinho"
+  ]
+ },
+ {
+  "id": "fm-gerais-023",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Hambúrguer ou cachorro-quente?",
+  "opcoes": [
+   "Hambúrguer",
+   "Cachorro-quente"
+  ]
+ },
+ {
+  "id": "fm-gerais-024",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Feijão com arroz misturado ou separado?",
+  "opcoes": [
+   "Misturado",
+   "Separado"
+  ]
+ },
+ {
+  "id": "fm-gerais-025",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Prefere o dia ou a noite?",
+  "opcoes": [
+   "Dia",
+   "Noite"
+  ]
+ },
+ {
+  "id": "fm-gerais-026",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Se pudesse escolher, prefere voar ou ficar invisível?",
+  "opcoes": [
+   "Voar",
+   "Ficar invisível"
+  ]
+ },
+ {
+  "id": "fm-gerais-027",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Acampar na barraca ou dormir em hotel?",
+  "opcoes": [
+   "Barraca",
+   "Hotel"
+  ]
+ },
+ {
+  "id": "fm-gerais-028",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Prefere chocolate ao leite ou chocolate branco?",
+  "opcoes": [
+   "Ao leite",
+   "Branco"
+  ]
+ },
+ {
+  "id": "fm-gerais-029",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Viagem com tudo planejado ou de improviso?",
+  "opcoes": [
+   "Planejada",
+   "De improviso"
+  ]
+ },
+ {
+  "id": "fm-gerais-030",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Aniversário com festão ou só uma janta?",
+  "opcoes": [
+   "Festão",
+   "Só uma janta"
+  ]
+ },
+ {
+  "id": "fm-gerais-031",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Prefere tomar sorvete na casquinha ou no copinho?",
+  "opcoes": [
+   "Casquinha",
+   "Copinho"
+  ]
+ },
+ {
+  "id": "fm-gerais-032",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Mandar áudio ou escrever mensagem?",
+  "opcoes": [
+   "Áudio",
+   "Escrever"
+  ]
+ },
+ {
+  "id": "fm-gerais-033",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Você prefere ter um quintal grande ou uma varanda gostosa?",
+  "opcoes": [
+   "Quintal grande",
+   "Varanda gostosa"
+  ]
+ },
+ {
+  "id": "fm-gerais-034",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Macarrão com molho vermelho ou molho branco?",
+  "opcoes": [
+   "Vermelho",
+   "Branco"
+  ]
+ },
+ {
+  "id": "fm-gerais-035",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Prefere o dia ou a noite de Natal?",
+  "opcoes": [
+   "Dia",
+   "Noite"
+  ]
+ },
+ {
+  "id": "fm-gerais-036",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Prefere o Natal ou o Ano-Novo?",
+  "opcoes": [
+   "Natal",
+   "Ano-Novo"
+  ]
+ },
+ {
+  "id": "fm-gerais-037",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Feijoada ou churrasco?",
+  "opcoes": [
+   "Feijoada",
+   "Churrasco"
+  ]
+ },
+ {
+  "id": "fm-gerais-038",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Dormir com ventilador ligado ou desligado?",
+  "opcoes": [
+   "Ligado",
+   "Desligado"
+  ]
+ },
+ {
+  "id": "fm-gerais-039",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Você é mais de arrumar a cama ou de deixar bagunçada?",
+  "opcoes": [
+   "Arrumar",
+   "Deixar bagunçada"
+  ]
+ },
+ {
+  "id": "fm-gerais-040",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Prefere pizza no prato ou pizza na mão?",
+  "opcoes": [
+   "No prato",
+   "Na mão"
+  ]
+ },
+ {
+  "id": "fm-gerais-041",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o melhor sabor de pizza?",
+  "opcoes": [
+   "Calabresa",
+   "Mussarela",
+   "Frango com catupiry"
+  ]
+ },
+ {
+  "id": "fm-gerais-042",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Em um dia de folga, o que você faz?",
+  "opcoes": [
+   "Dorme",
+   "Passeia",
+   "Assiste a séries"
+  ]
+ },
+ {
+  "id": "fm-gerais-043",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a melhor estação do ano?",
+  "opcoes": [
+   "Verão",
+   "Outono",
+   "Primavera"
+  ]
+ },
+ {
+  "id": "fm-gerais-044",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Se fosse invisível por um dia, você...",
+  "opcoes": [
+   "Entraria em lugares secretos",
+   "Ouviria conversas",
+   "Faria pegadinhas"
+  ]
+ },
+ {
+  "id": "fm-gerais-045",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual bicho de estimação você teria?",
+  "opcoes": [
+   "Cachorro",
+   "Gato",
+   "Passarinho"
+  ]
+ },
+ {
+  "id": "fm-gerais-046",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual a melhor sobremesa?",
+  "opcoes": [
+   "Pudim",
+   "Brigadeiro",
+   "Mousse de maracujá"
+  ]
+ },
+ {
+  "id": "fm-gerais-047",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual superpoder você escolheria?",
+  "opcoes": [
+   "Voar",
+   "Ler pensamentos",
+   "Parar o tempo"
+  ]
+ },
+ {
+  "id": "fm-gerais-048",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "O que não pode faltar na viagem?",
+  "opcoes": [
+   "Boa comida",
+   "Boas fotos",
+   "Muito descanso"
+  ]
+ },
+ {
+  "id": "fm-gerais-049",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual a melhor refeição do dia?",
+  "opcoes": [
+   "Café da manhã",
+   "Almoço",
+   "Jantar"
+  ]
+ },
+ {
+  "id": "fm-gerais-050",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual o melhor lugar da casa?",
+  "opcoes": [
+   "Sofá",
+   "Cama",
+   "Cozinha"
+  ]
+ },
+ {
+  "id": "fm-gerais-051",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Prefere passear no parque, no shopping ou no cinema?",
+  "opcoes": [
+   "Parque",
+   "Shopping",
+   "Cinema"
+  ]
+ },
+ {
+  "id": "fm-gerais-052",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual a melhor companhia numa ilha deserta?",
+  "opcoes": [
+   "Um violão",
+   "Um livro",
+   "Uma rede"
+  ]
+ },
+ {
+  "id": "fm-gerais-053",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual lanche da tarde você prefere?",
+  "opcoes": [
+   "Bolo",
+   "Pão de queijo",
+   "Fruta"
+  ]
+ },
+ {
+  "id": "fm-gerais-054",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual o melhor tipo de passeio?",
+  "opcoes": [
+   "Museu",
+   "Parque",
+   "Feira"
+  ]
+ },
+ {
+  "id": "fm-gerais-055",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual o melhor tipo de filme?",
+  "opcoes": [
+   "Comédia",
+   "Aventura",
+   "Suspense"
+  ]
+ },
+ {
+  "id": "fm-gerais-056",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Se ganhasse uma folga extra, usaria para...",
+  "opcoes": [
+   "Viajar",
+   "Descansar",
+   "Arrumar a casa"
+  ]
+ },
+ {
+  "id": "fm-gerais-057",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual dessas comidas você nunca enjoa?",
+  "opcoes": [
+   "Arroz e feijão",
+   "Macarrão",
+   "Batata frita"
+  ]
+ },
+ {
+  "id": "fm-gerais-058",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "O que você faz primeiro ao chegar em casa?",
+  "opcoes": [
+   "Toma banho",
+   "Senta no sofá",
+   "Come algo"
+  ]
+ },
+ {
+  "id": "fm-gerais-059",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o melhor passeio de fim de semana?",
+  "opcoes": [
+   "Cachoeira",
+   "Sítio",
+   "Cidade vizinha"
+  ]
+ },
+ {
+  "id": "fm-gerais-060",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quando a luz acaba, você...",
+  "opcoes": [
+   "Joga baralho",
+   "Dorme",
+   "Conversa à luz de vela"
+  ]
+ },
+ {
+  "id": "fm-gerais-061",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o melhor tempero do churrasco?",
+  "opcoes": [
+   "Alho",
+   "Sal grosso",
+   "Molho de pimenta"
+  ]
+ },
+ {
+  "id": "fm-gerais-062",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual brincadeira de criança era a melhor?",
+  "opcoes": [
+   "Esconde-esconde",
+   "Pega-pega",
+   "Queimada"
+  ]
+ },
+ {
+  "id": "fm-gerais-063",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Se pudesse falar com animais, falaria com...",
+  "opcoes": [
+   "Cachorros",
+   "Gatos",
+   "Pássaros"
+  ]
+ },
+ {
+  "id": "fm-gerais-064",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual a melhor fruta?",
+  "opcoes": [
+   "Manga",
+   "Melancia",
+   "Morango"
+  ]
+ },
+ {
+  "id": "fm-gerais-065",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Num dia de chuva você prefere...",
+  "opcoes": [
+   "Dormir",
+   "Ver filme",
+   "Jogar conversa fora"
+  ]
+ },
+ {
+  "id": "fm-gerais-066",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual a melhor forma de comer batata?",
+  "opcoes": [
+   "Frita",
+   "Purê",
+   "Assada"
+  ]
+ },
+ {
+  "id": "fm-gerais-067",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "No cinema, você escolhe sentar...",
+  "opcoes": [
+   "Na frente",
+   "No meio",
+   "Lá atrás"
+  ]
+ },
+ {
+  "id": "fm-gerais-068",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual o melhor presente?",
+  "opcoes": [
+   "Uma viagem",
+   "Um livro",
+   "Um jogo"
+  ]
+ },
+ {
+  "id": "fm-gerais-069",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Se pudesse viver em outro lugar, seria...",
+  "opcoes": [
+   "Na praia",
+   "No campo",
+   "Na montanha"
+  ]
+ },
+ {
+  "id": "fm-gerais-070",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual o jeito mais gostoso de passear pelo bairro?",
+  "opcoes": [
+   "De bicicleta",
+   "De patins",
+   "A pé"
+  ]
+ },
+ {
+  "id": "fm-gerais-071",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a melhor sobremesa de festa?",
+  "opcoes": [
+   "Bolo",
+   "Brigadeiro",
+   "Torta de limão"
+  ]
+ },
+ {
+  "id": "fm-gerais-072",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual a melhor hora de comer pizza?",
+  "opcoes": [
+   "Almoço",
+   "Jantar",
+   "Madrugada"
+  ]
+ },
+ {
+  "id": "fm-gerais-073",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Para relaxar, você prefere...",
+  "opcoes": [
+   "Música",
+   "Banho quente",
+   "Caminhada"
+  ]
+ },
+ {
+  "id": "fm-gerais-074",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual a melhor forma de ovo?",
+  "opcoes": [
+   "Cozido",
+   "Frito",
+   "Omelete"
+  ]
+ },
+ {
+  "id": "fm-gerais-075",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Para resolver um impasse, você prefere...",
+  "opcoes": [
+   "Par ou ímpar",
+   "Pedra, papel e tesoura",
+   "Conversar"
+  ]
+ },
+ {
+  "id": "fm-gerais-076",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual a melhor cobertura de sorvete?",
+  "opcoes": [
+   "Calda de chocolate",
+   "Granulado",
+   "Chantilly",
+   "Confete"
+  ]
+ },
+ {
+  "id": "fm-gerais-077",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "O que você mais gosta de fazer no domingo?",
+  "opcoes": [
+   "Almoço em família",
+   "Dormir",
+   "Passear",
+   "Ver TV"
+  ]
+ },
+ {
+  "id": "fm-gerais-078",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual esporte é mais gostoso de assistir na TV?",
+  "opcoes": [
+   "Futebol",
+   "Vôlei",
+   "Fórmula 1",
+   "Basquete"
+  ]
+ },
+ {
+  "id": "fm-gerais-079",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual a melhor estação para viajar?",
+  "opcoes": [
+   "Verão",
+   "Outono",
+   "Inverno",
+   "Primavera"
+  ]
+ },
+ {
+  "id": "fm-gerais-080",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual o melhor sabor de bolo?",
+  "opcoes": [
+   "Chocolate",
+   "Cenoura",
+   "Fubá",
+   "Laranja"
+  ]
+ },
+ {
+  "id": "fm-gerais-081",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual superpoder seria o mais divertido?",
+  "opcoes": [
+   "Voar",
+   "Ficar invisível",
+   "Teletransportar",
+   "Ficar minúsculo"
+  ]
+ },
+ {
+  "id": "fm-gerais-082",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual o melhor recheio de pastel?",
+  "opcoes": [
+   "Carne",
+   "Queijo",
+   "Pizza",
+   "Frango"
+  ]
+ },
+ {
+  "id": "fm-gerais-083",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual o melhor lugar para as férias?",
+  "opcoes": [
+   "Praia",
+   "Montanha",
+   "Fazenda",
+   "Cidade histórica"
+  ]
+ },
+ {
+  "id": "fm-gerais-084",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual o melhor jeito de acordar?",
+  "opcoes": [
+   "Despertador",
+   "Beijo do pet",
+   "Barulho da casa",
+   "Naturalmente"
+  ]
+ },
+ {
+  "id": "fm-gerais-085",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual brinquedo você mais curtia na infância?",
+  "opcoes": [
+   "Bola",
+   "Boneca ou bonecos",
+   "Bicicleta",
+   "Videogame"
+  ]
+ },
+ {
+  "id": "fm-gerais-086",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual a melhor coisa para comer no cinema?",
+  "opcoes": [
+   "Pipoca",
+   "Chocolate",
+   "Salgadinho",
+   "Bala"
+  ]
+ },
+ {
+  "id": "fm-gerais-087",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual desses lanches é o melhor?",
+  "opcoes": [
+   "Pão na chapa",
+   "Coxinha",
+   "Pastel",
+   "Sanduíche natural"
+  ]
+ },
+ {
+  "id": "fm-gerais-088",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Se tivesse um dia livre sem ninguém, você...",
+  "opcoes": [
+   "Dormiria",
+   "Cozinharia",
+   "Jogaria",
+   "Passearia"
+  ]
+ },
+ {
+  "id": "fm-gerais-089",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual a melhor trilha para uma viagem de carro?",
+  "opcoes": [
+   "Música animada",
+   "Podcast",
+   "Silêncio",
+   "Todo mundo cantando"
+  ]
+ },
+ {
+  "id": "fm-gerais-090",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a melhor forma de comer milho?",
+  "opcoes": [
+   "Cozido",
+   "Pipoca",
+   "Pamonha",
+   "Curau"
+  ]
+ },
+ {
+  "id": "fm-gerais-091",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual a melhor festa do ano?",
+  "opcoes": [
+   "Festa junina",
+   "Carnaval",
+   "Natal",
+   "Aniversário"
+  ]
+ },
+ {
+  "id": "fm-gerais-092",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Num piquenique, o que não pode faltar?",
+  "opcoes": [
+   "Sanduíche",
+   "Fruta",
+   "Bolo",
+   "Suco"
+  ]
+ },
+ {
+  "id": "fm-gerais-093",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o melhor tipo de macarrão?",
+  "opcoes": [
+   "Espaguete",
+   "Parafuso",
+   "Lasanha",
+   "Nhoque"
+  ]
+ },
+ {
+  "id": "fm-gerais-094",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual o melhor momento do dia?",
+  "opcoes": [
+   "Manhã",
+   "Tarde",
+   "Fim de tarde",
+   "Noite"
+  ]
+ },
+ {
+  "id": "fm-gerais-095",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual jogo de mesa é o melhor?",
+  "opcoes": [
+   "Baralho",
+   "Dominó",
+   "Dama",
+   "Banco imobiliário"
+  ]
+ },
+ {
+  "id": "fm-gerais-096",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Se fosse um animal, qual seria?",
+  "opcoes": [
+   "Leão",
+   "Coruja",
+   "Golfinho",
+   "Preguiça"
+  ]
+ },
+ {
+  "id": "fm-gerais-097",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual a melhor sobremesa gelada?",
+  "opcoes": [
+   "Sorvete",
+   "Açaí",
+   "Picolé",
+   "Pudim gelado"
+  ]
+ },
+ {
+  "id": "fm-gerais-098",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Se achasse um tesouro no quintal, você...",
+  "opcoes": [
+   "Contaria a todos",
+   "Guardaria segredo",
+   "Faria uma festa",
+   "Doaria"
+  ]
+ },
+ {
+  "id": "fm-gerais-099",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual o melhor jeito de passar uma tarde chuvosa?",
+  "opcoes": [
+   "Pipoca e filme",
+   "Cobertor e sono",
+   "Jogos em família",
+   "Leitura"
+  ]
+ },
+ {
+  "id": "fm-gerais-100",
+  "tipo": "maioria",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Qual lugar da casa você mais usa?",
+  "opcoes": [
+   "Sala",
+   "Quarto",
+   "Cozinha",
+   "Varanda"
+  ]
+ }
+]

@@ -10,7 +10,7 @@ limites de tamanho: `site/js/core/conteudo.js`. Conferência:
 
 | campo | regra |
 |---|---|
-| `id` | `<prefixo>-<categoria>-<nnn>` (prefixos: mc, vf, tp, or, es, lg, pi, bb), único, sequencial por arquivo |
+| `id` | `<prefixo>-<categoria>-<nnn>` (prefixos: mc, vf, tp, or, es, lg, pi, bb, em, fm, cd, qp), único, sequencial por arquivo |
 | `tipo` | o tipo do arquivo |
 | `categoria` | a categoria do arquivo |
 | `dificuldade` | `facil`, `media` ou `dificil` |
@@ -66,6 +66,47 @@ da estimativa, aqui vale ano e número que se sabe de cor: quem não sabe chega 
  "enunciado":"Quantas teclas tem um piano comum?","resposta":88,"min":50,"max":150,"unidade":"teclas"}
 ```
 
+**emoji** (Emojinário) — `emojis` (de 2 a 6 emojis colados, sem letras, números nem
+espaços), `dica` (um de TEMAS_EMOJI: o que a charada é, mostrado depois de alguns
+segundos), `resposta` e `aceitas` (como nas pistas). Só emojis comuns e antigos, que
+qualquer celular ou TV mostra: nada de bandeira, tom de pele ou emoji "colado" (família,
+profissões com gênero). A voz não lê os emojis: lê a dica e, no fim, a resposta.
+
+```json
+{"id":"em-cultura-pop-001","tipo":"emoji","categoria":"cultura-pop","dificuldade":"facil",
+ "emojis":"🦁👑","dica":"Filme","resposta":"O Rei Leão","aceitas":["rei leao"]}
+```
+
+**maioria** (Fuja da Maioria) — `pergunta` de opinião, sem resposta certa, e `opcoes`
+(de 2 a 4, curtas). Ganha quem fica na opção que menos gente escolheu, então as opções
+precisam dividir a sala: nada em que quase todo mundo escolhe a mesma.
+
+```json
+{"id":"fm-gerais-001","tipo":"maioria","categoria":"gerais","dificuldade":"facil",
+ "pergunta":"Férias de verdade são na praia ou na montanha?","opcoes":["Praia","Montanha"]}
+```
+
+**ditado** (Complete o Ditado) — `inicio` (o começo, como o apresentador lê),
+`alternativas` (4 finais: o verdadeiro e 3 inventados, engraçados e do mesmo tamanho),
+`correta` (0–3, distribuída por igual), `completo` (o ditado inteiro = início + final
+certo) e `significado` (opcional, 1 frase). O jogo não embaralha as alternativas: a voz
+gravada lê na ordem do arquivo.
+
+```json
+{"id":"cd-portugues-001","tipo":"ditado","categoria":"portugues","dificuldade":"facil",
+ "inicio":"Quem não tem cão","alternativas":["late sozinho","caça com gato","compra um peixe","dorme cedo"],
+ "correta":1,"completo":"Quem não tem cão caça com gato","significado":"Quem não tem o ideal se vira com o que tem."}
+```
+
+**provavel** (Quem é Mais Provável?) — só `pergunta`, sempre começando com "Quem é mais
+provável de " e terminando com "?". A turma vota em alguém da sala: só situações leves
+e engraçadas, que ninguém se ofenda de ser o mais votado.
+
+```json
+{"id":"qp-gerais-001","tipo":"provavel","categoria":"gerais","dificuldade":"facil",
+ "pergunta":"Quem é mais provável de esquecer o aniversário de alguém?"}
+```
+
 ## Regras de qualidade
 
 1. **Fato certo e verificável.** Na dúvida, não escreva a pergunta.
@@ -105,6 +146,10 @@ da estimativa, aqui vale ano e número que se sabe de cor: quem não sabe chega 
 | temas novos (dez/2026) | nerd, jogos, biblia e fitness: multipla 100, vf 50, pistas 30, ordenar 15, estimativa 10 cada |
 | pensou | gerais 150 |
 | bomba | gerais 150 |
+| emoji | cultura-pop 55, portugues 30, musica 15, mundo 15, comida 15, jogos 10, biblia 10 |
+| maioria | gerais 100 |
+| ditado | portugues 120 |
+| provavel | gerais 80 |
 
 Na **Bíblia**, só o que o texto diz: nada de doutrina, nada que divida católicos e
 evangélicos (total de livros, livros que só uma tradição aceita). No **Fitness**, nada de

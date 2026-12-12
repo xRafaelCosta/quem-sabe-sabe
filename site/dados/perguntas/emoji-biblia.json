@@ -1,0 +1,137 @@
+[
+ {
+  "id": "em-biblia-001",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "facil",
+  "emojis": "🦁🦁👨",
+  "dica": "Personagem",
+  "resposta": "Daniel na cova dos leões",
+  "aceitas": [
+   "daniel",
+   "daniel na cova do leao",
+   "daniel na cova dos leoes"
+  ]
+ },
+ {
+  "id": "em-biblia-002",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "facil",
+  "emojis": "☔🚢🌈",
+  "dica": "Personagem",
+  "resposta": "Noé e a Arca",
+  "aceitas": [
+   "arca de noe",
+   "noe",
+   "a arca de noe",
+   "noé"
+  ]
+ },
+ {
+  "id": "em-biblia-003",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "facil",
+  "emojis": "🍎🐍🌳",
+  "dica": "Personagem",
+  "resposta": "Adão e Eva",
+  "aceitas": [
+   "adao e eva",
+   "eva e adao"
+  ]
+ },
+ {
+  "id": "em-biblia-004",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "facil",
+  "emojis": "🐋👨",
+  "dica": "Personagem",
+  "resposta": "Jonas e a baleia",
+  "aceitas": [
+   "jonas",
+   "jonas e o grande peixe"
+  ]
+ },
+ {
+  "id": "em-biblia-005",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "emojis": "👦🎯👹",
+  "dica": "Personagem",
+  "resposta": "Davi e Golias",
+  "aceitas": [
+   "david e golias",
+   "davi contra golias"
+  ]
+ },
+ {
+  "id": "em-biblia-006",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "emojis": "👴🌊📜",
+  "dica": "Personagem",
+  "resposta": "Moisés",
+  "aceitas": [
+   "moises",
+   "moises e o mar vermelho"
+  ]
+ },
+ {
+  "id": "em-biblia-007",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "emojis": "💪🦁💇",
+  "dica": "Personagem",
+  "resposta": "Sansão",
+  "aceitas": [
+   "sansao",
+   "sansao e dalila"
+  ]
+ },
+ {
+  "id": "em-biblia-008",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "emojis": "⭐👶🐑🐫",
+  "dica": "Personagem",
+  "resposta": "Nascimento de Jesus",
+  "aceitas": [
+   "natal",
+   "presepio",
+   "o nascimento de jesus",
+   "jesus"
+  ]
+ },
+ {
+  "id": "em-biblia-009",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "dificil",
+  "emojis": "👕🌈🐫",
+  "dica": "Personagem",
+  "resposta": "José do Egito",
+  "aceitas": [
+   "jose do egito",
+   "jose",
+   "jose e seus irmaos"
+  ]
+ },
+ {
+  "id": "em-biblia-010",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "dificil",
+  "emojis": "🗼🗣️🌍",
+  "dica": "Lugar",
+  "resposta": "Torre de Babel",
+  "aceitas": [
+   "a torre de babel"
+  ]
+ }
+]

@@ -14,7 +14,18 @@ export const TEMPOS = {
   vf: 5,
   pensou: 25,
   antesdepois: 6,
+  emoji: 30,
+  maioria: 12,
+  ditado: 20,
+  provavel: 15,
 };
+
+/** Emojinário: a dica aparece depois destes segundos; cada um tem estas chances de chutar. */
+export const DICA_EMOJI = 10;
+export const CHANCES_EMOJI = 3;
+
+/** Rodadas de votar na sala: com menos gente que isto não tem graça (cara ou coroa). */
+export const MIN_JOGADORES = { fuja: 3, provavel: 3 };
 
 /** Mão na Campainha: segundos para apertar (e para reabrir depois de um erro) e para responder. */
 export const TEMPO_CAMPAINHA = 15;
@@ -87,9 +98,9 @@ export const PACOTES = {
 };
 
 /** Sorteia os quadros de uma partida pronta, cada um com a quantidade padrão dele. */
-export function sortearRodadas(pacote, rng = Math.random) {
+export function sortearRodadas(pacote, rng = Math.random, nJogadores = Infinity) {
   const p = PACOTES[pacote] ?? PACOTES.normal;
-  const tipos = Object.keys(RODADAS);
+  const tipos = Object.keys(RODADAS).filter((t) => (MIN_JOGADORES[t] ?? 1) <= nJogadores);
   for (let i = tipos.length - 1; i > 0; i -= 1) {
     const k = Math.floor(rng() * (i + 1));
     [tipos[i], tipos[k]] = [tipos[k], tipos[i]];
@@ -103,6 +114,25 @@ export function sortearRodadas(pacote, rng = Math.random) {
     const n = Math.round(qtdPadrao(tipo) * p.ritmo);
     return { tipo, perguntas: Math.min(Math.max(n, min), max) };
   });
+}
+
+/**
+ * Partida pronta com pouca gente: troca as rodadas de votar na sala por outras que ainda não
+ * estão na partida. A personalizada fica como o diretor montou.
+ */
+export function ajustarAoGrupo(config, nJogadores, rng = Math.random) {
+  if (!PACOTES[config.pacote]) return config;
+  const ruins = config.rodadas.filter((r) => (MIN_JOGADORES[r.tipo] ?? 1) > nJogadores);
+  if (!ruins.length) return config;
+  const usados = new Set(config.rodadas.map((r) => r.tipo));
+  const sobra = sortearRodadas(config.pacote, rng, nJogadores).concat(sortearRodadas('longa', rng, nJogadores))
+    .filter((r) => !usados.has(r.tipo) && usados.add(r.tipo));
+  const rodadas = config.rodadas.map((r) => ((MIN_JOGADORES[r.tipo] ?? 1) > nJogadores ? sobra.shift() ?? null : r))
+    .filter(Boolean);
+  // a última vale dobro e a Aposta não dobra: ela não fecha a partida
+  const u = rodadas.length - 1;
+  if (u > 0 && rodadas[u].tipo === 'aposta') [rodadas[0], rodadas[u]] = [rodadas[u], rodadas[0]];
+  return { ...config, rodadas };
 }
 
 export function configDoPacote(pacote = 'normal', rng = Math.random) {

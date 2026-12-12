@@ -66,6 +66,14 @@ cenário ou apresentador real**: tudo é original.
 | **Antes ou Depois** | Relâmpago com duas coisas na tela: toque na que **veio primeiro** (6 s cada). Os pares saem das perguntas de Ordenar que são linha do tempo, com pelo menos 5 anos de diferença; na revelação aparecem os anos. Acertos seguidos multiplicam, como no V ou F. |
 | **Último de Pé** | Múltipla escolha que fica mais difícil a cada pergunta. Cada acerto vale 200; **quem erra (ou não responde) sai da rodada**, mas se todos errarem ninguém sai. A rodada acaba quando sobra um (ou nas perguntas configuradas) e quem ficou de pé leva +1000. Quem saiu assiste com o personagem apagado na faixa. |
 | **Ladrão de Pontos** | Múltipla escolha normal; quem **acertou mais rápido** escolhe no celular de quem roubar 300 pontos (12 s; o roubo nunca passa do que a vítima tem). Demorou, o jogo rouba de quem tem mais. Ninguém é roubado duas vezes seguidas, se houver outra opção. Sem acerto ou sem ninguém com pontos, não tem roubo. |
+| **Emojinário** | A TV mostra de 2 a 6 emojis que contam um filme, uma música, um ditado, um lugar... Todos digitam o que é (30 s), com **3 chances** cada; o chute errado aparece riscado no celular. Aos 10 s aparece a **dica** (o tipo da charada) e o Zé fala. Acertou antes da dica: de 1000 a 700; depois: de 500 a 200. Aceita erro de acento/digitação e nomes alternativos cadastrados. A voz não lê os emojis: só a dica e a resposta. |
+| **Fuja da Maioria** | Pergunta de **opinião**, sem resposta certa, com 2 a 4 opções (12 s). Ganha quem ficou na opção **menos escolhida**: +600, ou +1000 se ficou sozinho nela. Se as opções escolhidas empatam, ou todos vão na mesma, ninguém ganha. Precisa de 3 jogadores ou mais. |
+| **Complete o Ditado** | O Zé lê o começo de um ditado popular e cada um escolhe o final entre 4 (o certo e 3 inventados, engraçados). Pontua como a múltipla escolha; na revelação o Zé fala o ditado inteiro e a TV mostra o que ele quer dizer. |
+| **Quem é Mais Provável?** | "Quem é mais provável de...": cada um vota em alguém da sala, inclusive em si mesmo (15 s). Quem votou no **mais votado** ganha +500; empate no topo vale para os dois lados; se ninguém recebeu mais de um voto, ninguém pontua. Quem recebe os votos não perde nada. A TV mostra os nomes e os votos; o Zé não fala nomes. Precisa de 3 jogadores ou mais. |
+
+**Partidas prontas** (Rápida, Normal, Festa, Longa) fixam só o número de rodadas; os quadros
+são sorteados, sem repetir, a cada escolha. Com menos de 3 jogadores, Fuja da Maioria e Quem
+é Mais Provável? são trocados por outros quadros ao começar.
 
 ## 5. Pontuação
 

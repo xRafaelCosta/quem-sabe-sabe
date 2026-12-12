@@ -265,6 +265,27 @@ const EFEITOS = {
     nota(hz(midi('E5')), t + 0.6, 0.5, { tipo: 'triangle', vol: 0.25 });
     chiado(t + 0.6, 0.3, { vol: 0.1, freq: 6000 });
   },
+  'jingle-emoji': (t) => {
+    arpejo(['G5', 'B5', 'D6'], t, 0.07, { tipo: 'sine', vol: 0.22 });
+    nota(hz(midi('G6')), t + 0.28, 0.35, { tipo: 'triangle', vol: 0.18, deslize: hz(midi('D7')) });
+    arpejo(['C5', 'E5', 'G5', 'C6'], t + 0.6, 0.06, { tipo: 'square', vol: 0.12 });
+  },
+  'jingle-fuja': (t) => {
+    arpejo(['C5', 'C5', 'C5'], t, 0.12, { tipo: 'square', vol: 0.1 });
+    nota(hz(midi('F#5')), t + 0.4, 0.3, { tipo: 'triangle', vol: 0.22, deslize: hz(midi('C6')) });
+    arpejo(['F5', 'A5', 'C6'], t + 0.75, 0.06, { tipo: 'square', vol: 0.12 });
+  },
+  'jingle-ditado': (t) => {
+    arpejo(['D4', 'F#4', 'A4', 'D5'], t, 0.11, { tipo: 'triangle', vol: 0.26 });
+    nota(hz(midi('A5')), t + 0.5, 0.45, { tipo: 'sine', vol: 0.2 });
+  },
+  'jingle-provavel': (t) => {
+    [0, 0.2].forEach((x) => bumbo(t + x, canalEfeitos, 0.7));
+    arpejo(['E5', 'G5', 'B5', 'E6'], t + 0.42, 0.07, { tipo: 'square', vol: 0.12 });
+    nota(hz(midi('E6')), t + 0.75, 0.4, { tipo: 'sine', vol: 0.18 });
+  },
+  // Emojinário: a dica aparece
+  dica: (t) => arpejo(['A5', 'E6'], t, 0.09, { tipo: 'sine', vol: 0.22 }),
   mais: (t) => arpejo(['C5', 'G5'], t, 0.06, { tipo: 'triangle', vol: 0.2 }),
   menos: (t) => arpejo(['G5', 'C5'], t, 0.06, { tipo: 'triangle', vol: 0.2 }),
 };

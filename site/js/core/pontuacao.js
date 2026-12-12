@@ -22,7 +22,41 @@ export const PONTOS = {
   ultimoSobreviveu: 200,
   ultimoBonus: 1000,
   roubo: 300,
+  emojiAntesDaDica: [1000, 700],
+  emojiDepoisDaDica: [500, 200],
+  fujaMinoria: 600,
+  fujaSozinho: 1000,
+  provavelMaioria: 500,
 };
+
+/** Emojinário: de 1000 a 700 antes da dica; depois dela, de 500 a 200 (múltiplos de 10). */
+export function pontosEmoji(ms, dicaMs, limiteMs) {
+  const faixa = (de, ate, f) => Math.round((de - (de - ate) * Math.min(Math.max(f, 0), 1)) / 10) * 10;
+  if (ms < dicaMs) return faixa(...PONTOS.emojiAntesDaDica, ms / dicaMs);
+  return faixa(...PONTOS.emojiDepoisDaDica, (ms - dicaMs) / Math.max(1, limiteMs - dicaMs));
+}
+
+/**
+ * Fuja da Maioria: ganha quem ficou na opção menos escolhida (sozinho vale mais). Se todas
+ * as opções escolhidas empatam (ou todo mundo foi na mesma), ninguém ganha.
+ * @returns {{ vencedoras: number[], valor: number }}
+ */
+export function resultadoFuja(contagem) {
+  const usadas = contagem.filter((c) => c > 0);
+  if (usadas.length < 2) return { vencedoras: [], valor: 0 };
+  const menor = Math.min(...usadas);
+  if (usadas.every((c) => c === menor)) return { vencedoras: [], valor: 0 };
+  return {
+    vencedoras: contagem.map((c, i) => (c === menor ? i : -1)).filter((i) => i >= 0),
+    valor: menor === 1 ? PONTOS.fujaSozinho : PONTOS.fujaMinoria,
+  };
+}
+
+/** Quem é Mais Provável?: os mais votados (pelo menos 2 votos; senão ninguém). */
+export function maisVotados(votos) {
+  const max = Math.max(0, ...Object.values(votos));
+  return max >= 2 ? Object.keys(votos).filter((k) => votos[k] === max) : [];
+}
 
 /** Perda que nunca deixa o placar negativo (dobra na última rodada). */
 export function perdaLimitada(valor, pontosAtuais, dobro = false) {

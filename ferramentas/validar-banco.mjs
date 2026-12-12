@@ -4,7 +4,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
-  TIPOS_BANCO, CATEGORIAS, DIFICULDADES, TEMAS_PISTAS, LIMITES, PREFIXO_ID,
+  TIPOS_BANCO, CATEGORIAS, DIFICULDADES, TEMAS_PISTAS, LIMITES, PREFIXO_ID, TEMAS_EMOJI, INICIO_PROVAVEL,
 } from '../site/js/core/conteudo.js';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -50,7 +50,59 @@ function registrarTexto(chave, onde) {
   else textosVistos.set(n, onde);
 }
 
+const posicoesCertas = {};
+const separarEmojis = new Intl.Segmenter('pt', { granularity: 'grapheme' });
+
 const validadores = {
+  emoji(q, onde) {
+    const e = q.emojis;
+    if (typeof e !== 'string' || !e.trim()) { erros.push(`${onde}: "emojis" vazio`); return; }
+    if (e.length > LIMITES.emojis) erros.push(`${onde}: "emojis" longo demais (${e.length} de ${LIMITES.emojis})`);
+    if (/[\p{L}\p{N}\s]/u.test(e.replace(/[#*0-9]\uFE0F?\u20E3/gu, ''))) erros.push(`${onde}: "emojis" deve ter só emojis (sem letras, números ou espaços)`);
+    // bandeiras não aparecem no Windows; tom de pele e emoji "colado" (ZWJ) falham em aparelhos velhos
+    if (/[\u{1F1E6}-\u{1F1FF}]/u.test(e)) erros.push(`${onde}: sem bandeiras em "emojis"`);
+    if (/[\u{1F3FB}-\u{1F3FF}\u200D]/u.test(e)) erros.push(`${onde}: sem tom de pele nem emoji combinado (ZWJ)`);
+    // emoji que nasce "de texto" (✈ ⛰ 🌶) sai em preto e branco sem o seletor U+FE0F depois dele
+    for (const m of e.matchAll(/\p{Extended_Pictographic}(?!\uFE0F)/gu)) {
+      if (!/\p{Emoji_Presentation}/u.test(m[0])) erros.push(`${onde}: "${m[0]}" precisa do U+FE0F depois (senão sai sem cor)`);
+    }
+    const n = [...separarEmojis.segment(e)].length;
+    if (n < 2 || n > 6) erros.push(`${onde}: "emojis" deve ter de 2 a 6 emojis (tem ${n})`);
+    if (!TEMAS_EMOJI.includes(q.dica)) erros.push(`${onde}: dica "${q.dica}" fora de TEMAS_EMOJI`);
+    texto(q, 'resposta', LIMITES.resposta, onde);
+    if (!Array.isArray(q.aceitas)) erros.push(`${onde}: "aceitas" deve ser lista (pode ser vazia)`);
+    else if (q.aceitas.some((a) => normalizar(a) === normalizar(q.resposta))) avisos.push(`${onde}: "aceitas" repete a resposta`);
+    registrarTexto(`emoji ${q.resposta}`, onde);
+    registrarTexto(`emojis ${[...e].map((c) => c.codePointAt(0).toString(16)).join(' ')}`, onde);
+  },
+  maioria(q, onde) {
+    texto(q, 'pergunta', LIMITES.pergunta, onde);
+    const n = Array.isArray(q.opcoes) ? q.opcoes.length : 0;
+    if (n < 2 || n > 4) erros.push(`${onde}: "opcoes" deve ter de 2 a 4 itens`);
+    else lista(q, 'opcoes', n, LIMITES.alternativa, onde);
+    registrarTexto(`maioria ${q.pergunta}`, onde);
+  },
+  ditado(q, onde) {
+    texto(q, 'inicio', LIMITES.inicioDitado, onde);
+    lista(q, 'alternativas', 4, LIMITES.alternativa, onde);
+    indice(q, onde);
+    texto(q, 'completo', LIMITES.pergunta, onde);
+    if (q.significado != null) texto(q, 'significado', LIMITES.explicacao, onde);
+    const c = normalizar(q.completo ?? '');
+    if (!c.startsWith(normalizar(q.inicio ?? ''))) erros.push(`${onde}: "completo" não começa com o "inicio"`);
+    const certa = Array.isArray(q.alternativas) ? q.alternativas[q.correta] : '';
+    if (certa && !c.endsWith(normalizar(certa))) erros.push(`${onde}: "completo" não termina com a alternativa certa`);
+    posicoesCertas[q.categoria] ??= [0, 0, 0, 0];
+    if (Number.isInteger(q.correta) && q.correta >= 0 && q.correta <= 3) posicoesCertas[q.categoria][q.correta] += 1;
+    registrarTexto(`ditado ${q.inicio}`, onde);
+  },
+  provavel(q, onde) {
+    texto(q, 'pergunta', LIMITES.pergunta, onde);
+    if (typeof q.pergunta === 'string' && (!q.pergunta.startsWith(INICIO_PROVAVEL) || !q.pergunta.endsWith('?'))) {
+      erros.push(`${onde}: a pergunta deve começar com "${INICIO_PROVAVEL.trim()}" e terminar com "?"`);
+    }
+    registrarTexto(`provavel ${q.pergunta}`, onde);
+  },
   multipla(q, onde) {
     texto(q, 'pergunta', LIMITES.pergunta, onde);
     lista(q, 'alternativas', 4, LIMITES.alternativa, onde);
@@ -155,6 +207,12 @@ for (const arq of arquivos) {
     contagem[chave].total += 1;
     if (DIFICULDADES.includes(q.dificuldade)) contagem[chave][q.dificuldade] += 1;
   });
+}
+
+// Complete o Ditado: a certa não pode cair quase sempre na mesma letra (o jogo não embaralha)
+for (const [cat, pos] of Object.entries(posicoesCertas)) {
+  const n = pos.reduce((a, b) => a + b, 0);
+  if (n >= 20 && pos.some((x) => x / n > 0.35 || x / n < 0.15)) erros.push(`ditado-${cat}: a certa está mal distribuída entre A, B, C e D (${pos.join('/')})`);
 }
 
 const total = Object.values(contagem).reduce((s, c) => s + c.total, 0);

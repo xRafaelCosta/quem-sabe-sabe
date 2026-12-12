@@ -2,7 +2,10 @@
 // Módulo puro (sem DOM): usado pelo jogo no navegador e pelos scripts/testes no Node.
 
 /** Tipos de pergunta guardados no banco (arquivos em site/dados/perguntas/). */
-export const TIPOS_BANCO = ['multipla', 'vf', 'pistas', 'ordenar', 'estimativa', 'logica', 'pensou', 'bomba'];
+export const TIPOS_BANCO = [
+  'multipla', 'vf', 'pistas', 'ordenar', 'estimativa', 'logica', 'pensou', 'bomba',
+  'emoji', 'maioria', 'ditado', 'provavel',
+];
 
 /** Tipos gerados pelo código na hora (não ficam no banco). */
 export const TIPOS_GERADOS = ['memoria', 'conta'];
@@ -21,6 +24,10 @@ export const RODADAS = {
   antesdepois: { nome: 'Antes ou Depois', tipos: ['antesdepois'] },
   ultimo: { nome: 'Último de Pé', tipos: ['multipla'] },
   ladrao: { nome: 'Ladrão de Pontos', tipos: ['multipla'] },
+  emoji: { nome: 'Emojinário', tipos: ['emoji'] },
+  fuja: { nome: 'Fuja da Maioria', tipos: ['maioria'] },
+  ditado: { nome: 'Complete o Ditado', tipos: ['ditado'] },
+  provavel: { nome: 'Quem é Mais Provável?', tipos: ['provavel'] },
 };
 
 export const CATEGORIAS = {
@@ -49,6 +56,15 @@ export const TEMAS_PISTAS = [
   'Filme ou série', 'Música ou banda', 'Esporte', 'Profissão', 'Marca', 'Coisa', 'Jogo',
 ];
 
+/** Emojinário: o que a charada é (aparece como dica depois de alguns segundos). */
+export const TEMAS_EMOJI = [
+  'Filme', 'Série', 'Desenho', 'Novela', 'Música', 'Ditado', 'Expressão',
+  'Lugar', 'Personagem', 'Jogo', 'Livro', 'Comida',
+];
+
+/** Quem é Mais Provável?: toda pergunta começa assim. */
+export const INICIO_PROVAVEL = 'Quem é mais provável de ';
+
 /** Limites de tamanho para caber na TV e não cansar a voz. */
 export const LIMITES = {
   pergunta: 140,
@@ -61,9 +77,12 @@ export const LIMITES = {
   explicacao: 200,
   temaPensou: 70,
   variante: 30,
+  emojis: 24,
+  inicioDitado: 100,
 };
 
 /** Prefixo do id por tipo: id = `${prefixo}-${categoria}-${nnn}`. */
 export const PREFIXO_ID = {
   multipla: 'mc', vf: 'vf', pistas: 'tp', ordenar: 'or', estimativa: 'es', logica: 'lg', pensou: 'pi', bomba: 'bb',
+  emoji: 'em', maioria: 'fm', ditado: 'cd', provavel: 'qp',
 };

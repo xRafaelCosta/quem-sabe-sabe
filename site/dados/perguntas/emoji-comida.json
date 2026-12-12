@@ -1,0 +1,182 @@
+[
+ {
+  "id": "em-comida-001",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🐟🍟",
+  "dica": "Comida",
+  "resposta": "Peixe com batata frita",
+  "aceitas": [
+   "fish and chips",
+   "peixe com fritas",
+   "peixe com batata"
+  ]
+ },
+ {
+  "id": "em-comida-002",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🍞🧀",
+  "dica": "Comida",
+  "resposta": "Pão de queijo",
+  "aceitas": []
+ },
+ {
+  "id": "em-comida-003",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🐶🔥🍞",
+  "dica": "Comida",
+  "resposta": "Cachorro-quente",
+  "aceitas": [
+   "hot dog",
+   "cachorro quente",
+   "hotdog"
+  ]
+ },
+ {
+  "id": "em-comida-004",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🍌🍨",
+  "dica": "Comida",
+  "resposta": "Banana split",
+  "aceitas": [
+   "bananasplit"
+  ]
+ },
+ {
+  "id": "em-comida-005",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🥗🍎🍌",
+  "dica": "Comida",
+  "resposta": "Salada de frutas",
+  "aceitas": []
+ },
+ {
+  "id": "em-comida-006",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🍋🥧",
+  "dica": "Comida",
+  "resposta": "Torta de limão",
+  "aceitas": []
+ },
+ {
+  "id": "em-comida-007",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "emojis": "🍲🐷🍊",
+  "dica": "Comida",
+  "resposta": "Feijoada",
+  "aceitas": [
+   "feijoada completa"
+  ]
+ },
+ {
+  "id": "em-comida-008",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "emojis": "🍫🍬🎂",
+  "dica": "Comida",
+  "resposta": "Brigadeiro",
+  "aceitas": []
+ },
+ {
+  "id": "em-comida-009",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "emojis": "🍗🔺",
+  "dica": "Comida",
+  "resposta": "Coxinha",
+  "aceitas": [
+   "coxinha de frango"
+  ]
+ },
+ {
+  "id": "em-comida-010",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "emojis": "🥤🍨🍓",
+  "dica": "Comida",
+  "resposta": "Milk-shake",
+  "aceitas": [
+   "milkshake",
+   "milk shake"
+  ]
+ },
+ {
+  "id": "em-comida-011",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "emojis": "☕🥐🌅",
+  "dica": "Comida",
+  "resposta": "Café da manhã",
+  "aceitas": [
+   "cafe da manha"
+  ]
+ },
+ {
+  "id": "em-comida-012",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "emojis": "🍇🥣🍌",
+  "dica": "Comida",
+  "resposta": "Açaí na tigela",
+  "aceitas": [
+   "acai",
+   "acai na tigela"
+  ]
+ },
+ {
+  "id": "em-comida-013",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "emojis": "🍜🥢🥕",
+  "dica": "Comida",
+  "resposta": "Yakisoba",
+  "aceitas": [
+   "yakissoba"
+  ]
+ },
+ {
+  "id": "em-comida-014",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "emojis": "🥩🍄🍚",
+  "dica": "Comida",
+  "resposta": "Strogonoff",
+  "aceitas": [
+   "estrogonofe",
+   "estrogonoff",
+   "strogonofe"
+  ]
+ },
+ {
+  "id": "em-comida-015",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "emojis": "🎄🍞🍇",
+  "dica": "Comida",
+  "resposta": "Panetone",
+  "aceitas": [
+   "panettone"
+  ]
+ }
+]

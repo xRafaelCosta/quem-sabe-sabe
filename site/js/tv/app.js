@@ -71,7 +71,10 @@ function Cenario({ q }) {
 }
 
 // os quadros novos reaproveitam a cenografia de um parecido
-const CENOGRAFIA_DE = { campainha: 'multipla', antesdepois: 'raciocinio', ultimo: 'desempate', ladrao: 'aposta' };
+const CENOGRAFIA_DE = {
+  campainha: 'multipla', antesdepois: 'raciocinio', ultimo: 'desempate', ladrao: 'aposta',
+  emoji: 'pistas', fuja: 'pensou', ditado: 'multipla', provavel: 'berlinda',
+};
 
 /** Elementos de cenário de cada quadro, atrás do conteúdo e longe do centro. */
 function Cenografia({ q: quadro }) {
@@ -343,6 +346,63 @@ function AntesDepois({ q, revelado }) {
     </div>`;
 }
 
+/** Separa os emojis um a um (aparelho sem Intl.Segmenter: por caractere, sem o seletor de cor). */
+function separarEmojis(s) {
+  if (typeof Intl !== 'undefined' && Intl.Segmenter) return [...new Intl.Segmenter('pt', { granularity: 'grapheme' }).segment(s)].map((x) => x.segment);
+  return s.match(/\p{Extended_Pictographic}\uFE0F?/gu) ?? [s];
+}
+
+/** Emojinário: os emojis grandes; a dica entra no meio do tempo e a resposta na revelação. */
+function Emojinario({ q, revelado }) {
+  const dica = partida.dicaEmoji || partida.fase === 'revelando';
+  return html`<div class="emoji-titulo">Que charada é essa?</div>
+    <div class="emoji-charada">${separarEmojis(q.emojis).map((s, i) => html`<span style=${`--i:${i}`} key=${i}>${s}</span>`)}</div>
+    <div class=${`emoji-dica ${dica ? 'aberta' : ''}`}>${dica ? html`Dica: <b>${q.dica}</b>` : 'A dica vem já já…'}</div>
+    ${revelado ? html`<div class="resposta-grande">${q.resposta}</div>` : ''}`;
+}
+
+/** Fuja da Maioria: as opções; na revelação, quantos foram em cada uma e quem fugiu. */
+function FujaMaioria({ q, revelado }) {
+  const f = partida.resultado?.fuja;
+  const dist = partida.resultado?.distribuicao ?? [];
+  return html`<${Enunciado} texto=${q.pergunta} />
+    <div class=${`fuja-opcoes n${q.opcoes.length}`}>
+      ${q.opcoes.map((o, i) => {
+        const fugiu = revelado && f?.vencedoras.includes(i);
+        return html`<div class=${`fuja-op ${revelado ? (fugiu ? 'fugiu' : 'maioria') : ''}`} style=${`--cor:${CORES_RESPOSTA[i]};--i:${i}`} key=${i}>
+          <b class="alt-letra">${LETRAS[i]}</b>
+          <span class="alt-texto">${o}</span>
+          ${revelado ? html`<span class="fuja-n">${dist[i] ?? 0}</span><${Marcaram} valor=${i} />` : ''}
+          ${fugiu ? html`<i class="fuja-selo">${f.sozinho ? 'sozinho!' : 'fugiu!'}</i>` : ''}
+        </div>`;
+      })}
+    </div>
+    ${!revelado ? html`<div class="dica">Escolha o que <b>pouca gente</b> vai escolher</div>` : ''}`;
+}
+
+/** Quem é Mais Provável?: antes, quem pode receber voto; na revelação, o pódio dos votos. */
+function MaisProvavel({ q, revelado }) {
+  const pv = partida.resultado?.provavel;
+  if (!revelado || !pv) {
+    return html`<${Enunciado} texto=${q.pergunta} />
+      <div class="dica">Vote no celular em alguém da sala</div>`;
+  }
+  const max = pv.votos[0]?.n ?? 0;
+  return html`<div class="enunciado tam-p">${q.pergunta}</div>
+    <div class="provavel-votos">
+      ${pv.votos.slice(0, 5).map((x, k) => {
+        const j = partida.jogador(x.id);
+        const topo = pv.maisVotados.includes(x.id);
+        return html`<div class=${`provavel-linha ${topo ? 'mais-votado' : ''}`} style=${`--k:${k}`} key=${x.id}>
+          <span class="provavel-quem">${topo ? html`<i class="provavel-coroa">${COROA}</i>` : ''}<${Avatar} id=${j?.personagem} tamanho=${topo ? '120px' : '84px'} figura /></span>
+          <span class="provavel-nome">${j?.nome}</span>
+          <span class="provavel-barra"><i style=${`width:${max ? (x.n / max) * 100 : 0}%`}></i><b>${x.n} ${x.n === 1 ? 'voto' : 'votos'}</b></span>
+        </div>`;
+      })}
+      ${!pv.votos.length ? html`<div class="grupo vazio">Ninguém votou!</div>` : ''}
+    </div>`;
+}
+
 function Pistas({ q, revelado }) {
   const fase = partida.fase;
   const d = partida.duelo;
@@ -432,8 +492,13 @@ function RespostaJogador({ q, r }) {
   }
   if (!r?.respondeu) return html`<span class="faixa-resp nada">não respondeu</span>`;
   const certo = r.acertou || r.pontos > 0 || r.maisPerto ? 'certa' : 'errada';
-  if (['multipla', 'logica', 'memoria'].includes(q.tipo)) {
+  if (['multipla', 'logica', 'memoria', 'ditado', 'maioria'].includes(q.tipo)) {
     return html`<span class=${`faixa-resp letra ${certo}`} style=${`--cor:${CORES_RESPOSTA[r.valor]}`}>${LETRAS[r.valor]}</span>`;
+  }
+  // Quem é Mais Provável?: em quem a pessoa votou
+  if (q.tipo === 'provavel') {
+    const alvo = partida.jogador(r.valor);
+    return html`<span class=${`faixa-resp voto-em ${certo}`}><${Avatar} id=${alvo?.personagem} tamanho="34px" />${alvo?.nome ?? ''}</span>`;
   }
   if (q.tipo === 'antesdepois') return html`<span class=${`faixa-resp ${certo}`}>${r.valor === 0 ? '◀' : '▶'}</span>`;
   if (q.tipo === 'ordenar') {
@@ -465,6 +530,8 @@ function Faixa() {
       let estado = revelado
         ? (feliz ? 'acertou' : r?.respondeu ? 'errou' : 'nao')
         : (partida.respostas.has(id) ? 'respondeu' : 'esperando');
+      // Emojinário: acertou já ganha o ✔; quem gastou as 3 chances fica de cara feia
+      if (!revelado && partida.pergunta?.tipo === 'emoji' && partida.respostas.has(id) && !partida.respostas.get(id).acertou) estado = 'errou';
       if (c && !revelado) {
         estado = c.vez === id ? 'vez' : c.tentativas.some((x) => x.id === id) ? 'errou'
           : c.fila.includes(id) ? 'fila' : 'esperando';
@@ -875,13 +942,21 @@ function TelaPergunta() {
   else if (q.tipo === 'antesdepois') corpo = html`<${AntesDepois} q=${q} revelado=${revelado} />`;
   else if (q.tipo === 'pistas') corpo = html`<${Pistas} q=${q} revelado=${revelado} />`;
   else if (q.tipo === 'pensou') corpo = html`<${PensouIgual} q=${q} revelado=${revelado} />`;
+  else if (q.tipo === 'emoji') corpo = html`<${Emojinario} q=${q} revelado=${revelado} />`;
+  else if (q.tipo === 'maioria') corpo = html`<${FujaMaioria} q=${q} revelado=${revelado} />`;
+  else if (q.tipo === 'provavel') corpo = html`<${MaisProvavel} q=${q} revelado=${revelado} />`;
+  else if (q.tipo === 'ditado') {
+    corpo = html`<div class="ditado-titulo">Complete o ditado</div><${Enunciado} texto=${`${q.inicio}…`} grande /><${Alternativas} q=${q} revelado=${revelado} />`;
+  }
   else if (q.tipo === 'ordenar') corpo = html`<${Ordenar} q=${q} revelado=${revelado} />`;
   else corpo = html`<${Numero} q=${q} revelado=${revelado} />`;
-  const extra = revelado && q.tipo !== 'vf' && q.tipo !== 'antesdepois' ? (q.curiosidade || q.explicacao) : null;
+  const extra = revelado && q.tipo !== 'vf' && q.tipo !== 'antesdepois' ? (q.curiosidade || q.explicacao || q.significado) : null;
+  // nas rodadas de opinião e de votar a categoria não diz nada
+  const semCategoria = ['pensou', 'maioria', 'provavel'].includes(q.tipo);
   return html`<div class=${`tela-pergunta tipo-${q.tipo} ${revelado ? 'revelado' : ''}`}>
     <div class="pergunta-cabecalho">
       ${partida.desempate ? html`<span class="chip ouro">Desempate</span><${Duelo} />` : ''}
-      ${CATEGORIAS[q.categoria] && q.tipo !== 'pensou' ? html`<span class="chip">${CATEGORIAS[q.categoria]}</span>` : ''}
+      ${CATEGORIAS[q.categoria] && !semCategoria ? html`<span class="chip">${CATEGORIAS[q.categoria]}</span>` : ''}
       ${partida.desempate ? '' : html`<${PlacarAoVivo} />`}
     </div>
     <${Cronometro} />

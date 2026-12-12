@@ -6,7 +6,7 @@
 // fase por baixo e a fase nova "descobre". Tipo 'quadro' abre um quadro novo (rodada,
 // desempate, pódio); tipo 'corte' é a passagem rápida entre telas do mesmo quadro.
 import * as som from './som.js';
-import { fala, comentarioResultado } from './falas.js';
+import { fala, comentarioResultado, falaDicaEmoji } from './falas.js';
 import { temAudio, chaveAudio, textoLeitura, textoPista, textoRevelacao, textoRevelacaoPensou, formatarNumero } from '../core/leitura.js';
 import { PONTOS } from '../core/pontuacao.js';
 import { FATORES_TEMPO } from '../core/config.js';
@@ -355,6 +355,12 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         som.efeito('whoosh');
         mudarCena({ memoria: 'depois', humor: 'feliz' });
       }
+      // Emojinário: os emojis não se leem; o Zé só chama a charada
+      if (q.tipo === 'emoji') {
+        await falar(t, { ...fala('emojiLeitura'), bolha: false });
+        partida.abrirRespostas(Date.now());
+        return;
+      }
       const texto = textoLeitura(q);
       await falar(t, trecho(q, '', texto), { semVozMs: Math.min(7000, Math.max(2500, texto.length * 40)) });
       partida.abrirRespostas(Date.now());
@@ -371,6 +377,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       let respostas = partida.respostas.size;
       let vez = null;
       let tentativas = 0;
+      let dica = partida.dicaEmoji;
       if (partida.campainha) {
         som.efeito('sino');
         if (partida.perguntaIdx === 0) falarSolto(t, fala('campainhaAbriu'));
@@ -390,6 +397,13 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
             tic = null;
             if (vez) { som.efeito('sino'); mudarCena({ humor: 'suspense' }); }
           }
+        }
+        // Emojinário: a dica aparece na tela e o Zé fala
+        if (q.tipo === 'emoji' && partida.dicaEmoji && !dica) {
+          dica = true;
+          som.efeito('dica');
+          mudarCena({ humor: 'piscando' });
+          falarSolto(t, falaDicaEmoji(q.dica));
         }
         if (q.tipo === 'pistas' && partida.pistaIdx !== pista) {
           pista = partida.pistaIdx;
@@ -464,6 +478,24 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         partida.avancar();
         return;
       }
+      // rodadas de votar: não tem resposta certa para ler; o Zé comenta o que a turma fez
+      if (r.fuja || r.provavel) {
+        if (r.provavel) await falar(t, fala('provavelRevela'));
+        if (r.fuja) {
+          const f = r.fuja;
+          const usadas = r.distribuicao.filter((x) => x > 0).length;
+          if (f.sozinho) comentario = fala('fujaSozinho');
+          else if (f.vencedoras.length) comentario = fala('fujaVenceu');
+          else if (usadas > 1) comentario = fala('fujaEmpate');
+          else if (usadas === 1) comentario = fala('fujaTodosIguais');
+        } else if (r.provavel.maisVotados.length > 1) comentario = fala('provavelEmpate');
+        else if (!r.provavel.maisVotados.length) comentario = fala('provavelNinguem');
+        if (comentario) await falar(t, comentario);
+        await esperar(t, 3800);
+        await cobrir(t, 'corte', quadroDaTela(partida));
+        partida.avancar();
+        return;
+      }
       if (rapida) {
         if (q.tipo === 'vf' && !q.verdadeiro) {
           await falar(t, trecho(q, 'r', textoRevelacao(q)), { semVozMs: Math.min(4500, 1200 + (q.explicacao?.length ?? 0) * 30) });
@@ -493,7 +525,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       if (!comentario && !rapida && lider?.pontos > 0 && ultimoLider && lider.id !== ultimoLider) comentario = fala('liderMudou');
       if (lider?.pontos > 0) ultimoLider = lider.id;
       if (comentario) await falar(t, comentario);
-      const extra = !rapida && (q.curiosidade || q.explicacao);
+      const extra = !rapida && (q.curiosidade || q.explicacao || q.significado);
       // um respiro a mais para ver o placar mudar de lugar
       await esperar(t, extra ? Math.min(7000, Math.max(2800, extra.length * 45)) : (rapida ? 900 : 2300));
       // no relâmpago as frases emendam direto; o resto passa pela vinheta (o roubo vem sem corte)

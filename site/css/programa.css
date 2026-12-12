@@ -467,3 +467,48 @@
   box-shadow: 0 3px 0 #8a5d00; animation: moeda-voa 1s cubic-bezier(.4, 0, .6, 1) calc(.3s + var(--m) * .12s) both; }
 @keyframes moeda-voa { 0% { transform: translate(0, 0) scale(.4); opacity: 0; } 15% { opacity: 1; transform: translate(0, -60px) scale(1); } 100% { transform: translate(-560px, -40px) scale(.7); opacity: 0; } }
 .roubo-dica { font-size: 34px; font-weight: 700; opacity: .85; min-height: 1.4em; }
+
+/* ------------------------------------------------------------ rodadas de conteúdo novo */
+.palco[data-quadro="emoji"] .cen-tinta { background: linear-gradient(rgba(50, 8, 92, .5), rgba(20, 4, 40, .88)); }
+.palco[data-quadro="fuja"] .cen-tinta { background: linear-gradient(rgba(2, 56, 62, .5), rgba(1, 24, 28, .88)); }
+.palco[data-quadro="ditado"] .cen-tinta { background: linear-gradient(rgba(67, 40, 24, .55), rgba(30, 16, 8, .9)); }
+.palco[data-quadro="provavel"] .cen-tinta { background: linear-gradient(rgba(74, 14, 78, .55), rgba(28, 4, 30, .9)); }
+
+/* Emojinário */
+.emoji-titulo, .ditado-titulo { text-align: center; font-family: var(--fonte-forte); font-size: 48px; text-shadow: 0 5px 0 rgba(0,0,0,.35); }
+.emoji-charada { align-self: center; display: flex; color: #24104f; gap: 26px; padding: 26px 56px; border-radius: 40px; background: rgba(255,255,255,.96); box-shadow: 0 12px 0 rgba(0,0,0,.28); }
+.emoji-charada span { font-size: 150px; line-height: 1; animation: carimbo-ok .45s cubic-bezier(.2, 1.5, .4, 1) backwards; animation-delay: calc(.2s + var(--i) * .16s); }
+.revelado .emoji-charada span { font-size: 110px; }
+.emoji-dica { align-self: center; padding: 10px 34px; border-radius: 999px; background: rgba(0,0,0,.4); font-size: 36px; font-weight: 700; opacity: .7; }
+.emoji-dica.aberta { opacity: 1; background: var(--q2); color: #2a1600; font-weight: 800; box-shadow: 0 0 0 5px rgba(255,255,255,.7), 0 0 40px rgba(255,190,11,.7); animation: carimbo-ok .4s cubic-bezier(.2, 1.4, .4, 1); }
+.emoji-dica b { font-weight: 900; }
+
+/* Fuja da Maioria */
+.fuja-opcoes { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 28px; }
+.fuja-opcoes.n2 { gap: 40px; }
+.fuja-opcoes.n3 .fuja-op:last-child { grid-column: 1 / -1; justify-self: center; width: calc(50% - 14px); }
+.fuja-op { position: relative; display: flex; align-items: center; gap: 22px; min-height: 128px; padding: 16px 28px; border-radius: 24px; background: var(--cor); font-size: 46px; font-weight: 800;
+  box-shadow: 0 8px 0 rgba(0,0,0,.3); animation: alt-entra .45s cubic-bezier(.2, 1.2, .4, 1) backwards; animation-delay: calc(.25s + var(--i) * .09s); transition: opacity .3s, transform .3s, filter .3s; }
+.fuja-opcoes.n2 .fuja-op { min-height: 200px; font-size: 58px; }
+.fuja-op:nth-child(odd) { --de: -110px; }
+.fuja-op:nth-child(even) { --de: 110px; }
+.fuja-op.maioria { opacity: .35; filter: grayscale(.6); transform: scale(.95); }
+.fuja-op.fugiu { transform: scale(1.04); box-shadow: 0 0 0 8px #fff, 0 0 60px 10px rgba(255,255,255,.55); }
+.fuja-n { background: rgba(0,0,0,.35); border-radius: 999px; min-width: 64px; padding: 2px 16px; text-align: center; font-size: 40px; }
+.fuja-selo { position: absolute; top: -26px; right: 18px; background: var(--verde); border-radius: 999px; padding: 2px 18px; font-style: normal; font-size: 30px; font-weight: 900; text-transform: uppercase;
+  box-shadow: 0 4px 0 rgba(0,0,0,.3); animation: carimbo-ok .4s cubic-bezier(.2, 1.4, .4, 1) .3s backwards; }
+
+/* Quem é Mais Provável? */
+.provavel-votos { display: flex; flex-direction: column; gap: 14px; width: min(1300px, 100%); align-self: center; }
+.provavel-linha { display: grid; grid-template-columns: 140px 260px 1fr; align-items: center; gap: 22px; animation: alt-entra .45s cubic-bezier(.2, 1.2, .4, 1) backwards; animation-delay: calc(.2s + var(--k) * .12s); --de: -80px; }
+.provavel-quem { position: relative; display: flex; justify-content: center; }
+.provavel-coroa { position: absolute; top: -40px; width: 70px; z-index: 2; color: var(--ouro); filter: drop-shadow(0 4px 0 rgba(0,0,0,.4)); animation: carimbo-ok .45s cubic-bezier(.2, 1.4, .4, 1) .5s backwards; }
+.provavel-coroa svg { display: block; width: 100%; fill: currentColor; }
+.provavel-nome { font-size: 40px; font-weight: 900; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.provavel-barra { position: relative; height: 64px; border-radius: 999px; background: rgba(255,255,255,.14); overflow: hidden; }
+.provavel-barra i { position: absolute; inset: 0 auto 0 0; border-radius: 999px; background: linear-gradient(90deg, var(--q2), var(--qa)); animation: barra-cresce .8s ease-out backwards; animation-delay: calc(.4s + var(--k) * .12s); }
+.provavel-barra b { position: relative; display: block; padding: 0 26px; line-height: 64px; font-size: 34px; text-shadow: 0 2px 4px rgba(0,0,0,.5); }
+.provavel-linha.mais-votado .provavel-nome { color: var(--ouro); font-size: 52px; }
+@keyframes barra-cresce { from { width: 0; } }
+.faixa-resp.voto-em { display: inline-flex; align-items: center; gap: 6px; }
+.faixa-resp.voto-em .avatar { border-width: 2px; }

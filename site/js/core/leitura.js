@@ -24,6 +24,9 @@ export function textoLeitura(q) {
     case 'pistas': return `O tema é: ${q.tema}.`;
     case 'pensou': return `${q.tema}. O que a maioria vai escrever?`;
     case 'antesdepois': return `O que veio primeiro: ${q.opcoes[0]}, ou ${q.opcoes[1]}?`;
+    case 'ditado': return `${q.inicio}... ${alternativas(q)}`;
+    case 'maioria': case 'provavel': return q.pergunta;
+    case 'emoji': return 'Que charada é essa?'; // os emojis não se leem: o Zé fala a dica depois
     default: return q.enunciado;
   }
 }
@@ -52,9 +55,10 @@ export function formatarNumero(n) {
 
 export function textoResposta(q) {
   switch (q.tipo) {
-    case 'multipla': case 'logica': case 'memoria': return q.alternativas[q.correta];
+    case 'multipla': case 'logica': case 'memoria': case 'ditado': return q.alternativas[q.correta];
     case 'vf': return q.verdadeiro ? 'Verdadeiro' : 'Falso';
-    case 'pistas': return q.resposta;
+    case 'pistas': case 'emoji': return q.resposta;
+    case 'maioria': case 'provavel': return '';
     case 'pensou': return q.grupos?.[0]?.[0] ?? '';
     case 'antesdepois': return q.opcoes[q.correta];
     case 'ordenar': return q.itens.join(', ');
@@ -66,9 +70,10 @@ export function textoResposta(q) {
 export function textoValor(q, valor) {
   if (valor == null) return '';
   switch (q.tipo) {
-    case 'multipla': case 'logica': case 'memoria': return `${LETRAS[valor]} · ${q.alternativas[valor]}`;
+    case 'multipla': case 'logica': case 'memoria': case 'ditado': return `${LETRAS[valor]} · ${q.alternativas[valor]}`;
+    case 'maioria': return q.opcoes[valor] ?? '';
     case 'vf': return valor ? 'Verdadeiro' : 'Falso';
-    case 'pistas': case 'pensou': return String(valor);
+    case 'pistas': case 'pensou': case 'emoji': case 'provavel': return String(valor);
     case 'antesdepois': return q.opcoes[valor] ?? '';
     case 'ordenar': return valor.map((i) => q.itens[i]).join(', ');
     default: return `${formatarNumero(valor)}${q.unidade ? ` ${q.unidade}` : ''}`;
@@ -79,6 +84,7 @@ export function textoRevelacao(q) {
   if (q.tipo === 'vf') return q.verdadeiro ? 'Verdadeiro!' : `Falso! ${q.explicacao ?? ''}`.trim();
   if (q.tipo === 'ordenar') return `A ordem certa é: ${q.itens.join(', ')}.`;
   if (q.tipo === 'antesdepois') return `${q.opcoes[q.correta]} veio primeiro!`;
+  if (q.tipo === 'ditado') return `${q.completo}!`;
   if (q.tipo === 'multipla' || q.tipo === 'logica' || q.tipo === 'memoria') {
     return `A resposta certa é a ${LETRAS[q.correta]}: ${q.alternativas[q.correta]}!`;
   }
@@ -87,10 +93,12 @@ export function textoRevelacao(q) {
 
 /** Todos os trechos com áudio de uma pergunta do banco: [{chave, texto}]. */
 export function trechosDaPergunta(q) {
-  const t = [{ chave: chaveAudio(q), texto: textoLeitura(q) }];
+  // no Emojinário a leitura é uma fala fixa do Zé (os emojis não se leem): só a resposta grava
+  const t = q.tipo === 'emoji' ? [] : [{ chave: chaveAudio(q), texto: textoLeitura(q) }];
   if (q.tipo === 'pistas') q.pistas.forEach((_, i) => t.push({ chave: chaveAudio(q, `p${i + 1}`), texto: textoPista(q, i) }));
-  // no Pensou Igual a revelação depende do que a turma escreveu (voz do sistema)
-  if (q.tipo !== 'pensou' && (q.tipo !== 'vf' || !q.verdadeiro)) t.push({ chave: chaveAudio(q, 'r'), texto: textoRevelacao(q) });
+  // no Pensou Igual e nas rodadas de votar a revelação depende da turma (falas fixas)
+  const semRevelacao = ['pensou', 'maioria', 'provavel'].includes(q.tipo) || (q.tipo === 'vf' && q.verdadeiro);
+  if (!semRevelacao) t.push({ chave: chaveAudio(q, 'r'), texto: textoRevelacao(q) });
   return t;
 }
 

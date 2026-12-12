@@ -116,6 +116,10 @@ export const COMO_JOGAR = {
   antesdepois: 'Duas coisas na tela: toque na que veio primeiro. Poucos segundos cada, e acertos seguidos multiplicam os pontos.',
   ultimo: 'Errou, está fora da rodada (se todos errarem, ninguém sai). Cada acerto vale 200, e quem ficar de pé até o fim leva +1000.',
   ladrao: 'Múltipla escolha valendo pontos. Quem acertar mais rápido escolhe de quem roubar 300 pontos.',
+  emoji: 'Os emojis na TV contam um filme, uma música, um ditado... Digite o que é: você tem 3 chances. Antes da dica vale até 1000; depois, até 500.',
+  fuja: 'Pergunta de opinião, sem resposta certa. Ganha quem ficar na opção que MENOS gente escolheu: +600, ou +1000 se ficar sozinho. Empatou tudo, ninguém ganha.',
+  ditado: 'O Zé começa um ditado e você escolhe o final certo entre quatro. Cuidado com os finais inventados! Quanto mais rápido, mais pontos.',
+  provavel: 'A TV pergunta "quem é mais provável de..." e cada um vota em alguém da sala. Votou no mais votado, +500. Quem recebe os votos não perde nada.',
   berlinda: 'Cada pessoa vai para a berlinda e responde sozinha. Os outros apostam se ela vai acertar ou errar: quem adivinhar ganha 500, e ela ganha 1000 se acertar.',
 };
 

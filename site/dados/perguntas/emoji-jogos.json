@@ -1,0 +1,127 @@
+[
+ {
+  "id": "em-jogos-001",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🍄👨🐢",
+  "dica": "Jogo",
+  "resposta": "Super Mario",
+  "aceitas": [
+   "mario",
+   "super mario bros",
+   "mario bros"
+  ]
+ },
+ {
+  "id": "em-jogos-002",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🌕👻🍒",
+  "dica": "Jogo",
+  "resposta": "Pac-Man",
+  "aceitas": [
+   "pacman",
+   "pac man",
+   "come-come"
+  ]
+ },
+ {
+  "id": "em-jogos-003",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "😡🐦🐷",
+  "dica": "Jogo",
+  "resposta": "Angry Birds",
+  "aceitas": [
+   "angry bird"
+  ]
+ },
+ {
+  "id": "em-jogos-004",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🐴👑🏰",
+  "dica": "Jogo",
+  "resposta": "Xadrez",
+  "aceitas": [
+   "chess"
+  ]
+ },
+ {
+  "id": "em-jogos-005",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "emojis": "🎲🏠💰",
+  "dica": "Jogo",
+  "resposta": "Banco Imobiliário",
+  "aceitas": [
+   "banco imobiliario",
+   "monopoly",
+   "monopolio"
+  ]
+ },
+ {
+  "id": "em-jogos-006",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "emojis": "👶💍🚗",
+  "dica": "Jogo",
+  "resposta": "Jogo da Vida",
+  "aceitas": [
+   "o jogo da vida",
+   "game of life"
+  ]
+ },
+ {
+  "id": "em-jogos-007",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "emojis": "💎🔨🌳",
+  "dica": "Jogo",
+  "resposta": "Minecraft",
+  "aceitas": []
+ },
+ {
+  "id": "em-jogos-008",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "emojis": "💨🦔💍",
+  "dica": "Jogo",
+  "resposta": "Sonic",
+  "aceitas": [
+   "sonic the hedgehog"
+  ]
+ },
+ {
+  "id": "em-jogos-009",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "emojis": "🔍🏰🔑",
+  "dica": "Jogo",
+  "resposta": "Detetive",
+  "aceitas": [
+   "clue"
+  ]
+ },
+ {
+  "id": "em-jogos-010",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "emojis": "🍄🚗🍌",
+  "dica": "Jogo",
+  "resposta": "Mario Kart",
+  "aceitas": [
+   "mariokart"
+  ]
+ }
+]

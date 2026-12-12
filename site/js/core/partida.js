@@ -16,22 +16,27 @@
 // demorou), perde pontos e a vez passa ao próximo da fila de quem apertou.
 // Último de Pé: quem erra sai da rodada; se todos erram, ninguém sai. O último leva o bônus.
 // Ladrão de Pontos: depois da resposta ("roubando"), quem acertou mais rápido rouba de alguém.
+// Emojinário: todos digitam o que os emojis querem dizer (3 chances); a dica aparece no meio.
+// Fuja da Maioria: opinião sem resposta certa; ganha quem fica na opção menos escolhida.
+// Complete o Ditado: múltipla escolha com o fim do ditado.
+// Quem é Mais Provável?: cada um vota em alguém da sala; ganha quem votou no mais votado.
 import { IDS_PERSONAGENS } from './personagens.js';
 import {
-  configDoPacote, normalizarConfig, tempoRespostaMs, tempoApostaMs, pavioMs, segundosMs,
-  TEMPO_CAMPAINHA, TEMPO_REABRE_CAMPAINHA, TEMPO_VEZ_CAMPAINHA, TEMPO_ROUBO,
+  configDoPacote, normalizarConfig, tempoRespostaMs, tempoApostaMs, pavioMs, segundosMs, ajustarAoGrupo,
+  TEMPO_CAMPAINHA, TEMPO_REABRE_CAMPAINHA, TEMPO_VEZ_CAMPAINHA, TEMPO_ROUBO, DICA_EMOJI, CHANCES_EMOJI,
 } from './config.js';
 import { montarRodadas, perguntaDesempate } from './selecao.js';
 import { confereTexto, lerNumero, ordemCerta, agruparRespostas } from './respostas.js';
 import {
   PONTOS, pontosVelocidade, bonusSequencia, pontosPistas, pontosVF, pontosEstimativa, erroRelativo,
   opcoesAposta, resultadoAposta, pontosPensou, perdaEstouro, perdaLimitada,
+  pontosEmoji, resultadoFuja, maisVotados,
 } from './pontuacao.js';
 import { embaralhar } from './aleatorio.js';
 
 export const MAX_JOGADORES = 16;
 export const TAMANHO_NOME = 14;
-const ESCOLHA = new Set(['multipla', 'logica', 'memoria']);
+const ESCOLHA = new Set(['multipla', 'logica', 'memoria', 'ditado']);
 
 function limparNome(nome) {
   return String(nome ?? '').replace(/\s+/g, ' ').trim().slice(0, TAMANHO_NOME);
@@ -221,6 +226,7 @@ export class Partida {
       const j = this.jogadores.get(x);
       if (!j.personagem) j.personagem = this.personagensLivres(x)[0] ?? null;
     }
+    this.config = ajustarAoGrupo(this.config, conectados.length, this.rng);
     const { rodadas, usadas } = montarRodadas(this.config, this.banco, this.historico, this.rng, conectados.length);
     if (!rodadas.length) return { ok: false, erro: 'banco-vazio' };
     this.rodadas = rodadas;
@@ -260,6 +266,10 @@ export class Partida {
     this.bomba = null;
     this.campainha = this.modo === 'campainha' && pergunta.tipo === 'multipla'
       ? { fila: [], vez: null, tentativas: [] } : null;
+    this.chutesEmoji = new Map();
+    this.dicaEmoji = false;
+    // Quem é Mais Provável?: a lista de quem pode receber voto fica fixa durante a pergunta
+    this.candidatos = pergunta.tipo === 'provavel' ? this.ativos() : null;
     if (this.modo === 'berlinda') this.sorteado = this.sortearBerlinda();
     if (pergunta.tipo === 'bomba') {
       this.bomba = this.montarBalao(pergunta);
@@ -502,7 +512,9 @@ export class Partida {
     if (ESCOLHA.has(q.tipo)) return Number.isInteger(valor) && valor >= 0 && valor <= 3 ? valor : undefined;
     if (q.tipo === 'vf') return typeof valor === 'boolean' ? valor : undefined;
     if (q.tipo === 'antesdepois') return valor === 0 || valor === 1 ? valor : undefined;
-    if (q.tipo === 'pistas' || q.tipo === 'pensou') {
+    if (q.tipo === 'maioria') return Number.isInteger(valor) && valor >= 0 && valor < q.opcoes.length ? valor : undefined;
+    if (q.tipo === 'provavel') return Number.isInteger(valor) ? (this.candidatos?.[valor] ?? undefined) : undefined;
+    if (q.tipo === 'pistas' || q.tipo === 'pensou' || q.tipo === 'emoji') {
       const s = String(valor ?? '').trim().slice(0, 40);
       return s ? s : undefined;
     }
@@ -526,6 +538,7 @@ export class Partida {
     if (this.bomba) return this.responderBomba(id, valor, agora);
     if (this.campainha) return this.responderCampainha(id, valor, agora);
     if (this.respostas.has(id)) return { ok: false, erro: 'ja-respondeu' };
+    if (this.pergunta.tipo === 'emoji') return this.responderEmoji(id, valor, agora);
     const v = this.lerValor(valor);
     if (v === undefined) return { ok: false, erro: 'invalido' };
     this.respostas.set(id, { valor: v, ms: Math.max(0, agora - this.abertura), pistaIdx: this.pistaIdx });
@@ -535,6 +548,31 @@ export class Partida {
       .every((x) => this.respostas.has(x));
     if (todos) this.fecharRespostas(agora);
     return { ok: true, fechou: todos };
+  }
+
+  /** Emojinário: cada um chuta até acertar ou gastar as chances; a resposta fica valendo. */
+  responderEmoji(id, valor, agora) {
+    const q = this.pergunta;
+    const v = this.lerValor(valor);
+    if (v === undefined) return { ok: false, erro: 'invalido' };
+    const chutes = this.chutesEmoji.get(id) ?? [];
+    const acertou = confereTexto(v, [q.resposta, ...(q.aceitas ?? [])]);
+    chutes.push(v);
+    this.chutesEmoji.set(id, chutes);
+    if (acertou || chutes.length >= CHANCES_EMOJI) {
+      this.respostas.set(id, { valor: v, ms: Math.max(0, agora - this.abertura), acertou, comDica: this.dicaEmoji, chutes: chutes.length });
+    }
+    this.mudou();
+    const todos = this.participantes()
+      .filter((x) => this.jogadores.get(x).conectado)
+      .every((x) => this.respostas.has(x));
+    if (todos) this.fecharRespostas(agora);
+    return { ok: true, acertou, fechou: todos };
+  }
+
+  /** Emojinário: quando a dica aparece (ms depois de abrir as respostas). */
+  dicaEmojiMs() {
+    return segundosMs(DICA_EMOJI, this.config.tempo);
   }
 
   /** Três Pistas: só quem está na vez responde, uma chance por pista. */
@@ -710,6 +748,11 @@ export class Partida {
       }
       return false;
     }
+    if (this.pergunta?.tipo === 'emoji' && !this.dicaEmoji && agora >= this.abertura + this.dicaEmojiMs()) {
+      this.dicaEmoji = true;
+      this.mudou();
+      if (agora < this.prazo) return true;
+    }
     if (agora < this.prazo) return false;
     if (this.campainha) {
       const c = this.campainha;
@@ -736,8 +779,10 @@ export class Partida {
     if (!r) return { acertou: false, base: 0 };
     const limite = this.limiteMs();
     switch (q.tipo) {
-      case 'multipla': case 'logica': case 'memoria':
+      case 'multipla': case 'logica': case 'memoria': case 'ditado':
         return { acertou: r.valor === q.correta, base: pontosVelocidade(r.ms, limite) };
+      case 'emoji':
+        return { acertou: Boolean(r.acertou), base: pontosEmoji(r.ms, this.dicaEmojiMs(), limite) };
       case 'vf':
         return { acertou: r.valor === q.verdadeiro, base: 0 };
       case 'antesdepois':
@@ -770,6 +815,14 @@ export class Partida {
     }
     if (this.campainha) return this.fecharCampainha();
     if (q.tipo === 'pensou' && !this.desempate) return this.fecharPensou(ids);
+    if (q.tipo === 'maioria') return this.fecharFuja(ids);
+    // Emojinário: quem chutou e não acertou nem gastou as chances fica com o último chute
+    if (q.tipo === 'emoji') {
+      for (const [id, chutes] of this.chutesEmoji) {
+        if (!this.respostas.has(id)) this.respostas.set(id, { valor: chutes.at(-1), ms: null, acertou: false, comDica: this.dicaEmoji, chutes: chutes.length });
+      }
+    }
+    if (q.tipo === 'provavel') return this.fecharProvavel(ids);
     if (this.duelo) return this.fecharDuelo();
     const modo = this.modo;
     const porJogador = {};
@@ -818,6 +871,7 @@ export class Partida {
         valor: r ? r.valor : null,
         ms: r ? r.ms : null,
         pistaIdx: r ? r.pistaIdx : null,
+        comDica: r?.comDica ?? false,
         acertou,
         pontos,
         maisPerto: maisPerto.includes(id),
@@ -909,6 +963,67 @@ export class Partida {
       };
     }
     this.resultado = { porJogador, grupos, distribuicao: null, maisPerto: [], berlinda: null };
+    this.prazo = null;
+    this.duracao = null;
+    this.fase = 'revelando';
+    this.mudou();
+    return true;
+  }
+
+  /** Fuja da Maioria: só quem ficou na opção menos escolhida pontua. */
+  fecharFuja(ids) {
+    const q = this.pergunta;
+    const contagem = q.opcoes.map(() => 0);
+    for (const id of ids) if (this.respostas.has(id)) contagem[this.respostas.get(id).valor] += 1;
+    const { vencedoras, valor } = resultadoFuja(contagem);
+    const porJogador = {};
+    for (const id of ids) {
+      const j = this.jogadores.get(id);
+      const r = this.respostas.get(id);
+      const ganhou = Boolean(r) && vencedoras.includes(r.valor);
+      const pontos = ganhou ? valor * (this.rodada?.dobro ? 2 : 1) : 0;
+      j.pontos += pontos;
+      porJogador[id] = {
+        respondeu: Boolean(r), valor: r ? r.valor : null, ms: r ? r.ms : null, acertou: ganhou, pontos, sequencia: j.sequencia,
+      };
+    }
+    this.resultado = {
+      porJogador, distribuicao: contagem, maisPerto: [], berlinda: null,
+      fuja: { vencedoras, sozinho: valor === PONTOS.fujaSozinho, empate: !vencedoras.length && contagem.some((c) => c > 0) },
+    };
+    this.prazo = null;
+    this.duracao = null;
+    this.fase = 'revelando';
+    this.mudou();
+    return true;
+  }
+
+  /** Quem é Mais Provável?: quem votou no mais votado pontua; o votado não perde nada. */
+  fecharProvavel(ids) {
+    const votos = {};
+    for (const id of this.candidatos ?? []) votos[id] = 0;
+    for (const id of ids) {
+      const r = this.respostas.get(id);
+      if (r) votos[r.valor] = (votos[r.valor] ?? 0) + 1;
+    }
+    const topo = maisVotados(votos);
+    const porJogador = {};
+    for (const id of ids) {
+      const j = this.jogadores.get(id);
+      const r = this.respostas.get(id);
+      const ganhou = Boolean(r) && topo.includes(r.valor);
+      const pontos = ganhou ? PONTOS.provavelMaioria * (this.rodada?.dobro ? 2 : 1) : 0;
+      j.pontos += pontos;
+      porJogador[id] = {
+        respondeu: Boolean(r), valor: r ? r.valor : null, ms: r ? r.ms : null, acertou: ganhou, pontos, sequencia: j.sequencia,
+      };
+    }
+    const placar = Object.entries(votos).filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1])
+      .map(([id, n]) => ({ id, n, eleitores: ids.filter((x) => this.respostas.get(x)?.valor === id) }));
+    this.resultado = {
+      porJogador, distribuicao: null, maisPerto: [], berlinda: null,
+      provavel: { votos: placar, maisVotados: topo },
+    };
     this.prazo = null;
     this.duracao = null;
     this.fase = 'revelando';

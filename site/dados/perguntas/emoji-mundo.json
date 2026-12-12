@@ -1,0 +1,196 @@
+[
+ {
+  "id": "em-mundo-001",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "emojis": "🗼🥐",
+  "dica": "Lugar",
+  "resposta": "Paris",
+  "aceitas": [
+   "torre eiffel"
+  ]
+ },
+ {
+  "id": "em-mundo-002",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "emojis": "🗽🍎🚕",
+  "dica": "Lugar",
+  "resposta": "Nova York",
+  "aceitas": [
+   "new york",
+   "estatua da liberdade",
+   "nova iorque"
+  ]
+ },
+ {
+  "id": "em-mundo-003",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "emojis": "🐨🦘",
+  "dica": "Lugar",
+  "resposta": "Austrália",
+  "aceitas": [
+   "australia"
+  ]
+ },
+ {
+  "id": "em-mundo-004",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "emojis": "🗻🍣🌸",
+  "dica": "Lugar",
+  "resposta": "Japão",
+  "aceitas": [
+   "japao"
+  ]
+ },
+ {
+  "id": "em-mundo-005",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "emojis": "🐭🏰🎢",
+  "dica": "Lugar",
+  "resposta": "Disney",
+  "aceitas": [
+   "disneyland",
+   "disney world",
+   "orlando",
+   "disneylandia"
+  ]
+ },
+ {
+  "id": "em-mundo-006",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "emojis": "🔴🚀",
+  "dica": "Lugar",
+  "resposta": "Marte",
+  "aceitas": [
+   "planeta marte"
+  ]
+ },
+ {
+  "id": "em-mundo-007",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🍕🏟️🛵",
+  "dica": "Lugar",
+  "resposta": "Roma",
+  "aceitas": [
+   "coliseu",
+   "roma italia"
+  ]
+ },
+ {
+  "id": "em-mundo-008",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🌺🌋🏄",
+  "dica": "Lugar",
+  "resposta": "Havaí",
+  "aceitas": [
+   "hawaii",
+   "hawai"
+  ]
+ },
+ {
+  "id": "em-mundo-009",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🐫🏜️",
+  "dica": "Lugar",
+  "resposta": "Egito",
+  "aceitas": [
+   "piramides do egito",
+   "piramides"
+  ]
+ },
+ {
+  "id": "em-mundo-010",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🙌⛰️",
+  "dica": "Lugar",
+  "resposta": "Cristo Redentor",
+  "aceitas": [
+   "cristo",
+   "rio de janeiro"
+  ]
+ },
+ {
+  "id": "em-mundo-011",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🌳🐒🐍🌿",
+  "dica": "Lugar",
+  "resposta": "Amazônia",
+  "aceitas": [
+   "amazonia",
+   "floresta amazonica"
+  ]
+ },
+ {
+  "id": "em-mundo-012",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🚌👑☔",
+  "dica": "Lugar",
+  "resposta": "Londres",
+  "aceitas": [
+   "london"
+  ]
+ },
+ {
+  "id": "em-mundo-013",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "emojis": "🍞🍬⛰️",
+  "dica": "Lugar",
+  "resposta": "Pão de Açúcar",
+  "aceitas": [
+   "pao de acucar"
+  ]
+ },
+ {
+  "id": "em-mundo-014",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "emojis": "💦🌈🌳",
+  "dica": "Lugar",
+  "resposta": "Cataratas do Iguaçu",
+  "aceitas": [
+   "cataratas do iguacu",
+   "foz do iguacu",
+   "cataratas",
+   "iguacu"
+  ]
+ },
+ {
+  "id": "em-mundo-015",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "emojis": "🐧⛄",
+  "dica": "Lugar",
+  "resposta": "Antártida",
+  "aceitas": [
+   "antartica",
+   "polo sul"
+  ]
+ }
+]

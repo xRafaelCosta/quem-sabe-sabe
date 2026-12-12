@@ -15,7 +15,8 @@ controle (QR code). Roda no navegador: Firestick, smart TV ou notebook ligado na
 
 Quadros: Múltipla Escolha, Três Pistas (duelo de dois), Raciocínio (ordenar, memória,
 conta, estimativa, lógica), V ou F Relâmpago, Pensou Igual, Aposta, Na Berlinda,
-Balão-Bomba, Mão na Campainha, Antes ou Depois, Último de Pé e Ladrão de Pontos. A última rodada vale dobro; empate no topo vai para o Desempate por estimativa.
+Balão-Bomba, Mão na Campainha, Antes ou Depois, Último de Pé, Ladrão de Pontos, Emojinário,
+Fuja da Maioria, Complete o Ditado e Quem é Mais Provável?. A última rodada vale dobro; empate no topo vai para o Desempate por estimativa.
 
 ## Na TV (Fire TV, smart TV)
 

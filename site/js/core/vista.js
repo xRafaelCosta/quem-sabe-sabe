@@ -2,6 +2,7 @@
 // só desenha. Nunca inclui a resposta certa antes da revelação.
 import { textoResposta, textoValor, formatarNumero, textoAnos } from './leitura.js';
 import { CATEGORIAS } from './conteudo.js';
+import { CHANCES_EMOJI } from './config.js';
 
 /** O texto que a TV mostra como pergunta (quem joga de longe lê no celular). */
 function textoNaTela(q) {
@@ -11,6 +12,9 @@ function textoNaTela(q) {
     case 'pensou': return q.tema;
     case 'antesdepois': return q.criterio ? `O que veio primeiro? (${q.criterio.replace(/\.$/, '')})` : 'O que veio primeiro?';
     case 'pistas': return null; // o duelo manda tema e pistas à parte
+    case 'ditado': return `${q.inicio}…`;
+    case 'maioria': case 'provavel': return q.pergunta;
+    case 'emoji': return 'Que charada é essa?';
     default: return q.enunciado ?? null;
   }
 }
@@ -27,7 +31,21 @@ function controles(p, id, agora) {
     texto: textoNaTela(q),
     categoria: CATEGORIAS[q.categoria] ?? null,
   };
-  if (['multipla', 'logica', 'memoria'].includes(q.tipo)) c.alternativas = q.alternativas.slice();
+  if (['multipla', 'logica', 'memoria', 'ditado'].includes(q.tipo)) c.alternativas = q.alternativas.slice();
+  if (q.tipo === 'maioria') c.alternativas = q.opcoes.slice();
+  if (q.tipo === 'provavel') {
+    c.candidatos = (p.candidatos ?? []).map((x) => ({ nome: p.jogador(x).nome, personagem: p.jogador(x).personagem, eu: x === id }));
+    const voto = p.respostas.get(id)?.valor;
+    c.meuVoto = voto ? p.candidatos.indexOf(voto) : null;
+  }
+  if (q.tipo === 'emoji') {
+    const r = p.respostas.get(id);
+    c.emojis = q.emojis;
+    c.dica = p.dicaEmoji || p.fase === 'revelando' ? q.dica : null;
+    c.chutes = (p.chutesEmoji.get(id) ?? []).filter((x) => !r?.acertou || x !== r.valor);
+    c.chances = CHANCES_EMOJI - (p.chutesEmoji.get(id)?.length ?? 0);
+    c.acertei = Boolean(r?.acertou);
+  }
   if (q.tipo === 'antesdepois') c.opcoes = q.opcoes.slice();
   // a sequência da memória só vai enquanto a TV ainda está mostrando
   if (q.tipo === 'memoria' && p.fase === 'lendo') c.sequencia = q.sequencia.slice();
@@ -173,18 +191,39 @@ export function vistaCelular(p, id, agora = 0) {
       certo: pensou ? (p.resultado.grupos?.[0]?.rotulo ?? '')
         : rb ? (rb.pergunta ? `${formatarNumero(rb.pergunta.resposta)}${rb.pergunta.unidade ? ` ${rb.pergunta.unidade}` : ''}` : '')
           : textoResposta(q),
-      minha: meu.respondeu && !meu.apostador ? textoValor(q, meu.valor) : null,
+      minha: meu.respondeu && !meu.apostador
+        ? (q.tipo === 'provavel' ? p.jogador(meu.valor)?.nome ?? '' : textoValor(q, meu.valor)) : null,
       sorteadoAcertou: b ? b.acertou : null,
       respostaSorteado: doSorteado?.respondeu ? textoValor(q, doSorteado.valor) : null,
       // o comentário que a TV mostra depois da resposta
       extra: q.tipo === 'vf' ? (q.verdadeiro ? null : q.explicacao ?? null)
-        : q.tipo === 'antesdepois' ? textoAnos(q) : (q.curiosidade || q.explicacao || null),
+        : q.tipo === 'antesdepois' ? textoAnos(q)
+          : q.tipo === 'ditado' ? q.significado ?? null
+            : q.tipo === 'emoji' ? q.emojis : (q.curiosidade || q.explicacao || null),
       bonus: meu.bonus ?? 0,
       eliminado: Boolean(p.resultado.ultimo?.eliminados.includes(id)),
       campeaoUltimo: Boolean(p.resultado.ultimo?.campeoes.includes(id)),
       apertou: Boolean(meu.apertou),
       campainhaRodada: Boolean(p.resultado.campainha),
+      comDica: Boolean(meu.comDica),
     };
+    // Fuja da Maioria: quantos foram em cada opção e se deu empate
+    if (p.resultado.fuja) {
+      v.resultado.fuja = {
+        ...p.resultado.fuja,
+        opcoes: q.opcoes.map((o, i) => ({ texto: o, n: p.resultado.distribuicao[i] })),
+      };
+    }
+    // Quem é Mais Provável?: o mais votado (nomes: quem está longe não vê a TV)
+    if (p.resultado.provavel) {
+      const pv = p.resultado.provavel;
+      v.resultado.provavel = {
+        votos: pv.votos.slice(0, 5).map((x) => ({ nome: p.jogador(x.id)?.nome ?? '', personagem: p.jogador(x.id)?.personagem, n: x.n, eu: x.id === id })),
+        empate: pv.maisVotados.length > 1,
+        ninguem: !pv.maisVotados.length,
+        souMaisVotado: pv.maisVotados.includes(id),
+      };
+    }
     if (rb) {
       const quem = rb.estourou ? p.jogador(rb.estourou) : null;
       v.resultado.minha = null;

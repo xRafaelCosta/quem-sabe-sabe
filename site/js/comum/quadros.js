@@ -72,6 +72,26 @@ export const QUADROS = {
     slogan: 'Acertou mais rápido? Escolha de quem roubar!',
     cores: ['#16112b', '#8338ec', '#ffbe0b'], musica: 'misterio', cenario: 'podio',
   },
+  emoji: {
+    nome: 'Emojinário', linhas: ['Emoji-', 'nário'], icone: 'carinha',
+    slogan: 'Que charada é essa? Os emojis contam, você adivinha.',
+    cores: ['#3c096c', '#ffbe0b', '#fb5607'], musica: 'misterio', cenario: 'pistas',
+  },
+  fuja: {
+    nome: 'Fuja da Maioria', linhas: ['Fuja da', 'Maioria'], icone: 'fuga',
+    slogan: 'Sem resposta certa: ganha quem escolher o que pouca gente escolheu.',
+    cores: ['#03383f', '#2ec4b6', '#ff6b6b'], musica: 'pensando', cenario: 'lobby',
+  },
+  ditado: {
+    nome: 'Complete o Ditado', linhas: ['Complete', 'o Ditado'], icone: 'aspas',
+    slogan: 'O Zé começa, você termina. Quem não tem cão...',
+    cores: ['#432818', '#dda15e', '#ffd166'], musica: 'pensando', cenario: 'multipla',
+  },
+  provavel: {
+    nome: 'Quem é Mais Provável?', linhas: ['Quem é Mais', 'Provável?'], icone: 'urna',
+    slogan: 'A turma vota em alguém da sala. Vote com a maioria!',
+    cores: ['#4a0e4e', '#ff70a6', '#70d6ff'], musica: 'coracao', cenario: 'desempate',
+  },
   desempate: {
     nome: 'Desempate', linhas: ['Desempate'], icone: 'espadas',
     slogan: 'Empate no topo. Só um sai daqui campeão.',
@@ -142,6 +162,18 @@ const ICONES = {
   saco: html`<svg viewBox="0 0 100 100"><path d="M38 6 H62 L56 22 H44 Z" /><path d="M42 24 H58 C80 34 92 54 88 74 C85 90 70 96 50 96 C30 96 15 90 12 74 C8 54 20 34 42 24 Z" />
     <path d="M36 16 C42 22 58 22 64 16" fill="none" stroke="currentColor" stroke-width="6" />
     <text x="50" y="78" text-anchor="middle" font-size="40" font-weight="900" fill="#fff">$</text></svg>`,
+  carinha: html`<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" /><circle cx="35" cy="40" r="7" fill="#fff" /><circle cx="65" cy="40" r="7" fill="#fff" />
+    <path d="M28 60 C36 76 64 76 72 60" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" />
+    <path d="M26 24 C30 18 36 16 42 18" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".6" /></svg>`,
+  fuga: html`<svg viewBox="0 0 100 100"><circle cx="16" cy="30" r="10" opacity=".55" /><circle cx="16" cy="56" r="10" opacity=".55" /><circle cx="36" cy="43" r="10" opacity=".55" />
+    <circle cx="16" cy="82" r="10" opacity=".55" /><circle cx="36" cy="70" r="10" opacity=".55" />
+    <circle cx="72" cy="40" r="12" /><path d="M58 64 H86 M76 54 L88 64 L76 74" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></svg>`,
+  aspas: html`<svg viewBox="0 0 100 100"><path d="M10 58 C10 34 20 20 40 14 L43 22 C33 27 28 34 28 44 H42 V78 H10 Z" />
+    <path d="M56 58 C56 34 66 20 86 14 L89 22 C79 27 74 34 74 44 H88 V78 H56 Z" />
+    <rect x="10" y="86" width="78" height="8" rx="4" opacity=".55" /></svg>`,
+  urna: html`<svg viewBox="0 0 100 100"><path d="M34 6 H66 V40 H34 Z" fill="#fff" stroke="currentColor" stroke-width="4" />
+    <path d="M40 16 H60 M40 26 H54" stroke="currentColor" stroke-width="4" stroke-linecap="round" />
+    <path d="M12 40 H88 L82 94 H18 Z" /><rect x="28" y="36" width="44" height="8" rx="3" fill="#fff" opacity=".85" /></svg>`,
   trofeu: html`<svg viewBox="0 0 100 100"><path d="M27 8 H73 V30 C73 48 63 58 50 60 C37 58 27 48 27 30 Z" />
     <path d="M28 15 H12 C12 33 20 40 31 43 M72 15 H88 C88 33 80 40 69 43" fill="none" stroke="currentColor" stroke-width="7" />
     <rect x="44" y="59" width="12" height="17" /><rect x="31" y="75" width="38" height="10" rx="3" /><rect x="24" y="87" width="52" height="10" rx="3" /></svg>`,

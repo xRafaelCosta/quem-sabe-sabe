@@ -664,3 +664,14 @@ body.modo-celular { min-height: 100dvh; font-size: 17px; }
 .alvo span { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .alvo b { color: var(--ouro); }
 .alvo:active { transform: translateY(3px); box-shadow: 0 2px 0 rgba(0,0,0,.3); background: var(--q2, #8338ec); }
+
+/* ------------------------------------------------------------ rodadas de conteúdo novo (celular) */
+.emoji-cel { align-self: center; color: #24104f; padding: 8px 20px; border-radius: 20px; background: rgba(255,255,255,.95); font-size: 44px; letter-spacing: 4px; line-height: 1.2; text-align: center; }
+.emoji-dica-cel { align-self: center; margin-top: 8px; padding: 4px 16px; border-radius: 999px; background: var(--ouro); color: #3a2400; font-size: 18px; font-weight: 700; }
+.chutes-cel { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.chutes-cel li { padding: 4px 12px; border-radius: 999px; background: rgba(239,71,111,.25); border: 2px solid var(--vermelho); font-size: 17px; font-weight: 700; }
+.votar-cel { display: flex; flex-direction: column; gap: 12px; }
+.votar-cel > small { text-align: center; font-weight: 800; font-size: 20px; }
+.votar-cel .alvos-roubo { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.votar-cel .alvo { flex-direction: column; text-align: center; gap: 6px; padding: 10px 8px; font-size: 18px; }
+.votar-cel .alvo span { width: 100%; }

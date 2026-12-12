@@ -1,0 +1,187 @@
+[
+ {
+  "id": "em-musica-001",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "emojis": "🎂🎈🎉",
+  "dica": "Música",
+  "resposta": "Parabéns pra Você",
+  "aceitas": [
+   "parabens a voce",
+   "parabens pra voce",
+   "parabens"
+  ]
+ },
+ {
+  "id": "em-musica-002",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "emojis": "👫🔄⭕",
+  "dica": "Música",
+  "resposta": "Ciranda, Cirandinha",
+  "aceitas": [
+   "ciranda cirandinha",
+   "ciranda"
+  ]
+ },
+ {
+  "id": "em-musica-003",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "emojis": "🌟🌟✨",
+  "dica": "Música",
+  "resposta": "Brilha, Brilha, Estrelinha",
+  "aceitas": [
+   "brilha brilha estrelinha",
+   "pisca pisca estrelinha",
+   "twinkle twinkle little star"
+  ]
+ },
+ {
+  "id": "em-musica-004",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "emojis": "🐗🦁🌴",
+  "dica": "Música",
+  "resposta": "Hakuna Matata",
+  "aceitas": []
+ },
+ {
+  "id": "em-musica-005",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "emojis": "☔🎤",
+  "dica": "Música",
+  "resposta": "Cantando na Chuva",
+  "aceitas": [
+   "singing in the rain",
+   "singin in the rain"
+  ]
+ },
+ {
+  "id": "em-musica-006",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "emojis": "😀😄🙂",
+  "dica": "Música",
+  "resposta": "Happy",
+  "aceitas": [
+   "happy pharrell",
+   "feliz"
+  ]
+ },
+ {
+  "id": "em-musica-007",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "🐸🚿👣",
+  "dica": "Música",
+  "resposta": "O Sapo Não Lava o Pé",
+  "aceitas": [
+   "sapo nao lava o pe"
+  ]
+ },
+ {
+  "id": "em-musica-008",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "👧🌴🌊",
+  "dica": "Música",
+  "resposta": "Garota de Ipanema",
+  "aceitas": [
+   "a garota de ipanema"
+  ]
+ },
+ {
+  "id": "em-musica-009",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "🎨🌈",
+  "dica": "Música",
+  "resposta": "Aquarela",
+  "aceitas": []
+ },
+ {
+  "id": "em-musica-010",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "👶🍼",
+  "dica": "Música",
+  "resposta": "Mamãe, Eu Quero",
+  "aceitas": [
+   "mamae eu quero",
+   "mamãe eu quero"
+  ]
+ },
+ {
+  "id": "em-musica-011",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "💃👑",
+  "dica": "Música",
+  "resposta": "Dancing Queen",
+  "aceitas": [
+   "dancing queen abba"
+  ]
+ },
+ {
+  "id": "em-musica-012",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "💛🚢🌊",
+  "dica": "Música",
+  "resposta": "Yellow Submarine",
+  "aceitas": [
+   "submarino amarelo"
+  ]
+ },
+ {
+  "id": "em-musica-013",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "emojis": "👻🎃💀",
+  "dica": "Música",
+  "resposta": "Thriller",
+  "aceitas": [
+   "thriller michael jackson"
+  ]
+ },
+ {
+  "id": "em-musica-014",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "emojis": "👀🐯",
+  "dica": "Música",
+  "resposta": "Eye of the Tiger",
+  "aceitas": [
+   "olho do tigre",
+   "o olho do tigre"
+  ]
+ },
+ {
+  "id": "em-musica-015",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "emojis": "🌙🌵",
+  "dica": "Música",
+  "resposta": "Luar do Sertão",
+  "aceitas": [
+   "luar do sertao"
+  ]
+ }
+]

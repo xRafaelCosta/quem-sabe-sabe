@@ -1,9 +1,41 @@
 {
-  "total": 4435,
+  "total": 4885,
   "arquivos": [
     {
       "nome": "bomba-gerais.json",
       "quantidade": 150
+    },
+    {
+      "nome": "ditado-portugues.json",
+      "quantidade": 120
+    },
+    {
+      "nome": "emoji-biblia.json",
+      "quantidade": 10
+    },
+    {
+      "nome": "emoji-comida.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "emoji-cultura-pop.json",
+      "quantidade": 55
+    },
+    {
+      "nome": "emoji-jogos.json",
+      "quantidade": 10
+    },
+    {
+      "nome": "emoji-mundo.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "emoji-musica.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "emoji-portugues.json",
+      "quantidade": 30
     },
     {
       "nome": "estimativa-biblia.json",
@@ -60,6 +92,10 @@
     {
       "nome": "logica-gerais.json",
       "quantidade": 300
+    },
+    {
+      "nome": "maioria-gerais.json",
+      "quantidade": 100
     },
     {
       "nome": "multipla-biblia.json",
@@ -236,6 +272,10 @@
     {
       "nome": "pistas-tecnologia.json",
       "quantidade": 40
+    },
+    {
+      "nome": "provavel-gerais.json",
+      "quantidade": 80
     },
     {
       "nome": "vf-biblia.json",

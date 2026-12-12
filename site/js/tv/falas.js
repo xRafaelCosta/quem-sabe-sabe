@@ -235,6 +235,65 @@ export const FALAS = {
   rouboSozinho: [
     'Demorou para escolher? Então eu escolho: roubo de quem tem mais!',
   ],
+  emoji: [
+    'Emojinário! Os emojis contam uma história: filme, música, ditado... Digite o que é. Três chances, e quem acertar antes da dica ganha mais!',
+    'Rodada Emojinário! Olha os desenhos, pensa rápido e escreve a resposta no celular. Depois de um tempinho eu dou uma dica!',
+  ],
+  emojiLeitura: [
+    'Que charada é essa?',
+    'O que esses emojis estão dizendo?',
+    'E essa aqui? Decifra pra mim!',
+  ],
+  fuja: [
+    'Fuja da Maioria! Aqui não tem resposta certa: ganha quem escolher o que pouca gente escolheu. Ficou sozinho? Mil pontos!',
+    'Rodada Fuja da Maioria! Pense no que a turma vai escolher... e escolha o contrário!',
+  ],
+  fujaVenceu: [
+    'Quem fugiu da maioria se deu bem!',
+    'A minoria venceu essa!',
+  ],
+  fujaSozinho: [
+    'Teve gente sozinha numa opção! Mil pontos para quem fugiu de todo mundo!',
+  ],
+  fujaEmpate: [
+    'Empate! Ninguém conseguiu fugir da turma.',
+    'Ficou tudo dividido por igual! Ninguém pontua.',
+  ],
+  fujaTodosIguais: [
+    'Todo mundo escolheu a mesma coisa! Ninguém fugiu da maioria.',
+  ],
+  ditado: [
+    'Complete o Ditado! Eu começo, você termina. Cuidado que tem final inventado no meio!',
+    'Rodada Complete o Ditado! Quem não tem cão... você sabe o resto? Então escolhe o final certo!',
+  ],
+  provavel: [
+    'Quem é Mais Provável? Agora a pergunta é sobre vocês! Vote em alguém da sala. Quem votar no mais votado ganha quinhentos pontos!',
+    'Rodada Quem é Mais Provável! Cada um vota em alguém daqui. Vote com a maioria e ganhe pontos. E ninguém fica bravo, hein!',
+  ],
+  provavelRevela: [
+    'A turma decidiu!',
+    'Os votos foram contados!',
+    'E a sala escolheu...',
+  ],
+  provavelEmpate: [
+    'Empate! A turma ficou dividida.',
+  ],
+  provavelNinguem: [
+    'Cada um votou num diferente! Ninguém pontua dessa vez.',
+  ],
+  // Emojinário: a dica de cada tipo de charada (frases fixas para terem voz gravada)
+  dicaEmojiFilme: ['Dica: é um filme!'],
+  dicaEmojiSerie: ['Dica: é uma série!'],
+  dicaEmojiDesenho: ['Dica: é um desenho!'],
+  dicaEmojiNovela: ['Dica: é uma novela!'],
+  dicaEmojiMusica: ['Dica: é uma música!'],
+  dicaEmojiDitado: ['Dica: é um ditado!'],
+  dicaEmojiExpressao: ['Dica: é uma expressão!'],
+  dicaEmojiLugar: ['Dica: é um lugar!'],
+  dicaEmojiPersonagem: ['Dica: é um personagem!'],
+  dicaEmojiJogo: ['Dica: é um jogo!'],
+  dicaEmojiLivro: ['Dica: é um livro!'],
+  dicaEmojiComida: ['Dica: é uma comida!'],
   pausa: ['Intervalo! Já voltamos.'],
   // dicas do Balão-Bomba: frases fixas para terem voz gravada (o Fire TV não tem voz do sistema)
   dicaMais: ['Mais!'],
@@ -246,6 +305,12 @@ export function fala(grupo, rng = Math.random) {
   const lista = FALAS[grupo];
   const i = Math.floor(rng() * lista.length);
   return { chave: `f/${grupo}-${i + 1}`, texto: lista[i], bolha: true };
+}
+
+/** Emojinário: a fala da dica ("Filme" vira o grupo dicaEmojiFilme). */
+export function falaDicaEmoji(dica) {
+  const grupo = `dicaEmoji${String(dica ?? '').normalize('NFD').replace(/[^A-Za-z]/g, '')}`;
+  return FALAS[grupo] ? fala(grupo) : null;
 }
 
 /** Comentário depois da revelação, conforme quantos acertaram. */

@@ -1,0 +1,374 @@
+[
+ {
+  "id": "em-portugues-001",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "☔🔪",
+  "dica": "Expressão",
+  "resposta": "Chover canivete",
+  "aceitas": [
+   "chovendo canivete"
+  ]
+ },
+ {
+  "id": "em-portugues-002",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "💰🦆",
+  "dica": "Expressão",
+  "resposta": "Pagar o pato",
+  "aceitas": []
+ },
+ {
+  "id": "em-portugues-003",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🍍🔪",
+  "dica": "Expressão",
+  "resposta": "Descascar o abacaxi",
+  "aceitas": []
+ },
+ {
+  "id": "em-portugues-004",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🐴🎁🦷👀",
+  "dica": "Ditado",
+  "resposta": "A cavalo dado não se olha os dentes",
+  "aceitas": [
+   "cavalo dado nao se olha os dentes",
+   "a cavalo dado nao se olham os dentes",
+   "cavalo dado nao se olham os dentes"
+  ]
+ },
+ {
+  "id": "em-portugues-005",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🐒🌳",
+  "dica": "Ditado",
+  "resposta": "Cada macaco no seu galho",
+  "aceitas": []
+ },
+ {
+  "id": "em-portugues-006",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🤥🦵",
+  "dica": "Ditado",
+  "resposta": "Mentira tem perna curta",
+  "aceitas": [
+   "mentira tem pernas curtas"
+  ]
+ },
+ {
+  "id": "em-portugues-007",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🌍🔄",
+  "dica": "Ditado",
+  "resposta": "O mundo dá voltas",
+  "aceitas": [
+   "a vida da voltas",
+   "a vida da muitas voltas",
+   "o mundo da muitas voltas"
+  ]
+ },
+ {
+  "id": "em-portugues-008",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "😂💊",
+  "dica": "Ditado",
+  "resposta": "Rir é o melhor remédio",
+  "aceitas": [
+   "rir e o melhor remedio"
+  ]
+ },
+ {
+  "id": "em-portugues-009",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "👄🦀",
+  "dica": "Expressão",
+  "resposta": "Boca de siri",
+  "aceitas": []
+ },
+ {
+  "id": "em-portugues-010",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "😐🌳",
+  "dica": "Expressão",
+  "resposta": "Cara de pau",
+  "aceitas": []
+ },
+ {
+  "id": "em-portugues-011",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "😴🗿",
+  "dica": "Expressão",
+  "resposta": "Dormir como uma pedra",
+  "aceitas": [
+   "dormir como pedra"
+  ]
+ },
+ {
+  "id": "em-portugues-012",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "👞⚽",
+  "dica": "Expressão",
+  "resposta": "Pisar na bola",
+  "aceitas": []
+ },
+ {
+  "id": "em-portugues-013",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🐦✋🐦🐦",
+  "dica": "Ditado",
+  "resposta": "Mais vale um pássaro na mão",
+  "aceitas": [
+   "mais vale um passaro na mao que dois voando",
+   "mais vale um passaro na mao do que dois voando",
+   "mais vale um passaro na mao que dois voando",
+   "mais vale um passaro na mao",
+   "um passaro na mao vale mais que dois voando"
+  ]
+ },
+ {
+  "id": "em-portugues-014",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "💧🗿🔨",
+  "dica": "Ditado",
+  "resposta": "Água mole em pedra dura",
+  "aceitas": [
+   "agua mole em pedra dura tanto bate ate que fura",
+   "agua mole em pedra dura tanto bate ate que fura"
+  ]
+ },
+ {
+  "id": "em-portugues-015",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🐕📢🚫🦷",
+  "dica": "Ditado",
+  "resposta": "Cão que ladra não morde",
+  "aceitas": [
+   "cachorro que ladra nao morde",
+   "cao que ladra nao morde"
+  ]
+ },
+ {
+  "id": "em-portugues-016",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🏠🔨🍢🌲",
+  "dica": "Ditado",
+  "resposta": "Em casa de ferreiro, espeto de pau",
+  "aceitas": [
+   "em casa de ferreiro espeto de pau"
+  ]
+ },
+ {
+  "id": "em-portugues-017",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🌾🐔",
+  "dica": "Ditado",
+  "resposta": "De grão em grão, a galinha enche o papo",
+  "aceitas": [
+   "de grao em grao a galinha enche o papo",
+   "de grao em grao"
+  ]
+ },
+ {
+  "id": "em-portugues-018",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🐱🔥💧😱",
+  "dica": "Ditado",
+  "resposta": "Gato escaldado tem medo de água fria",
+  "aceitas": [
+   "gato escaldado tem medo de agua fria",
+   "gato escaldado"
+  ]
+ },
+ {
+  "id": "em-portugues-019",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🐓🌅⏰",
+  "dica": "Ditado",
+  "resposta": "Deus ajuda quem cedo madruga",
+  "aceitas": [
+   "quem cedo madruga deus ajuda",
+   "quem cedo madruga"
+  ]
+ },
+ {
+  "id": "em-portugues-020",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🐸😖",
+  "dica": "Expressão",
+  "resposta": "Engolir sapo",
+  "aceitas": [
+   "engolir um sapo"
+  ]
+ },
+ {
+  "id": "em-portugues-021",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🔪🧀✋",
+  "dica": "Expressão",
+  "resposta": "Estar com a faca e o queijo na mão",
+  "aceitas": [
+   "ter a faca e o queijo na mao",
+   "faca e o queijo na mao",
+   "estar com a faca e o queijo nas maos"
+  ]
+ },
+ {
+  "id": "em-portugues-022",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🐢🛣️",
+  "dica": "Ditado",
+  "resposta": "Devagar se vai ao longe",
+  "aceitas": [
+   "devagar se vai longe"
+  ]
+ },
+ {
+  "id": "em-portugues-023",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🐟🐠",
+  "dica": "Ditado",
+  "resposta": "Filho de peixe, peixinho é",
+  "aceitas": [
+   "filho de peixe peixinho e",
+   "filho de peixe"
+  ]
+ },
+ {
+  "id": "em-portugues-024",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "😋💧👄",
+  "dica": "Expressão",
+  "resposta": "Dar água na boca",
+  "aceitas": [
+   "agua na boca",
+   "dar agua na boca"
+  ]
+ },
+ {
+  "id": "em-portugues-025",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "emojis": "🥚🥚🛒",
+  "dica": "Ditado",
+  "resposta": "Não colocar todos os ovos na mesma cesta",
+  "aceitas": [
+   "nao coloque todos os ovos na mesma cesta",
+   "nao ponha todos os ovos na mesma cesta",
+   "nao colocar todos os ovos no mesmo cesto"
+  ]
+ },
+ {
+  "id": "em-portugues-026",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "emojis": "🐴🐴💧",
+  "dica": "Expressão",
+  "resposta": "Dar com os burros n'água",
+  "aceitas": [
+   "dar com os burros na agua"
+  ]
+ },
+ {
+  "id": "em-portugues-027",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "emojis": "⚡🥛",
+  "dica": "Expressão",
+  "resposta": "Tempestade em copo d'água",
+  "aceitas": [
+   "tempestade em um copo dagua",
+   "tempestade em copo dagua",
+   "tempestade em copo de agua",
+   "tempestade em um copo d agua"
+  ]
+ },
+ {
+  "id": "em-portugues-028",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "emojis": "🐦🚫🌞",
+  "dica": "Ditado",
+  "resposta": "Uma andorinha só não faz verão",
+  "aceitas": [
+   "uma andorinha so nao faz verao",
+   "uma andorinha nao faz verao"
+  ]
+ },
+ {
+  "id": "em-portugues-029",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "emojis": "🌍👀👑",
+  "dica": "Ditado",
+  "resposta": "Em terra de cego, quem tem um olho é rei",
+  "aceitas": [
+   "em terra de cego quem tem olho e rei",
+   "em terra de cego quem tem um olho e rei"
+  ]
+ },
+ {
+  "id": "em-portugues-030",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "emojis": "💸😢",
+  "dica": "Ditado",
+  "resposta": "O barato sai caro",
+  "aceitas": [
+   "barato sai caro"
+  ]
+ }
+]

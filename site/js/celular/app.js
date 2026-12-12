@@ -118,6 +118,7 @@ function Configurar({ cfg }) {
         <${Passo} valor=${r.perguntas} min=${limitesQtd(r.tipo).min} max=${limitesQtd(r.tipo).max}
           aoMudar=${(n) => mudarRodada(i, { ...r, perguntas: n })} />
         ${r.tipo === 'berlinda' || r.tipo === 'pistas' ? html`<small class="qtd-obs">por pessoa</small>` : ''}
+        ${r.tipo === 'fuja' || r.tipo === 'provavel' ? html`<small class="qtd-obs">3+ jogadores</small>` : ''}
         <span class="mover">
           <button type="button" disabled=${i === 0} onClick=${() => mover(i, -1)}>↑</button>
           <button type="button" disabled=${i === cfg.rodadas.length - 1} onClick=${() => mover(i, 1)}>↓</button>
@@ -299,6 +300,43 @@ function RouboCel({ v }) {
   }
   return html`<div class="aviso-cel olhe"><${Avatar} id=${rb.ladrao.personagem} tamanho="24vw" />
     <b>${rb.ladrao.nome}</b> vai roubar alguém…<small>Segure a carteira!</small></div>`;
+}
+
+/** Emojinário: os emojis, a dica quando abrir e até 3 chutes. */
+function EmojiCel({ v }) {
+  const p = v.pergunta;
+  const [txt, setTxt] = useState('');
+  const ref = useRef();
+  useEffect(() => { setTxt(''); ref.current?.focus(); }, [p.n, p.chutes.length]);
+  const topo = html`<div class="emoji-cel">${p.emojis}</div>
+    ${p.dica ? html`<div class="emoji-dica-cel">Dica: <b>${p.dica}</b></div>` : ''}`;
+  if (p.acertei) {
+    return html`${topo}<div class="enviado"><div class="check">✔</div><b>Acertou!</b><small>Os pontos aparecem na revelação.</small></div>`;
+  }
+  const erros = p.chutes.length ? html`<ul class="chutes-cel">${p.chutes.map((c) => html`<li>✖ ${c}</li>`)}</ul>` : '';
+  if (p.chances <= 0) {
+    return html`${topo}<div class="aviso-cel"><div class="olho">😬</div><b>Acabaram suas chances.</b>Agora é torcer!</div>${erros}`;
+  }
+  const enviar = (e) => {
+    e.preventDefault();
+    const t = txt.trim();
+    if (t && acao('responder', { valor: t })) vibrar(30);
+  };
+  return html`${topo}
+    <form class="digitar" onSubmit=${enviar}>
+      <div class="valendo">${p.chances === 1 ? 'Última chance!' : `${p.chances} chances`} · ${p.dica ? 'valendo até 500' : 'valendo até 1000'}</div>
+      <input ref=${ref} value=${txt} maxlength="40" autocomplete="off" autocorrect="off" spellcheck="false"
+        onInput=${(e) => setTxt(e.target.value)} placeholder="O que é?" />
+      <button class="botao grande" type="submit" disabled=${!txt.trim()}>Enviar</button>
+    </form>${erros}`;
+}
+
+/** Quem é Mais Provável?: um botão para cada pessoa da sala (pode votar em si mesmo). */
+function VotoCel({ candidatos, aoResponder }) {
+  return html`<div class="votar-cel"><small>Vote em alguém da sala</small>
+    <div class="alvos-roubo">${candidatos.map((c, i) => html`<button class="alvo" onClick=${() => aoResponder(i, c.eu ? 'Você mesmo' : c.nome)}>
+      <${Avatar} id=${c.personagem} tamanho="14vw" /><span>${c.eu ? 'Eu' : c.nome}</span></button>`)}</div>
+  </div>`;
 }
 
 function Texto({ aoResponder, pistaIdx, pensou = false }) {
@@ -500,9 +538,10 @@ function Responder({ v }) {
     return html`<div class="aviso-cel">${v.desempate ? 'Desempate entre os líderes. Assista na TV!' : 'Você entra na próxima rodada. Assista na TV!'}</div>`;
   }
   if (v.campainha) return html`<${CampainhaCel} v=${v} aoResponder=${(valor) => { if (acao('responder', { valor })) vibrar(30); }} />`;
+  if (p.tipo === 'emoji') return html`<${EmojiCel} v=${v} />`;
   if (p.respondi || enviado != null) {
     return html`<div class="enviado"><div class="check">✔</div><b>Resposta enviada!</b>${enviado != null ? html`<span>${enviado}</span>` : ''}<small>Aguarde os outros…</small></div>
-      ${v.longe && p.tipo !== 'multipla' && p.tipo !== 'logica' && p.tipo !== 'memoria' ? html`<${CartaoPergunta} v=${v} />` : ''}`;
+      ${v.longe && !['multipla', 'logica', 'memoria', 'ditado', 'maioria'].includes(p.tipo) ? html`<${CartaoPergunta} v=${v} />` : ''}`;
   }
   const comTexto = v.longe && p.alternativas;
   const cartao = v.longe && !comTexto ? html`<${CartaoPergunta} v=${v} />` : comTexto ? html`<${CartaoPergunta} v=${{ ...v, pergunta: { ...p, alternativas: null } }} />` : '';
@@ -511,7 +550,10 @@ function Responder({ v }) {
 
 function botoesDeResposta(p, responder, comTexto) {
   switch (p.tipo) {
-    case 'multipla': case 'logica': case 'memoria': return html`<${Escolha} aoResponder=${responder} alternativas=${comTexto ? p.alternativas : null} />`;
+    case 'multipla': case 'logica': case 'memoria': case 'ditado': return html`<${Escolha} aoResponder=${responder} alternativas=${comTexto ? p.alternativas : null} />`;
+    // opinião: as opções vão sempre escritas (são 2 a 4, curtas)
+    case 'maioria': return html`<${Escolha} aoResponder=${responder} alternativas=${p.alternativas} />`;
+    case 'provavel': return html`<${VotoCel} candidatos=${p.candidatos} aoResponder=${responder} />`;
     case 'vf': return html`<${VF} aoResponder=${responder} />`;
     case 'antesdepois': return html`<${DuasCartas} opcoes=${p.opcoes} aoResponder=${responder} />`;
     case 'pistas': return html`<${Texto} aoResponder=${responder} pistaIdx=${p.pistaIdx ?? 0} />`;
@@ -572,6 +614,19 @@ function Resultado({ v }) {
     titulo = 'Ficou de pé até o fim!';
   } else if (r.campainhaRodada) {
     titulo = r.acertou ? 'Apertou e acertou!' : !r.apertou ? 'Não apertou' : !r.respondeu ? 'Demorou!' : 'Errou!';
+  } else if (r.fuja) {
+    const f = r.fuja;
+    titulo = r.acertou ? (f.sozinho ? 'Sozinho! Fugiu de todo mundo!' : 'Fugiu da maioria!')
+      : !r.respondeu ? 'Não respondeu' : f.empate ? 'Ninguém conseguiu fugir!' : 'Ficou com a maioria!';
+    linha = html`${r.minha ? html`Você escolheu: <b>${r.minha}</b><br />` : ''}${f.opcoes.map((o, i) => html`${i ? ' · ' : ''}${o.texto} <b>${o.n}</b>`)}`;
+  } else if (r.provavel) {
+    const pv = r.provavel;
+    const topo = pv.votos.filter((x) => x.n === pv.votos[0]?.n);
+    titulo = r.acertou ? 'Votou com a turma!' : !r.respondeu ? 'Não votou' : pv.ninguem ? 'Cada um votou num diferente!' : 'A turma pensou diferente!';
+    linha = html`${r.minha ? html`Você votou em: <b>${r.minha}</b><br />` : ''}${pv.ninguem ? 'Ninguém recebeu mais de um voto'
+      : html`${pv.empate ? 'Empate: ' : 'Mais votado: '}<b>${topo.map((x) => (x.eu ? 'você' : x.nome)).join(' e ')}</b> (${topo[0].n} votos)`}`;
+  } else if (tipo === 'emoji') {
+    titulo = r.acertou ? (r.comDica ? 'Acertou com a dica!' : 'Acertou antes da dica!') : !r.respondeu ? 'Não respondeu' : 'Errou!';
   } else if (tipo === 'pensou') {
     titulo = !r.respondeu ? 'Não respondeu' : r.iguais ? `Pensou igual a mais ${r.iguais === 1 ? '1 pessoa' : `${r.iguais} pessoas`}!` : 'Ninguém pensou igual a você!';
     linha = html`Você escreveu: <b>${r.valor ?? '—'}</b>${r.certo ? html`<br />A mais escrita: <b>${r.certo}</b>` : ''}`;
@@ -583,7 +638,8 @@ function Resultado({ v }) {
     ${r.pontos < 0 ? html`<div class="res-pontos perda">−${pontos(-r.pontos)}</div>` : ''}
     ${r.aposta ? html`<div class="selo">Aposta: ${pontos(r.aposta)}</div>` : ''}
     ${r.maisPerto ? html`<div class="selo">Mais perto de todos!</div>` : ''}
-    ${r.sequencia >= 2 && r.acertou && !r.apostador && tipo !== 'pensou' && !r.aposta && !r.campainhaRodada && !v.ultimo ? html`<div class="selo">🔥 ${r.sequencia} seguidas</div>` : ''}
+    ${r.sequencia >= 2 && r.acertou && !r.apostador && !['pensou', 'maioria', 'provavel'].includes(tipo) && !r.aposta && !r.campainhaRodada && !v.ultimo ? html`<div class="selo">🔥 ${r.sequencia} seguidas</div>` : ''}
+    ${r.provavel?.souMaisVotado ? html`<div class="selo">😅 A turma escolheu você!</div>` : ''}
     ${r.campeaoUltimo ? html`<div class="selo">🏆 Bônus de quem ficou de pé: +${pontos(r.bonus)}</div>` : ''}
     ${r.eliminado ? html`<div class="selo perda">Você caiu da rodada</div>` : ''}
     ${v.ultimo?.vivo && !r.campeaoUltimo ? html`<div class="selo">${r.acertou ? 'Continua de pé!' : 'Todos erraram: ninguém caiu!'}</div>` : ''}
