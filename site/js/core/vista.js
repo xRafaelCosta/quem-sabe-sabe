@@ -1,6 +1,7 @@
 // O que cada celular precisa mostrar. A TV manda isto a cada mudança; o celular
 // só desenha. Nunca inclui a resposta certa antes da revelação.
-import { textoResposta } from './leitura.js';
+import { textoResposta, textoValor, formatarNumero } from './leitura.js';
+import { CATEGORIAS } from './conteudo.js';
 
 function controles(p, id, agora) {
   const q = p.pergunta;
@@ -13,6 +14,7 @@ function controles(p, id, agora) {
   };
   if (q.tipo === 'ordenar') c.itens = q.exibicao.map((i) => q.itens[i]);
   if (q.tipo === 'pistas') c.pistaIdx = p.pistaIdx;
+  if (q.tipo === 'bomba') c.unidade = p.perguntaBomba?.unidade ?? '';
   if (q.tipo === 'conta' || q.tipo === 'estimativa') c.unidade = q.unidade ?? '';
   return c;
 }
@@ -54,9 +56,84 @@ export function vistaCelular(p, id, agora = 0) {
     };
   }
   if (p.desempate) v.desempate = { participo: p.desempate.ids.includes(id) };
-  if (p.pergunta && ['lendo', 'respondendo', 'revelando'].includes(p.fase)) v.pergunta = controles(p, id, agora);
+  // Balão-Bomba: com quem está o balão, a pergunta dele e os chutes (o pavio nunca vai)
+  if (p.bomba && p.pergunta) {
+    const b = p.bomba;
+    const q = p.perguntaBomba;
+    const dono = b.dono ? p.jogador(b.dono) : null;
+    let [lo, hi] = [q.min, q.max];
+    for (const c of b.chutes) {
+      if (c.dica === 'mais') lo = Math.max(lo, c.valor + 1);
+      else hi = Math.min(hi, c.valor - 1);
+    }
+    v.bomba = {
+      dono: dono ? { nome: dono.nome, personagem: dono.personagem } : null,
+      souDono: b.dono === id,
+      souProximo: p.fase === 'respondendo' && b.dono !== id && p.proximoDaBomba === id,
+      pergunta: { enunciado: q.enunciado, min: q.min, max: q.max, unidade: q.unidade ?? '' },
+      faixa: [lo, hi],
+      chutes: b.chutes.map((c) => ({ ...c })),
+      passaram: b.passes.length,
+    };
+  }
+  // Três Pistas: a dupla, de quem é a vez, a pista dela e os palpites errados até agora
+  if (p.duelo && p.pergunta) {
+    const d = p.duelo;
+    const q = p.pergunta;
+    const respondendo = p.fase === 'respondendo';
+    v.duelo = {
+      jogadores: d.ids.map((x) => ({ id: x === id ? 'eu' : null, nome: p.jogador(x).nome, personagem: p.jogador(x).personagem })),
+      euJogo: d.ids.includes(id),
+      vez: respondendo ? d.ids.indexOf(p.daVez) : null,
+      minhaVez: respondendo && p.daVez === id,
+      souPrimeiro: d.ids[0] === id,
+      tema: q.tema ?? null,
+      pistas: respondendo ? q.pistas.slice(0, p.pistaIdx + 1) : [],
+      erros: d.tentativas.filter((t) => !t.acertou).map((t) => ({ nome: p.jogador(t.id).nome, valor: t.valor })),
+    };
+  }
+  const fasePergunta = ['apostando', 'lendo', 'respondendo', 'revelando'].includes(p.fase);
+  if (p.pergunta && fasePergunta) v.pergunta = controles(p, id, agora);
+  // Aposta e Berlinda: o que o celular precisa para apostar e para lembrar a aposta
+  if (p.pergunta && fasePergunta && (p.modo === 'aposta' || (p.modo === 'berlinda' && p.sorteado))) {
+    const s = p.sorteado ? p.jogador(p.sorteado) : null;
+    v.aposta = {
+      modo: p.modo,
+      participa: p.apostadores().includes(id),
+      minha: p.apostas.has(id) ? p.apostas.get(id) : null,
+      opcoes: p.fase === 'apostando' && p.modo === 'aposta' ? p.opcoesDe(id) : null,
+      sorteado: s ? { nome: s.nome, personagem: s.personagem } : null,
+      souSorteado: p.sorteado === id,
+      categoria: CATEGORIAS[p.pergunta.categoria] ?? null,
+    };
+  }
   if (p.fase === 'revelando' && p.resultado) {
-    v.resultado = { ...(p.resultado.porJogador[id] ?? { respondeu: false, acertou: false, pontos: 0 }), certo: textoResposta(p.pergunta) };
+    const q = p.pergunta;
+    const pensou = q.tipo === 'pensou';
+    const meu = p.resultado.porJogador[id] ?? { respondeu: false, acertou: false, pontos: 0 };
+    const rb = p.resultado.bomba;
+    const b = p.resultado.berlinda;
+    const doSorteado = b ? p.resultado.porJogador[b.sorteado] : null;
+    v.resultado = {
+      ...meu,
+      certo: pensou ? (p.resultado.grupos?.[0]?.rotulo ?? '')
+        : rb ? (rb.pergunta ? `${formatarNumero(rb.pergunta.resposta)}${rb.pergunta.unidade ? ` ${rb.pergunta.unidade}` : ''}` : '')
+          : textoResposta(q),
+      minha: meu.respondeu && !meu.apostador ? textoValor(q, meu.valor) : null,
+      sorteadoAcertou: b ? b.acertou : null,
+      respostaSorteado: doSorteado?.respondeu ? textoValor(q, doSorteado.valor) : null,
+    };
+    if (rb) {
+      const quem = rb.estourou ? p.jogador(rb.estourou) : null;
+      v.resultado.minha = null;
+      v.resultado.bomba = {
+        estourouComigo: rb.estourou === id,
+        quem: quem ? quem.nome : null,
+        perda: rb.perda,
+        passes: meu.passes ?? 0,
+        pergunta: rb.pergunta?.enunciado ?? '',
+      };
+    }
   }
   if (p.fase === 'podio') v.podio = rank.slice(0, 3).map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos }));
   return v;

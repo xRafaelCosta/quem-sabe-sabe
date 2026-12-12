@@ -1,7 +1,8 @@
 // Configuração da partida: pacotes prontos e o "Personalizar" do diretor.
 import { RODADAS, CATEGORIAS } from './conteudo.js';
+import { PONTOS as PONTOS_PAVIO } from './pontuacao.js';
 
-/** Segundos para responder, por tipo de pergunta (pistas = segundos por pista). */
+/** Segundos para responder, por tipo de pergunta (pistas = segundos de cada vez no duelo). */
 export const TEMPOS = {
   multipla: 20,
   logica: 30,
@@ -9,9 +10,13 @@ export const TEMPOS = {
   conta: 25,
   estimativa: 25,
   memoria: 15,
-  pistas: 8,
+  pistas: 20,
   vf: 5,
+  pensou: 25,
 };
+
+/** Segundos para apostar (Aposta e Na Berlinda). */
+export const TEMPO_APOSTA = 12;
 
 export const FATORES_TEMPO = { curto: 0.75, normal: 1, longo: 1.5 };
 
@@ -22,7 +27,41 @@ export const LIMITES_CONFIG = {
   perguntasMax: 15,
   vfMin: 5,
   vfMax: 20,
+  voltasMin: 1,
+  voltasMax: 3,
+  perguntasBerlindaMax: 30,
+  baloesMin: 1,
+  baloesMax: 6,
 };
+
+/** Rodadas em que a quantidade é "por pessoa" (cada um joga o mesmo número de vezes). */
+export const POR_PESSOA = new Set(['berlinda', 'pistas']);
+
+/** Quantidade padrão ao escolher o tipo de rodada (Berlinda e Três Pistas: vezes por pessoa). */
+export function qtdPadrao(tipo) {
+  if (tipo === 'vf') return 10;
+  if (tipo === 'bomba') return 3;
+  if (POR_PESSOA.has(tipo)) return 1;
+  return 5;
+}
+
+export function limitesQtd(tipo) {
+  const L = LIMITES_CONFIG;
+  if (tipo === 'vf') return { min: L.vfMin, max: L.vfMax };
+  if (POR_PESSOA.has(tipo)) return { min: L.voltasMin, max: L.voltasMax };
+  if (tipo === 'bomba') return { min: L.baloesMin, max: L.baloesMax };
+  return { min: L.perguntasMin, max: L.perguntasMax };
+}
+
+/** "6 perguntas", "10 frases", "1 por pessoa" (Berlinda e Três Pistas: quantas vezes cada um joga). */
+export function rotuloQtd(r) {
+  const n = r.perguntas;
+  if (r.tipo === 'vf') return `${n} frases`;
+  if (POR_PESSOA.has(r.tipo)) return `${n} por pessoa`;
+  if (r.tipo === 'bomba') return n === 1 ? '1 balão' : `${n} balões`;
+  if (r.tipo === 'pensou') return `${n} temas`;
+  return `${n} perguntas`;
+}
 
 export const PACOTES = {
   rapida: {
@@ -31,7 +70,7 @@ export const PACOTES = {
     rodadas: [
       { tipo: 'multipla', perguntas: 5 },
       { tipo: 'vf', perguntas: 8 },
-      { tipo: 'pistas', perguntas: 3 },
+      { tipo: 'pistas', perguntas: 1 },
     ],
   },
   normal: {
@@ -39,10 +78,22 @@ export const PACOTES = {
     minutos: 20,
     rodadas: [
       { tipo: 'multipla', perguntas: 6 },
-      { tipo: 'pistas', perguntas: 4 },
+      { tipo: 'pistas', perguntas: 1 },
       { tipo: 'raciocinio', perguntas: 5 },
       { tipo: 'vf', perguntas: 10 },
       { tipo: 'multipla', perguntas: 6 },
+    ],
+  },
+  festa: {
+    nome: 'Festa',
+    minutos: 30,
+    rodadas: [
+      { tipo: 'multipla', perguntas: 5 },
+      { tipo: 'pensou', perguntas: 5 },
+      { tipo: 'berlinda', perguntas: 1 },
+      { tipo: 'bomba', perguntas: 3 },
+      { tipo: 'vf', perguntas: 10 },
+      { tipo: 'aposta', perguntas: 4 },
     ],
   },
   longa: {
@@ -50,11 +101,11 @@ export const PACOTES = {
     minutos: 40,
     rodadas: [
       { tipo: 'multipla', perguntas: 6 },
-      { tipo: 'pistas', perguntas: 4 },
+      { tipo: 'pistas', perguntas: 1 },
       { tipo: 'raciocinio', perguntas: 5 },
       { tipo: 'vf', perguntas: 10 },
       { tipo: 'multipla', perguntas: 6 },
-      { tipo: 'pistas', perguntas: 4 },
+      { tipo: 'pistas', perguntas: 1 },
       { tipo: 'raciocinio', perguntas: 5 },
       { tipo: 'multipla', perguntas: 8 },
     ],
@@ -86,9 +137,10 @@ export function normalizarConfig(entrada) {
   rodadas = rodadas
     .filter((r) => r && r.tipo in RODADAS)
     .slice(0, L.rodadasMax)
-    .map((r) => (r.tipo === 'vf'
-      ? { tipo: 'vf', perguntas: limitar(r.perguntas, L.vfMin, L.vfMax, 10) }
-      : { tipo: r.tipo, perguntas: limitar(r.perguntas, L.perguntasMin, L.perguntasMax, 6) }));
+    .map((r) => {
+      const { min, max } = limitesQtd(r.tipo);
+      return { tipo: r.tipo, perguntas: limitar(r.perguntas, min, max, qtdPadrao(r.tipo)) };
+    });
   if (rodadas.length < L.rodadasMin) rodadas = base.rodadas;
   const tempo = entrada.tempo in FATORES_TEMPO ? entrada.tempo : 'normal';
   let categorias = Array.isArray(entrada.categorias)
@@ -98,16 +150,21 @@ export function normalizarConfig(entrada) {
   return { pacote: entrada.pacote in PACOTES ? entrada.pacote : 'personalizado', rodadas, tempo, categorias };
 }
 
-/** Milissegundos para responder esta pergunta (pistas: total das 3). */
+/** Milissegundos para responder esta pergunta (pistas: cada vez do duelo). */
 export function tempoRespostaMs(tipo, tempo = 'normal') {
   const fator = FATORES_TEMPO[tempo] ?? 1;
   const seg = TEMPOS[tipo] ?? 20;
   if (tipo === 'vf') return seg * 1000; // relâmpago não estica
-  if (tipo === 'pistas') return Math.round(seg * fator * 1000) * 3;
   return Math.round(seg * fator * 1000);
 }
 
-/** Milissegundos de cada pista na rodada Três pistas. */
-export function tempoPistaMs(tempo = 'normal') {
-  return Math.round(TEMPOS.pistas * (FATORES_TEMPO[tempo] ?? 1) * 1000);
+/** Balão-Bomba: o pavio é sorteado e ninguém vê (estica com o tempo longo). */
+export function pavioMs(tempo = 'normal', rng = Math.random) {
+  const fator = FATORES_TEMPO[tempo] ?? 1;
+  const { bombaPavioMin: a, bombaPavioMax: b } = PONTOS_PAVIO;
+  return Math.round((a + rng() * (b - a)) * fator * 1000);
+}
+
+export function tempoApostaMs(tempo = 'normal') {
+  return Math.round(TEMPO_APOSTA * (FATORES_TEMPO[tempo] ?? 1) * 1000);
 }

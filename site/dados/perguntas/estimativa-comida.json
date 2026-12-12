@@ -133,5 +133,122 @@
   "enunciado": "Quantos mililitros tem uma lata de refrigerante padrão?",
   "resposta": 350,
   "unidade": "mililitros"
+ },
+ {
+  "id": "es-comida-016",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantas calorias tem 100 gramas de banana?",
+  "resposta": 89,
+  "unidade": "calorias"
+ },
+ {
+  "id": "es-comida-017",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantas calorias tem 100 gramas de maçã?",
+  "resposta": 52,
+  "unidade": "calorias"
+ },
+ {
+  "id": "es-comida-018",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantas calorias tem 100 gramas de batata frita?",
+  "resposta": 312,
+  "unidade": "calorias"
+ },
+ {
+  "id": "es-comida-019",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantas calorias tem 100 gramas de peito de frango grelhado?",
+  "resposta": 165,
+  "unidade": "calorias"
+ },
+ {
+  "id": "es-comida-020",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "enunciado": "Quantas calorias tem 100 gramas de amendoim cru?",
+  "resposta": 567,
+  "unidade": "calorias"
+ },
+ {
+  "id": "es-comida-021",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "enunciado": "Quantas calorias tem 100 gramas de abacate?",
+  "resposta": 160,
+  "unidade": "calorias"
+ },
+ {
+  "id": "es-comida-022",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantas calorias tem 100 gramas de macarrão cozido?",
+  "resposta": 158,
+  "unidade": "calorias"
+ },
+ {
+  "id": "es-comida-023",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantas calorias tem 100 gramas de cenoura crua?",
+  "resposta": 41,
+  "unidade": "calorias"
+ },
+ {
+  "id": "es-comida-024",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantos gramas de açúcar tem uma lata de 350 mililitros de refrigerante de cola?",
+  "resposta": 37,
+  "unidade": "gramas"
+ },
+ {
+  "id": "es-comida-025",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantos mililitros tem um copo americano?",
+  "resposta": 190,
+  "unidade": "mililitros"
+ },
+ {
+  "id": "es-comida-026",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantos gramas pesa um pão francês?",
+  "resposta": 50,
+  "unidade": "gramas"
+ },
+ {
+  "id": "es-comida-027",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "enunciado": "Quantos gramas tem uma caixinha de creme de leite?",
+  "resposta": 200,
+  "unidade": "gramas"
+ },
+ {
+  "id": "es-comida-028",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantos mililitros tem uma xícara de chá nas receitas brasileiras?",
+  "resposta": 240,
+  "unidade": "mililitros"
  }
 ]

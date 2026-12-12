@@ -191,22 +191,78 @@ test('V ou F: acertos seguidos multiplicam e não há ranking entre afirmações
   assert.equal(p.fase, 'fimRodada');
 });
 
-test('três pistas: vale mais quem acerta na 1ª pista; resposta digitada com erro conta', () => {
+test('três pistas: duelo, uma pista por vez; errou passa para o outro; erro de digitação conta', () => {
   const p = novaPartida(6);
   p.entrar('a', 'A');
   p.entrar('b', 'B');
+  p.configurar('a', { rodadas: [{ tipo: 'pistas', perguntas: 1 }, { tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
+  p.iniciar('a');
+  assert.equal(p.rodada.perguntas.length, 4, 'dois jogadores: pelo menos 4 duelos');
+  p.avancar();
+  const [x, y] = p.duelo.ids;
+  assert.deepEqual([...p.duelo.ids].sort(), ['a', 'b']);
+  p.abrirRespostas(0);
+  assert.equal(p.daVez, x);
+  assert.equal(p.responder(y, p.pergunta.resposta, 100).erro, 'nao-e-sua-vez');
+  p.responder(x, 'zzzz', 1000);
+  assert.equal(p.pistaIdx, 1);
+  assert.equal(p.daVez, y);
+  p.tique(21000 + 1); // y deixou o tempo acabar
+  assert.equal(p.pistaIdx, 2);
+  assert.equal(p.daVez, x);
+  p.responder(x, p.pergunta.resposta.toUpperCase().replace('RESPOSTA', 'RESPSOTA'), 22000);
+  assert.equal(p.fase, 'revelando');
+  assert.equal(p.resultado.porJogador[x].pontos, 400);
+  assert.equal(p.resultado.porJogador[y].pontos, 0);
+  assert.equal(p.resultado.duelo.vencedor, x);
+  assert.deepEqual(p.resultado.duelo.tentativas.map((t) => t.id), [x, y, x]);
+  assert.deepEqual(p.resultado.porJogador[x].tentativas, ['zzzz', p.pergunta.resposta.toUpperCase().replace('RESPOSTA', 'RESPSOTA')]);
+});
+
+test('três pistas: cada um começa o mesmo número de vezes e o adversário gira', () => {
+  const p = novaPartida(9);
+  for (const id of ['a', 'b', 'c']) p.entrar(id, id.toUpperCase());
   p.configurar('a', { rodadas: [{ tipo: 'pistas', perguntas: 2 }, { tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
+  p.iniciar('a');
+  assert.equal(p.rodada.perguntas.length, 6);
+  p.avancar();
+  const duelos = [];
+  let t = 0;
+  for (let i = 0; i < 6; i += 1) {
+    duelos.push(p.duelo.ids.join(''));
+    p.abrirRespostas(t);
+    p.responder(p.daVez, p.pergunta.resposta, t + 10);
+    assert.equal(p.resultado.porJogador[p.duelo.ids[0]].pontos, 1000, 'acertou na 1ª pista');
+    p.avancar();
+    if (p.fase === 'ranking') p.avancar();
+    t += 1000;
+  }
+  const comecou = { a: 0, b: 0, c: 0 };
+  for (const d of duelos) comecou[d[0]] += 1;
+  assert.deepEqual(comecou, { a: 2, b: 2, c: 2 });
+  const pares = new Set(duelos.map((d) => [...d].sort().join('')));
+  assert.equal(pares.size, 3, 'todo mundo enfrenta todo mundo');
+  assert.equal(p.fase, 'fimRodada');
+});
+
+test('três pistas: três erros e ninguém pontua; quem assiste não responde', () => {
+  const p = novaPartida(11);
+  for (const id of ['a', 'b', 'c']) p.entrar(id, id.toUpperCase());
+  p.configurar('a', { rodadas: [{ tipo: 'pistas', perguntas: 1 }, { tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
   p.iniciar('a');
   p.avancar();
   p.abrirRespostas(0);
-  p.responder('a', p.pergunta.resposta.toUpperCase().replace('RESPOSTA', 'RESPSOTA'), 1000);
-  p.tique(8000);
-  assert.equal(p.pistaIdx, 1);
-  p.tique(16500);
-  assert.equal(p.pistaIdx, 2);
-  p.responder('b', p.pergunta.resposta, 17000);
-  assert.equal(p.resultado.porJogador.a.pontos, 1000);
-  assert.equal(p.resultado.porJogador.b.pontos, 400);
+  const fora = ['a', 'b', 'c'].find((id) => !p.duelo.ids.includes(id));
+  assert.equal(p.responder(fora, p.pergunta.resposta, 10).erro, 'nao-participa');
+  const v = vistaCelular(p, fora, 10);
+  assert.equal(v.pergunta.participa, false);
+  p.responder(p.daVez, 'errado 1', 100);
+  p.responder(p.daVez, 'errado 2', 200);
+  p.responder(p.daVez, 'errado 3', 300);
+  assert.equal(p.fase, 'revelando');
+  assert.equal(p.resultado.duelo.vencedor, null);
+  for (const id of p.duelo.ids) assert.equal(p.resultado.porJogador[id].pontos, 0);
+  assert.equal(p.resultado.porJogador[fora], undefined);
 });
 
 test('ordenar: o celular manda posições de tela e o motor converte', () => {

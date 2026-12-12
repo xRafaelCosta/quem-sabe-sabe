@@ -1,92 +1,209 @@
 [
-  {
-    "id": "es-cultura-pop-001",
-    "tipo": "estimativa",
-    "categoria": "cultura-pop",
-    "dificuldade": "facil",
-    "enunciado": "Quantos minutos dura, aproximadamente, o filme Titanic?",
-    "resposta": 194,
-    "unidade": "minutos"
-  },
-  {
-    "id": "es-cultura-pop-002",
-    "tipo": "estimativa",
-    "categoria": "cultura-pop",
-    "dificuldade": "facil",
-    "enunciado": "Quantos Pokémon existiam na primeira geração dos jogos?",
-    "resposta": 151,
-    "unidade": "Pokémon"
-  },
-  {
-    "id": "es-cultura-pop-003",
-    "tipo": "estimativa",
-    "categoria": "cultura-pop",
-    "dificuldade": "facil",
-    "enunciado": "Quantos episódios teve a série Friends, somando todas as temporadas?",
-    "resposta": 236,
-    "unidade": "episódios"
-  },
-  {
-    "id": "es-cultura-pop-004",
-    "tipo": "estimativa",
-    "categoria": "cultura-pop",
-    "dificuldade": "facil",
-    "enunciado": "Quantos centímetros de altura tem a estatueta do Oscar?",
-    "resposta": 34,
-    "unidade": "cm"
-  },
-  {
-    "id": "es-cultura-pop-005",
-    "tipo": "estimativa",
-    "categoria": "cultura-pop",
-    "dificuldade": "media",
-    "enunciado": "Quantos minutos dura, aproximadamente, o filme O Poderoso Chefão?",
-    "resposta": 175,
-    "unidade": "minutos"
-  },
-  {
-    "id": "es-cultura-pop-006",
-    "tipo": "estimativa",
-    "categoria": "cultura-pop",
-    "dificuldade": "media",
-    "enunciado": "Quantos episódios teve a série Lost, somando todas as temporadas?",
-    "resposta": 121,
-    "unidade": "episódios"
-  },
-  {
-    "id": "es-cultura-pop-007",
-    "tipo": "estimativa",
-    "categoria": "cultura-pop",
-    "dificuldade": "media",
-    "enunciado": "Quantos episódios teve a série Breaking Bad, somando todas as temporadas?",
-    "resposta": 62,
-    "unidade": "episódios"
-  },
-  {
-    "id": "es-cultura-pop-008",
-    "tipo": "estimativa",
-    "categoria": "cultura-pop",
-    "dificuldade": "media",
-    "enunciado": "Quantos metros de comprimento tem o letreiro de Hollywood, em Los Angeles?",
-    "resposta": 107,
-    "unidade": "metros"
-  },
-  {
-    "id": "es-cultura-pop-009",
-    "tipo": "estimativa",
-    "categoria": "cultura-pop",
-    "dificuldade": "dificil",
-    "enunciado": "Quantos minutos dura, aproximadamente, O Senhor dos Anéis: O Retorno do Rei, na versão de cinema?",
-    "resposta": 201,
-    "unidade": "minutos"
-  },
-  {
-    "id": "es-cultura-pop-010",
-    "tipo": "estimativa",
-    "categoria": "cultura-pop",
-    "dificuldade": "dificil",
-    "enunciado": "Quantos minutos dura, aproximadamente, o clássico E o Vento Levou?",
-    "resposta": 238,
-    "unidade": "minutos"
-  }
+ {
+  "id": "es-cultura-pop-001",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "enunciado": "Quantos minutos dura, aproximadamente, o filme Titanic?",
+  "resposta": 194,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-cultura-pop-002",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "enunciado": "Quantos Pokémon existiam na primeira geração dos jogos?",
+  "resposta": 151,
+  "unidade": "Pokémon"
+ },
+ {
+  "id": "es-cultura-pop-003",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "enunciado": "Quantos episódios teve a série Friends, somando todas as temporadas?",
+  "resposta": 236,
+  "unidade": "episódios"
+ },
+ {
+  "id": "es-cultura-pop-004",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "enunciado": "Quantos centímetros de altura tem a estatueta do Oscar?",
+  "resposta": 34,
+  "unidade": "cm"
+ },
+ {
+  "id": "es-cultura-pop-005",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Quantos minutos dura, aproximadamente, o filme O Poderoso Chefão?",
+  "resposta": 175,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-cultura-pop-006",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Quantos episódios teve a série Lost, somando todas as temporadas?",
+  "resposta": 121,
+  "unidade": "episódios"
+ },
+ {
+  "id": "es-cultura-pop-007",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Quantos episódios teve a série Breaking Bad, somando todas as temporadas?",
+  "resposta": 62,
+  "unidade": "episódios"
+ },
+ {
+  "id": "es-cultura-pop-008",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de comprimento tem o letreiro de Hollywood, em Los Angeles?",
+  "resposta": 107,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-cultura-pop-009",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos minutos dura, aproximadamente, O Senhor dos Anéis: O Retorno do Rei, na versão de cinema?",
+  "resposta": 201,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-cultura-pop-010",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos minutos dura, aproximadamente, o clássico E o Vento Levou?",
+  "resposta": 238,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-cultura-pop-011",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Quantos minutos dura, aproximadamente, o filme Avatar, de James Cameron?",
+  "resposta": 162,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-cultura-pop-012",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Quantos minutos dura, aproximadamente, o filme Vingadores: Ultimato?",
+  "resposta": 181,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-cultura-pop-013",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Quantos minutos dura, aproximadamente, o filme Matrix, o primeiro da série?",
+  "resposta": 136,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-cultura-pop-014",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Quantos minutos dura, aproximadamente, o filme Jurassic Park, o primeiro da série?",
+  "resposta": 127,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-cultura-pop-015",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos minutos dura, aproximadamente, o filme Pulp Fiction?",
+  "resposta": 154,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-cultura-pop-016",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Quantos minutos dura, aproximadamente, o filme Gladiador?",
+  "resposta": 155,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-cultura-pop-017",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Quantos minutos dura, aproximadamente, a animação O Rei Leão, de 1994?",
+  "resposta": 88,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-cultura-pop-018",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos episódios teve a série americana The Office, somando todas as temporadas?",
+  "resposta": 201,
+  "unidade": "episódios"
+ },
+ {
+  "id": "es-cultura-pop-019",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos episódios teve a série Seinfeld, somando todas as temporadas?",
+  "resposta": 180,
+  "unidade": "episódios"
+ },
+ {
+  "id": "es-cultura-pop-020",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Quantos episódios teve a série Game of Thrones, somando todas as temporadas?",
+  "resposta": 73,
+  "unidade": "episódios"
+ },
+ {
+  "id": "es-cultura-pop-021",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos episódios teve a série Os Sopranos, somando todas as temporadas?",
+  "resposta": 86,
+  "unidade": "episódios"
+ },
+ {
+  "id": "es-cultura-pop-022",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos episódios teve o anime Dragon Ball Z?",
+  "resposta": 291,
+  "unidade": "episódios"
+ },
+ {
+  "id": "es-cultura-pop-023",
+  "tipo": "estimativa",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Quantas fases tem o jogo Super Mario Bros. original, somando todos os mundos?",
+  "resposta": 32,
+  "unidade": "fases"
+ }
 ]

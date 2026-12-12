@@ -1,45 +1,49 @@
 {
-  "total": 2995,
+  "total": 3615,
   "arquivos": [
     {
+      "nome": "bomba-gerais.json",
+      "quantidade": 150
+    },
+    {
       "nome": "estimativa-brasil.json",
-      "quantidade": 30
+      "quantidade": 43
     },
     {
       "nome": "estimativa-ciencia.json",
-      "quantidade": 30
+      "quantidade": 43
     },
     {
       "nome": "estimativa-comida.json",
-      "quantidade": 15
+      "quantidade": 28
     },
     {
       "nome": "estimativa-cultura-pop.json",
-      "quantidade": 10
+      "quantidade": 23
     },
     {
       "nome": "estimativa-curiosidades.json",
-      "quantidade": 25
+      "quantidade": 39
     },
     {
       "nome": "estimativa-esportes.json",
-      "quantidade": 15
+      "quantidade": 28
     },
     {
       "nome": "estimativa-gerais.json",
-      "quantidade": 15
+      "quantidade": 28
     },
     {
       "nome": "estimativa-mundo.json",
-      "quantidade": 30
+      "quantidade": 44
     },
     {
       "nome": "estimativa-tecnologia.json",
-      "quantidade": 15
+      "quantidade": 29
     },
     {
       "nome": "logica-gerais.json",
-      "quantidade": 100
+      "quantidade": 300
     },
     {
       "nome": "multipla-brasil.json",
@@ -124,6 +128,10 @@
     {
       "nome": "ordenar-tecnologia.json",
       "quantidade": 15
+    },
+    {
+      "nome": "pensou-gerais.json",
+      "quantidade": 150
     },
     {
       "nome": "pistas-brasil.json",

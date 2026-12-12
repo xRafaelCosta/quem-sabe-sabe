@@ -4,7 +4,7 @@ import {
   pontosVelocidade, bonusSequencia, pontosPistas, pontosVF, pontosEstimativa,
 } from '../site/js/core/pontuacao.js';
 import { confereTexto, lerNumero, ordemCerta, limpar } from '../site/js/core/respostas.js';
-import { normalizarConfig, configDoPacote, tempoRespostaMs, tempoPistaMs } from '../site/js/core/config.js';
+import { normalizarConfig, configDoPacote, tempoRespostaMs } from '../site/js/core/config.js';
 import { gerarMemoria, gerarConta } from '../site/js/core/gerados.js';
 import { criarRng } from '../site/js/core/aleatorio.js';
 import { CATEGORIAS } from '../site/js/core/conteudo.js';
@@ -73,11 +73,11 @@ test('configuração do diretor é sempre corrigida para algo válido', () => {
   assert.equal(normalizarConfig(null).categorias.length, Object.keys(CATEGORIAS).length);
 });
 
-test('tempos: V ou F não estica, pistas soma as três', () => {
+test('tempos: V ou F não estica; nas pistas o tempo é de cada vez do duelo', () => {
   assert.equal(tempoRespostaMs('multipla', 'normal'), 20000);
   assert.equal(tempoRespostaMs('multipla', 'longo'), 30000);
   assert.equal(tempoRespostaMs('vf', 'longo'), 5000);
-  assert.equal(tempoRespostaMs('pistas', 'normal'), 3 * tempoPistaMs('normal'));
+  assert.equal(tempoRespostaMs('pistas', 'normal'), 20000);
 });
 
 test('memória e conta geradas são coerentes', () => {

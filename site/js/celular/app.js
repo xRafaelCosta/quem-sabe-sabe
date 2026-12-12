@@ -4,7 +4,7 @@ import { html, render, useState, useEffect, useRef } from '../../vendor/preact-h
 import { conectar, idDoAparelho } from '../rede/controle.js';
 import { PERSONAGENS, personagem } from '../core/personagens.js';
 import { RODADAS, CATEGORIAS } from '../core/conteudo.js';
-import { PACOTES, LIMITES_CONFIG, configDoPacote } from '../core/config.js';
+import { PACOTES, LIMITES_CONFIG, configDoPacote, qtdPadrao, limitesQtd, rotuloQtd } from '../core/config.js';
 import { PONTOS } from '../core/pontuacao.js';
 import { TAMANHO_NOME } from '../core/partida.js';
 import {
@@ -24,6 +24,8 @@ function acao(nome, dados) {
 }
 
 function vibrar(ms = 40) {
+  // o navegador só deixa vibrar depois do primeiro toque na tela
+  if (navigator.userActivation && !navigator.userActivation.hasBeenActive) return;
   try { navigator.vibrate?.(ms); } catch { /* sem vibração */ }
 }
 
@@ -102,17 +104,18 @@ function Configurar({ cfg }) {
         <b>Personalizar</b><small>${aberto ? 'fechar' : 'do seu jeito'}</small></button>
     </div>
     <ol class="lista-rodadas">${cfg.rodadas.map((r, i) => html`<li>
-      ${aberto ? html`<select value=${r.tipo} onChange=${(e) => mudarRodada(i, { tipo: e.target.value, perguntas: e.target.value === 'vf' ? 10 : 5 })}>
+      ${aberto ? html`<select value=${r.tipo} onChange=${(e) => mudarRodada(i, { tipo: e.target.value, perguntas: qtdPadrao(e.target.value) })}>
           ${Object.entries(RODADAS).map(([k, d]) => html`<option value=${k}>${d.nome}</option>`)}
         </select>
-        <${Passo} valor=${r.perguntas} min=${r.tipo === 'vf' ? L.vfMin : L.perguntasMin} max=${r.tipo === 'vf' ? L.vfMax : L.perguntasMax}
+        <${Passo} valor=${r.perguntas} min=${limitesQtd(r.tipo).min} max=${limitesQtd(r.tipo).max}
           aoMudar=${(n) => mudarRodada(i, { ...r, perguntas: n })} />
+        ${r.tipo === 'berlinda' || r.tipo === 'pistas' ? html`<small class="qtd-obs">por pessoa</small>` : ''}
         <span class="mover">
           <button type="button" disabled=${i === 0} onClick=${() => mover(i, -1)}>↑</button>
           <button type="button" disabled=${i === cfg.rodadas.length - 1} onClick=${() => mover(i, 1)}>↓</button>
           <button type="button" disabled=${cfg.rodadas.length <= L.rodadasMin} onClick=${() => personal({ rodadas: cfg.rodadas.filter((_, k) => k !== i) })}>✕</button>
         </span>`
-        : html`<span>${RODADAS[r.tipo].nome}</span><small>${r.perguntas} ${r.tipo === 'vf' ? 'frases' : 'perguntas'}</small>`}
+        : html`<span>${RODADAS[r.tipo].nome}</span><small>${rotuloQtd(r)}</small>`}
     </li>`)}</ol>
     ${aberto ? html`
       ${cfg.rodadas.length < L.rodadasMax ? html`<button class="botao fino" onClick=${() => personal({ rodadas: [...cfg.rodadas, { tipo: 'multipla', perguntas: 5 }] })}>+ Rodada</button>` : ''}
@@ -162,17 +165,140 @@ function VF({ aoResponder }) {
   </div>`;
 }
 
-function Texto({ aoResponder, pistaIdx }) {
+function Texto({ aoResponder, pistaIdx, pensou = false }) {
   const [txt, setTxt] = useState('');
   const ref = useRef();
   useEffect(() => { ref.current?.focus(); }, []);
   return html`<form class="digitar" onSubmit=${(e) => { e.preventDefault(); if (txt.trim()) aoResponder(txt.trim(), txt.trim()); }}>
-    <div class="valendo">Pista ${pistaIdx + 1} de 3 · valendo <b>${PONTOS.pistas[pistaIdx]}</b></div>
+    ${pensou
+      ? html`<div class="valendo">Escreva o que <b>a maioria</b> vai escrever</div>`
+      : html`<div class="valendo">Pista ${pistaIdx + 1} de 3 · valendo <b>${PONTOS.pistas[pistaIdx]}</b></div>`}
     <input ref=${ref} value=${txt} maxlength="40" autocomplete="off" autocorrect="off" spellcheck="false"
-      onInput=${(e) => setTxt(e.target.value)} placeholder="Seu palpite" />
-    <button class="botao grande" type="submit" disabled=${!txt.trim()}>Enviar palpite</button>
-    <small>Uma chance só!</small>
+      onInput=${(e) => setTxt(e.target.value)} placeholder=${pensou ? 'Sua resposta' : 'Seu palpite'} />
+    <button class="botao grande" type="submit" disabled=${!txt.trim()}>${pensou ? 'Enviar' : 'Enviar palpite'}</button>
+    <small>${pensou ? 'Pense rápido e simples: uma ou duas palavras.' : 'Uma chance nesta pista. Errou, a próxima vai para o outro.'}</small>
   </form>`;
+}
+
+/** Três Pistas: a dupla do duelo, com destaque para quem está na vez. */
+function Dupla({ d }) {
+  return html`<div class=${`dupla-cel ${d.vez != null ? 'tem-vez' : ''}`}>${d.jogadores.map((j, i) => html`
+    ${i === 1 ? html`<b class="vs">×</b>` : ''}
+    <span class=${`${d.vez === i ? 'na-vez' : ''} ${j.id === 'eu' ? 'eu' : ''}`}>
+      <${Avatar} id=${j.personagem} tamanho="18vw" /><small>${j.id === 'eu' ? 'Você' : j.nome}</small>
+    </span>`)}</div>`;
+}
+
+function ErrosDuelo({ d }) {
+  if (!d.erros.length) return null;
+  return html`<ul class="erros-duelo">${d.erros.map((e) => html`
+    <li><span>${e.nome}</span> ${e.valor == null ? html`<i>não respondeu</i>` : html`<s>${e.valor}</s>`}</li>`)}</ul>`;
+}
+
+/** Três Pistas: na sua vez você vê a pista e digita; senão acompanha o adversário. */
+function DueloCel({ v, aoResponder }) {
+  const d = v.duelo;
+  const idx = Math.max(0, d.pistas.length - 1);
+  if (!d.euJogo) {
+    return html`<div class="duelo-cel"><p class="duelo-titulo">Duelo das pistas</p><${Dupla} d=${d} />
+      <p>Assista na TV! Na próxima pergunta pode ser você.</p><${ErrosDuelo} d=${d} /></div>`;
+  }
+  if (!d.minhaVez) {
+    const outro = d.jogadores[d.vez]?.nome ?? 'O outro';
+    return html`<div class="duelo-cel"><${Dupla} d=${d} />
+      <p><b>Vez de ${outro}.</b>${idx < 2 ? ' Se errar, a próxima pista é sua!' : ' É a última pista.'}</p><${ErrosDuelo} d=${d} /></div>`;
+  }
+  return html`<div class="duelo-cel minha-vez">
+    <p class="duelo-titulo">Sua vez!</p>
+    ${d.tema ? html`<p class="duelo-tema">Tema: <b>${d.tema}</b></p>` : ''}
+    <ol class="pistas-cel">${d.pistas.map((t, i) => html`<li class=${i === idx ? 'atual' : ''}>${t}</li>`)}</ol>
+    <${ErrosDuelo} d=${d} />
+    <${Texto} key=${idx} aoResponder=${aoResponder} pistaIdx=${idx} />
+  </div>`;
+}
+
+/** Balão-Bomba: quem está com o balão chuta; os outros acompanham (e o próximo se prepara). */
+function BombaCel({ v }) {
+  const b = v.bomba;
+  const [txt, setTxt] = useState('');
+  const ref = useRef();
+  const ultimo = b.chutes[b.chutes.length - 1];
+  useEffect(() => { if (b.souDono) { vibrar(ultimo ? 40 : [60, 40, 60]); ref.current?.focus(); } }, [b.souDono, b.chutes.length]);
+  const lista = html`<div class="chutes-cel">${b.chutes.slice(-6).map((c) => html`
+    <span class=${`chute-cel ${c.dica}`}>${pontos(c.valor)} ${c.dica === 'mais' ? '▲' : '▼'}</span>`)}</div>`;
+  if (!b.souDono) {
+    return html`<div class="bomba-cel">
+      ${b.souProximo ? html`<p class="bomba-aviso">Você é o próximo! Prepare-se…</p>` : ''}
+      ${b.dono ? html`<div class="sorteado-cel"><${Avatar} id=${b.dono.personagem} tamanho="16vw" /><span>O balão está com <b>${b.dono.nome}</b></span></div>` : ''}
+      <p class="bomba-pergunta">${b.pergunta.enunciado}</p>
+      <p class="bomba-faixa">Entre <b>${pontos(b.faixa[0])}</b> e <b>${pontos(b.faixa[1])}</b></p>
+      ${lista}
+    </div>`;
+  }
+  const enviar = (e) => {
+    e.preventDefault();
+    if (!/\d/.test(txt)) return;
+    if (acao('responder', { valor: txt.trim() })) vibrar(20);
+    setTxt('');
+    ref.current?.focus();
+  };
+  return html`<div class="bomba-cel minha">
+    <p class="bomba-aviso">🎈 O balão está com você!</p>
+    <p class="bomba-pergunta">${b.pergunta.enunciado}</p>
+    ${ultimo ? html`<div class=${`dica-bomba ${ultimo.dica}`} key=${b.chutes.length}>${pontos(ultimo.valor)}? <b>${ultimo.dica === 'mais' ? '▲ MAIS' : '▼ MENOS'}</b></div>` : ''}
+    <p class="bomba-faixa">Entre <b>${pontos(b.faixa[0])}</b> e <b>${pontos(b.faixa[1])}</b>${b.pergunta.unidade ? ` ${b.pergunta.unidade}` : ''}</p>
+    <form class="digitar" onSubmit=${enviar}>
+      <div class="numero-linha">
+        <input ref=${ref} value=${txt} inputmode="numeric" maxlength="9" autocomplete="off"
+          onInput=${(e) => setTxt(e.target.value.replace(/[^\d]/g, ''))} placeholder="?" />
+      </div>
+      <button class="botao grande" type="submit" disabled=${!/\d/.test(txt)}>Chutar</button>
+    </form>
+    ${lista}
+  </div>`;
+}
+
+/** Aposta (quanto arriscar) e Berlinda (vai acertar ou errar), antes da pergunta. */
+function Apostar({ v }) {
+  const a = v.aposta;
+  const [enviado, setEnviado] = useState(null);
+  useEffect(() => { setEnviado(null); vibrar(50); }, [v.pergunta?.n]);
+  if (!a) return html`<div class="aviso-cel olhe"><div class="olho">👀</div>Olhe para a TV</div>`;
+  if (a.souSorteado) {
+    return html`<div class="aviso-cel olhe berlinda-eu"><b>Você está na berlinda!</b><div class="olho">🔦</div>
+      Os outros estão apostando se você vai acertar. A pergunta vem já já!</div>`;
+  }
+  if (!a.participa) return html`<div class="aviso-cel">Você entra na próxima rodada. Assista na TV!</div>`;
+  const minha = a.minha ?? enviado;
+  if (minha != null) {
+    const rotulo = a.modo === 'aposta' ? `${pontos(minha)} pontos` : (minha ? 'Vai acertar' : 'Vai errar');
+    return html`<div class="enviado"><div class="check">✔</div><b>Aposta feita!</b><span>${rotulo}</span><small>Aguarde os outros…</small></div>`;
+  }
+  const apostar = (valor) => { if (acao('apostar', { valor })) { vibrar(30); setEnviado(valor); } };
+  if (a.modo === 'aposta') {
+    return html`<div class="apostar">
+      ${a.categoria ? html`<p class="apostar-tema">Tema: <b>${a.categoria}</b></p>` : ''}
+      <p class="apostar-regra">Quanto você aposta? Acertou, ganha o <b>dobro</b>. Errou, <b>perde</b> a aposta.</p>
+      <div class="botoes-aposta">${(a.opcoes ?? []).map((x, i) => html`
+        <button class="resp aposta" style=${`--cor:${CORES_RESPOSTA[i]}`} onClick=${() => apostar(x)}>
+          ${i === 3 && v.eu.pontos >= 1000 ? html`<small>Tudo!</small>` : ''}${pontos(x)}</button>`)}</div>
+    </div>`;
+  }
+  return html`<div class="apostar">
+    ${a.sorteado ? html`<div class="sorteado-cel"><${Avatar} id=${a.sorteado.personagem} tamanho="16vw" /><span><b>${a.sorteado.nome}</b> está na berlinda</span></div>` : ''}
+    ${a.categoria ? html`<p class="apostar-tema">Tema: <b>${a.categoria}</b></p>` : ''}
+    <div class="botoes-vf">
+      <button class="resp verdadeiro" onClick=${() => apostar(true)}>Vai acertar</button>
+      <button class="resp falso" onClick=${() => apostar(false)}>Vai errar</button>
+    </div>
+  </div>`;
+}
+
+/** O que você apostou, para lembrar enquanto a pergunta corre. */
+function MinhaAposta({ v }) {
+  const a = v.aposta;
+  if (!a || a.souSorteado || a.minha == null) return null;
+  return html`<div class="minha-aposta">Sua aposta: <b>${a.modo === 'aposta' ? `${pontos(a.minha)} pontos` : (a.minha ? 'vai acertar' : 'vai errar')}</b></div>`;
 }
 
 function NumeroDigitado({ aoResponder, unidade }) {
@@ -215,6 +341,17 @@ function Responder({ v }) {
   const responder = (valor, rotulo) => {
     if (acao('responder', { valor })) { vibrar(30); setEnviado(rotulo); }
   };
+  if (v.bomba) return html`<${BombaCel} v=${v} />`;
+  // Três Pistas: o duelo tem várias vezes na mesma pergunta, cada uma com sua chance
+  if (p.tipo === 'pistas' && v.duelo) {
+    return html`<${DueloCel} v=${v} aoResponder=${(valor) => { if (acao('responder', { valor })) vibrar(30); }} />`;
+  }
+  if (!p.participa && v.aposta?.sorteado) {
+    return html`<div class="aviso-cel olhe">
+      <${Avatar} id=${v.aposta.sorteado.personagem} tamanho="24vw" />
+      <b>${v.aposta.sorteado.nome}</b> está respondendo…
+      <${MinhaAposta} v=${v} /></div>`;
+  }
   if (!p.participa) {
     return html`<div class="aviso-cel">${v.desempate ? 'Desempate entre os líderes. Assista na TV!' : 'Você entra na próxima rodada. Assista na TV!'}</div>`;
   }
@@ -225,6 +362,7 @@ function Responder({ v }) {
     case 'multipla': case 'logica': case 'memoria': return html`<${Escolha} aoResponder=${responder} />`;
     case 'vf': return html`<${VF} aoResponder=${responder} />`;
     case 'pistas': return html`<${Texto} aoResponder=${responder} pistaIdx=${p.pistaIdx ?? 0} />`;
+    case 'pensou': return html`<${Texto} aoResponder=${responder} pensou />`;
     case 'ordenar': return html`<${Ordenar} itens=${p.itens} aoResponder=${responder} />`;
     default: return html`<${NumeroDigitado} aoResponder=${responder} unidade=${p.unidade ?? ''} />`;
   }
@@ -236,14 +374,15 @@ function Relogio({ v }) {
   const p = v.pergunta;
   if (p?.restanteMs != null) {
     const e = estado.current;
-    if (e.n !== p.n) { e.n = p.n; e.total = Math.max(1, p.restanteMs); }
+    const vez = `${p.n}-${v.fase}`;
+    if (e.n !== vez) { e.n = vez; e.total = Math.max(1, p.restanteMs); }
     if (e.v !== v.v) { e.v = v.v; e.fim = Date.now() + p.restanteMs; }
   }
   useEffect(() => {
     const t = setInterval(() => setN((n) => n + 1), 200);
     return () => clearInterval(t);
   }, []);
-  if (v.fase !== 'respondendo' || p?.restanteMs == null) return null;
+  if (!['respondendo', 'apostando'].includes(v.fase) || p?.restanteMs == null) return null;
   const e = estado.current;
   const resta = v.pausado ? p.restanteMs : Math.max(0, e.fim - Date.now());
   return html`<div class="relogio-cel"><div style=${`width:${Math.min(100, (resta / e.total) * 100)}%`}></div><span>${Math.ceil(resta / 1000)}</span></div>`;
@@ -252,16 +391,38 @@ function Relogio({ v }) {
 function Resultado({ v }) {
   const r = v.resultado;
   if (!r) return html`<div class="aviso-cel">Olhe a TV…</div>`;
-  const feliz = r.acertou || r.pontos > 0;
-  const classe = feliz ? 'acertou' : r.respondeu ? 'errou' : 'nao';
-  const titulo = r.acertou ? 'Acertou!' : !r.respondeu ? 'Não respondeu' : (v.pergunta?.tipo === 'estimativa' && r.pontos ? 'Chegou perto!' : 'Errou!');
+  const feliz = r.bomba ? !r.bomba.estourouComigo : (r.acertou || r.pontos > 0);
+  const assistiu = (v.duelo && !v.duelo.euJogo) || (r.bomba && !r.bomba.estourouComigo && !r.bomba.passes);
+  const classe = assistiu ? 'nao' : feliz ? 'acertou' : r.respondeu ? 'errou' : 'nao';
+  const tipo = v.pergunta?.tipo;
+  let titulo = r.acertou ? 'Acertou!' : !r.respondeu ? 'Não respondeu' : (tipo === 'estimativa' && r.pontos ? 'Chegou perto!' : 'Errou!');
+  // a própria resposta só aparece quando é diferente da certa
+  let linha = html`${r.minha && !r.acertou ? html`Sua resposta: <b>${r.minha}</b><br />` : ''}Resposta: <b>${r.certo}</b>`;
+  if (r.apostador) {
+    titulo = r.acertou ? 'Acertou a aposta!' : r.respondeu ? 'Errou a aposta!' : 'Não apostou';
+    const nome = v.aposta?.sorteado?.nome ?? 'Quem estava na berlinda';
+    linha = html`${nome} ${r.sorteadoAcertou ? 'acertou' : r.respostaSorteado ? html`respondeu <b>${r.respostaSorteado}</b>` : 'não respondeu'}<br />Resposta: <b>${r.certo}</b>`;
+  } else if (r.bomba) {
+    const bb = r.bomba;
+    titulo = bb.estourouComigo ? '💥 Estourou na sua mão!' : bb.passes ? `Passou o balão ${bb.passes === 1 ? '1 vez' : `${bb.passes} vezes`}!` : bb.quem ? 'Ufa, escapou!' : 'Balão guardado';
+    linha = html`${bb.quem && !bb.estourouComigo ? html`Estourou com <b>${bb.quem}</b><br />` : ''}${r.certo ? html`Resposta: <b>${r.certo}</b>` : ''}`;
+  } else if (v.duelo && !v.duelo.euJogo) {
+    const nomes = v.duelo.jogadores.map((j) => j.nome).join(' × ');
+    titulo = 'Duelo encerrado';
+    linha = html`${nomes}<br />Resposta: <b>${r.certo}</b>`;
+  } else if (tipo === 'pensou') {
+    titulo = !r.respondeu ? 'Não respondeu' : r.iguais ? `Pensou igual a mais ${r.iguais === 1 ? '1 pessoa' : `${r.iguais} pessoas`}!` : 'Ninguém pensou igual a você!';
+    linha = html`Você escreveu: <b>${r.valor ?? '—'}</b>${r.certo ? html`<br />A mais escrita: <b>${r.certo}</b>` : ''}`;
+  }
   return html`<div class=${`resultado ${classe}`}>
-    ${v.eu?.personagem ? html`<img class="reacao" src=${srcPersonagem(v.eu.personagem, feliz ? 'acertou' : 'errou')} alt="" draggable="false" />` : ''}
+    ${v.eu?.personagem && !assistiu ? html`<img class="reacao" src=${srcPersonagem(v.eu.personagem, feliz ? 'acertou' : 'errou')} alt="" draggable="false" />` : ''}
     <div class="res-titulo">${titulo}</div>
-    ${r.pontos ? html`<div class="res-pontos">+${pontos(r.pontos)}</div>` : ''}
+    ${r.pontos > 0 ? html`<div class="res-pontos">+${pontos(r.pontos)}</div>` : ''}
+    ${r.pontos < 0 ? html`<div class="res-pontos perda">−${pontos(-r.pontos)}</div>` : ''}
+    ${r.aposta ? html`<div class="selo">Aposta: ${pontos(r.aposta)}</div>` : ''}
     ${r.maisPerto ? html`<div class="selo">Mais perto de todos!</div>` : ''}
-    ${r.sequencia >= 2 && r.acertou ? html`<div class="selo">🔥 ${r.sequencia} seguidas</div>` : ''}
-    <div class="res-certo">Resposta: <b>${r.certo}</b></div>
+    ${r.sequencia >= 2 && r.acertou && !r.apostador && tipo !== 'pensou' && !r.aposta ? html`<div class="selo">🔥 ${r.sequencia} seguidas</div>` : ''}
+    <div class="res-certo">${linha}</div>
   </div>`;
 }
 
@@ -323,13 +484,33 @@ function Jogo({ v }) {
         <p>${COMO_JOGAR[v.rodada.tipo]}</p>
       </div>`;
       break;
+    case 'apostando': corpo = html`<${Relogio} v=${v} /><${Apostar} v=${v} />`; break;
     case 'lendo':
+      if (v.bomba) {
+        corpo = html`<div class="aviso-cel olhe">
+          <small>Balão ${v.rodada?.pergunta} de ${v.rodada?.perguntas}</small>
+          <div class="olho">🎈</div>
+          ${v.bomba.souDono ? html`<b>O balão começa com você!</b>` : html`<span>Balão novo! Começa com <b>${v.bomba.dono?.nome}</b></span>`}
+        </div>`;
+        break;
+      }
+      if (v.duelo) {
+        const d = v.duelo;
+        corpo = html`<div class="aviso-cel olhe duelo-cel">
+          <small>Pergunta ${v.rodada?.pergunta}</small>
+          <p class="duelo-titulo">${d.euJogo ? 'Você está no duelo!' : 'Duelo das pistas'}</p>
+          <${Dupla} d=${d} />
+          <p>${d.euJogo ? (d.souPrimeiro ? 'Você começa: a 1ª pista é sua.' : `${d.jogadores[0].nome} começa. Se errar, a 2ª pista é sua.`) : 'Olhe para a TV'}</p>
+        </div>`;
+        break;
+      }
       corpo = html`<div class="aviso-cel olhe">
         ${v.desempate ? html`<b>Desempate!</b>` : html`<small>Pergunta ${v.rodada?.pergunta}</small>`}
-        <div class="olho">👀</div>Olhe para a TV
+        <div class="olho">${v.aposta?.souSorteado ? '🔦' : '👀'}</div>${v.aposta?.souSorteado ? 'Você está na berlinda! Olhe a pergunta na TV' : 'Olhe para a TV'}
+        <${MinhaAposta} v=${v} />
       </div>`;
       break;
-    case 'respondendo': corpo = html`<${Relogio} v=${v} /><${Responder} v=${v} />`; break;
+    case 'respondendo': corpo = html`<${Relogio} v=${v} />${v.pergunta?.participa ? html`<${MinhaAposta} v=${v} />` : ''}<${Responder} v=${v} />`; break;
     case 'revelando':
       corpo = v.tv && !v.tv.revelado
         ? html`<div class="aviso-cel olhe suspense"><b>Respostas encerradas!</b><div class="olho">🥁</div>A resposta vai aparecer na TV</div>`

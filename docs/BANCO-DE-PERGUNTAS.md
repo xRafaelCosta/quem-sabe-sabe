@@ -10,7 +10,7 @@ limites de tamanho: `site/js/core/conteudo.js`. Conferência:
 
 | campo | regra |
 |---|---|
-| `id` | `<prefixo>-<categoria>-<nnn>` (prefixos: mc, vf, tp, or, es, lg), único, sequencial por arquivo |
+| `id` | `<prefixo>-<categoria>-<nnn>` (prefixos: mc, vf, tp, or, es, lg, pi, bb), único, sequencial por arquivo |
 | `tipo` | o tipo do arquivo |
 | `categoria` | a categoria do arquivo |
 | `dificuldade` | `facil`, `media` ou `dificil` |
@@ -45,8 +45,26 @@ justificam a ordem, mostrados na revelação, ex.: anos).
 **estimativa** — `enunciado`, `resposta` (número), `unidade` (texto curto, ex.: "km",
 "anos", "" se não houver). Só números consolidados que não mudam com o tempo.
 
-**logica** — próximo da sequência, intruso do grupo ou charada, em múltipla escolha:
-`enunciado`, `alternativas` (4), `correta` (0–3), `explicacao` (1 frase).
+**logica** — sequência, intruso do grupo, dedução, raciocínio com números, charada ou
+pegadinha, em múltipla escolha: `enunciado`, `alternativas` (4), `correta` (0–3),
+`explicacao` (1 frase). Nível de quem gosta de desafio: no máximo ~10% fácil; conta de
+uma operação só ("12 + 89") não serve. As contas fáceis de cabeça já são geradas pelo jogo.
+
+**pensou** (Pensou Igual) — `tema` (ex.: "Algo que se leva à praia") e `grupos`: de 4 a 12
+grupos de respostas que contam como iguais, cada um com o texto mostrado primeiro e as
+variações depois (`[["Protetor solar","protetor","filtro solar"],["Toalha"],...]`).
+Variações só da **mesma** coisa; o jogo junta sozinho o que não estiver cadastrado.
+
+**bomba** (Balão-Bomba) — `enunciado`, `resposta` (inteiro **exato** e indiscutível),
+`min` e `max` (inteiros, a faixa mostrada "Entre MIN e MAX", largura de 20 a 300, a
+resposta longe das pontas e em posições variadas), `unidade` ("" para anos). Ao contrário
+da estimativa, aqui vale ano e número que se sabe de cor: quem não sabe chega lá pelo
+"mais/menos". Uma em cada três perguntas do balão é conta ou charada gerada na hora.
+
+```json
+{"id":"bb-gerais-001","tipo":"bomba","categoria":"gerais","dificuldade":"media",
+ "enunciado":"Quantas teclas tem um piano comum?","resposta":88,"min":50,"max":150,"unidade":"teclas"}
+```
 
 ## Regras de qualidade
 
@@ -83,7 +101,9 @@ justificam a ordem, mostrados na revelação, ex.: anos).
 | pistas | comida 50, ciencia 50, mundo 45, cultura-pop 55, brasil 40, esportes 30, musica 30, tecnologia 20, curiosidades 20, gerais 10 |
 | ordenar | mundo 30, brasil 30, ciencia 30, cultura-pop 15, esportes 15, tecnologia 15, curiosidades 15 |
 | estimativa | brasil 25, mundo 30, ciencia 35, curiosidades 30, esportes 15, comida 15 |
-| logica | gerais 80, portugues 35, curiosidades 35 |
+| logica | gerais 300, portugues 35, curiosidades 35 |
+| pensou | gerais 150 |
+| bomba | gerais 150 |
 
 Cuidado redobrado em **cultura pop, música e esportes**: só fatos consagrados e datados
 (ex.: "Quem venceu a Copa de 2002?"), nunca "atual", "último" ou "mais recente".

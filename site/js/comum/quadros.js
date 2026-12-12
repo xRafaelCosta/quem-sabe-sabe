@@ -4,7 +4,8 @@ import { html } from '../../vendor/preact-htm.js';
 
 /**
  * cores: [escura, principal, destaque]. linhas: o nome do quadro como aparece no logo.
- * musica: o fundo enquanto os jogadores respondem.
+ * musica: o fundo enquanto os jogadores respondem. cenario: a imagem de fundo (padrão: a do
+ * próprio quadro; os quadros novos usam a de outro, com a tinta das suas cores).
  */
 export const QUADROS = {
   lobby: {
@@ -18,7 +19,7 @@ export const QUADROS = {
   },
   pistas: {
     nome: 'Três Pistas', linhas: ['Três', 'Pistas'], icone: 'lupa',
-    slogan: 'Quanto antes você matar a charada, mais vale.',
+    slogan: 'Duelo: uma pista para cada um.',
     cores: ['#0b4f4a', '#19c2a8', '#ffd23f'], musica: 'misterio',
   },
   raciocinio: {
@@ -30,6 +31,26 @@ export const QUADROS = {
     nome: 'V ou F Relâmpago', linhas: ['V ou F', 'Relâmpago'], icone: 'raio',
     slogan: 'Cinco segundos por frase. Sem pensar duas vezes!',
     cores: ['#8a1010', '#ffd60a', '#22c55e'], musica: 'relampago',
+  },
+  pensou: {
+    nome: 'Pensou Igual', linhas: ['Pensou', 'Igual'], icone: 'baloes',
+    slogan: 'Não tem resposta certa: vale pensar igual à turma.',
+    cores: ['#4a1366', '#c084fc', '#facc15'], musica: 'pensando', cenario: 'lobby',
+  },
+  aposta: {
+    nome: 'Aposta', linhas: ['Aposta'], icone: 'ficha',
+    slogan: 'Acertou, ganha o dobro. Errou, perde o que apostou.',
+    cores: ['#0c3b20', '#22c55e', '#facc15'], musica: 'misterio', cenario: 'podio',
+  },
+  berlinda: {
+    nome: 'Na Berlinda', linhas: ['Na', 'Berlinda'], icone: 'holofote',
+    slogan: 'Uma pessoa responde. O resto aposta se ela vai acertar.',
+    cores: ['#1e1b4b', '#f97316', '#fde047'], musica: 'coracao', cenario: 'desempate',
+  },
+  bomba: {
+    nome: 'Balão-Bomba', linhas: ['Balão-', 'Bomba'], icone: 'balao',
+    slogan: 'Acerte o número e passe o balão antes que estoure!',
+    cores: ['#3d0a14', '#ff4d6d', '#ffd23f'], musica: 'relampago', cenario: 'vf',
   },
   desempate: {
     nome: 'Desempate', linhas: ['Desempate'], icone: 'espadas',
@@ -56,6 +77,11 @@ export function quadroDepoisDoFimRodada(partida) {
   return partida.empatadosNoTopo().length ? 'desempate' : 'podio';
 }
 
+/** Imagem de fundo do quadro. */
+export function cenarioDoQuadro(q) {
+  return (QUADROS[q] ?? QUADROS.lobby).cenario ?? (QUADROS[q] ? q : 'lobby');
+}
+
 /** Variáveis de cor do quadro, para pôr no style de um elemento. */
 export function coresQuadro(q) {
   const [q1, q2, qa] = (QUADROS[q] ?? QUADROS.lobby).cores;
@@ -74,6 +100,17 @@ const ICONES = {
     <path d="M50 26 C40 26 33 33 33 42" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".7" /></svg>`,
   espadas: html`<svg viewBox="0 0 100 100"><g transform="rotate(45 50 50)"><path d="M46 2 H54 V66 H46 Z" /><rect x="33" y="64" width="34" height="8" rx="3" /><rect x="46" y="71" width="8" height="20" rx="3" /></g>
     <g transform="rotate(-45 50 50)"><path d="M46 2 H54 V66 H46 Z" /><rect x="33" y="64" width="34" height="8" rx="3" /><rect x="46" y="71" width="8" height="20" rx="3" /></g></svg>`,
+  baloes: html`<svg viewBox="0 0 110 100"><path d="M8 10 H62 A6 6 0 0 1 68 16 V48 A6 6 0 0 1 62 54 H30 L16 68 V54 H8 A6 6 0 0 1 2 48 V16 A6 6 0 0 1 8 10 Z" />
+    <path d="M48 36 H102 A6 6 0 0 1 108 42 V74 A6 6 0 0 1 102 80 H94 V94 L80 80 H48 A6 6 0 0 1 42 74 V42 A6 6 0 0 1 48 36 Z" opacity=".75" />
+    <path d="M62 52 H88 M62 64 H88" stroke="#fff" stroke-width="7" stroke-linecap="round" /></svg>`,
+  ficha: html`<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" /><circle cx="50" cy="50" r="30" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="9 7" opacity=".85" />
+    ${[0, 60, 120, 180, 240, 300].map((a) => html`<rect x="45" y="2" width="10" height="16" rx="2" fill="#fff" opacity=".9" transform=${`rotate(${a} 50 50)`} />`)}
+    <text x="50" y="62" text-anchor="middle" font-size="34" font-weight="900" fill="#fff">$</text></svg>`,
+  holofote: html`<svg viewBox="0 0 100 100"><path d="M38 4 H62 L70 34 H30 Z" /><rect x="26" y="33" width="48" height="9" rx="3" />
+    <path d="M30 44 H70 L96 98 H4 Z" opacity=".35" /><ellipse cx="50" cy="94" rx="40" ry="6" opacity=".5" /></svg>`,
+  balao: html`<svg viewBox="0 0 100 110"><path d="M50 4 C25 4 12 24 12 44 C12 66 32 80 46 84 L42 92 H58 L54 84 C68 80 88 66 88 44 C88 24 75 4 50 4 Z" />
+    <path d="M34 22 C27 28 24 36 24 44" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".6" />
+    <path d="M50 92 C42 98 58 102 50 110" fill="none" stroke="currentColor" stroke-width="4" /></svg>`,
   trofeu: html`<svg viewBox="0 0 100 100"><path d="M27 8 H73 V30 C73 48 63 58 50 60 C37 58 27 48 27 30 Z" />
     <path d="M28 15 H12 C12 33 20 40 31 43 M72 15 H88 C88 33 80 40 69 43" fill="none" stroke="currentColor" stroke-width="7" />
     <rect x="44" y="59" width="12" height="17" /><rect x="31" y="75" width="38" height="10" rx="3" /><rect x="24" y="87" width="52" height="10" rx="3" /></svg>`,

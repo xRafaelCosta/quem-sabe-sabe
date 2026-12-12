@@ -268,5 +268,122 @@
   "enunciado": "Quantos quilômetros tem o Rio São Francisco, da nascente até a foz?",
   "resposta": 2830,
   "unidade": "km"
+ },
+ {
+  "id": "es-brasil-031",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros de altitude tem o Pico da Bandeira, na divisa entre Minas Gerais e Espírito Santo?",
+  "resposta": 2892,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-brasil-032",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros de altura tem o mastro da Ponte Estaiada Octavio Frias de Oliveira, em São Paulo?",
+  "resposta": 138,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-brasil-033",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de altura tem a Torre de TV de Brasília?",
+  "resposta": 224,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-brasil-034",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantas quedas d'água formam as Cataratas do Iguaçu, aproximadamente?",
+  "resposta": 275,
+  "unidade": "quedas"
+ },
+ {
+  "id": "es-brasil-035",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros de altitude tem o Pico do Jaraguá, o ponto mais alto da cidade de São Paulo?",
+  "resposta": 1135,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-brasil-036",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros quadrados tem o estado do Amazonas?",
+  "resposta": 1559000,
+  "unidade": "km²"
+ },
+ {
+  "id": "es-brasil-037",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros de estrada separam São Paulo de Curitiba?",
+  "resposta": 408,
+  "unidade": "km"
+ },
+ {
+  "id": "es-brasil-038",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros acima do nível do mar fica a cidade de Brasília?",
+  "resposta": 1172,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-brasil-039",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros tem a Estrada de Ferro Carajás, entre o Pará e o Maranhão?",
+  "resposta": 892,
+  "unidade": "km"
+ },
+ {
+  "id": "es-brasil-040",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros quadrados tem o estado de São Paulo?",
+  "resposta": 248219,
+  "unidade": "km²"
+ },
+ {
+  "id": "es-brasil-041",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros de altura tem o Edifício Altino Arantes, o antigo prédio do Banespa, em São Paulo?",
+  "resposta": 161,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-brasil-042",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros quadrados tem o estado de Minas Gerais?",
+  "resposta": 586528,
+  "unidade": "km²"
+ },
+ {
+  "id": "es-brasil-043",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros quadrados tem o estado do Rio Grande do Sul?",
+  "resposta": 281707,
+  "unidade": "km²"
  }
 ]

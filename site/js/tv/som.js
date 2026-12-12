@@ -25,6 +25,7 @@ export function iniciarAudio() {
   const AC = window.AudioContext || window.webkitAudioContext;
   if (!AC) return;
   ctx = new AC();
+  ctx.addEventListener?.('statechange', () => window.dispatchEvent(new Event('som-mudou')));
   mestre = ctx.createGain();
   mestre.gain.value = 0.9;
   mestre.connect(ctx.destination);
@@ -37,6 +38,30 @@ export function iniciarAudio() {
   ruido = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate);
   const d = ruido.getChannelData(0);
   for (let i = 0; i < d.length; i += 1) d[i] = Math.random() * 2 - 1;
+}
+
+/**
+ * Toda tecla do controle e todo toque passam por aqui: se a TV travou o som
+ * (Fire TV e afins seguram o áudio até haver um gesto), destrava de novo.
+ */
+export function destravarSom() {
+  if (!ctx) { iniciarAudio(); return; }
+  if (ctx.state !== 'running') ctx.resume().catch(() => {});
+  if (!vozDestravada) destravarVozSistema();
+}
+
+/** Para o aviso na TV: 'ok', 'travado' (precisa de um OK no controle) ou 'sem' (aparelho sem áudio). */
+export function estadoSom() {
+  if (!ctx) return (window.AudioContext || window.webkitAudioContext) ? 'travado' : 'sem';
+  return ctx.state === 'running' ? 'ok' : 'travado';
+}
+
+/** Botão "Testar o som": efeito, música curta e a voz, para conferir tudo de uma vez. */
+export function testarSom() {
+  destravarSom();
+  efeito('jingle-podio');
+  const v = vozDoSistema('Som ligado! Bem-vindos ao Quem Sabe, Sabe!');
+  return { efeitos: estadoSom(), voz: nomeDaVozSistema(), falando: Boolean(v) };
 }
 
 export async function carregarManifesto() {
@@ -162,7 +187,40 @@ const EFEITOS = {
       nota(hz(midi(i < 2 ? 'D3' : 'A#2')), t + x, i < 2 ? 0.3 : 1.1, { tipo: 'sawtooth', vol: 0.18 });
     });
   },
+  'jingle-pensou': (t) => {
+    arpejo(['G4', 'B4', 'D5'], t, 0.1, { tipo: 'triangle', vol: 0.26 });
+    arpejo(['G4', 'B4', 'D5'], t + 0.34, 0.1, { tipo: 'square', vol: 0.1 });
+    nota(hz(midi('G5')), t + 0.68, 0.6, { tipo: 'triangle', vol: 0.26 });
+  },
+  'jingle-aposta': (t) => {
+    [0, 0.07, 0.14, 0.21].forEach((x) => nota(3600, t + x, 0.04, { tipo: 'square', vol: 0.07 }));
+    arpejo(['D5', 'F#5', 'A5', 'D6'], t + 0.3, 0.07, { tipo: 'square', vol: 0.13 });
+    nota(hz(midi('D3')), t + 0.3, 0.6, { tipo: 'triangle', vol: 0.4 });
+  },
+  'jingle-berlinda': (t) => {
+    bumbo(t, canalEfeitos, 0.8);
+    nota(hz(midi('E3')), t, 0.5, { tipo: 'sawtooth', vol: 0.14 });
+    nota(hz(midi('B4')), t + 0.4, 0.8, { tipo: 'triangle', vol: 0.28, deslize: hz(midi('E5')) });
+  },
   'jingle-podio': (t) => arpejo(['G4', 'C5', 'E5', 'G5'], t, 0.09, { tipo: 'square', vol: 0.14 }),
+  'jingle-bomba': (t) => {
+    // sopro enchendo e um estalo no fim
+    nota(220, t, 0.7, { tipo: 'triangle', vol: 0.22, deslize: 660 });
+    chiado(t, 0.6, { vol: 0.06, freq: 2500 });
+    bumbo(t + 0.72, canalEfeitos, 0.9);
+    chiado(t + 0.72, 0.25, { vol: 0.25, freq: 900 });
+  },
+  // Balão-Bomba: o rangido da borracha esticando (tocado mais vezes quanto mais cheio)
+  enche: (t) => nota(380 + Math.random() * 260, t, 0.09, { tipo: 'triangle', vol: 0.09, deslize: 520 + Math.random() * 300 }),
+  // o estouro: pancada grave e ruído largo
+  estouro: (t) => {
+    bumbo(t, canalEfeitos, 1);
+    nota(90, t, 0.35, { tipo: 'sine', vol: 0.5, deslize: 30 });
+    chiado(t, 0.55, { vol: 0.5, freq: 300 });
+    chiado(t + 0.02, 0.25, { vol: 0.3, freq: 3000 });
+  },
+  mais: (t) => arpejo(['C5', 'G5'], t, 0.06, { tipo: 'triangle', vol: 0.2 }),
+  menos: (t) => arpejo(['G5', 'C5'], t, 0.06, { tipo: 'triangle', vol: 0.2 }),
 };
 
 /** Ruído com filtro varrendo do grave ao agudo (o "vush" das vinhetas). */
@@ -330,6 +388,7 @@ let vozSistema;
 let falaDaVez = 0;
 // o Chrome perde o evento 'end' se a fala for recolhida da memória: segura a da vez aqui
 let falaViva = null;
+let vozDestravada = false;
 
 /** Nota de cada voz: português do Brasil primeiro, e as neurais/online antes das antigas. */
 function notaDaVoz(v) {
@@ -370,6 +429,7 @@ export function nomeDaVozSistema() {
 /** O Chrome só libera a fala depois de um clique: fala um nada no clique de abrir. */
 function destravarVozSistema() {
   if (!synth || !vozSistemaLigada) return;
+  vozDestravada = true;
   try {
     const u = new SpeechSynthesisUtterance(' ');
     u.volume = 0;

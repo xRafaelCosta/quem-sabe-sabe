@@ -133,5 +133,122 @@
   "enunciado": "Quantas peças tem um jogo de damas, somando as duas cores?",
   "resposta": 24,
   "unidade": "peças"
+ },
+ {
+  "id": "es-gerais-016",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantas letras tem o alfabeto árabe?",
+  "resposta": 28,
+  "unidade": "letras"
+ },
+ {
+  "id": "es-gerais-017",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantas letras tem o alfabeto hebraico?",
+  "resposta": 22,
+  "unidade": "letras"
+ },
+ {
+  "id": "es-gerais-018",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos anos durou o reinado da rainha Vitória, da Inglaterra?",
+  "resposta": 63,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-019",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos anos viveu Leonardo da Vinci?",
+  "resposta": 67,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-020",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos viveu Albert Einstein?",
+  "resposta": 76,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-021",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos anos viveu Santos Dumont?",
+  "resposta": 59,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-022",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos viveu Wolfgang Amadeus Mozart?",
+  "resposta": 35,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-023",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos anos viveu o pintor Pablo Picasso?",
+  "resposta": 91,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-024",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos anos viveu o escritor Machado de Assis?",
+  "resposta": 69,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-025",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos anos viveu o ator e cineasta Charles Chaplin?",
+  "resposta": 88,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-026",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos anos viveu Walt Disney?",
+  "resposta": 65,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-027",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos anos viveu o dramaturgo William Shakespeare?",
+  "resposta": 52,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-028",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos anos viveu a cientista Marie Curie?",
+  "resposta": 66,
+  "unidade": "anos"
  }
 ]

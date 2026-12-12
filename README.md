@@ -13,9 +13,20 @@ controle (QR code). Roda no navegador: Firestick, smart TV ou notebook ligado na
    rodadas e começa a partida.
 3. A pergunta aparece na TV; cada um responde no seu celular. Até 16 jogadores.
 
-Quadros: Múltipla Escolha, Três Pistas, Raciocínio (ordenar, memória, conta, estimativa,
-lógica) e V ou F Relâmpago. A última rodada vale dobro; empate no topo vai para o
-Desempate por estimativa.
+Quadros: Múltipla Escolha, Três Pistas (duelo de dois), Raciocínio (ordenar, memória,
+conta, estimativa, lógica), V ou F Relâmpago, Pensou Igual, Aposta, Na Berlinda e
+Balão-Bomba. A última rodada vale dobro; empate no topo vai para o Desempate por estimativa.
+
+## Na TV (Fire TV, smart TV)
+
+- **Testar o som**, na tela inicial, toca um efeito e fala uma frase: mostra se os efeitos
+  estão ligados e qual voz em português o aparelho tem. Sem voz em português, o
+  apresentador fala pelo balão.
+- Se a TV segurar o som, o lobby avisa; qualquer tecla do controle destrava.
+- O jogo tenta manter a tela acordada (Wake Lock e um vídeo mudo minúsculo). Se a proteção
+  de tela ainda aparecer, desligue no aparelho. No Fire TV: Configurações › Tela e sons ›
+  Protetor de tela › tempo para iniciar: Nunca (o nome muda um pouco conforme a versão).
+- Para não digitar o endereço toda vez, salve nos favoritos do navegador da TV.
 
 ## Endereços úteis
 

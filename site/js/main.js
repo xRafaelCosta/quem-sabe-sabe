@@ -1,6 +1,6 @@
 // Porta de entrada: com ?s=CODIGO vira controle de celular; sem, mostra a tela
 // inicial (a TV aperta "Abrir o jogo nesta TV").
-import { iniciarAudio } from './tv/som.js';
+import { iniciarAudio, destravarSom, testarSom, estadoSom, nomeDaVozSistema } from './tv/som.js';
 
 const raiz = document.getElementById('app');
 const codigo = (new URLSearchParams(location.search).get('s') || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4);
@@ -21,11 +21,39 @@ async function manterTelaLigada() {
   } catch { /* a TV pode recusar; segue sem */ }
 }
 
+/**
+ * Plano B contra a proteção de tela (Fire TV e TVs que ignoram o Wake Lock):
+ * um vídeo mudo de 16 px rodando em loop num canto. Vídeo tocando = TV acordada.
+ */
+let videoAcordado = null;
+function videoAcordar() {
+  if (!videoAcordado) {
+    const v = document.createElement('video');
+    v.src = 'img/acordado.mp4';
+    v.muted = true;
+    v.loop = true;
+    v.playsInline = true;
+    v.setAttribute('playsinline', '');
+    v.setAttribute('aria-hidden', 'true');
+    v.className = 'video-acordado';
+    document.body.appendChild(v);
+    videoAcordado = v;
+  }
+  videoAcordado.play().catch(() => {});
+}
+
 function abrirTV() {
   iniciarAudio();
   try { document.documentElement.requestFullscreen?.().catch(() => {}); } catch { /* sem tela cheia */ }
   manterTelaLigada();
-  document.addEventListener('visibilitychange', () => { if (!travaTela || travaTela.released) manterTelaLigada(); });
+  videoAcordar();
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState !== 'visible') return;
+    if (!travaTela || travaTela.released) manterTelaLigada();
+    videoAcordar();
+  });
+  // qualquer tecla do controle ou toque destrava o som de novo, se a TV tiver travado
+  ['keydown', 'pointerdown', 'click'].forEach((ev) => window.addEventListener(ev, destravarSom, { passive: true }));
   document.body.classList.add('modo-tv');
   // ?leve=1: TV fraca (Fire TV antigo etc.) corta as animações contínuas mais pesadas
   const leve = new URLSearchParams(location.search);
@@ -39,10 +67,21 @@ function mostrarInicio() {
     <p class="inicio-sub">O jogo de perguntas da sala de casa</p>
     <button id="btn-tv" class="botao grande" autofocus>Abrir o jogo nesta TV</button>
     <button id="btn-cel" class="botao fino">Vou jogar pelo celular</button>
-    <p class="dica">Na TV, aperte o botão do meio do controle.</p>
+    <button id="btn-som" class="botao fino">Testar o som</button>
+    <p id="res-som" class="dica">Na TV, aperte o botão do meio do controle.</p>
   </div>`;
   const btn = document.getElementById('btn-tv');
   btn.addEventListener('click', abrirTV);
+  document.getElementById('btn-som').addEventListener('click', () => {
+    const r = testarSom();
+    // a lista de vozes pode chegar um instante depois: confere de novo
+    const mostrar = (x) => {
+      document.getElementById('res-som').textContent = `${x.efeitos === 'ok' ? 'Efeitos e música: ligados' : 'Efeitos e música: travados (aperte de novo)'} · ${
+        x.voz ? `Voz: ${x.voz}` : 'Sem voz em português neste aparelho (o apresentador fala pelo balão)'}`;
+    };
+    mostrar(r);
+    setTimeout(() => mostrar({ efeitos: estadoSom(), voz: nomeDaVozSistema() }), 1500);
+  });
   document.getElementById('btn-cel').addEventListener('click', () => abrirCelular(null));
   btn.focus();
 }

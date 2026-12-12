@@ -22,8 +22,18 @@ export function textoLeitura(q) {
     case 'logica': case 'memoria': return `${q.enunciado} ${alternativas(q)}`;
     case 'vf': return q.afirmacao;
     case 'pistas': return `O tema é: ${q.tema}.`;
+    case 'pensou': return `${q.tema}. O que a maioria vai escrever?`;
     default: return q.enunciado;
   }
+}
+
+/** Pensou Igual: o que o apresentador diz ao mostrar os grupos. */
+export function textoRevelacaoPensou(grupos = []) {
+  const top = grupos[0];
+  if (!top) return 'Ninguém escreveu nada!';
+  if (top.ids.length < 2) return 'Ninguém pensou igual!';
+  if (grupos[1] && grupos[1].ids.length === top.ids.length) return `Empate entre ${top.rotulo} e ${grupos[1].rotulo}!`;
+  return `A mais escrita foi: ${top.rotulo}!`;
 }
 
 export function textoPista(q, i) {
@@ -39,8 +49,21 @@ export function textoResposta(q) {
     case 'multipla': case 'logica': case 'memoria': return q.alternativas[q.correta];
     case 'vf': return q.verdadeiro ? 'Verdadeiro' : 'Falso';
     case 'pistas': return q.resposta;
+    case 'pensou': return q.grupos?.[0]?.[0] ?? '';
     case 'ordenar': return q.itens.join(', ');
     default: return `${formatarNumero(q.resposta)}${q.unidade ? ` ${q.unidade}` : ''}`;
+  }
+}
+
+/** O que um jogador respondeu, em texto curto (revelação no celular e na TV). */
+export function textoValor(q, valor) {
+  if (valor == null) return '';
+  switch (q.tipo) {
+    case 'multipla': case 'logica': case 'memoria': return `${LETRAS[valor]} · ${q.alternativas[valor]}`;
+    case 'vf': return valor ? 'Verdadeiro' : 'Falso';
+    case 'pistas': case 'pensou': return String(valor);
+    case 'ordenar': return valor.map((i) => q.itens[i]).join(', ');
+    default: return `${formatarNumero(valor)}${q.unidade ? ` ${q.unidade}` : ''}`;
   }
 }
 
@@ -57,7 +80,8 @@ export function textoRevelacao(q) {
 export function trechosDaPergunta(q) {
   const t = [{ chave: chaveAudio(q), texto: textoLeitura(q) }];
   if (q.tipo === 'pistas') q.pistas.forEach((_, i) => t.push({ chave: chaveAudio(q, `p${i + 1}`), texto: textoPista(q, i) }));
-  if (q.tipo !== 'vf' || !q.verdadeiro) t.push({ chave: chaveAudio(q, 'r'), texto: textoRevelacao(q) });
+  // no Pensou Igual a revelação depende do que a turma escreveu (voz do sistema)
+  if (q.tipo !== 'pensou' && (q.tipo !== 'vf' || !q.verdadeiro)) t.push({ chave: chaveAudio(q, 'r'), texto: textoRevelacao(q) });
   return t;
 }
 

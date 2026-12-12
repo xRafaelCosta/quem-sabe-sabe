@@ -2,15 +2,25 @@
 // Puro: não usa relógio nem DOM — quem chama passa `agora` (ms). A TV decide o ritmo
 // (voz, animações) e chama avancar/abrirRespostas; tique() fecha por tempo.
 //
-// Fases: lobby → aberturaRodada → lendo → respondendo → revelando → (ranking →) lendo ...
+// Fases: lobby → aberturaRodada → (apostando →) lendo → respondendo → revelando → (ranking →) ...
 //        → fimRodada → aberturaRodada ... → (desempate: lendo/respondendo/revelando) → podio
+// "apostando" só existe na Aposta (cada um escolhe quanto arrisca) e na Berlinda (os outros
+// apostam se o sorteado vai acertar).
+// Três Pistas é um duelo: dois jogadores por pergunta, uma pista e uma chance por vez.
+// Errou (ou o tempo acabou), a próxima pista vai para o outro: 1ª pista A, 2ª B, 3ª A.
+// Balão-Bomba: cada "pergunta" da rodada é um balão com uma fila de perguntas de número.
+// Quem está com o balão chuta até acertar o valor exato (o jogo diz "mais" ou "menos");
+// acertou, o balão passa para o próximo com outra pergunta. O pavio é sorteado e secreto:
+// quando acaba, o balão estoura e quem está com ele perde pontos.
 import { IDS_PERSONAGENS } from './personagens.js';
-import { configDoPacote, normalizarConfig, tempoRespostaMs, tempoPistaMs } from './config.js';
+import { configDoPacote, normalizarConfig, tempoRespostaMs, tempoApostaMs, pavioMs } from './config.js';
 import { montarRodadas, perguntaDesempate } from './selecao.js';
-import { confereTexto, lerNumero, ordemCerta } from './respostas.js';
+import { confereTexto, lerNumero, ordemCerta, agruparRespostas } from './respostas.js';
 import {
   PONTOS, pontosVelocidade, bonusSequencia, pontosPistas, pontosVF, pontosEstimativa, erroRelativo,
+  opcoesAposta, resultadoAposta, pontosPensou, perdaEstouro,
 } from './pontuacao.js';
+import { embaralhar } from './aleatorio.js';
 
 export const MAX_JOGADORES = 16;
 export const TAMANHO_NOME = 14;
@@ -42,6 +52,16 @@ export class Partida {
     this.desempate = null;
     this.pausa = null;
     this.numeroPergunta = 0;
+    this.apostas = new Map();
+    this.sorteado = null;
+    this.filaBerlinda = [];
+    this.ultimoSorteado = null;
+    this.duracao = null;
+    this.duelo = null;
+    this.ordemDuelo = [];
+    this.bomba = null;
+    this.ordemBomba = [];
+    this.vezBomba = 0;
     this.versao = 0;
   }
 
@@ -57,10 +77,35 @@ export class Partida {
 
   get rodada() { return this.rodadas[this.rodadaIdx] ?? null; }
 
-  /** Quem pode responder a pergunta atual. */
+  /** Tipo da rodada que manda nas regras agora (o desempate tem regra própria). */
+  get modo() {
+    return this.desempate ? null : (this.rodada?.tipo ?? null);
+  }
+
+  ativos() {
+    return this.ordem.filter((id) => this.jogadores.get(id).ativo);
+  }
+
+  /** Quem joga a pergunta atual (na Berlinda, só o sorteado; nas Três Pistas, os dois do duelo). */
   participantes() {
     if (this.desempate) return this.desempate.ids.slice();
-    return this.ordem.filter((id) => this.jogadores.get(id).ativo);
+    if (this.duelo) return this.duelo.ids.slice();
+    if (this.bomba) return this.bomba.dono ? [this.bomba.dono] : [];
+    if (this.sorteado) return [this.sorteado];
+    return this.ativos();
+  }
+
+  /** Três Pistas: de quem é a vez de responder (a pista atual é dele). */
+  get daVez() {
+    const d = this.duelo;
+    return d ? d.ids[d.vez % d.ids.length] : null;
+  }
+
+  /** Quem aposta antes da pergunta: na Aposta todos; na Berlinda todos menos o sorteado. */
+  apostadores() {
+    if (this.modo === 'aposta') return this.ativos();
+    if (this.modo === 'berlinda' && this.sorteado) return this.ativos().filter((id) => id !== this.sorteado);
+    return [];
   }
 
   personagensLivres(excetoId = null) {
@@ -164,13 +209,15 @@ export class Partida {
       const j = this.jogadores.get(x);
       if (!j.personagem) j.personagem = this.personagensLivres(x)[0] ?? null;
     }
-    const { rodadas, usadas } = montarRodadas(this.config, this.banco, this.historico, this.rng);
+    const { rodadas, usadas } = montarRodadas(this.config, this.banco, this.historico, this.rng, conectados.length);
     if (!rodadas.length) return { ok: false, erro: 'banco-vazio' };
     this.rodadas = rodadas;
     this.usadas = usadas;
     this.rodadaIdx = 0;
     this.perguntaIdx = -1;
     this.numeroPergunta = 0;
+    this.filaBerlinda = [];
+    this.ultimoSorteado = null;
     this.ativarTodos();
     this.fase = 'aberturaRodada';
     this.mudou();
@@ -194,7 +241,143 @@ export class Partida {
     this.prazo = null;
     this.pistaIdx = 0;
     this.numeroPergunta += 1;
+    this.apostas = new Map();
+    this.sorteado = null;
+    this.duracao = null;
+    this.duelo = null;
+    this.bomba = null;
+    if (this.modo === 'berlinda') this.sorteado = this.sortearBerlinda();
+    if (pergunta.tipo === 'bomba') {
+      this.bomba = this.montarBalao(pergunta);
+      this.marcarBomba();
+    }
+    if (this.modo === 'pistas' && pergunta.tipo === 'pistas') this.duelo = this.montarDuelo();
+    const aposta = this.modo === 'aposta' || (this.modo === 'berlinda' && this.sorteado);
+    this.fase = aposta && this.apostadores().length ? 'apostando' : 'lendo';
+  }
+
+  /** Na Berlinda todo mundo vai uma vez antes de alguém repetir (e nunca duas seguidas). */
+  sortearBerlinda() {
+    const candidatos = this.ativos().filter((id) => this.jogadores.get(id).conectado);
+    if (!candidatos.length) return null;
+    this.filaBerlinda = this.filaBerlinda.filter((id) => candidatos.includes(id));
+    if (!this.filaBerlinda.length) {
+      this.filaBerlinda = embaralhar(candidatos, this.rng);
+      if (this.filaBerlinda.length > 1 && this.filaBerlinda[0] === this.ultimoSorteado) {
+        this.filaBerlinda.push(this.filaBerlinda.shift());
+      }
+    }
+    this.ultimoSorteado = this.filaBerlinda.shift();
+    return this.ultimoSorteado;
+  }
+
+  /**
+   * Três Pistas: a dupla da pergunta. A ordem é sorteada no início da rodada; na pergunta i
+   * começa o i-ésimo da ordem, então cada um começa o mesmo número de vezes (é o justo:
+   * quem começa tem duas das três pistas). O adversário gira a cada volta.
+   */
+  montarDuelo() {
+    const conectados = this.ativos().filter((id) => this.jogadores.get(id).conectado);
+    if (!conectados.length) return null;
+    const i = Math.max(0, this.perguntaIdx);
+    if (i === 0 || !this.ordemDuelo.length) this.ordemDuelo = embaralhar(conectados, this.rng);
+    const ordem = this.ordemDuelo;
+    const n = ordem.length;
+    let a = ordem[i % n];
+    let b = n > 1 ? ordem[(i % n + 1 + (Math.floor(i / n) % (n - 1))) % n] : null;
+    // quem caiu é trocado por alguém que está na sala
+    const reserva = conectados.filter((id) => id !== a && id !== b);
+    if (!conectados.includes(a)) a = reserva.shift() ?? null;
+    if (!a) { a = b; b = null; }
+    if (b && (!conectados.includes(b) || b === a)) b = reserva.find((id) => id !== a) ?? null;
+    if (!b && n > 1) b = conectados.find((id) => id !== a) ?? null;
+    return { ids: [a, b].filter(Boolean), vez: 0, tentativas: [] };
+  }
+
+  /** Balão-Bomba: o balão novo começa com quem vem depois de quem ficou com o anterior. */
+  montarBalao(balao) {
+    if (this.perguntaIdx <= 0 || !this.ordemBomba.length) {
+      this.ordemBomba = embaralhar(this.ativos().filter((id) => this.jogadores.get(id).conectado), this.rng);
+      this.vezBomba = 0;
+    }
+    return { fila: balao.fila, qIdx: 0, dono: this.proximoDono(), chutes: [], passes: [], estouraEm: null, inicio: null };
+  }
+
+  /** O próximo da roda que está na sala (pula quem caiu). */
+  proximoDono() {
+    const ordem = this.ordemBomba;
+    for (let k = 0; k < ordem.length; k += 1) {
+      const i = (this.vezBomba + k) % ordem.length;
+      const j = this.jogadores.get(ordem[i]);
+      if (j?.conectado && j.ativo) {
+        this.vezBomba = i + 1;
+        return ordem[i];
+      }
+    }
+    return null;
+  }
+
+  /** A pergunta que está com o balão agora. */
+  get perguntaBomba() {
+    const b = this.bomba;
+    return b ? b.fila[b.qIdx % b.fila.length] : null;
+  }
+
+  /** Quem pega o balão depois do dono atual (para o celular avisar "você é o próximo"). */
+  get proximoDaBomba() {
+    const ordem = this.ordemBomba;
+    for (let k = 0; k < ordem.length; k += 1) {
+      const id = ordem[(this.vezBomba + k) % ordem.length];
+      const j = this.jogadores.get(id);
+      if (j?.conectado && j.ativo) return id;
+    }
+    return null;
+  }
+
+  // ------------------------------------------------------------ apostas
+
+  /** Valores que o jogador pode apostar agora (Aposta). */
+  opcoesDe(id) {
+    return opcoesAposta(this.jogadores.get(id)?.pontos ?? 0);
+  }
+
+  abrirApostas(agora) {
+    if (this.fase !== 'apostando' || this.prazo != null) return false;
+    this.duracao = tempoApostaMs(this.config.tempo);
+    this.prazo = agora + this.duracao;
+    this.mudou();
+    return true;
+  }
+
+  /** Aposta: um dos valores oferecidos. Berlinda: true (vai acertar) ou false (vai errar). */
+  apostar(id, valor) {
+    if (this.fase !== 'apostando' || this.pausa) return { ok: false, erro: 'fora-de-hora' };
+    if (!this.apostadores().includes(id)) return { ok: false, erro: 'nao-participa' };
+    if (this.apostas.has(id)) return { ok: false, erro: 'ja-apostou' };
+    if (this.modo === 'aposta' && !this.opcoesDe(id).includes(valor)) return { ok: false, erro: 'invalido' };
+    if (this.modo === 'berlinda' && typeof valor !== 'boolean') return { ok: false, erro: 'invalido' };
+    this.apostas.set(id, valor);
+    this.mudou();
+    const todos = this.apostadores()
+      .filter((x) => this.jogadores.get(x).conectado)
+      .every((x) => this.apostas.has(x));
+    if (todos) this.fecharApostas();
+    return { ok: true, fechou: todos };
+  }
+
+  /** Acabou o tempo de apostar: quem não apostou na Aposta fica com a menor. */
+  fecharApostas() {
+    if (this.fase !== 'apostando') return false;
+    if (this.modo === 'aposta') {
+      for (const id of this.apostadores()) {
+        if (!this.apostas.has(id) && this.jogadores.get(id).conectado) this.apostas.set(id, this.opcoesDe(id)[0]);
+      }
+    }
+    this.prazo = null;
+    this.duracao = null;
     this.fase = 'lendo';
+    this.mudou();
+    return true;
   }
 
   limiteMs() {
@@ -203,10 +386,98 @@ export class Partida {
 
   abrirRespostas(agora) {
     if (this.fase !== 'lendo') return false;
+    if (this.bomba) return this.acenderPavio(agora);
     this.abertura = agora;
-    this.prazo = agora + this.limiteMs();
+    this.duracao = this.limiteMs();
+    this.prazo = agora + this.duracao;
     this.pistaIdx = 0;
+    if (this.duelo) this.duelo.vez = 0;
     this.fase = 'respondendo';
+    this.mudou();
+    return true;
+  }
+
+  /** Balão-Bomba: começa a encher. Sem prazo visível: o pavio fica só aqui. */
+  acenderPavio(agora) {
+    const rank = this.ranking().map((j) => j.id);
+    for (const j of this.jogadores.values()) {
+      const i = rank.indexOf(j.id);
+      j.posicaoAntes = i === -1 ? null : i;
+    }
+    this.abertura = agora;
+    this.prazo = null;
+    this.duracao = null;
+    this.bomba.inicio = agora;
+    this.bomba.estouraEm = agora + pavioMs(this.config.tempo, this.rng);
+    this.fase = 'respondendo';
+    this.mudou();
+    return true;
+  }
+
+  /** Balão-Bomba: um chute. Exato passa o balão (e vale ponto); senão diz "mais" ou "menos". */
+  /** Só a pergunta do balão que chegou à tela entra no histórico (a fila tem sobra). */
+  marcarBomba() {
+    const q = this.perguntaBomba;
+    if (q?.id && q.id.startsWith('bb-') && !this.usadas.includes(q.id)) this.usadas.push(q.id);
+  }
+
+  responderBomba(id, valor, agora) {
+    const b = this.bomba;
+    if (id !== b.dono) return { ok: false, erro: 'nao-e-sua-vez' };
+    const n = lerNumero(valor);
+    if (n == null) return { ok: false, erro: 'invalido' };
+    const q = this.perguntaBomba;
+    if (n === q.resposta) {
+      const pontos = PONTOS.bombaAcerto * (this.rodada?.dobro ? 2 : 1);
+      this.jogadores.get(id).pontos += pontos;
+      b.passes.push({ id, pergunta: q.enunciado, resposta: q.resposta, chutes: b.chutes.length + 1, pontos, ms: agora - (b.desde ?? b.inicio) });
+      b.qIdx += 1;
+      b.chutes = [];
+      b.desde = agora;
+      b.dono = this.proximoDono();
+      this.marcarBomba();
+      this.mudou();
+      return { ok: true, acertou: true };
+    }
+    const dica = n < q.resposta ? 'mais' : 'menos';
+    b.chutes.push({ valor: n, dica });
+    this.mudou();
+    return { ok: true, acertou: false, dica };
+  }
+
+  /** Balão-Bomba: acabou o pavio (ou o diretor pulou, sem castigo). */
+  estourar(comPerda) {
+    const b = this.bomba;
+    const q = this.perguntaBomba;
+    const dono = b.dono ? this.jogadores.get(b.dono) : null;
+    const perda = comPerda && dono ? perdaEstouro(dono.pontos, this.rodada?.dobro) : 0;
+    if (dono) dono.pontos -= perda;
+    const porJogador = {};
+    for (const p of b.passes) {
+      const r = porJogador[p.id] ?? (porJogador[p.id] = { respondeu: true, acertou: true, pontos: 0, passes: 0 });
+      r.pontos += p.pontos;
+      r.passes += 1;
+    }
+    if (dono) {
+      const r = porJogador[dono.id] ?? (porJogador[dono.id] = { respondeu: b.chutes.length > 0, acertou: false, pontos: 0, passes: 0 });
+      r.pontos -= perda;
+      r.estourou = comPerda;
+      r.valor = b.chutes.length ? b.chutes[b.chutes.length - 1].valor : null;
+    }
+    this.resultado = {
+      porJogador, distribuicao: null, maisPerto: [], berlinda: null,
+      bomba: {
+        estourou: comPerda ? (dono?.id ?? null) : null,
+        dono: dono?.id ?? null,
+        perda,
+        pergunta: q ? { enunciado: q.enunciado, resposta: q.resposta, unidade: q.unidade ?? '' } : null,
+        chutes: b.chutes.slice(),
+        passes: b.passes.slice(),
+      },
+    };
+    this.prazo = null;
+    this.duracao = null;
+    this.fase = 'revelando';
     this.mudou();
     return true;
   }
@@ -216,7 +487,7 @@ export class Partida {
     const q = this.pergunta;
     if (ESCOLHA.has(q.tipo)) return Number.isInteger(valor) && valor >= 0 && valor <= 3 ? valor : undefined;
     if (q.tipo === 'vf') return typeof valor === 'boolean' ? valor : undefined;
-    if (q.tipo === 'pistas') {
+    if (q.tipo === 'pistas' || q.tipo === 'pensou') {
       const s = String(valor ?? '').trim().slice(0, 40);
       return s ? s : undefined;
     }
@@ -236,6 +507,8 @@ export class Partida {
   responder(id, valor, agora) {
     if (this.fase !== 'respondendo' || this.pausa) return { ok: false, erro: 'fora-de-hora' };
     if (!this.participantes().includes(id)) return { ok: false, erro: 'nao-participa' };
+    if (this.duelo) return this.responderDuelo(id, valor, agora);
+    if (this.bomba) return this.responderBomba(id, valor, agora);
     if (this.respostas.has(id)) return { ok: false, erro: 'ja-respondeu' };
     const v = this.lerValor(valor);
     if (v === undefined) return { ok: false, erro: 'invalido' };
@@ -248,16 +521,61 @@ export class Partida {
     return { ok: true, fechou: todos };
   }
 
-  /** Chamar a cada ~200 ms na TV: revela pistas e fecha quando acaba o tempo. */
+  /** Três Pistas: só quem está na vez responde, uma chance por pista. */
+  responderDuelo(id, valor, agora) {
+    if (id !== this.daVez) return { ok: false, erro: 'nao-e-sua-vez' };
+    const v = this.lerValor(valor);
+    if (v === undefined) return { ok: false, erro: 'invalido' };
+    const q = this.pergunta;
+    const acertou = confereTexto(v, [q.resposta, ...(q.aceitas ?? [])]);
+    this.duelo.tentativas.push({ id, valor: v, pista: this.duelo.vez, acertou });
+    if (acertou) this.fecharRespostas(agora);
+    else this.proximaVez(agora);
+    return { ok: true, acertou, fechou: this.fase === 'revelando' };
+  }
+
+  /** Errou ou acabou o tempo: a próxima pista vai para o outro (depois da 3ª, acabou). */
+  proximaVez(agora) {
+    const d = this.duelo;
+    if (d.vez >= 2) { this.fecharRespostas(agora); return; }
+    d.vez += 1;
+    this.pistaIdx = d.vez;
+    this.abertura = agora;
+    this.prazo = agora + this.duracao;
+    this.mudou();
+  }
+
+  /** Chamar a cada ~200 ms na TV: fecha quando acaba o tempo (no duelo, passa a vez). */
   tique(agora) {
-    if (this.fase !== 'respondendo' || this.pausa) return false;
-    let mudou = false;
-    if (this.pergunta.tipo === 'pistas') {
-      const idx = Math.min(2, Math.floor((agora - this.abertura) / tempoPistaMs(this.config.tempo)));
-      if (idx !== this.pistaIdx) { this.pistaIdx = idx; this.mudou(); mudou = true; }
+    if (this.pausa) return false;
+    if (this.fase === 'apostando') {
+      if (this.prazo == null || agora < this.prazo) return false;
+      return this.fecharApostas();
     }
-    if (agora >= this.prazo) { this.fecharRespostas(agora); mudou = true; }
-    return mudou;
+    if (this.fase !== 'respondendo') return false;
+    if (this.bomba) {
+      const b = this.bomba;
+      if (agora >= b.estouraEm) return this.estourar(true);
+      // quem está com o balão caiu: passa para o próximo, sem ponto
+      if (b.dono && !this.jogadores.get(b.dono).conectado) {
+        b.dono = this.proximoDono();
+        b.chutes = [];
+        b.qIdx += 1;
+        b.desde = agora;
+        this.marcarBomba();
+        this.mudou();
+        return true;
+      }
+      return false;
+    }
+    if (agora < this.prazo) return false;
+    if (this.duelo) {
+      this.duelo.tentativas.push({ id: this.daVez, valor: null, pista: this.duelo.vez, acertou: false });
+      this.proximaVez(agora);
+    } else {
+      this.fecharRespostas(agora);
+    }
+    return true;
   }
 
   avaliar(r) {
@@ -287,9 +605,17 @@ export class Partida {
 
   fecharRespostas(agora) {
     if (this.fase !== 'respondendo') return false;
+    if (this.bomba) return this.estourar(false); // o diretor pulou: acaba o balão sem castigo
     const q = this.pergunta;
     const ids = this.participantes();
     const rank = this.ranking().map((j) => j.id);
+    for (const j of this.jogadores.values()) {
+      const i = rank.indexOf(j.id);
+      j.posicaoAntes = i === -1 ? null : i;
+    }
+    if (q.tipo === 'pensou' && !this.desempate) return this.fecharPensou(ids);
+    if (this.duelo) return this.fecharDuelo();
+    const modo = this.modo;
     const porJogador = {};
 
     // mais perto na estimativa (quem respondeu)
@@ -312,6 +638,10 @@ export class Partida {
       let pontos = 0;
       if (this.desempate) {
         pontos = 0;
+      } else if (modo === 'aposta') {
+        pontos = resultadoAposta(this.apostas.get(id) ?? 0, acertou, j.pontos);
+      } else if (modo === 'berlinda') {
+        pontos = acertou ? PONTOS.berlindaSorteado : 0;
       } else if (q.tipo === 'vf') {
         j.sequenciaVF = acertou ? j.sequenciaVF + 1 : 0;
         pontos = acertou ? pontosVF(j.sequenciaVF) : 0;
@@ -324,7 +654,6 @@ export class Partida {
         pontos = acertou ? base + bonusSequencia(j.sequencia) : 0;
       }
       if (this.rodada?.dobro && !this.desempate) pontos *= 2;
-      j.posicaoAntes = rank.indexOf(id);
       j.pontos += pontos;
       porJogador[id] = {
         respondeu: Boolean(r),
@@ -335,7 +664,28 @@ export class Partida {
         pontos,
         maisPerto: maisPerto.includes(id),
         sequencia: q.tipo === 'vf' ? j.sequenciaVF : j.sequencia,
+        aposta: modo === 'aposta' ? (this.apostas.get(id) ?? 0) : null,
       };
+    }
+
+    // Berlinda: quem apostou no que aconteceu com o sorteado ganha
+    let berlinda = null;
+    if (modo === 'berlinda' && this.sorteado) {
+      const acertouSorteado = porJogador[this.sorteado]?.acertou ?? false;
+      berlinda = { sorteado: this.sorteado, acertou: acertouSorteado, fe: [], duvida: [] };
+      for (const id of this.apostadores()) {
+        const j = this.jogadores.get(id);
+        const palpite = this.apostas.has(id) ? this.apostas.get(id) : null;
+        if (palpite === true) berlinda.fe.push(id);
+        if (palpite === false) berlinda.duvida.push(id);
+        const ganhou = palpite === acertouSorteado;
+        let pontos = ganhou ? PONTOS.berlindaAposta : 0;
+        if (this.rodada?.dobro) pontos *= 2;
+        j.pontos += pontos;
+        porJogador[id] = {
+          respondeu: palpite != null, valor: palpite, apostador: true, acertou: ganhou, pontos, sequencia: j.sequencia,
+        };
+      }
     }
 
     let distribuicao = null;
@@ -343,8 +693,70 @@ export class Partida {
       distribuicao = q.tipo === 'vf' ? { true: 0, false: 0 } : [0, 0, 0, 0];
       for (const r of this.respostas.values()) distribuicao[r.valor] += 1;
     }
-    this.resultado = { porJogador, distribuicao, maisPerto };
+    this.resultado = { porJogador, distribuicao, maisPerto, berlinda };
     this.prazo = null;
+    this.duracao = null;
+    this.fase = 'revelando';
+    this.mudou();
+    return true;
+  }
+
+  /** Pensou Igual: junta as respostas iguais; vale mais quanto mais gente escreveu o mesmo. */
+  fecharPensou(ids) {
+    const q = this.pergunta;
+    const respostas = ids.filter((id) => this.respostas.has(id)).map((id) => ({ id, texto: this.respostas.get(id).valor }));
+    const grupos = agruparRespostas(respostas, q.grupos ?? []);
+    const porJogador = {};
+    for (const id of ids) {
+      const j = this.jogadores.get(id);
+      const r = this.respostas.get(id);
+      const g = grupos.find((x) => x.ids.includes(id));
+      const iguais = g ? g.ids.length - 1 : 0;
+      let pontos = r ? pontosPensou(iguais, ids.length - 1, g?.conhecido) : 0;
+      if (this.rodada?.dobro) pontos *= 2;
+      j.pontos += pontos;
+      porJogador[id] = {
+        respondeu: Boolean(r), valor: r ? r.valor : null, ms: r ? r.ms : null,
+        grupo: g?.rotulo ?? null, iguais, acertou: pontos > 0, pontos, sequencia: j.sequencia,
+      };
+    }
+    this.resultado = { porJogador, grupos, distribuicao: null, maisPerto: [], berlinda: null };
+    this.prazo = null;
+    this.duracao = null;
+    this.fase = 'revelando';
+    this.mudou();
+    return true;
+  }
+
+  /** Três Pistas: só quem acertou pontua, e vale pela pista em que acertou. */
+  fecharDuelo() {
+    const d = this.duelo;
+    const certa = d.tentativas.find((t) => t.acertou) ?? null;
+    const porJogador = {};
+    for (const id of d.ids) {
+      const j = this.jogadores.get(id);
+      const minhas = d.tentativas.filter((t) => t.id === id);
+      const ultima = minhas.filter((t) => t.valor != null).pop();
+      const acertou = certa?.id === id;
+      let pontos = acertou ? pontosPistas(certa.pista) : 0;
+      if (this.rodada?.dobro) pontos *= 2;
+      j.pontos += pontos;
+      porJogador[id] = {
+        respondeu: Boolean(ultima),
+        valor: acertou ? certa.valor : (ultima?.valor ?? null),
+        pistaIdx: acertou ? certa.pista : null,
+        acertou,
+        pontos,
+        sequencia: j.sequencia,
+        tentativas: minhas.map((t) => t.valor),
+      };
+    }
+    this.resultado = {
+      porJogador, distribuicao: null, maisPerto: [], berlinda: null,
+      duelo: { ids: d.ids.slice(), tentativas: d.tentativas.map((t) => ({ ...t })), vencedor: certa?.id ?? null, pista: certa?.pista ?? null },
+    };
+    this.prazo = null;
+    this.duracao = null;
     this.fase = 'revelando';
     this.mudou();
     return true;
@@ -375,6 +787,12 @@ export class Partida {
         if (this.rodadaIdx < this.rodadas.length - 1) {
           this.rodadaIdx += 1;
           this.perguntaIdx = -1;
+          this.sorteado = null;
+          this.filaBerlinda = [];
+          this.duelo = null;
+          this.ordemDuelo = [];
+          this.bomba = null;
+          this.ordemBomba = [];
           this.ativarTodos();
           this.fase = 'aberturaRodada';
         } else {
@@ -400,6 +818,7 @@ export class Partida {
     const empatados = this.empatadosNoTopo();
     if (empatados.length) {
       const usadasAgora = new Set(this.usadas);
+      this.sorteado = null;
       this.desempate = { ids: empatados, ordem: null };
       const q = perguntaDesempate(this.banco, this.historico, usadasAgora, this.rng);
       if (q.id) this.usadas.push(q.id);
@@ -414,6 +833,7 @@ export class Partida {
   pular(id, agora) {
     if (id !== this.diretor) return { ok: false, erro: 'nao-pode' };
     if (this.pausa) this.retomar(id, agora);
+    if (this.fase === 'apostando') return { ok: this.fecharApostas() };
     if (this.fase === 'lendo') this.abrirRespostas(agora);
     if (this.fase === 'respondendo') { this.fecharRespostas(agora); return { ok: true }; }
     return { ok: this.avancar() };
@@ -431,6 +851,11 @@ export class Partida {
     const delta = agora - this.pausa.inicio;
     if (this.abertura != null) this.abertura += delta;
     if (this.prazo != null) this.prazo += delta;
+    if (this.bomba?.estouraEm != null) {
+      this.bomba.estouraEm += delta;
+      this.bomba.inicio += delta;
+      if (this.bomba.desde != null) this.bomba.desde += delta;
+    }
     this.pausa = null;
     this.mudou();
     return { ok: true };
@@ -456,6 +881,8 @@ export class Partida {
       fase: 'lobby', rodadas: [], usadas: [], rodadaIdx: -1, perguntaIdx: -1, pergunta: null,
       respostas: new Map(), resultado: null, abertura: null, prazo: null, pistaIdx: 0,
       desempate: null, pausa: null, numeroPergunta: 0,
+      apostas: new Map(), sorteado: null, filaBerlinda: [], ultimoSorteado: null, duracao: null,
+      duelo: null, ordemDuelo: [], bomba: null, ordemBomba: [], vezBomba: 0,
     });
     this.mudou();
     return { ok: true };

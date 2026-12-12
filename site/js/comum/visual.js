@@ -106,8 +106,12 @@ export function ordinal(n) {
 
 export const COMO_JOGAR = {
   multipla: 'Leia a pergunta na TV e toque a letra certa no celular. Quanto mais rápido, mais pontos.',
-  pistas: 'As pistas aparecem uma a uma. Digite o palpite no celular: uma chance só, e quem acerta com menos pistas ganha mais.',
+  pistas: 'Duelo de dois por pergunta. A 1ª pista é de um: errou, a 2ª vai para o outro, e a 3ª volta. Quem acerta com menos pistas ganha mais.',
   raciocinio: 'Ordenar, memória, conta, estimativa e lógica. Cada pergunta diz como responder.',
   vf: 'Cinco segundos por frase: verdadeiro ou falso? Acertos seguidos multiplicam os pontos.',
+  pensou: 'A TV mostra um tema e você digita o que a maioria vai escrever. Quanto mais gente escrever igual a você, mais pontos.',
+  aposta: 'Antes de cada pergunta você vê o tema e escolhe quanto apostar. Acertou, ganha o dobro; errou, perde a aposta.',
+  bomba: 'O balão passa de mão em mão. Com ele, você chuta o número até acertar em cheio: o jogo diz se é mais ou menos. Acertou, passa adiante (+300). Estourou na sua mão, perde 600!',
+  berlinda: 'Cada pessoa vai para a berlinda e responde sozinha. Os outros apostam se ela vai acertar ou errar: quem adivinhar ganha 500, e ela ganha 1000 se acertar.',
 };
 

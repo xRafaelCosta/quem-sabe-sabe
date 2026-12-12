@@ -268,5 +268,131 @@
   "enunciado": "Quantos metros de altitude tem o Monte Elbrus, no Cáucaso, na Rússia?",
   "resposta": 5642,
   "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-031",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de altitude tem o Monte Everest?",
+  "resposta": 8849,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-032",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de altura tem a Torre Eiffel, contando a antena?",
+  "resposta": 330,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-033",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos degraus tem a Torre Eiffel, do chão ao topo?",
+  "resposta": 1665,
+  "unidade": "degraus"
+ },
+ {
+  "id": "es-mundo-034",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros de comprimento tem a Grande Barreira de Corais, na Austrália?",
+  "resposta": 2300,
+  "unidade": "km"
+ },
+ {
+  "id": "es-mundo-035",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros de profundidade tem, no máximo, o Lago Baikal, na Rússia?",
+  "resposta": 1642,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-036",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros de altitude tem o K2, a segunda maior montanha do mundo?",
+  "resposta": 8611,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-037",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros de altitude tem o Aconcágua, o ponto mais alto das Américas?",
+  "resposta": 6961,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-038",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros de altura tem o Coliseu de Roma?",
+  "resposta": 48,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-039",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros de comprimento tem a Esfinge de Gizé, no Egito?",
+  "resposta": 73,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-mundo-040",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros quadrados tem o Canadá?",
+  "resposta": 9985000,
+  "unidade": "km²"
+ },
+ {
+  "id": "es-mundo-041",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros quadrados tem a Austrália?",
+  "resposta": 7692000,
+  "unidade": "km²"
+ },
+ {
+  "id": "es-mundo-042",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros quadrados tem o Lago Superior, nos Estados Unidos e no Canadá?",
+  "resposta": 82100,
+  "unidade": "km²"
+ },
+ {
+  "id": "es-mundo-043",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros quadrados tem o Mar Cáspio?",
+  "resposta": 371000,
+  "unidade": "km²"
+ },
+ {
+  "id": "es-mundo-044",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos quilômetros quadrados tem a Islândia?",
+  "resposta": 103000,
+  "unidade": "km²"
  }
 ]

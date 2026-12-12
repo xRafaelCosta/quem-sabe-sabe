@@ -133,5 +133,122 @@
   "enunciado": "Quantos metros de comprimento tem a piscina olímpica?",
   "resposta": 50,
   "unidade": "metros"
+ },
+ {
+  "id": "es-esportes-016",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de largura tem um campo de futebol em jogos internacionais?",
+  "resposta": 68,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-esportes-017",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Quantos centímetros de altura tem o gol de futebol?",
+  "resposta": 244,
+  "unidade": "centímetros"
+ },
+ {
+  "id": "es-esportes-018",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "facil",
+  "enunciado": "Quantos metros tem uma volta na pista de atletismo?",
+  "resposta": 400,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-esportes-019",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros de comprimento tem a quadra de tênis?",
+  "resposta": 23.77,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-esportes-020",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Quantas jardas tem o campo de futebol americano, sem contar as zonas finais?",
+  "resposta": 100,
+  "unidade": "jardas"
+ },
+ {
+  "id": "es-esportes-021",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos pontos Michael Jordan fez em seu recorde pessoal numa partida da NBA, em 1990?",
+  "resposta": 69,
+  "unidade": "pontos"
+ },
+ {
+  "id": "es-esportes-022",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "enunciado": "Quantas voltas tem o Grande Prêmio do Brasil de Fórmula 1, em Interlagos?",
+  "resposta": 71,
+  "unidade": "voltas"
+ },
+ {
+  "id": "es-esportes-023",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros tem cada volta da pista de Interlagos, em São Paulo?",
+  "resposta": 4309,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-esportes-024",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "enunciado": "Quantas voltas tem o Grande Prêmio de Mônaco de Fórmula 1?",
+  "resposta": 78,
+  "unidade": "voltas"
+ },
+ {
+  "id": "es-esportes-025",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Quantos minutos dura uma partida de rugby, somando os dois tempos?",
+  "resposta": 80,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-esportes-026",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Quantas vitórias teve Michael Schumacher na Fórmula 1?",
+  "resposta": 91,
+  "unidade": "vitórias"
+ },
+ {
+  "id": "es-esportes-027",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Quantos títulos de Grand Slam de simples Serena Williams conquistou?",
+  "resposta": 23,
+  "unidade": "títulos"
+ },
+ {
+  "id": "es-esportes-028",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos centímetros de diâmetro tem a bola de basquete oficial?",
+  "resposta": 24,
+  "unidade": "centímetros"
  }
 ]

@@ -1,9 +1,13 @@
 // Monta as rodadas da partida a partir do banco, sem repetir pergunta já usada.
 import { RODADAS, DIFICULDADES } from './conteudo.js';
 import { embaralhar, sortear } from './aleatorio.js';
-import { gerarMemoria, gerarConta } from './gerados.js';
+import { gerarMemoria, gerarConta, gerarBomba } from './gerados.js';
+import { LIMITES_CONFIG, POR_PESSOA } from './config.js';
 
-const SUBTIPOS_RACIOCINIO = RODADAS.raciocinio.tipos;
+// Raciocínio: lógica e estimativa ("quem chega mais perto") aparecem o dobro das outras
+const CICLO_RACIOCINIO = ['logica', 'estimativa', 'conta', 'logica', 'ordenar', 'estimativa', 'memoria'];
+// Balão-Bomba: perguntas na fila de cada balão (sobra: o balão passa por muita gente)
+const FILA_BALAO = 14;
 
 /**
  * Instância da pergunta como ela vai para a tela. Múltipla e lógica NÃO são
@@ -21,8 +25,9 @@ export function prepararPergunta(q, rng) {
 }
 
 function gerar(tipo, rng) {
-  const dif = sortear(DIFICULDADES, rng);
-  return tipo === 'memoria' ? gerarMemoria(dif, rng) : gerarConta(dif, rng);
+  if (tipo === 'memoria') return gerarMemoria(sortear(DIFICULDADES, rng), rng);
+  // conta: a maioria média ou difícil (charada de número)
+  return gerarConta(sortear(['facil', 'media', 'media', 'dificil', 'dificil'], rng), rng);
 }
 
 /**
@@ -43,9 +48,23 @@ function escolher(tipo, porTipo, categorias, historico, usadasAgora, rng) {
 }
 
 /**
+ * Na Berlinda e nas Três Pistas a configuração diz quantas vezes cada um joga: a rodada tem
+ * um múltiplo do número de jogadores, para ninguém jogar (ou começar o duelo) mais que os outros.
+ * Nas Três Pistas são pelo menos 4 duelos (dois jogadores com "1 por pessoa" fariam só 2).
+ */
+export function perguntasDaRodada(r, nJogadores = 1) {
+  if (!POR_PESSOA.has(r.tipo)) return r.perguntas;
+  const n = Math.max(1, nJogadores);
+  let voltas = r.perguntas;
+  if (r.tipo === 'pistas') voltas = Math.max(voltas, Math.ceil(4 / n));
+  const teto = Math.max(n, Math.floor(LIMITES_CONFIG.perguntasBerlindaMax / n) * n);
+  return Math.min(teto, voltas * n);
+}
+
+/**
  * @returns {{ rodadas: Array<{tipo:string, nome:string, dobro:boolean, perguntas:object[]}>, usadas:string[] }}
  */
-export function montarRodadas(config, banco, historico, rng) {
+export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
   const porTipo = new Map();
   for (const q of banco) {
     if (!porTipo.has(q.tipo)) porTipo.set(q.tipo, []);
@@ -53,14 +72,34 @@ export function montarRodadas(config, banco, historico, rng) {
   }
   const categorias = new Set(config.categorias);
   const usadasAgora = new Set();
+  const reservadasBomba = new Set();
   const rodadas = config.rodadas.map((r, idx) => {
     let tipos;
+    const n = perguntasDaRodada(r, nJogadores);
+    if (r.tipo === 'bomba') {
+      // cada "pergunta" da rodada é um balão com sua fila; 1 em 3 é conta ou charada gerada
+      // as do balão ficam reservadas (sem repetir na partida), mas só vão para o histórico
+      // quando aparecem na tela: a Partida marca uma a uma
+      const baloes = [];
+      for (let b = 0; b < n; b += 1) {
+        const fila = [];
+        for (let k = 0; k < FILA_BALAO; k += 1) {
+          let q = rng() < 0.33 ? null : escolher('bomba', porTipo, categorias, historico, usadasAgora, rng);
+          if (q) { usadasAgora.add(q.id); reservadasBomba.add(q.id); }
+          else q = gerarBomba(rng);
+          fila.push({ ...q });
+        }
+        baloes.push({ id: `balao-${idx + 1}-${b + 1}`, tipo: 'bomba', categoria: null, fila });
+      }
+      const dobroB = idx === config.rodadas.length - 1;
+      return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: dobroB, perguntas: baloes };
+    }
     if (r.tipo === 'raciocinio') {
       tipos = [];
-      while (tipos.length < r.perguntas) tipos.push(...embaralhar(SUBTIPOS_RACIOCINIO, rng));
-      tipos = tipos.slice(0, r.perguntas);
+      while (tipos.length < n) tipos.push(...embaralhar(CICLO_RACIOCINIO, rng));
+      tipos = tipos.slice(0, n);
     } else {
-      tipos = Array(r.perguntas).fill(RODADAS[r.tipo].tipos[0]);
+      tipos = Array(n).fill(RODADAS[r.tipo].tipos[0]);
     }
     const perguntas = [];
     for (const tipo of tipos) {
@@ -73,9 +112,11 @@ export function montarRodadas(config, banco, historico, rng) {
       }
       if (q) perguntas.push(prepararPergunta(q, rng));
     }
-    return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: idx === config.rodadas.length - 1, perguntas };
+    // a última vale o dobro; na Aposta quem decide o valor é o jogador
+    const dobro = idx === config.rodadas.length - 1 && r.tipo !== 'aposta';
+    return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro, perguntas };
   }).filter((r) => r.perguntas.length);
-  return { rodadas, usadas: [...usadasAgora] };
+  return { rodadas, usadas: [...usadasAgora].filter((id) => !reservadasBomba.has(id)) };
 }
 
 /** Pergunta de desempate: uma estimativa ainda não usada (ou uma conta difícil). */

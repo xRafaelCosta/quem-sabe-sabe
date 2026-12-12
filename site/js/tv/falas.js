@@ -18,8 +18,48 @@ export const FALAS = {
     'Múltipla escolha na área! Olha a pergunta na TV e responde no celular, rapidinho!',
   ],
   pistas: [
-    'Rodada das três pistas! Eu vou soltando as dicas e você digita o palpite. Uma chance só: quem arrisca cedo leva mais!',
-    'Três pistas! Quanto menos pista você precisar, mais ponto você leva. Mas errou, já era!',
+    'Rodada das três pistas, no duelo! Dois de cada vez: a primeira pista é de um. Errou, a próxima vai para o outro!',
+    'Três pistas, mano a mano! Cada pista é de um só, com uma chance. Acertou cedo, leva mais ponto!',
+  ],
+  dueloErrou: [
+    'Errou! A próxima pista é do adversário.',
+    'Não é isso! Passa a vez.',
+    'Nada disso! Vai para o outro lado.',
+  ],
+  bomba: [
+    'Balão-Bomba! O balão passa de mão em mão: acerta o número em cheio e passa adiante. Se estourar na sua mão, perde ponto!',
+    'Cuidado com o balão! Chuta o número, eu digo se é mais ou menos. Acertou, passa. Estourou com você, já era!',
+  ],
+  balaoNovo: [
+    'Balão novo na roda! Ninguém sabe quando ele estoura.',
+    'Enchendo mais um! Passa rápido!',
+    'Olha o balão! Boa sorte para quem começa.',
+  ],
+  balaoPassou: [
+    'Acertou! Passa o balão!',
+    'Na mosca! Balão para o próximo!',
+    'Exato! Passa adiante, rápido!',
+  ],
+  balaoEstourou: [
+    'Estourou! Aí não tem jeito, perdeu ponto!',
+    'Pum! Estourou na mão! Que azar!',
+    'Bum! O balão não esperou ninguém!',
+  ],
+  balaoRecolhido: [
+    'Esse balão eu guardei. Ninguém perde ponto!',
+  ],
+  dueloAcertou: [
+    'Matou a charada! Ponto para quem acertou!',
+    'Na mosca! O duelo tem vencedor!',
+    'Acertou! E quanto antes, mais vale.',
+  ],
+  dueloNinguem: [
+    'Três pistas e ninguém matou! Essa estava difícil.',
+    'Ninguém acertou! O duelo terminou empatado.',
+  ],
+  dueloTempo: [
+    'Acabou o tempo! Passa a vez.',
+    'O relógio não perdoa! A próxima pista é do outro.',
   ],
   raciocinio: [
     'Rodada de raciocínio! Agora é cabeça: ordem, memória, conta e lógica.',
@@ -28,6 +68,41 @@ export const FALAS = {
   vf: [
     'Verdadeiro ou falso relâmpago! Cinco segundos por frase, e acerto seguido multiplica os pontos!',
     'Relâmpago! Verdadeiro ou falso, cinco segundinhos cada. Acertou em sequência, o ponto cresce!',
+  ],
+  pensou: [
+    'Rodada Pensou Igual! Eu dou o tema e cada um escreve a primeira coisa que vier à cabeça. Ganha ponto quem pensar igual à turma!',
+    'Pensou Igual! Aqui não tem resposta certa: quanto mais gente escrever o mesmo que você, mais ponto. Pense como a maioria!',
+  ],
+  aposta: [
+    'Rodada da Aposta! Antes de cada pergunta, você vê o tema e escolhe quanto arrisca. Acertou, ganha o dobro. Errou, perde o que apostou!',
+    'Aposta na área! Quem confia no que sabe arrisca alto. Acertou, leva o dobro. Errou, a aposta fica comigo!',
+  ],
+  berlinda: [
+    'Rodada Na Berlinda! A cada pergunta eu sorteio uma pessoa para responder. Os outros apostam: vai acertar ou vai errar?',
+    'Na Berlinda! Uma pessoa responde e o resto aposta. Quem adivinhar o resultado leva ponto, e quem está na berlinda só ganha se acertar!',
+  ],
+  facaApostas: [
+    'Façam suas apostas! Olhem o tema e escolham quanto querem arriscar.',
+    'Hora de apostar! Quanto você confia nesse tema?',
+  ],
+  apostemBerlinda: [
+    'Olha quem está na berlinda! E aí, vai acertar ou vai errar? Apostem!',
+    'Holofote na berlinda! Botem fé ou duvidem: apostem no celular!',
+  ],
+  berlindaAcertou: [
+    'Acertou! Quem botou fé se deu bem!',
+    'Na mosca! Ponto para quem acreditou!',
+  ],
+  berlindaErrou: [
+    'Errou! Quem duvidou levou a melhor!',
+    'Não foi dessa vez! Ponto para quem duvidou!',
+  ],
+  pensouTodos: [
+    'Todo mundo pensou igual! Que turma sintonizada!',
+  ],
+  pensouNinguem: [
+    'Ninguém pensou igual! Cada cabeça, uma sentença.',
+    'Cada um pensou uma coisa! Essa turma não combina em nada!',
   ],
   dobro: [
     'E atenção: esta é a última rodada, e vale o dobro! Ainda dá pra virar!',

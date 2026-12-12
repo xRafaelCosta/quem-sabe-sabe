@@ -94,6 +94,39 @@ const validadores = {
     texto(q, 'explicacao', LIMITES.explicacao, onde);
     registrarTexto(q.enunciado, onde);
   },
+  bomba(q, onde) {
+    texto(q, 'enunciado', LIMITES.enunciado, onde);
+    const inteiro = (k) => Number.isInteger(q[k]);
+    if (!inteiro('resposta') || !inteiro('min') || !inteiro('max')) erros.push(`${onde}: "resposta", "min" e "max" devem ser inteiros`);
+    else {
+      if (!(q.min <= q.resposta && q.resposta <= q.max)) erros.push(`${onde}: a resposta ${q.resposta} está fora da faixa ${q.min}–${q.max}`);
+      if (q.max - q.min < 20) erros.push(`${onde}: faixa ${q.min}–${q.max} estreita demais (mín. 20)`);
+      if (q.max - q.min > 300) erros.push(`${onde}: faixa ${q.min}–${q.max} larga demais (máx. 300: chute demais)`);
+      if (q.resposta === q.min || q.resposta === q.max) avisos.push(`${onde}: a resposta está na ponta da faixa`);
+    }
+    if (typeof q.unidade !== 'string') erros.push(`${onde}: "unidade" deve ser texto (pode ser vazio)`);
+    registrarTexto(q.enunciado, onde);
+  },
+  pensou(q, onde) {
+    texto(q, 'tema', LIMITES.temaPensou, onde);
+    if (!Array.isArray(q.grupos) || q.grupos.length < 4 || q.grupos.length > 12) {
+      erros.push(`${onde}: "grupos" deve ter de 4 a 12 grupos`);
+      return;
+    }
+    const vistas = new Map();
+    q.grupos.forEach((g, i) => {
+      if (!Array.isArray(g) || !g.length || g.length > 12) { erros.push(`${onde}: grupos[${i}] deve ter de 1 a 12 variações`); return; }
+      g.forEach((x, k) => {
+        if (typeof x !== 'string' || !x.trim()) { erros.push(`${onde}: grupos[${i}][${k}] vazio`); return; }
+        if (x.length > LIMITES.variante) erros.push(`${onde}: grupos[${i}][${k}] tem ${x.length} caracteres (máx. ${LIMITES.variante})`);
+        const n = normalizar(x);
+        if (vistas.has(n) && vistas.get(n) !== i) erros.push(`${onde}: "${x}" aparece em dois grupos`);
+        else if (vistas.has(n)) avisos.push(`${onde}: "${x}" repetido no mesmo grupo`);
+        vistas.set(n, i);
+      });
+    });
+    registrarTexto(`pensou ${q.tema}`, onde);
+  },
 };
 
 let arquivos = [];

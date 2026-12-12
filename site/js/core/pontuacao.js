@@ -1,4 +1,4 @@
-// Regras de pontuação (spec seção 5). Erro nunca tira ponto.
+// Regras de pontuação (spec seção 5). Erro nunca tira ponto, exceto na Aposta e no Balão-Bomba.
 
 export const PONTOS = {
   maximo: 1000,
@@ -9,7 +9,43 @@ export const PONTOS = {
   vfMultiplicadorMax: 5,
   estimativaMaisPerto: 200,
   estimativaAcertoRelativo: 0.1,
+  apostaBase: 1000,
+  berlindaSorteado: 1000,
+  berlindaAposta: 500,
+  bombaAcerto: 300,
+  bombaEstouro: 600,
+  bombaPavioMin: 35,
+  bombaPavioMax: 90,
 };
+
+/** Balão-Bomba: quem está com o balão quando estoura perde (sem passar de zero). */
+export function perdaEstouro(pontosAtuais, dobro = false) {
+  return Math.min(Math.max(0, pontosAtuais), PONTOS.bombaEstouro * (dobro ? 2 : 1));
+}
+
+/** Aposta: frações dos pontos do jogador oferecidas no celular (a última é "tudo"). */
+export const FRACOES_APOSTA = [0.1, 0.25, 0.5, 1];
+
+/** As 4 apostas que o jogo oferece. Quem tem menos de 1000 aposta como se tivesse 1000. */
+export function opcoesAposta(pontos) {
+  const base = Math.max(Math.round(pontos) || 0, PONTOS.apostaBase);
+  return FRACOES_APOSTA.map((f) => (f === 1 ? base : Math.round((base * f) / 10) * 10));
+}
+
+/** Aposta: acertou ganha o dobro do que apostou; errou perde a aposta (sem passar de zero). */
+export function resultadoAposta(aposta, acertou, pontosAtuais) {
+  return acertou ? aposta * 2 : -Math.min(aposta, Math.max(0, pontosAtuais));
+}
+
+/**
+ * Pensou Igual: vale mais quanto mais gente escreveu o mesmo. `iguais` = outros jogadores
+ * no mesmo grupo; `outros` = participantes menos você. Sozinho na sala: vale se a resposta
+ * é uma das esperadas.
+ */
+export function pontosPensou(iguais, outros, conhecida = false) {
+  if (outros <= 0) return conhecida ? PONTOS.maximo : 0;
+  return Math.round((PONTOS.maximo * Math.min(iguais, outros)) / outros / 10) * 10;
+}
 
 /** Acerto vale de 1000 (na hora) a 500 (no último instante). */
 export function pontosVelocidade(ms, limiteMs) {

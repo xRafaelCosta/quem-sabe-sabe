@@ -1,4 +1,4 @@
-// Conferência de respostas digitadas (Três pistas, contas, estimativas).
+// Conferência de respostas digitadas (Três pistas, Pensou Igual, contas, estimativas).
 
 export function normalizar(texto) {
   return String(texto ?? '')
@@ -73,4 +73,58 @@ export function ordemCerta(ordemJogador, tamanho = 4) {
   return Array.isArray(ordemJogador)
     && ordemJogador.length === tamanho
     && ordemJogador.every((v, i) => v === i);
+}
+
+// ------------------------------------------------------------ Pensou Igual
+
+/** Igual a limpar(), sem o "s" do plural no fim de cada palavra ("os chinelos" -> "chinelo"). */
+function chaveTexto(texto) {
+  return limpar(texto).split(' ').map((p) => (p.length > 3 ? p.replace(/s$/, '') : p)).join(' ');
+}
+
+/** Duas respostas digitadas são a mesma coisa? (acento, plural e erro de digitação) */
+export function mesmaResposta(a, b) {
+  const ca = chaveTexto(a);
+  const cb = chaveTexto(b);
+  if (!ca || !cb) return false;
+  if (ca === cb || ca.replace(/ /g, '') === cb.replace(/ /g, '')) return true;
+  return distancia(ca, cb) <= tolerancia(Math.min(ca.length, cb.length));
+}
+
+function capitalizar(t) {
+  const s = String(t).replace(/\s+/g, ' ').trim();
+  return s.charAt(0).toUpperCase() + s.slice(1);
+}
+
+/**
+ * Junta as respostas iguais. `grupos` são as formas esperadas de cada resposta (a 1ª é
+ * o nome mostrado na TV). Resposta fora delas junta com outra igual digitada por alguém.
+ * @param {Array<{id:string, texto:string}>} respostas
+ * @returns {Array<{rotulo:string, ids:string[], conhecido:boolean}>} do maior para o menor
+ */
+export function agruparRespostas(respostas, grupos = []) {
+  const saida = [];
+  const doConhecido = new Map();
+  const exato = (t, g) => g.some((x) => chaveTexto(x) === chaveTexto(t) || limpar(x).replace(/ /g, '') === limpar(t).replace(/ /g, ''));
+  for (const { id, texto } of respostas) {
+    // 1º as formas cadastradas (primeiro a igual, depois a parecida), depois o que outros digitaram
+    let gi = grupos.findIndex((g) => exato(texto, g));
+    if (gi === -1) gi = grupos.findIndex((g) => g.some((x) => mesmaResposta(texto, x)));
+    if (gi !== -1) {
+      if (!doConhecido.has(gi)) {
+        const novo = { rotulo: grupos[gi][0], ids: [], conhecido: true, ordem: gi };
+        doConhecido.set(gi, novo);
+        saida.push(novo);
+      }
+      doConhecido.get(gi).ids.push(id);
+      continue;
+    }
+    const igual = saida.find((g) => !g.conhecido && g.textos.some((t) => mesmaResposta(texto, t)));
+    if (igual) { igual.ids.push(id); igual.textos.push(texto); } else {
+      saida.push({ rotulo: capitalizar(texto), ids: [id], conhecido: false, ordem: grupos.length + saida.length, textos: [texto] });
+    }
+  }
+  return saida
+    .sort((a, b) => (b.ids.length - a.ids.length) || (a.ordem - b.ordem))
+    .map(({ rotulo, ids, conhecido }) => ({ rotulo, ids, conhecido }));
 }

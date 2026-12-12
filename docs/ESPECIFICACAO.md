@@ -27,6 +27,7 @@ cenário ou apresentador real**: tudo é original.
   e forma**.
 - Ponto = acerto + **velocidade**. O cronômetro começa **depois que o apresentador termina
   de ler**.
+- Na revelação, a TV mostra **o que cada jogador respondeu** ao lado da resposta certa.
 - **Ranking animado** depois de cada pergunta; **pódio** dos 3 primeiros no fim.
 - Celular mostra o próprio personagem, pontos e posição depois de cada pergunta.
 
@@ -46,14 +47,20 @@ cenário ou apresentador real**: tudo é original.
 | Rodada | Mecânica |
 |---|---|
 | **Múltipla escolha** | 4 alternativas; todos respondem ao mesmo tempo. |
-| **Três pistas** | O apresentador revela uma palavra-pista por vez (até 3). Cada um **digita** o palpite quando quiser, **uma chance só**; acertar com menos pistas vale mais. Aceita erro de acento/digitação e sinônimos cadastrados. |
-| **Raciocínio** | Desafios variados: **ordenar** 4 itens tocando na sequência; **memória** (a TV mostra algo por alguns segundos, some, vem a pergunta); **conta rápida** ou **estimativa** digitando o número (na estimativa, mais perto ganha mais); **lógica e sequência** (próximo da sequência, intruso, charada). |
+| **Três pistas** | **Duelo de dois** por pergunta, como no programa: a 1ª pista vai para um jogador, que tem **uma chance** de digitar a resposta (20 s); errou, a 2ª pista vai para o outro; errou de novo, a 3ª volta para o primeiro. Acertar com menos pistas vale mais. As duplas giram para cada um começar o mesmo número de vezes e enfrentar todos (pelo menos 4 duelos; "N por pessoa" na configuração). Quem não está no duelo assiste. Aceita erro de acento/digitação e sinônimos cadastrados. |
+| **Raciocínio** | Desafios variados, com **lógica e estimativa aparecendo o dobro**: **ordenar** 4 itens tocando na sequência; **memória** (a TV mostra algo por alguns segundos, some, vem a pergunta); **conta** digitando o número exato (gerada na hora: contas de várias operações, porcentagem, quadrados e **charadas de número**, como "pensei num número..."); **estimativa** (mais perto ganha mais); **lógica e sequência** (sequências, intruso, dedução, charadas, pegadinhas). |
 | **Verdadeiro ou falso** | Relâmpago: afirmações em sequência, **5 s** cada, todos respondem; acertos seguidos **multiplicam** os pontos. |
+| **Pensou Igual** | A TV mostra um tema ("algo que se leva à praia") e cada um digita uma palavra. Respostas parecidas se juntam; quanto mais gente escreveu igual a você, mais pontos. |
+| **Aposta** | Antes de cada pergunta (múltipla escolha) o jogador vê o tema e escolhe quanto apostar: acertou, ganha o dobro; errou, perde a aposta (nunca abaixo de zero). |
+| **Na Berlinda** | Um jogador por vez responde sozinho; os outros apostam se ele vai acertar ou errar. Quem adivinhar ganha 500; ele ganha 1000 se acertar. Cada um vai à berlinda o mesmo número de vezes. |
+| **Balão-Bomba** | O balão passa de mão em mão. Quem está com ele recebe uma pergunta de **número exato** e chuta até acertar; a cada chute o jogo diz **mais** ou **menos**. Acertou em cheio: +300 e o balão vai para o próximo, com pergunta nova. O balão estoura numa hora **secreta** (35 a 90 s): quem estiver com ele perde 600 (nunca abaixo de zero). Cada rodada tem 1 a 6 balões; o próximo balão começa com quem vem depois de quem estourou. Se o diretor pular, ninguém perde. |
 
 ## 5. Pontuação
 
 - Acerto vale pontos, com bônus por velocidade (até 1000 por pergunta).
-- **Erro não tira ponto.**
+- **Erro não tira ponto**, com duas exceções combinadas: na **Aposta** quem erra perde o que
+  apostou, e no **Balão-Bomba** quem está com o balão quando ele estoura perde 600. Em
+  nenhum caso o placar fica negativo.
 - **Bônus por sequência** de acertos em todas as rodadas (no V ou F é o multiplicador).
 - **Última rodada vale o dobro.**
 - **Desempate súbito**: empate no 1º lugar no fim → uma pergunta de estimativa; quem chegar

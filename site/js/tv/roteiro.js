@@ -7,7 +7,10 @@
 // desempate, pódio); tipo 'corte' é a passagem rápida entre telas do mesmo quadro.
 import * as som from './som.js';
 import { fala, comentarioResultado } from './falas.js';
-import { temAudio, chaveAudio, textoLeitura, textoPista, textoRevelacao } from '../core/leitura.js';
+import { temAudio, chaveAudio, textoLeitura, textoPista, textoRevelacao, textoRevelacaoPensou, formatarNumero } from '../core/leitura.js';
+import { PONTOS } from '../core/pontuacao.js';
+import { FATORES_TEMPO } from '../core/config.js';
+import { CATEGORIAS } from '../core/conteudo.js';
 import { QUADROS, quadroDaTela, quadroDepoisDoFimRodada } from '../comum/quadros.js';
 
 const PASSO = 100;
@@ -161,6 +164,107 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
 
   const musicaDoQuadro = () => QUADROS[quadroDaTela(partida)]?.musica ?? 'pensando';
 
+  /** Fala solta (sem áudio gravado): sai na voz do sistema, sem balão. */
+  const dito = (texto) => ({ chave: '-', texto, bolha: false });
+
+  /** Contagem regressiva com tique e som a cada resposta/aposta que chega. */
+  async function contagem(t, quantas) {
+    let n = quantas();
+    let tic = null;
+    for (;;) {
+      if (quantas() !== n) {
+        n = quantas();
+        som.efeito('resposta');
+      }
+      const resta = partida.prazo ? Math.ceil((partida.prazo - Date.now()) / 1000) : null;
+      if (!partida.pausa && resta != null && resta >= 1 && resta <= 5 && resta !== tic) {
+        tic = resta;
+        som.efeito('tic');
+      }
+      await esperar(t, PASSO);
+    }
+  }
+
+  // ------------------------------------------------------------ Balão-Bomba
+
+  /** Quanto o balão já encheu (0 a 1), pelo pavio MAIS LONGO possível: não entrega quando estoura. */
+  function cheioDoBalao() {
+    const b = partida.bomba;
+    if (!b?.inicio) return 0;
+    const agora = partida.pausa ? partida.pausa.inicio : Date.now();
+    const max = PONTOS.bombaPavioMax * 1000 * (FATORES_TEMPO[partida.config.tempo] ?? 1);
+    return Math.min(1, Math.max(0, (agora - b.inicio) / max));
+  }
+
+  const BOMBA = {
+    async lendo(t) {
+      descobrir();
+      som.musica(null);
+      som.efeito('whoosh');
+      mudarCena({ bolha: null, detalhe: false, humor: 'piscando' });
+      await esperar(t, 600);
+      await falar(t, fala('balaoNovo'));
+      partida.abrirRespostas(Date.now());
+    },
+
+    async respondendo(t) {
+      descobrir();
+      som.musica(musicaDoQuadro());
+      mudarCena({ humor: 'suspense' });
+      let qIdx = -1;
+      let chutes = 0;
+      let proximoRangido = 0;
+      for (;;) {
+        const b = partida.bomba;
+        if (b.qIdx !== qIdx) {
+          if (qIdx >= 0) {
+            som.efeito('acerto');
+            mudarCena({ humor: 'comemorando' });
+            await falar(t, fala('balaoPassou')).catch(() => {});
+            mudarCena({ humor: 'suspense' });
+          }
+          qIdx = partida.bomba.qIdx;
+          chutes = partida.bomba.chutes.length;
+          const q = partida.perguntaBomba;
+          falar(t, dito(`${q.enunciado} Entre ${q.min} e ${q.max}.`), { semVozMs: 0 }).catch(() => {});
+        }
+        if (partida.bomba.chutes.length > chutes) {
+          chutes = partida.bomba.chutes.length;
+          const dica = partida.bomba.chutes[chutes - 1].dica;
+          som.efeito(dica);
+          falar(t, dito(dica === 'mais' ? 'Mais!' : 'Menos!'), { semVozMs: 0 }).catch(() => {});
+        }
+        // o rangido acelera conforme enche
+        const agora = performance.now();
+        if (!partida.pausa && agora >= proximoRangido) {
+          const c = cheioDoBalao();
+          som.efeito('enche');
+          proximoRangido = agora + 1400 - c * 1150;
+        }
+        await esperar(t, PASSO);
+      }
+    },
+
+    async revelando(t) {
+      const rb = partida.resultado.bomba;
+      descobrir();
+      som.musica(null);
+      if (rb.estourou) {
+        som.efeito('estouro');
+        mudarCena({ detalhe: true, flash: cena.flash + 1, humor: 'surpresa' });
+        await esperar(t, 900);
+        await falar(t, fala('balaoEstourou'));
+      } else {
+        mudarCena({ detalhe: true, humor: 'feliz' });
+        await falar(t, fala('balaoRecolhido'));
+      }
+      if (rb.pergunta) await falar(t, dito(`A resposta era ${formatarNumero(rb.pergunta.resposta)}${rb.pergunta.unidade ? ` ${rb.pergunta.unidade}` : ''}.`), { semVozMs: 1800 });
+      await esperar(t, 2200);
+      await cobrir(t, 'corte', quadroDaTela(partida));
+      partida.avancar();
+    },
+  };
+
   const ROTEIROS = {
     async lobby(t) {
       descobrir();
@@ -189,7 +293,28 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       partida.avancar();
     },
 
+    // Aposta e Berlinda: o tema (e quem está na berlinda) antes da pergunta
+    async apostando(t) {
+      const modo = partida.modo;
+      const q = partida.pergunta;
+      descobrir();
+      som.musica(musicaDoQuadro());
+      som.efeito('whoosh');
+      mudarCena({ bolha: null, detalhe: false, humor: modo === 'berlinda' ? 'suspense' : 'piscando' });
+      partida.abrirApostas(Date.now());
+      const tema = CATEGORIAS[q.categoria];
+      // a fala corre junto com o relógio das apostas
+      (async () => {
+        if (partida.perguntaIdx === 0 || modo === 'berlinda') {
+          await falar(t, fala(modo === 'aposta' ? 'facaApostas' : 'apostemBerlinda'));
+        }
+        if (tema) await falar(t, dito(`O tema é: ${tema}.`));
+      })().catch(() => {});
+      await contagem(t, () => partida.apostas.size);
+    },
+
     async lendo(t) {
+      if (partida.bomba) return BOMBA.lendo(t);
       const q = partida.pergunta;
       mudarCena({ bolha: null, detalhe: false, memoria: 'antes', humor: partida.desempate ? 'suspense' : 'feliz' });
       if (partida.desempate) {
@@ -218,6 +343,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     },
 
     async respondendo(t) {
+      if (partida.bomba) return BOMBA.respondendo(t);
       const q = partida.pergunta;
       descobrir();
       som.musica(musicaDoQuadro());
@@ -228,7 +354,15 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       for (;;) {
         if (q.tipo === 'pistas' && partida.pistaIdx !== pista) {
           pista = partida.pistaIdx;
-          if (pista > 0) som.efeito('pista');
+          const anterior = partida.duelo?.tentativas[pista - 1];
+          if (pista > 0) {
+            // duelo: o erro (ou o tempo) de um passa a vez; o Zé avisa e lê a pista do outro
+            som.efeito(anterior?.valor == null ? 'tempo' : 'erro');
+            mudarCena({ humor: 'surpresa' });
+            await falar(t, fala(anterior?.valor == null ? 'dueloTempo' : 'dueloErrou')).catch(() => {});
+            mudarCena({ humor: 'suspense' });
+            som.efeito('pista');
+          }
           falar(t, trecho(q, `p${pista + 1}`, textoPista(q, pista)), { semVozMs: 0 }).catch(() => {});
         }
         if (partida.respostas.size !== respostas) {
@@ -245,6 +379,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     },
 
     async revelando(t) {
+      if (partida.bomba && partida.resultado?.bomba) return BOMBA.revelando(t);
       const q = partida.pergunta;
       const r = partida.resultado;
       const relampago = q.tipo === 'vf';
@@ -259,8 +394,9 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         som.efeito('revela');
         await esperar(t, 1300);
       }
-      const acertos = Object.values(r.porJogador).filter((x) => x.acertou).length;
-      const total = partida.desempate ? Object.keys(r.porJogador).length : partida.participantes().length;
+      // na Berlinda a cara do Zé segue o sorteado, não quem apostou
+      const acertos = r.berlinda ? Number(r.berlinda.acertou) : Object.values(r.porJogador).filter((x) => x.acertou).length;
+      const total = r.berlinda ? 1 : partida.desempate ? Object.keys(r.porJogador).length : partida.participantes().length;
       mudarCena({
         detalhe: true,
         flash: relampago ? cena.flash : cena.flash + 1,
@@ -277,6 +413,18 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       }
 
       let comentario = null;
+      if (q.tipo === 'pensou') {
+        const grupos = r.grupos ?? [];
+        await falar(t, dito(textoRevelacaoPensou(grupos)), { semVozMs: 1500 });
+        const n = partida.participantes().length;
+        if (n > 1 && grupos[0]?.ids.length === n) comentario = fala('pensouTodos');
+        else if (n > 2 && grupos.every((g) => g.ids.length < 2)) comentario = fala('pensouNinguem');
+        if (comentario) await falar(t, comentario);
+        await esperar(t, Math.min(7000, 2500 + grupos.length * 450));
+        await cobrir(t, 'corte', quadroDaTela(partida));
+        partida.avancar();
+        return;
+      }
       if (relampago) {
         if (!q.verdadeiro) {
           await falar(t, trecho(q, 'r', textoRevelacao(q)), { semVozMs: Math.min(4500, 1200 + (q.explicacao?.length ?? 0) * 30) });
@@ -285,6 +433,8 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       } else {
         await falar(t, trecho(q, 'r', textoRevelacao(q)), { semVozMs: 1200 });
         if (q.tipo === 'estimativa') comentario = fala('maisPerto');
+        else if (r.berlinda) comentario = fala(r.berlinda.acertou ? 'berlindaAcertou' : 'berlindaErrou');
+        else if (r.duelo) comentario = fala(r.duelo.vencedor ? 'dueloAcertou' : 'dueloNinguem');
         else {
           comentario = comentarioResultado(r, partida.participantes().length);
           const marcante = acertos === 0 || acertos === partida.participantes().length || acertos === 1;

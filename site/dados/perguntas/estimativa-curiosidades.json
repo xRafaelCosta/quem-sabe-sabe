@@ -223,5 +223,131 @@
   "enunciado": "Quantos quilômetros por hora corre um avestruz, no máximo?",
   "resposta": 70,
   "unidade": "km/h"
+ },
+ {
+  "id": "es-curiosidades-026",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Quantas teclas tem um piano padrão?",
+  "resposta": 88,
+  "unidade": "teclas"
+ },
+ {
+  "id": "es-curiosidades-027",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos litros cabem em um barril de petróleo?",
+  "resposta": 159,
+  "unidade": "litros"
+ },
+ {
+  "id": "es-curiosidades-028",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros de comprimento tem um Boeing 747-400?",
+  "resposta": 71,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-curiosidades-029",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Quantos milímetros de largura tem uma folha A4?",
+  "resposta": 210,
+  "unidade": "milímetros"
+ },
+ {
+  "id": "es-curiosidades-030",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Quantos minutos tem uma semana inteira?",
+  "resposta": 10080,
+  "unidade": "minutos"
+ },
+ {
+  "id": "es-curiosidades-031",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Quantas horas tem um ano comum?",
+  "resposta": 8760,
+  "unidade": "horas"
+ },
+ {
+  "id": "es-curiosidades-032",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "enunciado": "Quantos dentes tem um adulto com a dentição completa?",
+  "resposta": 32,
+  "unidade": "dentes"
+ },
+ {
+  "id": "es-curiosidades-033",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos ossos tem uma mão humana adulta?",
+  "resposta": 27,
+  "unidade": "ossos"
+ },
+ {
+  "id": "es-curiosidades-034",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Quantas vértebras tem a coluna humana, contando as que se fundem no sacro e no cóccix?",
+  "resposta": 33,
+  "unidade": "vértebras"
+ },
+ {
+  "id": "es-curiosidades-035",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Quantos milímetros tem uma polegada?",
+  "resposta": 25.4,
+  "unidade": "milímetros"
+ },
+ {
+  "id": "es-curiosidades-036",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos gramas tem uma onça, a medida de peso inglesa?",
+  "resposta": 28.35,
+  "unidade": "gramas"
+ },
+ {
+  "id": "es-curiosidades-037",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Quantas polegadas tem um metro?",
+  "resposta": 39.37,
+  "unidade": "polegadas"
+ },
+ {
+  "id": "es-curiosidades-038",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "facil",
+  "enunciado": "Quantos quilos pesa um saco de cimento comum?",
+  "resposta": 50,
+  "unidade": "quilos"
+ },
+ {
+  "id": "es-curiosidades-039",
+  "tipo": "estimativa",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Quantas unidades tem uma grosa?",
+  "resposta": 144,
+  "unidade": "unidades"
  }
 ]

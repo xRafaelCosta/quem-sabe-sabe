@@ -2,7 +2,7 @@
 // Módulo puro (sem DOM): usado pelo jogo no navegador e pelos scripts/testes no Node.
 
 /** Tipos de pergunta guardados no banco (arquivos em site/dados/perguntas/). */
-export const TIPOS_BANCO = ['multipla', 'vf', 'pistas', 'ordenar', 'estimativa', 'logica'];
+export const TIPOS_BANCO = ['multipla', 'vf', 'pistas', 'ordenar', 'estimativa', 'logica', 'pensou', 'bomba'];
 
 /** Tipos gerados pelo código na hora (não ficam no banco). */
 export const TIPOS_GERADOS = ['memoria', 'conta'];
@@ -13,6 +13,10 @@ export const RODADAS = {
   pistas: { nome: 'Três pistas', tipos: ['pistas'] },
   raciocinio: { nome: 'Raciocínio', tipos: ['ordenar', 'memoria', 'conta', 'estimativa', 'logica'] },
   vf: { nome: 'V ou F relâmpago', tipos: ['vf'] },
+  pensou: { nome: 'Pensou Igual', tipos: ['pensou'] },
+  aposta: { nome: 'Aposta', tipos: ['multipla'] },
+  berlinda: { nome: 'Na Berlinda', tipos: ['multipla'] },
+  bomba: { nome: 'Balão-Bomba', tipos: ['bomba'] },
 };
 
 export const CATEGORIAS = {
@@ -47,9 +51,11 @@ export const LIMITES = {
   enunciado: 150,
   item: 32,
   explicacao: 200,
+  temaPensou: 70,
+  variante: 30,
 };
 
 /** Prefixo do id por tipo: id = `${prefixo}-${categoria}-${nnn}`. */
 export const PREFIXO_ID = {
-  multipla: 'mc', vf: 'vf', pistas: 'tp', ordenar: 'or', estimativa: 'es', logica: 'lg',
+  multipla: 'mc', vf: 'vf', pistas: 'tp', ordenar: 'or', estimativa: 'es', logica: 'lg', pensou: 'pi', bomba: 'bb',
 };

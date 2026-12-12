@@ -268,5 +268,122 @@
   "enunciado": "Quantos quilômetros de diâmetro tem o Sol?",
   "resposta": 1390000,
   "unidade": "km"
+ },
+ {
+  "id": "es-ciencia-031",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros de diâmetro tem Júpiter, o maior planeta do Sistema Solar?",
+  "resposta": 139820,
+  "unidade": "km"
+ },
+ {
+  "id": "es-ciencia-032",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros de diâmetro tem Saturno?",
+  "resposta": 116460,
+  "unidade": "km"
+ },
+ {
+  "id": "es-ciencia-033",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros de diâmetro tem Marte?",
+  "resposta": 6779,
+  "unidade": "km"
+ },
+ {
+  "id": "es-ciencia-034",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos dias terrestres Vênus leva para dar uma volta completa em torno de si mesmo?",
+  "resposta": 243,
+  "unidade": "dias"
+ },
+ {
+  "id": "es-ciencia-035",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos terrestres dura um ano em Urano?",
+  "resposta": 84,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-ciencia-036",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos terrestres dura um ano em Saturno, aproximadamente?",
+  "resposta": 29,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-ciencia-037",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos graus Celsius tem o núcleo do Sol, aproximadamente?",
+  "resposta": 15000000,
+  "unidade": "graus Celsius"
+ },
+ {
+  "id": "es-ciencia-038",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "facil",
+  "enunciado": "Quantos ossos tem o esqueleto de um adulto?",
+  "resposta": 206,
+  "unidade": "ossos"
+ },
+ {
+  "id": "es-ciencia-039",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "A que temperatura, em graus Celsius, o ferro derrete?",
+  "resposta": 1538,
+  "unidade": "graus Celsius"
+ },
+ {
+  "id": "es-ciencia-040",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "A que velocidade, em quilômetros por hora, um foguete precisa chegar para escapar da gravidade da Terra?",
+  "resposta": 40270,
+  "unidade": "km/h"
+ },
+ {
+  "id": "es-ciencia-041",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos metros de profundidade tem, aproximadamente, a Fossa das Marianas, o ponto mais fundo dos oceanos?",
+  "resposta": 11000,
+  "unidade": "metros"
+ },
+ {
+  "id": "es-ciencia-042",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros a luz percorre em um segundo?",
+  "resposta": 299792,
+  "unidade": "km"
+ },
+ {
+  "id": "es-ciencia-043",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "A que velocidade, em quilômetros por hora, o falcão-peregrino chega a mergulhar?",
+  "resposta": 389,
+  "unidade": "km/h"
  }
 ]
