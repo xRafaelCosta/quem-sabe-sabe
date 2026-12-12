@@ -469,13 +469,14 @@ function PlacarAoVivo() {
     const agora = new Map();
     for (const c of el.querySelectorAll('[data-id]')) {
       const id = c.dataset.id;
-      const x = c.getBoundingClientRect().left;
+      // offsetLeft é a posição de layout: não muda no meio de uma animação nem com a escala da TV
+      const x = c.offsetLeft;
       const pts = Number(c.dataset.pts);
       const velho = antes.current.get(id);
       if (velho && c.animate) {
         const dx = velho.x - x;
         if (Math.abs(dx) > 1) c.animate([{ transform: `translateX(${dx}px)` }, { transform: 'none' }], { duration: 700, easing: 'cubic-bezier(.2,.8,.2,1)' });
-        if (pts > velho.pts) c.animate([{ transform: 'scale(1.18)', filter: 'brightness(1.6)' }, { transform: 'none', filter: 'none' }], { duration: 650, easing: 'ease-out' });
+        if (pts > velho.pts) c.animate([{ scale: '1.18', filter: 'brightness(1.6)' }, { scale: '1', filter: 'none' }], { duration: 650, easing: 'ease-out' });
       }
       agora.set(id, { x, pts });
     }
@@ -604,6 +605,118 @@ function Duelo() {
   })}</div>`;
 }
 
+// ------------------------------------------------------------ Balão-Bomba
+
+// pedaços de borracha do estouro: direção, distância e giro fixos (nada sorteado a cada quadro)
+const PEDACOS = Array.from({ length: 16 }, (_, i) => {
+  const a = (i / 16) * Math.PI * 2 + Math.sin(i * 7.3) * 0.3;
+  const d = 190 + ((i * 53) % 130);
+  return { dx: Math.round(Math.cos(a) * d), dy: Math.round(Math.sin(a) * d * 0.75), r: ((i * 97) % 300) - 150, s: (0.6 + ((i * 31) % 60) / 100).toFixed(2), t: (i % 3) };
+});
+// estrela da explosão: 18 pontas, umas mais compridas que as outras
+const ESTRELA = Array.from({ length: 36 }, (_, i) => {
+  const a = (i / 36) * Math.PI * 2;
+  const r = i % 2 ? 52 : 86 + ((i * 37) % 14);
+  return `${(Math.cos(a) * r).toFixed(1)},${(Math.sin(a) * r).toFixed(1)}`;
+}).join(' ');
+const CORPO_BALAO = 'M100 8 C48 8 14 50 14 104 C14 160 58 204 100 214 C142 204 186 160 186 104 C186 50 152 8 100 8 Z';
+
+/** O balão desenhado: fica mais vermelho, esticado e apavorado conforme enche. */
+function BalaoSvg({ cheio, tensao }) {
+  const raiva = Math.min(1, Math.max(0, (cheio - 0.3) / 0.6));
+  const estica = Math.min(1, Math.max(0, (cheio - 0.5) / 0.4));
+  const tinta = '#3a0612';
+  let cara;
+  if (tensao === 'muito') {
+    cara = html`
+      <ellipse cx="78" cy="102" rx="12" ry="15" fill="#fff" /><ellipse cx="122" cy="102" rx="12" ry="15" fill="#fff" />
+      <circle cx="79" cy="105" r="5" fill=${tinta} /><circle cx="121" cy="105" r="5" fill=${tinta} />
+      <path d="M64 80 L90 88 M136 80 L110 88" stroke=${tinta} stroke-width="5" stroke-linecap="round" />
+      <ellipse cx="100" cy="142" rx="11" ry="14" fill=${tinta} />
+      <path class="bb-gota" d="M156 62 q8 14 0 18 q-8 -4 0 -18 Z" fill="#bfe9ff" />
+      <path class="bb-gota g2" d="M44 74 q7 12 0 16 q-7 -4 0 -16 Z" fill="#bfe9ff" />`;
+  } else if (tensao === 'tenso') {
+    cara = html`
+      <ellipse cx="78" cy="104" rx="7" ry="10" fill=${tinta} /><ellipse cx="122" cy="104" rx="7" ry="10" fill=${tinta} />
+      <circle cx="80" cy="100" r="2.5" fill="#fff" /><circle cx="124" cy="100" r="2.5" fill="#fff" />
+      <path d="M66 90 L88 84 M134 90 L112 84" stroke=${tinta} stroke-width="4.5" stroke-linecap="round" />
+      <path d="M80 140 q5 -6 10 0 t10 0 t10 0 t10 0" fill="none" stroke=${tinta} stroke-width="4.5" stroke-linecap="round" />`;
+  } else {
+    cara = html`
+      <ellipse cx="78" cy="104" rx="7" ry="10" fill=${tinta} /><ellipse cx="122" cy="104" rx="7" ry="10" fill=${tinta} />
+      <circle cx="80" cy="100" r="2.5" fill="#fff" /><circle cx="124" cy="100" r="2.5" fill="#fff" />
+      <ellipse cx="62" cy="124" rx="10" ry="6" fill="#ff8fa3" opacity=".7" /><ellipse cx="138" cy="124" rx="10" ry="6" fill="#ff8fa3" opacity=".7" />
+      <path d="M84 132 Q100 148 116 132" fill="none" stroke=${tinta} stroke-width="4.5" stroke-linecap="round" />`;
+  }
+  return html`<svg class="balao-svg" viewBox="0 0 200 238" aria-hidden="true">
+    <defs>
+      <radialGradient id="bb-calmo" cx="35%" cy="28%" r="78%">
+        <stop offset="0" stop-color="#ffc8d3" /><stop offset=".35" stop-color="#ff5c7a" /><stop offset=".8" stop-color="#d11d4e" /><stop offset="1" stop-color="#7a0c2e" />
+      </radialGradient>
+      <radialGradient id="bb-bravo" cx="35%" cy="28%" r="78%">
+        <stop offset="0" stop-color="#ffd9b0" /><stop offset=".3" stop-color="#ff4a1c" /><stop offset=".78" stop-color="#b80f1c" /><stop offset="1" stop-color="#4d0510" />
+      </radialGradient>
+    </defs>
+    <path d="M92 212 L85 232 Q100 238 115 232 L108 212 Z" fill="#a3123a" />
+    <path d=${CORPO_BALAO} fill="url(#bb-calmo)" />
+    <path d=${CORPO_BALAO} fill="url(#bb-bravo)" opacity=${raiva.toFixed(2)} />
+    <ellipse cx="66" cy="58" rx="16" ry="30" fill="#fff" opacity=".5" transform="rotate(-30 66 58)" />
+    <ellipse cx="50" cy="98" rx="5" ry="9" fill="#fff" opacity=".35" />
+    <g opacity=${estica.toFixed(2)} stroke="#ffe3e8" stroke-width="2.5" fill="none" stroke-linecap="round">
+      <path d="M118 22 q12 6 18 18" /><path d="M146 46 q8 9 10 20" /><path d="M166 84 q3 10 1 20" />
+    </g>
+    <g class="bb-cara">${cara}</g>
+  </svg>`;
+}
+
+/** Quem está com o balão (o personagem grande, segurando o barbante) e o balão crescendo. */
+function CenaBalao({ b, dono, cheio, tensao, revelado, estourou, rb }) {
+  const mexe = useRef(null);
+  const bombada = roteiro.cena.bombada ?? 0;
+  const nChutes = b.chutes.length;
+  // cada sopro de ar: o balão "respira"; cada chute: balança no barbante; passou: dá um pulo
+  useEffect(() => {
+    if (bombada) mexe.current?.animate?.([{ transform: 'scale(1)' }, { transform: 'scale(1.07, 1.04)' }, { transform: 'scale(1)' }], { duration: 280, easing: 'ease-out' });
+  }, [bombada]);
+  useEffect(() => {
+    if (nChutes) mexe.current?.animate?.([{ transform: 'rotate(0)' }, { transform: 'rotate(-9deg)' }, { transform: 'rotate(6deg)' }, { transform: 'rotate(-2deg)' }, { transform: 'rotate(0)' }], { duration: 600, easing: 'ease-out' });
+  }, [nChutes]);
+  useEffect(() => {
+    if (b.qIdx) mexe.current?.animate?.([{ transform: 'translateY(0)' }, { transform: 'translateY(-90px) rotate(10deg)' }, { transform: 'translateY(0)' }], { duration: 700, easing: 'cubic-bezier(.3,1.5,.5,1)' });
+  }, [b.qIdx]);
+  const escala = 0.32 + cheio * 0.68;
+  const ultimo = b.passes[b.passes.length - 1];
+  const passouAgora = ultimo && !revelado && Date.now() - (b.desde ?? 0) < 2200;
+  const quemPassou = ultimo ? partida.jogador(ultimo.id) : null;
+  return html`<div class=${`cena-balao ${tensao} ${partida.pausa ? 'parado' : ''} ${estourou ? 'estourou' : ''}`} style=${`--escala:${escala.toFixed(3)}`}>
+    ${estourou
+      ? html`<div class="estouro">
+          <i class="estouro-anel"></i>
+          <svg class="estouro-estrela" viewBox="-100 -100 200 200"><polygon points=${ESTRELA} /></svg>
+          ${PEDACOS.map((p, i) => html`<i class=${`pedaco t${p.t}`} key=${i} style=${`--dx:${p.dx};--dy:${p.dy};--r:${p.r};--s:${p.s}`}></i>`)}
+          <b>BUM!</b>
+        </div>`
+      : html`<div class="balao-ancora">
+          <div class="balao-voo"><div class="balao-tremor"><div class="balao-mexe" ref=${mexe}><div class="balao-tam">
+            <${BalaoSvg} cheio=${cheio} tensao=${tensao} />
+          </div></div></div></div>
+        </div>`}
+    <svg class=${`balao-cordao ${estourou ? 'caindo' : ''}`} viewBox="0 0 80 100" aria-hidden="true">
+      <path d="M40 2 C28 30 54 56 46 90" />
+      <ellipse cx="38" cy="92" rx="9" ry="5" transform="rotate(-25 38 92)" /><ellipse cx="54" cy="92" rx="9" ry="5" transform="rotate(25 54 92)" />
+    </svg>
+    ${dono ? html`<div class=${`dono-balao ${estourou ? 'perdeu' : ''}`} key=${`${b.dono}-${b.qIdx}`}>
+        <${Avatar} id=${dono.personagem} tamanho="250px" figura humor=${revelado ? (estourou ? 'errou' : 'acertou') : null} />
+        ${revelado && rb?.perda ? html`<b class="faixa-pts perda">${comSinal(-rb.perda)}</b>` : ''}
+        <span class="pd-nome">${dono.nome}</span>
+        <small>${estourou ? 'estourou na mão!' : revelado ? 'escapou!' : 'está com o balão!'}</small>
+      </div>` : ''}
+    ${passouAgora && quemPassou ? html`<div class="passou-voa" key=${b.passes.length}>
+        <${Avatar} id=${quemPassou.personagem} tamanho="56px" /> ✔ +${pontos(ultimo.pontos)}
+      </div>` : ''}
+  </div>`;
+}
+
 /** Balão-Bomba: o balão enchendo, quem está com ele, a pergunta e os chutes. */
 function TelaBomba() {
   const [, setTique] = useState(0);
@@ -620,7 +733,11 @@ function TelaBomba() {
   // enche pelo pavio mais longo possível: o tamanho não entrega a hora do estouro
   const agora = partida.pausa ? partida.pausa.inicio : Date.now();
   const max = PONTOS.bombaPavioMax * 1000 * (FATORES_TEMPO[partida.config.tempo] ?? 1);
-  const cheio = b.inicio ? Math.min(1, (agora - b.inicio) / max) : 0;
+  let cheio = b.inicio ? Math.min(1, (agora - b.inicio) / max) : 0;
+  // na revelação o balão para de crescer no tamanho em que estava
+  const congelado = useRef(0);
+  if (partida.fase === 'revelando') cheio = congelado.current;
+  else congelado.current = cheio;
   const estourou = revelado && rb.estourou;
   const tensao = cheio > 0.75 ? 'muito' : cheio > 0.45 ? 'tenso' : '';
   let [lo, hi] = [q.min, q.max];
@@ -631,25 +748,12 @@ function TelaBomba() {
   const pct = (v) => `${Math.max(0, Math.min(100, ((v - q.min) / (q.max - q.min)) * 100)).toFixed(1)}%`;
   const resposta = rb?.pergunta ?? null;
   const ganho = (id) => partida.resultado?.porJogador?.[id]?.pontos;
-  return html`<div class=${`tela-bomba ${revelado ? 'revelado' : ''}`}>
+  return html`<div class=${`tela-bomba ${revelado ? 'revelado' : ''} ${estourou ? 'estourou' : ''}`}>
     <div class="pergunta-cabecalho">
       <${PlacarAoVivo} />
     </div>
     <div class="bomba-corpo">
-      <div class="palco-balao">
-        <div class="balao-area">
-          ${estourou
-            ? html`<div class="estouro"><b>BUM!</b>${[0, 45, 90, 135, 180, 225, 270, 315].map((a) => html`<i style=${`--a:${a}deg`}></i>`)}</div>`
-            : html`<div class=${`balao ${tensao} ${partida.pausa ? 'parado' : ''}`} style=${`--cheio:${cheio.toFixed(3)}`}><i class="balao-brilho"></i><i class="balao-no"></i></div>`}
-        </div>
-        ${estourou ? '' : html`<i class="balao-fio"></i>`}
-        ${dono ? html`<div class=${`dono-balao ${estourou ? 'perdeu' : ''}`}>
-          <${Avatar} id=${dono.personagem} tamanho="150px" figura humor=${revelado ? (estourou ? 'errou' : 'acertou') : null} />
-          ${revelado && rb.perda ? html`<b class="faixa-pts perda">${comSinal(-rb.perda)}</b>` : ''}
-          <span class="pd-nome">${dono.nome}</span>
-          <small>${estourou ? 'estourou na mão!' : revelado ? 'escapou!' : 'está com o balão!'}</small>
-        </div>` : ''}
-      </div>
+      <${CenaBalao} b=${b} dono=${dono} cheio=${cheio} tensao=${tensao} revelado=${revelado} estourou=${estourou} rb=${rb} />
       <div class="cartao-bomba">
         <${Enunciado} texto=${(resposta ?? q).enunciado} />
         <div class="faixa-bomba">

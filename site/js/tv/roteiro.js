@@ -239,6 +239,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         if (!partida.pausa && agora >= proximoRangido) {
           const c = cheioDoBalao();
           som.efeito('enche');
+          mudarCena({ bombada: (cena.bombada ?? 0) + 1 }); // o balão "respira" junto com o som
           proximoRangido = agora + 1400 - c * 1150;
         }
         await esperar(t, PASSO);
