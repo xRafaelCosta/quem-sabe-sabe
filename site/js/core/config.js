@@ -77,60 +77,38 @@ export function rotuloQtd(r) {
   return `${n} perguntas`;
 }
 
+// Partidas prontas: só o tamanho é fixo. Os quadros são sorteados cada vez que o diretor
+// escolhe a partida (tocar de novo sorteia outros), sem repetir quadro na mesma partida.
 export const PACOTES = {
-  rapida: {
-    nome: 'Rápida',
-    minutos: 10,
-    rodadas: [
-      { tipo: 'multipla', perguntas: 5 },
-      { tipo: 'vf', perguntas: 8 },
-      { tipo: 'pistas', perguntas: 1 },
-    ],
-  },
-  normal: {
-    nome: 'Normal',
-    minutos: 20,
-    rodadas: [
-      { tipo: 'multipla', perguntas: 6 },
-      { tipo: 'pistas', perguntas: 1 },
-      { tipo: 'raciocinio', perguntas: 5 },
-      { tipo: 'vf', perguntas: 10 },
-      { tipo: 'multipla', perguntas: 6 },
-    ],
-  },
-  festa: {
-    nome: 'Festa',
-    minutos: 30,
-    rodadas: [
-      { tipo: 'multipla', perguntas: 5 },
-      { tipo: 'pensou', perguntas: 5 },
-      { tipo: 'berlinda', perguntas: 1 },
-      { tipo: 'bomba', perguntas: 3 },
-      { tipo: 'vf', perguntas: 10 },
-      { tipo: 'aposta', perguntas: 4 },
-    ],
-  },
-  longa: {
-    nome: 'Longa',
-    minutos: 40,
-    rodadas: [
-      { tipo: 'multipla', perguntas: 6 },
-      { tipo: 'pistas', perguntas: 1 },
-      { tipo: 'raciocinio', perguntas: 5 },
-      { tipo: 'vf', perguntas: 10 },
-      { tipo: 'multipla', perguntas: 6 },
-      { tipo: 'pistas', perguntas: 1 },
-      { tipo: 'raciocinio', perguntas: 5 },
-      { tipo: 'multipla', perguntas: 8 },
-    ],
-  },
+  rapida: { nome: 'Rápida', minutos: 10, qtdRodadas: 3, ritmo: 0.8 },
+  normal: { nome: 'Normal', minutos: 20, qtdRodadas: 5, ritmo: 1 },
+  festa: { nome: 'Festa', minutos: 30, qtdRodadas: 6, ritmo: 1 },
+  longa: { nome: 'Longa', minutos: 40, qtdRodadas: 8, ritmo: 1 },
 };
 
-export function configDoPacote(pacote = 'normal') {
+/** Sorteia os quadros de uma partida pronta, cada um com a quantidade padrão dele. */
+export function sortearRodadas(pacote, rng = Math.random) {
   const p = PACOTES[pacote] ?? PACOTES.normal;
+  const tipos = Object.keys(RODADAS);
+  for (let i = tipos.length - 1; i > 0; i -= 1) {
+    const k = Math.floor(rng() * (i + 1));
+    [tipos[i], tipos[k]] = [tipos[k], tipos[i]];
+  }
+  const escolhidos = tipos.slice(0, Math.min(p.qtdRodadas, tipos.length));
+  // a última rodada vale dobro, e a Aposta não dobra: ela não fecha a partida
+  const ultimo = escolhidos.length - 1;
+  if (ultimo > 0 && escolhidos[ultimo] === 'aposta') [escolhidos[0], escolhidos[ultimo]] = [escolhidos[ultimo], escolhidos[0]];
+  return escolhidos.map((tipo) => {
+    const { min, max } = limitesQtd(tipo);
+    const n = Math.round(qtdPadrao(tipo) * p.ritmo);
+    return { tipo, perguntas: Math.min(Math.max(n, min), max) };
+  });
+}
+
+export function configDoPacote(pacote = 'normal', rng = Math.random) {
   return {
     pacote: PACOTES[pacote] ? pacote : 'normal',
-    rodadas: p.rodadas.map((r) => ({ ...r })),
+    rodadas: sortearRodadas(PACOTES[pacote] ? pacote : 'normal', rng),
     tempo: 'normal',
     categorias: Object.keys(CATEGORIAS),
   };

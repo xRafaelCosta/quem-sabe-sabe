@@ -237,3 +237,29 @@ test('Diretor pula o roubo: o jogo escolhe sozinho', () => {
   p.pular('a', 400);
   assert.equal(p.fase, 'lendo');
 });
+
+// ------------------------------------------------------------ partidas prontas sorteadas
+
+test('Partidas prontas: quadros sorteados, sem repetir, e a Aposta nunca fecha a partida', async () => {
+  const { sortearRodadas, configDoPacote, limitesQtd, PACOTES } = await import('../site/js/core/config.js');
+  const { RODADAS } = await import('../site/js/core/conteudo.js');
+  const vistos = new Set();
+  for (let s = 1; s <= 200; s += 1) {
+    const rng = criarRng(s);
+    for (const pacote of Object.keys(PACOTES)) {
+      const rs = sortearRodadas(pacote, rng);
+      assert.equal(rs.length, PACOTES[pacote].qtdRodadas);
+      assert.equal(new Set(rs.map((r) => r.tipo)).size, rs.length, 'sem quadro repetido');
+      assert.notEqual(rs.at(-1).tipo, 'aposta');
+      for (const r of rs) {
+        const { min, max } = limitesQtd(r.tipo);
+        assert.ok(r.perguntas >= min && r.perguntas <= max, `${r.tipo}: ${r.perguntas}`);
+        vistos.add(r.tipo);
+      }
+    }
+  }
+  assert.equal(vistos.size, Object.keys(RODADAS).length, 'todo quadro aparece em algum sorteio');
+  const a = configDoPacote('normal', criarRng(1)).rodadas.map((r) => r.tipo).join();
+  const b = configDoPacote('normal', criarRng(2)).rodadas.map((r) => r.tipo).join();
+  assert.notEqual(a, b, 'cada escolha sorteia de novo');
+});

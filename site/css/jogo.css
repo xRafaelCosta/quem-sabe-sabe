@@ -284,6 +284,7 @@ body.modo-celular { min-height: 100dvh; font-size: 17px; }
 .pacotes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .pacote { background: rgba(255,255,255,.12); border: 2px solid transparent; border-radius: 14px; padding: 10px; display: flex; flex-direction: column; align-items: center; }
 .pacote small { opacity: .75; }
+.dica-pacote { margin: 0; font-size: 15px; opacity: .8; text-align: center; }
 .pacote.sel, .segmentos .sel, .tema.sel { background: var(--ouro); color: #3a2400; }
 .lista-rodadas { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }
 .lista-rodadas li { padding-left: 4px; }

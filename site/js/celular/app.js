@@ -110,6 +110,7 @@ function Configurar({ cfg }) {
       <button class=${`pacote ${cfg.pacote === 'personalizado' || aberto ? 'sel' : ''}`} onClick=${() => setAberto(!aberto)}>
         <b>Personalizar</b><small>${aberto ? 'fechar' : 'do seu jeito'}</small></button>
     </div>
+    ${cfg.pacote !== 'personalizado' && !aberto ? html`<p class="dica-pacote">🎲 As rodadas são sorteadas. Toque de novo na partida para sortear outras.</p>` : ''}
     <ol class="lista-rodadas">${cfg.rodadas.map((r, i) => html`<li>
       ${aberto ? html`<select value=${r.tipo} onChange=${(e) => mudarRodada(i, { tipo: e.target.value, perguntas: qtdPadrao(e.target.value) })}>
           ${Object.entries(RODADAS).map(([k, d]) => html`<option value=${k}>${d.nome}</option>`)}
