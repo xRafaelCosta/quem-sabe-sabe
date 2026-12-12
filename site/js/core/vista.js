@@ -3,6 +3,17 @@
 import { textoResposta, textoValor, formatarNumero } from './leitura.js';
 import { CATEGORIAS } from './conteudo.js';
 
+/** O texto que a TV mostra como pergunta (quem joga de longe lê no celular). */
+function textoNaTela(q) {
+  switch (q.tipo) {
+    case 'multipla': return q.pergunta ?? q.enunciado;
+    case 'vf': return q.afirmacao;
+    case 'pensou': return q.tema;
+    case 'pistas': return null; // o duelo manda tema e pistas à parte
+    default: return q.enunciado ?? null;
+  }
+}
+
 function controles(p, id, agora) {
   const q = p.pergunta;
   const c = {
@@ -11,7 +22,13 @@ function controles(p, id, agora) {
     participa: p.participantes().includes(id),
     respondi: p.respostas.has(id),
     restanteMs: p.prazo != null ? Math.max(0, p.prazo - agora) : null,
+    // para quem joga longe da TV: o que está escrito na tela (nunca a resposta certa)
+    texto: textoNaTela(q),
+    categoria: CATEGORIAS[q.categoria] ?? null,
   };
+  if (['multipla', 'logica', 'memoria'].includes(q.tipo)) c.alternativas = q.alternativas.slice();
+  // a sequência da memória só vai enquanto a TV ainda está mostrando
+  if (q.tipo === 'memoria' && p.fase === 'lendo') c.sequencia = q.sequencia.slice();
   if (q.tipo === 'ordenar') c.itens = q.exibicao.map((i) => q.itens[i]);
   if (q.tipo === 'pistas') c.pistaIdx = p.pistaIdx;
   if (q.tipo === 'bomba') c.unidade = p.perguntaBomba?.unidade ?? '';
@@ -122,6 +139,8 @@ export function vistaCelular(p, id, agora = 0) {
       minha: meu.respondeu && !meu.apostador ? textoValor(q, meu.valor) : null,
       sorteadoAcertou: b ? b.acertou : null,
       respostaSorteado: doSorteado?.respondeu ? textoValor(q, doSorteado.valor) : null,
+      // o comentário que a TV mostra depois da resposta
+      extra: q.tipo === 'vf' ? (q.verdadeiro ? null : q.explicacao ?? null) : (q.curiosidade || q.explicacao || null),
     };
     if (rb) {
       const quem = rb.estourou ? p.jogador(rb.estourou) : null;
@@ -134,6 +153,10 @@ export function vistaCelular(p, id, agora = 0) {
         pergunta: rb.pergunta?.enunciado ?? '',
       };
     }
+  }
+  // placar para quem está longe (o celular só mostra depois que a TV revela)
+  if (['revelando', 'ranking', 'fimRodada'].includes(p.fase)) {
+    v.placar = rank.map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos, eu: x.id === id }));
   }
   if (p.fase === 'podio') v.podio = rank.slice(0, 3).map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos }));
   return v;

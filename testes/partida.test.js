@@ -434,3 +434,26 @@ test('empatadosNoTopo: vazio sem empate ou sem pontos', () => {
   p.jogador('b').pontos = 500;
   assert.deepEqual(p.empatadosNoTopo().sort(), ['a', 'b']);
 });
+
+test('longe da TV: o celular recebe pergunta, alternativas e placar, nunca a resposta antes', () => {
+  const p = novaPartida(4);
+  p.entrar('a', 'Ana');
+  p.entrar('b', 'Bia');
+  p.configurar('a', { rodadas: [{ tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
+  p.iniciar('a');
+  p.avancar(); // abertura → lendo
+  const q = p.pergunta;
+  let v = vistaCelular(p, 'b', 0);
+  assert.equal(v.pergunta.texto, q.pergunta);
+  assert.deepEqual(v.pergunta.alternativas, q.alternativas);
+  assert.ok(!JSON.stringify(v).includes('"correta"'), 'a alternativa certa não vai antes da revelação');
+  assert.equal(v.placar, undefined, 'placar só na revelação');
+  p.abrirRespostas(0);
+  p.responder('a', q.correta, 1000);
+  p.responder('b', (q.correta + 1) % 4, 1000);
+  v = vistaCelular(p, 'b', 1000);
+  assert.equal(p.fase, 'revelando');
+  assert.equal(v.resultado.certo, q.alternativas[q.correta]);
+  assert.deepEqual(v.placar.map((x) => x.nome), ['Ana', 'Bia']);
+  assert.equal(v.placar[1].eu, true);
+});

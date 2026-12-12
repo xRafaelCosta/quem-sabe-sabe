@@ -219,6 +219,7 @@ function Lobby() {
       <${QR} grande />
       <p class="lobby-instrucao">Aponte a câmera do celular para o código<br />
         ou entre em <b>${urlCurta}</b> e digite <b class="codigo">${codigo ?? '····'}</b></p>
+      <p class="lobby-longe">Tem gente longe? No celular, toque em <b>Convidar quem está longe</b>: eles jogam vendo tudo no celular.</p>
       ${som.estadoSom() === 'travado'
         ? html`<p class="lobby-voz travado">🔇 A TV segurou o som: aperte OK no controle</p>`
         : html`<p class="lobby-voz">${som.nomeDaVozSistema() ? `Voz do apresentador: ${som.nomeDaVozSistema()}` : 'Sem voz em português neste aparelho: o Zé fala pelo balão'}</p>`}
@@ -1022,8 +1023,8 @@ export async function iniciarTV(raiz) {
       som.pausarSom(pausado);
     }
     // o celular só mostra acerto e colocação quando a TV revela (não estraga o suspense)
-    const tv = { revelado: Boolean(roteiro.cena.detalhe), podioRevelado: roteiro.cena.podioPasso >= 3 };
-    const palco = `${tv.revelado}|${tv.podioRevelado}`;
+    const tv = { revelado: Boolean(roteiro.cena.detalhe), podioRevelado: roteiro.cena.podioPasso >= 3, memoria: roteiro.cena.memoria };
+    const palco = `${tv.revelado}|${tv.podioRevelado}|${tv.memoria}`;
     if (partida.versao !== versaoEnviada || palco !== palcoEnviado) {
       versaoEnviada = partida.versao;
       palcoEnviado = palco;

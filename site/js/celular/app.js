@@ -17,6 +17,13 @@ const SUFIXO = (new URLSearchParams(location.search).get('j') || '').replace(/\W
 const CHAVE_NOME = `qss-nome${SUFIXO ? `-${SUFIXO}` : ''}`;
 // sala desta aba: recarregar a página volta direto para o jogo, sem pedir o nome de novo
 const CHAVE_SALA = `qss-sala${SUFIXO ? `-${SUFIXO}` : ''}`;
+// longe da TV: o celular mostra a pergunta, as alternativas, a resposta e o placar.
+// O convite de longe abre com &longe=1; depois a escolha fica guardada no aparelho.
+const CHAVE_LONGE = `qss-longe${SUFIXO ? `-${SUFIXO}` : ''}`;
+if (new URLSearchParams(location.search).get('longe') === '1') {
+  try { localStorage.setItem(CHAVE_LONGE, '1'); } catch { /* sem armazenamento */ }
+}
+const lerLonge = () => { try { return localStorage.getItem(CHAVE_LONGE) === '1'; } catch { return false; } };
 let rede = null;
 
 function acao(nome, dados) {
@@ -144,6 +151,7 @@ function Lobby({ v }) {
       <div class="perfil-info"><b>${personagem(v.eu.personagem)?.nome}</b><button class="botao fino" onClick=${() => setTrocar(true)}>Trocar</button></div>
     </div>`}
     <p class="na-sala">Na sala: ${v.lobby.jogadores.map((j) => j.nome).join(', ')}</p>
+    <${OndeEstou} v=${v} />
     ${v.souDiretor ? html`
       <${Configurar} cfg=${v.lobby.config} />
       <button class="botao grande comecar" onClick=${() => { vibrar(60); acao('iniciar'); }}>Começar o jogo!</button>`
@@ -151,9 +159,78 @@ function Lobby({ v }) {
   </div>`;
 }
 
+/** Perto ou longe da TV, e o convite para quem vai jogar de outro lugar. */
+function OndeEstou({ v }) {
+  const [aviso, setAviso] = useState(null);
+  const convidar = async () => {
+    const url = `${location.origin}${location.pathname}?s=${v.codigo}&longe=1`;
+    const texto = `Vem jogar Quem Sabe, Sabe! comigo. Sala ${v.codigo}, é só abrir:`;
+    try {
+      if (navigator.share) { await navigator.share({ title: 'Quem Sabe, Sabe!', text: texto, url }); return; }
+    } catch (e) { if (e?.name === 'AbortError') return; }
+    try {
+      await navigator.clipboard.writeText(`${texto} ${url}`);
+      setAviso('Link copiado! Cole no WhatsApp de quem está longe.');
+    } catch { setAviso(url); }
+  };
+  return html`<div class="onde-estou">
+    <div class="segmentos">
+      <button class=${v.longe ? '' : 'sel'} onClick=${() => v.mudarLonge(false)}>📺 Estou vendo a TV</button>
+      <button class=${v.longe ? 'sel' : ''} onClick=${() => v.mudarLonge(true)}>📱 Estou longe</button>
+    </div>
+    <small>${v.longe ? 'Você vê as perguntas, as respostas e o placar aqui no celular.' : 'Perguntas e placar na TV; o celular é o controle.'}</small>
+    <button class="botao fino convidar" onClick=${convidar}>📨 Convidar quem está longe</button>
+    ${aviso ? html`<small class="aviso-link">${aviso}</small>` : ''}
+  </div>`;
+}
+
+// ------------------------------------------------------------ longe da TV
+
+/** O que a TV mostra (para quem está longe): tema, pergunta e, se quiser, as alternativas. */
+function CartaoPergunta({ v, alternativas = false }) {
+  const p = v.pergunta;
+  if (!v.longe || !p?.texto) return null;
+  return html`<div class="cel-pergunta">
+    ${p.categoria && p.tipo !== 'pensou' ? html`<small>${p.categoria}</small>` : ''}
+    <p class="cel-enunciado">${p.tipo === 'pensou' ? html`O que a maioria vai escrever? <b>${p.texto}</b>` : p.texto}</p>
+    ${alternativas && p.alternativas ? html`<ol class="cel-alts">${p.alternativas.map((a, i) => html`
+      <li style=${`--cor:${CORES_RESPOSTA[i]}`}><b>${LETRAS[i]}</b><span>${a}</span></li>`)}</ol>` : ''}
+    ${alternativas && p.tipo === 'ordenar' && p.itens ? html`<ol class="cel-alts">${p.itens.map((a, i) => html`
+      <li style=${`--cor:${CORES_RESPOSTA[i]}`}><b>${LETRAS[i]}</b><span>${a}</span></li>`)}</ol>` : ''}
+  </div>`;
+}
+
+/** Memória: avisa, mostra a sequência e esconde, junto com a TV. */
+function Memorizar({ v }) {
+  const fase = v.tv?.memoria;
+  if (fase === 'mostrando' && v.pergunta?.sequencia) {
+    return html`<div class="cel-memoria"><small>Memorize!</small>
+      <div class="memoria-seq-cel">${v.pergunta.sequencia.map((e, i) => html`<span key=${i} style=${`animation-delay:${i * 0.12}s`}>${e}</span>`)}</div></div>`;
+  }
+  if (fase === 'antes') return html`<div class="aviso-cel"><div class="olho">🧠</div>Memorize a sequência!<small>Ela aparece aqui em instantes</small></div>`;
+  return html`<${CartaoPergunta} v=${v} alternativas />`;
+}
+
+/** Placar inteiro, em ordem, com você em destaque. */
+function PlacarCel({ v, titulo }) {
+  if (!v.placar?.length) return null;
+  return html`<div class="placar-cel">
+    ${titulo ? html`<h3>${titulo}</h3>` : ''}
+    <ol>${v.placar.map((j, i) => html`<li class=${`${j.eu ? 'eu' : ''} ${i < 3 ? `pos${i + 1}` : ''}`}>
+      <span class="pc-pos">${i + 1}º</span><${Avatar} id=${j.personagem} tamanho="9vw" />
+      <span class="pc-nome">${j.eu ? 'Você' : j.nome}</span><b>${pontos(j.pontos)}</b></li>`)}</ol>
+  </div>`;
+}
+
 // ------------------------------------------------------------ respostas
 
-function Escolha({ aoResponder }) {
+function Escolha({ aoResponder, alternativas }) {
+  // longe da TV, cada botão traz o texto da alternativa
+  if (alternativas) {
+    return html`<div class="botoes-resposta com-texto">${alternativas.map((a, i) => html`
+      <button class="resp" style=${`--cor:${CORES_RESPOSTA[i]}`} onClick=${() => aoResponder(i, `${LETRAS[i]} · ${a}`)}>
+        <b>${LETRAS[i]}</b><span>${a}</span></button>`)}</div>`;
+  }
   return html`<div class="botoes-resposta">${LETRAS.map((l, i) => html`
     <button class="resp" style=${`--cor:${CORES_RESPOSTA[i]}`} onClick=${() => aoResponder(i, l)}>${l}</button>`)}</div>`;
 }
@@ -199,14 +276,17 @@ function ErrosDuelo({ d }) {
 function DueloCel({ v, aoResponder }) {
   const d = v.duelo;
   const idx = Math.max(0, d.pistas.length - 1);
+  const acompanhar = v.longe && d.pistas.length ? html`
+    ${d.tema ? html`<p class="duelo-tema">Tema: <b>${d.tema}</b></p>` : ''}
+    <ol class="pistas-cel">${d.pistas.map((t, i) => html`<li class=${i === idx ? 'atual' : ''}>${t}</li>`)}</ol>` : '';
   if (!d.euJogo) {
     return html`<div class="duelo-cel"><p class="duelo-titulo">Duelo das pistas</p><${Dupla} d=${d} />
-      <p>Assista na TV! Na próxima pergunta pode ser você.</p><${ErrosDuelo} d=${d} /></div>`;
+      ${acompanhar || html`<p>Assista na TV! Na próxima pergunta pode ser você.</p>`}<${ErrosDuelo} d=${d} /></div>`;
   }
   if (!d.minhaVez) {
     const outro = d.jogadores[d.vez]?.nome ?? 'O outro';
     return html`<div class="duelo-cel"><${Dupla} d=${d} />
-      <p><b>Vez de ${outro}.</b>${idx < 2 ? ' Se errar, a próxima pista é sua!' : ' É a última pista.'}</p><${ErrosDuelo} d=${d} /></div>`;
+      <p><b>Vez de ${outro}.</b>${idx < 2 ? ' Se errar, a próxima pista é sua!' : ' É a última pista.'}</p>${acompanhar}<${ErrosDuelo} d=${d} /></div>`;
   }
   return html`<div class="duelo-cel minha-vez">
     <p class="duelo-titulo">Sua vez!</p>
@@ -263,12 +343,12 @@ function Apostar({ v }) {
   const a = v.aposta;
   const [enviado, setEnviado] = useState(null);
   useEffect(() => { setEnviado(null); vibrar(50); }, [v.pergunta?.n]);
-  if (!a) return html`<div class="aviso-cel olhe"><div class="olho">👀</div>Olhe para a TV</div>`;
+  if (!a) return html`<div class="aviso-cel olhe"><div class="olho">👀</div>${v.longe ? 'Aguarde…' : 'Olhe para a TV'}</div>`;
   if (a.souSorteado) {
     return html`<div class="aviso-cel olhe berlinda-eu"><b>Você está na berlinda!</b><div class="olho">🔦</div>
       Os outros estão apostando se você vai acertar. A pergunta vem já já!</div>`;
   }
-  if (!a.participa) return html`<div class="aviso-cel">Você entra na próxima rodada. Assista na TV!</div>`;
+  if (!a.participa) return html`<div class="aviso-cel">Você entra na próxima rodada.${v.longe ? '' : ' Assista na TV!'}</div>`;
   const minha = a.minha ?? enviado;
   if (minha != null) {
     const rotulo = a.modo === 'aposta' ? `${pontos(minha)} pontos` : (minha ? 'Vai acertar' : 'Vai errar');
@@ -350,16 +430,24 @@ function Responder({ v }) {
     return html`<div class="aviso-cel olhe">
       <${Avatar} id=${v.aposta.sorteado.personagem} tamanho="24vw" />
       <b>${v.aposta.sorteado.nome}</b> está respondendo…
-      <${MinhaAposta} v=${v} /></div>`;
+      <${MinhaAposta} v=${v} /></div><${CartaoPergunta} v=${v} alternativas />`;
   }
   if (!p.participa) {
+    if (v.longe) return html`<p class="so-assiste">${v.desempate ? 'Desempate entre os líderes' : 'Você entra na próxima rodada'}</p><${CartaoPergunta} v=${v} alternativas />`;
     return html`<div class="aviso-cel">${v.desempate ? 'Desempate entre os líderes. Assista na TV!' : 'Você entra na próxima rodada. Assista na TV!'}</div>`;
   }
   if (p.respondi || enviado != null) {
-    return html`<div class="enviado"><div class="check">✔</div><b>Resposta enviada!</b>${enviado != null ? html`<span>${enviado}</span>` : ''}<small>Aguarde os outros…</small></div>`;
+    return html`<div class="enviado"><div class="check">✔</div><b>Resposta enviada!</b>${enviado != null ? html`<span>${enviado}</span>` : ''}<small>Aguarde os outros…</small></div>
+      ${v.longe && p.tipo !== 'multipla' && p.tipo !== 'logica' && p.tipo !== 'memoria' ? html`<${CartaoPergunta} v=${v} />` : ''}`;
   }
+  const comTexto = v.longe && p.alternativas;
+  const cartao = v.longe && !comTexto ? html`<${CartaoPergunta} v=${v} />` : comTexto ? html`<${CartaoPergunta} v=${{ ...v, pergunta: { ...p, alternativas: null } }} />` : '';
+  return html`${cartao}${botoesDeResposta(p, responder, comTexto)}`;
+}
+
+function botoesDeResposta(p, responder, comTexto) {
   switch (p.tipo) {
-    case 'multipla': case 'logica': case 'memoria': return html`<${Escolha} aoResponder=${responder} />`;
+    case 'multipla': case 'logica': case 'memoria': return html`<${Escolha} aoResponder=${responder} alternativas=${comTexto ? p.alternativas : null} />`;
     case 'vf': return html`<${VF} aoResponder=${responder} />`;
     case 'pistas': return html`<${Texto} aoResponder=${responder} pistaIdx=${p.pistaIdx ?? 0} />`;
     case 'pensou': return html`<${Texto} aoResponder=${responder} pensou />`;
@@ -423,6 +511,8 @@ function Resultado({ v }) {
     ${r.maisPerto ? html`<div class="selo">Mais perto de todos!</div>` : ''}
     ${r.sequencia >= 2 && r.acertou && !r.apostador && tipo !== 'pensou' && !r.aposta ? html`<div class="selo">🔥 ${r.sequencia} seguidas</div>` : ''}
     <div class="res-certo">${linha}</div>
+    ${v.longe && v.pergunta?.texto && !r.bomba ? html`<p class="res-pergunta">${v.pergunta.texto}</p>` : ''}
+    ${v.longe && r.extra ? html`<p class="res-extra">${r.extra}</p>` : ''}
   </div>`;
 }
 
@@ -500,7 +590,18 @@ function Jogo({ v }) {
           <small>Pergunta ${v.rodada?.pergunta}</small>
           <p class="duelo-titulo">${d.euJogo ? 'Você está no duelo!' : 'Duelo das pistas'}</p>
           <${Dupla} d=${d} />
-          <p>${d.euJogo ? (d.souPrimeiro ? 'Você começa: a 1ª pista é sua.' : `${d.jogadores[0].nome} começa. Se errar, a 2ª pista é sua.`) : 'Olhe para a TV'}</p>
+          ${v.longe && d.tema ? html`<p class="duelo-tema">Tema: <b>${d.tema}</b></p>` : ''}
+          <p>${d.euJogo ? (d.souPrimeiro ? 'Você começa: a 1ª pista é sua.' : `${d.jogadores[0].nome} começa. Se errar, a 2ª pista é sua.`) : v.longe ? 'Acompanhe as pistas aqui.' : 'Olhe para a TV'}</p>
+        </div>`;
+        break;
+      }
+      if (v.longe) {
+        corpo = html`<div class="cel-lendo">
+          ${v.desempate ? html`<b>Desempate!</b>` : html`<small>Pergunta ${v.rodada?.pergunta} de ${v.rodada?.perguntas}</small>`}
+          ${v.aposta?.souSorteado ? html`<b>Você está na berlinda!</b>` : ''}
+          <${MinhaAposta} v=${v} />
+          ${v.pergunta?.tipo === 'memoria' ? html`<${Memorizar} v=${v} />` : html`<${CartaoPergunta} v=${v} alternativas />`}
+          <p class="dica-cel">Prepare-se: já vai valer!</p>
         </div>`;
         break;
       }
@@ -513,13 +614,15 @@ function Jogo({ v }) {
     case 'respondendo': corpo = html`<${Relogio} v=${v} />${v.pergunta?.participa ? html`<${MinhaAposta} v=${v} />` : ''}<${Responder} v=${v} />`; break;
     case 'revelando':
       corpo = v.tv && !v.tv.revelado
-        ? html`<div class="aviso-cel olhe suspense"><b>Respostas encerradas!</b><div class="olho">🥁</div>A resposta vai aparecer na TV</div>`
-        : html`<${Resultado} v=${v} />`;
+        ? html`<div class="aviso-cel olhe suspense"><b>Respostas encerradas!</b><div class="olho">🥁</div>${v.longe ? 'E a resposta certa é…' : 'A resposta vai aparecer na TV'}</div>`
+        : html`<${Resultado} v=${v} />${v.longe ? html`<${PlacarCel} v=${v} titulo="Placar" />` : ''}`;
       break;
-    case 'ranking': case 'fimRodada': corpo = html`<${Posicao} v=${v} />`; break;
+    case 'ranking': case 'fimRodada':
+      corpo = html`<${Posicao} v=${v} />${v.longe ? html`<${PlacarCel} v=${v} titulo=${v.fase === 'fimRodada' ? `Fim da rodada ${(v.rodada?.idx ?? 0) + 1}` : ''} />` : ''}`;
+      break;
     case 'podio':
       if (v.tv && !v.tv.podioRevelado) {
-        corpo = html`<div class="aviso-cel olhe suspense"><${LogoQuadro} q="podio" /><div class="olho">🥁</div>Olhe para a TV!</div>`;
+        corpo = html`<div class="aviso-cel olhe suspense"><${LogoQuadro} q="podio" /><div class="olho">🥁</div>${v.longe ? 'Revelando o pódio…' : 'Olhe para a TV!'}</div>`;
         break;
       }
       corpo = html`<div class="cel-podio">
@@ -540,6 +643,8 @@ function Jogo({ v }) {
       <${Avatar} id=${v.eu?.personagem} tamanho="11vw" />
       <span class="cel-nome">${v.eu?.nome}${v.souDiretor ? ' 👑' : ''}</span>
       <b class="cel-pts">${pontos(ptsTopo)}${mostraPos ? html`<small class="cel-pos">${ordinal(v.eu.posicao)}</small>` : ''}</b>
+      ${v.fase !== 'lobby' ? html`<button class="cel-onde" title=${v.longe ? 'Estou longe da TV' : 'Estou vendo a TV'}
+        onClick=${() => v.mudarLonge(!v.longe)}>${v.longe ? '📱' : '📺'}</button>` : ''}
     </header>
     <main class="cel-corpo">${corpo}</main>
     <${Diretor} v=${v} />
@@ -572,6 +677,12 @@ function App({ codigoInicial }) {
   }, []);
   const [vista, setVista] = useState(null);
   const [status, setStatus] = useState(null);
+  const [longe, setLonge] = useState(lerLonge);
+  const mudarLonge = (sim) => {
+    setLonge(sim);
+    try { localStorage.setItem(CHAVE_LONGE, sim ? '1' : '0'); } catch { /* sem armazenamento */ }
+    vibrar(20);
+  };
 
   const entrar = (codigo, nome) => {
     setEntrou({ codigo, nome });
@@ -591,7 +702,7 @@ function App({ codigoInicial }) {
     ? html`<div class=${`faixa-status ${status.s}`}>${status.detalhe || MENSAGENS[status.s]}
         ${status.s === 'recusado' || status.s === 'sem-sala' ? html` <button class="botao fino" onClick=${() => { sessionStorage.removeItem(CHAVE_SALA); location.assign(location.pathname); }}>Voltar</button>` : ''}</div>`
     : null;
-  return html`${faixa}${vista ? html`<${Jogo} v=${vista} />` : html`<div class="aviso-cel">Conectando na sala ${entrou.codigo}…</div>`}`;
+  return html`${faixa}${vista ? html`<${Jogo} v=${{ ...vista, longe, mudarLonge, codigo: entrou.codigo }} />` : html`<div class="aviso-cel">Conectando na sala ${entrou.codigo}…</div>`}`;
 }
 
 export function iniciarCelular(raiz, codigo) {
