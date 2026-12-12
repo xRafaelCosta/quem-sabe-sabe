@@ -28,7 +28,7 @@ export const QUADROS = {
     cores: ['#2f5d0a', '#9be22d', '#ff7ad9'], musica: 'engrenagem',
   },
   vf: {
-    nome: 'V ou F Relâmpago', linhas: ['V ou F', 'Relâmpago'], icone: 'raio',
+    nome: 'Verdadeiro ou Falso', linhas: ['Verdadeiro', 'ou Falso'], icone: 'raio',
     slogan: 'Cinco segundos por frase. Sem pensar duas vezes!',
     cores: ['#8a1010', '#ffd60a', '#22c55e'], musica: 'relampago',
   },

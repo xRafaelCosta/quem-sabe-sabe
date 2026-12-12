@@ -15,7 +15,7 @@ export const RODADAS = {
   multipla: { nome: 'Múltipla escolha', tipos: ['multipla'] },
   pistas: { nome: 'Três pistas', tipos: ['pistas'] },
   raciocinio: { nome: 'Raciocínio', tipos: ['ordenar', 'memoria', 'conta', 'estimativa', 'logica'] },
-  vf: { nome: 'V ou F relâmpago', tipos: ['vf'] },
+  vf: { nome: 'Verdadeiro ou Falso', tipos: ['vf'] },
   pensou: { nome: 'Pensou Igual', tipos: ['pensou'] },
   aposta: { nome: 'Aposta', tipos: ['multipla'] },
   berlinda: { nome: 'Na Berlinda', tipos: ['multipla'] },

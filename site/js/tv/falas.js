@@ -66,8 +66,8 @@ export const FALAS = {
     'Hora de esquentar os neurônios! Vem aí conta, memória, lógica e muito mais.',
   ],
   vf: [
-    'Verdadeiro ou falso relâmpago! Cinco segundos por frase, e acerto seguido multiplica os pontos!',
-    'Relâmpago! Verdadeiro ou falso, cinco segundinhos cada. Acertou em sequência, o ponto cresce!',
+    'Verdadeiro ou Falso! Cinco segundos por frase, e acerto seguido multiplica os pontos!',
+    'É Verdadeiro ou Falso, cinco segundinhos cada! Acertou em sequência, o ponto cresce!',
   ],
   pensou: [
     'Rodada Pensou Igual! Eu dou o tema e cada um escreve a primeira coisa que vier à cabeça. Ganha ponto quem pensar igual à turma!',

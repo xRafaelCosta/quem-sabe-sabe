@@ -14,7 +14,7 @@ controle (QR code). Roda no navegador: Firestick, smart TV ou notebook ligado na
 3. A pergunta aparece na TV; cada um responde no seu celular. Até 16 jogadores.
 
 Quadros: Múltipla Escolha, Três Pistas (duelo de dois), Raciocínio (ordenar, memória,
-conta, estimativa, lógica), V ou F Relâmpago, Pensou Igual, Aposta, Na Berlinda,
+conta, estimativa, lógica), Verdadeiro ou Falso, Pensou Igual, Aposta, Na Berlinda,
 Balão-Bomba, Mão na Campainha, Antes ou Depois, Último de Pé, Ladrão de Pontos, Emojinário,
 Fuja da Maioria, Complete o Ditado, Quem é Mais Provável?, Lorota, Onde Fica? e Rabisco.
 A última rodada vale dobro; empate no topo vai para o Desempate por estimativa.
