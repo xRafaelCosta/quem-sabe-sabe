@@ -7,6 +7,7 @@ import { EMOTES, FRASES } from '../comum/visual.js';
 const INTERVALO_EMOTE = 1500; // por pessoa (criança não inunda a tela)
 const INTERVALO_FRASE = 2500;
 const INTERVALO_DANCA = 450;
+const DANCA_MS = 2200; // uma dancinha: quatro tempos
 const VIDA_EMOTE = 2200;
 const VIDA_FRASE = 3000;
 const MAX_FRASES = 3;
@@ -21,6 +22,7 @@ let frases = []; // { k, id, texto, x, y, nome, ate }
 let recentes = []; // { id, emoji, t }
 let combo = null; // { k, emoji, ids:Set, ate }
 const dancas = new Map(); // id -> { k, giro, ate }
+const passoAnterior = new Map(); // id -> giro da última dança (a próxima usa o outro passo)
 
 /** Centro de cima do personagem do jogador, em coordenadas do palco (1920x1080). */
 export function posicaoDe(id) {
@@ -100,13 +102,19 @@ export function frase(id, i, { nome, ids }, agora = Date.now()) {
   return true;
 }
 
-/** Toque no "Dançar!": o personagem gira ou pula (alternando). */
+/**
+ * Toque no "Dançar!": o personagem sai do disco e dança (rebolado ou vira-vira, alternando).
+ * Tocar de novo no meio estica a dança sem recomeçar o passo.
+ */
 export function dancar(id, agora = Date.now()) {
   limpar(agora);
   if (!podeAgora('danca', id, agora, INTERVALO_DANCA)) return false;
-  const antes = dancas.get(id);
+  const atual = dancas.get(id);
+  if (atual) { atual.ate = agora + DANCA_MS; return true; }
   seq += 1;
-  dancas.set(id, { k: seq, giro: !(antes?.giro ?? false), ate: agora + 900 });
+  const giro = !(passoAnterior.get(id) ?? false);
+  passoAnterior.set(id, giro);
+  dancas.set(id, { k: seq, giro, ate: agora + DANCA_MS });
   return true;
 }
 
@@ -117,7 +125,11 @@ export function dancaDe(id, agora = Date.now()) {
 }
 
 export function haReacoes(agora = Date.now()) {
-  return emotes.some((e) => e.ate > agora) || frases.some((f) => f.ate > agora) || Boolean(combo && combo.ate > agora) || dancas.size > 0;
+  // um quarto de segundo a mais: a TV redesenha uma vez depois do fim, para tirar o que acabou
+  const vivo = (x) => x.ate > agora - 250;
+  const ha = emotes.some(vivo) || frases.some(vivo) || Boolean(combo && vivo(combo)) || [...dancas.values()].some(vivo);
+  if (!ha) limpar(agora);
+  return ha;
 }
 
 /** Camada por cima de tudo: emotes subindo, balões de frase e a chuva do combo. */

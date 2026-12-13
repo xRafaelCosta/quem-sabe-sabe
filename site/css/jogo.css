@@ -593,6 +593,8 @@ body.modo-celular { min-height: 100dvh; font-size: 17px; }
 .pv-j.fora { opacity: .45; }
 .placar-vivo.compacto { gap: 6px; }
 .placar-vivo.compacto .pv-j { font-size: 21px; gap: 7px; padding-right: 12px; }
+.pv-segredo { display: inline-flex; align-items: center; gap: 8px; padding: 8px 20px; border-radius: 999px; background: rgba(0, 0, 0, .45); border: 2px solid var(--ouro); color: var(--ouro); font-size: 24px; font-weight: 800; box-shadow: 0 4px 0 rgba(0, 0, 0, .3); }
+.placar-secreto-aviso { margin: -12px 0 18px; padding: 8px 24px; border-radius: 999px; background: rgba(0, 0, 0, .45); border: 2px solid var(--ouro); color: var(--ouro); font-size: 28px; font-weight: 800; text-align: center; }
 .pv-resto { font-size: 22px; font-weight: 900; padding: 6px 12px; border-radius: 999px; background: rgba(0,0,0,.45); }
 
 /* ------------------------------------------------------------ longe da TV (celular) */

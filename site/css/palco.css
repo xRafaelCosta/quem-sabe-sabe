@@ -42,18 +42,39 @@
 .suor b:nth-child(2) { right: 12%; animation-delay: .4s; }
 @keyframes gota { 0% { opacity: 0; transform: translateY(-6px) scale(.6); } 20% { opacity: 1; } 100% { opacity: 0; transform: translateY(46px) scale(1); } }
 
-/* ------------------------------------------------ sequência pegando fogo (E05) */
+/* ------------------------------------------------ sequência pegando fogo (E05)
+   Chama de desenho por trás do personagem (só as línguas aparecem acima da cabeça), aro
+   alaranjado no círculo e o selo 🔥N com a sequência. Fica dentro da largura do jogador. */
 .faixa-j > .avatar { position: relative; z-index: 1; }
-.fogo { position: absolute; left: 50%; top: calc(var(--tam, 120px) * -.75); width: calc(var(--tam, 120px) * 1.6); height: calc(var(--tam, 120px) * 1.8); margin-left: calc(var(--tam, 120px) * -.8); z-index: 0; pointer-events: none; font-style: normal; animation: fogo-acende .5s cubic-bezier(.2, 1.4, .4, 1); }
-.fogo b { position: absolute; bottom: 0; left: 50%; width: 70%; height: 100%; margin-left: -35%; border-radius: 50% 50% 45% 45% / 65% 65% 35% 35%;
-  background: radial-gradient(ellipse at 50% 85%, #fff6b0 0%, #ffd23f 22%, #ff8a00 48%, rgba(255, 61, 0, .85) 66%, rgba(255, 61, 0, 0) 76%);
-  transform-origin: 50% 100%; animation: chama 0.9s ease-in-out infinite alternate; }
-.fogo b:nth-child(2) { left: 28%; width: 50%; height: 78%; animation-duration: .7s; animation-delay: -.3s; }
-.fogo b:nth-child(3) { left: 72%; width: 50%; height: 70%; animation-duration: .8s; animation-delay: -.5s; }
-.fogo.n5 { transform: scale(1.18); }
-.fogo.n7 { transform: scale(1.36); filter: saturate(1.4) brightness(1.1); }
-@keyframes chama { from { transform: scale(1, .92) skewX(-3deg); opacity: .85; } to { transform: scale(.94, 1.08) skewX(4deg); opacity: 1; } }
-@keyframes fogo-acende { from { opacity: 0; transform: scale(.2); } }
+.fogo { position: absolute; left: 50%; top: calc(var(--tam, 120px) * -.68); width: calc(var(--tam, 120px) * 1.3); height: calc(var(--tam, 120px) * 1.5); margin-left: calc(var(--tam, 120px) * -.65);
+  z-index: 0; pointer-events: none; font-style: normal; transform-origin: 50% 85%; animation: fogo-acende .45s cubic-bezier(.2, 1.5, .4, 1) backwards; }
+.fogo svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.fogo .ch, .fogo .ch path { transform-box: fill-box; transform-origin: 50% 100%; }
+.fogo .ch path { animation: chama-a .5s ease-in-out infinite alternate; }
+.fogo .ch1 path { fill: #ff3d1f; }
+.fogo .ch2 { transform: scale(-.84, .92); }
+.fogo .ch2 path { fill: #ff8c1a; animation-name: chama-b; animation-duration: .42s; }
+.fogo .ch3 { transform: scale(.6, .8); }
+.fogo .ch3 path { fill: #ffd84a; animation-duration: .36s; animation-delay: -.2s; }
+.fogo.n3 { transform: scale(.92); }
+.fogo.n7 { transform: scale(1.14); }
+.fogo.n7 .ch1 path { fill: #ff2448; }
+.fogo.n7 .ch3 path { fill: #fff4b8; }
+@keyframes chama-a { from { transform: scale(1, .93) skewX(-2deg); } to { transform: scale(.97, 1.05) skewX(3deg); } }
+@keyframes chama-b { from { transform: scale(.96, 1.05) skewX(3deg); } to { transform: scale(1, .92) skewX(-3deg); } }
+@keyframes fogo-acende { from { opacity: 0; transform: scale(.2, .1); } }
+.fogo > b { position: absolute; bottom: 38%; left: 50%; width: 7px; height: 7px; margin-left: -3px; border-radius: 50%; background: #ffe066; box-shadow: 0 0 8px 2px rgba(255, 140, 26, .9);
+  opacity: 0; animation: brasa 1.5s ease-out infinite; }
+.fogo > b:nth-of-type(2) { left: 24%; --dx: -10px; animation-delay: -.4s; }
+.fogo > b:nth-of-type(3) { left: 76%; --dx: 12px; animation-delay: -.8s; }
+.fogo > b:nth-of-type(4) { left: 40%; --dx: 4px; animation-delay: -1.15s; }
+@keyframes brasa { 0% { opacity: 0; transform: translate(0, 0) scale(1); } 15% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--dx, 6px), calc(var(--tam, 120px) * -.75)) scale(.4); } }
+.faixa-j.em-chamas:not(.acertou):not(.errou):not(.nao) .avatar.figura::before { border-color: #ffd84a; box-shadow: 0 0 0 3px #ff6a1a, 0 0 18px 4px rgba(255, 106, 26, .65), 0 4px 0 rgba(0, 0, 0, .3); }
+.faixa-j.em-chamas.esperando { opacity: .8; }
+.fogo-selo { position: absolute; z-index: 3; top: calc(var(--tam, 120px) * .64); left: calc(50% - var(--tam, 120px) * .58); padding: 1px 9px 1px 5px; border-radius: 999px;
+  background: linear-gradient(#ffb21a, #ff4a1c); color: #fff; font-style: normal; font-family: var(--fonte-forte); font-size: clamp(17px, calc(var(--tam, 120px) * .17), 28px); line-height: 1.2; white-space: nowrap;
+  box-shadow: 0 0 0 3px #fff, 0 3px 0 rgba(0, 0, 0, .35); animation: selo-entra .4s cubic-bezier(.2, 1.6, .4, 1); }
+@keyframes selo-entra { from { transform: scale(0) rotate(-20deg); } }
 .fumaca { position: absolute; left: 50%; top: 0; z-index: 4; pointer-events: none; font-style: normal; }
 .fumaca b { position: absolute; width: 46px; height: 46px; margin-left: -23px; border-radius: 50%; background: radial-gradient(circle, rgba(220, 220, 230, .9), rgba(160, 160, 175, 0) 70%); opacity: 0; animation: fumaca-sobe 1.6s ease-out forwards; }
 .fumaca b:nth-child(2) { margin-left: -50px; animation-delay: .15s; }
@@ -102,19 +123,40 @@
 .combo-selo span { color: var(--ouro); }
 @keyframes combo-pulsa { 0% { opacity: 0; transform: translate(-50%, -50%) rotate(-6deg) scale(.3); } 12% { opacity: 1; transform: translate(-50%, -50%) rotate(-6deg) scale(1.15); } 20% { transform: translate(-50%, -50%) rotate(-6deg) scale(1); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -60%) rotate(-6deg) scale(1.05); } }
 
-/* ------------------------------------------------ dancinha do placar (E10) */
-.ranking-avatar .danca { display: inline-block; }
-.tela-fim-rodada .ranking-avatar .danca, .tela-ranking .ranking-avatar .danca { animation: danca-placar .5s ease-in-out infinite alternate; animation-delay: calc(var(--i, 0) * -.13s); transform-origin: 50% 100%; }
-.tela-fim-rodada .ranking-avatar .danca.giro, .tela-ranking .ranking-avatar .danca.giro { animation: danca-giro .8s cubic-bezier(.3, 1.3, .5, 1); }
-.tela-fim-rodada .ranking-avatar .danca.pulo, .tela-ranking .ranking-avatar .danca.pulo { animation: danca-pulo .7s cubic-bezier(.3, 1.4, .5, 1); }
-@keyframes danca-placar { from { transform: rotate(-8deg) translateY(0); } to { transform: rotate(8deg) translateY(-5px); } }
-@keyframes danca-giro { from { transform: rotate(0) scale(1); } 50% { transform: rotate(200deg) scale(1.3); } to { transform: rotate(360deg) scale(1); } }
-@keyframes danca-pulo { 0%, 100% { transform: translateY(0) scale(1); } 40% { transform: translateY(-46px) scale(1.15, .9); } 70% { transform: translateY(0) scale(1.1, .9); } }
+/* ------------------------------------------------ dancinha do placar (E10)
+   O disco fica no lugar: só o personagem dança dentro dele (rebolado ou vira-vira), o aro
+   pisca em cores de pista, notas musicais sobem e uma luz de boate passa pela linha. */
+.ranking-avatar .danca { position: relative; display: inline-block; }
+.tela-fim-rodada .ranking-avatar .avatar.figura img, .tela-ranking .ranking-avatar .avatar.figura img { transform-origin: 50% 100%; animation: balanca-placar 1.4s ease-in-out infinite; animation-delay: calc(var(--i, 0) * -.23s); }
+.ranking-avatar .danca.rebola .avatar.figura img { animation: rebola .55s ease-in-out infinite; }
+.ranking-avatar .danca.vira .avatar.figura img { animation: vira .6s ease-in-out infinite; }
+.ranking-avatar .danca.rebola .avatar.figura::before, .ranking-avatar .danca.vira .avatar.figura::before { animation: aro-pista .55s steps(1) infinite; }
+@keyframes balanca-placar { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg) translateY(-2px); } }
+@keyframes rebola { 0%, 100% { transform: rotate(-15deg) scale(1.06, .94); } 25% { transform: translateY(-16px) scale(.95, 1.08); } 50% { transform: rotate(15deg) scale(1.06, .94); } 75% { transform: translateY(-16px) scale(.95, 1.08); } }
+@keyframes vira { 0%, 100% { transform: scaleX(1); } 25% { transform: translateY(-18px) scaleX(-1) rotate(-8deg); } 50% { transform: scaleX(-1); } 75% { transform: translateY(-18px) scaleX(1) rotate(8deg); } }
+@keyframes aro-pista {
+  0% { border-color: #ff4fd8; box-shadow: 0 0 16px 5px rgba(255, 79, 216, .8), 0 4px 0 rgba(0, 0, 0, .3); }
+  25% { border-color: #4fd8ff; box-shadow: 0 0 16px 5px rgba(79, 216, 255, .8), 0 4px 0 rgba(0, 0, 0, .3); }
+  50% { border-color: #ffe14f; box-shadow: 0 0 16px 5px rgba(255, 225, 79, .8), 0 4px 0 rgba(0, 0, 0, .3); }
+  75% { border-color: #7dff7a; box-shadow: 0 0 16px 5px rgba(125, 255, 122, .8), 0 4px 0 rgba(0, 0, 0, .3); } }
+.notas { position: absolute; inset: 0; z-index: 3; pointer-events: none; font-style: normal; }
+.notas b { position: absolute; left: 50%; top: 0; font-size: 44px; line-height: 1; -webkit-text-stroke: 2px #fff; paint-order: stroke fill; text-shadow: 0 3px 0 rgba(0, 0, 0, .4); opacity: 0; animation: nota-sobe 1.1s ease-out infinite; }
+.notas b:nth-child(1) { --dx: -52px; --r: -18deg; color: #ffe14f; }
+.notas b:nth-child(2) { --dx: 46px; --r: 16deg; color: #4fd8ff; animation-delay: .37s; }
+.notas b:nth-child(3) { --dx: -6px; --r: 8deg; color: #ff7ae0; animation-delay: .74s; }
+@keyframes nota-sobe { 0% { opacity: 0; transform: translate(-50%, 18px) scale(.5); } 20% { opacity: 1; } 100% { opacity: 0; transform: translate(calc(-50% + var(--dx)), -64px) scale(1.15) rotate(var(--r)); } }
+.linha-ranking.dancando { z-index: 2; }
+.linha-ranking.dancando::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; mix-blend-mode: screen;
+  background: linear-gradient(100deg, transparent 15%, rgba(255, 79, 216, .4) 32%, rgba(79, 216, 255, .4) 50%, rgba(255, 225, 79, .4) 68%, transparent 85%) 0 0 / 300% 100%;
+  animation: pista 1.1s linear infinite; }
+@keyframes pista { from { background-position: 100% 0; } to { background-position: -50% 0; } }
 
 /* ------------------------------------------------ modo leve */
 .leve .faixa-j.esperando[class*="mov-"] .avatar, .leve .cartao-jogador[class*="mov-"] .avatar { animation: none !important; }
-.leve .pensando b, .leve .fogo b, .leve .coroa-palco { animation: none !important; }
-.leve .tela-fim-rodada .ranking-avatar .danca:not(.giro):not(.pulo), .leve .tela-ranking .ranking-avatar .danca:not(.giro):not(.pulo) { animation: none; }
+.leve .pensando b, .leve .fogo .ch path, .leve .coroa-palco { animation: none !important; }
+.leve .fogo > b { display: none; }
+.leve .tela-fim-rodada .ranking-avatar .danca:not(.rebola):not(.vira) .avatar.figura img, .leve .tela-ranking .ranking-avatar .danca:not(.rebola):not(.vira) .avatar.figura img { animation: none; }
+.leve .notas, .leve .linha-ranking.dancando::after { display: none; }
 .leve .faixa-j.esperando.aflito .avatar { animation: aflito .3s linear infinite !important; }
 
 /* ------------------------------------------------ celular: emotes, frases e Dançar */

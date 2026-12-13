@@ -103,16 +103,19 @@ export function vistaCelular(p, id, agora = 0) {
   const j = p.jogador(id);
   if (!j) return { fase: 'fora', v: p.versao };
   const rank = p.ranking();
+  // placar secreto (última rodada): nada de pontos nem posição; a Aposta ainda precisa do saldo
+  const secreto = p.placarSecreto;
   const v = {
     v: p.versao,
     fase: p.fase,
     pausado: Boolean(p.pausa),
     souDiretor: p.diretor === id,
+    secreto,
     eu: {
       nome: j.nome,
       personagem: j.personagem,
-      pontos: j.pontos,
-      posicao: rank.findIndex((x) => x.id === id) + 1,
+      pontos: secreto && p.modo !== 'aposta' ? null : j.pontos,
+      posicao: secreto ? null : rank.findIndex((x) => x.id === id) + 1,
       total: rank.length,
       ativo: j.ativo,
     },
@@ -198,7 +201,7 @@ export function vistaCelular(p, id, agora = 0) {
     v.roubo = {
       ladrao: { nome: l.nome, personagem: l.personagem },
       souLadrao: rb.ladrao === id,
-      alvos: rb.ladrao === id && !rb.feito ? rb.alvos.map((x) => ({ nome: p.jogador(x).nome, personagem: p.jogador(x).personagem, pontos: p.jogador(x).pontos })) : null,
+      alvos: rb.ladrao === id && !rb.feito ? rb.alvos.map((x) => ({ nome: p.jogador(x).nome, personagem: p.jogador(x).personagem, pontos: secreto ? null : p.jogador(x).pontos })) : null,
       feito: rb.feito,
       vitima: vit ? { nome: vit.nome, personagem: vit.personagem } : null,
       souVitima: rb.vitima === id,
@@ -303,7 +306,7 @@ export function vistaCelular(p, id, agora = 0) {
     }
   }
   // placar para quem está longe (o celular só mostra depois que a TV revela)
-  if (['revelando', 'roubando', 'ranking', 'fimRodada'].includes(p.fase)) {
+  if (!secreto && ['revelando', 'roubando', 'ranking', 'fimRodada'].includes(p.fase)) {
     v.placar = rank.map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos, eu: x.id === id }));
   }
   if (p.fase === 'podio') v.podio = rank.slice(0, 3).map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos }));

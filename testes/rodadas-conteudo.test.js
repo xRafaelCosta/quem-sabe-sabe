@@ -142,7 +142,7 @@ test('Complete o Ditado: é uma múltipla escolha; a revelação lê o ditado in
   const p = partidaCom([{ tipo: 'ditado', perguntas: 3 }, { tipo: 'multipla', perguntas: 2 }], ['a', 'b']);
   const q = p.pergunta;
   assert.equal(q.tipo, 'ditado');
-  assert.equal(textoLeitura(q), 'Quem não tem cão... A: late sozinho. B: caça com gato. C: compra um peixe. D: dorme cedo.');
+  assert.equal(textoLeitura(q), 'Quem não tem cão...'); // as alternativas ficam só na tela
   assert.equal(textoRevelacao(q), 'Quem não tem cão caça com gato!');
   assert.equal(vistaCelular(p, 'a').pergunta.alternativas.length, 4);
   p.abrirRespostas(0);

@@ -89,8 +89,8 @@ precisam dividir a sala: nada em que quase todo mundo escolhe a mesma.
 **ditado** (Complete o Ditado) — `inicio` (o começo, como o apresentador lê),
 `alternativas` (4 finais: o verdadeiro e 3 inventados, engraçados e do mesmo tamanho),
 `correta` (0–3, distribuída por igual), `completo` (o ditado inteiro = início + final
-certo) e `significado` (opcional, 1 frase). O jogo não embaralha as alternativas: a voz
-gravada lê na ordem do arquivo.
+certo) e `significado` (opcional, 1 frase). O jogo não embaralha as alternativas: a
+revelação gravada diz a letra da certa ("é a B") na ordem do arquivo.
 
 ```json
 {"id":"cd-portugues-001","tipo":"ditado","categoria":"portugues","dificuldade":"facil",

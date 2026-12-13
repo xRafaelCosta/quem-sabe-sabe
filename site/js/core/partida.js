@@ -108,6 +108,14 @@ export class Partida {
 
   get rodada() { return this.rodadas[this.rodadaIdx] ?? null; }
 
+  /**
+   * Placar secreto: na última rodada (de uma partida com mais de uma) ninguém vê pontos,
+   * posições nem quem lidera, nem no desempate. Tudo aparece no pódio.
+   */
+  get placarSecreto() {
+    return this.rodadas.length > 1 && this.rodadaIdx >= this.rodadas.length - 1 && !['lobby', 'podio'].includes(this.fase);
+  }
+
   /** Tipo da rodada que manda nas regras agora (o desempate tem regra própria). */
   get modo() {
     return this.desempate ? null : (this.rodada?.tipo ?? null);
@@ -944,11 +952,16 @@ export class Partida {
     this.mudou();
   }
 
-  /** Acabou o tempo (ou o diretor pulou): o jogo rouba de quem tem mais pontos. */
+  /**
+   * Acabou o tempo (ou o diretor pulou): o jogo rouba de quem tem mais pontos. Com o placar
+   * secreto, sorteia (roubar do mais rico entregaria quem está na frente).
+   */
   roubarSozinho() {
     const r = this.resultado?.roubo;
     if (!r || r.feito) return false;
-    const vitima = r.alvos.slice().sort((a, b) => this.jogadores.get(b).pontos - this.jogadores.get(a).pontos)[0];
+    const vitima = this.placarSecreto
+      ? r.alvos[Math.floor(this.rng() * r.alvos.length)]
+      : r.alvos.slice().sort((a, b) => this.jogadores.get(b).pontos - this.jogadores.get(a).pontos)[0];
     r.automatico = true;
     this.executarRoubo(vitima);
     return true;

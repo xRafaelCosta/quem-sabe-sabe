@@ -108,6 +108,11 @@ export const FALAS = {
     'E atenção: esta é a última rodada, e vale o dobro! Ainda dá pra virar!',
     'Última rodada, valendo o dobro! Quem está lá atrás, a hora é agora!',
   ],
+  // última rodada: os pontos somem da tela até o pódio
+  placarSecreto: [
+    'E tem mais: daqui pra frente o placar fica secreto! Quem ganhou, só no pódio.',
+    'Segredo total: nesta rodada ninguém vê os pontos. O campeão só aparece no pódio!',
+  ],
   memorize: [
     'Memorize! Olha bem, que vai sumir!',
     'Presta atenção na tela... grava tudo!',
@@ -244,6 +249,10 @@ export const FALAS = {
   ],
   rouboSozinho: [
     'Demorou para escolher? Então eu escolho: roubo de quem tem mais!',
+  ],
+  // na última rodada o placar é segredo: o Zé sorteia a vítima
+  rouboSorteio: [
+    'Demorou para escolher? Então vai no sorteio!',
   ],
   emoji: [
     'Emojinário! Os emojis contam uma história: filme, música, ditado... Digite o que é. Três chances, e quem acertar antes da dica ganha mais!',

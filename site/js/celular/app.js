@@ -294,14 +294,14 @@ function RouboCel({ v }) {
     return html`<div class=${`roubo-cel ${rb.souLadrao ? 'ganhou' : rb.souVitima ? 'perdeu' : ''}`}>
       <div class="olho">${rb.souVitima ? '😱' : '💰'}</div>
       <p>${texto}</p>
-      ${rb.souLadrao ? html`<div class="res-pontos">+${pontos(rb.valor)}</div>` : ''}
-      ${rb.souVitima ? html`<div class="res-pontos perda">−${pontos(rb.valor)}</div>` : ''}
+      ${rb.souLadrao && !v.secreto ? html`<div class="res-pontos">+${pontos(rb.valor)}</div>` : ''}
+      ${rb.souVitima && !v.secreto ? html`<div class="res-pontos perda">−${pontos(rb.valor)}</div>` : ''}
     </div>`;
   }
   if (rb.souLadrao && rb.alvos) {
     return html`<div class="roubo-cel"><b>Você acertou mais rápido!</b><small>De quem você vai roubar?</small></div>
       <div class="alvos-roubo">${rb.alvos.map((a, i) => html`<button class="alvo" onClick=${() => { if (acao('roubar', { alvo: i })) vibrar(60); }}>
-        <${Avatar} id=${a.personagem} tamanho="14vw" /><span>${a.nome}</span><b>${pontos(a.pontos)}</b></button>`)}</div>`;
+        <${Avatar} id=${a.personagem} tamanho="14vw" /><span>${a.nome}</span>${a.pontos != null ? html`<b>${pontos(a.pontos)}</b>` : ''}</button>`)}</div>`;
   }
   return html`<div class="aviso-cel olhe"><${Avatar} id=${rb.ladrao.personagem} tamanho="24vw" />
     <b>${rb.ladrao.nome}</b> vai roubar alguém…<small>Segure a carteira!</small></div>`;
@@ -740,8 +740,8 @@ function Resultado({ v }) {
   return html`<div class=${`resultado ${classe}`}>
     ${v.eu?.personagem && !assistiu ? html`<img class="reacao" src=${srcPersonagem(v.eu.personagem, feliz ? 'acertou' : 'errou')} alt="" draggable="false" />` : ''}
     <div class="res-titulo">${titulo}</div>
-    ${r.pontos > 0 ? html`<div class="res-pontos">+${pontos(r.pontos)}</div>` : ''}
-    ${r.pontos < 0 ? html`<div class="res-pontos perda">−${pontos(-r.pontos)}</div>` : ''}
+    ${r.pontos > 0 && !v.secreto ? html`<div class="res-pontos">+${pontos(r.pontos)}</div>` : ''}
+    ${r.pontos < 0 && !v.secreto ? html`<div class="res-pontos perda">−${pontos(-r.pontos)}</div>` : ''}
     ${r.aposta ? html`<div class="selo">Aposta: ${pontos(r.aposta)}</div>` : ''}
     ${r.maisPerto ? html`<div class="selo">Mais perto de todos!</div>` : ''}
     ${r.sequencia >= 2 && r.acertou && !r.apostador && !['pensou', 'maioria', 'provavel', 'rabisco'].includes(tipo) && !r.aposta && !r.campainhaRodada && !v.ultimo ? html`<div class="selo">🔥 ${r.sequencia} seguidas</div>` : ''}
@@ -790,6 +790,9 @@ function Dancar() {
 }
 
 function Posicao({ v }) {
+  if (v.secreto) {
+    return html`<div class="posicao secreta"><div class="pos-num">🔒</div><div class="pos-pts">Placar secreto: só no pódio!</div></div>`;
+  }
   return html`<div class="posicao">
     <div class="pos-num">${v.eu.posicao ? ordinal(v.eu.posicao) : '–'}<small> de ${v.eu.total}</small></div>
     <div class="pos-pts">${pontos(v.eu.pontos)} pontos</div>
@@ -924,7 +927,7 @@ function Jogo({ v }) {
     <header class="cel-topo">
       <${Avatar} id=${v.eu?.personagem} tamanho="11vw" />
       <span class="cel-nome">${v.eu?.nome}${v.souDiretor ? ' 👑' : ''}</span>
-      <b class="cel-pts">${pontos(ptsTopo)}${mostraPos ? html`<small class="cel-pos">${ordinal(v.eu.posicao)}</small>` : ''}</b>
+      <b class="cel-pts">${v.secreto ? html`<span title="Placar secreto até o pódio">🔒</span>` : pontos(ptsTopo)}${mostraPos ? html`<small class="cel-pos">${ordinal(v.eu.posicao)}</small>` : ''}</b>
       ${v.fase !== 'lobby' ? html`<button class="cel-onde" title=${v.longe ? 'Estou longe da TV' : 'Estou vendo a TV'}
         onClick=${() => v.mudarLonge(!v.longe)}>${v.longe ? '📱' : '📺'}</button>` : ''}
     </header>

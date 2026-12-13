@@ -106,8 +106,10 @@ sorteia Lorota nem Rabisco, que são mais demorados.
 - Showman cartoon de terno brilhante, vaidoso, apaixonado pelos próprios holofotes.
 - Tom **zoeiro leve**: zoa erro, último lugar, sequência de erros e chute; **sem palavrão
   nem ofensa**.
-- **Voz lendo tudo**: perguntas, alternativas, pistas e comentários. Áudio **gerado antes**
-  (arquivo por fala), para soar igual em qualquer TV.
+- **Voz lendo**: perguntas, pistas e comentários. Áudio **gerado antes** (arquivo por fala),
+  para soar igual em qualquer TV. Desde 13/12/2026 o Zé **não lê as alternativas**: elas
+  ficam só na tela (lidas em voz alta, atrasavam a resposta); na revelação ele diz a letra e
+  o texto da certa.
 - **Voz gravada (11/12/2026): voz neural da Microsoft "Antonio"** (a do "ler em voz alta"
   do Edge), sem custo, gravada com `ferramentas/gerar-voz-edge.py`: falas do Zé e todos os
   trechos das perguntas do banco. Motivo: o navegador do Fire TV **não tem voz do sistema**,
@@ -135,14 +137,25 @@ sorteia Lorota nem Rabisco, que são mais demorados.
   emoji na tela inteira, com "COMBO x4" e palmas.
 - **Suspense**: quem não respondeu mostra um balão "..."; nos últimos 5 s treme e sua, e o Zé
   faz cara de suspense (sem dizer nomes). Não vale no relâmpago.
-- **Pegando fogo**: 3, 5 e 7 acertos seguidos acendem (e aumentam) um fogo atrás do
-  personagem; quando erra, apaga com fumaça. O Zé comenta sem dizer quem.
+- **Pegando fogo**: 3, 5 e 7 acertos seguidos acendem (e aumentam) uma chama de desenho
+  atrás do personagem (três camadas: vermelha, laranja e amarela; brasas a partir de 5), com
+  aro laranja no disco e o selo "🔥N" com a sequência; quando erra, apaga com fumaça. O Zé
+  comenta sem dizer quem.
 - **Coroa do líder**: o primeiro do placar usa coroa; quando a liderança muda ela voa do antigo
   para o novo, com som de virada. No empate fica com quem chegou primeiro.
 - **Close da revelação**: quem acertou sozinho ("Só Bia!") ou foi bem mais rápido que o segundo
   (1,5 s ou mais) aparece grande, com holofote, confete e carimbo.
-- **Dancinha**: no placar os personagens balançam no ritmo; o celular mostra "Dançar!" e cada
-  toque faz o personagem girar ou pular na TV.
+- **Dancinha**: no placar os personagens balançam de leve dentro do disco; o celular mostra
+  "Dançar!" e o toque faz o personagem dançar por ~2 s (rebolado ou vira-vira, alternando),
+  com o aro piscando em cores de pista, notas musicais subindo e uma luz de boate passando
+  pela linha. O disco não sai do lugar; tocar de novo no meio estica a dança.
+- **Placar secreto** (13/12/2026): na última rodada (partida com mais de uma) ninguém vê
+  pontos, posições nem quem lidera, nem no desempate. A TV troca o placar ao vivo por "🔒
+  Placar secreto até o pódio", os ganhos viram ✓/✗, a coroa some, o placar do fim da rodada
+  lista todos na ordem de chegada com cadeado, e o celular esconde pontos e colocação. O Zé
+  avisa na abertura da rodada. No Ladrão de Pontos o roubo automático sorteia a vítima (o
+  "de quem tem mais" entregaria o líder). Tudo aparece no pódio. A Aposta na última rodada
+  (só em partida personalizada) ainda mostra os valores de aposta no celular.
 - No `?leve=1` os movimentos contínuos param.
 
 ## 9. Visual e som

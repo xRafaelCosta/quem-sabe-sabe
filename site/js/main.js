@@ -15,15 +15,20 @@ function abrirCelular(c) {
 }
 
 let travaTela = null;
+let erroTrava = '';
 async function manterTelaLigada() {
   try {
-    if ('wakeLock' in navigator && document.visibilityState === 'visible') travaTela = await navigator.wakeLock.request('screen');
-  } catch { /* a TV pode recusar; segue sem */ }
+    if ('wakeLock' in navigator && document.visibilityState === 'visible' && (!travaTela || travaTela.released)) {
+      travaTela = await navigator.wakeLock.request('screen');
+      erroTrava = '';
+    }
+  } catch (e) { erroTrava = e?.name ?? 'erro'; } // a TV pode recusar; segue com o vídeo
 }
 
 /**
- * Plano B contra a proteção de tela (Fire TV e TVs que ignoram o Wake Lock):
- * um vídeo mudo de 16 px rodando em loop num canto. Vídeo tocando = TV acordada.
+ * Plano B contra a proteção de tela (Fire TV e TVs que ignoram o Wake Lock): um vídeo mudo
+ * em loop do tamanho da tela, por trás do palco. O navegador só segura a tela acordada por
+ * vídeo "visível" e grande; um de 2 px num canto ele ignora.
  */
 let videoAcordado = null;
 function videoAcordar() {
@@ -36,24 +41,49 @@ function videoAcordar() {
     v.setAttribute('playsinline', '');
     v.setAttribute('aria-hidden', 'true');
     v.className = 'video-acordado';
+    // se a TV pausar o vídeo por conta própria, ele volta
+    ['pause', 'ended', 'stalled', 'suspend'].forEach((ev) => v.addEventListener(ev, () => {
+      if (document.visibilityState === 'visible') setTimeout(() => v.play().catch(() => {}), 500);
+    }));
     document.body.appendChild(v);
     videoAcordado = v;
   }
-  videoAcordado.play().catch(() => {});
+  if (videoAcordado.paused) videoAcordado.play().catch(() => {});
+}
+
+/** As duas defesas juntas; roda ao abrir, a cada 10 s e a cada tecla do controle. */
+function ficarAcordado() {
+  if (document.visibilityState !== 'visible') return;
+  manterTelaLigada();
+  videoAcordar();
+  diagnostico();
+}
+
+/** ?diag=1: um cantinho na TV mostra se a trava de tela e o vídeo estão valendo. */
+const comDiag = new URLSearchParams(location.search).has('diag');
+let caixaDiag = null;
+function diagnostico() {
+  if (!comDiag) return;
+  if (!caixaDiag) {
+    caixaDiag = document.createElement('div');
+    caixaDiag.className = 'diag-acordado';
+    document.body.appendChild(caixaDiag);
+  }
+  const trava = !('wakeLock' in navigator) ? 'sem suporte' : travaTela && !travaTela.released ? 'ativa' : `solta${erroTrava ? ` (${erroTrava})` : ''}`;
+  const v = videoAcordado;
+  const video = !v ? 'sem vídeo' : v.paused ? 'parado' : `tocando ${Math.round(v.currentTime)} s`;
+  caixaDiag.textContent = `Trava de tela: ${trava} · Vídeo: ${video}`;
 }
 
 function abrirTV() {
   iniciarAudio();
   try { document.documentElement.requestFullscreen?.().catch(() => {}); } catch { /* sem tela cheia */ }
-  manterTelaLigada();
-  videoAcordar();
-  document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState !== 'visible') return;
-    if (!travaTela || travaTela.released) manterTelaLigada();
-    videoAcordar();
-  });
+  ficarAcordado();
+  setInterval(ficarAcordado, 10000);
+  document.addEventListener('visibilitychange', ficarAcordado);
+  document.addEventListener('fullscreenchange', ficarAcordado);
   // qualquer tecla do controle ou toque destrava o som de novo, se a TV tiver travado
-  ['keydown', 'pointerdown', 'click'].forEach((ev) => window.addEventListener(ev, destravarSom, { passive: true }));
+  ['keydown', 'pointerdown', 'click'].forEach((ev) => window.addEventListener(ev, () => { destravarSom(); ficarAcordado(); }, { passive: true }));
   document.body.classList.add('modo-tv');
   // ?leve=1: TV fraca (Fire TV antigo etc.) corta as animações contínuas mais pesadas
   const leve = new URLSearchParams(location.search);

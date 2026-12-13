@@ -61,6 +61,10 @@ function formaEngrenagem(dentes = 10, dentro = 38, fora = 48) {
 }
 const ENGRENAGEM = html`<svg viewBox="0 0 100 100"><path d=${formaEngrenagem()} fill-rule="evenodd" /></svg>`;
 const COROA = html`<svg viewBox="0 0 100 70"><path d="M5 22 L28 44 L50 6 L72 44 L95 22 L85 66 H15 Z" /></svg>`;
+// chama de desenho animado: a mesma silhueta em três camadas (vermelha, laranja e amarela),
+// cada uma tremendo num ritmo; fica atrás do personagem e só as línguas aparecem
+const FOGO_D = 'M50 100 C24 100 10 86 10 68 C10 56 16 48 20 36 C24 44 27 49 31 51 C29 37 34 22 45 6 C47 22 55 31 59 41 C62 33 66 27 72 21 C73 35 79 43 83 52 C85 47 87 43 90 39 C93 50 92 62 90 72 C87 90 72 100 50 100 Z';
+const CHAMA = html`<svg viewBox="0 0 100 100" aria-hidden="true"><g class="ch ch1"><path d=${FOGO_D} /></g><g class="ch ch2"><path d=${FOGO_D} /></g><g class="ch ch3"><path d=${FOGO_D} /></g></svg>`;
 
 // posições fixas (sorteadas uma vez) das estrelinhas do pódio e das lâmpadas do lobby
 const BRILHOS = Array.from({ length: 14 }, (_, i) => ({
@@ -636,11 +640,12 @@ function Faixa() {
       const seq = roteiro.cena.sequencias.get(id) ?? 0;
       const fogo = seq >= 7 ? 7 : seq >= 5 ? 5 : seq >= 3 ? 3 : 0;
       const apagou = roteiro.cena.apagados?.ids.has(id);
-      const coroa = roteiro.cena.lider === id && roteiro.cena.coroaVoo?.para !== id && !caiu;
-      return html`<div class=${`faixa-j ${estado} ${movimento(j.personagem)} ${aflito ? 'aflito' : ''} ${j.conectado ? '' : 'fora'}`} key=${id} style=${`${defasagem(k)};--tam:${tam}px`} data-jogador=${id}>
-        ${fogo ? html`<i class=${`fogo n${fogo}`} key=${`f${fogo}`}><b></b><b></b><b></b></i>` : ''}
+      const coroa = roteiro.cena.lider === id && roteiro.cena.coroaVoo?.para !== id && !caiu && !partida.placarSecreto;
+      return html`<div class=${`faixa-j ${estado} ${movimento(j.personagem)} ${aflito ? 'aflito' : ''} ${fogo ? 'em-chamas' : ''} ${j.conectado ? '' : 'fora'}`} key=${id} style=${`${defasagem(k)};--tam:${tam}px`} data-jogador=${id}>
+        ${fogo ? html`<i class=${`fogo n${fogo}`} key=${`f${fogo}`}>${CHAMA}${fogo >= 5 ? html`<b></b><b></b><b></b><b></b>` : ''}</i>` : ''}
         ${apagou ? html`<i class="fumaca" key=${roteiro.cena.apagados.k}><b></b><b></b><b></b></i>` : ''}
         <${Avatar} id=${j.personagem} tamanho=${`${tam}px`} figura humor=${revelado && !caiu ? (feliz ? 'acertou' : 'errou') : null} />
+        ${fogo ? html`<i class="fogo-selo" key=${`s${seq}`}>🔥${seq}</i>` : ''}
         ${coroa ? html`<i class="coroa-palco">${COROA}</i>` : ''}
         ${estado === 'esperando' && partida.fase === 'respondendo' && !c ? html`<i class="pensando"><b></b><b></b><b></b></i>` : ''}
         ${aflito ? html`<i class="suor"><b></b><b></b></i>` : ''}
@@ -686,7 +691,7 @@ function TelaRoubo() {
         <${Avatar} id=${ladrao.personagem} tamanho="230px" figura humor=${r.feito ? 'acertou' : null} />
         <span class="roubo-saco"><${IconeQuadro} q="ladrao" /></span>
         <span class="roubo-nome">${ladrao.nome}</span>
-        ${r.feito ? html`<span class="roubo-valor ganho">+${pontos(r.valor)}</span>` : ''}
+        ${r.feito ? html`<span class="roubo-valor ganho">${comSinal(r.valor)}</span>` : ''}
       </div>
       <div class="roubo-alvos">
         ${r.alvos.map((id, k) => {
@@ -695,14 +700,14 @@ function TelaRoubo() {
           return html`<div class=${`roubo-alvo ${r.feito ? (vitima ? 'vitima' : 'salvo') : ''}`} key=${id} style=${defasagem(k)}>
             <${Avatar} id=${j.personagem} tamanho="120px" figura humor=${vitima ? 'errou' : null} />
             <span class="roubo-nome">${j.nome}</span>
-            <span class="roubo-pts">${pontos(j.pontos)}</span>
-            ${vitima ? html`<span class="roubo-valor perda">−${pontos(r.valor)}</span>` : ''}
+            ${partida.placarSecreto ? '' : html`<span class="roubo-pts">${pontos(j.pontos)}</span>`}
+            ${vitima ? html`<span class="roubo-valor perda">${comSinal(-r.valor)}</span>` : ''}
             ${vitima ? [0, 1, 2, 3, 4].map((i) => html`<i class="moeda" style=${`--m:${i}`}></i>`) : ''}
           </div>`;
         })}
       </div>
     </div>
-    <p class="roubo-dica">${r.feito ? (r.automatico ? 'Demorou? O Zé escolheu: roubou de quem tinha mais.' : '') : 'Escolha no celular de quem roubar.'}</p>
+    <p class="roubo-dica">${r.feito ? (r.automatico ? (partida.placarSecreto ? 'Demorou? O Zé sorteou de quem roubar.' : 'Demorou? O Zé escolheu: roubou de quem tinha mais.') : '') : 'Escolha no celular de quem roubar.'}</p>
   </div>`;
 }
 
@@ -740,6 +745,8 @@ function PlacarAoVivo() {
     }
     antes.current = agora;
   });
+  // última rodada: o placar fica trancado até o pódio
+  if (partida.placarSecreto) return html`<div class="placar-vivo secreto"><span class="pv-segredo">🔒 Placar secreto até o pódio</span></div>`;
   return html`<div class=${`placar-vivo ${compacto ? 'compacto' : ''}`} ref=${caixa}>
     ${mostra.map(({ j, pts }, i) => html`<span class=${`pv-j ${i < 3 && pts > 0 ? `pos${i + 1}` : ''} ${j.conectado ? '' : 'fora'}`} key=${j.id} data-id=${j.id} data-pts=${pts}>
       <${Avatar} id=${j.personagem} tamanho=${compacto ? '38px' : '52px'} />
@@ -749,8 +756,9 @@ function PlacarAoVivo() {
   </div>`;
 }
 
-/** "+500", "−300" ou "0". */
+/** "+500", "−300" ou "0". Com o placar secreto, só ✓ ou ✗ (o número entregaria o placar). */
 function comSinal(n) {
+  if (partida.placarSecreto) return n > 0 ? '✓' : '✗';
   if (!n) return '0';
   return n > 0 ? `+${pontos(n)}` : `−${pontos(-n)}`;
 }
@@ -970,7 +978,7 @@ function CenaBalao({ b, dono, cheio, tensao, revelado, estourou, rb }) {
         <small>${estourou ? 'estourou na mão!' : revelado ? 'escapou!' : 'está com o balão!'}</small>
       </div>` : ''}
     ${passouAgora && quemPassou ? html`<div class="passou-voa" key=${b.passes.length}>
-        <${Avatar} id=${quemPassou.personagem} tamanho="56px" /> ✔ +${pontos(ultimo.pontos)}
+        <${Avatar} id=${quemPassou.personagem} tamanho="56px" /> ✔${partida.placarSecreto ? '' : ` +${pontos(ultimo.pontos)}`}
       </div>` : ''}
   </div>`;
 }
@@ -1029,7 +1037,7 @@ function TelaBomba() {
                 ${formatarNumero(c.valor)} <b>${c.dica === 'mais' ? '▲ mais' : '▼ menos'}</b></span>`)
             : html`<span class="dica">${dono ? `${dono.nome}, chute um número entre ${formatarNumero(q.min)} e ${formatarNumero(q.max)}!` : ''}</span>`}</div>`}
         <div class="rastro-bomba">
-          ${b.passes.map((p) => html`<span class="passou"><${Avatar} id=${partida.jogador(p.id)?.personagem} tamanho="44px" /> +${pontos(p.pontos)}</span>`)}
+          ${b.passes.map((p) => html`<span class="passou"><${Avatar} id=${partida.jogador(p.id)?.personagem} tamanho="44px" /> ${comSinal(p.pontos)}</span>`)}
           ${prox ? html`<span class="proximo">Próximo: <${Avatar} id=${prox.personagem} tamanho="44px" /> ${prox.nome}</span>` : ''}
         </div>
       </div>
@@ -1079,7 +1087,11 @@ function TelaPergunta() {
 
 /** `ganhos`: placar logo depois de uma pergunta (mostra os pontos e as reações). */
 function Ranking({ ganhos }) {
-  const rk = partida.ranking();
+  // placar secreto: todos na ordem de chegada, sem posição, pontos nem coroa
+  const secreto = partida.placarSecreto;
+  const rk = secreto
+    ? partida.ranking().sort((a, b) => partida.ordem.indexOf(a.id) - partida.ordem.indexOf(b.id))
+    : partida.ranking();
   const animar = roteiro.cena.animarRanking;
   const duasColunas = rk.length > 8;
   const porColuna = duasColunas ? Math.ceil(rk.length / 2) : rk.length;
@@ -1087,7 +1099,7 @@ function Ranking({ ganhos }) {
   const res = ganhos ? partida.resultado?.porJogador : null;
   return html`<div class=${`ranking ${duasColunas ? 'duas' : ''}`} style=${`height:${porColuna * altura}px`}>
     ${rk.map((j, idx) => {
-      const antes = j.posicaoAntes ?? idx;
+      const antes = secreto ? idx : j.posicaoAntes ?? idx;
       const pos = animar ? idx : antes;
       const col = Math.floor(pos / porColuna);
       const lin = pos % porColuna;
@@ -1096,18 +1108,18 @@ function Ranking({ ganhos }) {
       const danca = palco.dancaDe(j.id);
       let humor = null;
       if (ganhos) humor = ganho > 0 ? 'acertou' : 'errou';
-      else if (idx === 0) humor = 'acertou';
-      return html`<div class=${`linha-ranking ${idx === 0 ? 'lider' : ''}`} key=${j.id}
+      else if (idx === 0 && !secreto) humor = 'acertou';
+      return html`<div class=${`linha-ranking ${idx === 0 && !secreto ? 'lider' : ''} ${danca ? 'dancando' : ''}`} key=${j.id}
           style=${`top:${lin * altura}px;left:${col * 50}%;--i:${antes}`}>
-        <span class="pos">${ordinal(idx + 1)}</span>
+        <span class="pos">${secreto ? '?' : ordinal(idx + 1)}</span>
         <span class="ranking-avatar" data-jogador=${j.id}>
-          <span class=${`danca ${danca ? (danca.giro ? 'giro' : 'pulo') : ''}`} key=${danca?.k ?? 0}><${Avatar} id=${j.personagem} tamanho="64px" figura humor=${humor} /></span>
-          ${idx === 0 && animar ? html`<i class="coroa-lider">${COROA}</i>` : ''}
+          <span class=${`danca ${danca ? (danca.giro ? 'vira' : 'rebola') : ''}`} key=${danca?.k ?? 0}><${Avatar} id=${j.personagem} tamanho="64px" figura humor=${humor} />${danca ? html`<i class="notas"><b>♪</b><b>♫</b><b>♪</b></i>` : ''}</span>
+          ${idx === 0 && animar && !secreto ? html`<i class="coroa-lider">${COROA}</i>` : ''}
         </span>
         <span class="nome">${j.nome}</span>
         ${animar && mov ? html`<i class=${`mov ${mov}`}>${mov === 'subiu' ? '▲' : '▼'}</i>` : ''}
         ${ganho ? html`<span class=${`ganho ${ganho < 0 ? 'perda' : ''}`}>${comSinal(ganho)}</span>` : ''}
-        <b class="pts">${pontos(j.pontos)}</b>
+        <b class="pts">${secreto ? '🔒' : pontos(j.pontos)}</b>
       </div>`;
     })}
   </div>`;
@@ -1116,6 +1128,7 @@ function Ranking({ ganhos }) {
 function TelaRanking() {
   return html`<div class="tela-ranking">
     <h1 class="titulo">Placar</h1>
+    ${partida.placarSecreto ? html`<p class="placar-secreto-aviso">🔒 Pontos trancados: o resultado sai no pódio!</p>` : ''}
     <${Ranking} ganhos />
   </div>`;
 }
@@ -1125,6 +1138,7 @@ function TelaFimRodada() {
   return html`<div class="tela-fim-rodada">
     <div class="fim-esq">
       <h1 class="titulo">Fim da rodada ${partida.rodadaIdx + 1}!</h1>
+      ${partida.placarSecreto ? html`<p class="placar-secreto-aviso">🔒 Pontos trancados: o resultado sai no pódio!</p>` : ''}
       <${Ranking} />
     </div>
     ${!ultima ? html`<div class="fim-dir">
@@ -1222,7 +1236,7 @@ function infoPalco(id) {
 
 /** A coroa do líder voando do antigo para o novo (os dois personagens estão na faixa). */
 function CoroaVoo() {
-  const v = roteiro.cena.coroaVoo;
+  const v = partida.placarSecreto ? null : roteiro.cena.coroaVoo;
   const ref = useRef(null);
   useLayoutEffect(() => {
     const el = ref.current;

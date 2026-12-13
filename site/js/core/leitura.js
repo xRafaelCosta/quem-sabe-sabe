@@ -12,19 +12,16 @@ export function chaveAudio(q, parte = '') {
   return `q/${q.id}${parte ? `-${parte}` : ''}`;
 }
 
-function alternativas(q) {
-  return q.alternativas.map((a, i) => `${LETRAS[i]}: ${a}.`).join(' ');
-}
-
+// O Zé lê só a pergunta: as alternativas ficam na tela (lidas em voz alta, atrasavam a resposta).
 export function textoLeitura(q) {
   switch (q.tipo) {
-    case 'multipla': return `${q.pergunta} ${alternativas(q)}`;
-    case 'logica': case 'memoria': return `${q.enunciado} ${alternativas(q)}`;
+    case 'multipla': return q.pergunta;
+    case 'logica': case 'memoria': return q.enunciado;
     case 'vf': return q.afirmacao;
     case 'pistas': return `O tema é: ${q.tema}.`;
     case 'pensou': return `${q.tema}. O que a maioria vai escrever?`;
     case 'antesdepois': return `O que veio primeiro: ${q.opcoes[0]}, ou ${q.opcoes[1]}?`;
-    case 'ditado': return `${q.inicio}... ${alternativas(q)}`;
+    case 'ditado': return `${q.inicio}...`;
     case 'maioria': case 'provavel': return q.pergunta;
     case 'emoji': return 'Que charada é essa?'; // os emojis não se leem: o Zé fala a dica depois
     case 'lorota': return `O que significa ${q.palavra}?`;

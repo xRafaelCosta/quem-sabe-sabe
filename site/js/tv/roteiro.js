@@ -179,6 +179,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
 
   /** Troca a coroa de dono (voando de um para o outro). Devolve true se houve virada. */
   function atualizarLider() {
+    if (partida.placarSecreto) return false; // última rodada: a coroa some e ninguém anuncia virada
     const novo = liderDoPalco();
     if (novo === cena.lider) return false;
     const antes = cena.lider;
@@ -362,6 +363,10 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       if (partida.rodada.dobro && partida.rodadas.length > 1) {
         mudarCena({ humor: 'piscando' });
         await falar(t, fala('dobro'));
+      }
+      if (partida.placarSecreto) {
+        mudarCena({ humor: 'suspense' });
+        await falar(t, fala('placarSecreto'));
       }
       await esperar(t, 500);
       await cobrir(t, 'corte', q);
@@ -678,7 +683,8 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       som.efeito('roubo');
       mudarCena({ detalhe: true, humor: 'zoando', flash: cena.flash + 1 });
       await esperar(t, 900);
-      await falar(t, fala(partida.resultado.roubo.automatico ? 'rouboSozinho' : 'rouboFeito'));
+      const sozinho = partida.placarSecreto ? 'rouboSorteio' : 'rouboSozinho';
+      await falar(t, fala(partida.resultado.roubo.automatico ? sozinho : 'rouboFeito'));
       await esperar(t, 2000);
       await cobrir(t, 'corte', quadroDaTela(partida));
       partida.avancar();
@@ -692,7 +698,8 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ animarRanking: true });
       const rk = partida.ranking();
       let comentario = null;
-      if (rk.length > 1 && rk[0].pontos === rk[1].pontos && rk[0].pontos > 0) {
+      if (partida.placarSecreto) comentario = null; // nada de "empate no topo" nem "novo líder"
+      else if (rk.length > 1 && rk[0].pontos === rk[1].pontos && rk[0].pontos > 0) {
         comentario = fala('empateTopo');
         mudarCena({ humor: 'suspense' });
       } else if (atualizarLider()) {

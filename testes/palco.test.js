@@ -56,16 +56,19 @@ test('frases: só as prontas, uma por pessoa e no máximo 3 na tela', () => {
   assert.equal(FRASES.length, 8);
 });
 
-test('dancinha: alterna giro e pulo e respeita o intervalo', () => {
+test('dancinha: tocar de novo estica sem recomeçar; a próxima troca o passo', () => {
   const t = novoInstante();
   assert.equal(palco.dancar('a', t), true);
   const d1 = palco.dancaDe('a', t + 10);
-  assert.equal(palco.dancar('a', t + 100), false);
-  assert.equal(palco.dancar('a', t + 500), true);
-  const d2 = palco.dancaDe('a', t + 510);
+  assert.equal(palco.dancar('a', t + 100), false); // intervalo mínimo entre toques
+  assert.equal(palco.dancar('a', t + 2000), true);
+  const meio = palco.dancaDe('a', t + 3000);
+  assert.equal(meio.k, d1.k); // mesma dança, esticada
+  assert.equal(palco.dancaDe('a', t + 4300), null);
+  assert.equal(palco.dancar('a', t + 5000), true);
+  const d2 = palco.dancaDe('a', t + 5010);
   assert.notEqual(d1.giro, d2.giro);
   assert.notEqual(d1.k, d2.k);
-  assert.equal(palco.dancaDe('a', t + 5000), null);
 });
 
 test('cada personagem tem um jeito de se mexer, e os jeitos se espalham', () => {
