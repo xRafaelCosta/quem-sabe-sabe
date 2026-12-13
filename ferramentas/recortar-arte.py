@@ -43,6 +43,21 @@ ZE = ('qss-folha-ze.png', ['feliz', 'falando', 'suspense', 'surpresa',
 
 MAGENTA = (255, 0, 255)
 
+# Fundo branco preso dentro da figura (entre braço e cabeça, dentro do arco do fone...): não
+# encosta na borda, então o preenchimento pelas bordas não chega lá. Um ponto em cada buraco,
+# conferido à mão (olho, dente, bola e robô são brancos de verdade e ficam).
+FUROS = {
+    'qss-folha-p1.png': [(438, 644)],
+    'qss-folha-p2.png': [(890, 232), (782, 245)],
+    'qss-folha-p3.png': [(1104, 144), (246, 169), (1251, 293), (1179, 458)],
+    'qss-reacao-1.png': [(396, 193), (402, 206), (238, 587), (1116, 591)],
+    'qss-reacao-2.png': [(938, 225), (441, 276), (229, 549)],
+    'qss-reacao-3.png': [(890, 232), (891, 610)],
+    'qss-reacao-4.png': [(736, 226), (946, 228), (734, 249), (246, 567)],
+    'qss-reacao-5.png': [(1103, 145), (1251, 294), (242, 571), (1115, 592)],
+    'qss-reacao-6.png': [(1169, 102), (1182, 459), (231, 557)],
+}
+
 # Retoques na folha antes do recorte: (caixa x0, y0, x1, y1), cor, claridade mínima.
 # Pixels mais claros que o limite, dentro da caixa, viram a cor dada.
 RETOQUES = {
@@ -62,8 +77,8 @@ def abrir(arquivo):
     return img
 
 
-def tirar_fundo(img):
-    """RGBA com o branco ligado às bordas transparente (borda suavizada em 1 px)."""
+def tirar_fundo(img, furos=()):
+    """RGBA com o branco ligado às bordas (e o dos furos) transparente, borda suavizada em 1 px."""
     rgb = img.convert('RGB')
     marcado = rgb.copy()
     w, h = rgb.size
@@ -75,11 +90,38 @@ def tirar_fundo(img):
             ImageDraw.floodfill(marcado, s, MAGENTA, thresh=40)
     a = np.array(marcado)
     fundo = (a[:, :, 0] == 255) & (a[:, :, 1] == 0) & (a[:, :, 2] == 255)
+    for s in furos:
+        fundo |= furo(np.array(rgb), s)
     alfa = Image.fromarray(np.where(fundo, 0, 255).astype(np.uint8))
     alfa = alfa.filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(0.8))
     saida = rgb.convert('RGBA')
     saida.putalpha(alfa)
     return saida, ~fundo
+
+
+def furo(a, semente, raio=160, claro=215):
+    """Branco ligado à semente (numa janela em volta dela): o fundo preso dentro da figura."""
+    x, y = semente
+    h, w = a.shape[:2]
+    x0, y0, x1, y1 = max(0, x - raio), max(0, y - raio), min(w, x + raio), min(h, y + raio)
+    branco = a[y0:y1, x0:x1].min(axis=2) > claro
+    if not branco[y - y0, x - x0]:
+        raise ValueError(f'furo {semente} não está no branco')
+    atual = np.zeros_like(branco)
+    atual[y - y0, x - x0] = True
+    while True:
+        cresce = atual.copy()
+        cresce[1:] |= atual[:-1]
+        cresce[:-1] |= atual[1:]
+        cresce[:, 1:] |= atual[:, :-1]
+        cresce[:, :-1] |= atual[:, 1:]
+        cresce &= branco
+        if (cresce == atual).all():
+            break
+        atual = cresce
+    saida = np.zeros((h, w), bool)
+    saida[y0:y1, x0:x1] = atual
+    return saida
 
 
 def corte(perfil, alvo, janela):
@@ -150,13 +192,13 @@ def main():
         feitos.append(caminho)
 
     for arquivo, ids in FOLHAS.items():
-        rgba, figura = tirar_fundo(abrir(arquivo))
+        rgba, figura = tirar_fundo(abrir(arquivo), FUROS.get(arquivo, ()))
         for caixa, pid in zip(celulas(figura), ids):
             salvar(quadrado(rgba, figura, caixa, 320), DESTINO / 'personagens' / f'{pid}.webp')
     for arquivo, ids in REACOES.items():
         if not (ORIGEM / arquivo).exists():
             continue
-        rgba, figura = tirar_fundo(abrir(arquivo))
+        rgba, figura = tirar_fundo(abrir(arquivo), FUROS.get(arquivo, ()))
         caixas = celulas(figura)
         for k, pid in enumerate(ids):
             salvar(quadrado(rgba, figura, caixas[k], 320), DESTINO / 'personagens' / f'{pid}-acertou.webp')
