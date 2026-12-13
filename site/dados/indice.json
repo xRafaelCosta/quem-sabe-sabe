@@ -1,5 +1,5 @@
 {
-  "total": 5485,
+  "total": 6503,
   "arquivos": [
     {
       "nome": "bomba-gerais.json",
@@ -38,6 +38,10 @@
       "quantidade": 30
     },
     {
+      "nome": "estimativa-animais.json",
+      "quantidade": 10
+    },
+    {
       "nome": "estimativa-biblia.json",
       "quantidade": 10
     },
@@ -52,6 +56,10 @@
     {
       "nome": "estimativa-comida.json",
       "quantidade": 28
+    },
+    {
+      "nome": "estimativa-corpo.json",
+      "quantidade": 10
     },
     {
       "nome": "estimativa-cultura-pop.json",
@@ -70,8 +78,20 @@
       "quantidade": 10
     },
     {
+      "nome": "estimativa-folclore.json",
+      "quantidade": 3
+    },
+    {
       "nome": "estimativa-gerais.json",
       "quantidade": 28
+    },
+    {
+      "nome": "estimativa-historia.json",
+      "quantidade": 10
+    },
+    {
+      "nome": "estimativa-infantil.json",
+      "quantidade": 10
     },
     {
       "nome": "estimativa-jogos.json",
@@ -110,6 +130,10 @@
       "quantidade": 100
     },
     {
+      "nome": "multipla-animais.json",
+      "quantidade": 100
+    },
+    {
       "nome": "multipla-biblia.json",
       "quantidade": 100
     },
@@ -124,6 +148,10 @@
     {
       "nome": "multipla-comida.json",
       "quantidade": 125
+    },
+    {
+      "nome": "multipla-corpo.json",
+      "quantidade": 100
     },
     {
       "nome": "multipla-cultura-pop.json",
@@ -142,8 +170,20 @@
       "quantidade": 100
     },
     {
+      "nome": "multipla-folclore.json",
+      "quantidade": 100
+    },
+    {
       "nome": "multipla-gerais.json",
       "quantidade": 125
+    },
+    {
+      "nome": "multipla-historia.json",
+      "quantidade": 100
+    },
+    {
+      "nome": "multipla-infantil.json",
+      "quantidade": 100
     },
     {
       "nome": "multipla-jogos.json",
@@ -170,6 +210,10 @@
       "quantidade": 125
     },
     {
+      "nome": "ordenar-animais.json",
+      "quantidade": 15
+    },
+    {
       "nome": "ordenar-biblia.json",
       "quantidade": 15
     },
@@ -183,6 +227,10 @@
     },
     {
       "nome": "ordenar-comida.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "ordenar-corpo.json",
       "quantidade": 15
     },
     {
@@ -202,7 +250,19 @@
       "quantidade": 15
     },
     {
+      "nome": "ordenar-folclore.json",
+      "quantidade": 15
+    },
+    {
       "nome": "ordenar-gerais.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "ordenar-historia.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "ordenar-infantil.json",
       "quantidade": 15
     },
     {
@@ -230,6 +290,10 @@
       "quantidade": 150
     },
     {
+      "nome": "pistas-animais.json",
+      "quantidade": 30
+    },
+    {
       "nome": "pistas-biblia.json",
       "quantidade": 30
     },
@@ -244,6 +308,10 @@
     {
       "nome": "pistas-comida.json",
       "quantidade": 50
+    },
+    {
+      "nome": "pistas-corpo.json",
+      "quantidade": 30
     },
     {
       "nome": "pistas-cultura-pop.json",
@@ -262,8 +330,20 @@
       "quantidade": 30
     },
     {
+      "nome": "pistas-folclore.json",
+      "quantidade": 30
+    },
+    {
       "nome": "pistas-gerais.json",
       "quantidade": 40
+    },
+    {
+      "nome": "pistas-historia.json",
+      "quantidade": 30
+    },
+    {
+      "nome": "pistas-infantil.json",
+      "quantidade": 30
     },
     {
       "nome": "pistas-jogos.json",
@@ -318,6 +398,10 @@
       "quantidade": 15
     },
     {
+      "nome": "vf-animais.json",
+      "quantidade": 50
+    },
+    {
       "nome": "vf-biblia.json",
       "quantidade": 50
     },
@@ -332,6 +416,10 @@
     {
       "nome": "vf-comida.json",
       "quantidade": 60
+    },
+    {
+      "nome": "vf-corpo.json",
+      "quantidade": 50
     },
     {
       "nome": "vf-cultura-pop.json",
@@ -350,8 +438,20 @@
       "quantidade": 50
     },
     {
+      "nome": "vf-folclore.json",
+      "quantidade": 50
+    },
+    {
       "nome": "vf-gerais.json",
       "quantidade": 60
+    },
+    {
+      "nome": "vf-historia.json",
+      "quantidade": 50
+    },
+    {
+      "nome": "vf-infantil.json",
+      "quantidade": 50
     },
     {
       "nome": "vf-jogos.json",

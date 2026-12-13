@@ -173,7 +173,7 @@ resolve; difícil = precisa de cena.
 | ordenar | mundo 30, brasil 30, ciencia 30, cultura-pop 15, esportes 15, tecnologia 15, curiosidades 15 |
 | estimativa | brasil 25, mundo 30, ciencia 35, curiosidades 30, esportes 15, comida 15 |
 | logica | gerais 300, portugues 35, curiosidades 35 |
-| temas novos (dez/2026) | nerd, jogos, biblia e fitness: multipla 100, vf 50, pistas 30, ordenar 15, estimativa 10 cada |
+| temas novos (dez/2026) | nerd, jogos, biblia, fitness, infantil, historia, animais, folclore e corpo: multipla 100, vf 50, pistas 30, ordenar 15, estimativa 10 cada (folclore tem só 3 estimativas: o tema quase não tem número estável que valha chute) |
 | pensou | gerais 150 |
 | bomba | gerais 150 |
 | emoji | cultura-pop 55, portugues 30, musica 15, mundo 15, comida 15, jogos 10, biblia 10 |
@@ -183,6 +183,9 @@ resolve; difícil = precisa de cena.
 | lorota | portugues 150 |
 | local | brasil 90 (todos os estados), mundo 60 |
 | rabisco | gerais 120, ciencia 60, comida 50, esportes 25, musica 15, tecnologia 15, biblia 15 |
+
+Em **Desenhos e infância** a mistura é mais fácil (~50% fácil), porque criança joga junto.
+No **Corpo humano**, nada de conselho de saúde, remédio ou doença grave.
 
 Na **Bíblia**, só o que o texto diz: nada de doutrina, nada que divida católicos e
 evangélicos (total de livros, livros que só uma tradição aceita). No **Fitness**, nada de

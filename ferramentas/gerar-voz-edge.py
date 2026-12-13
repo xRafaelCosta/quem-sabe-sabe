@@ -12,6 +12,7 @@
 #   python ferramentas/gerar-voz-edge.py --contar        quanto falta, sem gravar
 #   python ferramentas/gerar-voz-edge.py                 grava o que falta
 # Opções: --voz pt-BR-AntonioNeural  --velocidade +6%  --juntos 6  --limite N
+#         --so infantil   grava só os trechos cuja chave contém o texto (ex.: um tema novo)
 #
 # Precisa de: pip install edge-tts, e ffmpeg no PATH.
 import argparse
@@ -90,6 +91,7 @@ async def principal():
     ap.add_argument('--juntos', type=int, default=3)  # mais que isso o serviço começa a segurar
     ap.add_argument('--limite', type=int, default=0)
     ap.add_argument('--contar', action='store_true')
+    ap.add_argument('--so', default='', help='só as chaves que contêm este texto')
     args = ap.parse_args()
 
     trechos = listar()
@@ -98,7 +100,7 @@ async def principal():
         if t['chave'] not in vistos and t['texto'].strip():
             vistos.add(t['chave'])
             unicos.append(t)
-    pendentes = [t for t in unicos if not arquivo(t['chave']).exists()]
+    pendentes = [t for t in unicos if not arquivo(t['chave']).exists() and (not args.so or args.so in t['chave'])]
     if args.limite:
         pendentes = pendentes[:args.limite]
     letras = sum(len(t['texto']) for t in pendentes)

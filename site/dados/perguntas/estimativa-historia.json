@@ -1,0 +1,12 @@
+[
+{"id":"es-historia-001","tipo":"estimativa","categoria":"historia","dificuldade":"media","enunciado":"Quantos quilômetros tinha a Estrada de Ferro Madeira-Mamoré, em Rondônia?","resposta":366,"unidade":"km"},
+{"id":"es-historia-002","tipo":"estimativa","categoria":"historia","dificuldade":"media","enunciado":"Quantos anos durou o reinado de Luís Catorze, o Rei Sol, na França?","resposta":72,"unidade":"anos"},
+{"id":"es-historia-003","tipo":"estimativa","categoria":"historia","dificuldade":"dificil","enunciado":"Quantos metros de altura tinha o Colosso de Rodes, uma das sete maravilhas do mundo antigo?","resposta":33,"unidade":"metros"},
+{"id":"es-historia-004","tipo":"estimativa","categoria":"historia","dificuldade":"dificil","enunciado":"Quantos navios, mais ou menos, tinha a Armada Invencível da Espanha, em 1588?","resposta":130,"unidade":"navios"},
+{"id":"es-historia-005","tipo":"estimativa","categoria":"historia","dificuldade":"media","enunciado":"Quantos metros de altura tem a cúpula de Santa Sofia, em Istambul, medida do chão?","resposta":56,"unidade":"metros"},
+{"id":"es-historia-006","tipo":"estimativa","categoria":"historia","dificuldade":"dificil","enunciado":"Quantos metros de altura tem a Basílica de São Pedro, no Vaticano, até o alto da cruz?","resposta":137,"unidade":"metros"},
+{"id":"es-historia-007","tipo":"estimativa","categoria":"historia","dificuldade":"facil","enunciado":"Quantos metros de altura tem o Arco do Triunfo, em Paris?","resposta":50,"unidade":"metros"},
+{"id":"es-historia-008","tipo":"estimativa","categoria":"historia","dificuldade":"facil","enunciado":"Quantos metros de altura têm as torres da Catedral de Notre-Dame, em Paris?","resposta":69,"unidade":"metros"},
+{"id":"es-historia-009","tipo":"estimativa","categoria":"historia","dificuldade":"facil","enunciado":"Quantos metros de altura tem a Pirâmide do Sol, em Teotihuacán, no México?","resposta":65,"unidade":"metros"},
+{"id":"es-historia-010","tipo":"estimativa","categoria":"historia","dificuldade":"media","enunciado":"Quantos quilômetros teve o voo de Lindbergh entre Nova York e Paris, em 1927?","resposta":5800,"unidade":"km"}
+]

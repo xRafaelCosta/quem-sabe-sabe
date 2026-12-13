@@ -1,0 +1,12 @@
+[
+ {"id":"es-corpo-001","tipo":"estimativa","categoria":"corpo","dificuldade":"media","enunciado":"Quantos centímetros mede, em média, o esôfago de um adulto?","resposta":25,"unidade":"centímetros"},
+ {"id":"es-corpo-002","tipo":"estimativa","categoria":"corpo","dificuldade":"dificil","enunciado":"Quantos gramas pesa, em média, cada rim de um adulto?","resposta":150,"unidade":"gramas"},
+ {"id":"es-corpo-003","tipo":"estimativa","categoria":"corpo","dificuldade":"facil","enunciado":"Quantos músculos, aproximadamente, tem o corpo humano?","resposta":600,"unidade":"músculos"},
+ {"id":"es-corpo-004","tipo":"estimativa","categoria":"corpo","dificuldade":"dificil","enunciado":"Quantos centímetros mede o intestino grosso de um adulto?","resposta":150,"unidade":"centímetros"},
+ {"id":"es-corpo-005","tipo":"estimativa","categoria":"corpo","dificuldade":"dificil","enunciado":"Quantos dias vive, em média, um glóbulo vermelho?","resposta":120,"unidade":"dias"},
+ {"id":"es-corpo-006","tipo":"estimativa","categoria":"corpo","dificuldade":"media","enunciado":"Quantos gramas pesa, em média, o cérebro de um adulto?","resposta":1400,"unidade":"gramas"},
+ {"id":"es-corpo-007","tipo":"estimativa","categoria":"corpo","dificuldade":"media","enunciado":"Quantos mililitros de ar entram nos pulmões numa respiração tranquila?","resposta":500,"unidade":"mililitros"},
+ {"id":"es-corpo-008","tipo":"estimativa","categoria":"corpo","dificuldade":"facil","enunciado":"Quantos gramas pesa, em média, o coração de um adulto?","resposta":300,"unidade":"gramas"},
+ {"id":"es-corpo-009","tipo":"estimativa","categoria":"corpo","dificuldade":"media","enunciado":"Quantos mililitros de sangue o coração bombeia a cada batida, em repouso?","resposta":70,"unidade":"mililitros"},
+ {"id":"es-corpo-010","tipo":"estimativa","categoria":"corpo","dificuldade":"facil","enunciado":"Quantos minutos dura, em média, um ciclo de sono?","resposta":90,"unidade":"minutos"}
+]

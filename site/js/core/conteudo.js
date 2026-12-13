@@ -49,6 +49,11 @@ export const CATEGORIAS = {
   'jogos': 'Videogames e jogos',
   'biblia': 'Bíblia',
   'fitness': 'Fitness',
+  'infantil': 'Desenhos e infância',
+  'historia': 'História',
+  'animais': 'Animais',
+  'folclore': 'Folclore e festas',
+  'corpo': 'Corpo humano',
 };
 
 export const DIFICULDADES = ['facil', 'media', 'dificil'];

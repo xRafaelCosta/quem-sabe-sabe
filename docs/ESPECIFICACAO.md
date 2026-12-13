@@ -96,7 +96,9 @@ sorteia Lorota nem Rabisco, que são mais demorados.
 - **Banco pronto** com ~**3.000 perguntas**, público **adulto**, pt-BR, conferidas
   (conferência cruzada das respostas). Cresce em lotes quando o Rafael pedir.
 - Temas **variados**: conhecimentos gerais e Brasil, cultura pop e TV, esportes, comida e
-  dia a dia, e outros (música, geografia, natureza, tecnologia, ciência...).
+  dia a dia, e outros (música, geografia, natureza, tecnologia, ciência...). Temas de
+  nicho: mundo nerd, videogames, Bíblia, fitness, desenhos e infância (mais fácil, para
+  jogar com criança), história, animais, folclore e festas, corpo humano.
 - Cada pergunta tem tipo, categoria, dificuldade, resposta e, quando cabe, sinônimos.
 
 ## 7. Apresentador — Zé Holofote
