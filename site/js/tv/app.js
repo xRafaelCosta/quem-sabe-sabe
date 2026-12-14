@@ -6,7 +6,7 @@
 /* global qrcode */
 import { html, render, useState, useEffect, useLayoutEffect, useRef } from '../../vendor/preact-htm.js';
 import { Partida, MAX_JOGADORES } from '../core/partida.js';
-import { vistaCelular } from '../core/vista.js';
+import { vistaCelular, creditoFoto } from '../core/vista.js';
 import { RODADAS, CATEGORIAS } from '../core/conteudo.js';
 import { PACOTES, rotuloQtd, FATORES_TEMPO } from '../core/config.js';
 import { PONTOS } from '../core/pontuacao.js';
@@ -82,7 +82,7 @@ function Cenario({ q }) {
 const CENOGRAFIA_DE = {
   campainha: 'multipla', antesdepois: 'raciocinio', ultimo: 'desempate', ladrao: 'aposta',
   emoji: 'pistas', fuja: 'pensou', ditado: 'multipla', provavel: 'berlinda',
-  lorota: 'pistas', ondefica: 'raciocinio', rabisco: 'pensou',
+  lorota: 'pistas', ondefica: 'raciocinio', rabisco: 'pensou', fotos: 'raciocinio',
 };
 
 /** Elementos de cenário de cada quadro, atrás do conteúdo e longe do centro. */
@@ -426,6 +426,36 @@ function MaisProvavel({ q, revelado }) {
     </div>`;
 }
 
+/**
+ * Onde Fica Isso?: a foto do Wikimedia Commons, sempre com o crédito (a licença pede).
+ * Se não carregar (sem internet, arquivo apagado), avisa em vez de deixar o quadro vazio.
+ */
+function Foto({ img, classe = '' }) {
+  const [erro, setErro] = useState(false);
+  return html`<figure class=${`foto-tv ${classe}`}>
+    ${erro ? html`<div class="foto-erro">📷 A foto não carregou</div>`
+      : html`<img src=${img.tv} alt="" decoding="async" onError=${() => setErro(true)} />`}
+    <figcaption>${creditoFoto(img)}</figcaption>
+  </figure>`;
+}
+
+/** Baixa antes as fotos da pergunta atual e das duas próximas (a TV não espera a foto chegar). */
+const fotosPedidas = new Set();
+function preCarregarFotos() {
+  const rodada = partida.rodada;
+  if (!rodada) return;
+  const seguintes = rodada.perguntas.slice(Math.max(0, partida.perguntaIdx), Math.max(0, partida.perguntaIdx) + 3);
+  const proxima = partida.rodadas[partida.rodadaIdx + 1]?.perguntas[0];
+  for (const q of [...seguintes, proxima]) {
+    const src = q?.imagem?.tv;
+    if (!src || fotosPedidas.has(src)) continue;
+    fotosPedidas.add(src);
+    const im = new Image();
+    im.decoding = 'async';
+    im.src = src;
+  }
+}
+
 /** Lorota: a palavra; depois as definições para votar; na revelação, quem inventou e quem caiu. */
 function Lorota({ q, revelado }) {
   const L = partida.lorota;
@@ -435,8 +465,7 @@ function Lorota({ q, revelado }) {
     return html`${palavra}<div class="dica">Invente no celular um significado com <b>cara de verdade</b></div>`;
   }
   const opcoes = revelado && lr ? lr.opcoes : L.opcoes;
-  return html`${palavra}
-    <div class=${`lorota-opcoes n${opcoes.length} ${revelado ? 'revelado' : ''}`}>
+  const lista = html`<div class=${`lorota-opcoes n${opcoes.length} ${revelado ? 'revelado' : ''}`}>
       ${opcoes.map((o, i) => {
         const cls = revelado ? `${o.verdadeira ? 'verdadeira' : o.casa ? 'casa' : 'mentira'} ${!o.verdadeira && o.eleitores?.length ? 'colou' : ''}` : '';
         return html`<div class=${`lorota-op ${cls}`} style=${`--cor:${CORES_9[i]};--i:${i}`} key=${i}>
@@ -450,7 +479,8 @@ function Lorota({ q, revelado }) {
           </span>` : ''}
         </div>`;
       })}
-    </div>
+    </div>`;
+  return html`${palavra}${lista}
     ${!revelado ? html`<div class="dica">Vote no celular na definição <b>verdadeira</b></div>` : ''}`;
 }
 
@@ -1081,10 +1111,18 @@ function TelaBomba() {
 
 function TelaPergunta() {
   const q = partida.pergunta;
+  preCarregarFotos();
   const revelado = partida.fase === 'revelando' && roteiro.cena.detalhe;
   let corpo;
   if (q.tipo === 'memoria') corpo = html`<${Memoria} q=${q} />`;
-  else if (q.tipo === 'multipla' || q.tipo === 'logica') {
+  else if (q.imagem) {
+    // Onde Fica Isso?: a foto grande à esquerda e os 4 lugares à direita; na revelação, o nome do lugar
+    corpo = html`<div class="foto-titulo">${revelado ? html`<b>${q.lugar}</b>` : 'Onde fica isso?'}</div>
+      <div class="foto-grade">
+        <div class="foto-quadro"><${Foto} img=${q.imagem} key=${q.id} /></div>
+        <${Alternativas} q=${q} revelado=${revelado} />
+      </div>`;
+  } else if (q.tipo === 'multipla' || q.tipo === 'logica') {
     corpo = html`<${Enunciado} texto=${q.pergunta ?? q.enunciado} /><${Alternativas} q=${q} revelado=${revelado} />`;
   } else if (q.tipo === 'vf') corpo = html`<${VerdadeiroFalso} q=${q} revelado=${revelado} />`;
   else if (q.tipo === 'antesdepois') corpo = html`<${AntesDepois} q=${q} revelado=${revelado} />`;
@@ -1104,7 +1142,7 @@ function TelaPergunta() {
   const extra = revelado && q.tipo !== 'vf' && q.tipo !== 'antesdepois' ? (q.curiosidade || q.explicacao || q.significado) : null;
   // nas rodadas de opinião e de votar a categoria não diz nada
   const semCategoria = ['pensou', 'maioria', 'provavel', 'lorota'].includes(q.tipo);
-  return html`<div class=${`tela-pergunta tipo-${q.tipo} ${revelado ? 'revelado' : ''}`}>
+  return html`<div class=${`tela-pergunta tipo-${q.tipo} ${q.imagem ? 'com-foto' : ''} ${revelado ? 'revelado' : ''}`}>
     <div class="pergunta-cabecalho">
       ${partida.desempate ? html`<span class="chip ouro">Desempate</span><${Duelo} />` : ''}
       ${CATEGORIAS[q.categoria] && !semCategoria ? html`<span class="chip">${CATEGORIAS[q.categoria]}</span>` : ''}
@@ -1411,6 +1449,7 @@ export async function iniciarTV(raiz) {
       usadasGravadas = partida.usadas.length;
       gravarHistorico(historico, banco.length);
     }
+    if (partida.fase === 'aberturaRodada') preCarregarFotos();
     partida.tique(agora);
     roteiro.verificar();
     if (Boolean(partida.pausa) !== pausado) {

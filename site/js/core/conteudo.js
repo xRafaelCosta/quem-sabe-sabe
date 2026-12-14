@@ -4,8 +4,11 @@
 /** Tipos de pergunta guardados no banco (arquivos em site/dados/perguntas/). */
 export const TIPOS_BANCO = [
   'multipla', 'vf', 'pistas', 'ordenar', 'estimativa', 'logica', 'pensou', 'bomba',
-  'emoji', 'maioria', 'ditado', 'provavel', 'lorota', 'local', 'rabisco',
+  'emoji', 'maioria', 'ditado', 'provavel', 'lorota', 'local', 'rabisco', 'foto',
 ];
+
+/** Onde Fica Isso?: o que a foto mostra (para equilibrar o sorteio e conferir o banco). */
+export const ESTILOS_FOTO = ['rua', 'paisagem', 'monumento', 'comida'];
 
 /** Tipos gerados pelo código na hora (não ficam no banco). */
 export const TIPOS_GERADOS = ['memoria', 'conta'];
@@ -31,6 +34,8 @@ export const RODADAS = {
   lorota: { nome: 'Lorota', tipos: ['lorota'] },
   ondefica: { nome: 'Onde Fica?', tipos: ['local'] },
   rabisco: { nome: 'Rabisco', tipos: ['rabisco'] },
+  // Onde Fica Isso?: o Onde Fica? com uma foto do lugar no lugar do nome
+  fotos: { nome: 'Onde Fica Isso?', tipos: ['foto'] },
 };
 
 export const CATEGORIAS = {
@@ -104,5 +109,5 @@ export const MAPAS = {
 /** Prefixo do id por tipo: id = `${prefixo}-${categoria}-${nnn}`. */
 export const PREFIXO_ID = {
   multipla: 'mc', vf: 'vf', pistas: 'tp', ordenar: 'or', estimativa: 'es', logica: 'lg', pensou: 'pi', bomba: 'bb',
-  emoji: 'em', maioria: 'fm', ditado: 'cd', provavel: 'qp', lorota: 'lo', local: 'of', rabisco: 'rb',
+  emoji: 'em', maioria: 'fm', ditado: 'cd', provavel: 'qp', lorota: 'lo', local: 'of', rabisco: 'rb', foto: 'fo',
 };

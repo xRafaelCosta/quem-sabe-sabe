@@ -246,7 +246,7 @@ test('Partidas prontas: quadros sorteados, sem repetir, e a Aposta nunca fecha a
   const vistos = new Set();
   for (let s = 1; s <= 200; s += 1) {
     const rng = criarRng(s);
-    for (const pacote of Object.keys(PACOTES)) {
+    for (const pacote of Object.keys(PACOTES).filter((x) => !PACOTES[x].rodadas)) {
       const rs = sortearRodadas(pacote, rng);
       assert.equal(rs.length, PACOTES[pacote].qtdRodadas);
       assert.equal(new Set(rs.map((r) => r.tipo)).size, rs.length, 'sem quadro repetido');

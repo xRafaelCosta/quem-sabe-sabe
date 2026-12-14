@@ -110,11 +110,13 @@ function Configurar({ cfg }) {
     <div class="pacotes">
       ${Object.entries(PACOTES).map(([k, p]) => html`<button class=${`pacote ${cfg.pacote === k ? 'sel' : ''}`}
           onClick=${() => { setAberto(false); mandar({ ...configDoPacote(k), tempo: cfg.tempo, categorias: cfg.categorias }); }}>
-        <b>${p.nome}</b><small>~${p.minutos} min</small></button>`)}
+        <b>${p.rodadas ? `📷 ${p.nome}` : p.nome}</b><small>~${p.minutos} min</small></button>`)}
       <button class=${`pacote ${cfg.pacote === 'personalizado' || aberto ? 'sel' : ''}`} onClick=${() => setAberto(!aberto)}>
         <b>Personalizar</b><small>${aberto ? 'fechar' : 'do seu jeito'}</small></button>
     </div>
-    ${cfg.pacote !== 'personalizado' && !aberto ? html`<p class="dica-pacote">🎲 As rodadas são sorteadas. Toque de novo na partida para sortear outras.</p>` : ''}
+    ${cfg.pacote !== 'personalizado' && !aberto ? html`<p class="dica-pacote">${PACOTES[cfg.pacote]?.rodadas
+      ? '📷 Fotos de lugares do Brasil e do mundo: escolha entre quatro lugares onde a foto foi tirada.'
+      : '🎲 As rodadas são sorteadas. Toque de novo na partida para sortear outras.'}</p>` : ''}
     <ol class="lista-rodadas">${cfg.rodadas.map((r, i) => html`<li>
       ${aberto ? html`<select value=${r.tipo} onChange=${(e) => mudarRodada(i, { tipo: e.target.value, perguntas: qtdPadrao(e.target.value) })}>
           ${Object.entries(RODADAS).map(([k, d]) => html`<option value=${k}>${d.nome}</option>`)}
@@ -199,6 +201,7 @@ function CartaoPergunta({ v, alternativas = false }) {
   if (!v.longe || !p?.texto) return null;
   return html`<div class="cel-pergunta">
     ${p.categoria && p.tipo !== 'pensou' ? html`<small>${p.categoria}</small>` : ''}
+    ${p.foto ? html`<${FotoCel} foto=${p.foto} key=${p.n} pequena />` : ''}
     <p class="cel-enunciado">${p.tipo === 'pensou' ? html`O que a maioria vai escrever? <b>${p.texto}</b>` : p.texto}</p>
     ${alternativas && p.alternativas ? html`<ol class="cel-alts">${p.alternativas.map((a, i) => html`
       <li style=${`--cor:${CORES_RESPOSTA[i]}`}><b>${LETRAS[i]}</b><span>${a}</span></li>`)}</ol>` : ''}
@@ -373,6 +376,17 @@ function LorotaCel({ v }) {
         disabled=${i === p.minha} onClick=${() => { if (acao('responder', { valor: i })) vibrar(30); }}>
         <b>${LETRAS_9[i]}</b><span>${o}</span>${i === p.minha ? html`<small>sua lorota</small>` : ''}</button>`)}
     </div>`;
+}
+
+/** Onde Fica Isso?: quem joga de longe vê a foto no celular (tocar aumenta), com o crédito. */
+function FotoCel({ foto, pequena = false }) {
+  const [grande, setGrande] = useState(false);
+  const [erro, setErro] = useState(false);
+  if (erro) return html`<div class="foto-cel erro">📷 Olhe a foto na TV</div>`;
+  return html`<figure class=${`foto-cel ${pequena && !grande ? 'pequena' : ''}`} onClick=${() => setGrande(!grande)}>
+    <img src=${foto.src} alt="" decoding="async" onError=${() => setErro(true)} />
+    <figcaption>${foto.credito}</figcaption>
+  </figure>`;
 }
 
 /** Onde Fica?: o mapa para tocar, aproximar e confirmar. */

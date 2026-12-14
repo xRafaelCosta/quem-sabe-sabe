@@ -96,6 +96,8 @@ export function textoValor(q, valor) {
 }
 
 export function textoRevelacao(q) {
+  // Onde Fica Isso?: a ordem das alternativas é sorteada, então o Zé diz o lugar, não a letra
+  if (q.tipo === 'foto' || q.imagem) return `${q.lugar}: ${q.onde}!`;
   if (q.tipo === 'vf') return q.verdadeiro ? 'Verdadeiro!' : `Falso! ${q.explicacao ?? ''}`.trim();
   if (q.tipo === 'ordenar') return `A ordem certa é: ${q.itens.join(', ')}.`;
   if (q.tipo === 'antesdepois') return `${q.opcoes[q.correta]} veio primeiro!`;
@@ -111,6 +113,8 @@ export function textoRevelacao(q) {
 
 /** Todos os trechos com áudio de uma pergunta do banco: [{chave, texto}]. */
 export function trechosDaPergunta(q) {
+  // Onde Fica Isso?: a leitura é uma fala fixa do Zé; só a revelação grava
+  if (q.tipo === 'foto') return [{ chave: chaveAudio(q, 'r'), texto: textoRevelacao(q) }];
   // no Emojinário a leitura é uma fala fixa do Zé (os emojis não se leem): só a resposta grava
   // no Rabisco a palavra é segredo: também só grava a revelação
   const t = q.tipo === 'emoji' || q.tipo === 'rabisco' ? [] : [{ chave: chaveAudio(q), texto: textoLeitura(q) }];

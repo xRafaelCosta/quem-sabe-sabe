@@ -489,7 +489,9 @@ export class Partida {
   }
 
   limiteMs() {
-    return tempoRespostaMs(this.pergunta.tipo, this.config.tempo);
+    // Onde Fica Isso?: olhar a foto pede um pouco mais de tempo
+    const q = this.pergunta;
+    return tempoRespostaMs(q.imagem ? 'foto' : q.tipo, this.config.tempo);
   }
 
   abrirRespostas(agora) {

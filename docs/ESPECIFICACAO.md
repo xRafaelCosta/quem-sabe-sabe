@@ -73,12 +73,26 @@ cenário ou apresentador real**: tudo é original.
 | **Quem é Mais Provável?** | "Quem é mais provável de...": cada um vota em alguém da sala, inclusive em si mesmo (15 s). Quem votou no **mais votado** ganha +500; empate no topo vale para os dois lados; se ninguém recebeu mais de um voto, ninguém pontua. Quem recebe os votos não perde nada. A TV mostra os nomes e os votos; o Zé não fala nomes. Precisa de 3 jogadores ou mais. |
 | **Lorota** | A TV mostra uma palavra rara. Cada um **inventa um significado** no celular (50 s; escrever a verdadeira não vale). Depois todos votam em qual é a **verdadeira**, entre ela e as inventadas (25 s; não dá para votar na própria). Acertou: +500. Cada um que caiu na sua mentira: +300 para você. Mentiras iguais viram uma só, dos dois autores. Com pouca mentira entram as "lorotas da casa" do banco. Precisa de 3 jogadores ou mais. |
 | **Onde Fica?** | "Onde fica...?": cada um toca no mapa do celular (Brasil ou mundo, dá para aproximar) e confirma (25 s); quem marcou o pino e não confirmou a tempo responde com o pino marcado. Pontos pela distância: em cheio 1000, caindo com a distância; o mais perto de todos leva +200. Na revelação a TV aproxima o mapa, a estrela cai no lugar certo e aparece o pino de cada um, com os quilômetros. |
+| **Onde Fica Isso?** | Uma **foto** (rua, paisagem, monumento ou comida típica, do Brasil ou do mundo) e **quatro lugares** para escolher, como na múltipla escolha (25 s; acertou pela velocidade, como a múltipla). As erradas vêm de outras fotos do mesmo mapa (Brasil com Brasil, mundo com mundo): uma das mais próximas do lugar certo e duas sorteadas, sem repetir cidade; a posição da certa é sorteada. A foto aparece primeiro; os lugares, só depois que o Zé chama. Na revelação aparece o nome do lugar e o Zé diz onde fica. Quem joga de longe vê a foto no celular. |
 | **Rabisco** | Cada um desenha uma vez (a rodada tem uma vez por pessoa). Quem desenha vê a palavra no celular e desenha com o dedo (cores, espessuras, desfazer, limpar; pode trocar a palavra uma vez). Os outros chutam no celular quantas vezes quiserem (70 s); o chute errado passa na TV. Na metade do tempo aparece a primeira letra. Acertar vale de 1000 a 300, conforme a rapidez; quem desenhou ganha +250 por acerto. Quem joga longe da TV vê o desenho no celular. Precisa de 2 jogadores ou mais. |
 
 **Partidas prontas** (Rápida, Normal, Festa, Longa) fixam só o número de rodadas; os quadros
 são sorteados, sem repetir, a cada escolha. Com menos de 3 jogadores, Fuja da Maioria, Quem
 é Mais Provável? e Lorota são trocados por outros quadros ao começar. A Partida Rápida não
 sorteia Lorota nem Rabisco, que são mais demorados.
+
+**Partida "Onde Fica Isso?"** (botão 📷 na escolha da partida): três rodadas de Onde Fica
+Isso? com 6 fotos cada (a última vale dobro), fixas, para qualquer número de jogadores. A
+rodada também entra no sorteio das outras partidas prontas e no Personalizar.
+
+**Fotos**: só imagens livres do Wikimedia Commons (domínio público, CC0, CC BY, CC BY-SA ou
+Arte Livre), escolhidas por `ferramentas/buscar-fotos.mjs` a partir de
+`ferramentas/fotos-lugares.json` (a imagem principal do lugar na Wikidata, ou a do artigo da
+Wikipédia em inglês; trocas à mão com o campo `arquivo`) e conferidas a olho. Não são
+baixadas para o site: a TV e os celulares carregam a miniatura direto do Commons (TV 1280 px,
+celular 500 px), e a TV já pede as próximas fotos antes de mostrar. Cada foto aparece com o
+crédito "Foto: autor · licença · Wikimedia Commons"; a lista completa fica em
+`docs/CREDITOS-FOTOS.md`. Se uma foto não carregar, a TV avisa e a pergunta segue.
 
 ## 5. Pontuação
 

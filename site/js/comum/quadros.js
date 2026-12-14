@@ -102,6 +102,11 @@ export const QUADROS = {
     slogan: 'Toque no mapa. Quem chegar mais perto leva!',
     cores: ['#03045e', '#00b4d8', '#ffd166'], musica: 'engrenagem', cenario: 'raciocinio',
   },
+  fotos: {
+    nome: 'Onde Fica Isso?', linhas: ['Onde Fica', 'Isso?'], icone: 'camera',
+    slogan: 'Olhe a foto e escolha onde ela foi tirada!',
+    cores: ['#0b3d2e', '#2ec4b6', '#ffd166'], musica: 'engrenagem', cenario: 'raciocinio',
+  },
   rabisco: {
     nome: 'Rabisco', linhas: ['Rabisco'], icone: 'lapis',
     slogan: 'Um desenha, a turma adivinha!',
@@ -194,6 +199,8 @@ const ICONES = {
     <path d="M32 60 C42 72 58 72 68 60 C60 64 40 64 32 60 Z" fill="#fff" /></svg>`,
   alfinete: html`<svg viewBox="0 0 100 100"><path d="M50 96 C40 76 18 58 18 36 A32 32 0 0 1 82 36 C82 58 60 76 50 96 Z" />
     <circle cx="50" cy="36" r="13" fill="#fff" /></svg>`,
+  camera: html`<svg viewBox="0 0 100 100"><path d="M34 16 H66 L72 28 H86 C90 28 94 32 94 36 V80 C94 84 90 88 86 88 H14 C10 88 6 84 6 80 V36 C6 32 10 28 14 28 H28 Z" />
+    <circle cx="50" cy="57" r="22" fill="#fff" /><circle cx="50" cy="57" r="13" /><circle cx="80" cy="40" r="5" fill="#fff" /></svg>`,
   lapis: html`<svg viewBox="0 0 100 100"><path d="M68 8 L92 32 L36 88 L12 88 L12 64 Z" />
     <path d="M12 64 L36 88 L12 88 Z" fill="#fff" opacity=".85" /><path d="M58 18 L82 42" stroke="#fff" stroke-width="6" opacity=".7" /></svg>`,
   trofeu: html`<svg viewBox="0 0 100 100"><path d="M27 8 H73 V30 C73 48 63 58 50 60 C37 58 27 48 27 30 Z" />

@@ -294,6 +294,13 @@ const EFEITOS = {
     nota(hz(midi('C6')), t + 0.3, 0.5, { tipo: 'triangle', vol: 0.2, deslize: hz(midi('G5')) });
     bumbo(t + 0.8, canalEfeitos, 0.6);
   },
+  'jingle-fotos': (t) => {
+    // clique de câmera e o arpejo do mapa
+    chiado(t, 0.05, { vol: 0.3, freq: 3000 });
+    chiado(t + 0.12, 0.04, { vol: 0.22, freq: 3000 });
+    arpejo(['D5', 'F#5', 'A5', 'D6'], t + 0.3, 0.08, { tipo: 'sine', vol: 0.22 });
+    bumbo(t + 0.75, canalEfeitos, 0.6);
+  },
   'jingle-rabisco': (t) => {
     [0, 0.12, 0.24].forEach((x, i) => nota(hz(midi(['G5', 'A5', 'B5'][i])), t + x, 0.08, { tipo: 'square', vol: 0.1 }));
     arpejo(['D5', 'G5', 'B5', 'D6'], t + 0.42, 0.07, { tipo: 'triangle', vol: 0.22 });

@@ -4,7 +4,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
-  TIPOS_BANCO, CATEGORIAS, DIFICULDADES, TEMAS_PISTAS, LIMITES, PREFIXO_ID, TEMAS_EMOJI, INICIO_PROVAVEL, MAPAS,
+  TIPOS_BANCO, CATEGORIAS, DIFICULDADES, TEMAS_PISTAS, LIMITES, PREFIXO_ID, TEMAS_EMOJI, INICIO_PROVAVEL, MAPAS, ESTILOS_FOTO,
 } from '../site/js/core/conteudo.js';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -71,6 +71,18 @@ const validadores = {
     if (typeof q.lat !== 'number' || typeof q.lon !== 'number') { erros.push(`${onde}: "lat" e "lon" devem ser números`); return; }
     if (q.lat > m.norte || q.lat < m.sul || q.lon < m.oeste || q.lon > m.leste) erros.push(`${onde}: ${q.lat}, ${q.lon} fica fora do mapa ${q.mapa}`);
     registrarTexto(`local ${q.lugar} ${q.onde}`, onde);
+  },
+  // Onde Fica Isso?: o mesmo que o Onde Fica?, mais a foto livre com a atribuição
+  foto(q, onde) {
+    validadores.local(q, onde);
+    if (!ESTILOS_FOTO.includes(q.estilo)) erros.push(`${onde}: "estilo" deve ser ${ESTILOS_FOTO.join(', ')}`);
+    const im = q.imagem;
+    if (!im || typeof im !== 'object') { erros.push(`${onde}: falta "imagem"`); return; }
+    for (const c of ['tv', 'cel', 'pagina']) {
+      if (!/^https:\/\/(upload|thumb|commons)\.wikimedia\.org\//.test(im[c] ?? '')) erros.push(`${onde}: imagem.${c} deve ser um endereço do Wikimedia Commons`);
+    }
+    if (!im.licenca || !/^(CC0|Public domain|PD|FAL|CC BY(-SA)? [\d.]+)/i.test(im.licenca)) erros.push(`${onde}: licença não livre ou ausente (${im.licenca})`);
+    if (!im.autor) avisos.push(`${onde}: foto sem autor`);
   },
   rabisco(q, onde) {
     texto(q, 'palavra', LIMITES.palavra, onde);

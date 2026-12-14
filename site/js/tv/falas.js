@@ -333,6 +333,15 @@ export const FALAS = {
     'Onde Fica? Eu digo um lugar e vocês tocam no mapa do celular. Quem chegar mais perto leva mais pontos!',
     'Rodada Onde Fica! Prepare o dedo, que a resposta é no mapa. Quanto mais perto, melhor!',
   ],
+  fotos: [
+    'Onde Fica Isso? Eu mostro uma foto e vocês escolhem no celular onde ela foi tirada. Quanto mais rápido acertar, mais pontos!',
+    'Rodada Onde Fica Isso! Olhem bem a foto: o clima, as casas, as plantas. Depois é só escolher o lugar!',
+  ],
+  fotoLeitura: [
+    'Onde fica isso?',
+    'E essa foto, onde foi tirada?',
+    'Olhem bem! Onde fica?',
+  ],
   ondeficaRevela: [
     'Vamos ver no mapa!',
     'Olha onde fica!',

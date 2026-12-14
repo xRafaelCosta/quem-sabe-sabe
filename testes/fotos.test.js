@@ -1,0 +1,114 @@
+// Onde Fica Isso?: a foto e quatro lugares para escolher (múltipla escolha)
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { Partida } from '../site/js/core/partida.js';
+import { criarRng } from '../site/js/core/aleatorio.js';
+import { vistaCelular } from '../site/js/core/vista.js';
+import { trechosDaPergunta, textoRevelacao, textoLeitura, chaveAudio } from '../site/js/core/leitura.js';
+import { configDoPacote, ajustarAoGrupo, normalizarConfig, tempoRespostaMs } from '../site/js/core/config.js';
+import { montarRodadas, perguntaDeFoto } from '../site/js/core/selecao.js';
+
+const IMAGEM = {
+  tv: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/X.jpg/1280px-X.jpg',
+  cel: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/X.jpg/500px-X.jpg',
+  largura: 1280, altura: 853, autor: 'Fulano', licenca: 'CC BY-SA 4.0', pagina: 'https://commons.wikimedia.org/wiki/File:X.jpg',
+};
+
+const CIDADES = [
+  ['Lençóis, BA', -12.56, -41.39], ['Salvador, BA', -12.97, -38.5], ['Recife, PE', -8.05, -34.9],
+  ['Manaus, AM', -3.1, -60.02], ['Curitiba, PR', -25.43, -49.27], ['Ouro Preto, MG', -20.38, -43.5],
+  ['Bonito, MS', -21.13, -56.48], ['Natal, RN', -5.79, -35.2], ['Belém, PA', -1.45, -48.5],
+  ['Gramado, RS', -29.38, -50.87], ['Paraty, RJ', -23.22, -44.71], ['Olinda, PE', -8.01, -34.85],
+  ['Recife, PE', -8.06, -34.88], ['Florianópolis, SC', -27.6, -48.55],
+];
+
+function foto(i) {
+  const [onde, lat, lon] = CIDADES[i - 1];
+  return {
+    id: `fo-brasil-${String(i).padStart(3, '0')}`, tipo: 'foto', categoria: 'brasil', dificuldade: 'facil', estilo: 'paisagem',
+    lugar: `Lugar ${i}`, onde, mapa: 'brasil', lat, lon, imagem: IMAGEM,
+  };
+}
+
+function banco() {
+  const b = [];
+  for (let i = 1; i <= 14; i += 1) {
+    b.push(foto(i));
+    b.push({ id: `mc-brasil-${i}`, tipo: 'multipla', categoria: 'brasil', dificuldade: 'facil', pergunta: `P ${i}?`, alternativas: ['a', 'b', 'c', 'd'], correta: 1 });
+  }
+  b.push({ id: 'fo-mundo-001', tipo: 'foto', categoria: 'mundo', dificuldade: 'facil', estilo: 'monumento', lugar: 'Torre Eiffel', onde: 'Paris, França', mapa: 'mundo', lat: 48.86, lon: 2.29, imagem: IMAGEM });
+  return b;
+}
+
+function partidaCom(rodadas, nomes = ['a', 'b', 'c']) {
+  const p = new Partida({ banco: banco(), rng: criarRng(11), historico: new Set() });
+  nomes.forEach((n) => p.entrar(n, n.toUpperCase()));
+  p.configurar('a', { rodadas, tempo: 'normal', categorias: ['brasil'] });
+  assert.ok(p.iniciar('a').ok);
+  p.avancar();
+  return p;
+}
+
+test('a foto vira múltipla escolha: 4 lugares do mesmo mapa, sem repetir cidade, a certa entre elas', () => {
+  const fotos = banco().filter((q) => q.tipo === 'foto');
+  for (let s = 1; s <= 60; s += 1) {
+    const q = perguntaDeFoto(fotos[0], fotos, criarRng(s));
+    assert.equal(q.tipo, 'multipla');
+    assert.equal(q.alternativas.length, 4);
+    assert.equal(q.alternativas[q.correta], 'Lençóis, BA');
+    assert.equal(new Set(q.alternativas.map((a) => a.split(',')[0])).size, 4, 'sem cidade repetida');
+    assert.ok(!q.alternativas.includes('Paris, França'), 'Brasil não mistura com o mundo');
+  }
+  // a posição da certa varia
+  const posicoes = new Set(Array.from({ length: 40 }, (_, s) => perguntaDeFoto(fotos[0], fotos, criarRng(s + 1)).correta));
+  assert.ok(posicoes.size >= 3);
+});
+
+test('Onde Fica Isso?: foto na TV, quatro lugares, acerto pela velocidade; o celular de longe recebe a foto', () => {
+  const p = partidaCom([{ tipo: 'fotos', perguntas: 3 }, { tipo: 'multipla', perguntas: 2 }]);
+  const q = p.pergunta;
+  assert.equal(q.tipo, 'multipla');
+  assert.ok(q.imagem);
+  assert.equal(textoLeitura(q), 'Onde fica isso?');
+  const c = vistaCelular(p, 'a', 0).pergunta;
+  assert.equal(c.texto, 'Onde fica isso?');
+  assert.equal(c.alternativas.length, 4);
+  assert.equal(c.foto.src, IMAGEM.cel);
+  assert.match(c.foto.credito, /Fulano · CC BY-SA 4\.0 · Wikimedia Commons/);
+  assert.equal(p.limiteMs(), tempoRespostaMs('foto'));
+  p.abrirRespostas(0);
+  const errada = (q.correta + 1) % 4;
+  p.responder('a', q.correta, 1000);
+  p.responder('b', q.correta, 9000);
+  p.responder('c', errada, 500);
+  assert.equal(p.fase, 'revelando');
+  const r = p.resultado.porJogador;
+  assert.ok(r.a.pontos > r.b.pontos && r.b.pontos > 0);
+  assert.equal(r.c.pontos, 0);
+  assert.equal(vistaCelular(p, 'a').resultado.certo, `${q.lugar} (${q.onde})`);
+  // o Zé diz o lugar, não a letra (a ordem é sorteada a cada partida)
+  assert.equal(textoRevelacao(q), `${q.lugar}: ${q.onde}!`);
+  assert.equal(chaveAudio(q, 'r'), `q/${q.id}-r`);
+});
+
+test('a mesma foto não sai duas vezes na partida', () => {
+  const config = { rodadas: [{ tipo: 'fotos', perguntas: 6 }, { tipo: 'fotos', perguntas: 6 }], categorias: ['brasil'] };
+  const { rodadas } = montarRodadas(config, banco(), new Set(), criarRng(5), 4);
+  const ids = rodadas.flatMap((r) => r.perguntas.map((q) => q.id));
+  assert.equal(ids.length, 12);
+  assert.equal(new Set(ids).size, 12);
+  assert.ok(rodadas.every((r) => r.perguntas.every((q) => q.tipo === 'multipla' && q.imagem)));
+});
+
+test('partida pronta "Onde Fica Isso?": só rodadas de foto, fixas, para qualquer número de jogadores', () => {
+  const cfg = configDoPacote('fotos');
+  assert.deepEqual(cfg.rodadas.map((r) => r.tipo), ['fotos', 'fotos', 'fotos']);
+  assert.deepEqual(configDoPacote('fotos').rodadas, cfg.rodadas, 'não sorteia');
+  assert.equal(ajustarAoGrupo(cfg, 1), cfg);
+  assert.equal(normalizarConfig(cfg).pacote, 'fotos');
+});
+
+test('voz: a foto grava só a revelação (a leitura é uma fala fixa do Zé)', () => {
+  const t = trechosDaPergunta(foto(1));
+  assert.deepEqual(t, [{ chave: 'q/fo-brasil-001-r', texto: 'Lugar 1: Lençóis, BA!' }]);
+});

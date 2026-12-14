@@ -203,7 +203,7 @@ test('Áudio gravado: Emojinário só a resposta; rodadas de votar só a leitura
 test('Partida pronta com 2 jogadores troca as rodadas de votar; a personalizada fica', () => {
   for (let s = 1; s <= 120; s += 1) {
     const rng = criarRng(s);
-    for (const k of Object.keys(PACOTES)) {
+    for (const k of Object.keys(PACOTES).filter((x) => !PACOTES[x].rodadas)) {
       const cfg = ajustarAoGrupo(configDoPacote(k, rng), 2, rng);
       const tipos = cfg.rodadas.map((r) => r.tipo);
       assert.equal(tipos.length, PACOTES[k].qtdRodadas);

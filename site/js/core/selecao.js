@@ -2,6 +2,7 @@
 import { RODADAS, DIFICULDADES } from './conteudo.js';
 import { embaralhar, sortear } from './aleatorio.js';
 import { gerarMemoria, gerarConta, gerarBomba } from './gerados.js';
+import { distanciaKm } from './mapa.js';
 import { LIMITES_CONFIG, POR_PESSOA } from './config.js';
 
 // Raciocínio: lógica e estimativa ("quem chega mais perto") aparecem o dobro das outras
@@ -22,6 +23,33 @@ export function prepararPergunta(q, rng) {
     return { ...q, exibicao };
   }
   return { ...q };
+}
+
+/**
+ * Onde Fica Isso?: a foto vira uma múltipla escolha "Onde fica isso?" com 4 lugares.
+ * As erradas vêm de outras fotos do mesmo mapa (Brasil com Brasil, mundo com mundo):
+ * uma das mais próximas (para não ficar fácil demais) e duas sorteadas. Sem repetir o
+ * lugar nem a cidade; a posição da certa é sorteada.
+ */
+export function perguntaDeFoto(q, fotos, rng) {
+  const cidade = (o) => o.split(',')[0].trim().toLowerCase();
+  const candidatas = fotos.filter((o) => o.id !== q.id && o.mapa === q.mapa);
+  const usadas = new Set([q.onde.toLowerCase(), cidade(q.onde)]);
+  const livre = (o) => !usadas.has(o.onde.toLowerCase()) && !usadas.has(cidade(o.onde));
+  const pegar = (o) => { usadas.add(o.onde.toLowerCase()); usadas.add(cidade(o.onde)); return o.onde; };
+  const erradas = [];
+  const perto = candidatas.filter(livre)
+    .sort((a, b) => distanciaKm(q.lat, q.lon, a.lat, a.lon) - distanciaKm(q.lat, q.lon, b.lat, b.lon))
+    .slice(0, 6);
+  if (perto.length) erradas.push(pegar(sortear(perto, rng)));
+  for (const o of embaralhar(candidatas, rng)) {
+    if (erradas.length >= 3) break;
+    if (livre(o)) erradas.push(pegar(o));
+  }
+  const alternativas = embaralhar([q.onde, ...erradas], rng);
+  return {
+    ...q, tipo: 'multipla', pergunta: 'Onde fica isso?', alternativas, correta: alternativas.indexOf(q.onde),
+  };
 }
 
 function gerar(tipo, rng) {
@@ -178,7 +206,8 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
         if (q) usadasAgora.add(q.id);
         else if (r.tipo === 'raciocinio') q = gerar('memoria', rng);
       }
-      if (q) perguntas.push(prepararPergunta(q, rng));
+      if (q?.tipo === 'foto') perguntas.push(perguntaDeFoto(q, porTipo.get('foto'), rng));
+      else if (q) perguntas.push(prepararPergunta(q, rng));
     }
     // Último de Pé: fica mais difícil a cada pergunta
     if (r.tipo === 'ultimo') perguntas.sort((a, b) => (ORDEM_DIFICULDADE[a.dificuldade] ?? 1) - (ORDEM_DIFICULDADE[b.dificuldade] ?? 1));

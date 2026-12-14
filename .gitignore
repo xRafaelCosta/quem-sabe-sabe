@@ -17,3 +17,10 @@ desktop.ini
 # voz: sobras do gerador
 site/audio/_revisar/
 site/audio/_lote.pcm
+
+# Onde Fica Isso?: relatório do buscar-fotos (lugares sem foto boa)
+ferramentas/fotos-relatorio.json
+ferramentas/.cache-fotos.json
+
+# relatórios para o Rafael (fora do site)
+relatorios/

@@ -430,6 +430,12 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         partida.abrirRespostas(Date.now());
         return;
       }
+      // Onde Fica Isso?: a foto não se lê; o Zé só chama
+      if (q.imagem) {
+        await falar(t, { ...fala('fotoLeitura'), bolha: false });
+        partida.abrirRespostas(Date.now());
+        return;
+      }
       const texto = textoLeitura(q);
       await falar(t, trecho(q, '', texto), { semVozMs: Math.min(7000, Math.max(2500, texto.length * 40)) });
       partida.abrirRespostas(Date.now());

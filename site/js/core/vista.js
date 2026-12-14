@@ -22,6 +22,11 @@ function textoNaTela(q) {
   }
 }
 
+/** "Foto: Fulano · CC BY-SA 4.0 · Wikimedia Commons" (a atribuição que a licença pede). */
+export function creditoFoto(img) {
+  return `Foto: ${img.autor || 'autor desconhecido'} · ${img.licenca} · Wikimedia Commons`;
+}
+
 function controles(p, id, agora) {
   const q = p.pergunta;
   const c = {
@@ -53,6 +58,7 @@ function controles(p, id, agora) {
     c.mapa = q.mapa;
     c.lugar = q.lugar;
   }
+  if (q.imagem) c.foto = { src: q.imagem.cel, credito: creditoFoto(q.imagem) };
   if (q.tipo === 'lorota') {
     const L = p.lorota;
     c.palavra = q.palavra;
@@ -237,7 +243,7 @@ export function vistaCelular(p, id, agora = 0) {
       ...meu,
       certo: pensou ? (p.resultado.grupos?.[0]?.rotulo ?? '')
         : rb ? (rb.pergunta ? `${formatarNumero(rb.pergunta.resposta)}${rb.pergunta.unidade ? ` ${rb.pergunta.unidade}` : ''}` : '')
-          : textoResposta(q),
+          : q.imagem ? `${q.lugar} (${q.onde})` : textoResposta(q),
       minha: meu.respondeu && !meu.apostador
         ? (q.tipo === 'provavel' ? p.jogador(meu.valor)?.nome ?? ''
           : q.tipo === 'lorota' ? p.resultado.lorota?.opcoes[meu.valor]?.texto ?? ''
