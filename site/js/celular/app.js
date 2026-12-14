@@ -380,7 +380,8 @@ function LocalCel({ v }) {
   const p = v.pergunta;
   if (p.respondi) return html`<div class="enviado"><div class="check">📍</div><b>Pino no mapa!</b><small>Aguarde os outros…</small></div>`;
   return html`<div class="local-cel">Onde fica <b>${p.lugar}?</b></div>
-    <${MapaCel} key=${p.n} mapa=${p.mapa} aoResponder=${(valor) => { if (acao('responder', { valor })) vibrar(30); }} />`;
+    <${MapaCel} key=${p.n} mapa=${p.mapa} aoMarcar=${(valor) => acao('pino', { valor })}
+      aoResponder=${(valor) => { if (acao('responder', { valor })) vibrar(30); }} />`;
 }
 
 /** Rabisco: quem desenha ganha a prancheta; os outros chutam até acertar. */
@@ -469,10 +470,10 @@ function DueloCel({ v, aoResponder }) {
   if (!d.minhaVez) {
     const outro = d.jogadores[d.vez]?.nome ?? 'O outro';
     return html`<div class="duelo-cel"><${Dupla} d=${d} />
-      <p><b>Vez de ${outro}.</b>${idx < 2 ? ' Se errar, a próxima pista é sua!' : ' É a última pista.'}</p>${acompanhar}<${ErrosDuelo} d=${d} /></div>`;
+      <p><b>Vez de ${outro}.</b>${idx < 2 ? ' Se errar, a próxima pista é sua!' : d.ultimaChance ? ' É a última chance.' : ' Se errar, você tem uma última chance!'}</p>${acompanhar}<${ErrosDuelo} d=${d} /></div>`;
   }
   return html`<div class="duelo-cel minha-vez">
-    <p class="duelo-titulo">Sua vez!</p>
+    <p class="duelo-titulo">${d.ultimaChance ? 'Última chance!' : 'Sua vez!'}</p>
     ${d.tema ? html`<p class="duelo-tema">Tema: <b>${d.tema}</b></p>` : ''}
     <ol class="pistas-cel">${d.pistas.map((t, i) => html`<li class=${i === idx ? 'atual' : ''}>${t}</li>`)}</ol>
     <${ErrosDuelo} d=${d} />
@@ -883,7 +884,7 @@ function Jogo({ v }) {
           ${v.desempate ? html`<b>Desempate!</b>` : html`<small>Pergunta ${v.rodada?.pergunta} de ${v.rodada?.perguntas}</small>`}
           ${v.aposta?.souSorteado ? html`<b>Você está na berlinda!</b>` : ''}
           <${MinhaAposta} v=${v} />
-          ${v.pergunta?.tipo === 'memoria' ? html`<${Memorizar} v=${v} />` : html`<${CartaoPergunta} v=${v} alternativas />`}
+          ${v.pergunta?.tipo === 'memoria' ? html`<${Memorizar} v=${v} />` : html`<${CartaoPergunta} v=${v} />`}
           <p class="dica-cel">Prepare-se: já vai valer!</p>
         </div>`;
         break;

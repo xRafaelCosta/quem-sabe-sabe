@@ -133,5 +133,101 @@
   "aceitas": [
    "a torre de babel"
   ]
+ },
+ {
+  "id": "em-biblia-011",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "facil",
+  "emojis": "🍞🍷🍽️",
+  "dica": "Personagem",
+  "resposta": "A Última Ceia",
+  "aceitas": [
+   "ultima ceia",
+   "santa ceia"
+  ]
+ },
+ {
+  "id": "em-biblia-012",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "facil",
+  "emojis": "👑🐫🎁🌟",
+  "dica": "Personagem",
+  "resposta": "Os Reis Magos",
+  "aceitas": [
+   "reis magos",
+   "os tres reis magos",
+   "tres reis magos"
+  ]
+ },
+ {
+  "id": "em-biblia-013",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "facil",
+  "emojis": "🍞🐟🧺",
+  "dica": "Personagem",
+  "resposta": "Multiplicação dos pães e peixes",
+  "aceitas": [
+   "multiplicacao dos paes",
+   "paes e peixes",
+   "os cinco paes e dois peixes"
+  ]
+ },
+ {
+  "id": "em-biblia-014",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "emojis": "⛰️📜⚡",
+  "dica": "Personagem",
+  "resposta": "Os Dez Mandamentos",
+  "aceitas": [
+   "dez mandamentos",
+   "mandamentos",
+   "os 10 mandamentos"
+  ]
+ },
+ {
+  "id": "em-biblia-015",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "emojis": "👣🌊⛵",
+  "dica": "Personagem",
+  "resposta": "Jesus andando sobre as águas",
+  "aceitas": [
+   "jesus anda sobre as aguas",
+   "jesus andou sobre as aguas",
+   "jesus caminhando sobre as aguas"
+  ]
+ },
+ {
+  "id": "em-biblia-016",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "emojis": "👦👦🌾🐑",
+  "dica": "Personagem",
+  "resposta": "Caim e Abel",
+  "aceitas": [
+   "abel e caim",
+   "caim"
+  ]
+ },
+ {
+  "id": "em-biblia-017",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "dificil",
+  "emojis": "🎺🧱💥",
+  "dica": "Lugar",
+  "resposta": "Muralhas de Jericó",
+  "aceitas": [
+   "jerico",
+   "a queda de jerico",
+   "queda das muralhas de jerico"
+  ]
  }
 ]

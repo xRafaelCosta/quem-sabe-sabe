@@ -370,5 +370,240 @@
   "aceitas": [
    "barato sai caro"
   ]
+ },
+ {
+  "id": "em-portugues-031",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "😭🥛💦",
+  "dica": "Expressão",
+  "resposta": "Chorar pelo leite derramado",
+  "aceitas": [
+   "chorar o leite derramado",
+   "nao adianta chorar pelo leite derramado",
+   "leite derramado"
+  ]
+ },
+ {
+  "id": "em-portugues-032",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🧊🔨",
+  "dica": "Expressão",
+  "resposta": "Quebrar o gelo",
+  "aceitas": []
+ },
+ {
+  "id": "em-portugues-033",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "❤️🗿",
+  "dica": "Expressão",
+  "resposta": "Coração de pedra",
+  "aceitas": []
+ },
+ {
+  "id": "em-portugues-034",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "👅🔪",
+  "dica": "Expressão",
+  "resposta": "Língua afiada",
+  "aceitas": []
+ },
+ {
+  "id": "em-portugues-035",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🐑🖤",
+  "dica": "Expressão",
+  "resposta": "Ovelha negra",
+  "aceitas": [
+   "a ovelha negra"
+  ]
+ },
+ {
+  "id": "em-portugues-036",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🐜🐜🐜💪",
+  "dica": "Ditado",
+  "resposta": "A união faz a força",
+  "aceitas": [
+   "uniao faz a forca"
+  ]
+ },
+ {
+  "id": "em-portugues-037",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "💵🌳",
+  "dica": "Ditado",
+  "resposta": "Dinheiro não nasce em árvore",
+  "aceitas": [
+   "dinheiro nao da em arvore",
+   "dinheiro nao cresce em arvore"
+  ]
+ },
+ {
+  "id": "em-portugues-038",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🕙🏁🙂",
+  "dica": "Ditado",
+  "resposta": "Mais vale tarde do que nunca",
+  "aceitas": [
+   "mais vale tarde que nunca",
+   "antes tarde do que nunca"
+  ]
+ },
+ {
+  "id": "em-portugues-039",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "✋🐄💰",
+  "dica": "Expressão",
+  "resposta": "Mão de vaca",
+  "aceitas": []
+ },
+ {
+  "id": "em-portugues-040",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🐰🐰🔨",
+  "dica": "Expressão",
+  "resposta": "Matar dois coelhos com uma cajadada só",
+  "aceitas": [
+   "matar dois coelhos com uma cajadada",
+   "dois coelhos com uma cajadada so",
+   "matar dois coelhos de uma cajadada so"
+  ]
+ },
+ {
+  "id": "em-portugues-041",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🥶🦋",
+  "dica": "Expressão",
+  "resposta": "Frio na barriga",
+  "aceitas": [
+   "um frio na barriga",
+   "ter frio na barriga"
+  ]
+ },
+ {
+  "id": "em-portugues-042",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🥊🔔🙏",
+  "dica": "Expressão",
+  "resposta": "Salvo pelo gongo",
+  "aceitas": []
+ },
+ {
+  "id": "em-portugues-043",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🐴🏛️🔥",
+  "dica": "Expressão",
+  "resposta": "Cavalo de Troia",
+  "aceitas": [
+   "o cavalo de troia"
+  ]
+ },
+ {
+  "id": "em-portugues-044",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "✋🧼✋",
+  "dica": "Ditado",
+  "resposta": "Uma mão lava a outra",
+  "aceitas": [
+   "mao lava mao"
+  ]
+ },
+ {
+  "id": "em-portugues-045",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🐄🤧",
+  "dica": "Expressão",
+  "resposta": "Nem que a vaca tussa",
+  "aceitas": []
+ },
+ {
+  "id": "em-portugues-046",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🚫🎲🍖",
+  "dica": "Ditado",
+  "resposta": "Quem não arrisca não petisca",
+  "aceitas": []
+ },
+ {
+  "id": "em-portugues-047",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "emojis": "🏃💨🚫✨",
+  "dica": "Ditado",
+  "resposta": "A pressa é inimiga da perfeição",
+  "aceitas": [
+   "pressa e inimiga da perfeicao"
+  ]
+ },
+ {
+  "id": "em-portugues-048",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "emojis": "🌬️🌾⛈️",
+  "dica": "Ditado",
+  "resposta": "Quem semeia vento colhe tempestade",
+  "aceitas": [
+   "quem semeia vento colhe tempestades",
+   "quem semeia ventos colhe tempestades"
+  ]
+ },
+ {
+  "id": "em-portugues-049",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "emojis": "🦜👴🗣️",
+  "dica": "Ditado",
+  "resposta": "Papagaio velho não aprende a falar",
+  "aceitas": [
+   "papagaio velho nao aprende"
+  ]
+ },
+ {
+  "id": "em-portugues-050",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "emojis": "🐱🐰🔄",
+  "dica": "Expressão",
+  "resposta": "Dar gato por lebre",
+  "aceitas": [
+   "gato por lebre",
+   "vender gato por lebre"
+  ]
  }
 ]

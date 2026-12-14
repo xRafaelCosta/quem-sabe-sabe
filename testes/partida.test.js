@@ -245,7 +245,7 @@ test('três pistas: cada um começa o mesmo número de vezes e o adversário gir
   assert.equal(p.fase, 'fimRodada');
 });
 
-test('três pistas: três erros e ninguém pontua; quem assiste não responde', () => {
+test('três pistas: quatro erros (a última chance inclusa) e ninguém pontua; quem assiste não responde', () => {
   const p = novaPartida(11);
   for (const id of ['a', 'b', 'c']) p.entrar(id, id.toUpperCase());
   p.configurar('a', { rodadas: [{ tipo: 'pistas', perguntas: 1 }, { tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
@@ -258,7 +258,14 @@ test('três pistas: três erros e ninguém pontua; quem assiste não responde', 
   assert.equal(v.pergunta.participa, false);
   p.responder(p.daVez, 'errado 1', 100);
   p.responder(p.daVez, 'errado 2', 200);
+  const [primeiro, segundo] = p.duelo.ids;
   p.responder(p.daVez, 'errado 3', 300);
+  assert.equal(p.fase, 'respondendo', 'quem tinha a 3ª errou: o outro tem a última chance');
+  assert.equal(p.daVez, segundo);
+  assert.equal(p.pistaIdx, 2, 'continua na 3ª pista');
+  assert.equal(vistaCelular(p, segundo, 310).duelo.ultimaChance, true);
+  assert.notEqual(primeiro, segundo);
+  p.responder(p.daVez, 'errado 4', 400);
   assert.equal(p.fase, 'revelando');
   assert.equal(p.resultado.duelo.vencedor, null);
   for (const id of p.duelo.ids) assert.equal(p.resultado.porJogador[id].pontos, 0);
@@ -456,4 +463,24 @@ test('longe da TV: o celular recebe pergunta, alternativas e placar, nunca a res
   assert.equal(v.resultado.certo, q.alternativas[q.correta]);
   assert.deepEqual(v.placar.map((x) => x.nome), ['Ana', 'Bia']);
   assert.equal(v.placar[1].eu, true);
+});
+
+test('três pistas: na última chance o adversário acerta e leva o valor da 3ª pista', () => {
+  const p = novaPartida(11);
+  for (const id of ['a', 'b']) p.entrar(id, id.toUpperCase());
+  p.configurar('a', { rodadas: [{ tipo: 'pistas', perguntas: 1 }, { tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
+  p.iniciar('a');
+  p.avancar();
+  p.abrirRespostas(0);
+  const segundo = p.duelo.ids[1];
+  p.responder(p.daVez, 'errado 1', 100);
+  p.responder(p.daVez, 'errado 2', 200);
+  p.responder(p.daVez, 'errado 3', 300);
+  assert.equal(p.daVez, segundo);
+  const antes = p.jogador(segundo).pontos;
+  p.responder(segundo, p.pergunta.resposta, 400);
+  assert.equal(p.fase, 'revelando');
+  assert.equal(p.resultado.duelo.vencedor, segundo);
+  assert.equal(p.resultado.duelo.pista, 2);
+  assert.ok(p.jogador(segundo).pontos > antes);
 });

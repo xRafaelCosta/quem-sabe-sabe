@@ -680,5 +680,433 @@
   "dica": "Filme",
   "resposta": "Ratatouille",
   "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-056",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🧞🐒🕌",
+  "dica": "Filme",
+  "resposta": "Aladdin",
+  "aceitas": [
+   "aladim"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-057",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🌊⛵🐓",
+  "dica": "Filme",
+  "resposta": "Moana",
+  "aceitas": [
+   "moana um mar de aventuras"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-058",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🕷️🕸️👨",
+  "dica": "Personagem",
+  "resposta": "Homem-Aranha",
+  "aceitas": [
+   "spider man",
+   "spiderman"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-059",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🌹👸👹",
+  "dica": "Filme",
+  "resposta": "A Bela e a Fera",
+  "aceitas": [
+   "bela e a fera"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-060",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🧚👦🐊⏰",
+  "dica": "Personagem",
+  "resposta": "Peter Pan",
+  "aceitas": [
+   "peterpan"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-061",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🤥🐳🧚",
+  "dica": "Filme",
+  "resposta": "Pinóquio",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-062",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🎈🏠👴",
+  "dica": "Filme",
+  "resposta": "Up - Altas Aventuras",
+  "aceitas": [
+   "up"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-063",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "💚💪😡",
+  "dica": "Personagem",
+  "resposta": "Hulk",
+  "aceitas": [
+   "o incrivel hulk",
+   "incrivel hulk"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-064",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "👧🐰⏰🎩",
+  "dica": "Filme",
+  "resposta": "Alice no País das Maravilhas",
+  "aceitas": [
+   "alice"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-065",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🦆👕⚓",
+  "dica": "Personagem",
+  "resposta": "Pato Donald",
+  "aceitas": [
+   "donald"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-066",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🏠👦😱",
+  "dica": "Filme",
+  "resposta": "Esqueceram de Mim",
+  "aceitas": [
+   "home alone",
+   "esqueceram de mim 1"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-067",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "👸💇🏰",
+  "dica": "Filme",
+  "resposta": "Enrolados",
+  "aceitas": [
+   "rapunzel",
+   "tangled"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-068",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🐷🌧️💦",
+  "dica": "Desenho",
+  "resposta": "Peppa Pig",
+  "aceitas": [
+   "peppa"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-069",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🌪️👧🐶👠",
+  "dica": "Filme",
+  "resposta": "O Mágico de Oz",
+  "aceitas": [
+   "magico de oz"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-070",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🦌🐰🌸",
+  "dica": "Filme",
+  "resposta": "Bambi",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-071",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🐶⚫⚪",
+  "dica": "Filme",
+  "resposta": "101 Dálmatas",
+  "aceitas": [
+   "os 101 dalmatas",
+   "cento e um dalmatas"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-072",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🗺️🐒🎒",
+  "dica": "Desenho",
+  "resposta": "Dora Aventureira",
+  "aceitas": [
+   "dora",
+   "dora a aventureira"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-073",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🦁🦓🌴",
+  "dica": "Filme",
+  "resposta": "Madagascar",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-074",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🚗💨😠",
+  "dica": "Filme",
+  "resposta": "Velozes e Furiosos",
+  "aceitas": [
+   "velozes & furiosos",
+   "fast and furious"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-075",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🚗⏪⏰",
+  "dica": "Filme",
+  "resposta": "De Volta para o Futuro",
+  "aceitas": [
+   "back to the future",
+   "de volta pro futuro"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-076",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "😴👸🧚",
+  "dica": "Filme",
+  "resposta": "A Bela Adormecida",
+  "aceitas": [
+   "bela adormecida"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-077",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🦆💰🎩",
+  "dica": "Personagem",
+  "resposta": "Tio Patinhas",
+  "aceitas": [
+   "patinhas",
+   "tio patinha"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-078",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "👥☕🛋️",
+  "dica": "Série",
+  "resposta": "Friends",
+  "aceitas": [
+   "amigos"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-079",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🚲🔦👾",
+  "dica": "Série",
+  "resposta": "Stranger Things",
+  "aceitas": [
+   "strangerthings"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-080",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🏦🎭💰",
+  "dica": "Série",
+  "resposta": "A Casa de Papel",
+  "aceitas": [
+   "casa de papel",
+   "money heist"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-081",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🦴🦕🏠",
+  "dica": "Desenho",
+  "resposta": "Os Flintstones",
+  "aceitas": [
+   "flintstones",
+   "os flinstones",
+   "flinstones"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-082",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🔵🍄👶",
+  "dica": "Desenho",
+  "resposta": "Os Smurfs",
+  "aceitas": [
+   "smurfs",
+   "smurf"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-083",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🏡🌽🐷",
+  "dica": "Série",
+  "resposta": "Sítio do Picapau Amarelo",
+  "aceitas": [
+   "sitio do pica pau amarelo",
+   "sitio"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-084",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "🐦🌳🔨",
+  "dica": "Desenho",
+  "resposta": "Pica-Pau",
+  "aceitas": [
+   "picapau",
+   "woody woodpecker"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-085",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "🤠🐍🏺",
+  "dica": "Filme",
+  "resposta": "Indiana Jones",
+  "aceitas": [
+   "indiana jones e os caçadores da arca perdida"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-086",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "🏋️🏫👦",
+  "dica": "Novela",
+  "resposta": "Malhação",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-087",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "🐑🧬🕌",
+  "dica": "Novela",
+  "resposta": "O Clone",
+  "aceitas": [
+   "clone"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-088",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "👩👩🏖️",
+  "dica": "Novela",
+  "resposta": "Mulheres de Areia",
+  "aceitas": [
+   "mulher de areia"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-089",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "🐉🕳️🏹",
+  "dica": "Desenho",
+  "resposta": "Caverna do Dragão",
+  "aceitas": [
+   "dungeons and dragons"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-090",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "emojis": "🛸🏙️🤖",
+  "dica": "Desenho",
+  "resposta": "Os Jetsons",
+  "aceitas": [
+   "jetsons",
+   "os jetson"
+  ]
  }
 ]

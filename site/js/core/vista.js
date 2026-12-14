@@ -169,6 +169,7 @@ export function vistaCelular(p, id, agora = 0) {
       euJogo: d.ids.includes(id),
       vez: respondendo ? d.ids.indexOf(p.daVez) : null,
       minhaVez: respondendo && p.daVez === id,
+      ultimaChance: respondendo && d.vez === 3, // o adversário tenta mais uma vez com as três pistas
       souPrimeiro: d.ids[0] === id,
       tema: q.tema ?? null,
       pistas: respondendo ? q.pistas.slice(0, p.pistaIdx + 1) : [],

@@ -16,7 +16,7 @@ import { mascaraPalavra } from '../core/leitura.js';
 import { MapaTV } from './mapa-tv.js';
 import { QuadroDesenho } from './quadro-desenho.js';
 import { abrirSala } from '../rede/sala.js';
-import { carregarBanco, lerHistorico, gravarHistorico } from './banco.js';
+import { carregarBanco, lerHistorico, gravarHistorico, marcarUsadas } from './banco.js';
 import { criarRoteiro } from './roteiro.js';
 import * as som from './som.js';
 import * as palco from './palco.js';
@@ -284,11 +284,20 @@ function Cronometro() {
   const agora = partida.pausa ? partida.pausa.inicio : Date.now();
   const resta = Math.max(0, partida.prazo - agora);
   const seg = Math.ceil(resta / 1000);
-  const fracao = resta / (partida.duracao || partida.limiteMs());
+  const total = partida.duracao || partida.limiteMs();
   return html`<div class=${`cronometro ${seg <= 5 ? 'urgente' : ''}`}>
-    <div class="cronometro-barra" style=${`width:${(fracao * 100).toFixed(1)}%`}></div>
+    <${BarraTempo} key=${`${partida.prazo}-${Boolean(partida.pausa)}`} total=${total} resta=${resta} parada=${Boolean(partida.pausa)} />
     <span class="cronometro-seg" key=${seg}>${seg}</span>
   </div>`;
+}
+
+/**
+ * A barra corre sozinha (animação CSS só de transform): a TV não redesenha para ela andar.
+ * O ponto de partida é fixado ao montar; mudar o atraso depois faria a barra pular.
+ */
+function BarraTempo({ total, resta, parada }) {
+  const [estilo] = useState(() => `animation-duration:${total}ms;animation-delay:-${Math.max(0, total - resta)}ms;${parada ? 'animation-play-state:paused' : ''}`);
+  return html`<div class="cronometro-barra" style=${estilo}></div>`;
 }
 
 /** Quem marcou cada opção (aparece na revelação). */
@@ -306,8 +315,13 @@ function Marcaram({ valor }) {
   </span>`;
 }
 
+/**
+ * As 4 alternativas. Enquanto o Zé lê a pergunta elas ficam invisíveis, mas guardando o
+ * lugar: quando aparecem, nada na tela muda de posição.
+ */
 function Alternativas({ q, revelado }) {
-  return html`<div class="alternativas">
+  const escondidas = partida.fase === 'lendo';
+  return html`<div class=${`alternativas ${escondidas ? 'escondidas' : ''}`} aria-hidden=${escondidas ? 'true' : null}>
     ${q.alternativas.map((a, i) => html`<div class=${`alt ${revelado ? (i === q.correta ? 'certa' : 'errada') : ''}`} style=${`--cor:${CORES_RESPOSTA[i]};--i:${i}`}>
       <b class="alt-letra">${LETRAS[i]}</b>
       <span class="alt-texto">${a}</span>
@@ -492,8 +506,24 @@ function Pistas({ q, revelado }) {
         ${t ? html`<span class=${`pista-palpite ${t.valor == null ? 'tempo' : t.acertou ? 'certo' : 'errado'}`}>${t.valor ?? 'tempo esgotado'}</span>` : ''}
         <span class="pista-valor">${PONTOS.pistas[i]}</span>
       </div>`;
-    })}</div>
+    })}${UltimaChance({ d, fase })}</div>
     ${revelado ? html`<div class="resposta-grande">${q.resposta}</div>` : ''}`;
+}
+
+/** Três Pistas: o adversário de quem tinha a 3ª pista tenta mais uma vez, com as três. */
+function UltimaChance({ d, fase }) {
+  if (!d || d.ids.length < 2) return '';
+  const t = d.tentativas.filter((x) => x.pista === 2)[1];
+  const agora = fase === 'respondendo' && d.vez === 3;
+  if (!t && !agora) return '';
+  const dono = partida.jogador(d.ids[1]);
+  return html`<div class=${`pista aberta ultima-chance ${agora ? 'atual' : ''}`}>
+    <span class="pista-n">!</span>
+    <span class="pista-quem"><${Avatar} id=${dono?.personagem} tamanho="58px" /></span>
+    <span class="pista-texto">Última chance</span>
+    ${t ? html`<span class=${`pista-palpite ${t.valor == null ? 'tempo' : t.acertou ? 'certo' : 'errado'}`}>${t.valor ?? 'tempo esgotado'}</span>` : ''}
+    <span class="pista-valor">${PONTOS.pistas[2]}</span>
+  </div>`;
 }
 
 /** Três Pistas: os dois do duelo; quem está na vez brilha. */
@@ -522,7 +552,7 @@ function Ordenar({ q, revelado }) {
         <b>${i + 1}º</b><span>${it}</span><small>${q.valores?.[i] ?? ''}</small></div>`)}</div>`;
   }
   return html`<${Enunciado} texto=${q.enunciado} />
-    <div class="ordenar">${q.exibicao.map((idx, k) => html`<div class="item" style=${`--cor:${CORES_RESPOSTA[k]};--i:${k}`}>
+    <div class=${`ordenar ${partida.fase === 'lendo' ? 'escondidas' : ''}`}>${q.exibicao.map((idx, k) => html`<div class="item" style=${`--cor:${CORES_RESPOSTA[k]};--i:${k}`}>
       <b>${LETRAS[k]}</b><span>${q.itens[idx]}</span></div>`)}</div>
     <div class="dica">Toque os itens na ordem certa no celular</div>`;
 }
@@ -726,9 +756,13 @@ function PlacarAoVivo() {
   const compacto = lista.length > 8;
   const mostra = lista.length > 10 ? lista.slice(0, 9) : lista;
   const resto = lista.length - mostra.length;
+  // medir o layout custa caro na TV fraca: só quando a ordem ou os pontos mudam
+  const assinatura = mostra.map(({ j, pts }) => `${j.id}:${pts}`).join(',');
+  const medida = useRef('');
   useLayoutEffect(() => {
     const el = caixa.current;
-    if (!el) return;
+    if (!el || medida.current === assinatura) return;
+    medida.current = assinatura;
     const agora = new Map();
     for (const c of el.querySelectorAll('[data-id]')) {
       const id = c.dataset.id;
@@ -1293,6 +1327,7 @@ function tratarAcao(id, m) {
       break;
     case 'responder': partida.responder(id, m.valor, agora); break;
     case 'apertar': partida.apertar(id, agora); break;
+    case 'pino': partida.marcarPino(id, m.valor); break;
     case 'rabisco': partida.rabiscar(id, m.dados); break;
     case 'trocarPalavra': partida.trocarPalavra(id); break;
     case 'longe': partida.marcarLonge(id, m.longe); break;
@@ -1329,7 +1364,7 @@ export async function iniciarTV(raiz) {
     partida,
     aoCena: () => redesenhar(),
     aoPodio: () => {
-      partida.usadas.forEach((u) => historico.add(u));
+      marcarUsadas(historico, partida.usadas);
       gravarHistorico(historico, banco.length);
     },
   });
@@ -1360,11 +1395,22 @@ export async function iniciarTV(raiz) {
   window.addEventListener('resize', () => { medirEscala(); redesenhar(); });
 
   let versaoEnviada = -1;
+  let segDesenhado = null;
+  let ultimoDesenhoBalao = 0;
   let desenhoEnviado = 0;
   let palcoEnviado = '';
   let pausado = false;
+  // o histórico grava assim que as perguntas são sorteadas: partida largada no meio
+  // (TV recarregada, encerrada antes do pódio) também conta, e não repete na próxima
+  let usadasGravadas = 0;
   setInterval(() => {
     const agora = Date.now();
+    if (partida.usadas.length < usadasGravadas) usadasGravadas = 0;
+    if (partida.usadas.length > usadasGravadas) {
+      marcarUsadas(historico, partida.usadas.slice(usadasGravadas));
+      usadasGravadas = partida.usadas.length;
+      gravarHistorico(historico, banco.length);
+    }
     partida.tique(agora);
     roteiro.verificar();
     if (Boolean(partida.pausa) !== pausado) {
@@ -1381,12 +1427,21 @@ export async function iniciarTV(raiz) {
       redesenhar();
     } else if (partida.fase === 'respondendo') {
       // Rabisco: o desenho novo só vai para quem joga longe da TV
-      if (partida.versaoDesenho !== desenhoEnviado) {
+      const desenhou = partida.versaoDesenho !== desenhoEnviado;
+      if (desenhou) {
         for (const id of sala.conectados()) {
           if (partida.jogador(id)?.longe) sala.enviar(id, { t: 'vista', vista: { ...vistaCelular(partida, id, agora), tv } });
         }
       }
-      redesenhar();
+      // redesenha só quando muda o segundo do relógio, o desenho ou (no balão, que cresce) a cada 200 ms;
+      // redesenhar tudo 10 vezes por segundo travava a TV fraca
+      const seg = partida.prazo == null ? null : Math.ceil((partida.prazo - agora) / 1000);
+      const balao = partida.bomba && agora - ultimoDesenhoBalao >= 200;
+      if (seg !== segDesenhado || desenhou || balao || palco.haReacoes(agora)) {
+        segDesenhado = seg;
+        if (balao) ultimoDesenhoBalao = agora;
+        redesenhar();
+      }
     } else if (palco.haReacoes(agora)) redesenhar(); // emotes e frases somem sozinhos
     desenhoEnviado = partida.versaoDesenho;
   }, 100);

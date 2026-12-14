@@ -239,10 +239,11 @@
 .palco[data-quadro="desempate"] .enunciado { background: #170303; color: #ffe08a; border-color: var(--q2); box-shadow: 0 0 44px rgba(225, 29, 72, .5), 0 10px 0 rgba(0, 0, 0, .4); }
 .palco[data-quadro="pistas"] .enunciado { border-style: dashed; }
 
-.alternativas .alt { position: relative; animation: alt-entra .45s cubic-bezier(.2, 1.2, .4, 1) backwards; animation-delay: calc(.25s + var(--i) * .09s); }
+.alternativas .alt { position: relative; animation: alt-entra .3s ease-out backwards; animation-delay: calc(var(--i) * .06s); }
+.alternativas.escondidas .alt, .ordenar.escondidas .item { visibility: hidden; animation: none; } /* durante a leitura: o lugar fica guardado */
 .alternativas .alt:nth-child(odd) { --de: -110px; }
 .alternativas .alt:nth-child(even) { --de: 110px; }
-@keyframes alt-entra { from { opacity: 0; transform: translateX(var(--de)); } }
+@keyframes alt-entra { from { opacity: 0; transform: scale(.9); } } /* surgem no próprio lugar: nada desliza */
 .alt.certa { animation: certa .7s cubic-bezier(.2, 1.4, .4, 1); z-index: 1; }
 @keyframes certa { 0% { transform: scale(1); } 40% { transform: scale(1.1); } 100% { transform: scale(1.04); } }
 .alt.errada, .vf-op.errada { transform: scale(.95); }
@@ -489,7 +490,7 @@
 .fuja-opcoes.n2 { gap: 40px; }
 .fuja-opcoes.n3 .fuja-op:last-child { grid-column: 1 / -1; justify-self: center; width: calc(50% - 14px); }
 .fuja-op { position: relative; display: flex; align-items: center; gap: 22px; min-height: 128px; padding: 16px 28px; border-radius: 24px; background: var(--cor); font-size: 46px; font-weight: 800;
-  box-shadow: 0 8px 0 rgba(0,0,0,.3); animation: alt-entra .45s cubic-bezier(.2, 1.2, .4, 1) backwards; animation-delay: calc(.25s + var(--i) * .09s); transition: opacity .3s, transform .3s, filter .3s; }
+  box-shadow: 0 8px 0 rgba(0,0,0,.3); animation: alt-entra .3s ease-out backwards; animation-delay: calc(var(--i) * .06s); transition: opacity .3s, transform .3s, filter .3s; }
 .fuja-opcoes.n2 .fuja-op { min-height: 200px; font-size: 58px; }
 .fuja-op:nth-child(odd) { --de: -110px; }
 .fuja-op:nth-child(even) { --de: 110px; }

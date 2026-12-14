@@ -123,5 +123,104 @@
   "aceitas": [
    "mariokart"
   ]
+ },
+ {
+  "id": "em-jogos-011",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "⭕❌⭕",
+  "dica": "Jogo",
+  "resposta": "Jogo da Velha",
+  "aceitas": [
+   "velha",
+   "o jogo da velha"
+  ]
+ },
+ {
+  "id": "em-jogos-012",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🃏♠️♥️",
+  "dica": "Jogo",
+  "resposta": "Baralho",
+  "aceitas": [
+   "cartas",
+   "truco",
+   "jogo de cartas"
+  ]
+ },
+ {
+  "id": "em-jogos-013",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🙈🔍🏃",
+  "dica": "Jogo",
+  "resposta": "Esconde-esconde",
+  "aceitas": [
+   "pique esconde"
+  ]
+ },
+ {
+  "id": "em-jogos-014",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "emojis": "🍬🍭💥",
+  "dica": "Jogo",
+  "resposta": "Candy Crush",
+  "aceitas": [
+   "candy crush saga"
+  ]
+ },
+ {
+  "id": "em-jogos-015",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "emojis": "⚫⚪👑",
+  "dica": "Jogo",
+  "resposta": "Dama",
+  "aceitas": [
+   "damas",
+   "jogo de damas"
+  ]
+ },
+ {
+  "id": "em-jogos-016",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "emojis": "🎱🗣️🎉",
+  "dica": "Jogo",
+  "resposta": "Bingo",
+  "aceitas": []
+ },
+ {
+  "id": "em-jogos-017",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "emojis": "🗡️🧝🛡️",
+  "dica": "Jogo",
+  "resposta": "Zelda",
+  "aceitas": [
+   "the legend of zelda",
+   "legend of zelda"
+  ]
+ },
+ {
+  "id": "em-jogos-018",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "emojis": "🦍🛢️🍌",
+  "dica": "Jogo",
+  "resposta": "Donkey Kong",
+  "aceitas": [
+   "donkeykong"
+  ]
  }
 ]

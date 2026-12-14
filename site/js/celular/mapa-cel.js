@@ -7,7 +7,7 @@ const ZOOM = 3;
 const TOLERANCIA_PX = 8;
 const limitar = (v, a, b) => Math.min(b, Math.max(a, v));
 
-export function MapaCel({ mapa, aoResponder }) {
+export function MapaCel({ mapa, aoResponder, aoMarcar }) {
   const g = geometria(mapa);
   const L = g.largura;
   const A = g.altura;
@@ -62,7 +62,10 @@ export function MapaCel({ mapa, aoResponder }) {
     arrasto.current = null;
     if (!a || a.moveu || enviado) return;
     const p = paraViewBox(e);
-    if (p) setPino({ x: p.x, y: p.y });
+    if (!p) return;
+    setPino({ x: p.x, y: p.y });
+    // a TV guarda o pino: se o tempo acabar sem "Confirmar", vale este
+    aoMarcar?.(desprojetar(mapa, p.x, p.y));
   }
 
   function aproximar() {

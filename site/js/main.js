@@ -85,10 +85,36 @@ function abrirTV() {
   // qualquer tecla do controle ou toque destrava o som de novo, se a TV tiver travado
   ['keydown', 'pointerdown', 'click'].forEach((ev) => window.addEventListener(ev, () => { destravarSom(); ficarAcordado(); }, { passive: true }));
   document.body.classList.add('modo-tv');
-  // ?leve=1: TV fraca (Fire TV antigo etc.) corta as animações contínuas mais pesadas
+  // modo leve: TV fraca corta as animações contínuas mais pesadas. Liga sozinho em Fire TV /
+  // Android TV ou se a tela engasgar nos primeiros segundos; ?leve=1 força, ?leve=0 desliga.
   const leve = new URLSearchParams(location.search);
-  if (leve.has('leve') && leve.get('leve') !== '0') document.body.classList.add('leve');
+  if (leve.has('leve')) { if (leve.get('leve') !== '0') document.body.classList.add('leve'); }
+  else if (tvFraca()) document.body.classList.add('leve');
+  else medirQuadros((lento) => { if (lento) document.body.classList.add('leve'); });
   import('./tv/app.js').then((m) => m.iniciarTV(raiz)).catch(falha);
+}
+
+/** Fire TV, Android TV e afins: aparelhos de TV com processador fraco. */
+function tvFraca() {
+  const ua = navigator.userAgent;
+  return /\bAFT|Silk|AndroidTV|Android TV|BRAVIA|SmartTV|SMART-TV|Tizen|Web0S|webOS|CrKey/i.test(ua)
+    || (navigator.deviceMemory != null && navigator.deviceMemory <= 2);
+}
+
+/** Mede uns 4 s de quadros; se a média passar de ~30 ms (menos de 33 quadros/s), é TV fraca. */
+function medirQuadros(fim) {
+  const tempos = [];
+  let antes = null;
+  const passo = (agora) => {
+    if (document.hidden) { antes = null; requestAnimationFrame(passo); return; }
+    if (antes != null) tempos.push(agora - antes);
+    antes = agora;
+    if (tempos.length < 240) { requestAnimationFrame(passo); return; }
+    tempos.sort((a, b) => a - b);
+    const meio = tempos.slice(20, -20); // tira os extremos (carregamento, troca de aba)
+    fim(meio.reduce((s, x) => s + x, 0) / meio.length > 30);
+  };
+  setTimeout(() => requestAnimationFrame(passo), 3000); // depois que a tela inicial assentou
 }
 
 function mostrarInicio() {

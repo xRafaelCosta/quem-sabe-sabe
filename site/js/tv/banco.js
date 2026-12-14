@@ -15,6 +15,11 @@ export function lerHistorico() {
   }
 }
 
+/** Marca perguntas como recém-usadas: vão para o fim da fila (a mais antiga fica na frente). */
+export function marcarUsadas(historico, ids) {
+  for (const id of ids) { historico.delete(id); historico.add(id); }
+}
+
 /** Guarda o histórico; quando quase tudo já saiu, esquece a metade mais antiga. */
 export function gravarHistorico(historico, totalBanco) {
   let ids = [...historico];

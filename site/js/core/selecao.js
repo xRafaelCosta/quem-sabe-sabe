@@ -32,19 +32,30 @@ function gerar(tipo, rng) {
 
 /**
  * Sorteia uma pergunta do tipo, preferindo: categorias escolhidas e não usadas
- * (nem no histórico, nem nesta partida). Afrouxa as restrições se faltar.
+ * (nem no histórico, nem nesta partida). Se todas já saíram, volta uma das que saíram
+ * há mais tempo (o histórico guarda a ordem: a mais antiga primeiro).
  */
 function escolher(tipo, porTipo, categorias, historico, usadasAgora, rng) {
   const todas = porTipo.get(tipo) ?? [];
   const naoUsadaAgora = todas.filter((q) => !usadasAgora.has(q.id));
-  const tentativas = [
+  const novas = [
     naoUsadaAgora.filter((q) => categorias.has(q.categoria) && !historico.has(q.id)),
     naoUsadaAgora.filter((q) => !historico.has(q.id)),
-    naoUsadaAgora.filter((q) => categorias.has(q.categoria)),
-    naoUsadaAgora,
-  ];
-  const pool = tentativas.find((t) => t.length);
-  return pool ? sortear(pool, rng) : null;
+  ].find((t) => t.length);
+  if (novas) return sortear(novas, rng);
+  const velhas = maisAntigas(naoUsadaAgora.filter((q) => categorias.has(q.categoria)), historico)
+    ?? maisAntigas(naoUsadaAgora, historico);
+  return velhas ? sortear(velhas, rng) : null;
+}
+
+/** O quarto mais antigo do histórico entre as perguntas dadas (ou null se não há nenhuma). */
+export function maisAntigas(lista, historico) {
+  if (!lista.length) return null;
+  const ordem = new Map();
+  let i = 0;
+  for (const id of historico) ordem.set(id, i++);
+  const porIdade = [...lista].sort((a, b) => (ordem.get(a.id) ?? -1) - (ordem.get(b.id) ?? -1));
+  return porIdade.slice(0, Math.max(1, Math.ceil(porIdade.length / 4)));
 }
 
 // Antes ou Depois: só pares com pelo menos esta distância em anos (perto demais é chute)

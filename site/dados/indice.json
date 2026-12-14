@@ -1,41 +1,41 @@
 {
-  "total": 6503,
+  "total": 7453,
   "arquivos": [
     {
       "nome": "bomba-gerais.json",
-      "quantidade": 150
+      "quantidade": 250
     },
     {
       "nome": "ditado-portugues.json",
-      "quantidade": 120
+      "quantidade": 200
     },
     {
       "nome": "emoji-biblia.json",
-      "quantidade": 10
+      "quantidade": 17
     },
     {
       "nome": "emoji-comida.json",
-      "quantidade": 15
+      "quantidade": 25
     },
     {
       "nome": "emoji-cultura-pop.json",
-      "quantidade": 55
+      "quantidade": 90
     },
     {
       "nome": "emoji-jogos.json",
-      "quantidade": 10
+      "quantidade": 18
     },
     {
       "nome": "emoji-mundo.json",
-      "quantidade": 15
+      "quantidade": 25
     },
     {
       "nome": "emoji-musica.json",
-      "quantidade": 15
+      "quantidade": 25
     },
     {
       "nome": "emoji-portugues.json",
-      "quantidade": 30
+      "quantidade": 50
     },
     {
       "nome": "estimativa-animais.json",
@@ -111,11 +111,11 @@
     },
     {
       "nome": "local-brasil.json",
-      "quantidade": 91
+      "quantidade": 141
     },
     {
       "nome": "local-mundo.json",
-      "quantidade": 59
+      "quantidade": 109
     },
     {
       "nome": "logica-gerais.json",
@@ -123,11 +123,11 @@
     },
     {
       "nome": "lorota-portugues.json",
-      "quantidade": 150
+      "quantidade": 300
     },
     {
       "nome": "maioria-gerais.json",
-      "quantidade": 100
+      "quantidade": 250
     },
     {
       "nome": "multipla-animais.json",
@@ -287,7 +287,7 @@
     },
     {
       "nome": "pensou-gerais.json",
-      "quantidade": 150
+      "quantidade": 250
     },
     {
       "nome": "pistas-animais.json",
@@ -367,7 +367,7 @@
     },
     {
       "nome": "provavel-gerais.json",
-      "quantidade": 80
+      "quantidade": 250
     },
     {
       "nome": "rabisco-biblia.json",

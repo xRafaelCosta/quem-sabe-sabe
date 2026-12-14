@@ -178,5 +178,115 @@
   "aceitas": [
    "panettone"
   ]
+ },
+ {
+  "id": "em-comida-016",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🍿🌽🎬",
+  "dica": "Comida",
+  "resposta": "Pipoca",
+  "aceitas": []
+ },
+ {
+  "id": "em-comida-017",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🍔🥬🍅",
+  "dica": "Comida",
+  "resposta": "Hambúrguer",
+  "aceitas": [
+   "hamburger"
+  ]
+ },
+ {
+  "id": "em-comida-018",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🥚🍫🐰",
+  "dica": "Comida",
+  "resposta": "Ovo de Páscoa",
+  "aceitas": []
+ },
+ {
+  "id": "em-comida-019",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "☁️🍬🎡",
+  "dica": "Comida",
+  "resposta": "Algodão doce",
+  "aceitas": []
+ },
+ {
+  "id": "em-comida-020",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "emojis": "🥩🔥🍺",
+  "dica": "Comida",
+  "resposta": "Churrasco",
+  "aceitas": [
+   "churrasqueira"
+  ]
+ },
+ {
+  "id": "em-comida-021",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "emojis": "🥛🥚🍮",
+  "dica": "Comida",
+  "resposta": "Pudim",
+  "aceitas": [
+   "pudim de leite"
+  ]
+ },
+ {
+  "id": "em-comida-022",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "emojis": "🥕🍫🎂",
+  "dica": "Comida",
+  "resposta": "Bolo de cenoura",
+  "aceitas": [
+   "bolo de cenoura com chocolate"
+  ]
+ },
+ {
+  "id": "em-comida-023",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "emojis": "🍣🥢🍚",
+  "dica": "Comida",
+  "resposta": "Sushi",
+  "aceitas": [
+   "sushis"
+  ]
+ },
+ {
+  "id": "em-comida-024",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "emojis": "🥜🍬",
+  "dica": "Comida",
+  "resposta": "Paçoca",
+  "aceitas": []
+ },
+ {
+  "id": "em-comida-025",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "emojis": "🌽🍃🥣",
+  "dica": "Comida",
+  "resposta": "Pamonha",
+  "aceitas": []
  }
 ]

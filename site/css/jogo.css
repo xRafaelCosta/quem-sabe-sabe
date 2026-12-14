@@ -117,7 +117,8 @@ body.modo-tv { overflow: hidden; }
 .pergunta-cabecalho { display: flex; gap: 14px; font-size: 26px; }
 .cronometro { position: relative; height: 26px; background: rgba(255,255,255,.12); border-radius: 999px; }
 .cronometro.parado { visibility: hidden; }
-.cronometro-barra { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--ciano), var(--verde)); transition: width .1s linear; }
+.cronometro-barra { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--ciano), var(--verde)); transform-origin: left center; animation: barra-esvazia linear forwards; will-change: transform; }
+@keyframes barra-esvazia { from { transform: scaleX(1); } to { transform: scaleX(0); } } /* só transform: a TV não recalcula o layout */
 .cronometro.urgente .cronometro-barra { background: linear-gradient(90deg, var(--vermelho), #f97316); }
 .cronometro-seg { position: absolute; right: -10px; top: 50%; transform: translateY(-50%); width: 84px; height: 84px; border-radius: 50%; background: #fff; color: #2a0f5e; font-weight: 900; font-size: 44px; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 0 rgba(0,0,0,.3); }
 .cronometro.urgente .cronometro-seg { background: var(--vermelho); color: #fff; animation: pulsar .5s ease-in-out infinite alternate; }
@@ -160,6 +161,7 @@ body.modo-tv { overflow: hidden; }
 .pista { display: flex; align-items: center; gap: 24px; background: rgba(0,0,0,.3); border-radius: 22px; padding: 18px 28px; font-size: 52px; font-weight: 800; transition: background .3s; }
 .pista.aberta { background: rgba(255,255,255,.95); color: #24104f; animation: surgir .3s ease-out; }
 .pista.atual { box-shadow: 0 0 0 6px var(--ouro); }
+.pista.ultima-chance { font-size: 40px; padding: 12px 28px; }
 .pista-n { width: 70px; height: 70px; border-radius: 50%; background: var(--rosa); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 40px; flex-shrink: 0; }
 .pista-texto { flex: 1; }
 .pista-valor { font-size: 30px; opacity: .7; }

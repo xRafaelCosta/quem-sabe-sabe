@@ -1918,5 +1918,1285 @@
   "correta": 3,
   "completo": "O mundo dá voltas",
   "significado": "A vida muda, e quem está por baixo hoje pode estar por cima amanhã."
+ },
+ {
+  "id": "cd-portugues-121",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Quem ama o feio",
+  "alternativas": [
+   "bem cedo acorda",
+   "bonito lhe parece",
+   "de óculos se vê",
+   "sempre se perde"
+  ],
+  "correta": 1,
+  "completo": "Quem ama o feio bonito lhe parece",
+  "significado": "Quem gosta de alguém acha essa pessoa bonita."
+ },
+ {
+  "id": "cd-portugues-122",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "A cavalo dado",
+  "alternativas": [
+   "não se põe sela",
+   "não se dá cenoura",
+   "não se cobra pedágio",
+   "não se olham os dentes"
+  ],
+  "correta": 3,
+  "completo": "A cavalo dado não se olham os dentes",
+  "significado": "Presente não se critica."
+ },
+ {
+  "id": "cd-portugues-123",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Cada cabeça",
+  "alternativas": [
+   "um chapéu",
+   "um xampu",
+   "uma ideia fixa",
+   "uma sentença"
+  ],
+  "correta": 3,
+  "completo": "Cada cabeça uma sentença",
+  "significado": "Cada pessoa pensa de um jeito."
+ },
+ {
+  "id": "cd-portugues-124",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Em terra de cego,",
+  "alternativas": [
+   "todo mundo usa óculos",
+   "quem enxerga ensina",
+   "quem tem um olho é rei",
+   "ninguém joga bola"
+  ],
+  "correta": 2,
+  "completo": "Em terra de cego, quem tem um olho é rei",
+  "significado": "Num lugar de poucos recursos, quem tem um pouco se destaca."
+ },
+ {
+  "id": "cd-portugues-125",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Deus ajuda",
+  "alternativas": [
+   "quem muito dorme",
+   "quem come depressa",
+   "quem cedo madruga",
+   "quem nunca reclama"
+  ],
+  "correta": 2,
+  "completo": "Deus ajuda quem cedo madruga",
+  "significado": "Quem começa cedo tem mais chance de conseguir."
+ },
+ {
+  "id": "cd-portugues-126",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Quem não chora",
+  "alternativas": [
+   "não ganha bala",
+   "não vê o circo",
+   "não vai à escola",
+   "não mama"
+  ],
+  "correta": 3,
+  "completo": "Quem não chora não mama",
+  "significado": "Quem não pede nem reclama fica sem o que precisa."
+ },
+ {
+  "id": "cd-portugues-127",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Para baixo",
+  "alternativas": [
+   "todo santo ajuda",
+   "todo morro é ladeira",
+   "toda bola rola",
+   "todo pato nada"
+  ],
+  "correta": 0,
+  "completo": "Para baixo todo santo ajuda",
+  "significado": "Quando tudo vai bem, qualquer ajuda aparece; descer é fácil."
+ },
+ {
+  "id": "cd-portugues-128",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "A esperança",
+  "alternativas": [
+   "é a primeira a dormir",
+   "é a que mais corre",
+   "é a última que morre",
+   "é a que nunca chega"
+  ],
+  "correta": 2,
+  "completo": "A esperança é a última que morre",
+  "significado": "Enquanto há vida, deve-se continuar acreditando."
+ },
+ {
+  "id": "cd-portugues-129",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Quem procura",
+  "alternativas": [
+   "cansa",
+   "acha",
+   "se esconde",
+   "pergunta"
+  ],
+  "correta": 1,
+  "completo": "Quem procura acha",
+  "significado": "Quem busca com vontade acaba encontrando."
+ },
+ {
+  "id": "cd-portugues-130",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Quem com ferro fere",
+  "alternativas": [
+   "com flor será premiado",
+   "com pena será perdoado",
+   "com ouro será bem pago",
+   "com ferro será ferido"
+  ],
+  "correta": 3,
+  "completo": "Quem com ferro fere com ferro será ferido",
+  "significado": "Quem faz mal aos outros pode receber o mesmo de volta."
+ },
+ {
+  "id": "cd-portugues-131",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "inicio": "Ladrão que rouba ladrão",
+  "alternativas": [
+   "ganha um troféu de ouro",
+   "precisa de um bom advogado",
+   "ganha o dobro de volta",
+   "tem cem anos de perdão"
+  ],
+  "correta": 3,
+  "completo": "Ladrão que rouba ladrão tem cem anos de perdão",
+  "significado": "Enganar quem engana não parece tão grave."
+ },
+ {
+  "id": "cd-portugues-132",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "inicio": "Macaco velho",
+  "alternativas": [
+   "não mete a mão em cumbuca",
+   "não pula de galho em galho",
+   "não come banana verde",
+   "não cai da árvore"
+  ],
+  "correta": 0,
+  "completo": "Macaco velho não mete a mão em cumbuca",
+  "significado": "Quem tem experiência não cai em armadilha."
+ },
+ {
+  "id": "cd-portugues-133",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Rei morto,",
+  "alternativas": [
+   "coroa guardada",
+   "trono vazio",
+   "festa no palácio",
+   "rei posto"
+  ],
+  "correta": 3,
+  "completo": "Rei morto, rei posto",
+  "significado": "Quando alguém sai, logo outra pessoa ocupa o lugar."
+ },
+ {
+  "id": "cd-portugues-134",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "De médico e louco",
+  "alternativas": [
+   "ninguém quer ser vizinho",
+   "só se fala em casa",
+   "todo mundo tem um pouco",
+   "a gente ri bastante"
+  ],
+  "correta": 2,
+  "completo": "De médico e louco todo mundo tem um pouco",
+  "significado": "Todos temos um pouco de manias e de opiniões sobre saúde."
+ },
+ {
+  "id": "cd-portugues-135",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Santo de casa",
+  "alternativas": [
+   "gosta de bolo",
+   "vive em festa",
+   "não faz milagre",
+   "dorme no sofá"
+  ],
+  "correta": 2,
+  "completo": "Santo de casa não faz milagre",
+  "significado": "Quem está perto nem sempre é valorizado."
+ },
+ {
+  "id": "cd-portugues-136",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Longe dos olhos,",
+  "alternativas": [
+   "perto do estômago",
+   "cansado de esperar",
+   "longe do coração",
+   "cheio de saudade"
+  ],
+  "correta": 2,
+  "completo": "Longe dos olhos, longe do coração",
+  "significado": "Quem não vemos acaba sendo esquecido."
+ },
+ {
+  "id": "cd-portugues-137",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "O que os olhos não veem",
+  "alternativas": [
+   "a boca não conta",
+   "o coração não sente",
+   "a mão não desenha",
+   "o pé não pisa"
+  ],
+  "correta": 1,
+  "completo": "O que os olhos não veem o coração não sente",
+  "significado": "O que a gente não sabe não nos magoa."
+ },
+ {
+  "id": "cd-portugues-138",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Cada um",
+  "alternativas": [
+   "no seu quadrado",
+   "com seu bolo",
+   "no seu embrulho",
+   "de olho no vizinho"
+  ],
+  "correta": 0,
+  "completo": "Cada um no seu quadrado",
+  "significado": "Cada pessoa deve cuidar do que é seu."
+ },
+ {
+  "id": "cd-portugues-139",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Deus escreve certo",
+  "alternativas": [
+   "por linhas tortas",
+   "com caneta nova",
+   "em letra bonita",
+   "na hora do recreio"
+  ],
+  "correta": 0,
+  "completo": "Deus escreve certo por linhas tortas",
+  "significado": "Coisas que parecem erradas podem acabar bem."
+ },
+ {
+  "id": "cd-portugues-140",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "A palavras loucas,",
+  "alternativas": [
+   "bocas caladas",
+   "orelhas moucas",
+   "risadas altas",
+   "respostas prontas"
+  ],
+  "correta": 1,
+  "completo": "A palavras loucas, orelhas moucas",
+  "significado": "Não vale a pena dar atenção a bobagens."
+ },
+ {
+  "id": "cd-portugues-141",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Um é pouco,",
+  "alternativas": [
+   "dois é mau, três é festa",
+   "dois dá briga, três dá samba",
+   "dois é bom, três é demais",
+   "dois é par, três é trio"
+  ],
+  "correta": 2,
+  "completo": "Um é pouco, dois é bom, três é demais",
+  "significado": "Dizem que um terceiro atrapalha o casal."
+ },
+ {
+  "id": "cd-portugues-142",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Dize-me com quem andas",
+  "alternativas": [
+   "e te darei um doce",
+   "e te direi quem és",
+   "e eu vou junto",
+   "e não me chame"
+  ],
+  "correta": 1,
+  "completo": "Dize-me com quem andas e te direi quem és",
+  "significado": "As companhias de uma pessoa mostram como ela é."
+ },
+ {
+  "id": "cd-portugues-143",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Tempo",
+  "alternativas": [
+   "é remédio",
+   "é ladrão",
+   "é dinheiro",
+   "é bagunça"
+  ],
+  "correta": 2,
+  "completo": "Tempo é dinheiro",
+  "significado": "Perder tempo é perder oportunidade de ganhar."
+ },
+ {
+  "id": "cd-portugues-144",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Quem vê cara",
+  "alternativas": [
+   "não vê o troco",
+   "não vê a conta",
+   "não escuta o rádio",
+   "não vê coração"
+  ],
+  "correta": 3,
+  "completo": "Quem vê cara não vê coração",
+  "significado": "A aparência não mostra como a pessoa realmente é."
+ },
+ {
+  "id": "cd-portugues-145",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "inicio": "Cria corvos",
+  "alternativas": [
+   "e eles te darão sombra",
+   "e eles aprenderão a falar",
+   "e eles voarão para longe",
+   "e eles te comerão os olhos"
+  ],
+  "correta": 3,
+  "completo": "Cria corvos e eles te comerão os olhos",
+  "significado": "Quem ajuda alguém ingrato pode ser pago com maldade."
+ },
+ {
+  "id": "cd-portugues-146",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "inicio": "Casamento e mortalha",
+  "alternativas": [
+   "no céu se talha",
+   "na loja se compra",
+   "na gaveta se guarda",
+   "na feira se acha"
+  ],
+  "correta": 0,
+  "completo": "Casamento e mortalha no céu se talha",
+  "significado": "O destino já é decidido antes."
+ },
+ {
+  "id": "cd-portugues-147",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "inicio": "Quem é rei",
+  "alternativas": [
+   "nunca perde o trono",
+   "nunca fica sem coroa",
+   "nunca pega fila",
+   "nunca perde a majestade"
+  ],
+  "correta": 3,
+  "completo": "Quem é rei nunca perde a majestade",
+  "significado": "Quem tem classe e valor não perde isso, mesmo em dia ruim."
+ },
+ {
+  "id": "cd-portugues-148",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Quem não deve",
+  "alternativas": [
+   "não paga",
+   "não corre",
+   "não cala",
+   "não teme"
+  ],
+  "correta": 3,
+  "completo": "Quem não deve não teme",
+  "significado": "Quem tem a consciência limpa não tem medo."
+ },
+ {
+  "id": "cd-portugues-149",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Em briga de marido e mulher",
+  "alternativas": [
+   "só entra o vizinho",
+   "ninguém mete a colher",
+   "a gente vai de pijama",
+   "a pipoca acaba cedo"
+  ],
+  "correta": 1,
+  "completo": "Em briga de marido e mulher ninguém mete a colher",
+  "significado": "Não se deve se intrometer em briga de casal."
+ },
+ {
+  "id": "cd-portugues-150",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Quem tem boca",
+  "alternativas": [
+   "come pastel",
+   "vai a Roma",
+   "nunca passa fome",
+   "fala pelos cotovelos"
+  ],
+  "correta": 1,
+  "completo": "Quem tem boca vai a Roma",
+  "significado": "Quem pergunta chega aonde quer."
+ },
+ {
+  "id": "cd-portugues-151",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Cada um por si",
+  "alternativas": [
+   "e Deus por todos",
+   "e o gato por ninguém",
+   "e o resto na fila",
+   "e o bolo por metade"
+  ],
+  "correta": 0,
+  "completo": "Cada um por si e Deus por todos",
+  "significado": "Cada um cuida de si, mas todos contam com ajuda maior."
+ },
+ {
+  "id": "cd-portugues-152",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Beleza",
+  "alternativas": [
+   "não paga imposto",
+   "não lava louça",
+   "não guarda segredo",
+   "não põe mesa"
+  ],
+  "correta": 3,
+  "completo": "Beleza não põe mesa",
+  "significado": "Ser bonito não garante o sustento."
+ },
+ {
+  "id": "cd-portugues-153",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Pimenta nos olhos dos outros",
+  "alternativas": [
+   "é bom tempero",
+   "é refresco",
+   "dá espirro",
+   "pede um copo d'água"
+  ],
+  "correta": 1,
+  "completo": "Pimenta nos olhos dos outros é refresco",
+  "significado": "É fácil achar bom o sofrimento que é dos outros."
+ },
+ {
+  "id": "cd-portugues-154",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "A mentira tem",
+  "alternativas": [
+   "cara de pau",
+   "asa de papel",
+   "perna curta",
+   "cheiro de cebola"
+  ],
+  "correta": 2,
+  "completo": "A mentira tem perna curta",
+  "significado": "Mentira logo é descoberta."
+ },
+ {
+  "id": "cd-portugues-155",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Contra fatos",
+  "alternativas": [
+   "não há argumentos",
+   "só há desculpas",
+   "há muita gritaria",
+   "vale o último a falar"
+  ],
+  "correta": 0,
+  "completo": "Contra fatos não há argumentos",
+  "significado": "Diante da verdade comprovada, não adianta discutir."
+ },
+ {
+  "id": "cd-portugues-156",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Uma imagem",
+  "alternativas": [
+   "vale mais que mil palavras",
+   "só serve na parede",
+   "vale pouco no escuro",
+   "precisa de moldura"
+  ],
+  "correta": 0,
+  "completo": "Uma imagem vale mais que mil palavras",
+  "significado": "Uma figura explica melhor do que um monte de texto."
+ },
+ {
+  "id": "cd-portugues-157",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "inicio": "Elogio em boca própria",
+  "alternativas": [
+   "é pura simpatia",
+   "é bom para a voz",
+   "é vitupério",
+   "é lição de casa"
+  ],
+  "correta": 2,
+  "completo": "Elogio em boca própria é vitupério",
+  "significado": "Quem se elogia demais acaba desprestigiado."
+ },
+ {
+  "id": "cd-portugues-158",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Amor com amor",
+  "alternativas": [
+   "se paga",
+   "se come",
+   "se perde",
+   "se guarda"
+  ],
+  "correta": 0,
+  "completo": "Amor com amor se paga",
+  "significado": "Carinho recebido deve ser retribuído."
+ },
+ {
+  "id": "cd-portugues-159",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "inicio": "O olho do dono",
+  "alternativas": [
+   "engorda o gado",
+   "espanta a pulga",
+   "acorda o galo",
+   "cura o resfriado"
+  ],
+  "correta": 0,
+  "completo": "O olho do dono engorda o gado",
+  "significado": "O que a gente cuida pessoalmente rende melhor."
+ },
+ {
+  "id": "cd-portugues-160",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "inicio": "Deus dá nozes",
+  "alternativas": [
+   "a quem tem quebra-nozes",
+   "a quem não tem dentes",
+   "a quem mora na floresta",
+   "a quem não gosta de doce"
+  ],
+  "correta": 1,
+  "completo": "Deus dá nozes a quem não tem dentes",
+  "significado": "Às vezes a sorte chega a quem não pode aproveitá-la."
+ },
+ {
+  "id": "cd-portugues-161",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Pela boca",
+  "alternativas": [
+   "entra a mosca",
+   "sai o fogo",
+   "morre o peixe",
+   "passa o recado"
+  ],
+  "correta": 2,
+  "completo": "Pela boca morre o peixe",
+  "significado": "Quem fala demais pode se dar mal."
+ },
+ {
+  "id": "cd-portugues-162",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Rir",
+  "alternativas": [
+   "é o melhor remédio",
+   "é um bom exercício",
+   "é coisa de criança",
+   "é mais barato que pipoca"
+  ],
+  "correta": 0,
+  "completo": "Rir é o melhor remédio",
+  "significado": "O bom humor faz bem à saúde."
+ },
+ {
+  "id": "cd-portugues-163",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Quem muito abraça",
+  "alternativas": [
+   "muito se cansa",
+   "pouco aperta",
+   "bem se aquece",
+   "logo se atrasa"
+  ],
+  "correta": 1,
+  "completo": "Quem muito abraça pouco aperta",
+  "significado": "Quem quer fazer coisas demais não faz bem nenhuma."
+ },
+ {
+  "id": "cd-portugues-164",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Não há rosa",
+  "alternativas": [
+   "sem perfume",
+   "sem espinhos",
+   "sem vaso",
+   "sem jardineiro"
+  ],
+  "correta": 1,
+  "completo": "Não há rosa sem espinhos",
+  "significado": "Toda coisa boa tem seu lado difícil."
+ },
+ {
+  "id": "cd-portugues-165",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Uma mão",
+  "alternativas": [
+   "lava a outra",
+   "segura a toalha",
+   "assina o recibo",
+   "bate palma"
+  ],
+  "correta": 0,
+  "completo": "Uma mão lava a outra",
+  "significado": "Quem se ajuda mutuamente se dá bem."
+ },
+ {
+  "id": "cd-portugues-166",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Nada como um dia",
+  "alternativas": [
+   "sem a luz do sol",
+   "depois do outro",
+   "na casa da vovó",
+   "de folga na semana"
+  ],
+  "correta": 1,
+  "completo": "Nada como um dia depois do outro",
+  "significado": "O tempo costuma melhorar o que estava ruim."
+ },
+ {
+  "id": "cd-portugues-167",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Vão-se os anéis,",
+  "alternativas": [
+   "ficam as luvas",
+   "fica o troco",
+   "ficam os dedos",
+   "fica a caixinha"
+  ],
+  "correta": 2,
+  "completo": "Vão-se os anéis, ficam os dedos",
+  "significado": "É melhor perder as coisas do que perder o essencial."
+ },
+ {
+  "id": "cd-portugues-168",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "O seguro",
+  "alternativas": [
+   "foi ao baile",
+   "pagou a conta",
+   "morreu de velho",
+   "chegou atrasado"
+  ],
+  "correta": 2,
+  "completo": "O seguro morreu de velho",
+  "significado": "Quem se previne vive tranquilo."
+ },
+ {
+  "id": "cd-portugues-169",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "A fruta não cai",
+  "alternativas": [
+   "sem ser colhida",
+   "antes de amadurecer",
+   "longe do pé",
+   "em dia de chuva"
+  ],
+  "correta": 2,
+  "completo": "A fruta não cai longe do pé",
+  "significado": "Os filhos costumam se parecer com os pais."
+ },
+ {
+  "id": "cd-portugues-170",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Em Roma,",
+  "alternativas": [
+   "faça como os romanos",
+   "leve um guia",
+   "coma muita massa",
+   "use sandália"
+  ],
+  "correta": 0,
+  "completo": "Em Roma, faça como os romanos",
+  "significado": "Onde você estiver, siga os costumes do lugar."
+ },
+ {
+  "id": "cd-portugues-171",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Todos os caminhos",
+  "alternativas": [
+   "levam a Roma",
+   "passam pela padaria",
+   "dão em beco sem saída",
+   "cruzam a feira"
+  ],
+  "correta": 0,
+  "completo": "Todos os caminhos levam a Roma",
+  "significado": "Há várias formas de chegar ao mesmo resultado."
+ },
+ {
+  "id": "cd-portugues-172",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Cada louco",
+  "alternativas": [
+   "com seu tamanho",
+   "com seu apelido",
+   "com seu chapéu",
+   "com a sua mania"
+  ],
+  "correta": 3,
+  "completo": "Cada louco com a sua mania",
+  "significado": "Cada pessoa tem seus jeitos esquisitos."
+ },
+ {
+  "id": "cd-portugues-173",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "inicio": "Mais vale um mau acordo",
+  "alternativas": [
+   "que um bom almoço",
+   "que uma longa viagem",
+   "que uma boa demanda",
+   "que um belo sermão"
+  ],
+  "correta": 2,
+  "completo": "Mais vale um mau acordo que uma boa demanda",
+  "significado": "Resolver na conversa é melhor do que brigar na Justiça."
+ },
+ {
+  "id": "cd-portugues-174",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "inicio": "Quem nasceu para tostão",
+  "alternativas": [
+   "vive de cofrinho",
+   "nunca chega a milhão",
+   "guarda no pé de meia",
+   "conta moeda sem parar"
+  ],
+  "correta": 1,
+  "completo": "Quem nasceu para tostão nunca chega a milhão",
+  "significado": "Dizem que quem nasce simples nunca vai longe, o que nem sempre é verdade."
+ },
+ {
+  "id": "cd-portugues-175",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "inicio": "Quem não pode com o pote",
+  "alternativas": [
+   "leva o balde",
+   "vai buscar o guarda",
+   "deixa a água cair",
+   "não pega na rodilha"
+  ],
+  "correta": 3,
+  "completo": "Quem não pode com o pote não pega na rodilha",
+  "significado": "Quem não aguenta a tarefa não deve se meter nela."
+ },
+ {
+  "id": "cd-portugues-176",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Para toda panela",
+  "alternativas": [
+   "há uma colher",
+   "há um fogão",
+   "há um tempero",
+   "há uma tampa"
+  ],
+  "correta": 3,
+  "completo": "Para toda panela há uma tampa",
+  "significado": "Para cada pessoa existe alguém que combina com ela."
+ },
+ {
+  "id": "cd-portugues-177",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "inicio": "Em tempo de murici,",
+  "alternativas": [
+   "todo mundo come bolo",
+   "a feira fica cheia",
+   "cada um cuida de si",
+   "não se vende doce"
+  ],
+  "correta": 2,
+  "completo": "Em tempo de murici, cada um cuida de si",
+  "significado": "Em época difícil, cada um procura se virar."
+ },
+ {
+  "id": "cd-portugues-178",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Perdido por um,",
+  "alternativas": [
+   "achado por dois",
+   "salvo por três",
+   "perdido por mil",
+   "ganho por cem"
+  ],
+  "correta": 2,
+  "completo": "Perdido por um, perdido por mil",
+  "significado": "Se já se arriscou, vale ir até o fim."
+ },
+ {
+  "id": "cd-portugues-179",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "inicio": "Mais vale amigo na praça",
+  "alternativas": [
+   "que dinheiro no bolso",
+   "que casa na serra",
+   "que bicicleta nova",
+   "que bolo de fubá"
+  ],
+  "correta": 0,
+  "completo": "Mais vale amigo na praça que dinheiro no bolso",
+  "significado": "Ter bons amigos vale mais do que ter dinheiro guardado."
+ },
+ {
+  "id": "cd-portugues-180",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Quem não se comunica",
+  "alternativas": [
+   "se esconde",
+   "se trumbica",
+   "se atrasa",
+   "se perde na rua"
+  ],
+  "correta": 1,
+  "completo": "Quem não se comunica se trumbica",
+  "significado": "Quem não fala o que pensa acaba se dando mal."
+ },
+ {
+  "id": "cd-portugues-181",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Deus tarda",
+  "alternativas": [
+   "mas sempre cochila",
+   "mas não falha",
+   "e depois se arrepende",
+   "e ainda pede desculpa"
+  ],
+  "correta": 1,
+  "completo": "Deus tarda mas não falha",
+  "significado": "A resposta pode demorar, mas ela chega."
+ },
+ {
+  "id": "cd-portugues-182",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Não há pior cego",
+  "alternativas": [
+   "do que aquele que não quer ver",
+   "do que quem perdeu os óculos",
+   "do que quem anda no escuro",
+   "do que quem dorme em pé"
+  ],
+  "correta": 0,
+  "completo": "Não há pior cego do que aquele que não quer ver",
+  "significado": "Quem não quer enxergar a verdade nunca a enxerga."
+ },
+ {
+  "id": "cd-portugues-183",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Ruim com ele,",
+  "alternativas": [
+   "bom para os outros",
+   "pior sem ele",
+   "melhor de longe",
+   "caro de manter"
+  ],
+  "correta": 1,
+  "completo": "Ruim com ele, pior sem ele",
+  "significado": "Mesmo com defeitos, às vezes ainda é pior ficar sem."
+ },
+ {
+  "id": "cd-portugues-184",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Quando a esmola é demais,",
+  "alternativas": [
+   "o santo desconfia",
+   "o pobre agradece",
+   "a carteira pesa",
+   "o bolso rasga"
+  ],
+  "correta": 0,
+  "completo": "Quando a esmola é demais, o santo desconfia",
+  "significado": "Quando a oferta é boa demais, deve haver truque."
+ },
+ {
+  "id": "cd-portugues-185",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "A curiosidade",
+  "alternativas": [
+   "matou o gato",
+   "lavou a louça",
+   "ensinou o cachorro",
+   "salvou o dia"
+  ],
+  "correta": 0,
+  "completo": "A curiosidade matou o gato",
+  "significado": "Querer saber demais pode trazer problemas."
+ },
+ {
+  "id": "cd-portugues-186",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Duas cabeças",
+  "alternativas": [
+   "usam menos chapéu",
+   "pensam melhor que uma",
+   "ficam mais quentes",
+   "brigam mais que uma"
+  ],
+  "correta": 1,
+  "completo": "Duas cabeças pensam melhor que uma",
+  "significado": "Trabalhando juntos se resolve melhor."
+ },
+ {
+  "id": "cd-portugues-187",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Quem tem um amigo",
+  "alternativas": [
+   "tem uma festa",
+   "tem um problema",
+   "tem um vizinho",
+   "tem um tesouro"
+  ],
+  "correta": 3,
+  "completo": "Quem tem um amigo tem um tesouro",
+  "significado": "Um bom amigo vale muito."
+ },
+ {
+  "id": "cd-portugues-188",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Menos",
+  "alternativas": [
+   "é pouco",
+   "é tudo igual",
+   "é de graça",
+   "é mais"
+  ],
+  "correta": 3,
+  "completo": "Menos é mais",
+  "significado": "Às vezes a simplicidade funciona melhor do que o exagero."
+ },
+ {
+  "id": "cd-portugues-189",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Não mate a galinha",
+  "alternativas": [
+   "de estimação",
+   "do vizinho",
+   "dos ovos de ouro",
+   "da fazenda ao lado"
+  ],
+  "correta": 2,
+  "completo": "Não mate a galinha dos ovos de ouro",
+  "significado": "Não destrua aquilo que lhe dá ganho."
+ },
+ {
+  "id": "cd-portugues-190",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "inicio": "Preso por ter cão,",
+  "alternativas": [
+   "preso por não ter",
+   "solto por ter gato",
+   "livre por ter osso",
+   "salvo por ter coleira"
+  ],
+  "correta": 0,
+  "completo": "Preso por ter cão, preso por não ter",
+  "significado": "Se vai ser criticado de qualquer jeito, melhor agir como quer."
+ },
+ {
+  "id": "cd-portugues-191",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "inicio": "Dois bicudos",
+  "alternativas": [
+   "não se acham",
+   "não se pesam",
+   "não se beijam",
+   "não se sentam juntos"
+  ],
+  "correta": 2,
+  "completo": "Dois bicudos não se beijam",
+  "significado": "Duas pessoas teimosas não se entendem."
+ },
+ {
+  "id": "cd-portugues-192",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Ninguém é profeta",
+  "alternativas": [
+   "na sua casa",
+   "na hora do jantar",
+   "no meio da festa",
+   "na sua terra"
+  ],
+  "correta": 3,
+  "completo": "Ninguém é profeta na sua terra",
+  "significado": "Quem é de perto raramente é reconhecido."
+ },
+ {
+  "id": "cd-portugues-193",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "O hábito",
+  "alternativas": [
+   "não corta o cabelo",
+   "não faz o monge",
+   "não enche a barriga",
+   "não ensina a cantar"
+  ],
+  "correta": 1,
+  "completo": "O hábito não faz o monge",
+  "significado": "A roupa que a pessoa veste não diz quem ela é."
+ },
+ {
+  "id": "cd-portugues-194",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Faça o bem",
+  "alternativas": [
+   "e leve um lanche",
+   "sem olhar a quem",
+   "e conte para todos",
+   "e deixe o troco"
+  ],
+  "correta": 1,
+  "completo": "Faça o bem sem olhar a quem",
+  "significado": "Ajude as pessoas sem escolher quem merece."
+ },
+ {
+  "id": "cd-portugues-195",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "inicio": "O ótimo",
+  "alternativas": [
+   "é amigo do caro",
+   "é inimigo do bom",
+   "é primo do raro",
+   "é vizinho do pouco"
+  ],
+  "correta": 1,
+  "completo": "O ótimo é inimigo do bom",
+  "significado": "Querer a perfeição pode impedir de fazer bem o que é possível."
+ },
+ {
+  "id": "cd-portugues-196",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "O papel",
+  "alternativas": [
+   "aceita tudo",
+   "gosta de caneta",
+   "amassa fácil",
+   "some na gaveta"
+  ],
+  "correta": 0,
+  "completo": "O papel aceita tudo",
+  "significado": "Escrever é fácil; difícil é comprovar."
+ },
+ {
+  "id": "cd-portugues-197",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "A palavra convence,",
+  "alternativas": [
+   "a risada contagia",
+   "o bolo enche",
+   "o silêncio atrapalha",
+   "o exemplo arrasta"
+  ],
+  "correta": 3,
+  "completo": "A palavra convence, o exemplo arrasta",
+  "significado": "O bom exemplo ensina mais do que o discurso."
+ },
+ {
+  "id": "cd-portugues-198",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Nunca diga",
+  "alternativas": [
+   "desta nuvem não choverá",
+   "deste pão não comerei",
+   "desta rua não passarei",
+   "desta água não beberei"
+  ],
+  "correta": 3,
+  "completo": "Nunca diga desta água não beberei",
+  "significado": "Ninguém sabe o que a vida vai exigir; não adianta renegar."
+ },
+ {
+  "id": "cd-portugues-199",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Se não pode vencê-los,",
+  "alternativas": [
+   "peça um intervalo",
+   "cante mais alto",
+   "vá pra casa",
+   "junte-se a eles"
+  ],
+  "correta": 3,
+  "completo": "Se não pode vencê-los, junte-se a eles",
+  "significado": "Se não dá para ganhar, é melhor se aliar."
+ },
+ {
+  "id": "cd-portugues-200",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "dificil",
+  "inicio": "Mais vale cair em graça",
+  "alternativas": [
+   "do que cair de joelhos",
+   "do que cair de maduro",
+   "do que ser engraçado",
+   "do que ser conhecido"
+  ],
+  "correta": 2,
+  "completo": "Mais vale cair em graça do que ser engraçado",
+  "significado": "Ser simpático vale mais do que ser piadista."
  }
 ]

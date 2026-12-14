@@ -407,7 +407,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         descobrir();
         som.musica(relampago(q) ? 'relampago' : null);
         som.efeito(relampago(q) ? 'zap' : 'whoosh');
-        await esperar(t, relampago(q) ? 350 : 700);
+        await esperar(t, relampago(q) ? 300 : 450);
       }
       // Antes ou Depois: as duas coisas estão na tela; o Zé só pergunta na primeira
       if (q.tipo === 'antesdepois') {
@@ -443,6 +443,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       som.musica(musicaDoQuadro());
       mudarCena({ humor: 'suspense' });
       let pista = -1;
+      let ultimaChance = false;
       let tic = null;
       let respostas = partida.respostas.size;
       let vez = null;
@@ -491,6 +492,15 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
           som.efeito('dica');
           falarSolto(t, fala('rabiscoDica'));
         }
+        // Três Pistas: quem tinha a 3ª errou; o adversário tenta mais uma vez
+        if (q.tipo === 'pistas' && partida.duelo?.vez === 3 && !ultimaChance) {
+          ultimaChance = true;
+          const anterior = partida.duelo.tentativas[2];
+          som.efeito(anterior?.valor == null ? 'tempo' : 'erro');
+          mudarCena({ humor: 'surpresa' });
+          await falar(t, fala('dueloUltimaChance')).catch(() => {});
+          mudarCena({ humor: 'suspense' });
+        }
         if (q.tipo === 'pistas' && partida.pistaIdx !== pista) {
           pista = partida.pistaIdx;
           const anterior = partida.duelo?.tentativas[pista - 1];
@@ -534,9 +544,9 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         await esperar(t, 300);
       } else {
         som.efeito('tempo');
-        await esperar(t, 600);
+        await esperar(t, 400);
         som.efeito('revela');
-        await esperar(t, 1300);
+        await esperar(t, 900);
       }
       // na Berlinda a cara do Zé segue o sorteado, não quem apostou
       const acertos = r.berlinda ? Number(r.berlinda.acertou) : Object.values(r.porJogador).filter((x) => x.acertou).length;
@@ -566,7 +576,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         else if (n > 2 && grupos.every((g) => g.ids.length < 2)) comentario = fala('pensouNinguem');
         if (atualizarLider() && !comentario) comentario = fala('liderMudou');
         if (comentario) await falar(t, comentario);
-        await esperar(t, Math.min(7000, 2500 + grupos.length * 450));
+        await esperar(t, Math.min(5000, 1800 + grupos.length * 350));
         await cobrir(t, 'corte', quadroDaTela(partida));
         partida.avancar();
         return;
@@ -580,7 +590,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         const virouL = atualizarLider();
         await falar(t, fala(enganou ? 'lorotaEnganou' : 'lorotaNinguem'));
         if (virouL) await falar(t, fala('liderMudou'));
-        await esperar(t, 4200);
+        await esperar(t, 2600);
         await cobrir(t, 'corte', quadroDaTela(partida));
         partida.avancar();
         return;
@@ -599,7 +609,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         else if (!r.provavel.maisVotados.length) comentario = fala('provavelNinguem');
         if (atualizarLider() && !comentario) comentario = fala('liderMudou');
         if (comentario) await falar(t, comentario);
-        await esperar(t, 3800);
+        await esperar(t, 2400);
         await cobrir(t, 'corte', quadroDaTela(partida));
         partida.avancar();
         return;
@@ -650,8 +660,9 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       if (!comentario && !rapida && fogo.apagou) comentario = fala('fogoApagou');
       if (comentario) await falar(t, comentario);
       const extra = !rapida && (q.curiosidade || q.explicacao || q.significado);
-      // um respiro a mais para ver o placar mudar de lugar
-      await esperar(t, extra ? Math.min(7000, Math.max(2800, extra.length * 45)) : (rapida ? 900 : 2300));
+      // um respiro para ler a curiosidade (que não é falada) e ver o placar mudar de lugar;
+      // curto de propósito: o jogo não pode ficar parado entre uma pergunta e outra
+      await esperar(t, extra ? Math.min(5000, Math.max(2000, extra.length * 32)) : (rapida ? 700 : 1400));
       // no relâmpago as frases emendam direto; o resto passa pela vinheta (o roubo vem sem corte)
       const vemRoubo = r.roubo && !r.roubo.feito;
       if (destaque) mudarCena({ destaque: null });
@@ -685,7 +696,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       await esperar(t, 900);
       const sozinho = partida.placarSecreto ? 'rouboSorteio' : 'rouboSozinho';
       await falar(t, fala(partida.resultado.roubo.automatico ? sozinho : 'rouboFeito'));
-      await esperar(t, 2000);
+      await esperar(t, 1300);
       await cobrir(t, 'corte', quadroDaTela(partida));
       partida.avancar();
     },

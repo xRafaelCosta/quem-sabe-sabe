@@ -120,6 +120,23 @@ test('Onde Fica?: pontos pela distância; o mais perto leva bônus; ponto fora d
   assert.equal(textoRevelacao(p.pergunta), `${p.pergunta.lugar}: Bahia!`);
 });
 
+test('Onde Fica?: pino marcado e não confirmado vale quando o tempo acaba', () => {
+  const p = partidaCom([{ tipo: 'ondefica', perguntas: 2 }, { tipo: 'multipla', perguntas: 2 }]);
+  p.abrirRespostas(0);
+  p.responder('a', { lat: -12.5, lon: -41.4 }, 100); // confirmou
+  assert.equal(p.marcarPino('b', { lat: -20, lon: -40 }), true);
+  assert.equal(p.marcarPino('b', { lat: -12.5, lon: -43.2 }), true); // mudou de ideia: vale o último
+  assert.equal(p.marcarPino('c', { lat: 48.8, lon: 2.3 }), false, 'fora do mapa não vale');
+  assert.equal(p.marcarPino('a', { lat: -3.7, lon: -38.5 }), false, 'quem confirmou não muda');
+  p.fecharRespostas(30000);
+  const r = p.resultado.porJogador;
+  assert.equal(r.a.km, 0);
+  assert.ok(r.b.respondeu, 'o pino do b virou resposta');
+  assert.ok(r.b.pontos > 500, `b fez ${r.b.pontos}`);
+  assert.ok(!r.c.respondeu && !r.c.pontos);
+  assert.ok(!r.d.respondeu);
+});
+
 // ------------------------------------------------------------ Rabisco
 
 test('Rabisco: um desenha por vez; chutes errados ficam; acerto pontua pela rapidez', () => {

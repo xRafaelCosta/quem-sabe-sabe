@@ -183,5 +183,123 @@
   "aceitas": [
    "luar do sertao"
   ]
+ },
+ {
+  "id": "em-musica-016",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "emojis": "🎈⬇️",
+  "dica": "Música",
+  "resposta": "Cai, Cai, Balão",
+  "aceitas": [
+   "cai balao"
+  ]
+ },
+ {
+  "id": "em-musica-017",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "emojis": "🦋🍳",
+  "dica": "Música",
+  "resposta": "Borboletinha",
+  "aceitas": [
+   "borboletinha esta na cozinha",
+   "borboletinha ta na cozinha"
+  ]
+ },
+ {
+  "id": "em-musica-018",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "emojis": "🔔🛷🎄",
+  "dica": "Música",
+  "resposta": "Jingle Bells",
+  "aceitas": [
+   "jingle bell"
+  ]
+ },
+ {
+  "id": "em-musica-019",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "emojis": "🐱🏹",
+  "dica": "Música",
+  "resposta": "Atirei o Pau no Gato",
+  "aceitas": []
+ },
+ {
+  "id": "em-musica-020",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "🌙⭐👶",
+  "dica": "Música",
+  "resposta": "Noite Feliz",
+  "aceitas": [
+   "silent night"
+  ]
+ },
+ {
+  "id": "em-musica-021",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "🕊️🔥🌵",
+  "dica": "Música",
+  "resposta": "Asa Branca",
+  "aceitas": []
+ },
+ {
+  "id": "em-musica-022",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "🚂🕚",
+  "dica": "Música",
+  "resposta": "Trem das Onze",
+  "aceitas": [
+   "o trem das onze"
+  ]
+ },
+ {
+  "id": "em-musica-023",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "🥁🥁👏",
+  "dica": "Música",
+  "resposta": "We Will Rock You",
+  "aceitas": [
+   "we will rock you queen"
+  ]
+ },
+ {
+  "id": "em-musica-024",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "emojis": "☮️🌍🙏",
+  "dica": "Música",
+  "resposta": "Imagine",
+  "aceitas": [
+   "imagine john lennon"
+  ]
+ },
+ {
+  "id": "em-musica-025",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "emojis": "👑🎸🎹",
+  "dica": "Música",
+  "resposta": "Bohemian Rhapsody",
+  "aceitas": [
+   "bohemian rapsody",
+   "rapsodia boemia"
+  ]
  }
 ]

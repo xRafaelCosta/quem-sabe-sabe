@@ -67,6 +67,7 @@ export class Partida {
     this.perguntaIdx = -1;
     this.pergunta = null;
     this.respostas = new Map();
+    this.pinos = new Map();
     this.resultado = null;
     this.abertura = null;
     this.prazo = null;
@@ -286,6 +287,7 @@ export class Partida {
   carregar(pergunta) {
     this.pergunta = pergunta;
     this.respostas = new Map();
+    this.pinos = new Map(); // Onde Fica?: pino marcado e ainda não confirmado
     this.resultado = null;
     this.abertura = null;
     this.prazo = null;
@@ -644,6 +646,19 @@ export class Partida {
     return { ok: true, fechou: todos };
   }
 
+  /**
+   * Onde Fica?: o celular manda o pino a cada toque, antes do "Confirmar". Se o tempo acabar
+   * sem confirmar, vale o último pino marcado (ver fecharRespostas).
+   */
+  marcarPino(id, valor) {
+    if (this.fase !== 'respondendo' || this.pausa || this.pergunta?.tipo !== 'local') return false;
+    if (!this.participantes().includes(id) || this.respostas.has(id)) return false;
+    const v = this.lerValor(valor);
+    if (v === undefined) return false;
+    this.pinos.set(id, v);
+    return true;
+  }
+
   /** Lorota: primeiro cada um escreve uma definição inventada; depois vota na verdadeira. */
   responderLorota(id, valor, agora) {
     const L = this.lorota;
@@ -823,18 +838,22 @@ export class Partida {
     if (v === undefined) return { ok: false, erro: 'invalido' };
     const q = this.pergunta;
     const acertou = confereTexto(v, [q.resposta, ...(q.aceitas ?? [])]);
-    this.duelo.tentativas.push({ id, valor: v, pista: this.duelo.vez, acertou });
+    this.duelo.tentativas.push({ id, valor: v, pista: Math.min(this.duelo.vez, 2), acertou });
     if (acertou) this.fecharRespostas(agora);
     else this.proximaVez(agora);
     return { ok: true, acertou, fechou: this.fase === 'revelando' };
   }
 
-  /** Errou ou acabou o tempo: a próxima pista vai para o outro (depois da 3ª, acabou). */
+  /**
+   * Errou ou acabou o tempo: a próxima pista vai para o outro. Se quem tinha a 3ª errar, o
+   * adversário ainda tem uma última chance com as três pistas (vez 3); depois, acabou.
+   */
   proximaVez(agora) {
     const d = this.duelo;
-    if (d.vez >= 2) { this.fecharRespostas(agora); return; }
+    const ultimaVez = d.ids.length > 1 ? 3 : 2;
+    if (d.vez >= ultimaVez) { this.fecharRespostas(agora); return; }
     d.vez += 1;
-    this.pistaIdx = d.vez;
+    this.pistaIdx = Math.min(d.vez, 2);
     this.abertura = agora;
     this.prazo = agora + this.duracao;
     this.mudou();
@@ -1022,7 +1041,7 @@ export class Partida {
       return true;
     }
     if (this.duelo) {
-      this.duelo.tentativas.push({ id: this.daVez, valor: null, pista: this.duelo.vez, acertou: false });
+      this.duelo.tentativas.push({ id: this.daVez, valor: null, pista: Math.min(this.duelo.vez, 2), acertou: false });
       this.proximaVez(agora);
     } else {
       this.fecharRespostas(agora);
@@ -1071,6 +1090,14 @@ export class Partida {
     if (this.lorota?.etapa === 'escrever') return this.abrirVotacao(agora);
     const q = this.pergunta;
     const ids = this.participantes();
+    // Onde Fica?: quem marcou o pino e não confirmou responde com ele, no último instante
+    if (q.tipo === 'local') {
+      for (const id of ids) {
+        if (!this.respostas.has(id) && this.pinos.has(id)) {
+          this.respostas.set(id, { valor: this.pinos.get(id), ms: Math.max(0, agora - (this.abertura ?? agora)), pistaIdx: 0, semConfirmar: true });
+        }
+      }
+    }
     const rank = this.ranking().map((j) => j.id);
     for (const j of this.jogadores.values()) {
       const i = rank.indexOf(j.id);

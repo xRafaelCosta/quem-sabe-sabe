@@ -192,5 +192,127 @@
    "antartica",
    "polo sul"
   ]
+ },
+ {
+  "id": "em-mundo-016",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "emojis": "🌟🎬🌴",
+  "dica": "Lugar",
+  "resposta": "Hollywood",
+  "aceitas": [
+   "holywood"
+  ]
+ },
+ {
+  "id": "em-mundo-017",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "emojis": "🎰🎲🌃",
+  "dica": "Lugar",
+  "resposta": "Las Vegas",
+  "aceitas": [
+   "vegas"
+  ]
+ },
+ {
+  "id": "em-mundo-018",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "emojis": "🌮🌵",
+  "dica": "Lugar",
+  "resposta": "México",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-019",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "emojis": "🎅🧊",
+  "dica": "Lugar",
+  "resposta": "Polo Norte",
+  "aceitas": [
+   "artico"
+  ]
+ },
+ {
+  "id": "em-mundo-020",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🧱🐼",
+  "dica": "Lugar",
+  "resposta": "Muralha da China",
+  "aceitas": [
+   "a muralha da china",
+   "grande muralha da china",
+   "china"
+  ]
+ },
+ {
+  "id": "em-mundo-021",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🌷🚲",
+  "dica": "Lugar",
+  "resposta": "Holanda",
+  "aceitas": [
+   "paises baixos",
+   "amsterda",
+   "amsterdam"
+  ]
+ },
+ {
+  "id": "em-mundo-022",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🧀⏰🏔️",
+  "dica": "Lugar",
+  "resposta": "Suíça",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-023",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🐬🏝️",
+  "dica": "Lugar",
+  "resposta": "Fernando de Noronha",
+  "aceitas": [
+   "noronha"
+  ]
+ },
+ {
+  "id": "em-mundo-024",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "emojis": "🦙⛰️☁️",
+  "dica": "Lugar",
+  "resposta": "Machu Picchu",
+  "aceitas": [
+   "machu pichu",
+   "macchu picchu"
+  ]
+ },
+ {
+  "id": "em-mundo-025",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "emojis": "🏛️↗️🍝",
+  "dica": "Lugar",
+  "resposta": "Torre de Pisa",
+  "aceitas": [
+   "pisa",
+   "a torre de pisa"
+  ]
  }
 ]

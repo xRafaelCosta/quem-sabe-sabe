@@ -48,14 +48,15 @@ cenário ou apresentador real**: tudo é original.
     pergunta, categorias.
 - **Dificuldade misturada** (fácil, média e difícil sorteadas); **todas valem igual**.
 - Pergunta **não se repete** entre partidas até esgotar o banco (histórico guardado no
-  navegador da TV).
+  navegador da TV, gravado assim que as perguntas são sorteadas, não só no pódio). Esgotou
+  um tipo, volta primeiro o quarto das perguntas **usadas há mais tempo**, nunca as recentes.
 
 ## 4. Tipos de rodada
 
 | Rodada | Mecânica |
 |---|---|
 | **Múltipla escolha** | 4 alternativas; todos respondem ao mesmo tempo. |
-| **Três pistas** | **Duelo de dois** por pergunta, como no programa: a 1ª pista vai para um jogador, que tem **uma chance** de digitar a resposta (20 s); errou, a 2ª pista vai para o outro; errou de novo, a 3ª volta para o primeiro. Acertar com menos pistas vale mais. As duplas giram para cada um começar o mesmo número de vezes e enfrentar todos (pelo menos 4 duelos; "N por pessoa" na configuração). Quem não está no duelo assiste. Aceita erro de acento/digitação e sinônimos cadastrados. |
+| **Três pistas** | **Duelo de dois** por pergunta, como no programa: a 1ª pista vai para um jogador, que tem **uma chance** de digitar a resposta (20 s); errou, a 2ª pista vai para o outro; errou de novo, a 3ª volta para o primeiro; se ele errar também, o adversário tem **uma última chance** com as três pistas na mesa (vale o mesmo que a 3ª). Acertar com menos pistas vale mais. As duplas giram para cada um começar o mesmo número de vezes e enfrentar todos (pelo menos 4 duelos; "N por pessoa" na configuração). Quem não está no duelo assiste. Aceita erro de acento/digitação e sinônimos cadastrados. |
 | **Raciocínio** | Desafios variados, com **lógica e estimativa aparecendo o dobro**: **ordenar** 4 itens tocando na sequência; **memória** (a TV mostra algo por alguns segundos, some, vem a pergunta); **conta** digitando o número exato (gerada na hora: contas de várias operações, porcentagem, quadrados e **charadas de número**, como "pensei num número..."); **estimativa** (mais perto ganha mais); **lógica e sequência** (sequências, intruso, dedução, charadas, pegadinhas). |
 | **Verdadeiro ou Falso** | Relâmpago: afirmações em sequência, **5 s** cada, todos respondem; acertos seguidos **multiplicam** os pontos. |
 | **Pensou Igual** | A TV mostra um tema ("algo que se leva à praia") e cada um digita uma palavra. Respostas parecidas se juntam; quanto mais gente escreveu igual a você, mais pontos. |
@@ -71,7 +72,7 @@ cenário ou apresentador real**: tudo é original.
 | **Complete o Ditado** | O Zé lê o começo de um ditado popular e cada um escolhe o final entre 4 (o certo e 3 inventados, engraçados). Pontua como a múltipla escolha; na revelação o Zé fala o ditado inteiro e a TV mostra o que ele quer dizer. |
 | **Quem é Mais Provável?** | "Quem é mais provável de...": cada um vota em alguém da sala, inclusive em si mesmo (15 s). Quem votou no **mais votado** ganha +500; empate no topo vale para os dois lados; se ninguém recebeu mais de um voto, ninguém pontua. Quem recebe os votos não perde nada. A TV mostra os nomes e os votos; o Zé não fala nomes. Precisa de 3 jogadores ou mais. |
 | **Lorota** | A TV mostra uma palavra rara. Cada um **inventa um significado** no celular (50 s; escrever a verdadeira não vale). Depois todos votam em qual é a **verdadeira**, entre ela e as inventadas (25 s; não dá para votar na própria). Acertou: +500. Cada um que caiu na sua mentira: +300 para você. Mentiras iguais viram uma só, dos dois autores. Com pouca mentira entram as "lorotas da casa" do banco. Precisa de 3 jogadores ou mais. |
-| **Onde Fica?** | "Onde fica...?": cada um toca no mapa do celular (Brasil ou mundo, dá para aproximar) e confirma (25 s). Pontos pela distância: em cheio 1000, caindo com a distância; o mais perto de todos leva +200. Na revelação a TV aproxima o mapa, a estrela cai no lugar certo e aparece o pino de cada um, com os quilômetros. |
+| **Onde Fica?** | "Onde fica...?": cada um toca no mapa do celular (Brasil ou mundo, dá para aproximar) e confirma (25 s); quem marcou o pino e não confirmou a tempo responde com o pino marcado. Pontos pela distância: em cheio 1000, caindo com a distância; o mais perto de todos leva +200. Na revelação a TV aproxima o mapa, a estrela cai no lugar certo e aparece o pino de cada um, com os quilômetros. |
 | **Rabisco** | Cada um desenha uma vez (a rodada tem uma vez por pessoa). Quem desenha vê a palavra no celular e desenha com o dedo (cores, espessuras, desfazer, limpar; pode trocar a palavra uma vez). Os outros chutam no celular quantas vezes quiserem (70 s); o chute errado passa na TV. Na metade do tempo aparece a primeira letra. Acertar vale de 1000 a 300, conforme a rapidez; quem desenhou ganha +250 por acerto. Quem joga longe da TV vê o desenho no celular. Precisa de 2 jogadores ou mais. |
 
 **Partidas prontas** (Rápida, Normal, Festa, Longa) fixam só o número de rodadas; os quadros
@@ -109,7 +110,10 @@ sorteia Lorota nem Rabisco, que são mais demorados.
 - **Voz lendo**: perguntas, pistas e comentários. Áudio **gerado antes** (arquivo por fala),
   para soar igual em qualquer TV. Desde 13/12/2026 o Zé **não lê as alternativas**: elas
   ficam só na tela (lidas em voz alta, atrasavam a resposta); na revelação ele diz a letra e
-  o texto da certa.
+  o texto da certa. Desde 14/12/2026, **enquanto o Zé lê, só a pergunta aparece**: as
+  alternativas (e os itens do Ordenar) ficam invisíveis guardando o lugar e surgem no próprio
+  lugar quando abre a resposta; o celular também só mostra a pergunta na leitura. Assim
+  nenhum botão muda de posição na hora de responder.
 - **Voz gravada (11/12/2026): voz neural da Microsoft "Antonio"** (a do "ler em voz alta"
   do Edge), sem custo, gravada com `ferramentas/gerar-voz-edge.py`: falas do Zé e todos os
   trechos das perguntas do banco. Motivo: o navegador do Fire TV **não tem voz do sistema**,
@@ -156,7 +160,14 @@ sorteia Lorota nem Rabisco, que são mais demorados.
   avisa na abertura da rodada. No Ladrão de Pontos o roubo automático sorteia a vítima (o
   "de quem tem mais" entregaria o líder). Tudo aparece no pódio. A Aposta na última rodada
   (só em partida personalizada) ainda mostra os valores de aposta no celular.
-- No `?leve=1` os movimentos contínuos param.
+- No **modo leve** os movimentos contínuos param. Liga sozinho em Fire TV / Android TV (ou
+  aparelho com até 2 GB) e quando a tela engasga nos primeiros segundos (média acima de
+  30 ms por quadro); `?leve=1` força e `?leve=0` desliga.
+- Desempenho (14/12/2026): na hora de responder a TV redesenha só quando muda o segundo do
+  relógio (antes eram 10 vezes por segundo); a barra do relógio anda sozinha por animação
+  de `transform`; o placar ao vivo só mede o layout quando a ordem ou os pontos mudam.
+- Ritmo (14/12/2026): as pausas depois da revelação foram encurtadas (curiosidade na tela
+  2 a 5 s, sem curiosidade 1,4 s) para o jogo não ficar parado entre uma pergunta e outra.
 
 ## 9. Visual e som
 

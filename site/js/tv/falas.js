@@ -57,6 +57,11 @@ export const FALAS = {
     'Três pistas e ninguém matou! Essa estava difícil.',
     'Ninguém acertou! O duelo terminou empatado.',
   ],
+  // Três Pistas: o da 3ª pista errou; o outro tem a última tentativa, com as três pistas
+  dueloUltimaChance: [
+    'Errou! Última chance para o adversário, com as três pistas na mesa!',
+    'Não foi! Agora o outro tem uma última tentativa.',
+  ],
   dueloTempo: [
     'Acabou o tempo! Passa a vez.',
     'O relógio não perdoa! A próxima pista é do outro.',

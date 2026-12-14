@@ -163,7 +163,7 @@ resolve; difícil = precisa de cena.
 12. **Pistas — `aceitas`** só com outras formas de dizer a **mesma** resposta (sinônimo,
     apelido, sem acento, plural). Nunca uma coisa vizinha (padeiro ≠ padaria).
 
-## Metas por arquivo (banco completo, ~2.850)
+## Metas por arquivo (banco completo; os tipos menores cresceram em 14/12/2026 porque repetiam)
 
 | tipo | por arquivo |
 |---|---|
@@ -174,14 +174,14 @@ resolve; difícil = precisa de cena.
 | estimativa | brasil 25, mundo 30, ciencia 35, curiosidades 30, esportes 15, comida 15 |
 | logica | gerais 300, portugues 35, curiosidades 35 |
 | temas novos (dez/2026) | nerd, jogos, biblia, fitness, infantil, historia, animais, folclore e corpo: multipla 100, vf 50, pistas 30, ordenar 15, estimativa 10 cada (folclore tem só 3 estimativas: o tema quase não tem número estável que valha chute) |
-| pensou | gerais 150 |
-| bomba | gerais 150 |
-| emoji | cultura-pop 55, portugues 30, musica 15, mundo 15, comida 15, jogos 10, biblia 10 |
-| maioria | gerais 100 |
-| ditado | portugues 120 |
-| provavel | gerais 80 |
-| lorota | portugues 150 |
-| local | brasil 90 (todos os estados), mundo 60 |
+| pensou | gerais 250 |
+| bomba | gerais 250 |
+| emoji | cultura-pop 90, portugues 50, musica 25, mundo 25, comida 25, jogos 18, biblia 17 |
+| maioria | gerais 250 |
+| ditado | portugues 200 |
+| provavel | gerais 250 |
+| lorota | portugues 300 |
+| local | brasil 141 (todos os estados), mundo 109 |
 | rabisco | gerais 120, ciencia 60, comida 50, esportes 25, musica 15, tecnologia 15, biblia 15 |
 
 Em **Desenhos e infância** a mistura é mais fácil (~50% fácil), porque criança joga junto.
