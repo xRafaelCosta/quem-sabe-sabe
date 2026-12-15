@@ -417,6 +417,33 @@ test('vista do celular não entrega a resposta antes da revelação', () => {
   assert.equal(vistaCelular(p, 'a', 6000).resultado.acertou, true);
 });
 
+test('celular longe da TV: quem já respondeu e o que cada um respondeu na revelação', () => {
+  const p = novaPartida(18);
+  p.entrar('a', 'Leo');
+  p.entrar('b', 'Bia');
+  p.entrar('c', 'Rui');
+  p.configurar('a', { rodadas: [{ tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
+  p.iniciar('a');
+  p.avancar();
+  p.abrirRespostas(0);
+  const q = p.pergunta;
+  p.responder('b', respostaCerta(q), 1000);
+  const quem = vistaCelular(p, 'a', 1000).quemRespondeu;
+  assert.deepEqual(quem.map((j) => [j.nome, j.feito, j.eu]), [['Leo', false, true], ['Bia', true, false], ['Rui', false, false]]);
+  assert.ok(!JSON.stringify(quem).includes('valor'), 'antes da revelação não vai a resposta de ninguém');
+  p.responder('a', respostaErrada(q), 2000);
+  p.tique(30000);
+  assert.equal(p.fase, 'revelando');
+  const todos = vistaCelular(p, 'a', 30000).resultado.todos;
+  const bia = todos.find((j) => j.nome === 'Bia');
+  assert.equal(bia.acertou, true);
+  assert.ok(bia.pontos > 0);
+  assert.equal(bia.valor, `${'ABCD'[q.correta]} · ${q.alternativas[q.correta]}`);
+  assert.equal(todos.find((j) => j.eu).acertou, false);
+  assert.equal(todos.find((j) => j.nome === 'Rui').valor, null, 'quem não respondeu vai sem resposta');
+  assert.equal(vistaCelular(p, 'a', 30000).quemRespondeu, undefined, 'fora da hora de responder não vai a lista');
+});
+
 test('nova partida volta ao lobby, zera pontos e guarda o histórico', () => {
   const p = novaPartida(17);
   p.entrar('a', 'A');

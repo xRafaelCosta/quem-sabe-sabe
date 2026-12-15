@@ -1457,8 +1457,9 @@ export async function iniciarTV(raiz) {
       som.pausarSom(pausado);
     }
     // o celular só mostra acerto e colocação quando a TV revela (não estraga o suspense)
-    const tv = { revelado: Boolean(roteiro.cena.detalhe), podioRevelado: roteiro.cena.podioPasso >= 3, memoria: roteiro.cena.memoria };
-    const estado = `${tv.revelado}|${tv.podioRevelado}|${tv.memoria}`;
+    // a fala do Zé vai junto: quem joga longe lê no celular o que ele diz na TV
+    const tv = { revelado: Boolean(roteiro.cena.detalhe), podioRevelado: roteiro.cena.podioPasso >= 3, memoria: roteiro.cena.memoria, bolha: roteiro.cena.bolha ?? null };
+    const estado = `${tv.revelado}|${tv.podioRevelado}|${tv.memoria}|${tv.bolha}`;
     if (partida.versao !== versaoEnviada || estado !== palcoEnviado) {
       versaoEnviada = partida.versao;
       palcoEnviado = estado;

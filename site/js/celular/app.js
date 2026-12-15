@@ -164,7 +164,7 @@ function Lobby({ v }) {
     ${v.souDiretor ? html`
       <${Configurar} cfg=${v.lobby.config} />
       <button class="botao grande comecar" onClick=${() => { vibrar(60); acao('iniciar'); }}>Começar o jogo!</button>`
-      : html`<div class="aguarde">Aguardando quem dirige escolher a partida e começar…</div>`}
+      : html`<${PartidaEscolhida} cfg=${v.lobby.config} /><div class="aguarde">Aguardando quem dirige escolher a partida e começar…</div>`}
   </div>`;
 }
 
@@ -195,6 +195,60 @@ function OndeEstou({ v }) {
 
 // ------------------------------------------------------------ longe da TV
 
+/** As regras do quadro; para quem está longe, sem mandar olhar a TV. */
+const COMO_JOGAR_LONGE = {
+  multipla: 'Leia a pergunta aqui e toque na alternativa certa. Quanto mais rápido, mais pontos.',
+  pensou: 'Aparece um tema e você digita o que a maioria vai escrever. Quanto mais gente escrever igual a você, mais pontos.',
+  campainha: 'A pergunta aparece aqui e o celular vira uma campainha. Quem apertar primeiro responde sozinho: acertou, +800; errou, −300 e a vez passa.',
+  emoji: 'Os emojis contam um filme, uma música, um ditado... Digite o que é: você tem 3 chances. Antes da dica vale até 1000; depois, até 500.',
+  lorota: 'Aparece uma palavra rara. Invente um significado com cara de verdade. Depois todos votam na definição verdadeira: acertou, +500; cada um que cair na sua mentira dá +300 para você.',
+  ondefica: 'Aparece o nome de um lugar. Toque no mapa (dá para aproximar) e confirme. Quanto mais perto, mais pontos; o mais perto de todos ganha bônus.',
+  provavel: 'Aparece "quem é mais provável de..." e cada um vota em alguém da sala. Votou no mais votado, +500. Quem recebe os votos não perde nada.',
+};
+const comoJogar = (tipo, longe) => (longe && COMO_JOGAR_LONGE[tipo]) || COMO_JOGAR[tipo];
+
+/** A fala do Zé na TV, em legenda, para quem não está vendo a TV. */
+function FalaZe({ v }) {
+  const t = v.tv?.bolha;
+  if (!v.longe || !t) return null;
+  return html`<div class="fala-ze" key=${t}><img src="img/ze/falando.webp" alt="" /><p><b>Zé:</b> ${t}</p></div>`;
+}
+
+/** Quem já respondeu: o ✔ que a TV mostra embaixo de cada personagem. */
+function QuemRespondeu({ v }) {
+  const lista = v.quemRespondeu;
+  if (!lista || lista.length < 2) return null;
+  const feitos = lista.filter((j) => j.feito).length;
+  return html`<div class="quem-resp">
+    <small>${feitos === lista.length ? 'Todos responderam!' : `${feitos} de ${lista.length} já ${v.pergunta?.tipo === 'emoji' || v.pergunta?.tipo === 'rabisco' ? 'acertaram' : 'responderam'}`}</small>
+    <div>${lista.map((j) => html`<span class=${`${j.feito ? 'feito' : ''} ${j.eu ? 'eu' : ''}`} title=${j.nome}>
+      <${Avatar} id=${j.personagem} tamanho="11vw" />${j.feito ? html`<i>✔</i>` : ''}</span>`)}</div>
+  </div>`;
+}
+
+/** Na revelação, o que cada um respondeu (o que a TV mostra embaixo dos personagens). */
+function RespostasDeTodos({ r }) {
+  if (!r?.todos || r.todos.length < 2) return null;
+  const ordem = r.todos.slice().sort((a, b) => (b.pontos ?? 0) - (a.pontos ?? 0) || Number(b.acertou) - Number(a.acertou));
+  return html`<div class="todos-resp"><h3>Quem respondeu o quê</h3>
+    <ul>${ordem.map((j) => html`<li class=${`${j.acertou ? 'ok' : j.valor ? 'erro' : 'nada'} ${j.eu ? 'eu' : ''}`}>
+      <${Avatar} id=${j.personagem} tamanho="8vw" />
+      <span class="tr-nome">${j.eu ? 'Você' : j.nome}</span>
+      <span class="tr-valor">${j.valor || 'não respondeu'}</span>
+      ${j.pontos ? html`<b>${j.pontos > 0 ? '+' : '−'}${pontos(Math.abs(j.pontos))}</b>` : html`<b class="tr-zero">${j.acertou ? '✔' : '✖'}</b>`}
+    </li>`)}</ul></div>`;
+}
+
+/** Na sala de espera, a partida escolhida por quem dirige. */
+function PartidaEscolhida({ cfg }) {
+  if (!cfg?.rodadas?.length) return null;
+  const pac = PACOTES[cfg.pacote];
+  return html`<div class="partida-escolhida">
+    <h3>${pac ? `${pac.rodadas ? '📷 ' : ''}${pac.nome} · ~${pac.minutos} min` : 'Partida personalizada'}</h3>
+    <ol>${cfg.rodadas.map((r) => html`<li><span>${RODADAS[r.tipo]?.nome ?? r.tipo}</span><small>${rotuloQtd(r)}</small></li>`)}</ol>
+  </div>`;
+}
+
 /** O que a TV mostra (para quem está longe): tema, pergunta e, se quiser, as alternativas. */
 function CartaoPergunta({ v, alternativas = false }) {
   const p = v.pergunta;
@@ -203,6 +257,7 @@ function CartaoPergunta({ v, alternativas = false }) {
     ${p.categoria && p.tipo !== 'pensou' ? html`<small>${p.categoria}</small>` : ''}
     ${p.foto ? html`<${FotoCel} foto=${p.foto} key=${p.n} pequena />` : ''}
     <p class="cel-enunciado">${p.tipo === 'pensou' ? html`O que a maioria vai escrever? <b>${p.texto}</b>` : p.texto}</p>
+    ${p.tipo === 'emoji' && p.emojis ? html`<div class="emoji-cel no-cartao">${p.emojis}</div>` : ''}
     ${alternativas && p.alternativas ? html`<ol class="cel-alts">${p.alternativas.map((a, i) => html`
       <li style=${`--cor:${CORES_RESPOSTA[i]}`}><b>${LETRAS[i]}</b><span>${a}</span></li>`)}</ol>` : ''}
     ${alternativas && p.tipo === 'ordenar' && p.itens ? html`<ol class="cel-alts">${p.itens.map((a, i) => html`
@@ -316,7 +371,7 @@ function EmojiCel({ v }) {
   const [txt, setTxt] = useState('');
   const ref = useRef();
   useEffect(() => { setTxt(''); ref.current?.focus(); }, [p.n, p.chutes.length]);
-  const topo = html`<div class="emoji-cel">${p.emojis}</div>
+  const topo = html`${v.longe && p.categoria ? html`<small class="tema-cel">${p.categoria}</small>` : ''}<div class="emoji-cel">${p.emojis}</div>
     ${p.dica ? html`<div class="emoji-dica-cel">Dica: <b>${p.dica}</b></div>` : ''}`;
   if (p.acertei) {
     return html`${topo}<div class="enviado"><div class="check">✔</div><b>Acertou!</b><small>Os pontos aparecem na revelação.</small></div>`;
@@ -691,8 +746,10 @@ function Relogio({ v }) {
 
 function Resultado({ v }) {
   const r = v.resultado;
-  if (!r) return html`<div class="aviso-cel">Olhe a TV…</div>`;
-  const feliz = r.bomba ? !r.bomba.estourouComigo : (r.acertou || r.pontos > 0);
+  const feliz = r && (r.bomba ? !r.bomba.estourouComigo : (r.acertou || r.pontos > 0));
+  // o celular vibra no resultado: curtinho duas vezes no acerto, longo no erro
+  useEffect(() => { if (r?.respondeu || r?.bomba) vibrar(feliz ? [60, 50, 60] : 250); }, [v.pergunta?.n]);
+  if (!r) return html`<div class="aviso-cel">${v.longe ? 'Aguarde…' : 'Olhe a TV…'}</div>`;
   const caiuAntes = Boolean(v.ultimo && !v.ultimo.vivo && !r.eliminado);
   const assistiu = (v.duelo && !v.duelo.euJogo) || (r.bomba && !r.bomba.estourouComigo && !r.bomba.passes) || caiuAntes;
   const classe = assistiu ? 'nao' : feliz ? 'acertou' : r.respondeu ? 'errou' : 'nao';
@@ -752,7 +809,7 @@ function Resultado({ v }) {
     titulo = !r.respondeu ? 'Não respondeu' : r.iguais ? `Pensou igual a mais ${r.iguais === 1 ? '1 pessoa' : `${r.iguais} pessoas`}!` : 'Ninguém pensou igual a você!';
     linha = html`Você escreveu: <b>${r.valor ?? '—'}</b>${r.certo ? html`<br />A mais escrita: <b>${r.certo}</b>` : ''}`;
   }
-  return html`<div class=${`resultado ${classe}`}>
+  return html`<div class=${`resultado ${classe} ${v.longe ? 'compacto' : ''}`}>
     ${v.eu?.personagem && !assistiu ? html`<img class="reacao" src=${srcPersonagem(v.eu.personagem, feliz ? 'acertou' : 'errou')} alt="" draggable="false" />` : ''}
     <div class="res-titulo">${titulo}</div>
     ${r.pontos > 0 && !v.secreto ? html`<div class="res-pontos">+${pontos(r.pontos)}</div>` : ''}
@@ -767,7 +824,7 @@ function Resultado({ v }) {
     <div class="res-certo">${linha}</div>
     ${v.longe && v.pergunta?.texto && !r.bomba ? html`<p class="res-pergunta">${v.pergunta.texto}</p>` : ''}
     ${v.longe && r.extra ? html`<p class="res-extra">${r.extra}</p>` : ''}
-  </div>`;
+  </div>${v.longe ? html`<${RespostasDeTodos} r=${r} />` : ''}`;
 }
 
 /** Emotes e frases prontas que aparecem saindo do seu personagem na TV. */
@@ -862,7 +919,7 @@ function Jogo({ v }) {
         <small>Rodada ${v.rodada.idx + 1} de ${v.rodada.total}</small>
         <${LogoQuadro} q=${v.rodada.tipo} />
         ${v.rodada.dobro && v.rodada.total > 1 ? html`<div class="selo-dobro">Vale dobro!</div>` : ''}
-        <p>${COMO_JOGAR[v.rodada.tipo]}</p>
+        <p>${comoJogar(v.rodada.tipo, v.longe)}</p>
       </div>`;
       break;
     case 'apostando': corpo = html`<${Relogio} v=${v} /><${Apostar} v=${v} />`; break;
@@ -910,7 +967,8 @@ function Jogo({ v }) {
         <${MinhaAposta} v=${v} />
       </div>`;
       break;
-    case 'respondendo': corpo = html`<${Relogio} v=${v} />${v.pergunta?.participa ? html`<${MinhaAposta} v=${v} />` : ''}<${Responder} v=${v} />`; break;
+    case 'respondendo': corpo = html`<${Relogio} v=${v} />${v.pergunta?.participa ? html`<${MinhaAposta} v=${v} />` : ''}<${Responder} v=${v} />
+      ${v.longe || v.pergunta?.respondi || !v.pergunta?.participa ? html`<${QuemRespondeu} v=${v} />` : ''}`; break;
     case 'roubando': corpo = v.roubo ? html`${v.roubo.souLadrao && !v.roubo.feito ? html`<${Relogio} v=${v} />` : ''}<${RouboCel} v=${v} />` : html`<div class="aviso-cel olhe">Olhe a TV…</div>`; break;
     case 'revelando':
       corpo = v.tv && !v.tv.revelado
@@ -929,7 +987,8 @@ function Jogo({ v }) {
         <${ReacaoFinal} v=${v} />
         <h1>Fim de jogo!</h1>
         <${Posicao} v=${v} />
-        <ol>${v.podio.map((j) => html`<li><${Avatar} id=${j.personagem} tamanho="12vw" /> ${j.nome} <b>${pontos(j.pontos)}</b></li>`)}</ol>
+        ${v.longe && v.placar?.length > 3 ? html`<${PlacarCel} v=${v} titulo="Placar final" />`
+          : html`<ol>${v.podio.map((j) => html`<li><${Avatar} id=${j.personagem} tamanho="12vw" /> ${j.nome} <b>${pontos(j.pontos)}</b></li>`)}</ol>`}
       </div>`;
       break;
     default: corpo = html`<div class="aviso-cel">Reconectando…</div>`;
@@ -946,7 +1005,7 @@ function Jogo({ v }) {
       ${v.fase !== 'lobby' ? html`<button class="cel-onde" title=${v.longe ? 'Estou longe da TV' : 'Estou vendo a TV'}
         onClick=${() => v.mudarLonge(!v.longe)}>${v.longe ? '📱' : '📺'}</button>` : ''}
     </header>
-    <main class="cel-corpo">${corpo}</main>
+    <main class="cel-corpo"><${FalaZe} v=${v} />${corpo}</main>
     <footer class="cel-rodape">
       <${BarraReacoes} v=${v} />
       <${Diretor} v=${v} />

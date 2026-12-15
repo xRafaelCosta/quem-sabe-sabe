@@ -219,6 +219,17 @@ export function vistaCelular(p, id, agora = 0) {
   }
   const fasePergunta = ['apostando', 'lendo', 'respondendo', 'revelando'].includes(p.fase);
   if (p.pergunta && fasePergunta) v.pergunta = controles(p, id, agora);
+  // quem já respondeu (o que a TV mostra com o ✔ embaixo de cada personagem)
+  if (p.pergunta && p.fase === 'respondendo' && !p.bomba && !p.duelo && !p.campainha) {
+    const q = p.pergunta;
+    const L = q.tipo === 'lorota' ? p.lorota : null;
+    const desenhista = q.tipo === 'rabisco' ? p.rabisco?.desenhista : null;
+    v.quemRespondeu = p.participantes().filter((x) => x !== desenhista).map((x) => {
+      const r = p.respostas.get(x);
+      const feito = L?.etapa === 'votar' ? L.votos.has(x) : q.tipo === 'emoji' ? Boolean(r?.acertou) : Boolean(r);
+      return { nome: p.jogador(x).nome, personagem: p.jogador(x).personagem, eu: x === id, feito };
+    });
+  }
   // Aposta e Berlinda: o que o celular precisa para apostar e para lembrar a aposta
   if (p.pergunta && fasePergunta && (p.modo === 'aposta' || (p.modo === 'berlinda' && p.sorteado))) {
     const s = p.sorteado ? p.jogador(p.sorteado) : null;
@@ -263,6 +274,15 @@ export function vistaCelular(p, id, agora = 0) {
       campainhaRodada: Boolean(p.resultado.campainha),
       comDica: Boolean(meu.comDica),
     };
+    // o que cada um respondeu (na TV aparece embaixo de cada personagem)
+    if (!rb && !p.resultado.rabisco && !p.resultado.lorota && !p.resultado.provavel && !p.duelo && !b) {
+      v.resultado.todos = Object.entries(p.resultado.porJogador).map(([x, r]) => {
+        const jx = p.jogador(x);
+        if (!jx) return null;
+        const valor = !r.respondeu ? null : q.tipo === 'local' ? textoValor(q, { km: r.km }) : pensou ? String(r.valor ?? '') : textoValor(q, r.valor);
+        return { nome: jx.nome, personagem: jx.personagem, eu: x === id, valor, acertou: Boolean(r.acertou), pontos: secreto ? null : r.pontos ?? 0 };
+      }).filter(Boolean);
+    }
     // Fuja da Maioria: quantos foram em cada opção e se deu empate
     if (p.resultado.fuja) {
       v.resultado.fuja = {
@@ -313,7 +333,7 @@ export function vistaCelular(p, id, agora = 0) {
     }
   }
   // placar para quem está longe (o celular só mostra depois que a TV revela)
-  if (!secreto && ['revelando', 'roubando', 'ranking', 'fimRodada'].includes(p.fase)) {
+  if ((!secreto && ['revelando', 'roubando', 'ranking', 'fimRodada'].includes(p.fase)) || p.fase === 'podio') {
     v.placar = rank.map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos, eu: x.id === id }));
   }
   if (p.fase === 'podio') v.podio = rank.slice(0, 3).map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos }));

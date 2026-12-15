@@ -679,3 +679,39 @@ body.modo-celular { min-height: 100dvh; font-size: 17px; }
 .votar-cel .alvos-roubo { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .votar-cel .alvo { flex-direction: column; text-align: center; gap: 6px; padding: 10px 8px; font-size: 18px; }
 .votar-cel .alvo span { width: 100%; }
+
+/* ---- quem joga só pelo celular (longe da TV) ---- */
+.fala-ze { display: flex; align-items: flex-start; gap: 10px; background: rgba(255,255,255,.95); color: #24104f; border-radius: 16px; padding: 8px 12px; margin-bottom: 10px; box-shadow: 0 4px 0 rgba(0,0,0,.25); animation: fala-ze-entra .25s ease-out; }
+.fala-ze img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; object-position: top; background: #ffd23f; flex: none; }
+.fala-ze p { margin: 0; font-size: 16px; line-height: 1.3; }
+@keyframes fala-ze-entra { from { transform: translateY(-8px); opacity: 0; } to { transform: none; opacity: 1; } }
+.quem-resp { margin-top: 14px; text-align: center; }
+.quem-resp small { display: block; opacity: .8; font-weight: 700; margin-bottom: 6px; }
+.quem-resp > div { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.quem-resp span { position: relative; opacity: .6; filter: grayscale(.6); transition: opacity .3s, filter .3s; }
+.quem-resp span.feito { opacity: 1; filter: none; }
+.quem-resp span.eu { outline: 2px solid var(--ouro); border-radius: 50%; }
+.quem-resp i { position: absolute; right: -4px; bottom: -4px; background: var(--verde); color: #fff; border-radius: 50%; width: 18px; height: 18px; font-size: 12px; font-style: normal; display: flex; align-items: center; justify-content: center; }
+.todos-resp { margin-top: 14px; }
+.todos-resp h3 { margin: 0 0 8px; text-align: center; }
+.todos-resp ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.todos-resp li { display: flex; align-items: center; gap: 8px; background: rgba(0,0,0,.3); border-radius: 14px; padding: 6px 10px; border-left: 6px solid transparent; }
+.todos-resp li.ok { border-left-color: var(--verde); }
+.todos-resp li.erro { border-left-color: #ef4444; }
+.todos-resp li.nada { opacity: .65; }
+.todos-resp li.eu { outline: 2px solid var(--ouro); }
+.todos-resp .tr-nome { font-weight: 800; flex: none; max-width: 30%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.todos-resp .tr-valor { flex: 1; min-width: 0; font-size: 14px; opacity: .9; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.todos-resp b { color: var(--ouro); flex: none; }
+.todos-resp li.erro b, .todos-resp li.nada b { color: #fca5a5; }
+.partida-escolhida { background: rgba(0,0,0,.25); border-radius: 16px; padding: 10px 14px; margin: 10px 0; }
+.partida-escolhida h3 { margin: 0 0 6px; font-size: 17px; }
+.partida-escolhida ol { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 3px; }
+.partida-escolhida li span { font-weight: 700; }
+.partida-escolhida li small { opacity: .7; margin-left: 6px; }
+.emoji-cel.no-cartao { margin: 0; text-align: center; }
+.tema-cel { display: block; text-align: center; font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; opacity: .75; }
+.resultado.compacto { flex: none; gap: 8px; padding: 14px; }
+.resultado.compacto .reacao { width: 32vw; max-width: 160px; }
+.resultado.compacto .res-titulo { font-size: 36px; }
+.resultado.compacto .res-pontos { font-size: 32px; }
