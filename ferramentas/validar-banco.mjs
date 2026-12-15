@@ -1,6 +1,6 @@
 // Confere o banco de perguntas: formato, ids, tamanhos, duplicatas e contagens.
 // Uso: node ferramentas/validar-banco.mjs [--resumo]
-import { readdirSync, readFileSync } from 'node:fs';
+import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
@@ -78,7 +78,12 @@ const validadores = {
     if (!ESTILOS_FOTO.includes(q.estilo)) erros.push(`${onde}: "estilo" deve ser ${ESTILOS_FOTO.join(', ')}`);
     const im = q.imagem;
     if (!im || typeof im !== 'object') { erros.push(`${onde}: falta "imagem"`); return; }
-    for (const c of ['tv', 'cel', 'pagina']) {
+    // a foto fica junto com o site (baixada por baixar-fotos.py); origem e página apontam para o Commons
+    for (const c of ['tv', 'cel']) {
+      if (im[c] !== `img/fotos/${q.id}${c === 'cel' ? '-cel' : ''}.webp`) erros.push(`${onde}: imagem.${c} deve ser img/fotos/${q.id}${c === 'cel' ? '-cel' : ''}.webp`);
+      else if (!existsSync(join(raiz, 'site', im[c]))) erros.push(`${onde}: falta o arquivo site/${im[c]} (rode baixar-fotos.py)`);
+    }
+    for (const c of ['origem', 'pagina']) {
       if (!/^https:\/\/(upload|thumb|commons)\.wikimedia\.org\//.test(im[c] ?? '')) erros.push(`${onde}: imagem.${c} deve ser um endereço do Wikimedia Commons`);
     }
     if (!im.licenca || !/^(CC0|Public domain|PD|FAL|CC BY(-SA)? [\d.]+)/i.test(im.licenca)) erros.push(`${onde}: licença não livre ou ausente (${im.licenca})`);

@@ -1,6 +1,7 @@
 // Onde Fica Isso?: a foto e quatro lugares para escolher (múltipla escolha)
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync, existsSync } from 'node:fs';
 import { Partida } from '../site/js/core/partida.js';
 import { criarRng } from '../site/js/core/aleatorio.js';
 import { vistaCelular } from '../site/js/core/vista.js';
@@ -9,9 +10,10 @@ import { configDoPacote, ajustarAoGrupo, normalizarConfig, tempoRespostaMs } fro
 import { montarRodadas, perguntaDeFoto } from '../site/js/core/selecao.js';
 
 const IMAGEM = {
-  tv: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/X.jpg/1280px-X.jpg',
-  cel: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/X.jpg/500px-X.jpg',
-  largura: 1280, altura: 853, autor: 'Fulano', licenca: 'CC BY-SA 4.0', pagina: 'https://commons.wikimedia.org/wiki/File:X.jpg',
+  tv: 'img/fotos/fo-brasil-001.webp',
+  cel: 'img/fotos/fo-brasil-001-cel.webp',
+  origem: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/X.jpg/1920px-X.jpg',
+  largura: 1920, altura: 853, autor: 'Fulano', licenca: 'CC BY-SA 4.0', pagina: 'https://commons.wikimedia.org/wiki/File:X.jpg',
 };
 
 const CIDADES = [
@@ -111,4 +113,19 @@ test('partida pronta "Onde Fica Isso?": só rodadas de foto, fixas, para qualque
 test('voz: a foto grava só a revelação (a leitura é uma fala fixa do Zé)', () => {
   const t = trechosDaPergunta(foto(1));
   assert.deepEqual(t, [{ chave: 'q/fo-brasil-001-r', texto: 'Lugar 1: Lençóis, BA!' }]);
+});
+
+test('fotos do banco: guardadas junto com o site, com crédito de autor e licença', () => {
+  const raiz = new URL('../site/', import.meta.url);
+  const banco = ['foto-brasil.json', 'foto-mundo.json']
+    .flatMap((f) => JSON.parse(readFileSync(new URL(`dados/perguntas/${f}`, raiz), 'utf8')));
+  assert.ok(banco.length >= 452, `só ${banco.length} fotos`);
+  assert.equal(new Set(banco.map((q) => q.id)).size, banco.length);
+  for (const q of banco) {
+    for (const c of ['tv', 'cel']) {
+      assert.match(q.imagem[c], /^img\/fotos\/fo-(brasil|mundo)-\d{3}(-cel)?\.webp$/, q.id);
+      assert.ok(existsSync(new URL(q.imagem[c], raiz)), `falta ${q.imagem[c]}`);
+    }
+    assert.ok(q.imagem.licenca && q.imagem.pagina.startsWith('https://commons.wikimedia.org/'), q.id);
+  }
 });

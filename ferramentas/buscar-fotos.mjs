@@ -1,12 +1,14 @@
 // Onde Fica Isso?: monta o banco de fotos a partir de ferramentas/fotos-lugares.json.
 // Para cada lugar acha a foto livre no Wikimedia Commons (a imagem principal do item da
 // Wikidata, ou a do artigo da Wikipédia em inglês), confere a licença e guarda a atribuição.
-// As fotos não são baixadas: a TV e os celulares carregam direto do Commons.
+// Depois rode ferramentas/baixar-fotos.py: ele baixa cada foto, reduz e guarda em
+// site/img/fotos/ (a partida não depende do Commons; "origem" guarda de onde veio).
 //
 // Uso (na raiz do projeto):
-//   node ferramentas/buscar-fotos.mjs            gera site/dados/perguntas/foto-*.json
-//   node ferramentas/buscar-fotos.mjs --conferir  além disso, testa se cada endereço abre
-// Para trocar a foto de um lugar, ponha "arquivo": "Nome no Commons.jpg" no item da lista.
+//   node ferramentas/buscar-fotos.mjs     gera site/dados/perguntas/foto-*.json
+//   python -I ferramentas/baixar-fotos.py baixa e reduz as fotos que faltam
+// Para trocar a foto de um lugar, ponha "arquivo": "Nome no Commons.jpg" no item da lista
+// e apague site/img/fotos/<id>*.webp. O "id" de cada lugar fica fixo na lista.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -16,9 +18,7 @@ const LISTA = join(RAIZ, 'ferramentas', 'fotos-lugares.json');
 const SAIDA = join(RAIZ, 'site', 'dados', 'perguntas');
 const RELATORIO = join(RAIZ, 'ferramentas', 'fotos-relatorio.json');
 const UA = 'QuemSabeSabe/1.0 (jogo de quiz; github.com/xRafaelCosta/quem-sabe-sabe)';
-const LARGURA_TV = 1280;
-const LARGURA_CEL = 500;
-const conferir = process.argv.includes('--conferir');
+const LARGURA_TV = 1920; // Full HD: a TV mostra até 1920x1080
 
 const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -78,6 +78,17 @@ function autorCurto(meta) {
 
 async function principal() {
   const lugares = JSON.parse(readFileSync(LISTA, 'utf8'));
+  // id fixo por lugar (o histórico de perguntas usadas depende dele): os novos ganham o próximo número
+  const maior = {};
+  for (const l of lugares) if (l.id) maior[l.mapa] = Math.max(maior[l.mapa] ?? 0, Number(l.id.split('-').pop()));
+  let novos = 0;
+  for (const l of lugares) {
+    if (l.id) continue;
+    maior[l.mapa] = (maior[l.mapa] ?? 0) + 1;
+    l.id = `fo-${l.mapa}-${String(maior[l.mapa]).padStart(3, '0')}`;
+    novos += 1;
+  }
+  if (novos) writeFileSync(LISTA, `[\n${lugares.map((l) => ` ${JSON.stringify(l)}`).join(',\n')}\n]\n`);
   const problemas = [];
 
   // 1) artigo da Wikipédia em inglês → item da Wikidata e imagem do artigo
@@ -158,10 +169,9 @@ async function principal() {
         const m = original.match(/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/(\w\/\w\w)\/([^/]+)$/);
         return m ? `https://upload.wikimedia.org/wikipedia/commons/thumb/${m[1]}/${m[2]}/${w}px-${m[2]}` : semConsulta(ii.thumburl ?? original);
       };
-      const tv = miniatura(LARGURA_TV);
-      const cel = miniatura(LARGURA_CEL);
+      const origem = miniatura(LARGURA_TV);
       escolhido = {
-        tv, cel,
+        tv: `img/fotos/${l.id}.webp`, cel: `img/fotos/${l.id}-cel.webp`, origem,
         largura: Math.min(ii.width, LARGURA_TV),
         altura: Math.round(ii.height * Math.min(1, LARGURA_TV / ii.width)),
         autor: autorCurto(meta),
@@ -178,32 +188,13 @@ async function principal() {
     }
     const lista = saida[l.mapa];
     lista.push({
-      id: `fo-${l.mapa}-${String(lista.length + 1).padStart(3, '0')}`,
+      id: l.id,
       tipo: 'foto', categoria: l.mapa, dificuldade: l.dificuldade, estilo: l.foto,
       lugar: l.lugar, onde: l.onde, mapa: l.mapa, lat: l.lat, lon: l.lon,
       chave: l.chave,
       imagem: escolhido,
     });
   });
-
-  // 6) confere se as miniaturas abrem (o Commons recusa larguras fora do padrão)
-  if (conferir) {
-    const todas = [...saida.mundo, ...saida.brasil];
-    let falhas = 0;
-    for (const lote of lotes(todas, 1)) {
-      await Promise.all(lote.map(async (q) => {
-        for (const campo of ['tv', 'cel']) {
-          const r = await fetch(q.imagem[campo], { method: 'HEAD', headers: { 'User-Agent': UA } }).catch(() => null);
-          if (!r?.ok) {
-            falhas += 1;
-            problemas.push({ chave: q.chave, motivo: `${campo} não abre (${r?.status ?? 'rede'}): ${q.imagem[campo]}` });
-          }
-        }
-      }));
-      await dormir(1500);
-    }
-    console.log(`conferidas ${todas.length * 2} miniaturas, ${falhas} com problema`);
-  }
 
   for (const mapa of Object.keys(saida)) {
     const linhas = saida[mapa].map((q) => ` ${JSON.stringify(q)}`).join(',\n');
@@ -214,7 +205,7 @@ async function principal() {
     + `${q.imagem.licencaUrl ? `[${q.imagem.licenca}](${q.imagem.licencaUrl})` : q.imagem.licenca} | [${q.imagem.arquivo.replace(/\|/g, '/')}](${q.imagem.pagina}) |`);
   writeFileSync(join(RAIZ, 'docs', 'CREDITOS-FOTOS.md'), `# Créditos das fotos (Onde Fica Isso?)\n\n`
     + 'Todas as fotos são do [Wikimedia Commons](https://commons.wikimedia.org), com licença livre. '
-    + 'O jogo não altera as imagens e mostra o crédito de cada uma na tela. Lista gerada por `ferramentas/buscar-fotos.mjs`.\n\n'
+    + 'As fotos só foram reduzidas e convertidas para WebP (sem outras alterações) e ficam em `site/img/fotos/`; o jogo mostra o crédito de cada uma na tela. Lista gerada por `ferramentas/buscar-fotos.mjs`.\n\n'
     + `| Lugar | Autor | Licença | Arquivo |\n|---|---|---|---|\n${creditos.join('\n')}\n`);
   writeFileSync(RELATORIO, `${JSON.stringify(problemas, null, 1)}\n`);
   console.log(`fotos: mundo ${saida.mundo.length}, brasil ${saida.brasil.length}; sem foto boa: ${problemas.length} (ver ferramentas/fotos-relatorio.json)`);

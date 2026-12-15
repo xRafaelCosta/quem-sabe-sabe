@@ -1,5 +1,5 @@
 {
-  "total": 7679,
+  "total": 7907,
   "arquivos": [
     {
       "nome": "bomba-gerais.json",
@@ -111,11 +111,11 @@
     },
     {
       "nome": "foto-brasil.json",
-      "quantidade": 87
+      "quantidade": 172
     },
     {
       "nome": "foto-mundo.json",
-      "quantidade": 139
+      "quantidade": 282
     },
     {
       "nome": "local-brasil.json",

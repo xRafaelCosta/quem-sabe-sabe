@@ -88,9 +88,10 @@ rodada também entra no sorteio das outras partidas prontas e no Personalizar.
 **Fotos**: só imagens livres do Wikimedia Commons (domínio público, CC0, CC BY, CC BY-SA ou
 Arte Livre), escolhidas por `ferramentas/buscar-fotos.mjs` a partir de
 `ferramentas/fotos-lugares.json` (a imagem principal do lugar na Wikidata, ou a do artigo da
-Wikipédia em inglês; trocas à mão com o campo `arquivo`) e conferidas a olho. Não são
-baixadas para o site: a TV e os celulares carregam a miniatura direto do Commons (TV 1280 px,
-celular 500 px), e a TV já pede as próximas fotos antes de mostrar. Cada foto aparece com o
+Wikipédia em inglês; trocas à mão com o campo `arquivo`) e conferidas a olho. Ficam
+**junto com o site** (`site/img/fotos/`, baixadas e reduzidas por `ferramentas/baixar-fotos.py`):
+WebP em Full HD (até 1920×1080, ou o tamanho original se for menor) para a TV e de 480 px para o celular de quem joga longe, então a partida
+não depende do Commons. A TV já pede as próximas fotos antes de mostrar. Cada foto aparece com o
 crédito "Foto: autor · licença · Wikimedia Commons"; a lista completa fica em
 `docs/CREDITOS-FOTOS.md`. Se uma foto não carregar, a TV avisa e a pergunta segue.
 
