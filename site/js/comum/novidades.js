@@ -130,11 +130,26 @@ function marcarVista() {
 
 const escapar = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-function htmlNota(n) {
-  return `<article class="nota-versao">
-    <h3>${escapar(n.titulo)}</h3>
+/** "2026-12-20-2" -> "20/12/2026" */
+function dataDaNota(id) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(id || '');
+  return m ? `${m[3]}/${m[2]}/${m[1]}` : '';
+}
+
+function htmlNota(n, nova) {
+  const data = dataDaNota(n.id);
+  return `<article class="nota-versao${nova ? ' nota-nova' : ''}">
+    <h3>${nova ? '<span class="nota-selo">Novo</span> ' : ''}${escapar(n.titulo)}${data ? ` <span class="nota-data">${data}</span>` : ''}</h3>
     ${n.secoes.map((s) => `<section><h4>${escapar(s.titulo)}</h4><ul>${s.itens.map((i) => `<li>${escapar(i)}</li>`).join('')}</ul></section>`).join('')}
   </article>`;
+}
+
+/** Quantas notas do topo este aparelho ainda não viu (0 = viu tudo). */
+function quantasNovas() {
+  const vista = lerVista();
+  if (!vista) return 1;
+  const i = NOVIDADES.findIndex((n) => n.id === vista);
+  return i < 0 ? 1 : i;
 }
 
 /**
@@ -143,13 +158,20 @@ function htmlNota(n) {
  */
 export function mostrarNovidades({ todas = false, aoFechar } = {}) {
   if (document.querySelector('.novidades-fundo')) return;
-  const notas = todas ? NOVIDADES : NOVIDADES.slice(0, 1);
+  // sempre o histórico inteiro, da versão mais nova para a mais antiga; o que este aparelho
+  // ainda não viu ganha o selo "Novo" e vem antes da faixa "Atualizações anteriores"
+  const novas = todas ? 0 : quantasNovas();
+  const notas = NOVIDADES.map((n, i) => htmlNota(n, i < novas));
+  const lista = novas > 0 && novas < notas.length
+    ? notas.slice(0, novas).join('') + '<p class="nota-divisa">Atualizações anteriores</p>' + notas.slice(novas).join('')
+    : notas.join('');
   const voltarFoco = document.activeElement;
   const fundo = document.createElement('div');
   fundo.className = 'novidades-fundo';
   fundo.innerHTML = `<div class="novidades-caixa" role="dialog" aria-modal="true" aria-labelledby="novidades-titulo">
     <h2 id="novidades-titulo">${todas ? 'Novidades' : '🎉 O jogo foi atualizado!'}</h2>
-    <div class="novidades-lista">${notas.map(htmlNota).join('')}</div>
+    <div class="novidades-lista" tabindex="-1">${lista}</div>
+    <p class="novidades-dica">Role para ver o histórico de atualizações ▼</p>
     <button class="botao novidades-ok">Bora jogar!</button>
   </div>`;
   const fechar = () => {
@@ -160,16 +182,24 @@ export function mostrarNovidades({ todas = false, aoFechar } = {}) {
     aoFechar?.();
   };
   // controle da TV: Voltar/Esc fecha; setas rolam a lista; o OK aperta o botão (que fica com o foco)
-  const lista = () => fundo.querySelector('.novidades-lista');
+  const caixaLista = () => fundo.querySelector('.novidades-lista');
   function tecla(e) {
     if (['Escape', 'Backspace', 'GoBack', 'BrowserBack'].includes(e.key)) { e.preventDefault(); e.stopPropagation(); fechar(); }
-    else if (e.key === 'ArrowDown') { e.preventDefault(); lista().scrollBy({ top: 120 }); }
-    else if (e.key === 'ArrowUp') { e.preventDefault(); lista().scrollBy({ top: -120 }); }
+    else if (e.key === 'ArrowDown') { e.preventDefault(); caixaLista().scrollBy({ top: 160, behavior: 'smooth' }); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); caixaLista().scrollBy({ top: -160, behavior: 'smooth' }); }
   }
   window.addEventListener('keydown', tecla, true);
   fundo.addEventListener('click', (e) => { if (e.target === fundo) fechar(); });
   fundo.querySelector('.novidades-ok').addEventListener('click', fechar);
   document.body.appendChild(fundo);
+  // a dica some quando a lista cabe inteira ou quando a pessoa chega ao fim
+  const dica = fundo.querySelector('.novidades-dica');
+  const atualizarDica = () => {
+    const l = caixaLista();
+    dica.hidden = l.scrollHeight <= l.clientHeight + 4 || l.scrollTop + l.clientHeight >= l.scrollHeight - 8;
+  };
+  caixaLista().addEventListener('scroll', atualizarDica, { passive: true });
+  atualizarDica();
   fundo.querySelector('.novidades-ok').focus();
 }
 

@@ -779,7 +779,16 @@ body.modo-celular { min-height: 100dvh; font-size: 17px; }
 .novidades-fundo { position: fixed; inset: 0; z-index: 9000; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(10, 4, 28, .78); backdrop-filter: blur(4px); animation: novidades-entra .25s ease-out; }
 .novidades-caixa { width: min(760px, 100%); max-height: 92vh; display: flex; flex-direction: column; gap: 14px; padding: clamp(18px, 3vw, 34px); border-radius: 24px; background: linear-gradient(160deg, #2b1066, #1b0a3c); box-shadow: 0 20px 60px rgba(0,0,0,.6), 0 0 0 3px rgba(255, 214, 0, .55); color: #fff; text-align: left; }
 .novidades-caixa h2 { margin: 0; text-align: center; font-size: clamp(24px, 3.2vw, 42px); color: #ffd600; }
-.novidades-lista { overflow-y: auto; padding-right: 6px; font-size: clamp(15px, 1.7vw, 22px); line-height: 1.35; }
+.novidades-lista { overflow-y: auto; padding-right: 10px; font-size: clamp(15px, 1.7vw, 22px); line-height: 1.35; scrollbar-width: thin; scrollbar-color: #ffd600 rgba(255,255,255,.12); }
+.novidades-lista::-webkit-scrollbar { width: 10px; }
+.novidades-lista::-webkit-scrollbar-track { background: rgba(255,255,255,.12); border-radius: 10px; }
+.novidades-lista::-webkit-scrollbar-thumb { background: #ffd600; border-radius: 10px; }
+.nota-data { font-weight: 400; font-size: .85em; opacity: .8; white-space: nowrap; }
+.nota-selo { display: inline-block; padding: .05em .5em; border-radius: 999px; background: #ffd600; color: #2b1066; font-size: .8em; font-weight: 800; vertical-align: middle; }
+.nota-nova h3 { opacity: 1; color: #ffd600; }
+.nota-divisa { margin: 22px 0 0; padding-top: 12px; border-top: 2px dashed rgba(255, 214, 0, .5); text-align: center; font-weight: 700; color: #ffd600; opacity: .85; }
+.nota-divisa + .nota-versao { border-top: 0; margin-top: 10px; padding-top: 0; }
+.novidades-dica { margin: -6px 0 0; text-align: center; font-size: clamp(13px, 1.4vw, 18px); opacity: .7; }
 .nota-versao h3 { margin: 0 0 6px; font-size: 1em; opacity: .7; font-weight: 700; }
 .nota-versao + .nota-versao { margin-top: 18px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.18); }
 .nota-versao h4 { margin: 12px 0 4px; font-size: 1.1em; }
