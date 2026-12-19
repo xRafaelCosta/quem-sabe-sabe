@@ -765,5 +765,437 @@
   "dificuldade": "media",
   "afirmacao": "Lionel Messi nasceu em Rosário, na Argentina.",
   "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-091",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O Brasil é o único país que jogou todas as Copas do Mundo masculinas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-092",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "Os cartões amarelo e vermelho foram criados para a Copa do Mundo de 1986.",
+  "verdadeiro": false,
+  "explicacao": "Os cartões estrearam na Copa de 1970, no México."
+ },
+ {
+  "id": "vf-esportes-093",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "No futebol, um gol pode ser marcado diretamente de um tiro de meta.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-094",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O árbitro pode mostrar cartão vermelho a um jogador que está no banco de reservas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-095",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O Santos de Pelé foi campeão mundial de clubes uma única vez.",
+  "verdadeiro": false,
+  "explicacao": "O Santos foi bicampeão mundial, em 1962 e 1963."
+ },
+ {
+  "id": "vf-esportes-096",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O Athletico Paranaense já foi campeão da Libertadores.",
+  "verdadeiro": false,
+  "explicacao": "Foi vice em 2005 e 2022, mas nunca levou o título."
+ },
+ {
+  "id": "vf-esportes-097",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "A regra do gol fora de casa deixou de valer na Champions League em 2021.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-098",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "A brasileira Formiga disputou apenas três Copas do Mundo.",
+  "verdadeiro": false,
+  "explicacao": "Formiga disputou sete Copas, de 1995 a 2019."
+ },
+ {
+  "id": "vf-esportes-099",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "A seleção feminina do Brasil já foi campeã olímpica de futebol.",
+  "verdadeiro": false,
+  "explicacao": "O Brasil tem só pratas olímpicas, em 2004, 2008 e 2024."
+ },
+ {
+  "id": "vf-esportes-100",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro gol da história das Copas foi marcado por um brasileiro.",
+  "verdadeiro": false,
+  "explicacao": "Foi do francês Lucien Laurent, em 1930."
+ },
+ {
+  "id": "vf-esportes-101",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O Cruzeiro foi campeão da Libertadores em 1976 e em 1997.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-102",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "A Copa de 1950 foi a primeira disputada depois da Segunda Guerra Mundial.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-103",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O Brasil nunca foi eliminado na primeira fase de uma Copa do Mundo.",
+  "verdadeiro": false,
+  "explicacao": "Em 1966, na Inglaterra, o Brasil caiu ainda na primeira fase."
+ },
+ {
+  "id": "vf-esportes-104",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Zidane foi expulso na final da Copa de 2006, na última partida da carreira.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-105",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "A Alemanha tem quatro títulos mundiais de futebol masculino.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-106",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O Brasil já sediou a Copa do Mundo masculina duas vezes: em 1950 e em 2014.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-107",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "A Argentina venceu o Brasil na final da Copa América de 2021, no Maracanã.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-108",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "A Copa do Mundo de 2022 foi disputada em novembro e dezembro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-109",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "A Itália ficou fora das Copas de 2018 e de 2022.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-110",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "A final da Copa do Mundo de 2022 foi decidida nos pênaltis.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-111",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O Santos foi campeão da Libertadores de 2011, com Neymar no time.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-112",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "A Premier League é disputada por 22 clubes.",
+  "verdadeiro": false,
+  "explicacao": "A Premier League tem 20 clubes."
+ },
+ {
+  "id": "vf-esportes-113",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O Brasil perdeu a final da Copa de 1998 para a Itália.",
+  "verdadeiro": false,
+  "explicacao": "O Brasil perdeu a final de 1998 para a França, por 3 a 0."
+ },
+ {
+  "id": "vf-esportes-114",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O Barcelona venceu a Champions League de 2015 batendo o Bayern na final.",
+  "verdadeiro": false,
+  "explicacao": "A final de 2015 foi contra a Juventus, vencida por 3 a 1."
+ },
+ {
+  "id": "vf-esportes-115",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O Palmeiras ganhou o Mundial de Clubes da Fifa em 2021.",
+  "verdadeiro": false,
+  "explicacao": "O Palmeiras perdeu a final de 2021 para o Chelsea."
+ },
+ {
+  "id": "vf-esportes-116",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Cristiano Ronaldo nunca jogou no futebol italiano.",
+  "verdadeiro": false,
+  "explicacao": "Cristiano Ronaldo jogou na Juventus de 2018 a 2021."
+ },
+ {
+  "id": "vf-esportes-117",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "Michael Schumacher ganhou todos os seus títulos mundiais de Fórmula 1 pela Ferrari.",
+  "verdadeiro": false,
+  "explicacao": "Dois títulos vieram pela Benetton, em 1994 e 1995; os outros cinco, pela Ferrari."
+ },
+ {
+  "id": "vf-esportes-118",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O karatê estreou nos Jogos Olímpicos em Paris 2024.",
+  "verdadeiro": false,
+  "explicacao": "A estreia foi em Tóquio, disputada em 2021; em Paris 2024 o esporte ficou de fora."
+ },
+ {
+  "id": "vf-esportes-119",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O surfe fez sua estreia nos Jogos Olímpicos em Paris 2024.",
+  "verdadeiro": false,
+  "explicacao": "A estreia foi em Tóquio, em 2021, com ouro do brasileiro Ítalo Ferreira."
+ },
+ {
+  "id": "vf-esportes-120",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "Os Jogos Olímpicos de 1980 foram disputados em Montreal.",
+  "verdadeiro": false,
+  "explicacao": "Foram em Moscou; Montreal sediou os Jogos de 1976."
+ },
+ {
+  "id": "vf-esportes-121",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O Brasil nunca ganhou medalha de ouro olímpica no boxe.",
+  "verdadeiro": false,
+  "explicacao": "Robson Conceição ganhou o ouro no Rio 2016."
+ },
+ {
+  "id": "vf-esportes-122",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O Grande Prêmio do Brasil de Fórmula 1 sempre foi disputado em Interlagos.",
+  "verdadeiro": false,
+  "explicacao": "O Rio de Janeiro, no autódromo de Jacarepaguá, recebeu a corrida em 1978 e de 1981 a 1989."
+ },
+ {
+  "id": "vf-esportes-123",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "Roger Federer venceu Roland Garros uma única vez, em 2009.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-124",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "A seleção masculina de basquete do Brasil já foi campeã mundial.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-125",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "A seleção brasileira feminina de handebol foi campeã mundial em 2013.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-126",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "Mike Tyson perdeu o título dos pesados para Buster Douglas, em 1990, em Tóquio.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-127",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O judô estreou nos Jogos Olímpicos em Tóquio, em 1964.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-128",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro ouro olímpico do Brasil veio do tiro, em 1920.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-129",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "Até 2024, o Brasil nunca tinha ganhado medalha nos Jogos Olímpicos de Inverno.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-130",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Rafael Nadal nasceu em Barcelona.",
+  "verdadeiro": false,
+  "explicacao": "Ele nasceu em Manacor, na ilha de Maiorca."
+ },
+ {
+  "id": "vf-esportes-131",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Novak Djokovic é croata.",
+  "verdadeiro": false,
+  "explicacao": "Djokovic é sérvio."
+ },
+ {
+  "id": "vf-esportes-132",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Max Verstappen é um piloto alemão.",
+  "verdadeiro": false,
+  "explicacao": "Ele é holandês, embora tenha nascido na Bélgica."
+ },
+ {
+  "id": "vf-esportes-133",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O Brasil nunca teve um campeão mundial de surfe.",
+  "verdadeiro": false,
+  "explicacao": "Gabriel Medina foi campeão em 2014, 2018 e 2021, entre outros brasileiros."
+ },
+ {
+  "id": "vf-esportes-134",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O Super Bowl é decidido em uma série de sete jogos.",
+  "verdadeiro": false,
+  "explicacao": "A final da liga de futebol americano é disputada em jogo único."
+ },
+ {
+  "id": "vf-esportes-135",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Os Jogos de Inverno e os de Verão sempre acontecem no mesmo ano.",
+  "verdadeiro": false,
+  "explicacao": "Desde 1994, eles são alternados, com um intervalo de dois anos."
+ },
+ {
+  "id": "vf-esportes-136",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Os Jogos Olímpicos modernos foram idealizados pelo francês Pierre de Coubertin.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-137",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O breaking, o break dance, foi esporte olímpico em Paris 2024.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-138",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Michael Jordan jogou beisebol profissional, nas ligas menores, em 1994.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-139",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O Rio de Janeiro sediou os Jogos Pan-Americanos de 2007.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-140",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Ana Patrícia e Duda ganharam o ouro do vôlei de praia em Paris 2024.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-141",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Rayssa Leal ganhou a medalha de bronze no skate street em Paris 2024.",
+  "verdadeiro": true
  }
 ]

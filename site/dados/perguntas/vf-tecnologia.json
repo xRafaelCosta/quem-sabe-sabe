@@ -671,5 +671,447 @@
   "afirmacao": "Um megabyte é maior que um gigabyte.",
   "verdadeiro": false,
   "explicacao": "Um gigabyte equivale a cerca de mil megabytes."
+ },
+ {
+  "id": "vf-tecnologia-080",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O transistor foi inventado antes da lâmpada elétrica.",
+  "verdadeiro": false,
+  "explicacao": "A lâmpada é do fim do século 19; o transistor só surgiu em 1947."
+ },
+ {
+  "id": "vf-tecnologia-081",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "As primeiras lâmpadas de Edison usavam um filamento de carbono.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-082",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro cabo telegráfico entre a Europa e a América foi instalado ainda no século 19.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-083",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O código binário, de zeros e uns, só foi inventado com os computadores do século 20.",
+  "verdadeiro": false,
+  "explicacao": "O matemático Leibniz já descrevia o sistema binário em 1703."
+ },
+ {
+  "id": "vf-tecnologia-084",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "Os primeiros computadores eletrônicos usavam válvulas, e não transistores.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-085",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O GPS foi criado originalmente para os celulares.",
+  "verdadeiro": false,
+  "explicacao": "Foi criado para uso militar pelos Estados Unidos, décadas antes dos celulares."
+ },
+ {
+  "id": "vf-tecnologia-086",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O fax foi inventado antes do telefone.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-087",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "Já existiam carros elétricos no século 19.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-088",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "Wi-Fi é a abreviação oficial de Wireless Fidelity.",
+  "verdadeiro": false,
+  "explicacao": "Wi-Fi é só um nome comercial; a própria Wi-Fi Alliance admite que não é sigla de nada."
+ },
+ {
+  "id": "vf-tecnologia-089",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A Netflix foi criada antes do YouTube.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-090",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Senhas longas costumam ser mais seguras que senhas curtas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-091",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Os sistemas de inteligência artificial aprendem a partir de grandes quantidades de dados.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-092",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O Orkut teve no Brasil uma de suas maiores comunidades de usuários.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-093",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O Pong foi o primeiro videogame lançado pela Nintendo.",
+  "verdadeiro": false,
+  "explicacao": "O Pong foi criado pela Atari, em 1972."
+ },
+ {
+  "id": "vf-tecnologia-094",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O Bitcoin é emitido pelo Banco Central dos Estados Unidos.",
+  "verdadeiro": false,
+  "explicacao": "Não existe banco central por trás: a rede funciona de forma descentralizada."
+ },
+ {
+  "id": "vf-tecnologia-095",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Abrir uma aba anônima do navegador esconde tudo o que você faz da internet.",
+  "verdadeiro": false,
+  "explicacao": "Ela só evita guardar o histórico no aparelho; sites e provedores ainda veem o acesso."
+ },
+ {
+  "id": "vf-tecnologia-096",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Um pen drive precisa de bateria para guardar os dados.",
+  "verdadeiro": false,
+  "explicacao": "Ele usa memória flash, que mantém os dados mesmo sem energia."
+ },
+ {
+  "id": "vf-tecnologia-097",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Compactar um arquivo em ZIP aumenta o tamanho dele.",
+  "verdadeiro": false,
+  "explicacao": "O ZIP serve justamente para reduzir o tamanho do arquivo."
+ },
+ {
+  "id": "vf-tecnologia-098",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "A palavra robô vem de uma peça de teatro escrita por um autor tcheco.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-099",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O Pac-Man foi inspirado, segundo seu criador, em uma pizza com uma fatia faltando.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-100",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O Gmail foi lançado em 1º de abril, e muita gente achou que era uma pegadinha.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-101",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "Todos os supercomputadores mais potentes do mundo usam o sistema Linux.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-102",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O WhatsApp foi criado por ex-funcionários do Google.",
+  "verdadeiro": false,
+  "explicacao": "Seus criadores, Brian Acton e Jan Koum, vieram do Yahoo."
+ },
+ {
+  "id": "vf-tecnologia-103",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "A Tesla foi fundada pelo próprio Elon Musk, que a criou do zero.",
+  "verdadeiro": false,
+  "explicacao": "Ela foi fundada por Martin Eberhard e Marc Tarpenning; Musk entrou depois, como investidor, e só mais tarde passou a ser chamado de cofundador."
+ },
+ {
+  "id": "vf-tecnologia-104",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O Skype foi criado pela Microsoft.",
+  "verdadeiro": false,
+  "explicacao": "Foi criado por Niklas Zennström e Janus Friis e comprado pela Microsoft em 2011."
+ },
+ {
+  "id": "vf-tecnologia-105",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro navegador da web, criado por Tim Berners-Lee, chamava-se Netscape.",
+  "verdadeiro": false,
+  "explicacao": "Chamava-se WorldWideWeb; o Netscape surgiu anos depois."
+ },
+ {
+  "id": "vf-tecnologia-106",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O YouTube foi comprado pelo Google em 2006, apenas um ano depois de ser criado.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-107",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O Spotify pertence à Apple.",
+  "verdadeiro": false,
+  "explicacao": "O Spotify é uma empresa sueca independente."
+ },
+ {
+  "id": "vf-tecnologia-108",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O ChatGPT foi criado pelo Google.",
+  "verdadeiro": false,
+  "explicacao": "Foi criado pela OpenAI."
+ },
+ {
+  "id": "vf-tecnologia-109",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O iPhone foi lançado antes do primeiro celular com Android.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-110",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O Brasil tem mais linhas de celular ativas do que habitantes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-111",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A Wikipédia é mantida por doações e não mostra anúncios.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-112",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Usar a mesma senha em todos os sites é uma prática segura.",
+  "verdadeiro": false,
+  "explicacao": "Se vazar em um site, todas as outras contas ficam expostas."
+ },
+ {
+  "id": "vf-tecnologia-113",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O Uber começou como um aplicativo de entrega de comida.",
+  "verdadeiro": false,
+  "explicacao": "Nasceu como serviço de carros particulares com motorista; a comida veio depois."
+ },
+ {
+  "id": "vf-tecnologia-114",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Quando o primeiro iPhone foi lançado, em 2007, a App Store ainda não existia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-115",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "ELIZA, um programa dos anos 1960, já simulava uma conversa com um psicólogo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-116",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro robô industrial, o Unimate, começou a trabalhar numa fábrica de carros em 1961.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-117",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "Quem tem um bom antivírus fica protegido até dos golpes em que a própria pessoa entrega a senha.",
+  "verdadeiro": false,
+  "explicacao": "Nesses golpes de engenharia social, o antivírus não ajuda: o erro é humano."
+ },
+ {
+  "id": "vf-tecnologia-118",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "A TV digital brasileira é baseada no padrão americano.",
+  "verdadeiro": false,
+  "explicacao": "Ela é baseada no padrão japonês, com adaptações feitas no Brasil."
+ },
+ {
+  "id": "vf-tecnologia-119",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "A primeira ligação de celular da história foi feita em 1973, por um engenheiro da Motorola.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-120",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O GPS funciona porque o celular envia sinais para os satélites, que descobrem onde ele está.",
+  "verdadeiro": false,
+  "explicacao": "Os satélites é que enviam sinais, e o aparelho calcula a própria posição."
+ },
+ {
+  "id": "vf-tecnologia-121",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O Centro de Lançamento de Alcântara fica perto da linha do Equador, o que ajuda a economizar combustível dos foguetes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-122",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O iPhone foi o primeiro celular do mundo com câmera.",
+  "verdadeiro": false,
+  "explicacao": "Já havia celulares com câmera desde o ano 2000."
+ },
+ {
+  "id": "vf-tecnologia-123",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Os modelos de IA, como o ChatGPT, nunca erram nem inventam informações.",
+  "verdadeiro": false,
+  "explicacao": "Eles podem inventar respostas que parecem corretas, os chamados erros de alucinação."
+ },
+ {
+  "id": "vf-tecnologia-124",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Redes de Wi-Fi públicas e sem senha são tão seguras quanto a rede da sua casa.",
+  "verdadeiro": false,
+  "explicacao": "Em redes abertas, outras pessoas podem tentar interceptar os dados."
+ },
+ {
+  "id": "vf-tecnologia-125",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A Copa do Mundo de 1970 foi a primeira transmitida ao vivo em cores.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-126",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "As antigas TVs de tubo mostravam a imagem com pixels de LED.",
+  "verdadeiro": false,
+  "explicacao": "As TVs de tubo usavam um feixe de elétrons que acendia a tela."
+ },
+ {
+  "id": "vf-tecnologia-127",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O sistema GPS americano pode ser usado de graça por qualquer pessoa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-128",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Já existem cirurgias feitas com braços robóticos controlados por médicos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-129",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A senha 123456 costuma aparecer entre as mais usadas do mundo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-130",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O SMS surgiu depois do WhatsApp.",
+  "verdadeiro": false,
+  "explicacao": "A primeira mensagem de texto de celular foi enviada em 1992, muito antes do WhatsApp."
+ },
+ {
+  "id": "vf-tecnologia-131",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Todo robô tem formato de gente.",
+  "verdadeiro": false,
+  "explicacao": "A maioria é de braços mecânicos de fábrica, aspiradores e outras formas."
  }
 ]

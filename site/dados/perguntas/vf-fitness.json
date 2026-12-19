@@ -636,5 +636,353 @@
   "afirmacao": "A maratona tem exatamente 40 quilômetros.",
   "verdadeiro": false,
   "explicacao": "A maratona tem 42,195 quilômetros."
+ },
+ {
+  "id": "vf-fitness-076",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "Na esteira, uma inclinação de 1% ajuda a imitar o gasto de energia da corrida ao ar livre.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-077",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "A OMS recomenda treino de força ao menos dois dias por semana para adultos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-078",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "O IMC não diferencia massa muscular de gordura.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-079",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "A partir dos 30 anos, a massa muscular tende a diminuir em quem não treina.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-080",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "Ter mais massa muscular aumenta um pouco o gasto de energia em repouso.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-081",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "A dor muscular tardia é sinal obrigatório de que o treino foi eficiente.",
+  "verdadeiro": false,
+  "explicacao": "Pode-se evoluir bem no treino sem sentir dor no dia seguinte."
+ },
+ {
+  "id": "vf-fitness-082",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "Agachar fundo sempre faz mal aos joelhos de pessoas saudáveis.",
+  "verdadeiro": false,
+  "explicacao": "Com boa técnica, o agachamento profundo é seguro para joelhos saudáveis."
+ },
+ {
+  "id": "vf-fitness-083",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "A cafeína é uma substância proibida pela Agência Mundial Antidoping.",
+  "verdadeiro": false,
+  "explicacao": "A cafeína saiu da lista de proibidas em 2004."
+ },
+ {
+  "id": "vf-fitness-084",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "Um tiro de 100 metros usa principalmente o sistema de energia que depende de oxigênio.",
+  "verdadeiro": false,
+  "explicacao": "O tiro curto usa sobretudo o sistema anaeróbico, sem depender do oxigênio."
+ },
+ {
+  "id": "vf-fitness-085",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "A maratona tem a mesma distância desde os primeiros Jogos Olímpicos modernos, em 1896.",
+  "verdadeiro": false,
+  "explicacao": "A distância variou e só foi fixada em 42,195 km em 1921."
+ },
+ {
+  "id": "vf-fitness-086",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "A cafeína pode melhorar o desempenho em exercícios de resistência.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-087",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "O supino trabalha o peitoral e também o tríceps.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-088",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "Atletas de resistência costumam ter frequência cardíaca de repouso mais baixa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-089",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "Idosos podem fazer treino de força, com orientação.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-090",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "A pele produz vitamina D quando recebe sol.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-091",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "Mulheres que treinam força ficam automaticamente masculinizadas.",
+  "verdadeiro": false,
+  "explicacao": "Mulheres têm bem menos testosterona e não ganham massa de forma exagerada."
+ },
+ {
+  "id": "vf-fitness-092",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "Alongar os braços substitui o aquecimento antes do treino.",
+  "verdadeiro": false,
+  "explicacao": "O alongamento não aquece o corpo; o aquecimento eleva a temperatura e a circulação."
+ },
+ {
+  "id": "vf-fitness-093",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "O pilates trabalha só o abdômen.",
+  "verdadeiro": false,
+  "explicacao": "O pilates trabalha o corpo todo, com foco no centro do tronco."
+ },
+ {
+  "id": "vf-fitness-094",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "O supino inclinado trabalha mais a parte inferior do peitoral.",
+  "verdadeiro": false,
+  "explicacao": "O supino inclinado enfatiza a parte superior do peitoral."
+ },
+ {
+  "id": "vf-fitness-095",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "Tirar um dia de descanso por semana atrapalha os ganhos de músculo.",
+  "verdadeiro": false,
+  "explicacao": "O descanso é quando o músculo se recupera e cresce."
+ },
+ {
+  "id": "vf-fitness-096",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "Na yoga, a palavra asana significa postura.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-097",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "A Corrida de São Silvestre é disputada desde 1925.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-098",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "A yoga foi reconhecida pela Unesco como patrimônio cultural imaterial da humanidade.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-099",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "Treinar com cargas leves pode gerar hipertrofia, se as séries chegarem perto da falha.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-100",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "Quem corre a cinco minutos por quilômetro mantém uma velocidade de 12 km/h.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-101",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "Beber água demais numa maratona pode causar excesso de sódio no sangue.",
+  "verdadeiro": false,
+  "explicacao": "Causa falta de sódio no sangue, condição chamada de hiponatremia."
+ },
+ {
+  "id": "vf-fitness-102",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "A Zumba surgiu nos anos 1960.",
+  "verdadeiro": false,
+  "explicacao": "Foi criada nos anos 1990 pelo colombiano Beto Pérez."
+ },
+ {
+  "id": "vf-fitness-103",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "A maratona de Berlim é famosa pelo percurso montanhoso.",
+  "verdadeiro": false,
+  "explicacao": "O percurso é plano, e por isso ali caem muitos recordes mundiais."
+ },
+ {
+  "id": "vf-fitness-104",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "A Maratona de Nova York é disputada em abril.",
+  "verdadeiro": false,
+  "explicacao": "Ela acontece no início de novembro."
+ },
+ {
+  "id": "vf-fitness-105",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "O CrossFit surgiu nos anos 1980.",
+  "verdadeiro": false,
+  "explicacao": "Foi criado por Greg Glassman, entre os anos 1990 e 2000."
+ },
+ {
+  "id": "vf-fitness-106",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "No jargão dos corredores, PR é o recorde pessoal.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-107",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "A caminhada rápida conta como atividade aeróbica de intensidade moderada.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-108",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "A hidratação continua importante depois do treino.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-109",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "O agachamento pode ser feito só com o peso do corpo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-110",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "O tênis de corrida perde amortecimento com o uso e deve ser trocado.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-111",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "A proteína ajuda na recuperação dos músculos depois do treino.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-112",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "Quem faz yoga precisa ser muito flexível para começar.",
+  "verdadeiro": false,
+  "explicacao": "A yoga é para todos, e a flexibilidade vem com a prática."
+ },
+ {
+  "id": "vf-fitness-113",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "Comer carboidrato à noite engorda automaticamente.",
+  "verdadeiro": false,
+  "explicacao": "O que pesa é o total de calorias do dia, não o horário."
+ },
+ {
+  "id": "vf-fitness-114",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "O crossfit é feito apenas com levantamento de peso, sem correr nem remar.",
+  "verdadeiro": false,
+  "explicacao": "O treino mistura levantamento, ginástica e exercícios cardio, como corrida e remo."
+ },
+ {
+  "id": "vf-fitness-115",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "O pilates é um exercício só para mulheres.",
+  "verdadeiro": false,
+  "explicacao": "Foi criado por um homem, Joseph Pilates, e serve a qualquer pessoa."
+ },
+ {
+  "id": "vf-fitness-116",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "Suplementos podem substituir as refeições do dia a dia.",
+  "verdadeiro": false,
+  "explicacao": "Eles só complementam a alimentação; não substituem comida de verdade."
  }
 ]

@@ -1,5 +1,5 @@
 {
-  "total": 10327,
+  "total": 11228,
   "arquivos": [
     {
       "nome": "bomba-gerais.json",
@@ -155,11 +155,11 @@
     },
     {
       "nome": "multipla-brasil.json",
-      "quantidade": 172
+      "quantidade": 218
     },
     {
       "nome": "multipla-ciencia.json",
-      "quantidade": 155
+      "quantidade": 241
     },
     {
       "nome": "multipla-comida.json",
@@ -167,7 +167,7 @@
     },
     {
       "nome": "multipla-corpo.json",
-      "quantidade": 125
+      "quantidade": 196
     },
     {
       "nome": "multipla-cultura-pop.json",
@@ -179,15 +179,15 @@
     },
     {
       "nome": "multipla-esportes.json",
-      "quantidade": 172
+      "quantidade": 256
     },
     {
       "nome": "multipla-fitness.json",
-      "quantidade": 138
+      "quantidade": 204
     },
     {
       "nome": "multipla-folclore.json",
-      "quantidade": 137
+      "quantidade": 174
     },
     {
       "nome": "multipla-gerais.json",
@@ -195,7 +195,7 @@
     },
     {
       "nome": "multipla-historia.json",
-      "quantidade": 137
+      "quantidade": 174
     },
     {
       "nome": "multipla-infantil.json",
@@ -207,7 +207,7 @@
     },
     {
       "nome": "multipla-mundo.json",
-      "quantidade": 172
+      "quantidade": 218
     },
     {
       "nome": "multipla-musica.json",
@@ -223,7 +223,7 @@
     },
     {
       "nome": "multipla-tecnologia.json",
-      "quantidade": 155
+      "quantidade": 241
     },
     {
       "nome": "ordenar-animais.json",
@@ -435,11 +435,11 @@
     },
     {
       "nome": "vf-brasil.json",
-      "quantidade": 89
+      "quantidade": 117
     },
     {
       "nome": "vf-ciencia.json",
-      "quantidade": 79
+      "quantidade": 131
     },
     {
       "nome": "vf-comida.json",
@@ -447,7 +447,7 @@
     },
     {
       "nome": "vf-corpo.json",
-      "quantidade": 67
+      "quantidade": 113
     },
     {
       "nome": "vf-cultura-pop.json",
@@ -459,15 +459,15 @@
     },
     {
       "nome": "vf-esportes.json",
-      "quantidade": 90
+      "quantidade": 141
     },
     {
       "nome": "vf-fitness.json",
-      "quantidade": 75
+      "quantidade": 116
     },
     {
       "nome": "vf-folclore.json",
-      "quantidade": 73
+      "quantidade": 95
     },
     {
       "nome": "vf-gerais.json",
@@ -475,7 +475,7 @@
     },
     {
       "nome": "vf-historia.json",
-      "quantidade": 73
+      "quantidade": 95
     },
     {
       "nome": "vf-infantil.json",
@@ -487,7 +487,7 @@
     },
     {
       "nome": "vf-mundo.json",
-      "quantidade": 90
+      "quantidade": 118
     },
     {
       "nome": "vf-musica.json",
@@ -503,7 +503,7 @@
     },
     {
       "nome": "vf-tecnologia.json",
-      "quantidade": 79
+      "quantidade": 131
     }
   ]
 }

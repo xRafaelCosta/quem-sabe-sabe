@@ -765,5 +765,243 @@
   "afirmacao": "A Espanha faz fronteira terrestre com a Itália.",
   "verdadeiro": false,
   "explicacao": "Entre as duas fica a França."
+ },
+ {
+  "id": "vf-mundo-091",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Cazaquistão é o maior país do mundo sem litoral.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-092",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Nova Zelândia foi o primeiro país a dar direito de voto às mulheres, em 1893.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-093",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "Papua Nova Guiné tem mais de oitocentas línguas faladas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-094",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Equador usa o dólar americano como moeda oficial.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-095",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O rio Mekong nasce na Tailândia.",
+  "verdadeiro": false,
+  "explicacao": "Nasce no planalto do Tibete, na China."
+ },
+ {
+  "id": "vf-mundo-096",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Austrália é maior que o Brasil em área.",
+  "verdadeiro": false,
+  "explicacao": "O Brasil tem cerca de 8,5 milhões de km², contra 7,7 milhões da Austrália."
+ },
+ {
+  "id": "vf-mundo-097",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Butão é uma república, sem rei.",
+  "verdadeiro": false,
+  "explicacao": "O Butão é uma monarquia, com um rei."
+ },
+ {
+  "id": "vf-mundo-098",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Colômbia é banhada apenas pelo Oceano Pacífico.",
+  "verdadeiro": false,
+  "explicacao": "Tem costa no Caribe, no Atlântico, e no Pacífico."
+ },
+ {
+  "id": "vf-mundo-099",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A Tasmânia é um estado da Austrália.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-100",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Salto Ángel, a maior queda-d'água do mundo, fica na Venezuela.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-101",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Camboja é uma monarquia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-102",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "Lhasa, a capital do Tibete, fica na Índia.",
+  "verdadeiro": false,
+  "explicacao": "Fica na China."
+ },
+ {
+  "id": "vf-mundo-103",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "Singapura é uma ilha que faz parte da Malásia.",
+  "verdadeiro": false,
+  "explicacao": "É um país independente desde 1965."
+ },
+ {
+  "id": "vf-mundo-104",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Uruguai faz fronteira com a Argentina e o Chile.",
+  "verdadeiro": false,
+  "explicacao": "Faz fronteira com a Argentina e o Brasil."
+ },
+ {
+  "id": "vf-mundo-105",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Alasca não faz fronteira terrestre com nenhum outro estado americano.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-106",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Quênia foi colônia francesa.",
+  "verdadeiro": false,
+  "explicacao": "Foi colônia britânica."
+ },
+ {
+  "id": "vf-mundo-107",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Libéria foi fundada por ex-escravizados vindos dos Estados Unidos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-108",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Canal de Suez foi construído por uma companhia britânica.",
+  "verdadeiro": false,
+  "explicacao": "Foi aberto em 1869 por uma companhia francesa, de Ferdinand de Lesseps."
+ },
+ {
+  "id": "vf-mundo-109",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Sudão do Sul é o país mais novo do mundo, independente desde 2011.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-110",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Canadá é banhado pelos oceanos Atlântico, Pacífico e Índico.",
+  "verdadeiro": false,
+  "explicacao": "O terceiro oceano é o Ártico."
+ },
+ {
+  "id": "vf-mundo-111",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Etiópia usa um calendário próprio, com treze meses.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-112",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O idioma oficial da Nigéria é o francês.",
+  "verdadeiro": false,
+  "explicacao": "O idioma oficial é o inglês."
+ },
+ {
+  "id": "vf-mundo-113",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Egito tem costa no Mar Mediterrâneo e no Mar Vermelho.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-114",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Egito é o país mais populoso do mundo árabe.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-115",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "Meca e Medina, cidades sagradas do Islã, ficam na Arábia Saudita.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-116",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Rio Nilo desemboca no Mar Vermelho.",
+  "verdadeiro": false,
+  "explicacao": "Desemboca no Mar Mediterrâneo."
+ },
+ {
+  "id": "vf-mundo-117",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Irã é um país de maioria árabe.",
+  "verdadeiro": false,
+  "explicacao": "A maioria é persa, e o idioma principal é o persa."
+ },
+ {
+  "id": "vf-mundo-118",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Rio Congo atravessa o deserto do Saara.",
+  "verdadeiro": false,
+  "explicacao": "Corre pela floresta equatorial, na África Central."
  }
 ]

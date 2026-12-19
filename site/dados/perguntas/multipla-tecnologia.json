@@ -2168,5 +2168,1209 @@
    "Larry Ellison"
   ],
   "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-156",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual matemático britânico projetou a Máquina Analítica, no século 19?",
+  "alternativas": [
+   "Charles Babbage",
+   "Alan Turing",
+   "George Boole",
+   "John von Neumann"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-157",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual almirante americana criou o primeiro compilador e ajudou a criar a linguagem COBOL?",
+  "alternativas": [
+   "Ada Lovelace",
+   "Grace Hopper",
+   "Margaret Hamilton",
+   "Hedy Lamarr"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-158",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual matemático inglês criou a álgebra de verdadeiro e falso usada nos circuitos digitais?",
+  "alternativas": [
+   "Charles Babbage",
+   "Blaise Pascal",
+   "George Boole",
+   "Alan Turing"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-159",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual microcomputador de 1975, vendido em kit, inspirou Bill Gates a fundar a Microsoft?",
+  "alternativas": [
+   "Apple I",
+   "Commodore 64",
+   "IBM PC",
+   "Altair 8800"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-160",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano a IBM lançou seu primeiro computador pessoal, o IBM PC?",
+  "alternativas": [
+   "1981",
+   "1977",
+   "1984",
+   "1990"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-161",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Quem inventou o gramofone, aparelho que tocava discos planos, em 1887?",
+  "alternativas": [
+   "Thomas Edison",
+   "Emile Berliner",
+   "Alexander Graham Bell",
+   "Guglielmo Marconi"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-162",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro computador da Apple com interface gráfica e mouse, lançado em 1983?",
+  "alternativas": [
+   "Apple I",
+   "Apple II",
+   "Lisa",
+   "Macintosh"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-163",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "De qual país é o engenheiro Orkut Büyükkökten, criador da rede social Orkut?",
+  "alternativas": [
+   "Brasil",
+   "Índia",
+   "Estados Unidos",
+   "Turquia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-164",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual engenheiro alemão construiu o Z3, considerado o primeiro computador programável, em 1941?",
+  "alternativas": [
+   "Konrad Zuse",
+   "Howard Aiken",
+   "Alan Turing",
+   "John Atanasoff"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-165",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Para que serve o CAPTCHA, o teste de letras distorcidas em sites?",
+  "alternativas": [
+   "Medir a velocidade da internet",
+   "Separar pessoas de robôs",
+   "Proteger a senha com código",
+   "Testar a visão do usuário"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-166",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual laboratório foi inventado o transistor, em 1947?",
+  "alternativas": [
+   "Xerox PARC",
+   "IBM Research",
+   "Bell Labs",
+   "MIT"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-167",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual sistema traduz o nome de um site, como google.com, para o número do servidor?",
+  "alternativas": [
+   "DHCP",
+   "HTTP",
+   "FTP",
+   "DNS"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-168",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual francês criou o daguerreótipo, primeiro processo fotográfico prático, em 1839?",
+  "alternativas": [
+   "Louis Daguerre",
+   "Nicéphore Niépce",
+   "Louis Lumière",
+   "Étienne-Jules Marey"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-169",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual empresário fundou a Kodak e popularizou o filme fotográfico em rolo?",
+  "alternativas": [
+   "Edwin Land",
+   "George Eastman",
+   "Thomas Edison",
+   "Henry Ford"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-170",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro produto da Apple, vendido em 1976 e montado por Steve Wozniak?",
+  "alternativas": [
+   "Apple II",
+   "Macintosh",
+   "Apple I",
+   "Lisa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-171",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual empresa criou o buscador Bing?",
+  "alternativas": [
+   "Google",
+   "Yahoo",
+   "Apple",
+   "Microsoft"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-172",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da assistente virtual que a Apple lançou no iPhone 4S, em 2011?",
+  "alternativas": [
+   "Siri",
+   "Alexa",
+   "Cortana",
+   "Bixby"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-173",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Quantos bits formam um byte?",
+  "alternativas": [
+   "4",
+   "8",
+   "16",
+   "32"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-174",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "O que significa a sigla HTTP, no começo de muitos endereços da internet?",
+  "alternativas": [
+   "Programa de Texto e Páginas",
+   "Protocolo de Transmissão Pessoal",
+   "Protocolo de Transferência de Hipertexto",
+   "Pacote de Transporte Público"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-175",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual inventor italiano desenhou máquinas voadoras no século 15?",
+  "alternativas": [
+   "Galileu Galilei",
+   "Michelangelo",
+   "Marco Polo",
+   "Leonardo da Vinci"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-176",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual empresa de foguetes reutilizáveis foi fundada por Elon Musk em 2002?",
+  "alternativas": [
+   "SpaceX",
+   "Blue Origin",
+   "Virgin Galactic",
+   "Boeing"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-177",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual rede social de vídeos curtos pertence à empresa chinesa ByteDance?",
+  "alternativas": [
+   "Snapchat",
+   "TikTok",
+   "Pinterest",
+   "Vimeo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-178",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual empresa criou o ChatGPT?",
+  "alternativas": [
+   "Google",
+   "Microsoft",
+   "OpenAI",
+   "Meta"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-179",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual empresa criou o Post-it, nascido de uma cola que grudava pouco, nos anos 1970?",
+  "alternativas": [
+   "Kodak",
+   "Xerox",
+   "Bic",
+   "3M"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-180",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "O que significa a letra S em HTTPS?",
+  "alternativas": [
+   "Seguro",
+   "Servidor",
+   "Sistema",
+   "Satélite"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-181",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Em qual país fica a TSMC, uma das maiores fabricantes de chips do mundo?",
+  "alternativas": [
+   "Coreia do Sul",
+   "Taiwan",
+   "Japão",
+   "Singapura"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-182",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual site de leilões online nasceu em 1995 nos Estados Unidos?",
+  "alternativas": [
+   "Mercado Livre",
+   "Amazon",
+   "eBay",
+   "Alibaba"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-183",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual aplicativo o Facebook comprou por cerca de 19 bilhões de dólares, em 2014?",
+  "alternativas": [
+   "Instagram",
+   "Snapchat",
+   "Telegram",
+   "WhatsApp"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-184",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual húngaro inventou o Cubo Mágico, em 1974?",
+  "alternativas": [
+   "Ernő Rubik",
+   "László Bíro",
+   "John von Neumann",
+   "Ferenc Puskás"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-185",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual linguagem de programação, usada em sites, foi criada por Brendan Eich em 1995?",
+  "alternativas": [
+   "JavaScript",
+   "Python",
+   "PHP",
+   "Pascal"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-186",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual sigla designa o protocolo usado para enviar e-mails?",
+  "alternativas": [
+   "FTP",
+   "HTML",
+   "VPN",
+   "SMTP"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-187",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "O que significa a sigla GIF, das imagens que se movem?",
+  "alternativas": [
+   "Formato Gráfico de Imagem",
+   "Arquivo Geral de Imagens",
+   "Formato de Intercâmbio de Gráficos",
+   "Gravador de Imagens Fixas"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-188",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "O que significa a sigla URL, o endereço de uma página na internet?",
+  "alternativas": [
+   "Linha Universal de Rede",
+   "Localizador Uniforme de Recursos",
+   "Link de Uso Remoto",
+   "Lista Única de Redes"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-189",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "De qual país é o aplicativo Waze, comprado pelo Google em 2013?",
+  "alternativas": [
+   "Estados Unidos",
+   "Israel",
+   "Brasil",
+   "Índia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-190",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual sistema de navegação por satélites é o equivalente russo do GPS?",
+  "alternativas": [
+   "GLONASS",
+   "Galileo",
+   "BeiDou",
+   "Transit"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-191",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos satélites o GPS precisa, no mínimo, para calcular a posição de um celular?",
+  "alternativas": [
+   "Dois",
+   "Três",
+   "Seis",
+   "Quatro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-192",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade da Califórnia fica a sede da Apple?",
+  "alternativas": [
+   "Mountain View",
+   "Palo Alto",
+   "Cupertino",
+   "Menlo Park"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-193",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual linguagem de programação a Apple lançou em 2014 para criar aplicativos de iPhone?",
+  "alternativas": [
+   "Kotlin",
+   "Rust",
+   "Swift",
+   "Ruby"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-194",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama a empresa-mãe do Google desde 2015?",
+  "alternativas": [
+   "Meta",
+   "Alphabet",
+   "Oracle",
+   "Android Inc."
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-195",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual aplicativo lançou, em 2013, as mensagens que somem, depois copiadas pelo Instagram?",
+  "alternativas": [
+   "Snapchat",
+   "Telegram",
+   "Pinterest",
+   "Vine"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-196",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos bits tem um endereço IPv4?",
+  "alternativas": [
+   "16",
+   "64",
+   "128",
+   "32"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-197",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos bytes tem um quilobyte no padrão tradicional dos computadores?",
+  "alternativas": [
+   "1.000",
+   "512",
+   "2.048",
+   "1.024"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-198",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a base do sistema de numeração hexadecimal?",
+  "alternativas": [
+   "8",
+   "10",
+   "16",
+   "12"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-199",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "O que significa Mbps, a unidade da velocidade da internet?",
+  "alternativas": [
+   "Megabytes por semana",
+   "Megabits por segundo",
+   "Milhões de bytes por pixel",
+   "Memórias por segundo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-200",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual aplicativo de mensagens foi criado pelo russo Pavel Durov?",
+  "alternativas": [
+   "Telegram",
+   "Signal",
+   "WeChat",
+   "Viber"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-201",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a tecnologia que permite assistir a filmes e séries sem baixar o arquivo inteiro?",
+  "alternativas": [
+   "Streaming",
+   "Backup",
+   "Spam",
+   "Download"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-202",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual é o novo nome da empresa dona do Facebook, Instagram e WhatsApp desde 2021?",
+  "alternativas": [
+   "Alphabet",
+   "Oracle",
+   "Twitter Inc.",
+   "Meta"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-203",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "O que significa a sigla LCD, usada em telas de TV?",
+  "alternativas": [
+   "Lâmpada de carbono digital",
+   "Luz de cor dinâmica",
+   "Tela de cristal líquido",
+   "Linha de comando digital"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-204",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual linguagem define as cores e o estilo visual das páginas da web?",
+  "alternativas": [
+   "SQL",
+   "CSS",
+   "Java",
+   "C++"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-205",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "O que significa a sigla IP, no endereço IP de um aparelho?",
+  "alternativas": [
+   "Imagem Pessoal",
+   "Protocolo de Internet",
+   "Painel Interno",
+   "Ponto de Impressão"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-206",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "O que significa a sigla VPN, usada para navegar com mais privacidade?",
+  "alternativas": [
+   "Rede Privada Virtual",
+   "Vídeo Para Notebook",
+   "Via Pública de Navegação",
+   "Voz Por Nuvem"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-207",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual é o atalho do teclado Control Z, usado em quase todos os programas?",
+  "alternativas": [
+   "Copiar",
+   "Colar",
+   "Salvar",
+   "Desfazer"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-208",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Para que serve um firewall em um computador ou rede?",
+  "alternativas": [
+   "Aumentar a velocidade",
+   "Guardar senhas",
+   "Barrar acessos não autorizados",
+   "Limpar o disco"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-209",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome da assistente de voz do Google?",
+  "alternativas": [
+   "Siri",
+   "Alexa",
+   "Google Assistente",
+   "Cortana"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-210",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "O que significa a sigla IoT, da tecnologia que liga objetos à internet?",
+  "alternativas": [
+   "Interface de Teclado",
+   "Internet das Coisas",
+   "Investimento Online",
+   "Instrução de Tela"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-211",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual unidade costuma medir a velocidade do processador de um computador?",
+  "alternativas": [
+   "Gigahertz",
+   "Decibel",
+   "Gigabyte",
+   "Pixel"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-212",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual empresa criou o navegador Firefox?",
+  "alternativas": [
+   "Opera",
+   "Netscape",
+   "Brave",
+   "Mozilla"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-213",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual computador da IBM venceu campeões humanos do programa de perguntas Jeopardy!, em 2011?",
+  "alternativas": [
+   "Watson",
+   "Deep Blue",
+   "Siri",
+   "Alexa"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-214",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o ataque que tenta descobrir uma senha testando todas as combinações possíveis?",
+  "alternativas": [
+   "Phishing",
+   "Força bruta",
+   "Spoofing",
+   "Engenharia social"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-215",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "O que o cadeado na barra de endereço de um site indica, de fato?",
+  "alternativas": [
+   "Que o site é livre de golpes",
+   "Que o site é do governo",
+   "Que a conexão é criptografada",
+   "Que o site não tem anúncios"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-216",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o ataque em que milhares de aparelhos infectados derrubam um site ao acessá-lo ao mesmo tempo?",
+  "alternativas": [
+   "Phishing",
+   "Ransomware",
+   "Spam",
+   "DDoS"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-217",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país lançou a primeira rede comercial de telefonia celular do mundo, em 1979?",
+  "alternativas": [
+   "Japão",
+   "Estados Unidos",
+   "Suécia",
+   "Reino Unido"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-218",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual ano a TV em cores estreou no Brasil, com a transmissão da Festa da Uva?",
+  "alternativas": [
+   "1962",
+   "1972",
+   "1980",
+   "1985"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-219",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade a TV digital brasileira começou a funcionar, em 2007?",
+  "alternativas": [
+   "Rio de Janeiro",
+   "Brasília",
+   "São Paulo",
+   "Belo Horizonte"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-220",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual padrão de rede celular, criado na Europa, popularizou as mensagens SMS nos anos 1990?",
+  "alternativas": [
+   "CDMA",
+   "TDMA",
+   "LTE",
+   "GSM"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-221",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro satélite brasileiro, lançado em 1993 para coletar dados ambientais?",
+  "alternativas": [
+   "SCD-1",
+   "CBERS-1",
+   "Amazônia-1",
+   "SGDC-1"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-222",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual robô da Boston Dynamics ficou famoso por fazer parkour e saltos mortais?",
+  "alternativas": [
+   "Spot",
+   "Atlas",
+   "Asimo",
+   "Pepper"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-223",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "O que significa a sigla GPT, nome dos modelos de IA do ChatGPT?",
+  "alternativas": [
+   "Gerador de processamento textual",
+   "Tradutor global de padrões de texto",
+   "Transformador generativo pré-treinado",
+   "Programa geral de tarefas"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-224",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual empresa criou o robô aspirador Roomba, lançado em 2002?",
+  "alternativas": [
+   "Dyson",
+   "Samsung",
+   "Philips",
+   "iRobot"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-225",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual teste, proposto por Alan Turing em 1950, avalia se uma máquina consegue se passar por humano?",
+  "alternativas": [
+   "Teste de Turing",
+   "Teste de Bechdel",
+   "Teste de Rorschach",
+   "Teste de captcha"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-226",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o programa malicioso que sequestra os arquivos do computador e pede resgate?",
+  "alternativas": [
+   "Spyware",
+   "Ransomware",
+   "Adware",
+   "Firewall"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-227",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual recurso de segurança pede a senha e também um código enviado ao celular?",
+  "alternativas": [
+   "Criptografia",
+   "Firewall",
+   "Autenticação em dois fatores",
+   "Backup"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-228",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual ferramenta guarda e cria senhas fortes e diferentes para vários sites?",
+  "alternativas": [
+   "Antivírus",
+   "Navegador anônimo",
+   "Firewall",
+   "Gerenciador de senhas"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-229",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Em que ano a televisão começou a funcionar no Brasil, com a TV Tupi?",
+  "alternativas": [
+   "1950",
+   "1945",
+   "1955",
+   "1960"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-230",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual robô humanoide da Honda ficou famoso por subir escadas e chutar bola?",
+  "alternativas": [
+   "Atlas",
+   "Asimo",
+   "Sophia",
+   "Optimus"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-231",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a IA que cria textos, imagens e músicas novos a partir de um comando?",
+  "alternativas": [
+   "IA reativa",
+   "IA analógica",
+   "IA generativa",
+   "IA binária"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-232",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual programa de satélites de observação da Terra o Brasil mantém em parceria com a China?",
+  "alternativas": [
+   "GPS",
+   "Landsat",
+   "Galileo",
+   "CBERS"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-233",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual tecnologia de tela tem pixels que acendem sozinhos, sem luz de fundo?",
+  "alternativas": [
+   "OLED",
+   "LCD",
+   "Tubo de imagem",
+   "Projeção"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-234",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual destas senhas é a mais segura?",
+  "alternativas": [
+   "O nome do filho com o ano de nascimento",
+   "Frase longa com letras, números e símbolos",
+   "Uma palavra curta com letra maiúscula",
+   "A senha de sempre, trocando um número"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-235",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "O que é um cookie, nos sites da internet?",
+  "alternativas": [
+   "Um vírus que apaga arquivos",
+   "Um programa antivírus",
+   "Arquivo que guarda dados da sua visita",
+   "Um anúncio em vídeo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-236",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "O que é um deepfake?",
+  "alternativas": [
+   "Um vírus de celular",
+   "Uma rede social secreta",
+   "Um tipo de senha",
+   "Vídeo ou áudio falso feito por IA"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-237",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual tecnologia permite aos carros autônomos mapear o ambiente com pulsos de laser?",
+  "alternativas": [
+   "LiDAR",
+   "Bluetooth",
+   "GPS",
+   "Wi-Fi"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-238",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual jogo, com uma cobrinha que cresce ao comer, ficou famoso nos celulares da Nokia?",
+  "alternativas": [
+   "Tetris",
+   "Snake",
+   "Pong",
+   "Pac-Man"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-239",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual emissora exibiu a primeira novela diária do Brasil, \"2-5499 Ocupado\", em 1963?",
+  "alternativas": [
+   "TV Tupi",
+   "TV Globo",
+   "TV Excelsior",
+   "TV Record"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-240",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual empresa fabricou o primeiro celular com sistema Android, lançado em 2008?",
+  "alternativas": [
+   "Samsung",
+   "Motorola",
+   "LG",
+   "HTC"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-241",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual aparelho, o \"bip\", recebia só mensagens curtas e era muito usado nos anos 1990?",
+  "alternativas": [
+   "Pager",
+   "Walkie-talkie",
+   "Telex",
+   "Fax"
+  ],
+  "correta": 0
  }
 ]

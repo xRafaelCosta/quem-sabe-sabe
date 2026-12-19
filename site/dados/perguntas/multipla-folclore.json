@@ -1956,5 +1956,523 @@
    "Diwali"
   ],
   "correta": 3
+ },
+ {
+  "id": "mc-folclore-138",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual entidade do folclore monta um porco-do-mato e gosta de receber fumo de quem caça?",
+  "alternativas": [
+   "Caipora",
+   "Curupira",
+   "Saci",
+   "Boitatá"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-139",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual figura do folclore pisa no peito de quem dorme de barriga cheia?",
+  "alternativas": [
+   "Cuca",
+   "Pisadeira",
+   "Iara",
+   "Curupira"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-140",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ave do folclore amazônico assobia à noite e, na lenda, é uma bruxa disfarçada?",
+  "alternativas": [
+   "Uirapuru",
+   "Acauã",
+   "Matinta Perera",
+   "Jaçanã"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-141",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual espírito da floresta, na lenda indígena, protege a caça e aparece como um veado branco de olhos de fogo?",
+  "alternativas": [
+   "Boitatá",
+   "Mapinguari",
+   "Iara",
+   "Anhangá"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-142",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Segundo a lenda indígena, a Cobra Grande guardava a noite dentro de um caroço de qual fruta?",
+  "alternativas": [
+   "Tucumã",
+   "Açaí",
+   "Buriti",
+   "Bacaba"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-143",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual luta tradicional dos povos do Xingu, de lutadores agachados, aparece nos Jogos Indígenas?",
+  "alternativas": [
+   "Capoeira",
+   "Huka-huka",
+   "Maculelê",
+   "Luta marajoara"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-144",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "De qual estado é a sobremesa cartola, feita com banana frita, queijo e canela?",
+  "alternativas": [
+   "Bahia",
+   "Ceará",
+   "Pernambuco",
+   "Paraíba"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-145",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual estilo paraense mistura ritmos caribenhos com a guitarra elétrica do mestre Vieira?",
+  "alternativas": [
+   "Tecnobrega",
+   "Lambada",
+   "Zouk",
+   "Guitarrada"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-146",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Na cantiga do Sapo Cururu, o que a mulher do sapo faz dentro de casa?",
+  "alternativas": [
+   "Renda",
+   "Comida",
+   "Cantoria",
+   "Colcha"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-147",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual figura do folclore rouba crianças para tirar o fígado, segundo a lenda?",
+  "alternativas": [
+   "Homem do Saco",
+   "Papa-figo",
+   "Mula sem cabeça",
+   "Boitatá"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-148",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Na cantiga popular, quem se admirou do berro que o gato deu depois de levar o pau?",
+  "alternativas": [
+   "Dona Maria",
+   "Dona Baratinha",
+   "Dona Chica",
+   "Dona Joana"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-149",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Na cantiga de ninar, quem é chamado para pegar a criança que tem medo de careta?",
+  "alternativas": [
+   "Cuca",
+   "Lobisomem",
+   "Saci",
+   "Boi da cara preta"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-150",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual compositora criou Ó Abre Alas, a primeira marchinha de carnaval, em 1899?",
+  "alternativas": [
+   "Chiquinha Gonzaga",
+   "Carmen Miranda",
+   "Dolores Duran",
+   "Dona Ivone Lara"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-151",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual prato nordestino mistura arroz, feijão-de-corda e queijo coalho?",
+  "alternativas": [
+   "Galinhada",
+   "Baião de dois",
+   "Tutu",
+   "Vaca atolada"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-152",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual fruto do Cerrado, de aroma forte, tempera o arroz goiano?",
+  "alternativas": [
+   "Baru",
+   "Buriti",
+   "Pequi",
+   "Cajuzinho"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-153",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual dança nordestina de roda tem sapateado e canto de pé em ritmo marcado?",
+  "alternativas": [
+   "Xote",
+   "Quadrilha",
+   "Baião",
+   "Coco"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-154",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Na brincadeira Corre, Cotia, o que a criança deixa cair atrás de um colega?",
+  "alternativas": [
+   "Lenço",
+   "Bola",
+   "Pedra",
+   "Boné"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-155",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Na cantiga Se esta rua fosse minha, de que seria ladrilhada a rua?",
+  "alternativas": [
+   "Ouro e prata",
+   "Pedrinhas de brilhante",
+   "Mármore branco",
+   "Azulejos azuis"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-156",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual brincadeira usa casas numeradas desenhadas no chão e pulos num pé só?",
+  "alternativas": [
+   "Cabra-cega",
+   "Passa-anel",
+   "Amarelinha",
+   "Pique-esconde"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-157",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual estado fica Trindade, sede da grande romaria ao Divino Pai Eterno?",
+  "alternativas": [
+   "Goiás",
+   "Bahia",
+   "Minas Gerais",
+   "Ceará"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-158",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da carruagem enfeitada que leva a imagem de Nossa Senhora de Nazaré no Círio?",
+  "alternativas": [
+   "Andor",
+   "Berlinda",
+   "Liteira",
+   "Charrete"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-159",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "No Festival de Parintins, como se chama o cantor que puxa as toadas do boi?",
+  "alternativas": [
+   "Amo do boi",
+   "Mestre-sala",
+   "Levantador de toadas",
+   "Pajé"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-160",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual estado fica Bom Jesus da Lapa, centro de romaria com santuário dentro de uma gruta?",
+  "alternativas": [
+   "Minas Gerais",
+   "Pernambuco",
+   "Goiás",
+   "Bahia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-161",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual renda, feita sobre uma rede de pesca, é símbolo do artesanato de Alagoas?",
+  "alternativas": [
+   "Renda filé",
+   "Renda renascença",
+   "Renda de bilro",
+   "Labirinto"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-162",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual estado acontece a Paixão de Cristo de Nova Jerusalém, o maior teatro ao ar livre do mundo?",
+  "alternativas": [
+   "Bahia",
+   "Pernambuco",
+   "Ceará",
+   "Paraíba"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-163",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rei português, segundo a lenda, vive encantado nas praias do Maranhão sob a forma de um touro?",
+  "alternativas": [
+   "Dom Manuel",
+   "Dom João III",
+   "Dom Sebastião",
+   "Dom Afonso Henriques"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-164",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dança do carnaval pernambucano, com flechas e cocares, homenageia os povos indígenas?",
+  "alternativas": [
+   "Frevo",
+   "Pastoril",
+   "Ciranda",
+   "Caboclinho"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-165",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual festa japonesa de março exibe bonecas em escadas para desejar saúde às meninas?",
+  "alternativas": [
+   "Hina Matsuri",
+   "Tanabata",
+   "Obon",
+   "Setsubun"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-166",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade do interior paulista é chamada de Capital Nacional do Folclore?",
+  "alternativas": [
+   "Barretos",
+   "Olímpia",
+   "Itu",
+   "Penápolis"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-167",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual vale mineiro é famoso pela cerâmica e pelas bonecas de barro?",
+  "alternativas": [
+   "Vale do Rio Doce",
+   "Triângulo Mineiro",
+   "Vale do Jequitinhonha",
+   "Zona da Mata"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-168",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual cor representa o boi Garantido, no Festival de Parintins?",
+  "alternativas": [
+   "Azul",
+   "Verde",
+   "Amarelo",
+   "Vermelho"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-169",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Na cantiga Ciranda, cirandinha, o que era de vidro e se quebrou?",
+  "alternativas": [
+   "O anel",
+   "A pulseira",
+   "O espelho",
+   "O colar"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-170",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Na cantiga O cravo brigou com a rosa, quem saiu ferido?",
+  "alternativas": [
+   "A rosa",
+   "O cravo",
+   "O jasmim",
+   "A margarida"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-171",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Como a pipa é chamada no Rio Grande do Sul?",
+  "alternativas": [
+   "Peteca",
+   "Balão",
+   "Pandorga",
+   "Cafifa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-172",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual dança gaúcha tem os versos Ai, bota aqui o teu pezinho?",
+  "alternativas": [
+   "A Vaneira",
+   "O Anu",
+   "O Chote",
+   "O Pezinho"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-173",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual país realiza a festa La Tomatina, uma guerra de tomates?",
+  "alternativas": [
+   "Espanha",
+   "Itália",
+   "México",
+   "Portugal"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-174",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual instrumento grave marca o ritmo da bateria das escolas de samba?",
+  "alternativas": [
+   "Tamborim",
+   "Surdo",
+   "Reco-reco",
+   "Pandeiro"
+  ],
+  "correta": 1
  }
 ]

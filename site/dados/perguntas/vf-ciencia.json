@@ -673,5 +673,446 @@
   "afirmacao": "Todos os metais são atraídos por ímãs.",
   "verdadeiro": false,
   "explicacao": "Ouro, cobre e alumínio, por exemplo, não são atraídos por ímãs."
+ },
+ {
+  "id": "vf-ciencia-080",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Nos eclipses totais do Sol, a Lua cobre o disco solar porque parece ter quase o mesmo tamanho dele no céu.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-081",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "A luz viaja mais rápido na água do que no vácuo.",
+  "verdadeiro": false,
+  "explicacao": "No vácuo a luz é mais rápida; na água ela diminui de velocidade."
+ },
+ {
+  "id": "vf-ciencia-082",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Vênus é mais quente que Mercúrio, embora Mercúrio esteja mais perto do Sol.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-083",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Um buraco negro é um espaço totalmente vazio.",
+  "verdadeiro": false,
+  "explicacao": "É uma região com muita massa concentrada, cuja gravidade nem a luz vence."
+ },
+ {
+  "id": "vf-ciencia-084",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "O hélio foi descoberto primeiro na Terra e só depois encontrado no Sol.",
+  "verdadeiro": false,
+  "explicacao": "Foi detectado primeiro no Sol, em 1868; o nome vem de Hélios, o deus do Sol."
+ },
+ {
+  "id": "vf-ciencia-085",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Saturno é menos denso que a água.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-086",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "A Antártida é o continente mais seco da Terra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-087",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Netuno pode ser visto a olho nu, em noites escuras.",
+  "verdadeiro": false,
+  "explicacao": "Netuno é fraco demais; só aparece com binóculos ou telescópio."
+ },
+ {
+  "id": "vf-ciencia-088",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Um ímã perde o magnetismo se for aquecido a temperaturas muito altas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-089",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Um prisma consegue separar a luz do Sol em várias cores.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-090",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O ar quente sobe porque é menos denso que o ar frio.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-091",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O ouro quase não reage com o oxigênio, por isso não enferruja.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-092",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Júpiter e Saturno têm uma superfície sólida onde uma nave poderia pousar.",
+  "verdadeiro": false,
+  "explicacao": "São planetas gasosos e não têm superfície sólida."
+ },
+ {
+  "id": "vf-ciencia-093",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Um dia em Marte dura um pouco mais de 24 horas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-094",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Plutão é maior que a Lua da Terra.",
+  "verdadeiro": false,
+  "explicacao": "Plutão tem cerca de 2.370 km de diâmetro; a Lua, cerca de 3.470 km."
+ },
+ {
+  "id": "vf-ciencia-095",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O som é uma onda eletromagnética, como a luz.",
+  "verdadeiro": false,
+  "explicacao": "O som é uma onda mecânica e precisa de um meio, como o ar, para se propagar."
+ },
+ {
+  "id": "vf-ciencia-096",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O alumínio é mais denso que o ferro.",
+  "verdadeiro": false,
+  "explicacao": "O ferro é bem mais denso; o alumínio é um metal leve."
+ },
+ {
+  "id": "vf-ciencia-097",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O vinagre é uma base forte.",
+  "verdadeiro": false,
+  "explicacao": "O vinagre contém ácido acético, ou seja, é um ácido fraco."
+ },
+ {
+  "id": "vf-ciencia-098",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Boa parte do oxigênio do ar vem de seres microscópicos que vivem nos oceanos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-099",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Os tubarões existem na Terra há mais tempo do que as árvores.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-100",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "As bananas são levemente radioativas, porque contêm um tipo de potássio.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-101",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "O Brasil quase não tem terremotos fortes porque fica no meio de uma placa tectônica.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-102",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Os seres humanos descendem dos chimpanzés que existem hoje.",
+  "verdadeiro": false,
+  "explicacao": "Humanos e chimpanzés têm um ancestral comum, que viveu há milhões de anos."
+ },
+ {
+  "id": "vf-ciencia-103",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Um vírus não é formado por células e só se multiplica dentro de outras células.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-104",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "O olho de um furacão é a parte mais violenta da tempestade, com os ventos mais fortes.",
+  "verdadeiro": false,
+  "explicacao": "O olho é calmo; os ventos mais fortes ficam na parede de nuvens ao redor dele."
+ },
+ {
+  "id": "vf-ciencia-105",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "O Oceano Pacífico está encolhendo lentamente, enquanto o Atlântico aumenta.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-106",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Uma usina nuclear gera calor queimando urânio, como numa fogueira.",
+  "verdadeiro": false,
+  "explicacao": "O calor vem da fissão, a quebra dos átomos de urânio, e não de uma queima."
+ },
+ {
+  "id": "vf-ciencia-107",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Os terremotos acontecem só perto de vulcões.",
+  "verdadeiro": false,
+  "explicacao": "Eles ocorrem sobretudo nas bordas das placas tectônicas, com ou sem vulcões."
+ },
+ {
+  "id": "vf-ciencia-108",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Antibióticos funcionam contra os vírus, como o da gripe.",
+  "verdadeiro": false,
+  "explicacao": "Antibióticos atuam contra bactérias, não contra vírus."
+ },
+ {
+  "id": "vf-ciencia-109",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Um litro de água pesa cerca de um quilo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-110",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Os painéis solares não geram nenhuma energia em dias nublados.",
+  "verdadeiro": false,
+  "explicacao": "Eles produzem menos, mas continuam funcionando com a luz que atravessa as nuvens."
+ },
+ {
+  "id": "vf-ciencia-111",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O petróleo se formou principalmente de dinossauros mortos.",
+  "verdadeiro": false,
+  "explicacao": "Veio sobretudo de algas e microrganismos marinhos de milhões de anos atrás."
+ },
+ {
+  "id": "vf-ciencia-112",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Gêmeos idênticos têm praticamente o mesmo DNA.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-113",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O Brasil foi declarado livre da poliomielite, a paralisia infantil, no fim do século 20.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-114",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Na navegação, o nó é uma unidade que mede distância.",
+  "verdadeiro": false,
+  "explicacao": "O nó mede velocidade: uma milha náutica por hora."
+ },
+ {
+  "id": "vf-ciencia-115",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "O sistema de numeração que usamos hoje, com o zero, chegou à Europa vindo da Índia, pelos árabes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-116",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "O número pi é exato e tem só algumas casas decimais, que se repetem em ciclos.",
+  "verdadeiro": false,
+  "explicacao": "O pi é irracional: tem infinitas casas decimais, sem repetição."
+ },
+ {
+  "id": "vf-ciencia-117",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Existem infinitos números primos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-118",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "A maior cadeia de montanhas da Terra fica debaixo d'água, no meio dos oceanos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-119",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "O soro contra veneno de cobra é produzido com anticorpos tirados de cavalos que receberam doses mínimas do veneno.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-120",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Santos Dumont patenteou o Demoiselle e cobrava direitos de quem quisesse construí-lo.",
+  "verdadeiro": false,
+  "explicacao": "Ele divulgou os planos de graça, para qualquer pessoa construir."
+ },
+ {
+  "id": "vf-ciencia-121",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Numa cadeia alimentar, os predadores do topo são os mais numerosos, porque recebem mais energia.",
+  "verdadeiro": false,
+  "explicacao": "A energia diminui a cada nível, por isso os predadores do topo são poucos."
+ },
+ {
+  "id": "vf-ciencia-122",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Uma mesma espécie pode ser predadora e presa ao mesmo tempo, como a cobra que come ratos e vira alimento de gaviões.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-123",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "A água do mar é salgada porque os rios levam sais das rochas até o oceano.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-124",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "A soma dos ângulos internos de um triângulo é 360 graus.",
+  "verdadeiro": false,
+  "explicacao": "A soma é 180 graus."
+ },
+ {
+  "id": "vf-ciencia-125",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O número 1 é um número primo.",
+  "verdadeiro": false,
+  "explicacao": "Um número primo precisa ter exatamente dois divisores, e o 1 tem só um."
+ },
+ {
+  "id": "vf-ciencia-126",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O zero não é nem par nem ímpar.",
+  "verdadeiro": false,
+  "explicacao": "O zero é par, porque pode ser dividido por 2 sem sobrar resto."
+ },
+ {
+  "id": "vf-ciencia-127",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Os cogumelos ajudam a decompor restos de seres mortos e devolvê-los ao solo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-128",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Quando um iceberg que já flutua no mar derrete, o nível do oceano sobe tanto quanto com o derretimento das geleiras em terra.",
+  "verdadeiro": false,
+  "explicacao": "O gelo flutuante já ocupa o volume dentro da água; o que eleva o mar é o gelo que está sobre a terra."
+ },
+ {
+  "id": "vf-ciencia-129",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "A maior parte da água do planeta é salgada.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-130",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Dois triângulos com o mesmo perímetro têm sempre a mesma área.",
+  "verdadeiro": false,
+  "explicacao": "A área pode ser bem diferente, mesmo com o mesmo perímetro."
+ },
+ {
+  "id": "vf-ciencia-131",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Quase toda a energia dos seres vivos de uma cadeia alimentar vem, no início, do Sol.",
+  "verdadeiro": true
  }
 ]

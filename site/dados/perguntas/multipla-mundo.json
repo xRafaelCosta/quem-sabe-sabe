@@ -2409,5 +2409,649 @@
    "Grécia"
   ],
   "correta": 1
+ },
+ {
+  "id": "mc-mundo-173",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a capital de Mianmar, a antiga Birmânia, desde 2006?",
+  "alternativas": [
+   "Yangon",
+   "Mandalay",
+   "Naypyidaw",
+   "Bagan"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-174",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a capital do Cazaquistão?",
+  "alternativas": [
+   "Almaty",
+   "Tashkent",
+   "Bishkek",
+   "Astana"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-175",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o rio mais longo da Ásia?",
+  "alternativas": [
+   "Yangtzé",
+   "Rio Amarelo",
+   "Mekong",
+   "Indo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-176",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rio atravessa o Laos e o Camboja e desemboca no sul do Vietnã?",
+  "alternativas": [
+   "Salween",
+   "Mekong",
+   "Irrawaddy",
+   "Brahmaputra"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-177",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a segunda montanha mais alta do mundo?",
+  "alternativas": [
+   "Kangchenjunga",
+   "Lhotse",
+   "K2",
+   "Makalu"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-178",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o ponto mais alto da Oceania, na ilha da Nova Guiné?",
+  "alternativas": [
+   "Monte Cook",
+   "Monte Kosciuszko",
+   "Mauna Kea",
+   "Puncak Jaya"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-179",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a maior ilha da Oceania?",
+  "alternativas": [
+   "Nova Guiné",
+   "Tasmânia",
+   "Ilha do Sul, da Nova Zelândia",
+   "Nova Caledônia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-180",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Thimphu é a capital de qual país asiático?",
+  "alternativas": [
+   "Nepal",
+   "Butão",
+   "Mongólia",
+   "Laos"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-181",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a capital constitucional da Bolívia?",
+  "alternativas": [
+   "La Paz",
+   "Santa Cruz",
+   "Sucre",
+   "Cochabamba"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-182",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país da América Central aboliu o exército em 1948?",
+  "alternativas": [
+   "Panamá",
+   "Honduras",
+   "Nicarágua",
+   "Costa Rica"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-183",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual capital tem a maior altitude entre as sedes de governo da América do Sul?",
+  "alternativas": [
+   "La Paz",
+   "Quito",
+   "Bogotá",
+   "Santiago"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-184",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o menor país da Ásia em área?",
+  "alternativas": [
+   "Singapura",
+   "Maldivas",
+   "Bahrein",
+   "Brunei"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-185",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o maior país da América Central em área?",
+  "alternativas": [
+   "Honduras",
+   "Guatemala",
+   "Nicarágua",
+   "Panamá"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-186",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital do Nepal?",
+  "alternativas": [
+   "Daca",
+   "Colombo",
+   "Thimphu",
+   "Katmandu"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-187",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital das Filipinas?",
+  "alternativas": [
+   "Manila",
+   "Cebu",
+   "Jacarta",
+   "Kuala Lumpur"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-188",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual rio é considerado sagrado na Índia, com peregrinos se banhando em Varanasi?",
+  "alternativas": [
+   "Indo",
+   "Ganges",
+   "Brahmaputra",
+   "Yamuna"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-189",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital da Mongólia?",
+  "alternativas": [
+   "Astana",
+   "Bishkek",
+   "Ulan Bator",
+   "Tashkent"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-190",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual país abriga o Salar de Uyuni, o maior deserto de sal do mundo?",
+  "alternativas": [
+   "Chile",
+   "Argentina",
+   "Peru",
+   "Bolívia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-191",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade foi a capital do Japão antes de Tóquio?",
+  "alternativas": [
+   "Quioto",
+   "Osaka",
+   "Nara",
+   "Nagoia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-192",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual país asiático tem a maior população muçulmana do mundo?",
+  "alternativas": [
+   "Paquistão",
+   "Indonésia",
+   "Índia",
+   "Bangladesh"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-193",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital de Taiwan?",
+  "alternativas": [
+   "Hong Kong",
+   "Xangai",
+   "Taipé",
+   "Kaohsiung"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-194",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual formação rochosa, sagrada para os aborígenes, fica no centro da Austrália?",
+  "alternativas": [
+   "Monte Augustus",
+   "Kata Tjuta",
+   "Monte Kosciuszko",
+   "Uluru"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-195",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual ilha caribenha é dividida entre o Haiti e a República Dominicana?",
+  "alternativas": [
+   "Hispaniola",
+   "Jamaica",
+   "Porto Rico",
+   "Cuba"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-196",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual estreito liga o Mar Vermelho ao Golfo de Áden, entre o Iêmen e Djibuti?",
+  "alternativas": [
+   "Bab el-Mandeb",
+   "Ormuz",
+   "Malaca",
+   "Bering"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-197",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual estreito entre a Malásia e a ilha de Sumatra liga o Índico ao Pacífico?",
+  "alternativas": [
+   "Ormuz",
+   "Malaca",
+   "Sunda",
+   "Bering"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-198",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual estreito, entre Omã e o Irã, é a porta de saída do petróleo do Golfo Pérsico?",
+  "alternativas": [
+   "Bab el-Mandeb",
+   "Malaca",
+   "Ormuz",
+   "Dardanelos"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-199",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a capital oficial da Costa do Marfim?",
+  "alternativas": [
+   "Abidjan",
+   "Bouaké",
+   "San-Pédro",
+   "Yamoussoukro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-200",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a capital de Madagascar?",
+  "alternativas": [
+   "Antananarivo",
+   "Toamasina",
+   "Maputo",
+   "Port Louis"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-201",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rio de grande curva atravessa Mali, Níger e Nigéria até o Golfo da Guiné?",
+  "alternativas": [
+   "Zambeze",
+   "Níger",
+   "Limpopo",
+   "Senegal"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-202",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual deserto da Namíbia é considerado um dos mais antigos do mundo?",
+  "alternativas": [
+   "Kalahari",
+   "Negev",
+   "Namibe",
+   "Saara"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-203",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual deserto da Península Arábica é chamado de Quarto Vazio?",
+  "alternativas": [
+   "Nefude",
+   "Negev",
+   "Dasht-e Kavir",
+   "Rub al-Khali"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-204",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a montanha mais alta da América do Norte?",
+  "alternativas": [
+   "Denali",
+   "Monte Whitney",
+   "Monte Rainier",
+   "Monte Logan"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-205",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dos Grandes Lagos fica inteiramente dentro dos Estados Unidos?",
+  "alternativas": [
+   "Lago Superior",
+   "Lago Michigan",
+   "Lago Huron",
+   "Lago Erie"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-206",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual corrente quente do Atlântico Norte ameniza o clima da Europa Ocidental?",
+  "alternativas": [
+   "Corrente de Humboldt",
+   "Corrente de Benguela",
+   "Corrente do Golfo",
+   "Corrente do Labrador"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-207",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cordilheira africana se estende por Marrocos, Argélia e Tunísia?",
+  "alternativas": [
+   "Drakensberg",
+   "Ruwenzori",
+   "Hoggar",
+   "Atlas"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-208",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país africano tem costa no Mar Mediterrâneo e no Oceano Atlântico?",
+  "alternativas": [
+   "Marrocos",
+   "Argélia",
+   "Egito",
+   "Tunísia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-209",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual estreito separa a Ásia da América do Norte, entre a Rússia e o Alasca?",
+  "alternativas": [
+   "Estreito de Magalhães",
+   "Estreito de Bering",
+   "Estreito de Gibraltar",
+   "Estreito de Malaca"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-210",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é o segundo maior oceano do mundo?",
+  "alternativas": [
+   "Índico",
+   "Ártico",
+   "Atlântico",
+   "Antártico"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-211",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital do Quênia?",
+  "alternativas": [
+   "Mombaça",
+   "Kampala",
+   "Dar es Salaam",
+   "Nairóbi"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-212",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual rio forma as Cataratas Vitória, entre a Zâmbia e o Zimbábue?",
+  "alternativas": [
+   "Zambeze",
+   "Congo",
+   "Níger",
+   "Limpopo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-213",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a cidade mais populosa do Canadá?",
+  "alternativas": [
+   "Montreal",
+   "Toronto",
+   "Vancouver",
+   "Ottawa"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-214",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital do Irã?",
+  "alternativas": [
+   "Bagdá",
+   "Isfahan",
+   "Teerã",
+   "Damasco"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-215",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade americana é conhecida como Cidade do Vento?",
+  "alternativas": [
+   "Boston",
+   "Seattle",
+   "Denver",
+   "Chicago"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-216",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a maior ilha da África?",
+  "alternativas": [
+   "Madagascar",
+   "Zanzibar",
+   "Maurício",
+   "Socotra"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-217",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade, na Arábia Saudita, é a mais sagrada do Islã e destino do Hajj?",
+  "alternativas": [
+   "Medina",
+   "Meca",
+   "Jidá",
+   "Riade"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-218",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é o maior lago da África?",
+  "alternativas": [
+   "Lago Tanganica",
+   "Lago Malawi",
+   "Lago Vitória",
+   "Lago Chade"
+  ],
+  "correta": 2
  }
 ]

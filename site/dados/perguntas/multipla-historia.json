@@ -1953,5 +1953,523 @@
    "Rio Danúbio"
   ],
   "correta": 0
+ },
+ {
+  "id": "mc-historia-138",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual imperador presidiu a Dieta de Worms, em 1521, e condenou Lutero?",
+  "alternativas": [
+   "Felipe II",
+   "Maximiliano I",
+   "Carlos V",
+   "Fernando II"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-139",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chamava a assembleia francesa de clero, nobreza e povo reunida em 1789?",
+  "alternativas": [
+   "Convenção",
+   "Diretório",
+   "Senado",
+   "Estados Gerais"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-140",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual batalha de 1805, vencida por Napoleão, ficou conhecida como a dos Três Imperadores?",
+  "alternativas": [
+   "Austerlitz",
+   "Waterloo",
+   "Trafalgar",
+   "Leipzig"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-141",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual batalha naval de 1805 garantiu o domínio britânico dos mares e matou o almirante Nelson?",
+  "alternativas": [
+   "Lepanto",
+   "Trafalgar",
+   "Jutlândia",
+   "Actium"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-142",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual movimento de operários ingleses destruía máquinas têxteis no começo do século 19?",
+  "alternativas": [
+   "Cartismo",
+   "Mercantilismo",
+   "Ludismo",
+   "Anarquismo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-143",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual engenheiro inglês criou, com o filho, a locomotiva Rocket, em 1829?",
+  "alternativas": [
+   "James Watt",
+   "Isambard Brunel",
+   "Robert Fulton",
+   "George Stephenson"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-144",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual conquistador espanhol foi o primeiro europeu a avistar o Pacífico pela América, em 1513?",
+  "alternativas": [
+   "Vasco Núñez de Balboa",
+   "Hernán Cortés",
+   "Ponce de León",
+   "Francisco Pizarro"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-145",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade da Índia foi tomada pelos portugueses de Afonso de Albuquerque, em 1510?",
+  "alternativas": [
+   "Calicute",
+   "Goa",
+   "Diu",
+   "Bombaim"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-146",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rei espanhol enviou a Invencível Armada contra a Inglaterra, em 1588?",
+  "alternativas": [
+   "Carlos V",
+   "Felipe IV",
+   "Felipe II",
+   "Fernando II"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-147",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual concílio, iniciado em 1545, foi a resposta da Igreja Católica à Reforma Protestante?",
+  "alternativas": [
+   "Concílio de Niceia",
+   "Concílio de Latrão",
+   "Concílio de Constança",
+   "Concílio de Trento"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-148",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual revolução de 1688 depôs o rei inglês Jaime II sem guerra civil?",
+  "alternativas": [
+   "Revolução Gloriosa",
+   "Revolução Puritana",
+   "Revolução Industrial",
+   "Revolução Americana"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-149",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual rei inglês rompeu com Roma e criou a Igreja Anglicana, em 1534?",
+  "alternativas": [
+   "Eduardo VI",
+   "Henrique VIII",
+   "Jaime I",
+   "Ricardo III"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-150",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual teólogo francês expandiu a Reforma Protestante a partir de Genebra?",
+  "alternativas": [
+   "Ulrico Zuínglio",
+   "John Knox",
+   "João Calvino",
+   "Erasmo de Roterdã"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-151",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual documento francês de 1789 proclamou que os homens nascem livres e iguais em direitos?",
+  "alternativas": [
+   "Código Napoleônico",
+   "Magna Carta",
+   "Édito de Nantes",
+   "Declaração dos Direitos do Homem"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-152",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual medida de Napoleão proibiu os países europeus de comerciar com a Inglaterra?",
+  "alternativas": [
+   "Bloqueio Continental",
+   "Código Civil",
+   "Paz de Westfália",
+   "Tratado de Versalhes"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-153",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual inventor escocês aperfeiçoou a máquina a vapor, em 1769?",
+  "alternativas": [
+   "George Stephenson",
+   "James Watt",
+   "Thomas Edison",
+   "Richard Arkwright"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-154",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade chinesa foi ocupada por Portugal no século 16 e só devolvida em 1999?",
+  "alternativas": [
+   "Hong Kong",
+   "Xangai",
+   "Macau",
+   "Cantão"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-155",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual ordem religiosa foi fundada por Inácio de Loyola, em 1540?",
+  "alternativas": [
+   "Ordem dos Beneditinos",
+   "Ordem de São Francisco",
+   "Ordem dos Templários",
+   "Companhia de Jesus"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-156",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual tratado de 1918 tirou a Rússia da Primeira Guerra Mundial?",
+  "alternativas": [
+   "Brest-Litovsk",
+   "Versalhes",
+   "Trianon",
+   "Rapallo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-157",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual batalha de 1916 girou em torno de uma cidade-fortaleza francesa e deixou centenas de milhares de mortos?",
+  "alternativas": [
+   "Somme",
+   "Verdun",
+   "Marne",
+   "Ypres"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-158",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Como ficou conhecido o acordo de não agressão entre Alemanha e União Soviética, em 1939?",
+  "alternativas": [
+   "Pacto de Aço",
+   "Pacto de Varsóvia",
+   "Pacto Molotov-Ribbentrop",
+   "Pacto Anticomintern"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-159",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual plano americano de 1947 ajudou a reconstruir a economia da Europa Ocidental?",
+  "alternativas": [
+   "Plano Dawes",
+   "Doutrina Truman",
+   "Plano Schuman",
+   "Plano Marshall"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-160",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Como ficou conhecido o abastecimento de Berlim Ocidental por aviões, em 1948 e 1949?",
+  "alternativas": [
+   "Ponte Aérea de Berlim",
+   "Operação Overlord",
+   "Plano Marshall",
+   "Operação Barbarossa"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-161",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano começou a construção do Muro de Berlim?",
+  "alternativas": [
+   "1949",
+   "1961",
+   "1953",
+   "1968"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-162",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi a primeira colônia da África subsaariana a se tornar independente, em 1957?",
+  "alternativas": [
+   "Nigéria",
+   "Quênia",
+   "Gana",
+   "Senegal"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-163",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual conferência de 1955, na Indonésia, reuniu países asiáticos e africanos recém-independentes?",
+  "alternativas": [
+   "Conferência de Yalta",
+   "Conferência de Potsdam",
+   "Conferência de Genebra",
+   "Conferência de Bandung"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-164",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual tratado de 1992 criou formalmente a União Europeia?",
+  "alternativas": [
+   "Tratado de Maastricht",
+   "Tratado de Roma",
+   "Tratado de Lisboa",
+   "Tratado de Paris"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-165",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país viveu a Revolução de Veludo, que derrubou o regime comunista em 1989?",
+  "alternativas": [
+   "Polônia",
+   "Tchecoslováquia",
+   "Hungria",
+   "Romênia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-166",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade americana foi assinada a Carta da ONU, em 1945?",
+  "alternativas": [
+   "Nova York",
+   "Washington",
+   "São Francisco",
+   "Filadélfia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-167",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual derrota francesa de 1954 pôs fim ao domínio colonial da França no Vietnã?",
+  "alternativas": [
+   "Hanói",
+   "Saigon",
+   "Hué",
+   "Dien Bien Phu"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-168",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual batalha, entre 1942 e 1943, marcou a virada da Segunda Guerra na frente soviética?",
+  "alternativas": [
+   "Stalingrado",
+   "Moscou",
+   "Kursk",
+   "Berlim"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-169",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade japonesa sofreu a segunda bomba atômica, em 9 de agosto de 1945?",
+  "alternativas": [
+   "Hiroshima",
+   "Nagasaki",
+   "Quioto",
+   "Osaka"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-170",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual aliança militar ocidental foi criada em 1949, com os Estados Unidos e países europeus?",
+  "alternativas": [
+   "Pacto de Varsóvia",
+   "SEATO",
+   "OTAN",
+   "Liga das Nações"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-171",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual líder soviético lançou a Glasnost e a Perestroika, nos anos 1980?",
+  "alternativas": [
+   "Leonid Brejnev",
+   "Nikita Kruschev",
+   "Boris Yeltsin",
+   "Mikhail Gorbachev"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-172",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Em que ano a União Soviética deixou de existir?",
+  "alternativas": [
+   "1991",
+   "1985",
+   "1989",
+   "1993"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-173",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual presidente americano estava no cargo durante a Crise dos Mísseis de Cuba, em 1962?",
+  "alternativas": [
+   "Dwight Eisenhower",
+   "John Kennedy",
+   "Lyndon Johnson",
+   "Richard Nixon"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-174",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual acontecimento de outubro de 1929 deu início à Grande Depressão?",
+  "alternativas": [
+   "Crise do petróleo",
+   "Guerra da Coreia",
+   "Quebra da Bolsa de Nova York",
+   "Plano Marshall"
+  ],
+  "correta": 2
  }
 ]

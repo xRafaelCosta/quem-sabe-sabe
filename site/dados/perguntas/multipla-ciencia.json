@@ -2168,5 +2168,1209 @@
    "Timina, uracila, guanina e lisina"
   ],
   "correta": 1
+ },
+ {
+  "id": "mc-ciencia-156",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o gás nobre mais abundante na atmosfera da Terra?",
+  "alternativas": [
+   "Argônio",
+   "Neônio",
+   "Hélio",
+   "Criptônio"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-157",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Por qual descoberta Albert Einstein ganhou o Nobel de Física de 1921?",
+  "alternativas": [
+   "Teoria da relatividade",
+   "Efeito fotoelétrico",
+   "Equivalência entre massa e energia",
+   "Movimento browniano"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-158",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual elemento descoberto por Marie Curie foi batizado em homenagem à sua terra natal?",
+  "alternativas": [
+   "Rádio",
+   "Frâncio",
+   "Polônio",
+   "Germânio"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-159",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual sonda lançada em 1977 é hoje o objeto feito por humanos mais distante da Terra?",
+  "alternativas": [
+   "Pioneer 10",
+   "Cassini",
+   "New Horizons",
+   "Voyager 1"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-160",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Quem foi o segundo homem a pisar na Lua, na missão Apollo 11?",
+  "alternativas": [
+   "Buzz Aldrin",
+   "Michael Collins",
+   "Pete Conrad",
+   "Alan Shepard"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-161",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a estrela mais brilhante do céu noturno, vista da Terra?",
+  "alternativas": [
+   "Betelgeuse",
+   "Sirius",
+   "Rigel",
+   "Vega"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-162",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual lua de Saturno lança gêiseres de água gelada pelo polo sul?",
+  "alternativas": [
+   "Mimas",
+   "Reia",
+   "Encélado",
+   "Jápeto"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-163",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual planeta-anão fica no cinturão de asteroides, entre Marte e Júpiter?",
+  "alternativas": [
+   "Éris",
+   "Haumea",
+   "Makemake",
+   "Ceres"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-164",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual temperatura as escalas Celsius e Fahrenheit mostram o mesmo número?",
+  "alternativas": [
+   "Menos 40 graus",
+   "Zero grau",
+   "Menos 32 graus",
+   "Menos 20 graus"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-165",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual metal é o melhor condutor de eletricidade?",
+  "alternativas": [
+   "Cobre",
+   "Prata",
+   "Ouro",
+   "Alumínio"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-166",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cientista dinamarquês percebeu, em 1820, que a corrente elétrica cria campo magnético?",
+  "alternativas": [
+   "Michael Faraday",
+   "André-Marie Ampère",
+   "Hans Christian Ørsted",
+   "Alessandro Volta"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-167",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual mineral, atraído naturalmente por ímãs, deu origem à palavra magnetismo?",
+  "alternativas": [
+   "Hematita",
+   "Pirita",
+   "Quartzo",
+   "Magnetita"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-168",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é, aproximadamente, a velocidade do som no ar?",
+  "alternativas": [
+   "340 metros por segundo",
+   "34 metros por segundo",
+   "3.400 metros por segundo",
+   "300 mil metros por segundo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-169",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a cor das estrelas mais quentes?",
+  "alternativas": [
+   "Vermelha",
+   "Azul",
+   "Amarela",
+   "Laranja"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-170",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual gás liberado pela queima de carvão e petróleo é um dos principais causadores da chuva ácida?",
+  "alternativas": [
+   "Ozônio",
+   "Metano",
+   "Dióxido de enxofre",
+   "Hélio"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-171",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é o único metal líquido à temperatura ambiente?",
+  "alternativas": [
+   "Chumbo",
+   "Estanho",
+   "Zinco",
+   "Mercúrio"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-172",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Em que ano o primeiro brasileiro foi ao espaço, o astronauta Marcos Pontes?",
+  "alternativas": [
+   "2006",
+   "1998",
+   "2001",
+   "2010"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-173",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual unidade mede energia no Sistema Internacional?",
+  "alternativas": [
+   "Watt",
+   "Joule",
+   "Newton",
+   "Pascal"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-174",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual fenômeno faz a sirene da ambulância soar mais aguda quando ela se aproxima?",
+  "alternativas": [
+   "Eco",
+   "Refração",
+   "Efeito Doppler",
+   "Ressonância"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-175",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual elemento químico tem o símbolo Sn?",
+  "alternativas": [
+   "Sódio",
+   "Prata",
+   "Enxofre",
+   "Estanho"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-176",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual elemento químico tem número atômico 6?",
+  "alternativas": [
+   "Carbono",
+   "Oxigênio",
+   "Nitrogênio",
+   "Boro"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-177",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual cor da luz visível tem o maior comprimento de onda?",
+  "alternativas": [
+   "Violeta",
+   "Vermelha",
+   "Verde",
+   "Azul"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-178",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual lei de Newton diz que a toda ação corresponde uma reação igual e contrária?",
+  "alternativas": [
+   "Primeira lei",
+   "Segunda lei",
+   "Terceira lei",
+   "Lei da gravitação"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-179",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual cientista ganhou dois prêmios Nobel, um de Física e outro de Química?",
+  "alternativas": [
+   "Lise Meitner",
+   "Rosalind Franklin",
+   "Irène Joliot-Curie",
+   "Marie Curie"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-180",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual telescópio espacial lançado em 1990 ainda envia imagens do universo?",
+  "alternativas": [
+   "Hubble",
+   "James Webb",
+   "Kepler",
+   "Spitzer"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-181",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual telescópio espacial, lançado no fim de 2021, observa o universo em infravermelho?",
+  "alternativas": [
+   "Hubble",
+   "James Webb",
+   "Kepler",
+   "Gaia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-182",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Em qual estado brasileiro fica o Centro de Lançamento de Alcântara?",
+  "alternativas": [
+   "Rio Grande do Norte",
+   "Amapá",
+   "Maranhão",
+   "Ceará"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-183",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual gás é o mais abundante na atmosfera da Terra?",
+  "alternativas": [
+   "Oxigênio",
+   "Argônio",
+   "Gás carbônico",
+   "Nitrogênio"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-184",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é o pH da água pura, que não é ácida nem básica?",
+  "alternativas": [
+   "7",
+   "1",
+   "10",
+   "14"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-185",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual tipo de onda sísmica chega primeiro aos sismógrafos depois de um terremoto?",
+  "alternativas": [
+   "Onda P",
+   "Onda S",
+   "Onda de Love",
+   "Onda de Rayleigh"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-186",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual elemento químico é o mais abundante no corpo humano, em massa?",
+  "alternativas": [
+   "Carbono",
+   "Hidrogênio",
+   "Nitrogênio",
+   "Oxigênio"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-187",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a única camada do interior da Terra que é líquida?",
+  "alternativas": [
+   "Manto superior",
+   "Núcleo interno",
+   "Núcleo externo",
+   "Crosta oceânica"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-188",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cientista alemão propôs, em 1912, a teoria da deriva continental?",
+  "alternativas": [
+   "Charles Lyell",
+   "Alfred Wegener",
+   "Alexander von Humboldt",
+   "Johannes Kepler"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-189",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o processo em que um glóbulo branco \"engole\" uma bactéria?",
+  "alternativas": [
+   "Osmose",
+   "Fagocitose",
+   "Mitose",
+   "Difusão"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-190",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual molécula leva a mensagem do DNA do núcleo até os ribossomos?",
+  "alternativas": [
+   "RNA mensageiro",
+   "RNA transportador",
+   "DNA polimerase",
+   "RNA ribossômico"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-191",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Quem, junto com James Watson, descreveu a dupla hélice do DNA, em 1953?",
+  "alternativas": [
+   "Linus Pauling",
+   "Erwin Chargaff",
+   "Frederick Sanger",
+   "Francis Crick"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-192",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Quem desenvolveu a vacina oral contra a poliomielite, tomada em gotinhas?",
+  "alternativas": [
+   "Jonas Salk",
+   "Edward Jenner",
+   "Albert Sabin",
+   "Emil von Behring"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-193",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual sanitarista brasileiro liderou a campanha contra a febre amarela no Rio, no início do século 20?",
+  "alternativas": [
+   "Carlos Chagas",
+   "Vital Brazil",
+   "Oswaldo Cruz",
+   "Adolfo Lutz"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-194",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual unidade do Sistema Internacional mede a quantidade de substância, usada na Química?",
+  "alternativas": [
+   "Grama",
+   "Mol",
+   "Litro",
+   "Dalton"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-195",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual prefixo do Sistema Internacional indica um bilionésimo?",
+  "alternativas": [
+   "Nano",
+   "Micro",
+   "Pico",
+   "Mili"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-196",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país produz cerca de 70% da sua eletricidade em usinas nucleares?",
+  "alternativas": [
+   "Japão",
+   "Alemanha",
+   "Canadá",
+   "França"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-197",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual usina hidrelétrica, no Rio Xingu, no Pará, é uma das maiores do Brasil?",
+  "alternativas": [
+   "Tucuruí",
+   "Jirau",
+   "Furnas",
+   "Belo Monte"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-198",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rocha vulcânica, cheia de bolhas de gás, é tão leve que pode boiar na água?",
+  "alternativas": [
+   "Granito",
+   "Basalto",
+   "Pedra-pomes",
+   "Quartzito"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-199",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual escala classifica os furacões em cinco categorias, de acordo com a força dos ventos?",
+  "alternativas": [
+   "Beaufort",
+   "Saffir-Simpson",
+   "Fujita",
+   "Richter"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-200",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual camada da Terra fica entre a crosta e o núcleo?",
+  "alternativas": [
+   "Manto",
+   "Litosfera",
+   "Astenosfera",
+   "Atmosfera"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-201",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual organela das células vegetais faz a fotossíntese?",
+  "alternativas": [
+   "Cloroplasto",
+   "Mitocôndria",
+   "Lisossomo",
+   "Ribossomo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-202",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a passagem da água do estado líquido para o gasoso, como quando ela ferve?",
+  "alternativas": [
+   "Fusão",
+   "Solidificação",
+   "Condensação",
+   "Vaporização"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-203",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Em qual estado brasileiro ficam as usinas nucleares de Angra?",
+  "alternativas": [
+   "São Paulo",
+   "Minas Gerais",
+   "Rio de Janeiro",
+   "Espírito Santo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-204",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é a principal fonte de eletricidade do Brasil?",
+  "alternativas": [
+   "Energia eólica",
+   "Energia hidráulica",
+   "Energia solar",
+   "Energia nuclear"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-205",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "As usinas geotérmicas produzem eletricidade aproveitando qual fonte?",
+  "alternativas": [
+   "Força das marés",
+   "Calor do interior da Terra",
+   "Luz do Sol",
+   "Vento forte"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-206",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a faixa do Pacífico com enorme número de vulcões e terremotos?",
+  "alternativas": [
+   "Anel de Fogo",
+   "Cinturão de Ouro",
+   "Arco de Cinzas",
+   "Rota da Lava"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-207",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual tipo de nuvem é alta, fina e branca, parecida com fios de cabelo?",
+  "alternativas": [
+   "Cúmulos",
+   "Estratos",
+   "Nimbos",
+   "Cirros"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-208",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a rocha formada pelo resfriamento do magma, como o granito e o basalto?",
+  "alternativas": [
+   "Sedimentar",
+   "Metamórfica",
+   "Ígnea",
+   "Calcária"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-209",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual unidade mede a intensidade do som?",
+  "alternativas": [
+   "Hertz",
+   "Watt",
+   "Decibel",
+   "Lúmen"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-210",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o ponto da superfície que fica bem acima de onde começa um terremoto?",
+  "alternativas": [
+   "Hipocentro",
+   "Epicentro",
+   "Cratera",
+   "Falha"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-211",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual estrutura rígida envolve a membrana das células das plantas?",
+  "alternativas": [
+   "Parede celular",
+   "Cloroplasto",
+   "Citoplasma",
+   "Vacúolo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-212",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual grandeza física é medida em pascal?",
+  "alternativas": [
+   "Força",
+   "Energia",
+   "Potência",
+   "Pressão"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-213",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual matemático grego escreveu \"Os Elementos\", obra-base da geometria por mais de dois mil anos?",
+  "alternativas": [
+   "Euclides",
+   "Pitágoras",
+   "Arquimedes",
+   "Tales de Mileto"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-214",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do protozoário que causa a doença de Chagas?",
+  "alternativas": [
+   "Plasmodium falciparum",
+   "Trypanosoma cruzi",
+   "Leishmania",
+   "Giardia lamblia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-215",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cientista brasileiro criou os primeiros soros contra veneno de cobra e dirigiu o Butantan?",
+  "alternativas": [
+   "Oswaldo Cruz",
+   "Carlos Chagas",
+   "Vital Brazil",
+   "Adolfo Lutz"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-216",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual aeronave Santos Dumont usou, em 1901, para contornar a Torre Eiffel e ganhar um prêmio?",
+  "alternativas": [
+   "14-Bis",
+   "Demoiselle",
+   "Balão Brasil",
+   "Dirigível nº 6"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-217",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "A Embrapa ajudou a adaptar ao clima tropical qual cultura, hoje o carro-chefe do agro brasileiro?",
+  "alternativas": [
+   "Soja",
+   "Trigo",
+   "Centeio",
+   "Cevada"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-218",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o fenômeno que traz águas frias e ricas em nutrientes do fundo do mar para a superfície?",
+  "alternativas": [
+   "Corrente de retorno",
+   "Ressurgência",
+   "Maremoto",
+   "Refluxo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-219",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Em uma cadeia alimentar, quanto da energia, em média, passa de um nível para o seguinte?",
+  "alternativas": [
+   "Cerca de 1%",
+   "Cerca de 50%",
+   "Cerca de 10%",
+   "Cerca de 90%"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-220",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual matemático francês escreveu que tinha uma prova maravilhosa de um teorema que só foi provado 350 anos depois?",
+  "alternativas": [
+   "Blaise Pascal",
+   "René Descartes",
+   "Joseph Fourier",
+   "Pierre de Fermat"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-221",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual constante, de valor cerca de 2,718, é a base dos logaritmos naturais?",
+  "alternativas": [
+   "O número e, de Euler",
+   "O número pi",
+   "A proporção áurea",
+   "A raiz quadrada de 2"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-222",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual destes números é primo?",
+  "alternativas": [
+   "9",
+   "13",
+   "15",
+   "21"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-223",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Quantos graus mede cada ângulo interno de um triângulo equilátero?",
+  "alternativas": [
+   "45 graus",
+   "90 graus",
+   "60 graus",
+   "120 graus"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-224",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual instituto paulista é famoso pela produção de soros e vacinas e pelo seu serpentário?",
+  "alternativas": [
+   "Fiocruz",
+   "Adolfo Lutz",
+   "Emílio Ribas",
+   "Butantan"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-225",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual parte da superfície da Terra é coberta pelos oceanos, aproximadamente?",
+  "alternativas": [
+   "71%",
+   "51%",
+   "61%",
+   "85%"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-226",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Como se chamam os seres vivos que produzem o próprio alimento, como as plantas?",
+  "alternativas": [
+   "Decompositores",
+   "Produtores",
+   "Consumidores",
+   "Predadores"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-227",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual destes seres vivos é um decompositor?",
+  "alternativas": [
+   "Capim",
+   "Onça",
+   "Cogumelo",
+   "Gafanhoto"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-228",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "O que realmente causa o trovão?",
+  "alternativas": [
+   "O choque entre duas nuvens",
+   "O vento forte nas nuvens",
+   "A queda das gotas de chuva",
+   "A expansão brusca do ar aquecido pelo raio"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-229",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual neurocientista brasileiro criou o exoesqueleto que deu o pontapé inicial da Copa de 2014?",
+  "alternativas": [
+   "Miguel Nicolelis",
+   "Drauzio Varella",
+   "Sidarta Ribeiro",
+   "Carlos Chagas Filho"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-230",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é, aproximadamente, o valor do número pi?",
+  "alternativas": [
+   "2,71",
+   "3,14",
+   "1,62",
+   "3,41"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-231",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Em qual forma está a maior parte da água doce do planeta?",
+  "alternativas": [
+   "Rios e lagos",
+   "Nuvens e vapor",
+   "Gelo, em geleiras e calotas",
+   "Chuva"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-232",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual matemático e geógrafo grego calculou a circunferência da Terra por volta de 240 a.C.?",
+  "alternativas": [
+   "Ptolomeu",
+   "Aristarco",
+   "Hiparco",
+   "Eratóstenes"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-233",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o processo em que bactérias transformam o nitrogênio do ar em uma forma que as plantas usam?",
+  "alternativas": [
+   "Fixação do nitrogênio",
+   "Fotossíntese",
+   "Decomposição",
+   "Respiração celular"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-234",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual instituto brasileiro, em São José dos Campos, monitora o desmatamento da Amazônia por satélite?",
+  "alternativas": [
+   "ITA",
+   "INPE",
+   "Embrapa",
+   "IBGE"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-235",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o fenômeno em que o mar fica avermelhado pelo excesso de algas microscópicas?",
+  "alternativas": [
+   "Maremoto",
+   "Branqueamento",
+   "Maré vermelha",
+   "Ressaca"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-236",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama a ciência que estuda os fungos, como cogumelos e bolores?",
+  "alternativas": [
+   "Bacteriologia",
+   "Virologia",
+   "Botânica",
+   "Micologia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-237",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o triângulo que tem os três lados com medidas diferentes?",
+  "alternativas": [
+   "Escaleno",
+   "Equilátero",
+   "Isósceles",
+   "Retângulo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-238",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é a principal causa das ondas do mar?",
+  "alternativas": [
+   "A Lua",
+   "O vento",
+   "Os terremotos",
+   "As correntes do fundo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-239",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o conjunto formado pelos seres vivos e pelo ambiente onde eles vivem?",
+  "alternativas": [
+   "Bioma",
+   "Espécie",
+   "Ecossistema",
+   "Habitat"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-240",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cientista deu o nome de células ao observar fatias de cortiça no microscópio, no século 17?",
+  "alternativas": [
+   "Antonie van Leeuwenhoek",
+   "Louis Pasteur",
+   "Charles Darwin",
+   "Robert Hooke"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-241",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual destes animais marinhos fica no topo da cadeia alimentar?",
+  "alternativas": [
+   "Orca",
+   "Sardinha",
+   "Camarão",
+   "Água-viva"
+  ],
+  "correta": 0
  }
 ]

@@ -619,5 +619,192 @@
   "afirmacao": "Na Idade Média, os estudiosos acreditavam que a Terra era plana.",
   "verdadeiro": false,
   "explicacao": "Os sábios medievais já sabiam que a Terra era redonda."
+ },
+ {
+  "id": "vf-historia-074",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Fernão de Magalhães morreu nas Filipinas, antes de completar a volta ao mundo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-075",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Na noite de 4 de agosto de 1789, a Assembleia Nacional francesa aboliu os privilégios feudais.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-076",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Luís XIV reinou na França por mais de setenta anos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-077",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "A guilhotina foi usada pela primeira vez para executar o rei Luís XVI.",
+  "verdadeiro": false,
+  "explicacao": "Foi usada antes, em 1792, em um condenado comum."
+ },
+ {
+  "id": "vf-historia-078",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "A primeira ferrovia de passageiros do mundo foi aberta na França.",
+  "verdadeiro": false,
+  "explicacao": "As primeiras linhas surgiram na Inglaterra."
+ },
+ {
+  "id": "vf-historia-079",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "O corpo de Napoleão foi enterrado em Santa Helena e continua lá.",
+  "verdadeiro": false,
+  "explicacao": "Em 1840 seus restos foram levados para Paris."
+ },
+ {
+  "id": "vf-historia-080",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "A invasão da Rússia, em 1812, foi um desastre para o exército de Napoleão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-081",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "A Revolução Industrial começou pelo setor têxtil.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-082",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Napoleão foi derrotado em Waterloo, na Bélgica, em 1805.",
+  "verdadeiro": false,
+  "explicacao": "A batalha de Waterloo foi em 1815."
+ },
+ {
+  "id": "vf-historia-083",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "A Reforma Protestante começou na Inglaterra.",
+  "verdadeiro": false,
+  "explicacao": "Começou na Alemanha, com Lutero, em 1517."
+ },
+ {
+  "id": "vf-historia-084",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "O Bloqueio Continental de Napoleão foi uma medida contra a Espanha.",
+  "verdadeiro": false,
+  "explicacao": "Foi contra o comércio com a Inglaterra."
+ },
+ {
+  "id": "vf-historia-085",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Os Estados Unidos só entraram na Primeira Guerra Mundial em 1917.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-086",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Berlim ficava inteira dentro do território da Alemanha Oriental.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-087",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "A Guerra da Coreia terminou com um armistício, e não com um tratado de paz.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-088",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Durante a Guerra Fria, Estados Unidos e União Soviética lutaram diretamente, em combate aberto.",
+  "verdadeiro": false,
+  "explicacao": "Nunca lutaram diretamente; o confronto foi por meio de aliados."
+ },
+ {
+  "id": "vf-historia-089",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "A ONU foi criada em 1919, depois da Primeira Guerra Mundial.",
+  "verdadeiro": false,
+  "explicacao": "A ONU nasceu em 1945; em 1919 foi criada a Liga das Nações."
+ },
+ {
+  "id": "vf-historia-090",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Charles de Gaulle liderou a Resistência francesa a partir de Berlim.",
+  "verdadeiro": false,
+  "explicacao": "Liderou a partir de Londres."
+ },
+ {
+  "id": "vf-historia-091",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "O Tratado de Versalhes obrigou a Alemanha a pagar reparações de guerra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-092",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "O Titanic afundou antes do início da Primeira Guerra Mundial.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-093",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "A primeira comunidade europeia, de 1951, reuniu a produção de carvão e aço.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-094",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "A Segunda Guerra Mundial começou com a invasão da França pela Alemanha.",
+  "verdadeiro": false,
+  "explicacao": "Começou com a invasão da Polônia, em 1939."
+ },
+ {
+  "id": "vf-historia-095",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "O apartheid foi um regime de segregação racial na Nigéria.",
+  "verdadeiro": false,
+  "explicacao": "Foi na África do Sul."
  }
 ]

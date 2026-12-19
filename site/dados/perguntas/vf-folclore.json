@@ -618,5 +618,191 @@
   "dificuldade": "media",
   "afirmacao": "No folclore brasileiro, o Curupira é protetor das florestas e confunde os caçadores.",
   "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-074",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "Na cantiga Escravos de Jó, eles jogavam caxangá.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-075",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "A lenda do Saci nasceu entre os povos indígenas tupi-guaranis do Sul do Brasil.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-076",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "Em algumas regiões, a Iara também é chamada de Mãe-d'Água.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-077",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "A amarelinha é conhecida em Portugal como jogo da macaca.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-078",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "Pedro Malasartes é um personagem criado no Nordeste do Brasil.",
+  "verdadeiro": false,
+  "explicacao": "Vem de contos populares da Península Ibérica."
+ },
+ {
+  "id": "vf-folclore-079",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "O Homem do Saco é um personagem exclusivo do folclore brasileiro.",
+  "verdadeiro": false,
+  "explicacao": "Existe em vários países, com nomes e histórias parecidos."
+ },
+ {
+  "id": "vf-folclore-080",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "Na cantiga Atirei o pau no gato, o gato morreu.",
+  "verdadeiro": false,
+  "explicacao": "Na letra, o gato não morreu."
+ },
+ {
+  "id": "vf-folclore-081",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "O tacacá é um prato típico do Piauí.",
+  "verdadeiro": false,
+  "explicacao": "É típico do Pará e de outros estados da Amazônia."
+ },
+ {
+  "id": "vf-folclore-082",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "O pirarucu é chamado de bacalhau da Amazônia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-083",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "Na brincadeira da cabra-cega, um participante fica de olhos vendados.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-084",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "Na cantiga Alecrim dourado, o alecrim nasceu num vaso, plantado com cuidado.",
+  "verdadeiro": false,
+  "explicacao": "Diz a letra que nasceu no campo, sem ser semeado."
+ },
+ {
+  "id": "vf-folclore-085",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "No Maranhão, o bumba meu boi tem estilos diferentes, chamados sotaques, como o de matraca e o de zabumba.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-086",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "O candomblé é uma religião de origem indígena.",
+  "verdadeiro": false,
+  "explicacao": "Tem origem africana, dos povos iorubá, fon e bantos."
+ },
+ {
+  "id": "vf-folclore-087",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "A imagem de Nossa Senhora Aparecida foi encontrada por pescadores, em 1717, num rio paulista.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-088",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "O maracatu de baque solto é típico da Bahia.",
+  "verdadeiro": false,
+  "explicacao": "É típico da Zona da Mata de Pernambuco."
+ },
+ {
+  "id": "vf-folclore-089",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "A congada mistura tradições africanas e devoção a Nossa Senhora do Rosário.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-090",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "O jongo foi trazido ao Brasil por povos de língua tupi.",
+  "verdadeiro": false,
+  "explicacao": "Veio de povos bantos, de Angola e do Congo."
+ },
+ {
+  "id": "vf-folclore-091",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "A fogueira é um dos símbolos da festa de São João.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-092",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "O quentão, bebida de festa junina, é servido quente.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-093",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "A palavra anarriê, da quadrilha junina, vem do francês.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-094",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "A canjica é um doce feito de mandioca.",
+  "verdadeiro": false,
+  "explicacao": "É feita de milho branco, com leite e coco."
+ },
+ {
+  "id": "vf-folclore-095",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "A Festa do Peão de Barretos acontece em dezembro.",
+  "verdadeiro": false,
+  "explicacao": "Acontece em agosto."
  }
 ]

@@ -1960,5 +1960,932 @@
    "Gigante Loiro"
   ],
   "correta": 1
+ },
+ {
+  "id": "mc-fitness-139",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da pegada com uma mão pronada e a outra supinada, comum no levantamento terra?",
+  "alternativas": [
+   "Pegada mista",
+   "Pegada neutra",
+   "Pegada fechada",
+   "Pegada de martelo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-140",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Por cerca de quantos segundos o sistema ATP-CP sustenta um esforço máximo, como um tiro curto?",
+  "alternativas": [
+   "30 segundos",
+   "10 segundos",
+   "1 minuto",
+   "2 minutos"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-141",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "No treino, o que significa a sigla RPE?",
+  "alternativas": [
+   "Repetição por exercício",
+   "Ritmo de pulsação em exercício",
+   "Percepção subjetiva de esforço",
+   "Resistência progressiva extra"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-142",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Nas primeiras semanas de treino de força, o ganho vem principalmente de qual adaptação?",
+  "alternativas": [
+   "Aumento dos ossos",
+   "Aumento das fibras do músculo",
+   "Perda de gordura",
+   "Adaptação neural"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-143",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual movimento do halterofilismo leva a barra do chão até acima da cabeça em um só gesto?",
+  "alternativas": [
+   "Arranco",
+   "Arremesso",
+   "Desenvolvimento",
+   "Agachamento frontal"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-144",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "O que significa a sigla FNP, usada em uma técnica de alongamento?",
+  "alternativas": [
+   "Flexão nervosa progressiva",
+   "Facilitação neuromuscular proprioceptiva",
+   "Força neuromuscular pós-treino",
+   "Fadiga neural pós-esforço"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-145",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Durante o sono profundo, qual hormônio ajuda na recuperação e no crescimento muscular?",
+  "alternativas": [
+   "Adrenalina",
+   "Insulina",
+   "GH, o hormônio do crescimento",
+   "Cortisol"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-146",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual substância, culpada por engano pela dor do dia seguinte ao treino, o corpo usa como combustível?",
+  "alternativas": [
+   "Creatina",
+   "Glicogênio",
+   "Ureia",
+   "Lactato"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-147",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "No esporte, o que mede a sigla MET?",
+  "alternativas": [
+   "O gasto de energia em relação ao repouso",
+   "A massa de tecido muscular",
+   "A força máxima em uma repetição",
+   "O tempo de recuperação"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-148",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Como é conhecido o teste de ida e volta de 20 metros, com bipes cada vez mais rápidos?",
+  "alternativas": [
+   "Teste de Cooper",
+   "Beep test",
+   "Teste de Wingate",
+   "Teste de Rockport"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-149",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Como é chamado popularmente o consumo extra de oxigênio depois de um treino intenso?",
+  "alternativas": [
+   "Efeito sanfona",
+   "Efeito platô",
+   "Efeito pós-queima",
+   "Efeito rebote"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-150",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "No crossfit, o que quer dizer AMRAP?",
+  "alternativas": [
+   "Uma pausa entre as séries",
+   "Um treino só com o peso do corpo",
+   "Um exercício de salto",
+   "O máximo de rodadas possível em um tempo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-151",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "No treino EMOM, a cada quanto tempo se começa uma nova rodada do exercício?",
+  "alternativas": [
+   "A cada minuto",
+   "A cada 10 segundos",
+   "A cada 5 minutos",
+   "A cada série falhada"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-152",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a principal função da creatina no músculo?",
+  "alternativas": [
+   "Queimar gordura",
+   "Repor rapidamente o ATP",
+   "Hidratar o tecido",
+   "Produzir hormônios"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-153",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "No treino de força, o que é o tempo sob tensão?",
+  "alternativas": [
+   "O descanso entre as séries",
+   "A duração total do treino",
+   "Quanto o músculo fica em esforço na série",
+   "O tempo de aquecimento"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-154",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o descanso mínimo costumeiro entre dois treinos pesados do mesmo grupo muscular?",
+  "alternativas": [
+   "12 horas",
+   "24 horas",
+   "7 dias",
+   "48 horas"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-155",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "O que significa a sigla BCAA, vendida como suplemento?",
+  "alternativas": [
+   "Aminoácidos de cadeia ramificada",
+   "Carboidratos de ação lenta",
+   "Ácidos graxos essenciais",
+   "Proteínas de absorção rápida"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-156",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual exercício desce e sobe o corpo entre barras paralelas, trabalhando peito e tríceps?",
+  "alternativas": [
+   "Remada alta",
+   "Barra fixa",
+   "Pullover",
+   "Mergulho nas paralelas"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-157",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual é a faixa normal de frequência cardíaca de repouso de um adulto?",
+  "alternativas": [
+   "60 a 100 batimentos por minuto",
+   "30 a 50 batimentos por minuto",
+   "100 a 120 batimentos por minuto",
+   "120 a 140 batimentos por minuto"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-158",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Quantas quilocalorias tem um grama de carboidrato?",
+  "alternativas": [
+   "Dois",
+   "Quatro",
+   "Sete",
+   "Nove"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-159",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Para ganhar força máxima, qual faixa de repetições costuma ser mais usada?",
+  "alternativas": [
+   "De 8 a 12 repetições",
+   "De 15 a 20 repetições",
+   "De 1 a 5 repetições",
+   "Mais de 30 repetições"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-160",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual tipo de alongamento usa movimentos de balanço e impulso?",
+  "alternativas": [
+   "Estático",
+   "Passivo",
+   "Isométrico",
+   "Balístico"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-161",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual exercício gira o tronco de um lado para o outro, sentado, com ou sem peso?",
+  "alternativas": [
+   "Giro russo",
+   "Prancha lateral",
+   "Remada curvada",
+   "Elevação lateral"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-162",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual é a regra popular para aumentar a quilometragem semanal de corrida com segurança?",
+  "alternativas": [
+   "Dobrar a cada semana",
+   "Aumentar até 10% por semana",
+   "Aumentar 50% por semana",
+   "Manter sempre igual"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-163",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Quanto costuma durar o descanso entre séries num treino de hipertrofia?",
+  "alternativas": [
+   "10 a 20 segundos",
+   "5 minutos",
+   "60 a 90 segundos",
+   "10 minutos"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-164",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual aparelho de cardio simula a subida de degraus?",
+  "alternativas": [
+   "Esteira de caminhada",
+   "Remo",
+   "Elíptico",
+   "Simulador de escada"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-165",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Além do bíceps, qual região a rosca martelo trabalha bastante?",
+  "alternativas": [
+   "Antebraço",
+   "Costas",
+   "Abdômen",
+   "Coxas"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-166",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Na corrida, o que mede a cadência?",
+  "alternativas": [
+   "Quilômetros por hora",
+   "Passos por minuto",
+   "Batimentos por minuto",
+   "Tempo por quilômetro"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-167",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual recurso usa baixas temperaturas para ajudar na recuperação de atletas?",
+  "alternativas": [
+   "Fototerapia",
+   "Eletroterapia",
+   "Crioterapia",
+   "Ventosaterapia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-168",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual agachamento é feito com uma perna só, sem apoio, e a outra esticada à frente?",
+  "alternativas": [
+   "Sumô",
+   "Frontal",
+   "Livre com barra",
+   "Pistol"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-169",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual acessório é uma corda grossa e pesada, balançada em ondas?",
+  "alternativas": [
+   "Corda naval",
+   "Elástico de resistência",
+   "Corda de pular",
+   "Tornozeleira"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-170",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual equipamento de fitas com alças, presas em um ponto fixo, usa o peso do corpo?",
+  "alternativas": [
+   "Kettlebell",
+   "TRX",
+   "Medicine ball",
+   "Step"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-171",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual vitamina o corpo produz com a ajuda do sol, importante para os ossos?",
+  "alternativas": [
+   "Vitamina C",
+   "Vitamina B12",
+   "Vitamina D",
+   "Vitamina K"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-172",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome em sânscrito da sequência de yoga chamada Saudação ao Sol?",
+  "alternativas": [
+   "Chandra Namaskar",
+   "Surya Namaskar",
+   "Savasana",
+   "Padmasana"
+  ],
+  "correta": 1,
+  "curiosidade": "Existe também a Saudação à Lua, a Chandra Namaskar."
+ },
+ {
+  "id": "mc-fitness-173",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama a prática de respiração controlada na yoga?",
+  "alternativas": [
+   "Pranayama",
+   "Asana",
+   "Mudra",
+   "Mantra"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-174",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual estilo de yoga é praticado em sala a cerca de 40 °C, com 26 posturas?",
+  "alternativas": [
+   "Ashtanga",
+   "Hatha",
+   "Kundalini",
+   "Bikram"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-175",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual exercício clássico de pilates tem cem batidas de braço?",
+  "alternativas": [
+   "The Roll Up",
+   "The Swan",
+   "The Hundred",
+   "The Saw"
+  ],
+  "correta": 2,
+  "curiosidade": "Em português, costuma ser chamado de Os Cem."
+ },
+ {
+  "id": "mc-fitness-176",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "No pilates, como se chama o centro de força, formado por abdômen, lombar e quadril?",
+  "alternativas": [
+   "Reformer",
+   "Contrologia",
+   "Powerhouse",
+   "Barrel"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-177",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "No crossfit, como são chamados os treinos de referência com nomes como Fran e Cindy?",
+  "alternativas": [
+   "Heroes",
+   "Girls",
+   "Games",
+   "Boxes"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-178",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual movimento do crossfit combina agachamento e arremesso de bola na parede?",
+  "alternativas": [
+   "Wall ball",
+   "Thruster",
+   "Clean and jerk",
+   "Box jump"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-179",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Quantas quilocalorias tem um grama de álcool?",
+  "alternativas": [
+   "Quatro",
+   "Nove",
+   "Duas",
+   "Sete"
+  ],
+  "correta": 3,
+  "curiosidade": "É mais que o carboidrato e a proteína, com quatro, e menos que a gordura, com nove."
+ },
+ {
+  "id": "mc-fitness-180",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual vitamina ajuda o corpo a absorver o ferro dos vegetais?",
+  "alternativas": [
+   "Vitamina A",
+   "Vitamina C",
+   "Vitamina E",
+   "Vitamina K"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-181",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual maratona, disputada desde 1897, é a mais antiga do mundo em edições anuais?",
+  "alternativas": [
+   "Boston",
+   "Nova York",
+   "Londres",
+   "Berlim"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-182",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade completa as seis Majors: Boston, Chicago, Londres, Nova York, Berlim e...?",
+  "alternativas": [
+   "Paris",
+   "Roma",
+   "Dubai",
+   "Tóquio"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-183",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Na corrida, como se chama o movimento do pé que gira para dentro ao pisar?",
+  "alternativas": [
+   "Supinação",
+   "Flexão plantar",
+   "Pronação",
+   "Rotação externa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-184",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "No treino de corrida, o que é um negative split?",
+  "alternativas": [
+   "Primeira metade mais rápida",
+   "Alternar caminhada e corrida",
+   "Segunda metade mais rápida",
+   "Correr sempre no mesmo ritmo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-185",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "No treino de força, o que é um deload?",
+  "alternativas": [
+   "Uma série que vai além da falha",
+   "Semana com carga reduzida",
+   "Troca da barra por halteres",
+   "Pausa de seis meses sem treinar"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-186",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "No treino, o que significa a sigla RIR?",
+  "alternativas": [
+   "Repetições na reserva",
+   "Ritmo inicial de repetição",
+   "Recuperação intensa e rápida",
+   "Resistência por intervalo de repouso"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-187",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "No treino, como é chamado o músculo que ajuda o agonista a realizar o movimento?",
+  "alternativas": [
+   "Antagonista",
+   "Isométrico",
+   "Extensor",
+   "Sinergista"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-188",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual data se comemora o Dia Internacional da Yoga, criado pela ONU?",
+  "alternativas": [
+   "21 de março",
+   "21 de junho",
+   "7 de abril",
+   "21 de dezembro"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-189",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual postura de yoga, em pé e equilibrada numa perna só, tem nome de planta?",
+  "alternativas": [
+   "Árvore",
+   "Cobra",
+   "Guerreiro",
+   "Gato"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-190",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "No pilates, o que costuma ser usado no chão para amortecer os exercícios?",
+  "alternativas": [
+   "Esteira",
+   "Banco",
+   "Corda",
+   "Colchonete"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-191",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o treino com exercícios em sequência e pouco descanso entre eles?",
+  "alternativas": [
+   "Pirâmide",
+   "Série única",
+   "Circuito",
+   "Alongamento"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-192",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual campeonato de crossfit elege o mais em forma da Terra?",
+  "alternativas": [
+   "Mister Olympia",
+   "Ironman Kona",
+   "CrossFit Games",
+   "Arnold Classic"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-193",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual exercício abre os braços com halteres, deitado no banco, para trabalhar o peitoral?",
+  "alternativas": [
+   "Remada unilateral",
+   "Crucifixo",
+   "Tríceps testa",
+   "Elevação lateral"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-194",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual hormônio leva a glicose do sangue para dentro das células?",
+  "alternativas": [
+   "Insulina",
+   "Adrenalina",
+   "Cortisol",
+   "Testosterona"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-195",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual bebida esportiva repõe sais minerais e carboidrato perdidos no suor?",
+  "alternativas": [
+   "Energético",
+   "Água com gás",
+   "Chá gelado",
+   "Isotônico"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-196",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual maratona passa pelos cinco distritos de uma cidade americana?",
+  "alternativas": [
+   "Chicago",
+   "Nova York",
+   "Boston",
+   "Los Angeles"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-197",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual exercício leva a barra à frente dos ombros durante o agachamento?",
+  "alternativas": [
+   "Agachamento frontal",
+   "Agachamento sumô",
+   "Agachamento búlgaro",
+   "Agachamento livre"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-198",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual exercício puxa a barra de um cabo alto até o peito, para trabalhar as costas?",
+  "alternativas": [
+   "Remada curvada",
+   "Rosca direta",
+   "Rosca martelo",
+   "Puxada"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-199",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual exercício sobe num banco ou caixa, uma perna de cada vez, e desce?",
+  "alternativas": [
+   "Afundo",
+   "Stiff",
+   "Subida no banco",
+   "Elevação pélvica"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-200",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual termo do fisiculturismo indica a fase de ganhar massa, com mais calorias?",
+  "alternativas": [
+   "Cutting",
+   "Peaking",
+   "Bulking",
+   "Pump"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-201",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "O que é o metabolismo basal?",
+  "alternativas": [
+   "A energia gasta só durante o treino",
+   "A energia que o corpo gasta em repouso",
+   "A gordura guardada no fígado",
+   "A velocidade da digestão"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-202",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual postura de yoga, de bruços e com o peito erguido, imita um réptil?",
+  "alternativas": [
+   "Cobra",
+   "Cão",
+   "Gato",
+   "Pombo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-203",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual aparelho conta os passos de quem caminha ou corre?",
+  "alternativas": [
+   "Cronômetro",
+   "Oxímetro",
+   "Barômetro",
+   "Pedômetro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-204",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual corrida de rua é famosa por jogar pó colorido nos participantes?",
+  "alternativas": [
+   "São Silvestre",
+   "Color Run",
+   "Volta da Pampulha",
+   "Maratona de Boston"
+  ],
+  "correta": 1
  }
 ]

@@ -761,5 +761,243 @@
   "afirmacao": "O Estado Novo, de Getúlio Vargas, foi um período de eleições livres.",
   "verdadeiro": false,
   "explicacao": "Foi uma ditadura, entre 1937 e 1945, sem eleições e sem partidos."
+ },
+ {
+  "id": "vf-brasil-090",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Plano Real criou a URV, uma moeda virtual, antes da troca definitiva do dinheiro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-091",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Plano Collor, de 1990, bloqueou parte do dinheiro de contas e poupanças dos brasileiros.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-092",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Getúlio Vargas voltou à presidência em 1951, eleito pelo voto direto.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-093",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Parque Indígena do Xingu foi criado em 1961, no governo de Jânio Quadros.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-094",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Lei da Anistia, de 1979, foi sancionada pelo presidente Ernesto Geisel.",
+  "verdadeiro": false,
+  "explicacao": "Foi sancionada por João Figueiredo, em agosto de 1979."
+ },
+ {
+  "id": "vf-brasil-095",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "As ruínas de São Miguel das Missões ficam em Santa Catarina.",
+  "verdadeiro": false,
+  "explicacao": "Ficam no Rio Grande do Sul."
+ },
+ {
+  "id": "vf-brasil-096",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Getúlio Vargas se matou em 1954, ainda durante o Estado Novo.",
+  "verdadeiro": false,
+  "explicacao": "O Estado Novo acabou em 1945; em 1954 ele estava no governo eleito."
+ },
+ {
+  "id": "vf-brasil-097",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O cruzeiro deixou de existir em 1986 e nunca mais voltou a ser a moeda do Brasil.",
+  "verdadeiro": false,
+  "explicacao": "Voltou em 1990, no Plano Collor, e durou até 1993."
+ },
+ {
+  "id": "vf-brasil-098",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Brasil já teve uma moeda chamada cruzado novo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-099",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Brasília foi declarada Patrimônio Mundial pela Unesco em 1987.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-100",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "A ditadura militar brasileira durou mais de vinte anos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-101",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O AI-5 foi decretado no governo do general Castelo Branco.",
+  "verdadeiro": false,
+  "explicacao": "Foi decretado em 1968, no governo de Costa e Silva."
+ },
+ {
+  "id": "vf-brasil-102",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "A Terra Indígena Yanomami fica no estado de Mato Grosso.",
+  "verdadeiro": false,
+  "explicacao": "Fica em Roraima e no Amazonas."
+ },
+ {
+  "id": "vf-brasil-103",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O seringueiro Chico Mendes foi assassinado no Pará.",
+  "verdadeiro": false,
+  "explicacao": "Foi assassinado em 1988, em Xapuri, no Acre."
+ },
+ {
+  "id": "vf-brasil-104",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Constituição de 1988 permitiu o voto facultativo de jovens a partir dos 16 anos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-105",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A bandeira do Brasil atual foi adotada em 1822, com a Independência.",
+  "verdadeiro": false,
+  "explicacao": "Foi adotada em 1889, quatro dias depois da Proclamação da República."
+ },
+ {
+  "id": "vf-brasil-106",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Hino Nacional foi composto em 1831, para celebrar a abdicação de Dom Pedro I.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-107",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O real lançado em 1994 foi a primeira moeda brasileira com esse nome.",
+  "verdadeiro": false,
+  "explicacao": "O real já existiu na Colônia e no Império, no plural réis."
+ },
+ {
+  "id": "vf-brasil-108",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Tratado de Petrópolis, de 1903, previa a construção da ferrovia Madeira-Mamoré.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-109",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Acre pertenceu ao Brasil desde a época colonial.",
+  "verdadeiro": false,
+  "explicacao": "Era boliviano e foi incorporado ao Brasil em 1903."
+ },
+ {
+  "id": "vf-brasil-110",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Os primeiros imigrantes japoneses chegaram ao Brasil antes da grande imigração italiana.",
+  "verdadeiro": false,
+  "explicacao": "Os japoneses chegaram em 1908; a grande onda italiana começou na década de 1870."
+ },
+ {
+  "id": "vf-brasil-111",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A palavra brasileiro já designou quem trabalhava com o comércio de pau-brasil.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-112",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Florianópolis fica, em grande parte, numa ilha.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-113",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "A capital de Mato Grosso é Campo Grande.",
+  "verdadeiro": false,
+  "explicacao": "A capital é Cuiabá; Campo Grande é a capital de Mato Grosso do Sul."
+ },
+ {
+  "id": "vf-brasil-114",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Manaus fica às margens do Rio Negro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-115",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Plano Real trocou o cruzeiro pelo cruzado.",
+  "verdadeiro": false,
+  "explicacao": "Trocou o cruzeiro real pelo real."
+ },
+ {
+  "id": "vf-brasil-116",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Brasil tem um único fuso horário.",
+  "verdadeiro": false,
+  "explicacao": "Tem quatro fusos horários, contando as ilhas oceânicas."
+ },
+ {
+  "id": "vf-brasil-117",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Distrito Federal é a menor unidade da federação em área.",
+  "verdadeiro": true
  }
 ]

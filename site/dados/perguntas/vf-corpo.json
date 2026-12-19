@@ -567,5 +567,396 @@
   "dificuldade": "media",
   "afirmacao": "O estômago produz ácido clorídrico para ajudar na digestão.",
   "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-068",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "A medula espinhal consegue comandar alguns reflexos sem esperar uma ordem do cérebro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-069",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "O sinal nervoso viaja na mesma velocidade da luz.",
+  "verdadeiro": false,
+  "explicacao": "É bem mais lento: nos nervos mais rápidos chega a cerca de 120 metros por segundo."
+ },
+ {
+  "id": "vf-corpo-070",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "O ponto cego do olho existe porque ali o nervo óptico sai da retina, sem células sensíveis à luz.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-071",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Todas as artérias levam sangue rico em oxigênio.",
+  "verdadeiro": false,
+  "explicacao": "A artéria pulmonar leva sangue pobre em oxigênio do coração para os pulmões."
+ },
+ {
+  "id": "vf-corpo-072",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "As hemácias adultas não têm núcleo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-073",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Os músculos só conseguem puxar, nunca empurrar, por isso trabalham em pares.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-074",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "O plasma ocupa um pouco mais da metade do volume do sangue.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-075",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "O cheiro é um dos sentidos mais ligados às memórias e às emoções.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-076",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "O coração do bebê começa a bater ainda na barriga da mãe, nas primeiras semanas de gravidez.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-077",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "As plaquetas são as células do sangue responsáveis por carregar oxigênio.",
+  "verdadeiro": false,
+  "explicacao": "Quem carrega oxigênio são as hemácias; as plaquetas ajudam na coagulação."
+ },
+ {
+  "id": "vf-corpo-078",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "O corpo humano tem um único tipo de músculo, o que se move por vontade própria.",
+  "verdadeiro": false,
+  "explicacao": "Há três tipos: esquelético, liso e cardíaco."
+ },
+ {
+  "id": "vf-corpo-079",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Os bebês recém-nascidos enxergam tão bem quanto os adultos.",
+  "verdadeiro": false,
+  "explicacao": "No início a visão é bem embaçada e vai melhorando nos primeiros meses."
+ },
+ {
+  "id": "vf-corpo-080",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Sentimos o gosto dos alimentos só com a língua; o olfato não ajuda em nada.",
+  "verdadeiro": false,
+  "explicacao": "O olfato participa do sabor, por isso a comida parece sem graça quando o nariz está entupido."
+ },
+ {
+  "id": "vf-corpo-081",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "O sistema nervoso é formado apenas pelo cérebro e pela medula.",
+  "verdadeiro": false,
+  "explicacao": "Também fazem parte dele os nervos, que levam sinais por todo o corpo."
+ },
+ {
+  "id": "vf-corpo-082",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Os dois pulmões têm exatamente o mesmo tamanho.",
+  "verdadeiro": false,
+  "explicacao": "O esquerdo é um pouco menor, pois divide espaço com o coração."
+ },
+ {
+  "id": "vf-corpo-083",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Quem tem sangue O negativo pode receber sangue de qualquer tipo.",
+  "verdadeiro": false,
+  "explicacao": "Ele só pode receber O negativo; o que é universal é a sua doação."
+ },
+ {
+  "id": "vf-corpo-084",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "O fígado consegue se regenerar depois de perder parte do seu tecido.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-085",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "O esmalte do dente se regenera sozinho quando quebra.",
+  "verdadeiro": false,
+  "explicacao": "O esmalte não tem células vivas e não se regenera; por isso o dentista precisa restaurar."
+ },
+ {
+  "id": "vf-corpo-086",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Os pulmões nunca ficam totalmente vazios de ar, mesmo depois de expirar com força.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-087",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Quando o diafragma sobe, o ar entra nos pulmões.",
+  "verdadeiro": false,
+  "explicacao": "O ar entra quando o diafragma desce e aumenta o espaço do tórax."
+ },
+ {
+  "id": "vf-corpo-088",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Uma pessoa pode viver normalmente sem a vesícula biliar.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-089",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "A adrenalina é produzida pelas glândulas suprarrenais.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-090",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "A febre é uma reação que ajuda o corpo a combater infecções.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-091",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "O soluço é causado por contrações involuntárias do diafragma.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-092",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Um osso quebrado consegue se reconstruir sozinho, formando um calo ósseo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-093",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "A pele é a primeira barreira de defesa do corpo contra micróbios.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-094",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Em repouso, respiramos mais pela boca do que pelo nariz.",
+  "verdadeiro": false,
+  "explicacao": "O normal é respirar pelo nariz, que filtra, aquece e umedece o ar."
+ },
+ {
+  "id": "vf-corpo-095",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "O hormônio do crescimento é produzido pela tireoide.",
+  "verdadeiro": false,
+  "explicacao": "Ele vem da hipófise, na base do cérebro."
+ },
+ {
+  "id": "vf-corpo-096",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Beber água durante as refeições atrapalha a digestão.",
+  "verdadeiro": false,
+  "explicacao": "Não atrapalha; é um mito comum."
+ },
+ {
+  "id": "vf-corpo-097",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Escovar os dentes com muita força remove melhor a placa bacteriana.",
+  "verdadeiro": false,
+  "explicacao": "A força machuca a gengiva e desgasta o esmalte; o ideal é escovar com suavidade."
+ },
+ {
+  "id": "vf-corpo-098",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Os rins servem apenas para produzir urina.",
+  "verdadeiro": false,
+  "explicacao": "Eles também controlam a pressão, produzem hormônios e ativam a vitamina D."
+ },
+ {
+  "id": "vf-corpo-099",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Durante a noite, o sono passa por vários ciclos de cerca de 90 minutos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-100",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Os sonhos só acontecem na fase REM do sono.",
+  "verdadeiro": false,
+  "explicacao": "Sonhamos em outras fases também, mas os sonhos mais vívidos ocorrem no sono REM."
+ },
+ {
+  "id": "vf-corpo-101",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "As plaquetas são células completas, com núcleo.",
+  "verdadeiro": false,
+  "explicacao": "São pequenos fragmentos de células, sem núcleo."
+ },
+ {
+  "id": "vf-corpo-102",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Cada rim tem cerca de um milhão de filtros microscópicos, os néfrons.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-103",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Depois da morte, o cabelo e as unhas continuam crescendo.",
+  "verdadeiro": false,
+  "explicacao": "Parecem crescer porque a pele se retrai, mas o crescimento para."
+ },
+ {
+  "id": "vf-corpo-104",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Pessoas de pele clara e de pele escura têm quase o mesmo número de melanócitos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-105",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "O corpo repõe milhões de hemácias por segundo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-106",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Uma pessoa pode viver normalmente com um só rim.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-107",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "A pele é o maior órgão do corpo humano.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-108",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Arrancar um cabelo branco faz nascerem outros no lugar.",
+  "verdadeiro": false,
+  "explicacao": "Cada fio nasce do próprio folículo, e o arranque não multiplica os brancos."
+ },
+ {
+  "id": "vf-corpo-109",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "O tipo sanguíneo é herdado do pai e da mãe.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-110",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "A urina é feita só de água.",
+  "verdadeiro": false,
+  "explicacao": "Ela também leva ureia, sais e outras substâncias."
+ },
+ {
+  "id": "vf-corpo-111",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Pessoas de pele escura não precisam usar protetor solar.",
+  "verdadeiro": false,
+  "explicacao": "Elas têm mais proteção natural, mas também podem se queimar e ter câncer de pele."
+ },
+ {
+  "id": "vf-corpo-112",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Em dia nublado a pele não corre risco de se queimar.",
+  "verdadeiro": false,
+  "explicacao": "Os raios ultravioleta atravessam as nuvens, e a pele pode se queimar."
+ },
+ {
+  "id": "vf-corpo-113",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "O arrepio acontece por pequenos músculos ligados aos pelos da pele.",
+  "verdadeiro": true
  }
 ]

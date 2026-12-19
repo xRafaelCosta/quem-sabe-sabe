@@ -2422,5 +2422,649 @@
    "Liberdade ainda que tardia"
   ],
   "correta": 3
+ },
+ {
+  "id": "mc-brasil-173",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual órgão do Estado Novo, criado em 1939, controlava a imprensa, o rádio e a propaganda do governo?",
+  "alternativas": [
+   "DIP",
+   "DOPS",
+   "SNI",
+   "DASP"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-174",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade fluminense abriga a Companhia Siderúrgica Nacional, símbolo da industrialização de Vargas?",
+  "alternativas": [
+   "Ipatinga",
+   "Volta Redonda",
+   "Cubatão",
+   "Betim"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-175",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ato institucional de 1965 extinguiu os partidos políticos existentes no Brasil?",
+  "alternativas": [
+   "AI-1",
+   "AI-3",
+   "AI-2",
+   "AI-5"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-176",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual moeda circulou no Brasil de 1986 a 1989, criada pelo Plano Cruzado?",
+  "alternativas": [
+   "Cruzeiro",
+   "Cruzeiro real",
+   "Mil-réis",
+   "Cruzado"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-177",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano o cruzeiro substituiu o mil-réis como moeda do Brasil?",
+  "alternativas": [
+   "1942",
+   "1930",
+   "1964",
+   "1986"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-178",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual animal marinho aparece na nota de cem reais?",
+  "alternativas": [
+   "Tartaruga-marinha",
+   "Garoupa",
+   "Peixe-boi",
+   "Baleia-jubarte"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-179",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade mineira ficam os Doze Profetas esculpidos por Aleijadinho, Patrimônio Mundial?",
+  "alternativas": [
+   "Mariana",
+   "Tiradentes",
+   "Congonhas",
+   "Diamantina"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-180",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual atol potiguar forma com Fernando de Noronha um sítio Patrimônio Natural da Unesco?",
+  "alternativas": [
+   "Abrolhos",
+   "Trindade",
+   "São Pedro e São Paulo",
+   "Atol das Rocas"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-181",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual empresário americano criou Fordlândia, no Pará, para plantar seringueiras?",
+  "alternativas": [
+   "Henry Ford",
+   "Thomas Edison",
+   "John Rockefeller",
+   "Howard Hughes"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-182",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual estado brasileiro faz fronteira com o maior número de países?",
+  "alternativas": [
+   "Mato Grosso do Sul",
+   "Amazonas",
+   "Roraima",
+   "Acre"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-183",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual movimento musical mineiro reuniu Milton Nascimento e Lô Borges nos anos 1970?",
+  "alternativas": [
+   "Jovem Guarda",
+   "Manguebeat",
+   "Clube da Esquina",
+   "Tropicália"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-184",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual jornalista foi morto em 1975, em um órgão da repressão em São Paulo, aumentando os protestos contra a ditadura?",
+  "alternativas": [
+   "Rubens Paiva",
+   "Carlos Marighella",
+   "Stuart Angel",
+   "Vladimir Herzog"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-185",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a maior terra indígena do Brasil em extensão, entre Roraima e Amazonas?",
+  "alternativas": [
+   "Yanomami",
+   "Raposa Serra do Sol",
+   "Vale do Javari",
+   "Xingu"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-186",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual presidente militar governou durante o chamado milagre econômico, de 1969 a 1974?",
+  "alternativas": [
+   "Geisel",
+   "Médici",
+   "Figueiredo",
+   "Costa e Silva"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-187",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual lei de 1979 permitiu a volta dos exilados políticos ao Brasil?",
+  "alternativas": [
+   "Lei Falcão",
+   "Lei de Imprensa",
+   "Lei da Anistia",
+   "Lei de Segurança Nacional"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-188",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual marechal fundou o Serviço de Proteção aos Índios, em 1910?",
+  "alternativas": [
+   "Duque de Caxias",
+   "Deodoro da Fonseca",
+   "Oswaldo Cruz",
+   "Rondon"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-189",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual seringueiro e ambientalista do Acre foi assassinado em 1988?",
+  "alternativas": [
+   "Chico Mendes",
+   "Raoni",
+   "Davi Kopenawa",
+   "Ailton Krenak"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-190",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual líder indígena kayapó é conhecido pelo botoque no lábio e pela defesa da Amazônia?",
+  "alternativas": [
+   "Ailton Krenak",
+   "Raoni",
+   "Davi Kopenawa",
+   "Megaron"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-191",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual prato paraense é um caldo de tucupi com jambu, que deixa a boca dormente?",
+  "alternativas": [
+   "Vatapá",
+   "Pirão",
+   "Tacacá",
+   "Mingau"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-192",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual capital do Nordeste tem o centro histórico declarado Patrimônio Mundial em 1997?",
+  "alternativas": [
+   "Fortaleza",
+   "Natal",
+   "Aracaju",
+   "São Luís"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-193",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "As ruínas de São Miguel das Missões, no Rio Grande do Sul, foram construídas por qual ordem religiosa?",
+  "alternativas": [
+   "Jesuítas",
+   "Franciscanos",
+   "Beneditinos",
+   "Carmelitas"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-194",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual animal do Cerrado aparece na nota de duzentos reais?",
+  "alternativas": [
+   "Tamanduá-bandeira",
+   "Lobo-guará",
+   "Onça-parda",
+   "Cachorro-do-mato"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-195",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual capital brasileira é chamada de Veneza Brasileira, por seus rios e pontes?",
+  "alternativas": [
+   "Belém",
+   "Manaus",
+   "Recife",
+   "Aracaju"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-196",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem presidiu a Assembleia Constituinte e promulgou a Constituição de 1988?",
+  "alternativas": [
+   "Ulysses Guimarães",
+   "Tancredo Neves",
+   "Mário Covas",
+   "Leonel Brizola"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-197",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem escreveu a letra do Hino Nacional Brasileiro?",
+  "alternativas": [
+   "Olavo Bilac",
+   "Osório Duque-Estrada",
+   "Castro Alves",
+   "Casimiro de Abreu"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-198",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "A bandeira do Brasil mostra o céu do Rio de Janeiro em qual data?",
+  "alternativas": [
+   "7 de setembro de 1822",
+   "22 de abril de 1500",
+   "15 de novembro de 1889",
+   "13 de maio de 1888"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-199",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano todo o eleitorado brasileiro votou, pela primeira vez, em urna eletrônica?",
+  "alternativas": [
+   "1994",
+   "1996",
+   "2004",
+   "2000"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-200",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rodovia aberta nos anos 1970 vai de Cabedelo, na Paraíba, até Lábrea, no Amazonas?",
+  "alternativas": [
+   "Transamazônica",
+   "Belém-Brasília",
+   "Cuiabá-Santarém",
+   "Rio-Bahia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-201",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ferrovia, conhecida como Ferrovia do Diabo, ligava Porto Velho a Guajará-Mirim?",
+  "alternativas": [
+   "Estrada de Ferro Carajás",
+   "Madeira-Mamoré",
+   "Estrada de Ferro Vitória a Minas",
+   "Noroeste do Brasil"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-202",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano chegou a Santos o navio Kasato Maru, com os primeiros imigrantes japoneses?",
+  "alternativas": [
+   "1888",
+   "1895",
+   "1908",
+   "1924"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-203",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual capital estadual foi planejada pelo engenheiro Aarão Reis e inaugurada em 1897?",
+  "alternativas": [
+   "Goiânia",
+   "Aracaju",
+   "Teresina",
+   "Belo Horizonte"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-204",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual estado brasileiro faz divisa com apenas um outro estado?",
+  "alternativas": [
+   "Amapá",
+   "Acre",
+   "Roraima",
+   "Sergipe"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-205",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Quais plantas aparecem nos ramos do Brasão de Armas da República?",
+  "alternativas": [
+   "Cana-de-açúcar e algodão",
+   "Café e fumo",
+   "Cacau e borracha",
+   "Milho e trigo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-206",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Em que data se comemora o Dia da Bandeira no Brasil?",
+  "alternativas": [
+   "7 de setembro",
+   "15 de novembro",
+   "19 de novembro",
+   "21 de abril"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-207",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade paulista tem nome inspirado nos imigrantes confederados que vieram dos Estados Unidos?",
+  "alternativas": [
+   "Campinas",
+   "Piracicaba",
+   "Limeira",
+   "Americana"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-208",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual brasileiro pintou os painéis Guerra e Paz, que fazem parte da sede da ONU?",
+  "alternativas": [
+   "Candido Portinari",
+   "Di Cavalcanti",
+   "Tarsila do Amaral",
+   "Anita Malfatti"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-209",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual candidato venceu a eleição presidencial de 1994, embalado pelo sucesso do Plano Real?",
+  "alternativas": [
+   "Lula",
+   "Fernando Henrique Cardoso",
+   "Leonel Brizola",
+   "Orestes Quércia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-210",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual estado nasceu da divisão de Mato Grosso, em 1977?",
+  "alternativas": [
+   "Tocantins",
+   "Rondônia",
+   "Mato Grosso do Sul",
+   "Acre"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-211",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Em qual estado fica São Leopoldo, onde chegaram os primeiros imigrantes alemães do Sul, em 1824?",
+  "alternativas": [
+   "Santa Catarina",
+   "Paraná",
+   "São Paulo",
+   "Rio Grande do Sul"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-212",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual rua de São Paulo é famosa pelo comércio dos imigrantes sírios e libaneses?",
+  "alternativas": [
+   "Rua 25 de Março",
+   "Rua Augusta",
+   "Rua Oscar Freire",
+   "Rua Santa Ifigênia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-213",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual bairro paulistano, também chamado de Bixiga, concentrou imigrantes italianos?",
+  "alternativas": [
+   "Pinheiros",
+   "Bela Vista",
+   "Santana",
+   "Vila Madalena"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-214",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade é o A do Grande ABC paulista, ao lado de São Bernardo do Campo e São Caetano do Sul?",
+  "alternativas": [
+   "Alphaville",
+   "Araraquara",
+   "Santo André",
+   "Americana"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-215",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual movimento de jovens com rosto pintado foi às ruas, em 1992, pedindo o impeachment de Collor?",
+  "alternativas": [
+   "Diretas Já",
+   "Cívico-Militar",
+   "Tropicália",
+   "Caras-pintadas"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-216",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual foi o último presidente militar do Brasil, que governou de 1979 a 1985?",
+  "alternativas": [
+   "João Figueiredo",
+   "Ernesto Geisel",
+   "Costa e Silva",
+   "Castelo Branco"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-217",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Imigrantes de qual país fundaram Holambra, no interior de São Paulo, famosa pelas flores?",
+  "alternativas": [
+   "Bélgica",
+   "Holanda",
+   "Alemanha",
+   "Japão"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-218",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital do Acre?",
+  "alternativas": [
+   "Porto Velho",
+   "Cruzeiro do Sul",
+   "Rio Branco",
+   "Manaus"
+  ],
+  "correta": 2
  }
 ]
