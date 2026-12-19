@@ -3372,5 +3372,1227 @@
    "Água-viva"
   ],
   "correta": 0
+ },
+ {
+  "id": "mc-ciencia-242",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cientista inglês descobriu o elétron, em 1897?",
+  "alternativas": [
+   "Michael Faraday",
+   "James Chadwick",
+   "J. J. Thomson",
+   "Niels Bohr"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-243",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cientista neozelandês mostrou, em 1911, que o átomo tem um núcleo pequeno e denso?",
+  "alternativas": [
+   "J. J. Thomson",
+   "John Dalton",
+   "Niels Bohr",
+   "Ernest Rutherford"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-244",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual físico escocês reuniu eletricidade, magnetismo e luz em um conjunto de equações?",
+  "alternativas": [
+   "Michael Faraday",
+   "James Clerk Maxwell",
+   "Isaac Newton",
+   "Lord Kelvin"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-245",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cientista inglês descobriu, em 1831, a indução eletromagnética, base dos geradores de energia?",
+  "alternativas": [
+   "Michael Faraday",
+   "Nikola Tesla",
+   "Thomas Edison",
+   "Benjamin Franklin"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-246",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual físico alemão formulou o princípio da incerteza, da física quântica?",
+  "alternativas": [
+   "Werner Heisenberg",
+   "Max Planck",
+   "Erwin Schrödinger",
+   "Wolfgang Pauli"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-247",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro elemento químico produzido artificialmente, em laboratório?",
+  "alternativas": [
+   "Plutônio",
+   "Netúnio",
+   "Frâncio",
+   "Tecnécio"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-248",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o único não metal que é líquido à temperatura ambiente?",
+  "alternativas": [
+   "Iodo",
+   "Cloro",
+   "Bromo",
+   "Enxofre"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-249",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual tipo de lente é usado nos óculos para corrigir a miopia?",
+  "alternativas": [
+   "Convergente",
+   "Divergente",
+   "Cilíndrica",
+   "Bifocal"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-250",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cor da luz sofre o maior desvio ao atravessar um prisma?",
+  "alternativas": [
+   "Violeta",
+   "Vermelha",
+   "Verde",
+   "Amarela"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-251",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Entre as radiações alfa, beta e gama, qual é a que atravessa mais matéria?",
+  "alternativas": [
+   "Alfa",
+   "Gama",
+   "Beta",
+   "Nenhuma atravessa"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-252",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual estado da matéria está a maior parte do Sol e das outras estrelas?",
+  "alternativas": [
+   "Gasoso",
+   "Líquido",
+   "Plasma",
+   "Sólido"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-253",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual elemento químico foi batizado em homenagem ao planeta Urano?",
+  "alternativas": [
+   "Netúnio",
+   "Plutônio",
+   "Titânio",
+   "Urânio"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-254",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ácido forte é usado nas baterias dos carros?",
+  "alternativas": [
+   "Ácido clorídrico",
+   "Ácido cítrico",
+   "Ácido acético",
+   "Ácido sulfúrico"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-255",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual unidade mede a capacidade de um capacitor de armazenar carga elétrica?",
+  "alternativas": [
+   "Henry",
+   "Coulomb",
+   "Farad",
+   "Weber"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-256",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o segundo elemento mais abundante na crosta terrestre, depois do oxigênio?",
+  "alternativas": [
+   "Silício",
+   "Alumínio",
+   "Ferro",
+   "Carbono"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-257",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual gás nobre brilha em laranja-avermelhado nos letreiros luminosos?",
+  "alternativas": [
+   "Hélio",
+   "Neônio",
+   "Argônio",
+   "Criptônio"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-258",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual unidade mede a potência elétrica, como a de uma lâmpada?",
+  "alternativas": [
+   "Joule",
+   "Volt",
+   "Watt",
+   "Ampère"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-259",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual unidade mede a intensidade da corrente elétrica?",
+  "alternativas": [
+   "Volt",
+   "Ohm",
+   "Watt",
+   "Ampère"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-260",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual fenômeno faz um lápis parecer quebrado dentro de um copo com água?",
+  "alternativas": [
+   "Reflexão da luz",
+   "Refração da luz",
+   "Dispersão",
+   "Absorção"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-261",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual físico imaginou um gato que está vivo e morto ao mesmo tempo dentro de uma caixa?",
+  "alternativas": [
+   "Erwin Schrödinger",
+   "Werner Heisenberg",
+   "Albert Einstein",
+   "Niels Bohr"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-262",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual partícula, detectada em 2012 no CERN, ficou conhecida como partícula de Deus?",
+  "alternativas": [
+   "Quark",
+   "Neutrino",
+   "Bóson de Higgs",
+   "Fóton"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-263",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é a fórmula química da água oxigenada?",
+  "alternativas": [
+   "H2O",
+   "H2O2",
+   "CO2",
+   "O3"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-264",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Quais gases formam, principalmente, o gás de cozinha do botijão?",
+  "alternativas": [
+   "Propano e butano",
+   "Metano e etano",
+   "Hidrogênio e hélio",
+   "Oxigênio e nitrogênio"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-265",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Em comparação com a gravidade da Terra, quanto é a gravidade da Lua?",
+  "alternativas": [
+   "Metade",
+   "Um terço",
+   "A mesma",
+   "Cerca de um sexto"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-266",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual instrumento mede a umidade do ar?",
+  "alternativas": [
+   "Barômetro",
+   "Anemômetro",
+   "Termômetro",
+   "Higrômetro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-267",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual cientista mostrou que a luz branca se decompõe em cores usando um prisma?",
+  "alternativas": [
+   "Galileu Galilei",
+   "Isaac Newton",
+   "Albert Einstein",
+   "Thomas Edison"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-268",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual elemento químico é usado para desinfetar a água das piscinas?",
+  "alternativas": [
+   "Cloro",
+   "Enxofre",
+   "Fósforo",
+   "Nitrogênio"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-269",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual elemento é usado para calcular a idade de restos de seres vivos de até 50 mil anos?",
+  "alternativas": [
+   "Urânio",
+   "Potássio",
+   "Carbono",
+   "Cálcio"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-270",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual tipo de espelho, usado em retrovisores de carros e lojas, amplia o campo de visão?",
+  "alternativas": [
+   "Convexo",
+   "Côncavo",
+   "Plano",
+   "Prismático"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-271",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual planeta do Sistema Solar tem os ventos mais rápidos, passando de 2.000 km/h?",
+  "alternativas": [
+   "Netuno",
+   "Júpiter",
+   "Saturno",
+   "Urano"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-272",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama a região de objetos gelados além da órbita de Netuno, onde fica Plutão?",
+  "alternativas": [
+   "Nuvem de Oort",
+   "Cinturão de Kuiper",
+   "Cinturão de asteroides",
+   "Cinturão de Van Allen"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-273",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual módulo pousou num cometa em 2014, levado pela sonda Rosetta?",
+  "alternativas": [
+   "Giotto",
+   "Pathfinder",
+   "Philae",
+   "Galileo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-274",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual sonda pousou em Titã, lua de Saturno, em 2005?",
+  "alternativas": [
+   "Cassini",
+   "Galileo",
+   "Pioneer",
+   "Huygens"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-275",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi a última missão Apollo a levar astronautas à Lua, em 1972?",
+  "alternativas": [
+   "Apollo 17",
+   "Apollo 16",
+   "Apollo 13",
+   "Apollo 12"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-276",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Quantas pessoas já pisaram na Lua, no total?",
+  "alternativas": [
+   "6",
+   "12",
+   "9",
+   "24"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-277",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o maior vulcão do Sistema Solar, localizado em Marte?",
+  "alternativas": [
+   "Mauna Loa",
+   "Etna",
+   "Monte Olimpo",
+   "Monte Fuji"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-278",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "No fim da vida, o Sol deve virar qual tipo de astro, pequeno e muito denso?",
+  "alternativas": [
+   "Buraco negro",
+   "Estrela de nêutrons",
+   "Supernova",
+   "Anã branca"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-279",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual médico alemão identificou, em 1882, a bactéria que causa a tuberculose?",
+  "alternativas": [
+   "Robert Koch",
+   "Louis Pasteur",
+   "Alexander Fleming",
+   "Joseph Lister"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-280",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual camada da atmosfera ocorrem as auroras e orbita a Estação Espacial Internacional?",
+  "alternativas": [
+   "Mesosfera",
+   "Termosfera",
+   "Estratosfera",
+   "Exosfera"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-281",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a maior placa tectônica do planeta?",
+  "alternativas": [
+   "Placa Sul-Americana",
+   "Placa Africana",
+   "Placa do Pacífico",
+   "Placa Eurasiática"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-282",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "De onde vêm as partículas que, ao atingirem a atmosfera, formam as auroras polares?",
+  "alternativas": [
+   "De tempestades",
+   "De cometas",
+   "De vulcões",
+   "Do vento solar"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-283",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual astrônomo americano descobriu Plutão, em 1930?",
+  "alternativas": [
+   "Clyde Tombaugh",
+   "Percival Lowell",
+   "William Herschel",
+   "Edwin Hubble"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-284",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rocha forma a maior parte do fundo dos oceanos?",
+  "alternativas": [
+   "Granito",
+   "Basalto",
+   "Mármore",
+   "Arenito"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-285",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual astrônomo americano mostrou, nos anos 1920, que as galáxias se afastam umas das outras?",
+  "alternativas": [
+   "Carl Sagan",
+   "Stephen Hawking",
+   "Edwin Hubble",
+   "Neil Armstrong"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-286",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a explosão final de uma estrela muito maior que o Sol?",
+  "alternativas": [
+   "Nebulosa",
+   "Quasar",
+   "Pulsar",
+   "Supernova"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-287",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Quantos anos terrestres Júpiter leva para dar uma volta em torno do Sol?",
+  "alternativas": [
+   "Cerca de 12",
+   "Cerca de 1",
+   "Cerca de 29",
+   "Cerca de 84"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-288",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Quais são os cromossomos sexuais de uma mulher?",
+  "alternativas": [
+   "XY",
+   "XX",
+   "YY",
+   "XXY"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-289",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é a unidade básica da hereditariedade, um trecho de DNA com uma instrução?",
+  "alternativas": [
+   "Cromossomo",
+   "Proteína",
+   "Gene",
+   "Enzima"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-290",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o conjunto completo de genes de um ser vivo?",
+  "alternativas": [
+   "Cariótipo",
+   "Fenótipo",
+   "Plasmídeo",
+   "Genoma"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-291",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual microrganismo faz a massa do pão crescer ao fermentar o açúcar?",
+  "alternativas": [
+   "Levedura",
+   "Bactéria do iogurte",
+   "Bolor",
+   "Alga"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-292",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Em qual tipo de rocha costumam ser encontrados os fósseis?",
+  "alternativas": [
+   "Ígnea",
+   "Sedimentar",
+   "Metamórfica",
+   "Cristalina"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-293",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Em qual placa tectônica fica quase todo o Brasil?",
+  "alternativas": [
+   "Placa de Nazca",
+   "Placa do Caribe",
+   "Placa Sul-Americana",
+   "Placa Africana"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-294",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual nome recebeu o raro furacão que atingiu o Sul do Brasil em 2004?",
+  "alternativas": [
+   "Iracema",
+   "Cecília",
+   "Aurora",
+   "Catarina"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-295",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual gás é o principal responsável pelo aquecimento global causado pelo ser humano?",
+  "alternativas": [
+   "Dióxido de carbono",
+   "Monóxido de carbono",
+   "Hidrogênio",
+   "Argônio"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-296",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual tipo de nuvem é baixa, cinzenta e cobre o céu de forma uniforme, como um lençol?",
+  "alternativas": [
+   "Cirro",
+   "Estrato",
+   "Cumulonimbo",
+   "Cúmulo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-297",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a divisão celular que forma duas células iguais à original?",
+  "alternativas": [
+   "Meiose",
+   "Fagocitose",
+   "Mitose",
+   "Osmose"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-298",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a nuvem de gás e poeira onde nascem as estrelas?",
+  "alternativas": [
+   "Galáxia",
+   "Cometa",
+   "Constelação",
+   "Nebulosa"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-299",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual tipo de estrela é o nosso Sol, segundo seu tamanho e brilho?",
+  "alternativas": [
+   "Anã amarela",
+   "Gigante vermelha",
+   "Anã branca",
+   "Supergigante azul"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-300",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual inventor americano criou, em 1839, a vulcanização, processo que deixou a borracha firme e resistente?",
+  "alternativas": [
+   "Harvey Firestone",
+   "John Dunlop",
+   "Charles Goodyear",
+   "Charles Macintosh"
+  ],
+  "correta": 2,
+  "curiosidade": "Ele descobriu que aquecer a borracha com enxofre a deixava mais resistente."
+ },
+ {
+  "id": "mc-ciencia-301",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual físico italiano comandou, em 1942, o primeiro reator nuclear do mundo, em Chicago?",
+  "alternativas": [
+   "Enrico Fermi",
+   "Niels Bohr",
+   "Edward Teller",
+   "Robert Oppenheimer"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-302",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual programa brasileiro, criado em 1975, incentivou o uso do etanol da cana como combustível?",
+  "alternativas": [
+   "Proinfa",
+   "Proconve",
+   "Pronaf",
+   "Proálcool"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-303",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual região brasileira concentra a maior parte da geração de energia eólica do país?",
+  "alternativas": [
+   "Sul",
+   "Nordeste",
+   "Sudeste",
+   "Centro-Oeste"
+  ],
+  "correta": 1,
+  "curiosidade": "Os ventos constantes do litoral nordestino favorecem as torres."
+ },
+ {
+  "id": "mc-ciencia-304",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o efeito que permite às células solares transformarem luz em eletricidade?",
+  "alternativas": [
+   "Efeito fotovoltaico",
+   "Efeito estufa",
+   "Efeito Joule",
+   "Efeito Doppler"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-305",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Por que o detergente consegue tirar a gordura dos pratos?",
+  "alternativas": [
+   "Derrete a gordura com o calor",
+   "Dissolve a gordura como um ácido",
+   "Une-se à gordura e à água ao mesmo tempo",
+   "Transforma a gordura em açúcar"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-306",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "De qual metal, de altíssimo ponto de fusão, é feito o filamento das lâmpadas incandescentes?",
+  "alternativas": [
+   "Platina",
+   "Tungstênio",
+   "Titânio",
+   "Níquel"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-307",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual tipo de usina aproveita o sobe e desce da maré para gerar eletricidade?",
+  "alternativas": [
+   "Geotérmica",
+   "Termelétrica",
+   "Nuclear",
+   "Maremotriz"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-308",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a função do catalisador, no escapamento dos carros?",
+  "alternativas": [
+   "Silenciar o barulho do motor",
+   "Aumentar a potência do motor",
+   "Reduzir os gases poluentes emitidos",
+   "Esfriar os gases de saída"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-309",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual processo separa o petróleo em gasolina, diesel e querosene, segundo o ponto de ebulição de cada um?",
+  "alternativas": [
+   "Destilação fracionada",
+   "Craqueamento",
+   "Filtração",
+   "Fermentação"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-310",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual combustível fóssil nasceu de plantas de pântanos soterrados, e não de organismos marinhos como o petróleo?",
+  "alternativas": [
+   "Gás natural",
+   "Xisto betuminoso",
+   "Gasolina",
+   "Carvão mineral"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-311",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual elemento é a base das baterias recarregáveis dos celulares e dos carros elétricos?",
+  "alternativas": [
+   "Chumbo",
+   "Lítio",
+   "Zinco",
+   "Cádmio"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-312",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual gás é o principal componente do gás natural usado em cozinhas e indústrias?",
+  "alternativas": [
+   "Metano",
+   "Propano",
+   "Butano",
+   "Etano"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-313",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Por que o leite longa vida pode ficar fora da geladeira enquanto a caixa está fechada?",
+  "alternativas": [
+   "Leva conservantes que o congelam",
+   "É feito só de leite em pó",
+   "Passa por UHT e vem em caixa estéril",
+   "A caixa produz frio por dentro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-314",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rocha, aquecida num forno com argila, é a principal matéria-prima do cimento?",
+  "alternativas": [
+   "Granito",
+   "Calcário",
+   "Basalto",
+   "Quartzito"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-315",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Por que a pipoca estoura?",
+  "alternativas": [
+   "O óleo esquenta e explode o milho",
+   "O amido do milho derrete",
+   "O ar preso queima por dentro",
+   "A água do grão vira vapor e rompe a casca"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-316",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Por que sentimos frio ao sair da piscina?",
+  "alternativas": [
+   "O cloro esfria a pele",
+   "O corpo para de produzir calor",
+   "A água evapora e tira calor da pele",
+   "O ar fica mais gelado perto da água"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-317",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "O que a geladeira faz com o calor retirado de dentro dela?",
+  "alternativas": [
+   "Joga para fora, pela serpentina",
+   "Guarda no congelador",
+   "Transforma em gelo",
+   "Faz o calor desaparecer"
+  ],
+  "correta": 0,
+  "curiosidade": "A parte quente fica atrás ou embaixo, por isso o local precisa de ventilação."
+ },
+ {
+  "id": "mc-ciencia-318",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual cor de lixeira da coleta seletiva recebe o vidro?",
+  "alternativas": [
+   "Azul",
+   "Amarela",
+   "Vermelha",
+   "Verde"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-319",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual cor de lixeira da coleta seletiva recebe o plástico?",
+  "alternativas": [
+   "Azul",
+   "Vermelha",
+   "Verde",
+   "Amarela"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-320",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o processo que transforma restos de comida e folhas em adubo?",
+  "alternativas": [
+   "Compostagem",
+   "Incineração",
+   "Decantação",
+   "Vulcanização"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-321",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "O que indica o triângulo de setas com um número, nas embalagens de plástico?",
+  "alternativas": [
+   "Quantas vezes pode ser reutilizada",
+   "Que o plástico é biodegradável",
+   "O tipo de plástico, para a reciclagem",
+   "A data de validade da embalagem"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-322",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual tipo de energia uma pilha armazena?",
+  "alternativas": [
+   "Térmica",
+   "Química",
+   "Nuclear",
+   "Mecânica"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-323",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Por que se joga sal sobre o gelo das estradas, em países frios?",
+  "alternativas": [
+   "O sal esquenta o gelo ao reagir",
+   "O sal é pesado e quebra o gelo",
+   "O sal atrai o calor do Sol",
+   "O sal faz a água congelar só mais frio"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-324",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Por que um copo gelado fica molhado por fora num dia quente?",
+  "alternativas": [
+   "A água atravessa o vidro",
+   "O copo solta suor",
+   "O vapor de água do ar condensa no copo",
+   "O gelo vaza pelas paredes"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-325",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual parte do chuveiro elétrico esquenta a água?",
+  "alternativas": [
+   "A resistência",
+   "O disjuntor",
+   "O fio terra",
+   "O registro"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-326",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual destas fontes de energia é renovável?",
+  "alternativas": [
+   "Petróleo",
+   "Carvão mineral",
+   "Gás natural",
+   "Biomassa, como o bagaço de cana"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-327",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "De qual matéria-prima vem a maior parte dos plásticos?",
+  "alternativas": [
+   "Areia",
+   "Petróleo",
+   "Algodão",
+   "Milho"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-328",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "O que é um curto-circuito?",
+  "alternativas": [
+   "Corrente por um caminho sem resistência",
+   "A lâmpada queimar de tanto uso",
+   "Faltar energia em toda a rua",
+   "O fio ficar esticado demais"
+  ],
+  "correta": 0,
+  "curiosidade": "Isso aquece os fios e pode causar incêndio, por isso existem os disjuntores."
  }
 ]

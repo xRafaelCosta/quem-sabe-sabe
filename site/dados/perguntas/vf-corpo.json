@@ -958,5 +958,397 @@
   "dificuldade": "media",
   "afirmacao": "O arrepio acontece por pequenos músculos ligados aos pelos da pele.",
   "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-114",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "O sangue passa pelos pulmões e volta ao coração antes de seguir para o resto do corpo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-115",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "O coração tem artérias próprias, as coronárias, que levam sangue a ele mesmo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-116",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "O ar que soltamos ao expirar é feito só de gás carbônico.",
+  "verdadeiro": false,
+  "explicacao": "Ele ainda tem muito nitrogênio e boa parte do oxigênio que não foi usado."
+ },
+ {
+  "id": "vf-corpo-117",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "O estômago não tem nenhuma proteção contra o próprio ácido.",
+  "verdadeiro": false,
+  "explicacao": "Uma camada de muco o protege; sem ela podem surgir úlceras."
+ },
+ {
+  "id": "vf-corpo-118",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "A cartilagem não tem vasos sanguíneos, por isso se recupera devagar.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-119",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Todos os músculos do corpo estão presos a ossos.",
+  "verdadeiro": false,
+  "explicacao": "Alguns se prendem à pele, como os do rosto, e outros formam anéis, como os esfíncteres."
+ },
+ {
+  "id": "vf-corpo-120",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Na musculação, o músculo cresce porque ganha muitas fibras novas.",
+  "verdadeiro": false,
+  "explicacao": "Em geral, cada fibra é que engrossa; o número de fibras muda pouco."
+ },
+ {
+  "id": "vf-corpo-121",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Depois da morte, os músculos enrijecem porque falta energia para relaxar.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-122",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "O fígado é a maior glândula do corpo humano.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-123",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "O coração para por um instante a cada espirro.",
+  "verdadeiro": false,
+  "explicacao": "O coração continua batendo; isso é só um mito."
+ },
+ {
+  "id": "vf-corpo-124",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "As veias têm paredes mais grossas que as artérias.",
+  "verdadeiro": false,
+  "explicacao": "As artérias suportam mais pressão e têm paredes mais grossas."
+ },
+ {
+  "id": "vf-corpo-125",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Os glóbulos vermelhos têm formato de disco, mais fino no centro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-126",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "A língua é o músculo mais forte do corpo.",
+  "verdadeiro": false,
+  "explicacao": "Ela é muito ágil, mas não é o músculo mais forte."
+ },
+ {
+  "id": "vf-corpo-127",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "A bile contém enzimas que digerem as proteínas.",
+  "verdadeiro": false,
+  "explicacao": "A bile não tem enzimas; ela só ajuda a separar as gorduras."
+ },
+ {
+  "id": "vf-corpo-128",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Uma pessoa pode viver normalmente sem o apêndice.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-129",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "O intestino tem centenas de milhões de neurônios, por isso é chamado de segundo cérebro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-130",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Pessoas criativas usam mais o lado direito do cérebro, e as lógicas, o lado esquerdo.",
+  "verdadeiro": false,
+  "explicacao": "Isso é mito: os dois lados trabalham juntos em quase tudo."
+ },
+ {
+  "id": "vf-corpo-131",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "A maior parte da serotonina do corpo é produzida no intestino.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-132",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Os hormônios são levados pelos nervos até os órgãos.",
+  "verdadeiro": false,
+  "explicacao": "Os hormônios circulam pelo sangue."
+ },
+ {
+  "id": "vf-corpo-133",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "O timo, importante para a defesa do corpo, diminui de tamanho com o passar dos anos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-134",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "A fome é controlada só pelo estômago, sem participação do cérebro.",
+  "verdadeiro": false,
+  "explicacao": "O hipotálamo e hormônios como a grelina e a leptina comandam a fome."
+ },
+ {
+  "id": "vf-corpo-135",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Os hormônios viajam pelo sangue, mas só agem nas células que têm receptor para eles.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-136",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "O cérebro gasta muito mais energia quando resolvemos um problema difícil do que em repouso.",
+  "verdadeiro": false,
+  "explicacao": "A diferença é pequena: ele gasta quase o mesmo o tempo todo."
+ },
+ {
+  "id": "vf-corpo-137",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Depois de combater um micróbio, o sistema imune guarda células de memória que o reconhecem.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-138",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "A vacina da gripe, feita com vírus inativado, pode causar a gripe.",
+  "verdadeiro": false,
+  "explicacao": "O vírus inativado não consegue causar a doença."
+ },
+ {
+  "id": "vf-corpo-139",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "O estresse prolongado pode enfraquecer o sistema imunológico.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-140",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "A vacina protege assim que é aplicada.",
+  "verdadeiro": false,
+  "explicacao": "O corpo leva dias ou semanas para produzir as defesas."
+ },
+ {
+  "id": "vf-corpo-141",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "A glicose é a principal fonte de energia do cérebro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-142",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "O sistema imunológico é formado só pelos glóbulos brancos.",
+  "verdadeiro": false,
+  "explicacao": "Ele também inclui a pele, a medula óssea, o timo, o baço e os linfonodos."
+ },
+ {
+  "id": "vf-corpo-143",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "O bebê recebe anticorpos da mãe ainda na barriga, pela placenta.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-144",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Sem o baço, uma pessoa não consegue sobreviver.",
+  "verdadeiro": false,
+  "explicacao": "Dá para viver sem o baço, mas com mais risco de certas infecções."
+ },
+ {
+  "id": "vf-corpo-145",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Boa parte do hormônio do crescimento é liberada durante o sono profundo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-146",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "O sonambulismo é mais comum em crianças do que em adultos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-147",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "As unhas das mãos crescem mais depressa do que as dos pés.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-148",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "A cor dos olhos de um bebê pode mudar nos primeiros meses de vida.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-149",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Ter a pele bronzeada é sinal de que ela está saudável.",
+  "verdadeiro": false,
+  "explicacao": "O bronzeado é uma reação ao dano causado pelos raios ultravioleta."
+ },
+ {
+  "id": "vf-corpo-150",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "O ser humano tem só cinco sentidos.",
+  "verdadeiro": false,
+  "explicacao": "Há outros, como o equilíbrio e a percepção da posição do corpo."
+ },
+ {
+  "id": "vf-corpo-151",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Os olhos azuis têm um pigmento azul.",
+  "verdadeiro": false,
+  "explicacao": "Não existe pigmento azul; a cor vem da luz espalhada numa íris com pouca melanina."
+ },
+ {
+  "id": "vf-corpo-152",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "dificil",
+  "afirmacao": "Os dentes do siso sempre precisam ser arrancados.",
+  "verdadeiro": false,
+  "explicacao": "Só são retirados quando causam problemas, como dor, infecção ou falta de espaço."
+ },
+ {
+  "id": "vf-corpo-153",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "A luz azul das telas, à noite, pode atrapalhar o sono.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-154",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Os dentes de leite guardam o lugar dos dentes permanentes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-155",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "O protetor solar deve ser passado de novo ao longo do dia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-corpo-156",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "A cera do ouvido deve ser limpa com cotonete.",
+  "verdadeiro": false,
+  "explicacao": "O cotonete empurra a cera e pode machucar; ela protege o ouvido."
+ },
+ {
+  "id": "vf-corpo-157",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Quem desmaia deve ser acordado com tapas no rosto.",
+  "verdadeiro": false,
+  "explicacao": "Tapas não ajudam; o certo é deitar a pessoa em local seguro e chamar socorro se ela não acordar."
+ },
+ {
+  "id": "vf-corpo-158",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Acordar um sonâmbulo pode matá-lo.",
+  "verdadeiro": false,
+  "explicacao": "Não faz mal acordá-lo; o risco é ele se machucar andando dormindo."
+ },
+ {
+  "id": "vf-corpo-159",
+  "tipo": "vf",
+  "categoria": "corpo",
+  "dificuldade": "media",
+  "afirmacao": "Ler com pouca luz estraga a visão para sempre.",
+  "verdadeiro": false,
+  "explicacao": "Cansa os olhos, mas o efeito passa e não causa dano permanente."
  }
 ]

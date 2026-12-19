@@ -4,6 +4,26 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-20-2',
+    titulo: 'Ciência e tecnologia: quase 400 perguntas novas',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Ciência e tecnologia: física, química, astronomia, exploração espacial, genética, clima, inteligência artificial, invenções e ciência do dia a dia',
+          'Corpo humano: cérebro, hormônios, sistema imune, os cinco sentidos, sono e primeiros socorros',
+          'Todas as perguntas novas já têm a voz do apresentador',
+        ],
+      },
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Agora todos os temas misturam cerca de 25% de perguntas fáceis, 40% médias e 35% difíceis',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-20',
     titulo: 'Mais 400 perguntas novas',
     secoes: [

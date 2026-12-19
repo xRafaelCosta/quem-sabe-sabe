@@ -1,5 +1,5 @@
 {
-  "total": 13567,
+  "total": 13960,
   "arquivos": [
     {
       "nome": "bomba-gerais.json",
@@ -159,7 +159,7 @@
     },
     {
       "nome": "multipla-ciencia.json",
-      "quantidade": 241
+      "quantidade": 328
     },
     {
       "nome": "multipla-comida.json",
@@ -167,7 +167,7 @@
     },
     {
       "nome": "multipla-corpo.json",
-      "quantidade": 196
+      "quantidade": 267
     },
     {
       "nome": "multipla-cultura-pop.json",
@@ -223,7 +223,7 @@
     },
     {
       "nome": "multipla-tecnologia.json",
-      "quantidade": 241
+      "quantidade": 328
     },
     {
       "nome": "ordenar-animais.json",
@@ -439,7 +439,7 @@
     },
     {
       "nome": "vf-ciencia.json",
-      "quantidade": 131
+      "quantidade": 182
     },
     {
       "nome": "vf-comida.json",
@@ -447,7 +447,7 @@
     },
     {
       "nome": "vf-corpo.json",
-      "quantidade": 113
+      "quantidade": 159
     },
     {
       "nome": "vf-cultura-pop.json",
@@ -503,7 +503,7 @@
     },
     {
       "nome": "vf-tecnologia.json",
-      "quantidade": 131
+      "quantidade": 182
     }
   ]
 }

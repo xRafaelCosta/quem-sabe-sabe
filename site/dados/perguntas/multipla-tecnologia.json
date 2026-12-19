@@ -3372,5 +3372,1224 @@
    "Fax"
   ],
   "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-242",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cientista dos Bell Labs criou a linguagem de programação C, nos anos 1970?",
+  "alternativas": [
+   "Bjarne Stroustrup",
+   "Dennis Ritchie",
+   "James Gosling",
+   "Niklaus Wirth"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-243",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi a primeira linguagem de programação de alto nível muito usada, criada pela IBM em 1957?",
+  "alternativas": [
+   "Fortran",
+   "COBOL",
+   "BASIC",
+   "Pascal"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-244",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual empresa, fundada em 1994 por Jerry Yang e David Filo, foi um dos grandes portais dos anos 1990?",
+  "alternativas": [
+   "AltaVista",
+   "AOL",
+   "Yahoo!",
+   "Excite"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-245",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual conjunto de protocolos, criado por Vint Cerf e Bob Kahn, é a base da comunicação na internet?",
+  "alternativas": [
+   "HTTP",
+   "FTP",
+   "SMTP",
+   "TCP/IP"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-246",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual empresa Steve Jobs fundou em 1985, depois de sair da Apple?",
+  "alternativas": [
+   "Pixar",
+   "Atari",
+   "Oracle",
+   "NeXT"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-247",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual jogo de 1962, criado por estudantes do MIT, é um dos primeiros jogos de computador?",
+  "alternativas": [
+   "Pong",
+   "Spacewar!",
+   "Pac-Man",
+   "Asteroids"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-248",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual empresa de pagamentos online teve Peter Thiel e Max Levchin entre os fundadores?",
+  "alternativas": [
+   "PayPal",
+   "eBay",
+   "Visa",
+   "Amazon"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-249",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual destes nomes de Windows nunca foi lançado pela Microsoft?",
+  "alternativas": [
+   "Windows 98",
+   "Windows 2000",
+   "Windows 9",
+   "Windows Vista"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-250",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual matemático húngaro-americano propôs guardar programa e dados na mesma memória do computador?",
+  "alternativas": [
+   "Alan Turing",
+   "Charles Babbage",
+   "Claude Shannon",
+   "John von Neumann"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-251",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual algoritmo do Google, ligado ao nome de Larry Page, avalia a importância das páginas?",
+  "alternativas": [
+   "PageRank",
+   "Panda",
+   "Penguin",
+   "Caffeine"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-252",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual serviço de e-mail, criado em 1996, foi comprado pela Microsoft em 1997?",
+  "alternativas": [
+   "Yahoo Mail",
+   "Hotmail",
+   "Outlook",
+   "AOL Mail"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-253",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual planilha de 1979, para o Apple II, foi o primeiro grande sucesso dos computadores nos negócios?",
+  "alternativas": [
+   "Excel",
+   "Lotus 1-2-3",
+   "VisiCalc",
+   "dBase"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-254",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual linguagem de programação, criada por Niklaus Wirth, leva o nome de um matemático francês?",
+  "alternativas": [
+   "Ada",
+   "Delphi",
+   "Modula",
+   "Pascal"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-255",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual lei prevê que o número de transistores de um chip dobra a cada dois anos, mais ou menos?",
+  "alternativas": [
+   "Lei de Metcalfe",
+   "Lei de Moore",
+   "Lei de Ohm",
+   "Lei de Murphy"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-256",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país europeu foi desenvolvido o Skype, em 2003?",
+  "alternativas": [
+   "Estônia",
+   "Suécia",
+   "Finlândia",
+   "Dinamarca"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-257",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual problema, previsto para a virada de 1999 para 2000, deixou o mundo com medo dos computadores?",
+  "alternativas": [
+   "Apagão da internet",
+   "Vírus Melissa",
+   "Bug do milênio",
+   "Falha do GPS"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-258",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual era o assunto do e-mail do vírus que se espalhou pelo mundo em 2000?",
+  "alternativas": [
+   "ILOVEYOU",
+   "Anna Kournikova",
+   "Você ganhou!",
+   "Meu Amor"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-259",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual tecnologia, com luz invisível, os celulares antigos usavam para trocar arquivos de perto?",
+  "alternativas": [
+   "Wi-Fi",
+   "Raios X",
+   "Ultrassom",
+   "Infravermelho"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-260",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "De qual país era a BlackBerry, famosa pelos celulares com teclado físico?",
+  "alternativas": [
+   "Estados Unidos",
+   "Canadá",
+   "Finlândia",
+   "Japão"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-261",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual formato de disco de alta definição venceu a disputa contra o HD DVD, em 2008?",
+  "alternativas": [
+   "Laserdisc",
+   "MiniDisc",
+   "Blu-ray",
+   "DVD-RW"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-262",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Em que ano a rede social Orkut foi desativada?",
+  "alternativas": [
+   "2010",
+   "2012",
+   "2016",
+   "2014"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-263",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual site, fundado em 1999 por um argentino, virou gigante de compras online na América Latina?",
+  "alternativas": [
+   "OLX",
+   "Submarino",
+   "Mercado Livre",
+   "Americanas.com"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-264",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual empresa fabrica as placas de vídeo GeForce?",
+  "alternativas": [
+   "AMD",
+   "Nvidia",
+   "Intel",
+   "Samsung"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-265",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual empresa fabrica os processadores Snapdragon, presentes em muitos celulares?",
+  "alternativas": [
+   "Qualcomm",
+   "Intel",
+   "Samsung",
+   "Nvidia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-266",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "O que significa a sigla MMS, das mensagens de celular com foto e som?",
+  "alternativas": [
+   "Mensagem de mídia social",
+   "Sistema de memória móvel",
+   "Serviço de música móvel",
+   "Serviço de mensagem multimídia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-267",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual aparelho dos anos 1980 e 1990 permitia gravar programas da TV em fitas?",
+  "alternativas": [
+   "Toca-discos",
+   "Walkman",
+   "Videocassete",
+   "Projetor de slides"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-268",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual jogo de cartas vinha no Windows e ajudava a aprender a usar o mouse?",
+  "alternativas": [
+   "Campo Minado",
+   "Paciência (Solitaire)",
+   "Pinball",
+   "Xadrez"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-269",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual rede social do Google, lançada em 2011, foi encerrada em 2019?",
+  "alternativas": [
+   "Google+",
+   "Orkut",
+   "Google Wave",
+   "Google Buzz"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-270",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual era o nome da assistente virtual da Microsoft, inspirada numa personagem do jogo Halo?",
+  "alternativas": [
+   "Cortana",
+   "Siri",
+   "Alexa",
+   "Bixby"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-271",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "De que material é revestido o espelho do telescópio James Webb, para refletir melhor o infravermelho?",
+  "alternativas": [
+   "Ouro",
+   "Prata",
+   "Alumínio",
+   "Cobre"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-272",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro ônibus espacial a ir ao espaço, em 1981?",
+  "alternativas": [
+   "Challenger",
+   "Columbia",
+   "Discovery",
+   "Atlantis"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-273",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro veículo a rodar em Marte, em 1997, na missão Pathfinder?",
+  "alternativas": [
+   "Spirit",
+   "Opportunity",
+   "Sojourner",
+   "Curiosity"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-274",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi a primeira estação espacial da história, lançada pela União Soviética em 1971?",
+  "alternativas": [
+   "Mir",
+   "Skylab",
+   "Tiangong",
+   "Salyut 1"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-275",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país colocou o primeiro robô na face oculta da Lua, em 2019?",
+  "alternativas": [
+   "China",
+   "Estados Unidos",
+   "Rússia",
+   "Índia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-276",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "O radiotelescópio de Arecibo, que desabou em 2020, ficava em qual território?",
+  "alternativas": [
+   "Chile",
+   "Porto Rico",
+   "México",
+   "Havaí"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-277",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual nave russa Marcos Pontes viajou até a Estação Espacial Internacional, em 2006?",
+  "alternativas": [
+   "Mir",
+   "Vostok",
+   "Soyuz",
+   "Buran"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-278",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual sonda da NASA, lançada em 2006, sobrevoou Plutão em 2015?",
+  "alternativas": [
+   "Voyager 2",
+   "Cassini",
+   "Juno",
+   "New Horizons"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-279",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual sonda ficou 13 anos em órbita de Saturno, até 2017?",
+  "alternativas": [
+   "Cassini",
+   "Juno",
+   "Galileo",
+   "Voyager 1"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-280",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país foi o primeiro a pousar uma nave perto do polo sul da Lua, em 2023?",
+  "alternativas": [
+   "China",
+   "Índia",
+   "Japão",
+   "Rússia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-281",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual técnica de edição de genes, premiada com o Nobel de 2020, é chamada de tesoura genética?",
+  "alternativas": [
+   "PCR",
+   "RNA mensageiro",
+   "CRISPR",
+   "Clonagem"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-282",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual técnica de laboratório copia trechos de DNA milhões de vezes, usada em testes de covid?",
+  "alternativas": [
+   "CRISPR",
+   "Eletrocardiograma",
+   "Cintilografia",
+   "PCR"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-283",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual missão da NASA, em 2022, bateu numa lua de asteroide para desviar sua órbita?",
+  "alternativas": [
+   "DART",
+   "OSIRIS-REx",
+   "Lucy",
+   "Psyche"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-284",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual programa americano, entre o Mercury e o Apollo, testou o encontro de naves em órbita?",
+  "alternativas": [
+   "Skylab",
+   "Gemini",
+   "Artemis",
+   "Voyager"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-285",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual era o nome da nave que levou Iuri Gagárin ao espaço, em 1961?",
+  "alternativas": [
+   "Soyuz 1",
+   "Sputnik 2",
+   "Vostok 1",
+   "Apollo 1"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-286",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual helicóptero da NASA fez o primeiro voo motorizado em Marte, em 2021?",
+  "alternativas": [
+   "Perseverance",
+   "Curiosity",
+   "Opportunity",
+   "Ingenuity"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-287",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual foguete levou os astronautas da Apollo à Lua?",
+  "alternativas": [
+   "Saturno V",
+   "Falcon 9",
+   "Ariane 5",
+   "Atlas"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-288",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual robô da NASA pousou em Marte em 2012 e explora a cratera Gale?",
+  "alternativas": [
+   "Spirit",
+   "Curiosity",
+   "Opportunity",
+   "Sojourner"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-289",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual exame usa campo magnético forte e ondas de rádio, sem raio X, para ver dentro do corpo?",
+  "alternativas": [
+   "Tomografia",
+   "Radiografia",
+   "Ressonância magnética",
+   "Ultrassom"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-290",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual projeto internacional concluiu, em 2003, o mapeamento do genoma humano?",
+  "alternativas": [
+   "Projeto Manhattan",
+   "Projeto Apollo",
+   "Projeto Biosfera",
+   "Projeto Genoma Humano"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-291",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual aparelho usa ondas sonoras para detectar objetos debaixo d'água, como submarinos?",
+  "alternativas": [
+   "Sonar",
+   "Radar",
+   "Sismógrafo",
+   "Lidar"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-292",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual aparelho usa ondas de rádio para detectar chuva e tempestades a distância?",
+  "alternativas": [
+   "Barômetro",
+   "Radar meteorológico",
+   "Pluviômetro",
+   "Anemômetro"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-293",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual estação espacial russa ficou em órbita de 1986 a 2001?",
+  "alternativas": [
+   "Salyut",
+   "Skylab",
+   "Mir",
+   "Tiangong"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-294",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual foi o primeiro programa espacial tripulado dos EUA, com cápsulas de um só astronauta?",
+  "alternativas": [
+   "Gemini",
+   "Apollo",
+   "Skylab",
+   "Mercury"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-295",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual fonte de energia alimenta as sondas Voyager, longe demais para usar painéis solares?",
+  "alternativas": [
+   "Gerador com plutônio",
+   "Painéis solares",
+   "Baterias de lítio",
+   "Células de hidrogênio"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-296",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual nave da SpaceX leva astronautas à Estação Espacial Internacional?",
+  "alternativas": [
+   "Starliner",
+   "Crew Dragon",
+   "Orion",
+   "Soyuz"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-297",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual país mantém a estação espacial Tiangong, em órbita da Terra?",
+  "alternativas": [
+   "Índia",
+   "Japão",
+   "China",
+   "Rússia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-298",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Em qual estado americano fica o Centro Espacial Kennedy, de onde partiram as missões Apollo?",
+  "alternativas": [
+   "Texas",
+   "Califórnia",
+   "Virgínia",
+   "Flórida"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-299",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual cápsula da NASA, usada no programa Artemis, foi feita para levar astronautas à Lua?",
+  "alternativas": [
+   "Orion",
+   "Dragon",
+   "Starliner",
+   "Soyuz"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-300",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual italiano teve seu trabalho pioneiro no telefone reconhecido pelo Congresso americano, em 2002?",
+  "alternativas": [
+   "Guglielmo Marconi",
+   "Alessandro Volta",
+   "Antonio Meucci",
+   "Luigi Galvani"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-301",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual escocês fez, em 1926, a primeira demonstração pública de televisão?",
+  "alternativas": [
+   "John Logie Baird",
+   "Alexander Graham Bell",
+   "Philo Farnsworth",
+   "Vladimir Zworykin"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-302",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual francês radicado no Brasil testou a fotografia em Campinas, em 1832 e 1833, antes do daguerreótipo?",
+  "alternativas": [
+   "Louis Daguerre",
+   "Jean-Baptiste Debret",
+   "Nicéphore Niépce",
+   "Hércules Florence"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-303",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual aplicativo de dublagem de músicas foi incorporado ao TikTok, em 2018?",
+  "alternativas": [
+   "Vine",
+   "Musical.ly",
+   "Dubsmash",
+   "Triller"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-304",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual empresa comprou o aplicativo brasileiro de transporte 99, em 2018?",
+  "alternativas": [
+   "DiDi",
+   "Uber",
+   "Cabify",
+   "Lyft"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-305",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual IA do Google DeepMind previu a forma de proteínas e rendeu o Nobel de Química de 2024?",
+  "alternativas": [
+   "AlphaGo",
+   "Watson",
+   "AlphaFold",
+   "Deep Blue"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-306",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual robô humanoide recebeu cidadania da Arábia Saudita, em 2017?",
+  "alternativas": [
+   "Asimo",
+   "Sophia",
+   "Atlas",
+   "Pepper"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-307",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o golpe de phishing feito por mensagem de texto, o SMS?",
+  "alternativas": [
+   "Vishing",
+   "Pharming",
+   "Spoofing",
+   "Smishing"
+  ],
+  "correta": 3,
+  "curiosidade": "Existe também o vishing, em que o golpe vem por ligação de voz."
+ },
+ {
+  "id": "mc-tecnologia-308",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi a primeira empresa americana a valer 1 trilhão de dólares na Bolsa, em 2018?",
+  "alternativas": [
+   "Microsoft",
+   "Amazon",
+   "Apple",
+   "Google"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-309",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Para que serve a memória cache de um processador?",
+  "alternativas": [
+   "Guardar dados de uso frequente",
+   "Armazenar fotos e vídeos do usuário",
+   "Resfriar o processador",
+   "Ligar o computador à internet"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-310",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual tipo de memória, usada em pen drives e SSDs, guarda os dados mesmo sem energia?",
+  "alternativas": [
+   "Memória RAM",
+   "Memória cache",
+   "Memória virtual",
+   "Memória flash"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-311",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "O nome emoji, vindo do japonês, junta quais ideias?",
+  "alternativas": [
+   "Rosto e emoção",
+   "Imagem e letra",
+   "Sorriso e bolha",
+   "Som e texto"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-312",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual peça do computador converte a energia da tomada nas tensões usadas pelos componentes?",
+  "alternativas": [
+   "Fonte de alimentação",
+   "Placa-mãe",
+   "Cooler",
+   "Nobreak"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-313",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rede social era a maior do mundo por volta de 2006, famosa pelo Top 8, antes de o Facebook crescer?",
+  "alternativas": [
+   "Friendster",
+   "Hi5",
+   "MySpace",
+   "Fotolog"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-314",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual linguagem de programação em blocos, criada no MIT, é muito usada para ensinar crianças?",
+  "alternativas": [
+   "Basic",
+   "Scratch",
+   "Pascal",
+   "Java"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-315",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual rede social foi comprada por Elon Musk, em 2022, e rebatizada de X?",
+  "alternativas": [
+   "Tumblr",
+   "Reddit",
+   "Pinterest",
+   "Twitter"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-316",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Em qual serviço de streaming estreou a série The Mandalorian?",
+  "alternativas": [
+   "Netflix",
+   "Prime Video",
+   "Disney+",
+   "HBO Max"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-317",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual serviço de streaming brasileiro pertence ao Grupo Globo?",
+  "alternativas": [
+   "Globoplay",
+   "Paramount+",
+   "Max",
+   "Apple TV+"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-318",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual plataforma de transmissão ao vivo de jogos foi comprada pela Amazon, em 2014?",
+  "alternativas": [
+   "Discord",
+   "Steam",
+   "Mixer",
+   "Twitch"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-319",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual empresa criou o modelo de inteligência artificial chamado Gemini?",
+  "alternativas": [
+   "Meta",
+   "Google",
+   "Microsoft",
+   "Apple"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-320",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Na inteligência artificial, como se chama o texto que a pessoa escreve para pedir algo ao sistema?",
+  "alternativas": [
+   "Prompt",
+   "Script",
+   "Login",
+   "Pixel"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-321",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual tipo de sistema, inspirado no cérebro humano, está na base da IA moderna?",
+  "alternativas": [
+   "Bancos de dados em nuvem",
+   "Processadores quânticos",
+   "Redes neurais artificiais",
+   "Circuitos analógicos"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-322",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual peça do computador é a principal responsável por gerar as imagens dos jogos?",
+  "alternativas": [
+   "Placa de som",
+   "Placa de vídeo",
+   "Disco rígido",
+   "Placa de rede"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-323",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Por que o Vale do Silício tem esse nome?",
+  "alternativas": [
+   "Tem muitas minas de silício",
+   "Lá fica a vidraria mais antiga dos EUA",
+   "Foi fundado por um inventor Silício",
+   "O silício é a matéria-prima dos chips"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-324",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o programa que parece útil, mas esconde um invasor dentro do computador?",
+  "alternativas": [
+   "Firewall",
+   "Backup",
+   "Cavalo de Troia",
+   "Antivírus"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-325",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual é a sigla da lei brasileira, de 2018, que protege os dados pessoais dos cidadãos?",
+  "alternativas": [
+   "LGPD",
+   "CLT",
+   "LDB",
+   "ECA"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-326",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual sensor do celular apaga a tela quando você o aproxima do rosto durante uma ligação?",
+  "alternativas": [
+   "Giroscópio",
+   "Barômetro",
+   "Magnetômetro",
+   "Sensor de proximidade"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-327",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "O que o modo avião do celular desliga?",
+  "alternativas": [
+   "Só o som das chamadas",
+   "Os sinais de rede móvel e de rádio",
+   "Apenas a câmera e a lanterna",
+   "A tela e o processador"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-328",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "O que faz a criptografia de ponta a ponta nas mensagens de um aplicativo?",
+  "alternativas": [
+   "Só quem envia e quem recebe conseguem ler",
+   "Apaga a conversa depois de lida",
+   "Impede que alguém tire print",
+   "Deixa a conversa aberta ao governo"
+  ],
+  "correta": 0
  }
 ]

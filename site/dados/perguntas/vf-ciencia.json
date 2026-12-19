@@ -1114,5 +1114,438 @@
   "dificuldade": "media",
   "afirmacao": "Quase toda a energia dos seres vivos de uma cadeia alimentar vem, no início, do Sol.",
   "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-132",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Um próton é cerca de 1.800 vezes mais pesado que um elétron.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-133",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Quase todo o volume de um átomo é espaço vazio.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-134",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "No vácuo, a luz azul viaja mais rápido que a luz vermelha.",
+  "verdadeiro": false,
+  "explicacao": "No vácuo, todas as cores da luz viajam na mesma velocidade."
+ },
+ {
+  "id": "vf-ciencia-135",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Raios X, micro-ondas e luz visível são o mesmo tipo de onda, com frequências diferentes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-136",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "O ferro é o metal mais abundante da crosta terrestre.",
+  "verdadeiro": false,
+  "explicacao": "O mais abundante é o alumínio; o ferro vem em segundo lugar."
+ },
+ {
+  "id": "vf-ciencia-137",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "A água pura, sem nada dissolvido, conduz bem a eletricidade.",
+  "verdadeiro": false,
+  "explicacao": "Quem conduz são os sais dissolvidos; a água pura é má condutora."
+ },
+ {
+  "id": "vf-ciencia-138",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "O som viaja mais rápido no ar quente do que no ar frio.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-139",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "A radioatividade só existe em materiais criados pelo ser humano.",
+  "verdadeiro": false,
+  "explicacao": "Ela existe na natureza: em rochas, no solo e até no corpo humano."
+ },
+ {
+  "id": "vf-ciencia-140",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Na Lua, um martelo e uma pena soltos juntos caem ao mesmo tempo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-141",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O chumbo do lápis é feito de chumbo.",
+  "verdadeiro": false,
+  "explicacao": "É feito de grafite misturado com argila."
+ },
+ {
+  "id": "vf-ciencia-142",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O peso de uma pessoa muda de um planeta para outro, mas a massa não.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-143",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O vidro comum é feito principalmente de areia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-144",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "A água oxigenada e a água sanitária são a mesma coisa.",
+  "verdadeiro": false,
+  "explicacao": "A oxigenada é H2O2; a sanitária é outra substância, à base de cloro."
+ },
+ {
+  "id": "vf-ciencia-145",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Respirar gás hélio deixa a voz mais aguda.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-146",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Um quilo de algodão pesa menos que um quilo de chumbo.",
+  "verdadeiro": false,
+  "explicacao": "Os dois pesam um quilo; o algodão só ocupa muito mais espaço."
+ },
+ {
+  "id": "vf-ciencia-147",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Os metais, em geral, conduzem bem o calor e a eletricidade.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-148",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "A água do mar ferve a uma temperatura menor que a da água doce.",
+  "verdadeiro": false,
+  "explicacao": "A água salgada ferve a uma temperatura um pouco maior."
+ },
+ {
+  "id": "vf-ciencia-149",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Mercúrio, um dia (de um nascer do Sol ao seguinte) dura mais que um ano do planeta.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-150",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "A Lua tem um campo magnético global forte, parecido com o da Terra.",
+  "verdadeiro": false,
+  "explicacao": "A Lua não tem campo magnético global forte, só restos magnéticos em algumas rochas."
+ },
+ {
+  "id": "vf-ciencia-151",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Os fungos são geneticamente mais parentes dos animais do que das plantas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-152",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Charles Darwin inventou a expressão \"sobrevivência do mais apto\".",
+  "verdadeiro": false,
+  "explicacao": "A expressão é do filósofo Herbert Spencer, que a usou depois de ler Darwin."
+ },
+ {
+  "id": "vf-ciencia-153",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Boa parte do ferro do nosso sangue foi formada no interior de estrelas que explodiram.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-154",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "A Via Láctea é uma galáxia elíptica, sem braços.",
+  "verdadeiro": false,
+  "explicacao": "A Via Láctea é uma espiral barrada, com braços."
+ },
+ {
+  "id": "vf-ciencia-155",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "As plantas com flores já existiam na época dos dinossauros.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-156",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "A Terra é uma esfera perfeita.",
+  "verdadeiro": false,
+  "explicacao": "A Terra é levemente achatada nos polos e mais larga no equador."
+ },
+ {
+  "id": "vf-ciencia-157",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Toda mutação no DNA é prejudicial ao ser vivo.",
+  "verdadeiro": false,
+  "explicacao": "Muitas são neutras e algumas até trazem vantagem, o que impulsiona a evolução."
+ },
+ {
+  "id": "vf-ciencia-158",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Humanos e chimpanzés compartilham mais de 98% do DNA.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-159",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O cometa Halley passa perto da Terra a cada dez anos.",
+  "verdadeiro": false,
+  "explicacao": "Ele volta a cada cerca de 76 anos."
+ },
+ {
+  "id": "vf-ciencia-160",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "A América do Sul e a África estão se afastando alguns centímetros por ano.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-161",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Um eclipse solar total pode ser visto ao mesmo tempo de toda a Terra.",
+  "verdadeiro": false,
+  "explicacao": "A sombra da Lua cobre só uma faixa estreita do planeta."
+ },
+ {
+  "id": "vf-ciencia-162",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Vênus gira em sentido contrário ao da maioria dos planetas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-163",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Todas as bactérias causam doenças.",
+  "verdadeiro": false,
+  "explicacao": "A maioria é inofensiva, e muitas ajudam, como as da flora intestinal."
+ },
+ {
+  "id": "vf-ciencia-164",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "A cauda de um cometa sempre aponta para longe do Sol.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-165",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Os dinossauros e os primeiros seres humanos viveram na mesma época.",
+  "verdadeiro": false,
+  "explicacao": "Os dinossauros sumiram há cerca de 66 milhões de anos, muito antes de nós."
+ },
+ {
+  "id": "vf-ciencia-166",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Numa lâmpada incandescente, a maior parte da energia elétrica vira calor, e não luz.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-167",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "A água quente sempre congela mais depressa do que a água fria.",
+  "verdadeiro": false,
+  "explicacao": "O efeito Mpemba é raro e debatido; em geral, a água fria congela primeiro."
+ },
+ {
+  "id": "vf-ciencia-168",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "A panela de pressão cozinha rápido porque diminui a temperatura em que a água ferve.",
+  "verdadeiro": false,
+  "explicacao": "Ela aumenta a pressão, e a água passa a ferver acima de 100 °C."
+ },
+ {
+  "id": "vf-ciencia-169",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Muitos carros elétricos recarregam parte da bateria quando o motorista freia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-170",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Os painéis solares precisam do calor do Sol, e não da luz, para gerar eletricidade.",
+  "verdadeiro": false,
+  "explicacao": "Eles funcionam com a luz; o calor em excesso até reduz o rendimento."
+ },
+ {
+  "id": "vf-ciencia-171",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Uma usina nuclear não solta gás carbônico enquanto gera eletricidade.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-172",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "Misturar vinagre com bicarbonato cria um produto de limpeza mais forte que os dois separados.",
+  "verdadeiro": false,
+  "explicacao": "Eles se neutralizam, e sobram basicamente água e sal."
+ },
+ {
+  "id": "vf-ciencia-173",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "A gasolina vendida nos postos do Brasil leva etanol misturado.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-174",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "afirmacao": "O aço inoxidável resiste à ferrugem porque contém cromo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-175",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O vidro pode ser reciclado muitas vezes, sem perder a qualidade.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-176",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O gelo seco é feito de gás carbônico congelado.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-177",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O ferro enferruja mais depressa perto do mar, por causa da maresia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-178",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Reciclar alumínio gasta bem menos energia do que produzir alumínio novo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-ciencia-179",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "Papel higiênico usado e fotografias podem ir para a reciclagem de papel.",
+  "verdadeiro": false,
+  "explicacao": "Eles não são recicláveis e vão para o lixo comum."
+ },
+ {
+  "id": "vf-ciencia-180",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "A caloria é uma unidade que mede temperatura.",
+  "verdadeiro": false,
+  "explicacao": "Ela mede energia, como a dos alimentos."
+ },
+ {
+  "id": "vf-ciencia-181",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "As hidrelétricas funcionam igual em qualquer época, sem depender da chuva.",
+  "verdadeiro": false,
+  "explicacao": "Dependem dos rios e dos reservatórios, que sobem e descem com a chuva."
+ },
+ {
+  "id": "vf-ciencia-182",
+  "tipo": "vf",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "afirmacao": "O forno de micro-ondas deixa a comida radioativa.",
+  "verdadeiro": false,
+  "explicacao": "As micro-ondas só aquecem os alimentos; eles não ficam radioativos."
  }
 ]

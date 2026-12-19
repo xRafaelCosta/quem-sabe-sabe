@@ -1113,5 +1113,438 @@
   "afirmacao": "Todo robô tem formato de gente.",
   "verdadeiro": false,
   "explicacao": "A maioria é de braços mecânicos de fábrica, aspiradores e outras formas."
+ },
+ {
+  "id": "vf-tecnologia-132",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O sistema Unix, base de muitos sistemas atuais, foi criado pela Microsoft.",
+  "verdadeiro": false,
+  "explicacao": "Foi criado nos laboratórios Bell, da AT&T, no começo dos anos 1970."
+ },
+ {
+  "id": "vf-tecnologia-133",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O computador de bordo da missão Apollo 11 era menos potente que um celular de hoje.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-134",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "A palavra bug, para falha de máquina, já era usada antes da famosa mariposa de 1947.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-135",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "Para um site funcionar, o endereço precisa começar obrigatoriamente com www.",
+  "verdadeiro": false,
+  "explicacao": "O www é só um nome convencional; muitos sites funcionam sem ele."
+ },
+ {
+  "id": "vf-tecnologia-136",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "Nos anos 1980, o Brasil restringiu a importação de computadores para criar a própria indústria.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-137",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "Em 1997, a Microsoft investiu dinheiro na Apple, que passava por dificuldades.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-138",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O navegador Internet Explorer surgiu antes do Netscape.",
+  "verdadeiro": false,
+  "explicacao": "O Netscape é de 1994; o Internet Explorer chegou em 1995."
+ },
+ {
+  "id": "vf-tecnologia-139",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "Tim Berners-Lee não patenteou a web e deixou que todos a usassem sem pagar.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-140",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O Facebook foi a primeira rede social da internet.",
+  "verdadeiro": false,
+  "explicacao": "Antes dele já existiam redes como Friendster, MySpace e Orkut."
+ },
+ {
+  "id": "vf-tecnologia-141",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O Twitter foi lançado depois do primeiro iPhone.",
+  "verdadeiro": false,
+  "explicacao": "O Twitter é de 2006; o primeiro iPhone, de 2007."
+ },
+ {
+  "id": "vf-tecnologia-142",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A rede de celular 1G transmitia apenas voz.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-143",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O primeiro iPhone, de 2007, tinha um teclado físico.",
+  "verdadeiro": false,
+  "explicacao": "Ele tinha só tela sensível ao toque, sem teclado físico."
+ },
+ {
+  "id": "vf-tecnologia-144",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A palavra wiki, de Wikipédia, vem do havaiano e significa rápido.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-145",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O primeiro iPhone não tinha a função de copiar e colar textos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-146",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A internet só passou a existir nos anos 1990.",
+  "verdadeiro": false,
+  "explicacao": "Suas bases surgiram no fim dos anos 1960, com a ARPANET; os anos 1990 a popularizaram."
+ },
+ {
+  "id": "vf-tecnologia-147",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A primeira mensagem enviada pela ARPANET, em 1969, travou depois de duas letras: LO.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-148",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A Apple criou o primeiro celular do mundo.",
+  "verdadeiro": false,
+  "explicacao": "O primeiro celular comercial foi da Motorola."
+ },
+ {
+  "id": "vf-tecnologia-149",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O telescópio James Webb fica a cerca de 1,5 milhão de quilômetros da Terra, bem mais longe que a Lua.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-150",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "A Estação Espacial Internacional fica parada sobre um ponto fixo da Terra.",
+  "verdadeiro": false,
+  "explicacao": "Ela voa a cerca de 28 mil km/h e dá uma volta no planeta em uns 90 minutos."
+ },
+ {
+  "id": "vf-tecnologia-151",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "Os astronautas da Estação Espacial Internacional veem cerca de 16 nasceres do Sol por dia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-152",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O ônibus espacial Challenger explodiu em 2003, ao voltar para a Terra.",
+  "verdadeiro": false,
+  "explicacao": "A Challenger explodiu em 1986, logo após a decolagem. Em 2003 foi a Columbia, na volta."
+ },
+ {
+  "id": "vf-tecnologia-153",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O telescópio Hubble já foi consertado e melhorado por astronautas no espaço.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-154",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O Sputnik 1, primeiro satélite artificial, transmitia imagens da Terra.",
+  "verdadeiro": false,
+  "explicacao": "Ele só emitia um sinal de rádio, os famosos bipes."
+ },
+ {
+  "id": "vf-tecnologia-155",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "A insulina usada hoje por diabéticos é produzida por microrganismos geneticamente modificados.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-156",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "Os robôs que exploram Marte são controlados em tempo real, sem atraso nos comandos.",
+  "verdadeiro": false,
+  "explicacao": "Os sinais levam vários minutos para ir e voltar, então o robô age sozinho entre as ordens."
+ },
+ {
+  "id": "vf-tecnologia-157",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "Os foguetes só conseguem avançar no ar, porque precisam empurrar o ar para trás.",
+  "verdadeiro": false,
+  "explicacao": "Eles funcionam por ação e reação e andam normalmente no vácuo do espaço."
+ },
+ {
+  "id": "vf-tecnologia-158",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A sonda Voyager 1 leva um disco de ouro com sons e imagens da Terra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-159",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O telescópio Hubble orbita a Lua.",
+  "verdadeiro": false,
+  "explicacao": "O Hubble orbita a Terra, a cerca de 540 km de altura."
+ },
+ {
+  "id": "vf-tecnologia-160",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A estação espacial Mir foi derrubada de forma controlada no Oceano Pacífico, em 2001.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-161",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O ultrassom usa raios X para formar imagens do corpo.",
+  "verdadeiro": false,
+  "explicacao": "O ultrassom usa ondas sonoras de altíssima frequência."
+ },
+ {
+  "id": "vf-tecnologia-162",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A ressonância magnética não usa radiação como o raio X.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-163",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Seres humanos já pisaram em Marte.",
+  "verdadeiro": false,
+  "explicacao": "Até hoje só robôs chegaram lá."
+ },
+ {
+  "id": "vf-tecnologia-164",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Só astronautas americanos já pisaram na Lua.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-165",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Os satélites das antenas parabólicas de TV orbitam mais perto da Terra que a Estação Espacial.",
+  "verdadeiro": false,
+  "explicacao": "Eles ficam a cerca de 36 mil km, e a Estação, a uns 400 km."
+ },
+ {
+  "id": "vf-tecnologia-166",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O padrão IPv6 foi criado porque os endereços IPv4 estavam se esgotando.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-167",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "Em 1904, o brasileiro Landell de Moura obteve patentes nos Estados Unidos por aparelhos de comunicação sem fio.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-168",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "A primeira webcam do mundo foi instalada para mostrar se havia café na cafeteira.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-169",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "As IAs que escrevem texto funcionam prevendo qual trecho deve vir a seguir.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-170",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "A palavra spam, para mensagens indesejadas, vem de um esquete do grupo Monty Python.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-171",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O QR Code foi criado para rastrear peças na fabricação de carros.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-172",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "Na criptografia de ponta a ponta, a empresa do aplicativo consegue ler suas mensagens quando quiser.",
+  "verdadeiro": false,
+  "explicacao": "Só quem envia e quem recebe têm a chave para ler."
+ },
+ {
+  "id": "vf-tecnologia-173",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "Deixar a bateria do celular chegar sempre a zero por cento a deixa mais saudável.",
+  "verdadeiro": false,
+  "explicacao": "Descarregar tudo com frequência desgasta mais a bateria de íons de lítio."
+ },
+ {
+  "id": "vf-tecnologia-174",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O Pix funciona todos os dias, a qualquer hora, inclusive de madrugada.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-175",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Bancos de verdade não pedem a sua senha completa por mensagem ou por telefone.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-176",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Atualizar o celular e os aplicativos ajuda a corrigir falhas de segurança.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-177",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Os assistentes de IA de hoje têm sentimentos e consciência, como as pessoas.",
+  "verdadeiro": false,
+  "explicacao": "Eles processam padrões de texto; não há prova de que sintam algo."
+ },
+ {
+  "id": "vf-tecnologia-178",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Um link enviado por um amigo no WhatsApp é sempre seguro.",
+  "verdadeiro": false,
+  "explicacao": "A conta do amigo pode ter sido invadida; desconfie de links estranhos."
+ },
+ {
+  "id": "vf-tecnologia-179",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Um e-mail com o logotipo do banco é garantia de que a mensagem é verdadeira.",
+  "verdadeiro": false,
+  "explicacao": "Golpistas copiam logotipos com facilidade."
+ },
+ {
+  "id": "vf-tecnologia-180",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Para ver uma série por streaming, é preciso baixar o episódio inteiro antes.",
+  "verdadeiro": false,
+  "explicacao": "No streaming, os dados chegam enquanto você assiste."
+ },
+ {
+  "id": "vf-tecnologia-181",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Quanto mais megapixels tem uma câmera, melhor é sempre a foto.",
+  "verdadeiro": false,
+  "explicacao": "Contam também o tamanho do sensor, a lente e o processamento."
+ },
+ {
+  "id": "vf-tecnologia-182",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O modo escuro economiza bateria em qualquer tipo de tela.",
+  "verdadeiro": false,
+  "explicacao": "Só nas telas OLED, em que o pixel preto fica apagado."
  }
 ]
