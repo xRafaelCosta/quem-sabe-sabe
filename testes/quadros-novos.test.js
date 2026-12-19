@@ -33,7 +33,7 @@ function partidaCom(rodadas, nomes = ['a', 'b', 'c']) {
 }
 
 test('regras: opções de aposta, ganho em dobro e perda sem passar de zero', () => {
-  assert.deepEqual(opcoesAposta(), [100, 250, 500, 750], 'valores fixos, tenha quanto tiver');
+  assert.deepEqual(opcoesAposta(), [250, 500, 750, 1000], 'valores fixos, tenha quanto tiver');
   assert.equal(resultadoAposta(500, true, 200), 500);
   assert.equal(resultadoAposta(500, false, 200), -200);
   assert.equal(pontosPensou(3, 3), 500);
@@ -88,7 +88,7 @@ test('Aposta: aposta antes da pergunta; acertou ganha o dobro, errou perde', () 
   assert.ok(pa > 1000);
   assert.equal(p.abrirApostas(5000), true);
   const v = vistaCelular(p, 'a', 5000);
-  assert.deepEqual(v.aposta.opcoes, [100, 250, 500, 750]);
+  assert.deepEqual(v.aposta.opcoes, [250, 500, 750, 1000]);
   assert.equal(v.aposta.categoria, null, 'na Aposta o tema fica escondido');
   assert.equal(p.apostar('a', 12345).ok, false, 'só vale um valor oferecido');
   assert.ok(p.apostar('a', v.aposta.opcoes[3]).ok);
@@ -96,15 +96,15 @@ test('Aposta: aposta antes da pergunta; acertou ganha o dobro, errou perde', () 
   // c não aposta: acaba o tempo e fica com a menor
   p.tique(5000 + 12000);
   assert.equal(p.fase, 'lendo');
-  assert.equal(p.apostas.get('c'), 100);
+  assert.equal(p.apostas.get('c'), 250);
   p.abrirRespostas(20000);
   p.responder('a', (p.pergunta.correta + 1) % 4, 20100);
   p.responder('b', p.pergunta.correta, 20100);
   p.responder('c', (p.pergunta.correta + 1) % 4, 20100);
-  assert.equal(p.jogador('a').pontos, pa - 750, 'apostou 750 e errou');
+  assert.equal(p.jogador('a').pontos, pa - 1000, 'apostou 1000 e errou');
   assert.equal(p.jogador('b').pontos, 500, 'apostou 500 e acertou: ganha o que apostou');
   assert.equal(p.jogador('c').pontos, 0, 'perde no máximo o que tem');
-  assert.equal(p.resultado.porJogador.a.pontos, -750);
+  assert.equal(p.resultado.porJogador.a.pontos, -1000);
 });
 
 test('Na Berlinda: cada um responde uma vez por volta; quem apostou certo ganha', () => {

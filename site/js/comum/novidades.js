@@ -4,6 +4,18 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-19-2',
+    titulo: 'Aposta com novos valores',
+    secoes: [
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Aposta: agora dá para arriscar 250, 500, 750 ou 1000 pontos (quem não escolhe aposta 250)',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-19',
     titulo: 'Atualização: quase 2.000 perguntas novas',
     secoes: [

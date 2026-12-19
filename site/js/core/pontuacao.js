@@ -3,7 +3,7 @@
 
 // Valores redondos (100, 250, 500, 750). O acerto vale a base; rapidez e acertos seguidos
 // são só um bônus pequeno por cima. Teto: nenhuma pergunta dá mais de 750 a ninguém (antes
-// da rodada final dobrar), para ninguém disparar do nada e o placar ficar alcançável.
+// da rodada final dobrar; a Aposta, escolhida pelo jogador, vai a 1000), para o placar ficar alcançável.
 export const PONTOS = {
   acerto: 500,
   // bônus de rapidez por terço do tempo: 1º terço, 2º terço, último
@@ -108,7 +108,7 @@ export function perdaEstouro(pontosAtuais, dobro = false) {
 }
 
 /** Aposta: os 4 valores fixos oferecidos no celular (iguais para todos, tenha quanto tiver). */
-export const VALORES_APOSTA = [100, 250, 500, 750];
+export const VALORES_APOSTA = [250, 500, 750, 1000];
 
 export function opcoesAposta() {
   return VALORES_APOSTA.slice();
