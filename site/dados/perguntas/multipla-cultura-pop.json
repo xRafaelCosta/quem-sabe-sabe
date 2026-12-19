@@ -17,7 +17,7 @@
   "id": "mc-cultura-pop-002",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual série espanhola tem assaltantes de macacão vermelho e máscara de Dalí?",
   "alternativas": [
    "Elite",
@@ -31,7 +31,7 @@
   "id": "mc-cultura-pop-003",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual papagaio brasileiro é personagem da Disney?",
   "alternativas": [
    "Louro José",
@@ -59,7 +59,7 @@
   "id": "mc-cultura-pop-005",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Quem criou o Sítio do Picapau Amarelo?",
   "alternativas": [
    "Monteiro Lobato",
@@ -87,7 +87,7 @@
   "id": "mc-cultura-pop-007",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual é o nome do caipira da Turma da Mônica?",
   "alternativas": [
    "Zé Lelé",
@@ -101,7 +101,7 @@
   "id": "mc-cultura-pop-008",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual novela de 2012 tinha a vilã Carminha, vivida por Adriana Esteves?",
   "alternativas": [
    "Salve Jorge",
@@ -115,7 +115,7 @@
   "id": "mc-cultura-pop-009",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Quais são os sobrinhos do Pato Donald?",
   "alternativas": [
    "Huguinho, Zezinho e Luizinho",
@@ -129,7 +129,7 @@
   "id": "mc-cultura-pop-010",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual banda tinha Freddie Mercury como vocalista?",
   "alternativas": [
    "Led Zeppelin",
@@ -171,7 +171,7 @@
   "id": "mc-cultura-pop-013",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Onde vive o Bob Esponja?",
   "alternativas": [
    "Fenda do Biquíni",
@@ -269,7 +269,7 @@
   "id": "mc-cultura-pop-020",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "No seriado Chaves, qual é o nome do filho da Dona Florinda?",
   "alternativas": [
    "Nhonho",
@@ -283,7 +283,7 @@
   "id": "mc-cultura-pop-021",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual ator interpretou o Homem de Ferro nos filmes da Marvel?",
   "alternativas": [
    "Robert Downey Jr.",
@@ -297,7 +297,7 @@
   "id": "mc-cultura-pop-022",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual desenho mostra uma família da Idade da Pedra, com Fred e Wilma?",
   "alternativas": [
    "Os Jetsons",
@@ -339,7 +339,7 @@
   "id": "mc-cultura-pop-025",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual país é famoso pelo cinema chamado Bollywood?",
   "alternativas": [
    "Índia",
@@ -367,7 +367,7 @@
   "id": "mc-cultura-pop-027",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual frase ficou famosa na boca do Chacrinha?",
   "alternativas": [
    "Quem sabe faz ao vivo",
@@ -381,7 +381,7 @@
   "id": "mc-cultura-pop-028",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual personagem caipira foi imortalizado nos filmes de Mazzaropi?",
   "alternativas": [
    "Chico Bento",
@@ -395,7 +395,7 @@
   "id": "mc-cultura-pop-029",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Quem criou a saga Star Wars?",
   "alternativas": [
    "George Lucas",
@@ -409,7 +409,7 @@
   "id": "mc-cultura-pop-030",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual é o nome do vizinho religioso e bonzinho dos Simpsons?",
   "alternativas": [
    "Moe Szyslak",
@@ -423,7 +423,7 @@
   "id": "mc-cultura-pop-031",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual ator interpretou Forrest Gump?",
   "alternativas": [
    "Tom Cruise",
@@ -437,7 +437,7 @@
   "id": "mc-cultura-pop-032",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual loja online de Jeff Bezos começou vendendo livros?",
   "alternativas": [
    "eBay",
@@ -465,7 +465,7 @@
   "id": "mc-cultura-pop-034",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual estúdio criou Toy Story?",
   "alternativas": [
    "DreamWorks",
@@ -493,7 +493,7 @@
   "id": "mc-cultura-pop-036",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual é o nome do robô dourado de Star Wars?",
   "alternativas": [
    "R2-D2",
@@ -521,7 +521,7 @@
   "id": "mc-cultura-pop-038",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Quem apresentava o Show do Milhão, do SBT?",
   "alternativas": [
    "Gugu Liberato",
@@ -563,7 +563,7 @@
   "id": "mc-cultura-pop-041",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual rede social lançada em 2010 é focada em fotos?",
   "alternativas": [
    "Instagram",
@@ -577,7 +577,7 @@
   "id": "mc-cultura-pop-042",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual é a casa de Hogwarts do Harry Potter?",
   "alternativas": [
    "Sonserina",
@@ -605,7 +605,7 @@
   "id": "mc-cultura-pop-044",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual vídeo foi o primeiro do YouTube a passar de um bilhão de visualizações, em 2012?",
   "alternativas": [
    "Baby",
@@ -619,7 +619,7 @@
   "id": "mc-cultura-pop-045",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Em qual cidade vivem Os Simpsons?",
   "alternativas": [
    "Springfield",
@@ -633,7 +633,7 @@
   "id": "mc-cultura-pop-046",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual jogo de 2016 levou as pessoas às ruas para caçar monstrinhos com o celular?",
   "alternativas": [
    "Angry Birds",
@@ -661,7 +661,7 @@
   "id": "mc-cultura-pop-048",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Quem interpretou Harry Potter nos cinemas?",
   "alternativas": [
    "Rupert Grint",
@@ -703,7 +703,7 @@
   "id": "mc-cultura-pop-051",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual série tem o professor de química Walter White?",
   "alternativas": [
    "Lost",
@@ -731,7 +731,7 @@
   "id": "mc-cultura-pop-053",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual personagem leva o Anel até a Montanha da Perdição?",
   "alternativas": [
    "Frodo",
@@ -801,7 +801,7 @@
   "id": "mc-cultura-pop-058",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual é o nome da cidade onde o Batman vive?",
   "alternativas": [
    "Metrópolis",
@@ -815,7 +815,7 @@
   "id": "mc-cultura-pop-059",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual programa dominical da Globo estreou em 1973?",
   "alternativas": [
    "Domingão",
@@ -829,7 +829,7 @@
   "id": "mc-cultura-pop-060",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual jogo de blocos foi criado pelo sueco Markus Persson?",
   "alternativas": [
    "Roblox",
@@ -857,7 +857,7 @@
   "id": "mc-cultura-pop-062",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Em que ano foi criado o YouTube?",
   "alternativas": [
    "1999",
@@ -871,7 +871,7 @@
   "id": "mc-cultura-pop-063",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Em que ano aconteceu o primeiro Rock in Rio?",
   "alternativas": [
    "1979",
@@ -927,7 +927,7 @@
   "id": "mc-cultura-pop-067",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual diretor fez Tubarão, E.T. e Jurassic Park?",
   "alternativas": [
    "George Lucas",
@@ -955,7 +955,7 @@
   "id": "mc-cultura-pop-069",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Quem é o dono do cachorro Snoopy?",
   "alternativas": [
    "Charlie Brown",
@@ -983,7 +983,7 @@
   "id": "mc-cultura-pop-071",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual sitcom tem o personagem Sheldon Cooper?",
   "alternativas": [
    "Friends",
@@ -1011,7 +1011,7 @@
   "id": "mc-cultura-pop-073",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Quem dirigiu o filme O Poderoso Chefão?",
   "alternativas": [
    "Francis Ford Coppola",
@@ -1039,7 +1039,7 @@
   "id": "mc-cultura-pop-075",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual foi o primeiro longa animado de Walt Disney, lançado em 1937?",
   "alternativas": [
    "Pinóquio",
@@ -1081,7 +1081,7 @@
   "id": "mc-cultura-pop-078",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual filme brasileiro de 1998 rendeu uma indicação ao Oscar a Fernanda Montenegro?",
   "alternativas": [
    "Cidade de Deus",
@@ -1095,7 +1095,7 @@
   "id": "mc-cultura-pop-079",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Quem criou o livro O Menino Maluquinho?",
   "alternativas": [
    "Monteiro Lobato",
@@ -1109,7 +1109,7 @@
   "id": "mc-cultura-pop-080",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Em qual emissora brasileira o Chaves foi exibido por décadas?",
   "alternativas": [
    "Globo",
@@ -1137,7 +1137,7 @@
   "id": "mc-cultura-pop-082",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "facil",
   "pergunta": "Quem apresentava o Programa do Chacrinha?",
   "alternativas": [
    "Flávio Cavalcanti",
@@ -1179,7 +1179,7 @@
   "id": "mc-cultura-pop-085",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Quem escreveu O Senhor dos Anéis?",
   "alternativas": [
    "J. R. R. Tolkien",
@@ -1207,7 +1207,7 @@
   "id": "mc-cultura-pop-087",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual desenho japonês da Manchete mostrava cavaleiros de armaduras sagradas?",
   "alternativas": [
    "Dragon Ball",
@@ -1221,7 +1221,7 @@
   "id": "mc-cultura-pop-088",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual série se passa na cidade fictícia de Hawkins?",
   "alternativas": [
    "Dark",
@@ -1235,7 +1235,7 @@
   "id": "mc-cultura-pop-089",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual é o nome do dono do cachorro Scooby-Doo?",
   "alternativas": [
    "Salsicha",
@@ -1249,7 +1249,7 @@
   "id": "mc-cultura-pop-090",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual empresa criou o Mario?",
   "alternativas": [
    "Sega",
@@ -1277,7 +1277,7 @@
   "id": "mc-cultura-pop-092",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Em que ano estreou o primeiro filme de Star Wars?",
   "alternativas": [
    "1969",
@@ -1291,7 +1291,7 @@
   "id": "mc-cultura-pop-093",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual festival de cinema entrega a Palma de Ouro?",
   "alternativas": [
    "Festival de Cannes",
@@ -1375,7 +1375,7 @@
   "id": "mc-cultura-pop-099",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Quem é chamado de Rei na música brasileira?",
   "alternativas": [
    "Tim Maia",
@@ -1389,7 +1389,7 @@
   "id": "mc-cultura-pop-100",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "pergunta": "Quem dirigiu Titanic, em 1997?",
   "alternativas": [
    "Steven Spielberg",
@@ -1417,7 +1417,7 @@
   "id": "mc-cultura-pop-102",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual é o nome do martelo do herói Thor?",
   "alternativas": [
    "Excalibur",
@@ -1445,7 +1445,7 @@
   "id": "mc-cultura-pop-104",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual apresentador comandou o talk show Programa do Jô?",
   "alternativas": [
    "Faustão",
@@ -1459,7 +1459,7 @@
   "id": "mc-cultura-pop-105",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual é o protagonista pirata de chapéu de palha de One Piece?",
   "alternativas": [
    "Monkey D. Luffy",
@@ -1473,7 +1473,7 @@
   "id": "mc-cultura-pop-106",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual filme de 1975 mostra um tubarão que ataca uma praia?",
   "alternativas": [
    "Piranha",
@@ -1501,7 +1501,7 @@
   "id": "mc-cultura-pop-108",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Quem interpretou o Capitão Nascimento em Tropa de Elite?",
   "alternativas": [
    "Rodrigo Santoro",
@@ -1543,7 +1543,7 @@
   "id": "mc-cultura-pop-111",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual rede social do Google foi febre no Brasil nos anos 2000?",
   "alternativas": [
    "MySpace",
@@ -1557,7 +1557,7 @@
   "id": "mc-cultura-pop-112",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual emissora Silvio Santos fundou em 1981?",
   "alternativas": [
    "Globo",
@@ -1585,7 +1585,7 @@
   "id": "mc-cultura-pop-114",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual novela de 1976 mostrava a história da escrava Isaura?",
   "alternativas": [
    "Xica da Silva",
@@ -1599,7 +1599,7 @@
   "id": "mc-cultura-pop-115",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual é o nome do herói da série de jogos The Legend of Zelda?",
   "alternativas": [
    "Zelda",
@@ -1627,7 +1627,7 @@
   "id": "mc-cultura-pop-117",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual dupla sertaneja gravou o sucesso Evidências, em 1990?",
   "alternativas": [
    "Chitãozinho e Xororó",
@@ -1641,7 +1641,7 @@
   "id": "mc-cultura-pop-118",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "pergunta": "Qual é o nome do coelhinho azul de pelúcia da Mônica?",
   "alternativas": [
    "Floquinho",
@@ -1711,7 +1711,7 @@
   "id": "mc-cultura-pop-123",
   "tipo": "multipla",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual é o nome da boneca de pano do Sítio do Picapau Amarelo?",
   "alternativas": [
    "Narizinho",
@@ -1746,6 +1746,1730 @@
    "Draco Malfoy",
    "Snape",
    "Dumbledore"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-126",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de José Padilha ganhou o Urso de Ouro no Festival de Berlim, em 2008?",
+  "alternativas": [
+   "Ônibus 174",
+   "Tropa de Elite",
+   "Tropa de Elite 2",
+   "Carandiru"
+  ],
+  "correta": 1,
+  "curiosidade": "Foi um dos poucos filmes brasileiros a vencer o festival alemão."
+ },
+ {
+  "id": "mc-cultura-pop-127",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme levou o Oscar de melhor filme da cerimônia de 1995, vencendo Pulp Fiction?",
+  "alternativas": [
+   "Um Sonho de Liberdade",
+   "Quiz Show",
+   "Forrest Gump",
+   "Quatro Casamentos e um Funeral"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-128",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou a novela Vale Tudo, exibida pela Globo em 1988?",
+  "alternativas": [
+   "Manoel Carlos",
+   "Glória Perez",
+   "Silvio de Abreu",
+   "Gilberto Braga"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-129",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual autor assina a novela Roque Santeiro, de 1985?",
+  "alternativas": [
+   "Dias Gomes",
+   "Jorge Amado",
+   "Lauro César Muniz",
+   "Ferreira Gullar"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-130",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual atriz viveu a vilã Maria de Fátima em Vale Tudo?",
+  "alternativas": [
+   "Malu Mader",
+   "Glória Pires",
+   "Christiane Torloni",
+   "Susana Vieira"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-131",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro filme de animação indicado ao Oscar de melhor filme?",
+  "alternativas": [
+   "O Rei Leão",
+   "Toy Story",
+   "A Bela e a Fera",
+   "Branca de Neve e os Sete Anões"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-132",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro longa-metragem com falas sincronizadas, lançado em 1927?",
+  "alternativas": [
+   "Metrópolis",
+   "Luzes da Cidade",
+   "Tempos Modernos",
+   "O Cantor de Jazz"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-133",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual série da HBO acompanha a família Roy e a disputa pelo comando de um império de mídia?",
+  "alternativas": [
+   "Succession",
+   "Billions",
+   "Yellowstone",
+   "Ozark"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-134",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator brasileiro interpretou João Grilo em O Auto da Compadecida, de 2000?",
+  "alternativas": [
+   "Selton Mello",
+   "Matheus Nachtergaele",
+   "Lázaro Ramos",
+   "Wagner Moura"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-135",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu o filme sul-coreano Parasita?",
+  "alternativas": [
+   "Park Chan-wook",
+   "Kim Ki-duk",
+   "Bong Joon-ho",
+   "Hirokazu Kore-eda"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-136",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem escreveu o livro que inspirou o filme Cidade de Deus?",
+  "alternativas": [
+   "Rubem Fonseca",
+   "Fernando Meirelles",
+   "Marçal Aquino",
+   "Paulo Lins"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-137",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de 1976 une Sônia Braga e José Wilker e é baseado em livro de Jorge Amado?",
+  "alternativas": [
+   "Dona Flor e Seus Dois Maridos",
+   "Gabriela",
+   "Tieta do Agreste",
+   "Tenda dos Milagres"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-138",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual atriz interpretou Scarlett O'Hara em E o Vento Levou?",
+  "alternativas": [
+   "Ingrid Bergman",
+   "Vivien Leigh",
+   "Katharine Hepburn",
+   "Bette Davis"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-139",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu e estrelou Cidadão Kane, de 1941?",
+  "alternativas": [
+   "Alfred Hitchcock",
+   "John Ford",
+   "Orson Welles",
+   "Billy Wilder"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-140",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade fictícia se passa o desenho Uma Família da Pesada?",
+  "alternativas": [
+   "Springfield",
+   "South Park",
+   "Langley Falls",
+   "Quahog"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-141",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual diretor japonês comandou o clássico Os Sete Samurais?",
+  "alternativas": [
+   "Akira Kurosawa",
+   "Hayao Miyazaki",
+   "Yasujiro Ozu",
+   "Takeshi Kitano"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-142",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual emissora exibiu a novela Xica da Silva, em 1996?",
+  "alternativas": [
+   "Globo",
+   "Manchete",
+   "SBT",
+   "Record"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-143",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de Walter Salles, de 2004, mostra a viagem de moto do jovem Che Guevara?",
+  "alternativas": [
+   "Central do Brasil",
+   "Abril Despedaçado",
+   "Diários de Motocicleta",
+   "Terra Estrangeira"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-144",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual filme brasileiro ganhou o Oscar de melhor filme internacional em 2025?",
+  "alternativas": [
+   "Central do Brasil",
+   "Cidade de Deus",
+   "O Auto da Compadecida",
+   "Ainda Estou Aqui"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-145",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator ganhou o Oscar por interpretar Freddie Mercury em Bohemian Rhapsody?",
+  "alternativas": [
+   "Rami Malek",
+   "Eddie Redmayne",
+   "Joaquin Phoenix",
+   "Bradley Cooper"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-146",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem escreveu a peça que deu origem a O Auto da Compadecida?",
+  "alternativas": [
+   "Jorge Amado",
+   "Ariano Suassuna",
+   "Guimarães Rosa",
+   "Nelson Rodrigues"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-147",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Em qual novela o vilão Félix, vivido por Mateus Solano, virou fenômeno?",
+  "alternativas": [
+   "Avenida Brasil",
+   "Fina Estampa",
+   "Amor à Vida",
+   "Salve Jorge"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-148",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem dirigiu Oppenheimer, vencedor do Oscar de melhor filme de 2024?",
+  "alternativas": [
+   "Greta Gerwig",
+   "Martin Scorsese",
+   "Denis Villeneuve",
+   "Christopher Nolan"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-149",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual filme deu a Leonardo DiCaprio seu primeiro Oscar de melhor ator, em 2016?",
+  "alternativas": [
+   "O Regresso",
+   "O Lobo de Wall Street",
+   "A Origem",
+   "Django Livre"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-150",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual humorista viveu o Professor Raimundo na Escolinha do Professor Raimundo?",
+  "alternativas": [
+   "Jô Soares",
+   "Chico Anysio",
+   "Costinha",
+   "Paulo Gustavo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-151",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual épico de 1959, com uma corrida de bigas, levou 11 Oscars?",
+  "alternativas": [
+   "Os Dez Mandamentos",
+   "Spartacus",
+   "Ben-Hur",
+   "Cleópatra"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-152",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu o clássico Casablanca, de 1942?",
+  "alternativas": [
+   "Frank Capra",
+   "John Huston",
+   "Victor Fleming",
+   "Michael Curtiz"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-153",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual atriz ganhou o Oscar de melhor atriz por Mary Poppins?",
+  "alternativas": [
+   "Julie Andrews",
+   "Audrey Hepburn",
+   "Grace Kelly",
+   "Shirley MacLaine"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-154",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem interpretou a milionária Odete Roitman em Vale Tudo?",
+  "alternativas": [
+   "Fernanda Montenegro",
+   "Beatriz Segall",
+   "Tônia Carrero",
+   "Nathalia Timberg"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-155",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual novela de 1989 mostra o boia-fria Sassá Mutema virando político?",
+  "alternativas": [
+   "Tieta",
+   "Que Rei Sou Eu?",
+   "O Salvador da Pátria",
+   "Top Model"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-156",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual novela de 1989, baseada em Jorge Amado, tem Betty Faria como protagonista?",
+  "alternativas": [
+   "Gabriela",
+   "Dona Flor",
+   "Renascer",
+   "Tieta"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-157",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem viveu a poderosa Bia Falcão em Belíssima, de 2005?",
+  "alternativas": [
+   "Fernanda Montenegro",
+   "Glória Menezes",
+   "Susana Vieira",
+   "Beatriz Segall"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-158",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator é o único com três Oscars de melhor ator?",
+  "alternativas": [
+   "Marlon Brando",
+   "Daniel Day-Lewis",
+   "Jack Nicholson",
+   "Tom Hanks"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-159",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Martin Scorsese ganhou seu único Oscar de melhor diretor por qual filme?",
+  "alternativas": [
+   "Touro Indomável",
+   "Taxi Driver",
+   "Os Infiltrados",
+   "Gangues de Nova York"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-160",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de Quentin Tarantino ganhou a Palma de Ouro em Cannes, em 1994?",
+  "alternativas": [
+   "Cães de Aluguel",
+   "Jackie Brown",
+   "Kill Bill",
+   "Pulp Fiction"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-161",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual era o número do voo da Oceanic Airlines que cai na ilha em Lost?",
+  "alternativas": [
+   "815",
+   "714",
+   "316",
+   "108"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-162",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou a série Seinfeld ao lado de Jerry Seinfeld?",
+  "alternativas": [
+   "Chuck Lorre",
+   "Larry David",
+   "David Crane",
+   "Matt Groening"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-163",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual filme Marilyn Monroe aparece com o vestido branco levantado pelo vento do metrô?",
+  "alternativas": [
+   "Quanto Mais Quente Melhor",
+   "Os Homens Preferem as Loiras",
+   "O Pecado Mora ao Lado",
+   "Torrente de Paixão"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-164",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem dirigiu Psicose, de 1960, famoso pela cena do chuveiro?",
+  "alternativas": [
+   "Billy Wilder",
+   "Orson Welles",
+   "Otto Preminger",
+   "Alfred Hitchcock"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-165",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual série mostra um mafioso de Nova Jersey que faz terapia?",
+  "alternativas": [
+   "Família Soprano",
+   "Sons of Anarchy",
+   "Boardwalk Empire",
+   "Narcos"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-166",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual série britânica mostra a família Crawley e seus empregados numa mansão?",
+  "alternativas": [
+   "The Crown",
+   "Downton Abbey",
+   "Peaky Blinders",
+   "Sherlock"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-167",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual novela de 2009 teve Taís Araújo como a protagonista Helena?",
+  "alternativas": [
+   "Páginas da Vida",
+   "Mulheres Apaixonadas",
+   "Viver a Vida",
+   "Duas Caras"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-168",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Em qual novela de 1995 o grande mistério era descobrir quem matava personagens?",
+  "alternativas": [
+   "Quem é Quem?",
+   "Pecado Capital",
+   "Torre de Babel",
+   "A Próxima Vítima"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-169",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator ganhou o Oscar por interpretar o Coringa no filme de 2019?",
+  "alternativas": [
+   "Joaquin Phoenix",
+   "Jared Leto",
+   "Jack Nicholson",
+   "Adam Driver"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-170",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual diretor criou Beetlejuice e Edward Mãos de Tesoura?",
+  "alternativas": [
+   "Sam Raimi",
+   "Tim Burton",
+   "Terry Gilliam",
+   "Guillermo del Toro"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-171",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual atriz interpretou a Rose em Titanic?",
+  "alternativas": [
+   "Gwyneth Paltrow",
+   "Nicole Kidman",
+   "Kate Winslet",
+   "Cate Blanchett"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-172",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator britânico interpreta o médico Gregory House na série House?",
+  "alternativas": [
+   "Rowan Atkinson",
+   "Colin Firth",
+   "Ewan McGregor",
+   "Hugh Laurie"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-173",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual atriz viveu Carrie Bradshaw em Sex and the City?",
+  "alternativas": [
+   "Sarah Jessica Parker",
+   "Kim Cattrall",
+   "Cynthia Nixon",
+   "Jennifer Aniston"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-174",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual diretor fez Pulp Fiction e Kill Bill?",
+  "alternativas": [
+   "Martin Scorsese",
+   "Quentin Tarantino",
+   "Guy Ritchie",
+   "David Fincher"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-175",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual série tem a médica Meredith Grey e o hospital Seattle Grace?",
+  "alternativas": [
+   "Plantão Médico",
+   "House",
+   "Grey's Anatomy",
+   "The Good Doctor"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-176",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de Glauber Rocha, de 1964, tem o vaqueiro Manuel e é marco do Cinema Novo?",
+  "alternativas": [
+   "Terra em Transe",
+   "Vidas Secas",
+   "Os Fuzis",
+   "Deus e o Diabo na Terra do Sol"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-177",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu Vidas Secas, de 1963, baseado no romance de Graciliano Ramos?",
+  "alternativas": [
+   "Nelson Pereira dos Santos",
+   "Glauber Rocha",
+   "Cacá Diegues",
+   "Ruy Guerra"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-178",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme brasileiro de 2019, de Kleber Mendonça Filho e Juliano Dornelles, ganhou o Prêmio do Júri em Cannes?",
+  "alternativas": [
+   "Aquarius",
+   "Bacurau",
+   "O Som ao Redor",
+   "Democracia em Vertigem"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-179",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de 1995, dirigido por Carla Camurati, é lembrado como marco da retomada do cinema brasileiro?",
+  "alternativas": [
+   "O Quatrilho",
+   "Terra Estrangeira",
+   "Carlota Joaquina, Princesa do Brasil",
+   "Pixote"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-180",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de Fellini, de 1960, mostra a Roma mundana com Marcello Mastroianni?",
+  "alternativas": [
+   "Oito e Meio",
+   "A Estrada da Vida",
+   "Amarcord",
+   "A Doce Vida"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-181",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cineasta japonês dirigiu Viagem a Tóquio, de 1953?",
+  "alternativas": [
+   "Yasujiro Ozu",
+   "Akira Kurosawa",
+   "Kenji Mizoguchi",
+   "Takeshi Kitano"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-182",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor italiano fez a trilha de Três Homens em Conflito, com o famoso assobio?",
+  "alternativas": [
+   "Nino Rota",
+   "Ennio Morricone",
+   "Henry Mancini",
+   "Vangelis"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-183",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor assina Moon River, canção de Bonequinha de Luxo?",
+  "alternativas": [
+   "Burt Bacharach",
+   "Nelson Riddle",
+   "Henry Mancini",
+   "Quincy Jones"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-184",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor ganhou o Oscar pela trilha original de Titanic?",
+  "alternativas": [
+   "John Williams",
+   "Hans Zimmer",
+   "Alan Silvestri",
+   "James Horner"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-185",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Em Round 6, qual é o número do jogador Seong Gi-hun, o protagonista?",
+  "alternativas": [
+   "456",
+   "001",
+   "067",
+   "218"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-186",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual série da HBO acompanha policiais e traficantes na cidade de Baltimore?",
+  "alternativas": [
+   "Família Soprano",
+   "The Wire",
+   "Boardwalk Empire",
+   "Oz"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-187",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu o filme sul-coreano Oldboy, de 2003?",
+  "alternativas": [
+   "Bong Joon-ho",
+   "Kim Ki-duk",
+   "Park Chan-wook",
+   "Lee Chang-dong"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-188",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu Bye Bye Brasil, de 1979, sobre uma caravana de artistas pelo interior do país?",
+  "alternativas": [
+   "Hector Babenco",
+   "Bruno Barreto",
+   "Arnaldo Jabor",
+   "Cacá Diegues"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-189",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem dirigiu Cinema Paradiso, vencedor do Oscar de filme estrangeiro de 1990?",
+  "alternativas": [
+   "Giuseppe Tornatore",
+   "Federico Fellini",
+   "Bernardo Bertolucci",
+   "Roberto Benigni"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-190",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual cineasta sueco dirigiu O Sétimo Selo, em que um cavaleiro joga xadrez com a Morte?",
+  "alternativas": [
+   "Lars von Trier",
+   "Ingmar Bergman",
+   "Roy Andersson",
+   "Lasse Hallström"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-191",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual compositor fez as trilhas de Tubarão, Star Wars e E.T.?",
+  "alternativas": [
+   "Hans Zimmer",
+   "Ennio Morricone",
+   "John Williams",
+   "Howard Shore"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-192",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual compositor ganhou o Oscar pela trilha original de O Rei Leão, de 1994?",
+  "alternativas": [
+   "Elton John",
+   "Alan Menken",
+   "James Horner",
+   "Hans Zimmer"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-193",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual série da HBO tem os detetives Rust Cohle e Marty Hart na primeira temporada?",
+  "alternativas": [
+   "True Detective",
+   "Mare of Easttown",
+   "Sharp Objects",
+   "Big Little Lies"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-194",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem Wagner Moura interpreta na série Narcos?",
+  "alternativas": [
+   "Carlos Lehder",
+   "Pablo Escobar",
+   "Gonzalo Rodríguez Gacha",
+   "Jorge Ochoa"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-195",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Em How I Met Your Mother, qual é o bar onde a turma sempre se reúne?",
+  "alternativas": [
+   "Central Perk",
+   "Paddy's Pub",
+   "MacLaren's",
+   "Cheers"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-196",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Em The Office americana, qual é o nome da empresa de papel onde todos trabalham?",
+  "alternativas": [
+   "Wernham Hogg",
+   "Initech",
+   "Sterling Cooper",
+   "Dunder Mifflin"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-197",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual diretor e ator italiano ganhou o Oscar de melhor ator por A Vida é Bela?",
+  "alternativas": [
+   "Roberto Benigni",
+   "Marcello Mastroianni",
+   "Toni Servillo",
+   "Giancarlo Giannini"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-198",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual filme de Ang Lee ganhou o Oscar de melhor filme estrangeiro em 2001?",
+  "alternativas": [
+   "Herói",
+   "O Tigre e o Dragão",
+   "Amor à Flor da Pele",
+   "O Clã das Adagas Voadoras"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-199",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem Paulo Gustavo interpreta em Minha Mãe É uma Peça?",
+  "alternativas": [
+   "Dona Jandira",
+   "Dona Marta",
+   "Dona Hermínia",
+   "Dona Dirce"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-200",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual série da Netflix de 2022 se passa na Escola Nevermore, para jovens excluídos?",
+  "alternativas": [
+   "Sabrina: Calafrios",
+   "Stranger Things",
+   "Sandman",
+   "Wandinha"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-201",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator interpretou James Bond em um único filme, 007 A Serviço Secreto de Sua Majestade?",
+  "alternativas": [
+   "Timothy Dalton",
+   "Pierce Brosnan",
+   "George Lazenby",
+   "Roger Moore"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-202",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu o primeiro filme da franquia Missão Impossível, de 1996?",
+  "alternativas": [
+   "John Woo",
+   "Brian De Palma",
+   "J. J. Abrams",
+   "Tony Scott"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-203",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual carro Dominic Toretto dirige no primeiro Velozes e Furiosos, de 2001?",
+  "alternativas": [
+   "Chevrolet Camaro",
+   "Ford Mustang",
+   "Plymouth Barracuda",
+   "Dodge Charger"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-204",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator interpreta John Hammond, o dono do parque, em Jurassic Park?",
+  "alternativas": [
+   "Sam Neill",
+   "Richard Attenborough",
+   "Jeff Goldblum",
+   "Wayne Knight"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-205",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da nave comercial de Alien, o Oitavo Passageiro, de 1979?",
+  "alternativas": [
+   "Sulaco",
+   "Prometheus",
+   "Covenant",
+   "Nostromo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-206",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual filme da série Sexta-Feira 13 Jason aparece pela primeira vez com a máscara de hóquei?",
+  "alternativas": [
+   "Sexta-Feira 13 Parte 2",
+   "Sexta-Feira 13 Parte 3",
+   "Sexta-Feira 13 Parte 4",
+   "O Filme Original, de 1980"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-207",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "De qual filme clássico é a frase: Sempre teremos Paris?",
+  "alternativas": [
+   "Casablanca",
+   "Charada",
+   "Sabrina",
+   "Moulin Rouge"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-208",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dos Trapalhões tinha o nome verdadeiro Antônio Carlos Bernardes Gomes?",
+  "alternativas": [
+   "Mussum",
+   "Zacarias",
+   "Dedé Santana",
+   "Didi Mocó"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-209",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem venceu a primeira edição do Big Brother Brasil, em 2002?",
+  "alternativas": [
+   "Dhomini",
+   "Kleber Bambam",
+   "Jean Wyllys",
+   "Mara Viana"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-210",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quais irmãos dirigiram o filme Matrix, de 1999?",
+  "alternativas": [
+   "Os irmãos Coen",
+   "Os irmãos Russo",
+   "Os irmãos Wachowski",
+   "Os irmãos Farrelly"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-211",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator interpretou o vilão Zé Pequeno em Cidade de Deus?",
+  "alternativas": [
+   "Leandro Firmino",
+   "Alexandre Rodrigues",
+   "Seu Jorge",
+   "Douglas Silva"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-212",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Que apelido a equipe de Tubarão deu ao tubarão mecânico usado nas filmagens?",
+  "alternativas": [
+   "Larry",
+   "Chomper",
+   "Bruce",
+   "Moby"
+  ],
+  "correta": 2,
+  "curiosidade": "O apelido homenageava o advogado de Steven Spielberg."
+ },
+ {
+  "id": "mc-cultura-pop-213",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpreta Ethan Hunt nos filmes de Missão Impossível?",
+  "alternativas": [
+   "Matt Damon",
+   "Bruce Willis",
+   "Keanu Reeves",
+   "Tom Cruise"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-214",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpretou James Bond em Cassino Royale, de 2006?",
+  "alternativas": [
+   "Pierce Brosnan",
+   "Roger Moore",
+   "Timothy Dalton",
+   "Daniel Craig"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-215",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do personagem de Vin Diesel em Velozes e Furiosos?",
+  "alternativas": [
+   "Brian O'Conner",
+   "Luke Hobbs",
+   "Dominic Toretto",
+   "Roman Pearce"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-216",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual vilão de máscara de hóquei vive no acampamento Crystal Lake?",
+  "alternativas": [
+   "Michael Myers",
+   "Freddy Krueger",
+   "Jason Voorhees",
+   "Leatherface"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-217",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "De qual filme é a frase: Eu sou o rei do mundo?",
+  "alternativas": [
+   "Avatar",
+   "Titanic",
+   "Pearl Harbor",
+   "Gladiador"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-218",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem Renato Aragão eternizou nos Trapalhões?",
+  "alternativas": [
+   "Dedé",
+   "Didi",
+   "Zacarias",
+   "Mussum"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-219",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpretou o chefe de família Lineu em A Grande Família?",
+  "alternativas": [
+   "Lima Duarte",
+   "Tony Ramos",
+   "Paulo Gustavo",
+   "Marco Nanini"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-220",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual reality show da Record confina celebridades numa fazenda?",
+  "alternativas": [
+   "A Fazenda",
+   "No Limite",
+   "Casa dos Artistas",
+   "Big Brother Brasil"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-221",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpreta o vilão Agente Smith em Matrix?",
+  "alternativas": [
+   "Laurence Fishburne",
+   "Keanu Reeves",
+   "Hugo Weaving",
+   "Joe Pantoliano"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-222",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpreta Thor nos filmes da Marvel?",
+  "alternativas": [
+   "Chris Hemsworth",
+   "Chris Evans",
+   "Chris Pratt",
+   "Liam Hemsworth"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-223",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual bordão ficou famoso na voz de Silvio Santos?",
+  "alternativas": [
+   "Quem quer dinheiro?",
+   "Vem pra cá!",
+   "Valendo um milhão!",
+   "Vai ou racha?"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-224",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de Christopher Nolan, de 2000, conta sua história em ordem cronológica inversa?",
+  "alternativas": [
+   "Amnésia",
+   "Insônia",
+   "O Grande Truque",
+   "Batman Begins"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-225",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos Oscars levou Oppenheimer na cerimônia de 2024?",
+  "alternativas": [
+   "Cinco",
+   "Sete",
+   "Nove",
+   "Onze"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-226",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator ganhou o Oscar de coadjuvante como o coronel nazista Hans Landa, em Bastardos Inglórios?",
+  "alternativas": [
+   "Mads Mikkelsen",
+   "Daniel Brühl",
+   "Christoph Waltz",
+   "Til Schweiger"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-227",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos Oscars de melhor diretor Steven Spielberg ganhou?",
+  "alternativas": [
+   "Um",
+   "Três",
+   "Quatro",
+   "Dois"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-228",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de James Cameron, de 1989, se passa numa plataforma de petróleo no fundo do mar?",
+  "alternativas": [
+   "O Segredo do Abismo",
+   "Aliens, o Resgate",
+   "True Lies",
+   "Piranha 2"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-229",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual atriz mirim deu vida à Emília no Sítio do Picapau Amarelo da Globo, a partir de 2001?",
+  "alternativas": [
+   "Larissa Manoela",
+   "Isabelle Drummond",
+   "Maisa Silva",
+   "Marjorie Estiano"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-230",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cineasta mexicano ganhou o Oscar de melhor direção por Gravidade, em 2014?",
+  "alternativas": [
+   "Guillermo del Toro",
+   "Alejandro Iñárritu",
+   "Alfonso Cuarón",
+   "Robert Zemeckis"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-231",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de Guillermo del Toro ganhou o Oscar de melhor filme, em 2018?",
+  "alternativas": [
+   "O Labirinto do Fauno",
+   "Hellboy",
+   "Pacific Rim",
+   "A Forma da Água"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-232",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de Tarantino, de 1997, tem Pam Grier como protagonista?",
+  "alternativas": [
+   "Jackie Brown",
+   "Cães de Aluguel",
+   "Kill Bill",
+   "À Prova de Morte"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-233",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator interpretava o Professor Girafales no seriado Chaves?",
+  "alternativas": [
+   "Carlos Villagrán",
+   "Rubén Aguirre",
+   "Edgar Vivar",
+   "Ramón Valdés"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-234",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator viveu o Duas-Caras em O Cavaleiro das Trevas, de Nolan?",
+  "alternativas": [
+   "Tom Hardy",
+   "Gary Oldman",
+   "Aaron Eckhart",
+   "Michael Caine"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-235",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual físico, vencedor do Nobel, foi consultor e produtor executivo de Interestelar?",
+  "alternativas": [
+   "Stephen Hawking",
+   "Brian Cox",
+   "Neil deGrasse Tyson",
+   "Kip Thorne"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-236",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator interpreta o vilão Calvin Candie em Django Livre?",
+  "alternativas": [
+   "Leonardo DiCaprio",
+   "Samuel L. Jackson",
+   "Kurt Russell",
+   "Brad Pitt"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-237",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual atriz interpreta a Na'vi Neytiri em Avatar?",
+  "alternativas": [
+   "Sigourney Weaver",
+   "Zoe Saldaña",
+   "Michelle Rodriguez",
+   "Zoe Kravitz"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-238",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem interpreta o protagonista sem nome do filme Tenet, de Nolan?",
+  "alternativas": [
+   "Robert Pattinson",
+   "Kenneth Branagh",
+   "John David Washington",
+   "Denzel Washington"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-239",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quais atores vivem o casal Rui e Vani em Os Normais?",
+  "alternativas": [
+   "Marco Nanini e Marieta Severo",
+   "Pedro Cardoso e Débora Bloch",
+   "Miguel Falabella e Marisa Orth",
+   "Luiz Fernando Guimarães e Fernanda Torres"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-240",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual bordão Caco Antibes repetia para a Magda em Sai de Baixo?",
+  "alternativas": [
+   "Cala a boca, Magda!",
+   "Sai daqui, Magda!",
+   "Fica quieta, Magda!",
+   "Magda, vai embora!"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-241",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpretava o Seu Madruga no seriado Chaves?",
+  "alternativas": [
+   "Rubén Aguirre",
+   "Ramón Valdés",
+   "Edgar Vivar",
+   "Carlos Villagrán"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-242",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual frase os personagens gritam para fazer o Chapolin Colorado aparecer?",
+  "alternativas": [
+   "Quem pode nos salvar?",
+   "Alguém nos ajude!",
+   "E agora, quem poderá me defender?",
+   "Cadê o Chapolin?"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-243",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Em que ano estreou a novela juvenil Malhação, na Globo?",
+  "alternativas": [
+   "1993",
+   "1997",
+   "1999",
+   "1995"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-244",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual filme de Spielberg, de 2002, tem Tom Cruise numa polícia que prevê crimes?",
+  "alternativas": [
+   "Minority Report",
+   "A.I. Inteligência Artificial",
+   "Prenda-me Se For Capaz",
+   "Munique"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-245",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual filme de Tarantino mostra oito personagens presos numa loja durante uma nevasca?",
+  "alternativas": [
+   "Django Livre",
+   "Os Oito Odiados",
+   "Bastardos Inglórios",
+   "Jackie Brown"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-246",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual filme de Denis Villeneuve, de 2017, é a sequência de um clássico de Ridley Scott?",
+  "alternativas": [
+   "Duna",
+   "A Chegada",
+   "Blade Runner 2049",
+   "Sicário"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-247",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpreta o vilão Bane em O Cavaleiro das Trevas Ressurge?",
+  "alternativas": [
+   "Aaron Eckhart",
+   "Cillian Murphy",
+   "Gary Oldman",
+   "Tom Hardy"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-248",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Em A Origem, qual objeto Cobb gira para saber se está num sonho?",
+  "alternativas": [
+   "Um pião",
+   "Uma moeda",
+   "Um dado",
+   "Uma chave"
   ],
   "correta": 0
  }

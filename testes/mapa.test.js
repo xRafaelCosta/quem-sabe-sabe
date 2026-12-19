@@ -15,10 +15,10 @@ test('mapa: projetar e desprojetar voltam ao mesmo ponto', () => {
 test('mapa: distância e pontos', () => {
   const km = distanciaKm(-23.55, -46.63, -22.91, -43.17);
   assert.ok(km > 340 && km < 380, `SP-Rio deu ${km}`);
-  assert.equal(pontosLocal(10, 'brasil'), 1000);
-  assert.equal(pontosLocal(30, 'brasil'), 1000);
+  assert.equal(pontosLocal(10, 'brasil'), 750);
+  assert.equal(pontosLocal(30, 'brasil'), 750);
   const p200 = pontosLocal(200, 'brasil');
-  assert.ok(p200 > 500 && p200 < 700 && p200 % 10 === 0, `200 km = ${p200}`);
+  assert.ok([250, 500].includes(p200), `200 km = ${p200}`);
   assert.equal(pontosLocal(3000, 'brasil'), 0);
   assert.ok(pontosLocal(1000, 'mundo') > pontosLocal(1000, 'brasil'));
   assert.ok(dentroDoMapa('brasil', -15.8, -47.9));

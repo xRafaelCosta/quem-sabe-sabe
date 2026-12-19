@@ -7,27 +7,29 @@ import { confereTexto, lerNumero, ordemCerta, limpar } from '../site/js/core/res
 import { normalizarConfig, configDoPacote, tempoRespostaMs } from '../site/js/core/config.js';
 import { gerarMemoria, gerarConta } from '../site/js/core/gerados.js';
 import { criarRng } from '../site/js/core/aleatorio.js';
-import { CATEGORIAS } from '../site/js/core/conteudo.js';
+import { TEMAS } from '../site/js/core/conteudo.js';
 
-test('velocidade: 1000 na hora, 500 no fim, nunca fora disso', () => {
-  assert.equal(pontosVelocidade(0, 20000), 1000);
-  assert.equal(pontosVelocidade(10000, 20000), 750);
-  assert.equal(pontosVelocidade(20000, 20000), 500);
-  assert.equal(pontosVelocidade(99999, 20000), 500);
+test('velocidade: acerto 500 + bônus de rapidez (100 no 1º terço, 50 no 2º)', () => {
+  assert.equal(pontosVelocidade(0, 30000), 600);
+  assert.equal(pontosVelocidade(9999, 30000), 600);
+  assert.equal(pontosVelocidade(10000, 30000), 550);
+  assert.equal(pontosVelocidade(20000, 30000), 500);
+  assert.equal(pontosVelocidade(99999, 30000), 500);
 });
 
-test('sequência: 2º acerto +100, teto +500', () => {
+test('sequência ("pegando fogo"): do 2º acerto seguido em diante, só +100', () => {
   assert.equal(bonusSequencia(1), 0);
   assert.equal(bonusSequencia(2), 100);
-  assert.equal(bonusSequencia(6), 500);
-  assert.equal(bonusSequencia(20), 500);
+  assert.equal(bonusSequencia(6), 100);
 });
 
-test('pistas, V ou F e estimativa', () => {
-  assert.deepEqual([0, 1, 2].map(pontosPistas), [1000, 700, 400]);
-  assert.deepEqual([1, 2, 3, 5, 9].map(pontosVF), [200, 400, 600, 1000, 1000]);
-  assert.equal(pontosEstimativa(100, 100), 1000);
-  assert.equal(pontosEstimativa(75, 100), 500);
+test('pistas, V ou F e estimativa: valores redondos', () => {
+  assert.deepEqual([0, 1, 2].map(pontosPistas), [750, 500, 250]);
+  assert.deepEqual([1, 2, 3, 4, 9].map(pontosVF), [250, 500, 750, 750, 750]);
+  assert.equal(pontosEstimativa(100, 100), 750);
+  assert.equal(pontosEstimativa(90, 100), 500);
+  assert.equal(pontosEstimativa(75, 100), 250);
+  assert.equal(pontosEstimativa(60, 100), 100);
   assert.equal(pontosEstimativa(40, 100), 0);
 });
 
@@ -67,10 +69,12 @@ test('configuração do diretor é sempre corrigida para algo válido', () => {
   });
   assert.deepEqual(c.rodadas, [{ tipo: 'multipla', perguntas: 15 }, { tipo: 'vf', perguntas: 5 }]);
   assert.equal(c.tempo, 'normal');
-  assert.deepEqual(c.categorias, ['brasil']);
+  assert.deepEqual(c.categorias, ['mundo'], 'Brasil entrou no tema do mundo');
   assert.equal(c.pacote, 'personalizado');
   assert.equal(normalizarConfig({ rodadas: [], categorias: [] }).rodadas.length, configDoPacote().rodadas.length);
-  assert.equal(normalizarConfig(null).categorias.length, Object.keys(CATEGORIAS).length);
+  assert.equal(normalizarConfig(null).categorias.length, Object.keys(TEMAS).length);
+  assert.deepEqual(normalizarConfig({ categorias: ['infantil', 'nerd', 'anime', 'cultura-pop'] }).categorias, ['telas'], 'categorias antigas viram o tema que as junta');
+  assert.equal(Object.keys(TEMAS).length, 11);
 });
 
 test('tempos: V ou F não estica; nas pistas o tempo é de cada vez do duelo', () => {

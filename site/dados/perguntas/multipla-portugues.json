@@ -1,1752 +1,2942 @@
 [
- {
-  "id": "mc-portugues-001",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Qual é o coletivo de peixes?",
-  "alternativas": [
-   "Cardume",
-   "Matilha",
-   "Enxame",
-   "Rebanho"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-002",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Qual é o coletivo de abelhas?",
-  "alternativas": [
-   "Cardume",
-   "Enxame",
-   "Matilha",
-   "Manada"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-003",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Qual é o coletivo de lobos?",
-  "alternativas": [
-   "Cardume",
-   "Enxame",
-   "Alcateia",
-   "Pelotão"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-004",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Qual é o coletivo de ilhas?",
-  "alternativas": [
-   "Cordilheira",
-   "Constelação",
-   "Pelotão",
-   "Arquipélago"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-005",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Qual é o coletivo de montanhas?",
-  "alternativas": [
-   "Cordilheira",
-   "Arquipélago",
-   "Galeria",
-   "Pelotão"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-006",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Qual é o coletivo de estrelas?",
-  "alternativas": [
-   "Cordilheira",
-   "Constelação",
-   "Arquipélago",
-   "Plateia"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-007",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Qual é o coletivo de atores?",
-  "alternativas": [
-   "Plateia",
-   "Orquestra",
-   "Elenco",
-   "Tripulação"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-008",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Qual é o coletivo de livros?",
-  "alternativas": [
-   "Pinacoteca",
-   "Discoteca",
-   "Hemeroteca",
-   "Biblioteca"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-009",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Qual é o coletivo de quadros e pinturas?",
-  "alternativas": [
-   "Pinacoteca",
-   "Biblioteca",
-   "Discoteca",
-   "Hemeroteca"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-010",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Qual é o coletivo de soldados?",
-  "alternativas": [
-   "Elenco",
-   "Pelotão",
-   "Cardume",
-   "Plateia"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-011",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Qual é o coletivo de camelos?",
-  "alternativas": [
-   "Matilha",
-   "Enxame",
-   "Cáfila",
-   "Cardume"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-012",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Qual é o coletivo de chaves?",
-  "alternativas": [
-   "Maço",
-   "Resma",
-   "Fardo",
-   "Molho"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-013",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Qual é o coletivo de folhas de papel, em geral com quinhentas folhas?",
-  "alternativas": [
-   "Resma",
-   "Molho",
-   "Cacho",
-   "Fardo"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-014",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Qual é o plural de cidadão?",
-  "alternativas": [
-   "Cidadões",
-   "Cidadãos",
-   "Cidadães",
-   "Cidadãs"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-015",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Qual é o plural de pão?",
-  "alternativas": [
-   "Pãos",
-   "Pões",
-   "Pães",
-   "Pãozes"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-016",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Qual é o plural de alemão?",
-  "alternativas": [
-   "Alemãos",
-   "Alemões",
-   "Alemãozes",
-   "Alemães"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-017",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Qual é o plural de projétil?",
-  "alternativas": [
-   "Projéteis",
-   "Projétis",
-   "Projéties",
-   "Projétiles"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-018",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Qual é o plural de lápis?",
-  "alternativas": [
-   "Lápises",
-   "Lápis",
-   "Lápizes",
-   "Lápiseis"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-019",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Qual é o plural de guarda-chuva?",
-  "alternativas": [
-   "Guardas-chuvas",
-   "Guarda-chuva",
-   "Guarda-chuvas",
-   "Guardas-chuva"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-020",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Qual é o plural de couve-flor?",
-  "alternativas": [
-   "Couve-flores",
-   "Couves-flor",
-   "Couve-flor",
-   "Couves-flores"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-021",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Qual é o plural de cônsul?",
-  "alternativas": [
-   "Cônsules",
-   "Cônsuis",
-   "Cônsuns",
-   "Cônsulis"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-022",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Em partes do Sul, o que é um guri?",
-  "alternativas": [
-   "Um cachorro",
-   "Um menino",
-   "Um cavalo",
-   "Um vizinho"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-023",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "O que expressa a interjeição oxente, no Nordeste?",
-  "alternativas": [
-   "Raiva",
-   "Cansaço",
-   "Surpresa",
-   "Fome"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-024",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Qual estado é mais associado à expressão uai?",
-  "alternativas": [
-   "Bahia",
-   "Pará",
-   "Paraná",
-   "Minas Gerais"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-025",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Como os gaúchos chamam a tangerina?",
-  "alternativas": [
-   "Bergamota",
-   "Mexerica",
-   "Laranja-lima",
-   "Pera"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-026",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Qual destes é outro nome da mandioca, no Nordeste?",
-  "alternativas": [
-   "Inhame",
-   "Macaxeira",
-   "Batata-doce",
-   "Cará"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-027",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Como os gaúchos chamam a pipa de papel?",
-  "alternativas": [
-   "Papagaio",
-   "Raia",
-   "Pandorga",
-   "Quadrado"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-028",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "O que é um cafuné?",
-  "alternativas": [
-   "Pancada leve na cabeça",
-   "Penteado de festa",
-   "Corte de cabelo curto",
-   "Carinho nos cabelos"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-029",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "De qual língua vem a palavra abacaxi?",
-  "alternativas": [
-   "Tupi",
-   "Árabe",
-   "Francês",
-   "Italiano"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-030",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "De qual língua vem a palavra chocolate?",
-  "alternativas": [
-   "Tupi",
-   "Náuatle, dos astecas",
-   "Latim",
-   "Árabe"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-031",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "De qual língua vêm muitas palavras que começam com al, como almofada e algodão?",
-  "alternativas": [
-   "Francês",
-   "Tupi",
-   "Árabe",
-   "Alemão"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-032",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "De qual língua vem a palavra abajur?",
-  "alternativas": [
-   "Italiano",
-   "Inglês",
-   "Alemão",
-   "Francês"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-033",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "De qual língua vem a palavra xampu?",
-  "alternativas": [
-   "Hindi, da Índia",
-   "Japonês",
-   "Árabe",
-   "Russo"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-034",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "De qual língua vem a palavra tsunami?",
-  "alternativas": [
-   "Chinês",
-   "Japonês",
-   "Coreano",
-   "Havaiano"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-035",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "De qual língua vem a palavra sauna?",
-  "alternativas": [
-   "Sueco",
-   "Alemão",
-   "Finlandês",
-   "Russo"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-036",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "De qual língua vem a palavra robô?",
-  "alternativas": [
-   "Russo",
-   "Inglês",
-   "Japonês",
-   "Tcheco"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-037",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Qual destes animais tem nome de origem tupi?",
-  "alternativas": [
-   "Jacaré",
-   "Cavalo",
-   "Galinha",
-   "Gato"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-038",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Qual o significado de hodierno?",
-  "alternativas": [
-   "Muito antigo",
-   "Dos dias de hoje",
-   "Muito pequeno",
-   "De outro lugar"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-039",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "O que significa a palavra nefasto?",
-  "alternativas": [
-   "Muito elegante",
-   "Muito calmo",
-   "Muito prejudicial",
-   "Muito rápido"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-040",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "O que significa a palavra efêmero?",
-  "alternativas": [
-   "De grande tamanho",
-   "Sem valor",
-   "Cheio de mistério",
-   "De curta duração"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-041",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Algo inócuo é algo que...",
-  "alternativas": [
-   "Não faz mal",
-   "Faz muito bem",
-   "Cheira mal",
-   "Dura pouco"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-042",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Quem é prolixo?",
-  "alternativas": [
-   "Quem fala baixinho",
-   "Quem fala demais, sem objetividade",
-   "Quem quase não fala",
-   "Quem fala rápido"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-043",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Qual é o oposto de generoso?",
-  "alternativas": [
-   "Simpático",
-   "Honesto",
-   "Mesquinho",
-   "Corajoso"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-044",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Qual é o oposto de efêmero?",
-  "alternativas": [
-   "Rápido",
-   "Frágil",
-   "Breve",
-   "Duradouro"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-045",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Cônjuge é sinônimo de quê?",
-  "alternativas": [
-   "Marido ou esposa",
-   "Irmão",
-   "Vizinho",
-   "Padrinho"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-046",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Quem é canhoto?",
-  "alternativas": [
-   "Quem usa a mão direita",
-   "Quem usa melhor a mão esquerda",
-   "Quem usa as duas mãos",
-   "Quem não tem uma das mãos"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-047",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "O que significa a palavra ambíguo?",
-  "alternativas": [
-   "Que é muito claro",
-   "Que é muito antigo",
-   "Que tem duplo sentido",
-   "Que é sem graça"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-048",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "O animal onívoro é aquele que...",
-  "alternativas": [
-   "Come só plantas",
-   "Come só carne",
-   "Come só insetos",
-   "Come plantas e animais"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-049",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Como se chama o medo de lugares fechados?",
-  "alternativas": [
-   "Claustrofobia",
-   "Acrofobia",
-   "Agorafobia",
-   "Aracnofobia"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-050",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Qual é o feminino de barão?",
-  "alternativas": [
-   "Barãona",
-   "Baronesa",
-   "Baranesa",
-   "Baronisa"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-051",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Qual é o feminino de conde?",
-  "alternativas": [
-   "Condeza",
-   "Condina",
-   "Condessa",
-   "Condia"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-052",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Qual é o feminino de cavalo?",
-  "alternativas": [
-   "Cavala",
-   "Cavalona",
-   "Potrilha",
-   "Égua"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-053",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Qual é o masculino de nora?",
-  "alternativas": [
-   "Genro",
-   "Cunhado",
-   "Neto",
-   "Sobrinho"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-054",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Quem é o filho caçula?",
-  "alternativas": [
-   "O mais velho",
-   "O mais novo",
-   "O do meio",
-   "O único"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-055",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Quem é poliglota?",
-  "alternativas": [
-   "Quem viaja muito",
-   "Quem canta bem",
-   "Quem fala vários idiomas",
-   "Quem escreve poemas"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-056",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Quem é lacônico?",
-  "alternativas": [
-   "Quem fala muito alto",
-   "Quem fala errado",
-   "Quem só fala à noite",
-   "Quem fala pouco e de forma breve"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-057",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Quem é pródigo?",
-  "alternativas": [
-   "Quem gasta demais",
-   "Quem economiza muito",
-   "Quem trabalha muito",
-   "Quem viaja pouco"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-058",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Algo ubíquo é algo que...",
-  "alternativas": [
-   "Fica escondido",
-   "Está em todos os lugares",
-   "É muito caro",
-   "É muito raro"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-059",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Algo vetusto é algo...",
-  "alternativas": [
-   "Muito novo",
-   "Muito forte",
-   "Muito antigo",
-   "Muito feio"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-060",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Quem é indolente?",
-  "alternativas": [
-   "Quem é furioso",
-   "Quem é muito rico",
-   "Quem é muito alegre",
-   "Quem é preguiçoso"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-061",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Qual destas palavras é sinônimo de avarento?",
-  "alternativas": [
-   "Sovina",
-   "Pródigo",
-   "Generoso",
-   "Bondoso"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-062",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Imprescindível é algo que é...",
-  "alternativas": [
-   "Opcional",
-   "Indispensável",
-   "Escondido",
-   "Barato"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-063",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Qual palavra é o oposto de bom, como em mau aluno?",
-  "alternativas": [
-   "Mal",
-   "Mais",
-   "Mau",
-   "Meu"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-064",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "O que significa a gíria perrengue?",
-  "alternativas": [
-   "Festa animada",
-   "Comida típica",
-   "Passeio curto",
-   "Situação difícil"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-065",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "O que significa a gíria rolê?",
-  "alternativas": [
-   "Passeio",
-   "Briga",
-   "Prova",
-   "Compra"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-066",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "O que significa a gíria trampo?",
-  "alternativas": [
-   "Descanso",
-   "Trabalho",
-   "Viagem",
-   "Festa"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-067",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Quem é bocó, na gíria?",
-  "alternativas": [
-   "Quem é esperto",
-   "Quem é rico",
-   "Quem é bobo",
-   "Quem é forte"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-068",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Quem é mala sem alça, na gíria?",
-  "alternativas": [
-   "Uma pessoa elegante",
-   "Um viajante",
-   "Um carregador",
-   "Uma pessoa chata"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-069",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Na feira, o que é a xepa?",
-  "alternativas": [
-   "Sobras vendidas mais baratas no fim",
-   "Frutas mais caras",
-   "A barraca nova",
-   "A balança"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-070",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "O que é uma lenga-lenga?",
-  "alternativas": [
-   "Dança animada",
-   "Conversa repetitiva e cansativa",
-   "Prato típico",
-   "Doce de leite"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-071",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Em qual estado se ouve muito a palavra tchê?",
-  "alternativas": [
-   "Ceará",
-   "Amazonas",
-   "Rio Grande do Sul",
-   "Goiás"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-072",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Em qual região se ouve muito a exclamação égua?",
-  "alternativas": [
-   "Sul",
-   "Centro-Oeste",
-   "Sudeste",
-   "Norte"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-073",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "No Nordeste, mainha é uma forma carinhosa de chamar quem?",
-  "alternativas": [
-   "A mãe",
-   "A avó",
-   "A irmã",
-   "A tia"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-074",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Em Minas Gerais, a palavra trem é muito usada para falar de...",
-  "alternativas": [
-   "Só locomotiva",
-   "Qualquer coisa",
-   "Só casa",
-   "Só dinheiro"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-075",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "No Nordeste, o que quer dizer arretado?",
-  "alternativas": [
-   "Cansado",
-   "Preso",
-   "Muito bom ou valente",
-   "Atrasado"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-076",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "O que significa estar na pindaíba?",
-  "alternativas": [
-   "Estar sem fome",
-   "Estar sem sono",
-   "Estar sem tempo",
-   "Estar sem dinheiro"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-077",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "O que significa dizer que algo foi pro beleléu?",
-  "alternativas": [
-   "Acabou ou se perdeu",
-   "Foi viajar",
-   "Foi promovido",
-   "Foi premiado"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-078",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Complete o ditado: água mole em pedra dura, tanto bate até que...",
-  "alternativas": [
-   "Quebra",
-   "Fura",
-   "Cansa",
-   "Seca"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-079",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Complete o ditado: quem tem boca vai a...",
-  "alternativas": [
-   "Paris",
-   "Lisboa",
-   "Roma",
-   "Madri"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-080",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Complete o ditado: de grão em grão, a galinha enche o...",
-  "alternativas": [
-   "Ninho",
-   "Balaio",
-   "Bico",
-   "Papo"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-081",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Complete o ditado: mais vale um pássaro na mão do que quantos voando?",
-  "alternativas": [
-   "Dois",
-   "Três",
-   "Quatro",
-   "Cem"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-082",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Complete o ditado: em terra de cego, quem tem um olho é...",
-  "alternativas": [
-   "Doutor",
-   "Rei",
-   "Mestre",
-   "Guia"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-083",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Complete o ditado: em casa de ferreiro, o espeto é de...",
-  "alternativas": [
-   "Ferro",
-   "Aço",
-   "Pau",
-   "Ouro"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-084",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Complete o ditado: cada macaco no seu...",
-  "alternativas": [
-   "Pé",
-   "Lugar",
-   "Cantinho",
-   "Galho"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-085",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Complete o ditado: pimenta nos olhos dos outros é...",
-  "alternativas": [
-   "Refresco",
-   "Remédio",
-   "Tempero",
-   "Vingança"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-086",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Complete o ditado: o seguro morreu de...",
-  "alternativas": [
-   "Doença",
-   "Velho",
-   "Fome",
-   "Frio"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-087",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Complete o ditado: macaco velho não mete a mão em...",
-  "alternativas": [
-   "Panela",
-   "Gaiola",
-   "Cumbuca",
-   "Armadilha"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-088",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Complete o ditado: a pressa é inimiga da...",
-  "alternativas": [
-   "Calma",
-   "Verdade",
-   "Saúde",
-   "Perfeição"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-089",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Complete o ditado: roupa suja se lava em...",
-  "alternativas": [
-   "Casa",
-   "Público",
-   "Segredo",
-   "Silêncio"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-090",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Complete o ditado: quem semeia vento colhe...",
-  "alternativas": [
-   "Chuva",
-   "Tempestade",
-   "Calmaria",
-   "Neblina"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-091",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Complete o ditado: quem não arrisca, não...",
-  "alternativas": [
-   "Ganha",
-   "Vive",
-   "Petisca",
-   "Perde"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-092",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "O que significa a expressão quebrar o galho?",
-  "alternativas": [
-   "Cortar uma árvore",
-   "Dar uma bronca",
-   "Ficar com raiva",
-   "Ajudar a resolver um problema"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-093",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "O que significa a expressão pagar o pato?",
-  "alternativas": [
-   "Sofrer pelo erro dos outros",
-   "Comprar comida cara",
-   "Cuidar de um animal",
-   "Ganhar um prêmio"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-094",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "O que significa a expressão chorar as pitangas?",
-  "alternativas": [
-   "Colher frutas",
-   "Reclamar e se lamentar",
-   "Rir muito",
-   "Ficar com sono"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-095",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "O que significa dar com os burros n'água?",
-  "alternativas": [
-   "Viajar de barco",
-   "Ficar rico",
-   "Fracassar",
-   "Se atrasar"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-096",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "O que significa engolir sapos?",
-  "alternativas": [
-   "Comer comida estranha",
-   "Ficar com nojo",
-   "Fazer dieta",
-   "Aguentar desaforo calado"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-097",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "O que significa meter os pés pelas mãos?",
-  "alternativas": [
-   "Se atrapalhar e errar",
-   "Andar de quatro",
-   "Correr muito",
-   "Dançar bem"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-098",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "O que é cair no conto do vigário?",
-  "alternativas": [
-   "Rezar muito",
-   "Ser enganado em um golpe",
-   "Ouvir um sermão",
-   "Ganhar na loteria"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-099",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "O que significa pisar em ovos?",
-  "alternativas": [
-   "Fazer omelete",
-   "Andar descalço",
-   "Agir com muito cuidado",
-   "Ser desastrado"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-100",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "O que significa abrir o jogo?",
-  "alternativas": [
-   "Começar uma partida",
-   "Fazer uma aposta",
-   "Esconder a verdade",
-   "Falar com franqueza"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-101",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "O que significa dar um bolo em alguém?",
-  "alternativas": [
-   "Faltar a um encontro marcado",
-   "Fazer uma festa",
-   "Dar comida de presente",
-   "Dar uma bronca"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-102",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "O que significa ficar a ver navios?",
-  "alternativas": [
-   "Viajar de barco",
-   "Ficar esperando, sem receber nada",
-   "Trabalhar no porto",
-   "Ficar rico"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-103",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "O que significa tirar o cavalo da chuva?",
-  "alternativas": [
-   "Cuidar do animal",
-   "Ir embora cedo",
-   "Desistir de uma ideia",
-   "Fazer uma aposta"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-104",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "O que significa chutar o balde?",
-  "alternativas": [
-   "Limpar a casa",
-   "Jogar bola",
-   "Fazer faxina",
-   "Desistir e deixar tudo para lá"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-105",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "O que significa dormir de touca?",
-  "alternativas": [
-   "Perder uma chance por distração",
-   "Dormir muito bem",
-   "Sentir muito frio",
-   "Ficar doente"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-106",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "O que significa dar murro em ponta de faca?",
-  "alternativas": [
-   "Praticar luta",
-   "Insistir no que não tem jeito",
-   "Cozinhar com pressa",
-   "Ter muita coragem"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-107",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Uma coisa feita para inglês ver é uma coisa feita...",
-  "alternativas": [
-   "Em segredo",
-   "Com muita pressa",
-   "Só de aparência",
-   "Com muito luxo"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-108",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "O que significa fazer das tripas coração?",
-  "alternativas": [
-   "Passar mal",
-   "Cozinhar bem",
-   "Ter muito carinho",
-   "Fazer um esforço enorme"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-109",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Quem vive sem eira nem beira vive...",
-  "alternativas": [
-   "Sem recursos",
-   "Em um sítio",
-   "Em uma praia",
-   "Em festa"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-110",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "O que significa gastar vela com mau defunto?",
-  "alternativas": [
-   "Fazer uma festa",
-   "Esforço com quem não merece",
-   "Rezar em silêncio",
-   "Economizar luz"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-111",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Em qual figura de linguagem se encaixa a frase chorei um rio de lágrimas?",
-  "alternativas": [
-   "Ironia",
-   "Metáfora",
-   "Hipérbole",
-   "Eufemismo"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-112",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "A frase ela é um anjo é exemplo de qual figura de linguagem?",
-  "alternativas": [
-   "Hipérbole",
-   "Ironia",
-   "Pleonasmo",
-   "Metáfora"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-113",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Subir para cima é exemplo de qual figura de linguagem?",
-  "alternativas": [
-   "Pleonasmo",
-   "Metáfora",
-   "Antítese",
-   "Ironia"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-114",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Dizer que dia lindo!, em plena tempestade, é exemplo de...",
-  "alternativas": [
-   "Hipérbole",
-   "Ironia",
-   "Metáfora",
-   "Pleonasmo"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-115",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Dizer que alguém partiu desta para melhor, em vez de morreu, é...",
-  "alternativas": [
-   "Hipérbole",
-   "Ironia",
-   "Eufemismo",
-   "Antítese"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-116",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Como se chama a palavra que imita um som, como tic-tac?",
-  "alternativas": [
-   "Antítese",
-   "Pleonasmo",
-   "Metonímia",
-   "Onomatopeia"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-117",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Dizer li Machado de Assis, no lugar de li um livro dele, é exemplo de...",
-  "alternativas": [
-   "Metonímia",
-   "Metáfora",
-   "Ironia",
-   "Hipérbole"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-118",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Dar ação humana a um objeto, como em o vento sussurrava, é...",
-  "alternativas": [
-   "Antítese",
-   "Personificação",
-   "Ironia",
-   "Pleonasmo"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-119",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "pergunta": "Palavras iguais com sentidos diferentes, como a manga fruta e a manga da camisa, são...",
-  "alternativas": [
-   "Sinônimas",
-   "Antônimas",
-   "Homônimas",
-   "Parônimas"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-120",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Como se chama a palavra que substitui um nome, como ele ou ela?",
-  "alternativas": [
-   "Verbo",
-   "Advérbio",
-   "Adjetivo",
-   "Pronome"
-  ],
-  "correta": 3
- },
- {
-  "id": "mc-portugues-121",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Qual destas palavras se lê igual de trás para frente?",
-  "alternativas": [
-   "Arara",
-   "Casa",
-   "Pipoca",
-   "Janela"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-122",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "O que é um neologismo?",
-  "alternativas": [
-   "Uma palavra muito antiga",
-   "Uma palavra nova na língua",
-   "Um erro de fala",
-   "Um tipo de poema"
-  ],
-  "correta": 1
- },
- {
-  "id": "mc-portugues-123",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Quantas vogais tem o nosso alfabeto?",
-  "alternativas": [
-   "Quatro",
-   "Três",
-   "Cinco",
-   "Sete"
-  ],
-  "correta": 2
- },
- {
-  "id": "mc-portugues-124",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "pergunta": "Qual é o aumentativo de casa?",
-  "alternativas": [
-   "Casarão",
-   "Casinha",
-   "Casebre",
-   "Casario"
-  ],
-  "correta": 0
- },
- {
-  "id": "mc-portugues-125",
-  "tipo": "multipla",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "pergunta": "Qual letra não tem som no início de palavras como hoje e homem?",
-  "alternativas": [
-   "H",
-   "Q",
-   "X",
-   "Z"
-  ],
-  "correta": 0
- }
+  {
+    "id": "mc-portugues-001",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o coletivo de peixes?",
+    "alternativas": [
+      "Cardume",
+      "Matilha",
+      "Enxame",
+      "Rebanho"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-002",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o coletivo de abelhas?",
+    "alternativas": [
+      "Cardume",
+      "Enxame",
+      "Matilha",
+      "Manada"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-003",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o coletivo de lobos?",
+    "alternativas": [
+      "Cardume",
+      "Enxame",
+      "Alcateia",
+      "Pelotão"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-004",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o coletivo de ilhas?",
+    "alternativas": [
+      "Cordilheira",
+      "Constelação",
+      "Pelotão",
+      "Arquipélago"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-005",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o coletivo de montanhas?",
+    "alternativas": [
+      "Cordilheira",
+      "Arquipélago",
+      "Galeria",
+      "Pelotão"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-006",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o coletivo de estrelas?",
+    "alternativas": [
+      "Cordilheira",
+      "Constelação",
+      "Arquipélago",
+      "Plateia"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-007",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o coletivo de atores?",
+    "alternativas": [
+      "Plateia",
+      "Orquestra",
+      "Elenco",
+      "Tripulação"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-008",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o coletivo de livros?",
+    "alternativas": [
+      "Pinacoteca",
+      "Discoteca",
+      "Hemeroteca",
+      "Biblioteca"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-009",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o coletivo de quadros e pinturas?",
+    "alternativas": [
+      "Pinacoteca",
+      "Biblioteca",
+      "Discoteca",
+      "Hemeroteca"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-010",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o coletivo de soldados?",
+    "alternativas": [
+      "Elenco",
+      "Pelotão",
+      "Cardume",
+      "Plateia"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-011",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o coletivo de camelos?",
+    "alternativas": [
+      "Matilha",
+      "Enxame",
+      "Cáfila",
+      "Cardume"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-012",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o coletivo de chaves?",
+    "alternativas": [
+      "Maço",
+      "Resma",
+      "Fardo",
+      "Molho"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-013",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o coletivo de folhas de papel, em geral com quinhentas folhas?",
+    "alternativas": [
+      "Resma",
+      "Molho",
+      "Cacho",
+      "Fardo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-014",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o plural de cidadão?",
+    "alternativas": [
+      "Cidadões",
+      "Cidadãos",
+      "Cidadães",
+      "Cidadãs"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-015",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o plural de pão?",
+    "alternativas": [
+      "Pãos",
+      "Pões",
+      "Pães",
+      "Pãozes"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-016",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o plural de alemão?",
+    "alternativas": [
+      "Alemãos",
+      "Alemões",
+      "Alemãozes",
+      "Alemães"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-017",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o plural de projétil?",
+    "alternativas": [
+      "Projéteis",
+      "Projétis",
+      "Projéties",
+      "Projétiles"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-018",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o plural de lápis?",
+    "alternativas": [
+      "Lápises",
+      "Lápis",
+      "Lápizes",
+      "Lápiseis"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-019",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o plural de guarda-chuva?",
+    "alternativas": [
+      "Guardas-chuvas",
+      "Guarda-chuva",
+      "Guarda-chuvas",
+      "Guardas-chuva"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-020",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o plural de couve-flor?",
+    "alternativas": [
+      "Couve-flores",
+      "Couves-flor",
+      "Couve-flor",
+      "Couves-flores"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-021",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o plural de cônsul?",
+    "alternativas": [
+      "Cônsules",
+      "Cônsuis",
+      "Cônsuns",
+      "Cônsulis"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-022",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Em partes do Sul, o que é um guri?",
+    "alternativas": [
+      "Um cachorro",
+      "Um menino",
+      "Um cavalo",
+      "Um vizinho"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-023",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "O que expressa a interjeição oxente, no Nordeste?",
+    "alternativas": [
+      "Raiva",
+      "Cansaço",
+      "Surpresa",
+      "Fome"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-024",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual estado é mais associado à expressão uai?",
+    "alternativas": [
+      "Bahia",
+      "Pará",
+      "Paraná",
+      "Minas Gerais"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-025",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Como os gaúchos chamam a tangerina?",
+    "alternativas": [
+      "Bergamota",
+      "Mexerica",
+      "Laranja-lima",
+      "Pera"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-026",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual destes é outro nome da mandioca, no Nordeste?",
+    "alternativas": [
+      "Inhame",
+      "Macaxeira",
+      "Batata-doce",
+      "Cará"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-027",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Como os gaúchos chamam a pipa de papel?",
+    "alternativas": [
+      "Papagaio",
+      "Raia",
+      "Pandorga",
+      "Quadrado"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-028",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "O que é um cafuné?",
+    "alternativas": [
+      "Pancada leve na cabeça",
+      "Penteado de festa",
+      "Corte de cabelo curto",
+      "Carinho nos cabelos"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-029",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "De qual língua vem a palavra abacaxi?",
+    "alternativas": [
+      "Tupi",
+      "Árabe",
+      "Francês",
+      "Italiano"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-030",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "De qual língua vem a palavra chocolate?",
+    "alternativas": [
+      "Tupi",
+      "Náuatle, dos astecas",
+      "Latim",
+      "Árabe"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-031",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "De qual língua vêm muitas palavras que começam com al, como almofada e algodão?",
+    "alternativas": [
+      "Francês",
+      "Tupi",
+      "Árabe",
+      "Alemão"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-032",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "De qual língua vem a palavra abajur?",
+    "alternativas": [
+      "Italiano",
+      "Inglês",
+      "Alemão",
+      "Francês"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-033",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "De qual língua vem a palavra xampu?",
+    "alternativas": [
+      "Hindi, da Índia",
+      "Japonês",
+      "Árabe",
+      "Russo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-034",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "De qual língua vem a palavra tsunami?",
+    "alternativas": [
+      "Chinês",
+      "Japonês",
+      "Coreano",
+      "Havaiano"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-035",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "De qual língua vem a palavra sauna?",
+    "alternativas": [
+      "Sueco",
+      "Alemão",
+      "Finlandês",
+      "Russo"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-036",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "De qual língua vem a palavra robô?",
+    "alternativas": [
+      "Russo",
+      "Inglês",
+      "Japonês",
+      "Tcheco"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-037",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual destes animais tem nome de origem tupi?",
+    "alternativas": [
+      "Jacaré",
+      "Cavalo",
+      "Galinha",
+      "Gato"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-038",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual o significado de hodierno?",
+    "alternativas": [
+      "Muito antigo",
+      "Dos dias de hoje",
+      "Muito pequeno",
+      "De outro lugar"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-039",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa a palavra nefasto?",
+    "alternativas": [
+      "Muito elegante",
+      "Muito calmo",
+      "Muito prejudicial",
+      "Muito rápido"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-040",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa a palavra efêmero?",
+    "alternativas": [
+      "De grande tamanho",
+      "Sem valor",
+      "Cheio de mistério",
+      "De curta duração"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-041",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Algo inócuo é algo que...",
+    "alternativas": [
+      "Não faz mal",
+      "Faz muito bem",
+      "Cheira mal",
+      "Dura pouco"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-042",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Quem é prolixo?",
+    "alternativas": [
+      "Quem fala baixinho",
+      "Quem fala demais, sem objetividade",
+      "Quem quase não fala",
+      "Quem fala rápido"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-043",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o oposto de generoso?",
+    "alternativas": [
+      "Simpático",
+      "Honesto",
+      "Mesquinho",
+      "Corajoso"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-044",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o oposto de efêmero?",
+    "alternativas": [
+      "Rápido",
+      "Frágil",
+      "Breve",
+      "Duradouro"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-045",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Cônjuge é sinônimo de quê?",
+    "alternativas": [
+      "Marido ou esposa",
+      "Irmão",
+      "Vizinho",
+      "Padrinho"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-046",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Quem é canhoto?",
+    "alternativas": [
+      "Quem usa a mão direita",
+      "Quem usa melhor a mão esquerda",
+      "Quem usa as duas mãos",
+      "Quem não tem uma das mãos"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-047",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa a palavra ambíguo?",
+    "alternativas": [
+      "Que é muito claro",
+      "Que é muito antigo",
+      "Que tem duplo sentido",
+      "Que é sem graça"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-048",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "O animal onívoro é aquele que...",
+    "alternativas": [
+      "Come só plantas",
+      "Come só carne",
+      "Come só insetos",
+      "Come plantas e animais"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-049",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Como se chama o medo de lugares fechados?",
+    "alternativas": [
+      "Claustrofobia",
+      "Acrofobia",
+      "Agorafobia",
+      "Aracnofobia"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-050",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o feminino de barão?",
+    "alternativas": [
+      "Barãona",
+      "Baronesa",
+      "Baranesa",
+      "Baronisa"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-051",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o feminino de conde?",
+    "alternativas": [
+      "Condeza",
+      "Condina",
+      "Condessa",
+      "Condia"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-052",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o feminino de cavalo?",
+    "alternativas": [
+      "Cavala",
+      "Cavalona",
+      "Potrilha",
+      "Égua"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-053",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o masculino de nora?",
+    "alternativas": [
+      "Genro",
+      "Cunhado",
+      "Neto",
+      "Sobrinho"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-054",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Quem é o filho caçula?",
+    "alternativas": [
+      "O mais velho",
+      "O mais novo",
+      "O do meio",
+      "O único"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-055",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Quem é poliglota?",
+    "alternativas": [
+      "Quem viaja muito",
+      "Quem canta bem",
+      "Quem fala vários idiomas",
+      "Quem escreve poemas"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-056",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Quem é lacônico?",
+    "alternativas": [
+      "Quem fala muito alto",
+      "Quem fala errado",
+      "Quem só fala à noite",
+      "Quem fala pouco e de forma breve"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-057",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Quem é pródigo?",
+    "alternativas": [
+      "Quem gasta demais",
+      "Quem economiza muito",
+      "Quem trabalha muito",
+      "Quem viaja pouco"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-058",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Algo ubíquo é algo que...",
+    "alternativas": [
+      "Fica escondido",
+      "Está em todos os lugares",
+      "É muito caro",
+      "É muito raro"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-059",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Algo vetusto é algo...",
+    "alternativas": [
+      "Muito novo",
+      "Muito forte",
+      "Muito antigo",
+      "Muito feio"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-060",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Quem é indolente?",
+    "alternativas": [
+      "Quem é furioso",
+      "Quem é muito rico",
+      "Quem é muito alegre",
+      "Quem é preguiçoso"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-061",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual destas palavras é sinônimo de avarento?",
+    "alternativas": [
+      "Sovina",
+      "Pródigo",
+      "Generoso",
+      "Bondoso"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-062",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Imprescindível é algo que é...",
+    "alternativas": [
+      "Opcional",
+      "Indispensável",
+      "Escondido",
+      "Barato"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-063",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual palavra é o oposto de bom, como em mau aluno?",
+    "alternativas": [
+      "Mal",
+      "Mais",
+      "Mau",
+      "Meu"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-064",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "O que significa a gíria perrengue?",
+    "alternativas": [
+      "Festa animada",
+      "Comida típica",
+      "Passeio curto",
+      "Situação difícil"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-065",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "O que significa a gíria rolê?",
+    "alternativas": [
+      "Passeio",
+      "Briga",
+      "Prova",
+      "Compra"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-066",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "O que significa a gíria trampo?",
+    "alternativas": [
+      "Descanso",
+      "Trabalho",
+      "Viagem",
+      "Festa"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-067",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Quem é bocó, na gíria?",
+    "alternativas": [
+      "Quem é esperto",
+      "Quem é rico",
+      "Quem é bobo",
+      "Quem é forte"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-068",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Quem é mala sem alça, na gíria?",
+    "alternativas": [
+      "Uma pessoa elegante",
+      "Um viajante",
+      "Um carregador",
+      "Uma pessoa chata"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-069",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Na feira, o que é a xepa?",
+    "alternativas": [
+      "Sobras vendidas mais baratas no fim",
+      "Frutas mais caras",
+      "A barraca nova",
+      "A balança"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-070",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que é uma lenga-lenga?",
+    "alternativas": [
+      "Dança animada",
+      "Conversa repetitiva e cansativa",
+      "Prato típico",
+      "Doce de leite"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-071",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Em qual estado se ouve muito a palavra tchê?",
+    "alternativas": [
+      "Ceará",
+      "Amazonas",
+      "Rio Grande do Sul",
+      "Goiás"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-072",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Em qual região se ouve muito a exclamação égua?",
+    "alternativas": [
+      "Sul",
+      "Centro-Oeste",
+      "Sudeste",
+      "Norte"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-073",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "No Nordeste, mainha é uma forma carinhosa de chamar quem?",
+    "alternativas": [
+      "A mãe",
+      "A avó",
+      "A irmã",
+      "A tia"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-074",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Em Minas Gerais, a palavra trem é muito usada para falar de...",
+    "alternativas": [
+      "Só locomotiva",
+      "Qualquer coisa",
+      "Só casa",
+      "Só dinheiro"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-075",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "No Nordeste, o que quer dizer arretado?",
+    "alternativas": [
+      "Cansado",
+      "Preso",
+      "Muito bom ou valente",
+      "Atrasado"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-076",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "O que significa estar na pindaíba?",
+    "alternativas": [
+      "Estar sem fome",
+      "Estar sem sono",
+      "Estar sem tempo",
+      "Estar sem dinheiro"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-077",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa dizer que algo foi pro beleléu?",
+    "alternativas": [
+      "Acabou ou se perdeu",
+      "Foi viajar",
+      "Foi promovido",
+      "Foi premiado"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-078",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Complete o ditado: água mole em pedra dura, tanto bate até que...",
+    "alternativas": [
+      "Quebra",
+      "Fura",
+      "Cansa",
+      "Seca"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-079",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Complete o ditado: quem tem boca vai a...",
+    "alternativas": [
+      "Paris",
+      "Lisboa",
+      "Roma",
+      "Madri"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-080",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Complete o ditado: de grão em grão, a galinha enche o...",
+    "alternativas": [
+      "Ninho",
+      "Balaio",
+      "Bico",
+      "Papo"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-081",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Complete o ditado: mais vale um pássaro na mão do que quantos voando?",
+    "alternativas": [
+      "Dois",
+      "Três",
+      "Quatro",
+      "Cem"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-082",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Complete o ditado: em terra de cego, quem tem um olho é...",
+    "alternativas": [
+      "Doutor",
+      "Rei",
+      "Mestre",
+      "Guia"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-083",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Complete o ditado: em casa de ferreiro, o espeto é de...",
+    "alternativas": [
+      "Ferro",
+      "Aço",
+      "Pau",
+      "Ouro"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-084",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Complete o ditado: cada macaco no seu...",
+    "alternativas": [
+      "Pé",
+      "Lugar",
+      "Cantinho",
+      "Galho"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-085",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Complete o ditado: pimenta nos olhos dos outros é...",
+    "alternativas": [
+      "Refresco",
+      "Remédio",
+      "Tempero",
+      "Vingança"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-086",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Complete o ditado: o seguro morreu de...",
+    "alternativas": [
+      "Doença",
+      "Velho",
+      "Fome",
+      "Frio"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-087",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Complete o ditado: macaco velho não mete a mão em...",
+    "alternativas": [
+      "Panela",
+      "Gaiola",
+      "Cumbuca",
+      "Armadilha"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-088",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Complete o ditado: a pressa é inimiga da...",
+    "alternativas": [
+      "Calma",
+      "Verdade",
+      "Saúde",
+      "Perfeição"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-089",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Complete o ditado: roupa suja se lava em...",
+    "alternativas": [
+      "Casa",
+      "Público",
+      "Segredo",
+      "Silêncio"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-090",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Complete o ditado: quem semeia vento colhe...",
+    "alternativas": [
+      "Chuva",
+      "Tempestade",
+      "Calmaria",
+      "Neblina"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-091",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Complete o ditado: quem não arrisca, não...",
+    "alternativas": [
+      "Ganha",
+      "Vive",
+      "Petisca",
+      "Perde"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-092",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "O que significa a expressão quebrar o galho?",
+    "alternativas": [
+      "Cortar uma árvore",
+      "Dar uma bronca",
+      "Ficar com raiva",
+      "Ajudar a resolver um problema"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-093",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "O que significa a expressão pagar o pato?",
+    "alternativas": [
+      "Sofrer pelo erro dos outros",
+      "Comprar comida cara",
+      "Cuidar de um animal",
+      "Ganhar um prêmio"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-094",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "O que significa a expressão chorar as pitangas?",
+    "alternativas": [
+      "Colher frutas",
+      "Reclamar e se lamentar",
+      "Rir muito",
+      "Ficar com sono"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-095",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa dar com os burros n'água?",
+    "alternativas": [
+      "Viajar de barco",
+      "Ficar rico",
+      "Fracassar",
+      "Se atrasar"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-096",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "O que significa engolir sapos?",
+    "alternativas": [
+      "Comer comida estranha",
+      "Ficar com nojo",
+      "Fazer dieta",
+      "Aguentar desaforo calado"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-097",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa meter os pés pelas mãos?",
+    "alternativas": [
+      "Se atrapalhar e errar",
+      "Andar de quatro",
+      "Correr muito",
+      "Dançar bem"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-098",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "O que é cair no conto do vigário?",
+    "alternativas": [
+      "Rezar muito",
+      "Ser enganado em um golpe",
+      "Ouvir um sermão",
+      "Ganhar na loteria"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-099",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "O que significa pisar em ovos?",
+    "alternativas": [
+      "Fazer omelete",
+      "Andar descalço",
+      "Agir com muito cuidado",
+      "Ser desastrado"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-100",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "O que significa abrir o jogo?",
+    "alternativas": [
+      "Começar uma partida",
+      "Fazer uma aposta",
+      "Esconder a verdade",
+      "Falar com franqueza"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-101",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "O que significa dar um bolo em alguém?",
+    "alternativas": [
+      "Faltar a um encontro marcado",
+      "Fazer uma festa",
+      "Dar comida de presente",
+      "Dar uma bronca"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-102",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa ficar a ver navios?",
+    "alternativas": [
+      "Viajar de barco",
+      "Ficar esperando, sem receber nada",
+      "Trabalhar no porto",
+      "Ficar rico"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-103",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa tirar o cavalo da chuva?",
+    "alternativas": [
+      "Cuidar do animal",
+      "Ir embora cedo",
+      "Desistir de uma ideia",
+      "Fazer uma aposta"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-104",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "O que significa chutar o balde?",
+    "alternativas": [
+      "Limpar a casa",
+      "Jogar bola",
+      "Fazer faxina",
+      "Desistir e deixar tudo para lá"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-105",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa dormir de touca?",
+    "alternativas": [
+      "Perder uma chance por distração",
+      "Dormir muito bem",
+      "Sentir muito frio",
+      "Ficar doente"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-106",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa dar murro em ponta de faca?",
+    "alternativas": [
+      "Praticar luta",
+      "Insistir no que não tem jeito",
+      "Cozinhar com pressa",
+      "Ter muita coragem"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-107",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Uma coisa feita para inglês ver é uma coisa feita...",
+    "alternativas": [
+      "Em segredo",
+      "Com muita pressa",
+      "Só de aparência",
+      "Com muito luxo"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-108",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa fazer das tripas coração?",
+    "alternativas": [
+      "Passar mal",
+      "Cozinhar bem",
+      "Ter muito carinho",
+      "Fazer um esforço enorme"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-109",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem vive sem eira nem beira vive...",
+    "alternativas": [
+      "Sem recursos",
+      "Em um sítio",
+      "Em uma praia",
+      "Em festa"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-110",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "O que significa gastar vela com mau defunto?",
+    "alternativas": [
+      "Fazer uma festa",
+      "Esforço com quem não merece",
+      "Rezar em silêncio",
+      "Economizar luz"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-111",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Em qual figura de linguagem se encaixa a frase chorei um rio de lágrimas?",
+    "alternativas": [
+      "Ironia",
+      "Metáfora",
+      "Hipérbole",
+      "Eufemismo"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-112",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "A frase ela é um anjo é exemplo de qual figura de linguagem?",
+    "alternativas": [
+      "Hipérbole",
+      "Ironia",
+      "Pleonasmo",
+      "Metáfora"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-113",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Subir para cima é exemplo de qual figura de linguagem?",
+    "alternativas": [
+      "Pleonasmo",
+      "Metáfora",
+      "Antítese",
+      "Ironia"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-114",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Dizer que dia lindo!, em plena tempestade, é exemplo de...",
+    "alternativas": [
+      "Hipérbole",
+      "Ironia",
+      "Metáfora",
+      "Pleonasmo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-115",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Dizer que alguém partiu desta para melhor, em vez de morreu, é...",
+    "alternativas": [
+      "Hipérbole",
+      "Ironia",
+      "Eufemismo",
+      "Antítese"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-116",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Como se chama a palavra que imita um som, como tic-tac?",
+    "alternativas": [
+      "Antítese",
+      "Pleonasmo",
+      "Metonímia",
+      "Onomatopeia"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-117",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Dizer li Machado de Assis, no lugar de li um livro dele, é exemplo de...",
+    "alternativas": [
+      "Metonímia",
+      "Metáfora",
+      "Ironia",
+      "Hipérbole"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-118",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Dar ação humana a um objeto, como em o vento sussurrava, é...",
+    "alternativas": [
+      "Antítese",
+      "Personificação",
+      "Ironia",
+      "Pleonasmo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-119",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Palavras iguais com sentidos diferentes, como a manga fruta e a manga da camisa, são...",
+    "alternativas": [
+      "Sinônimas",
+      "Antônimas",
+      "Homônimas",
+      "Parônimas"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-120",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Como se chama a palavra que substitui um nome, como ele ou ela?",
+    "alternativas": [
+      "Verbo",
+      "Advérbio",
+      "Adjetivo",
+      "Pronome"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-121",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual destas palavras se lê igual de trás para frente?",
+    "alternativas": [
+      "Arara",
+      "Casa",
+      "Pipoca",
+      "Janela"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-122",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que é um neologismo?",
+    "alternativas": [
+      "Uma palavra muito antiga",
+      "Uma palavra nova na língua",
+      "Um erro de fala",
+      "Um tipo de poema"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-123",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Quantas vogais tem o nosso alfabeto?",
+    "alternativas": [
+      "Quatro",
+      "Três",
+      "Cinco",
+      "Sete"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-124",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o aumentativo de casa?",
+    "alternativas": [
+      "Casarão",
+      "Casinha",
+      "Casebre",
+      "Casario"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-125",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "pergunta": "Qual letra não tem som no início de palavras como hoje e homem?",
+    "alternativas": [
+      "H",
+      "Q",
+      "X",
+      "Z"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-126",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é a grafia correta do adjetivo de quem faz o bem aos outros?",
+    "alternativas": [
+      "Beneficiente",
+      "Benefisente",
+      "Benefiscente",
+      "Beneficente"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-127",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual destas palavras perdeu o acento com o Acordo Ortográfico?",
+    "alternativas": [
+      "Herói",
+      "Troféu",
+      "Jiboia",
+      "Papéis"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-128",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual destas formas ainda leva acento depois do Acordo Ortográfico?",
+    "alternativas": [
+      "Pára (verbo)",
+      "Pôr (verbo)",
+      "Pêlo (de animal)",
+      "Pólo (extremidade)"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-129",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual destas palavras é escrita com hífen?",
+    "alternativas": [
+      "Autoescola",
+      "Micro-ondas",
+      "Extraoficial",
+      "Infraestrutura"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-130",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é a grafia correta?",
+    "alternativas": [
+      "Anti-social",
+      "Antisocial",
+      "Anti-ssocial",
+      "Antissocial"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-131",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual palavra significa o ato de ceder ou transferir um direito?",
+    "alternativas": [
+      "Cessão",
+      "Sessão",
+      "Seção",
+      "Secção"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-132",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o plural de abaixo-assinado?",
+    "alternativas": [
+      "Abaixos-assinados",
+      "Abaixos-assinado",
+      "Abaixo-assinados",
+      "Abaixo-assinado"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-133",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o plural de álcool?",
+    "alternativas": [
+      "Álcools",
+      "Alcooles",
+      "Álcoois",
+      "Álcolis"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-134",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual destas palavras é do gênero feminino?",
+    "alternativas": [
+      "Telefonema",
+      "Eclipse",
+      "Cal",
+      "Dó"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-135",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é a grafia correta da palavra que indica algo fora da regra?",
+    "alternativas": [
+      "Excessão",
+      "Exceção",
+      "Exeção",
+      "Esceção"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-136",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual frase tem a crase usada corretamente?",
+    "alternativas": [
+      "Voltei à Roma ontem.",
+      "Voltei à Bahia ontem.",
+      "Fui à pé até lá.",
+      "Vou à cavalgar hoje."
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-137",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Complete: ele aspira ___ cargo de diretor (no sentido de desejar).",
+    "alternativas": [
+      "o",
+      "no",
+      "ao",
+      "pelo"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-138",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual frase usa corretamente o verbo haver?",
+    "alternativas": [
+      "Havia muitas pessoas na fila.",
+      "Haviam muitas pessoas na fila.",
+      "Houveram muitas pessoas na fila.",
+      "Havemos muitas pessoas na fila."
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-139",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Em qual frase o por que está escrito corretamente?",
+    "alternativas": [
+      "Ele saiu cedo por que estava doente.",
+      "Não sei por que ele faltou.",
+      "Descubra o por que da demora.",
+      "Você faltou, por que?"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-140",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Complete: ele não estudou, ___ trabalhou.",
+    "alternativas": [
+      "tão pouco",
+      "tampouco",
+      "também pouco",
+      "tanto pouco"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-141",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Dizer que algo foi de encontro a um plano é dizer que foi...",
+    "alternativas": [
+      "A favor do plano",
+      "Na direção do plano",
+      "Contra o plano",
+      "Depois do plano"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-142",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual frase está de acordo com a norma culta, com o verbo preferir?",
+    "alternativas": [
+      "Prefiro cinema a teatro.",
+      "Prefiro cinema do que teatro.",
+      "Prefiro mais cinema que teatro.",
+      "Prefiro cinema ao invés de teatro."
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-143",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o coletivo específico de borboletas?",
+    "alternativas": [
+      "Cardume",
+      "Matilha",
+      "Manada",
+      "Panapaná"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-144",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "O que significa mitigar?",
+    "alternativas": [
+      "Intensificar",
+      "Esconder",
+      "Adiar",
+      "Aliviar ou suavizar"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-145",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual verbo significa corrigir, emendar?",
+    "alternativas": [
+      "Ratificar",
+      "Radicar",
+      "Reificar",
+      "Retificar"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-146",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "O que significa descriminar?",
+    "alternativas": [
+      "Tirar o caráter de crime",
+      "Tratar com preconceito",
+      "Acusar alguém",
+      "Esconder provas"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-147",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual verbo significa desrespeitar uma lei?",
+    "alternativas": [
+      "Infligir",
+      "Infringir",
+      "Influir",
+      "Infiltrar"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-148",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Uma ordem peremptória é uma ordem...",
+    "alternativas": [
+      "Passageira",
+      "Duvidosa",
+      "Final, que não admite recurso",
+      "Tímida"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-149",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem é misantropo?",
+    "alternativas": [
+      "Quem foge do convívio humano",
+      "Quem odeia as mulheres",
+      "Quem ama a humanidade",
+      "Quem adora viajar"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-150",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem é pusilânime?",
+    "alternativas": [
+      "Quem é muito generoso",
+      "Quem é muito inteligente",
+      "Quem é muito orgulhoso",
+      "Quem é covarde"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-151",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "O que é um ósculo?",
+    "alternativas": [
+      "Um abraço",
+      "Um aperto de mão",
+      "Um beijo",
+      "Um sussurro"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-152",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem é estoico?",
+    "alternativas": [
+      "Quem enfrenta a dor sem se queixar",
+      "Quem se queixa de tudo",
+      "Quem vive de aparências",
+      "Quem tem medo de tudo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-153",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Uma atitude intempestiva é uma atitude...",
+    "alternativas": [
+      "Muito demorada",
+      "Muito educada",
+      "Fora de hora, inoportuna",
+      "Cheia de coragem"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-154",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Um encontro fortuito é um encontro...",
+    "alternativas": [
+      "Casual, imprevisto",
+      "Muito caro",
+      "Combinado",
+      "Perigoso"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-155",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "O que significa rasgar seda?",
+    "alternativas": [
+      "Costurar muito bem",
+      "Reclamar demais",
+      "Gastar demais",
+      "Elogiar em excesso"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-156",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem é um santo do pau oco?",
+    "alternativas": [
+      "Pessoa muito religiosa",
+      "Pessoa de falsa bondade",
+      "Escultor de imagens",
+      "Morador do campo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-157",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "O que significa a expressão abotoar o paletó?",
+    "alternativas": [
+      "Se arrumar bem",
+      "Se aposentar",
+      "Mudar de emprego",
+      "Morrer"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-158",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "De que origem vem a palavra bumerangue?",
+    "alternativas": [
+      "Inglês",
+      "Maori, da Nova Zelândia",
+      "Tupi",
+      "Língua aborígene australiana"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-159",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "De qual língua vem a palavra ketchup?",
+    "alternativas": [
+      "Inglês",
+      "Italiano",
+      "Chinês",
+      "Francês"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-160",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "A palavra salário vem de uma palavra ligada a qual mercadoria?",
+    "alternativas": [
+      "Ouro",
+      "Trigo",
+      "Prata",
+      "Sal"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-161",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "A palavra boicote vem do nome de quem?",
+    "alternativas": [
+      "Um general francês",
+      "Um rei inglês",
+      "Um administrador de terras irlandês",
+      "Um comerciante alemão"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-162",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "A palavra candidato vem de um termo latino que significa...",
+    "alternativas": [
+      "Escolhido",
+      "Vestido de branco",
+      "Sábio",
+      "Honesto"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-163",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Pé da mesa e braço da cadeira são exemplos de qual figura?",
+    "alternativas": [
+      "Prosopopeia",
+      "Hipérbole",
+      "Eufemismo",
+      "Catacrese"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-164",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Em Ouviram do Ipiranga as margens plácidas, qual figura aparece?",
+    "alternativas": [
+      "Elipse",
+      "Metáfora",
+      "Hipérbato",
+      "Ironia"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-165",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Repetir a mesma palavra no início de frases seguidas é...",
+    "alternativas": [
+      "Antítese",
+      "Elipse",
+      "Onomatopeia",
+      "Anáfora"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-166",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Dirigir-se a alguém ou algo, como em Ó vida, por que me abandonas?, é...",
+    "alternativas": [
+      "Ironia",
+      "Metonímia",
+      "Silepse",
+      "Apóstrofe"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-167",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Repetir sons consonantais, como em o rato roeu a roupa do rei de Roma, é...",
+    "alternativas": [
+      "Assonância",
+      "Aliteração",
+      "Anáfora",
+      "Antítese"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-168",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual figura mistura sentidos, como em uma voz aveludada?",
+    "alternativas": [
+      "Metonímia",
+      "Sinestesia",
+      "Antítese",
+      "Elipse"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-169",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Em Dom Casmurro, quem é o melhor amigo de Bentinho, suspeito de traição?",
+    "alternativas": [
+      "Escobar",
+      "José Dias",
+      "Cotrim",
+      "Sancho"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-170",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu Macunaíma?",
+    "alternativas": [
+      "Oswald de Andrade",
+      "Manuel Bandeira",
+      "Mário de Andrade",
+      "Carlos Drummond"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-171",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu o Manifesto Antropófago, de 1928?",
+    "alternativas": [
+      "Mário de Andrade",
+      "Graça Aranha",
+      "Oswald de Andrade",
+      "Menotti del Picchia"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-172",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu Memórias de um Sargento de Milícias?",
+    "alternativas": [
+      "Joaquim Manuel de Macedo",
+      "Bernardo Guimarães",
+      "Aluísio Azevedo",
+      "Manuel Antônio de Almeida"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-173",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu o romance A Moreninha?",
+    "alternativas": [
+      "José de Alencar",
+      "Joaquim Manuel de Macedo",
+      "Machado de Assis",
+      "Bernardo Guimarães"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-174",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu A Escrava Isaura?",
+    "alternativas": [
+      "José de Alencar",
+      "Bernardo Guimarães",
+      "Castro Alves",
+      "Aluísio Azevedo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-175",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu Morte e Vida Severina?",
+    "alternativas": [
+      "Manuel Bandeira",
+      "Vinicius de Moraes",
+      "João Cabral de Melo Neto",
+      "Ferreira Gullar"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-176",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o único livro em português que Fernando Pessoa publicou em vida?",
+    "alternativas": [
+      "Mensagem",
+      "Livro do Desassossego",
+      "Odes",
+      "Cancioneiro"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-177",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual destes é um heterônimo de Fernando Pessoa?",
+    "alternativas": [
+      "Eça de Queirós",
+      "Almada Negreiros",
+      "Antero de Quental",
+      "Álvaro de Campos"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-178",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "O nome Iracema, de José de Alencar, é anagrama de qual palavra?",
+    "alternativas": [
+      "América",
+      "Amazônia",
+      "Cearense",
+      "Aracema"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-179",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem é o jagunço narrador de Grande Sertão: Veredas?",
+    "alternativas": [
+      "Fabiano",
+      "Macunaíma",
+      "Policarpo",
+      "Riobaldo"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-180",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem é a protagonista de A Hora da Estrela, de Clarice Lispector?",
+    "alternativas": [
+      "Macabéa",
+      "Capitu",
+      "Gabriela",
+      "Iracema"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-181",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu O Ateneu?",
+    "alternativas": [
+      "Aluísio Azevedo",
+      "Lima Barreto",
+      "Bernardo Guimarães",
+      "Raul Pompeia"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-182",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu Triste Fim de Policarpo Quaresma?",
+    "alternativas": [
+      "Machado de Assis",
+      "Lima Barreto",
+      "Euclides da Cunha",
+      "Graciliano Ramos"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-183",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem é o médico de O Alienista, que interna quase toda a cidade?",
+    "alternativas": [
+      "Brás Cubas",
+      "Quincas Borba",
+      "Simão Bacamarte",
+      "Policarpo Quaresma"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-184",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Machado de Assis foi o primeiro presidente de qual instituição?",
+    "alternativas": [
+      "Academia Brasileira de Letras",
+      "Biblioteca Nacional",
+      "Instituto Histórico",
+      "Academia Real"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-185",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu o Auto da Barca do Inferno?",
+    "alternativas": [
+      "Luís de Camões",
+      "Gil Vicente",
+      "Almeida Garrett",
+      "Bocage"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-186",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é a grafia correta da palavra que indica ideia fixa?",
+    "alternativas": [
+      "Obsessão",
+      "Obseção",
+      "Obsecção",
+      "Obcessão"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-187",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Complete: fomos à ___ das oito no cinema.",
+    "alternativas": [
+      "sessão",
+      "seção",
+      "cessão",
+      "sesão"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-188",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Complete: a reunião começa ___ 14 horas.",
+    "alternativas": [
+      "a",
+      "há",
+      "por",
+      "às"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-189",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Complete: isso aconteceu ___ muito tempo.",
+    "alternativas": [
+      "a",
+      "em",
+      "de",
+      "há"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-190",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Complete: corra, ___ você perde o ônibus!",
+    "alternativas": [
+      "se não",
+      "senão",
+      "sinão",
+      "cenão"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-191",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Complete: estudei ___ de passar no concurso.",
+    "alternativas": [
+      "afim",
+      "a fim",
+      "há fim",
+      "afin"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-192",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Um grupo de cães forma uma...",
+    "alternativas": [
+      "Matilha",
+      "Alcateia",
+      "Manada",
+      "Rebanho"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-193",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Como se chama o conjunto de professores de uma escola?",
+    "alternativas": [
+      "Corpo docente",
+      "Corpo discente",
+      "Corpo clínico",
+      "Corpo diplomático"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-194",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Uma explicação sucinta é uma explicação...",
+    "alternativas": [
+      "Longa e detalhada",
+      "Confusa",
+      "Breve e direta",
+      "Atrasada"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-195",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa procrastinar?",
+    "alternativas": [
+      "Planejar",
+      "Cancelar",
+      "Adiar, deixar para depois",
+      "Apressar"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-196",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa a palavra esdrúxulo?",
+    "alternativas": [
+      "Estranho, extravagante",
+      "Muito rápido",
+      "Muito antigo",
+      "Muito pequeno"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-197",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa a expressão o pulo do gato?",
+    "alternativas": [
+      "Uma queda feia",
+      "Um erro grave",
+      "O truque que faz a diferença",
+      "Uma viagem curta"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-198",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa ter um pé atrás?",
+    "alternativas": [
+      "Desconfiar",
+      "Estar atrasado",
+      "Mancar",
+      "Ter pressa"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-199",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa passar a perna em alguém?",
+    "alternativas": [
+      "Ajudar",
+      "Imitar",
+      "Enganar",
+      "Ultrapassar na fila"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-200",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Complete o ditado: gato escaldado tem medo de água...",
+    "alternativas": [
+      "Quente",
+      "Suja",
+      "Fria",
+      "Parada"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-201",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Complete o ditado: em boca fechada não entra...",
+    "alternativas": [
+      "Segredo",
+      "Mosquito",
+      "Palavra",
+      "Comida"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-202",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "De qual língua vem a palavra tchau?",
+    "alternativas": [
+      "Francês",
+      "Italiano",
+      "Espanhol",
+      "Inglês"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-203",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "De qual língua vem a palavra pipoca?",
+    "alternativas": [
+      "Quimbundo",
+      "Espanhol",
+      "Árabe",
+      "Tupi"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-204",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "De onde vem o nome sanduíche?",
+    "alternativas": [
+      "De um nobre inglês, o Conde de Sandwich",
+      "De um padeiro francês",
+      "De uma cidade alemã",
+      "De uma palavra grega"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-205",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual figura opõe ideias, como em amor e ódio?",
+    "alternativas": [
+      "Antítese",
+      "Metáfora",
+      "Pleonasmo",
+      "Hipérbole"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-206",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Quem narra as Memórias Póstumas de Brás Cubas?",
+    "alternativas": [
+      "Capitu",
+      "O próprio Brás Cubas, já morto",
+      "Quincas Borba",
+      "Um narrador vivo, anônimo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-207",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Como se chama a cachorra da família de Fabiano em Vidas Secas?",
+    "alternativas": [
+      "Milu",
+      "Baleia",
+      "Sultana",
+      "Fiel"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-208",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Os Lusíadas, de Camões, contam a viagem de qual navegador?",
+    "alternativas": [
+      "Vasco da Gama",
+      "Pedro Álvares Cabral",
+      "Bartolomeu Dias",
+      "Fernão de Magalhães"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-209",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O Visconde de Sabugosa, do Sítio do Picapau Amarelo, é feito de...",
+    "alternativas": [
+      "Sabugo de milho",
+      "Palha",
+      "Madeira",
+      "Pano"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-210",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Quais são os dois amigos aventureiros do Auto da Compadecida?",
+    "alternativas": [
+      "Pedro Malasartes e Jeca Tatu",
+      "Fabiano e Baleia",
+      "Dom Quixote e Sancho",
+      "João Grilo e Chicó"
+    ],
+    "correta": 3
+  }
 ]

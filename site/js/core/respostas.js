@@ -57,6 +57,30 @@ export function confereTexto(palpite, respostasValidas) {
   });
 }
 
+// palavras que não contam na conferência por palavras
+const MIUDAS = new Set(['de', 'da', 'do', 'das', 'dos', 'e', 'o', 'a', 'os', 'as', 'um', 'uma', 'no', 'na', 'nos', 'nas',
+  'em', 'num', 'numa', 'com', 'que', 'pra', 'pro', 'para', 'por', 'se', 'so', 'mais', 'nao', 'n', 'd']);
+
+const palavrasFortes = (t) => limpar(t).split(' ').filter((w) => w && !MIUDAS.has(w));
+
+/**
+ * Emojinário: além da conferência normal, vale acertar as palavras que importam, em
+ * qualquer ordem e com erro de digitação ("cavalo dado nao olha dentes"). Em frase longa
+ * (4 palavras fortes ou mais) pode faltar uma.
+ */
+export function confereFrase(palpite, respostasValidas) {
+  if (confereTexto(palpite, respostasValidas)) return true;
+  const meu = palavrasFortes(palpite);
+  if (!meu.length) return false;
+  return respostasValidas.some((r) => {
+    const certas = palavrasFortes(r);
+    if (certas.length < 2) return false;
+    const achadas = certas.filter((c) => meu.some((m) => m === c || distancia(m, c) <= tolerancia(c.length))).length;
+    const falta = certas.length - achadas;
+    return falta === 0 || (certas.length >= 4 && falta <= 1);
+  });
+}
+
 /** Lê número digitado no celular: "1.234,5", "1234.5", "1 234". */
 export function lerNumero(valor) {
   if (typeof valor === 'number') return Number.isFinite(valor) ? valor : null;

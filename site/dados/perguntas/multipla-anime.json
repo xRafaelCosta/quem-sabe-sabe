@@ -1,0 +1,2836 @@
+[
+ {
+  "id": "mc-anime-001",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Quantas esferas do dragão são necessárias para chamar o dragão Shenlong?",
+  "alternativas": [
+   "Sete",
+   "Cinco",
+   "Nove",
+   "Doze"
+  ],
+  "correta": 0,
+  "curiosidade": "Depois de usadas, elas se espalham pelo mundo."
+ },
+ {
+  "id": "mc-anime-002",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do príncipe dos saiyajins em Dragon Ball?",
+  "alternativas": [
+   "Trunks",
+   "Vegeta",
+   "Gohan",
+   "Freeza"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-003",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do povo guerreiro ao qual Goku pertence?",
+  "alternativas": [
+   "Namekuseijins",
+   "Majins",
+   "Saiyajins",
+   "Terráqueos"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-004",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Quem é o amigo careca de Goku, com seis pontinhos na testa?",
+  "alternativas": [
+   "Tenshinhan",
+   "Piccolo",
+   "Yamcha",
+   "Kuririn"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-005",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "De qual planeta vem o Piccolo, de Dragon Ball?",
+  "alternativas": [
+   "Namekusei",
+   "Planeta Vegeta",
+   "Terra",
+   "Planeta Freeza"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-006",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual vilão rosa e gorducho aparece na saga final de Dragon Ball Z?",
+  "alternativas": [
+   "Cell",
+   "Majin Boo",
+   "Freeza",
+   "Nappa"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-007",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o filho de Vegeta e Bulma que viaja do futuro?",
+  "alternativas": [
+   "Goten",
+   "Gohan",
+   "Trunks",
+   "Raditz"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-008",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do pai de Goku?",
+  "alternativas": [
+   "Raditz",
+   "Nappa",
+   "Broly",
+   "Bardock"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-009",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o irmão mais velho de Goku, que chega à Terra no começo de Dragon Ball Z?",
+  "alternativas": [
+   "Raditz",
+   "Nappa",
+   "Bardock",
+   "Turles"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-010",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual técnica de Goku usa a energia de todos os seres vivos?",
+  "alternativas": [
+   "Kamehameha",
+   "Genki Dama",
+   "Kaioken",
+   "Makankosappo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-011",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Em Naruto, qual é o nome da vila ninja onde o herói mora?",
+  "alternativas": [
+   "Suna",
+   "Kiri",
+   "Konoha",
+   "Iwa"
+  ],
+  "correta": 2,
+  "curiosidade": "Konoha é a Vila Oculta da Folha."
+ },
+ {
+  "id": "mc-anime-012",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da raposa de nove caudas selada dentro de Naruto?",
+  "alternativas": [
+   "Shukaku",
+   "Matatabi",
+   "Gyuki",
+   "Kurama"
+  ],
+  "correta": 3,
+  "curiosidade": "Ela também é chamada de Kyuubi."
+ },
+ {
+  "id": "mc-anime-013",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual jutsu de Naruto cria uma esfera giratória de chakra na mão?",
+  "alternativas": [
+   "Rasengan",
+   "Chidori",
+   "Amaterasu",
+   "Susanoo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-014",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Quem é o pai de Naruto, o Quarto Hokage?",
+  "alternativas": [
+   "Jiraiya",
+   "Minato Namikaze",
+   "Hiruzen Sarutobi",
+   "Kakashi Hatake"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-015",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual ermitão dos sapos treina Naruto?",
+  "alternativas": [
+   "Orochimaru",
+   "Itachi",
+   "Jiraiya",
+   "Might Guy"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-016",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem de Naruto usa o dojutsu Byakugan?",
+  "alternativas": [
+   "Sakura Haruno",
+   "Ino Yamanaka",
+   "Temari",
+   "Hinata Hyuga"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-017",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do irmão mais velho de Sasuke?",
+  "alternativas": [
+   "Itachi",
+   "Obito",
+   "Shisui",
+   "Madara"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-018",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual organização ninja usa capas negras com nuvens vermelhas?",
+  "alternativas": [
+   "Anbu",
+   "Akatsuki",
+   "Raiz",
+   "Sannin"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-019",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Quem criou o mangá de Naruto?",
+  "alternativas": [
+   "Eiichiro Oda",
+   "Akira Toriyama",
+   "Masashi Kishimoto",
+   "Tite Kubo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-020",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o filho de Naruto que estrela a sequência da série?",
+  "alternativas": [
+   "Menma",
+   "Sarada",
+   "Konohamaru",
+   "Boruto"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-021",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do mar perigoso onde se passa a maior parte das aventuras de One Piece?",
+  "alternativas": [
+   "Grand Line",
+   "Mar Azul",
+   "Rota Dourada",
+   "Linha do Tempo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-022",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual personagem de One Piece é o cozinheiro do bando?",
+  "alternativas": [
+   "Zoro",
+   "Sanji",
+   "Usopp",
+   "Franky"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-023",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Quem é a navegadora do Bando do Chapéu de Palha?",
+  "alternativas": [
+   "Robin",
+   "Vivi",
+   "Nami",
+   "Bonney"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-024",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual membro do bando do Chapéu de Palha é uma rena médica?",
+  "alternativas": [
+   "Brook",
+   "Franky",
+   "Usopp",
+   "Tony Tony Chopper"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-025",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do primeiro navio do Bando do Chapéu de Palha?",
+  "alternativas": [
+   "Going Merry",
+   "Thousand Sunny",
+   "Moby Dick",
+   "Red Force"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-026",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Quem deu o chapéu de palha a Luffy?",
+  "alternativas": [
+   "Barba Branca",
+   "Shanks",
+   "Ace",
+   "Zoro"
+  ],
+  "correta": 1,
+  "curiosidade": "O chapéu é o grande símbolo da promessa de Luffy."
+ },
+ {
+  "id": "mc-anime-027",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Quem criou o mangá de One Piece?",
+  "alternativas": [
+   "Masashi Kishimoto",
+   "Tite Kubo",
+   "Eiichiro Oda",
+   "Akira Toriyama"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-028",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o Pokémon inicial do tipo fogo em Pokémon Red e Blue?",
+  "alternativas": [
+   "Squirtle",
+   "Bulbasaur",
+   "Eevee",
+   "Charmander"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-029",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual Pokémon é grande, dorminhoco e costuma bloquear caminhos?",
+  "alternativas": [
+   "Snorlax",
+   "Onix",
+   "Slowpoke",
+   "Jigglypuff"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-030",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual amigo de Ash é líder de ginásio e usa Pokémon de pedra?",
+  "alternativas": [
+   "Misty",
+   "Brock",
+   "Gary",
+   "James"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-031",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual amiga de Ash é fã de Pokémon do tipo água?",
+  "alternativas": [
+   "Brock",
+   "Jessie",
+   "Misty",
+   "May"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-032",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual Pokémon é um clone criado em laboratório a partir de Mew?",
+  "alternativas": [
+   "Lugia",
+   "Ho-Oh",
+   "Celebi",
+   "Mewtwo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-033",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Para qual Pokémon Pikachu evolui com uma Pedra do Trovão?",
+  "alternativas": [
+   "Raichu",
+   "Pichu",
+   "Jolteon",
+   "Electabuzz"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-034",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual Pokémon evolui a partir do fraquinho Magikarp?",
+  "alternativas": [
+   "Dragonite",
+   "Gyarados",
+   "Lapras",
+   "Seaking"
+  ],
+  "correta": 1,
+  "curiosidade": "Magikarp é fraco, mas Gyarados é feroz."
+ },
+ {
+  "id": "mc-anime-035",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o professor que entrega o primeiro Pokémon a Ash?",
+  "alternativas": [
+   "Professor Pardal",
+   "Professor Utonium",
+   "Professor Carvalho",
+   "Professor Xavier"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-036",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a deusa protegida pelos Cavaleiros do Zodíaco?",
+  "alternativas": [
+   "Hera",
+   "Afrodite",
+   "Ártemis",
+   "Atena"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-037",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual cavaleiro de bronze usa a armadura de Fênix?",
+  "alternativas": [
+   "Ikki",
+   "Shiryu",
+   "Hyoga",
+   "Shun"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-038",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou Os Cavaleiros do Zodíaco?",
+  "alternativas": [
+   "Naoko Takeuchi",
+   "Masami Kurumada",
+   "Akira Toriyama",
+   "Yoshihiro Togashi"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-039",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual emissora brasileira estreou Os Cavaleiros do Zodíaco em 1994?",
+  "alternativas": [
+   "SBT",
+   "Rede Globo",
+   "Rede Manchete",
+   "Band"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-040",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Que animal é a Luna, mentora de Sailor Moon?",
+  "alternativas": [
+   "Cachorra",
+   "Coelha",
+   "Pássaro",
+   "Gata"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-041",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Quem criou Sailor Moon?",
+  "alternativas": [
+   "Naoko Takeuchi",
+   "Rumiko Takahashi",
+   "Masami Kurumada",
+   "Hayao Miyazaki"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-042",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual astro inspira a heroína Sailor Moon?",
+  "alternativas": [
+   "Sol",
+   "Lua",
+   "Marte",
+   "Vênus"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-043",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "O que acontece com quem tem o nome escrito no Death Note?",
+  "alternativas": [
+   "Fica invisível",
+   "Perde a memória",
+   "Morre",
+   "Vira criança"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-044",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual fruta o shinigami Ryuk adora?",
+  "alternativas": [
+   "Banana",
+   "Uva",
+   "Pera",
+   "Maçã"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-045",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual detetive genial persegue o assassino Kira em Death Note?",
+  "alternativas": [
+   "L",
+   "Near",
+   "Mello",
+   "Watari"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-046",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual amiga de Eren, de cachecol vermelho, o acompanha em Attack on Titan?",
+  "alternativas": [
+   "Annie",
+   "Mikasa",
+   "Historia",
+   "Sasha"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-047",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual amigo de Eren e Mikasa é conhecido pela inteligência e estratégia?",
+  "alternativas": [
+   "Jean",
+   "Connie",
+   "Armin",
+   "Reiner"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-048",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou o mangá Attack on Titan?",
+  "alternativas": [
+   "Tsugumi Ohba",
+   "Kohei Horikoshi",
+   "Gege Akutami",
+   "Hajime Isayama"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-049",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "O que Nezuko, irmã de Tanjiro, carrega na boca?",
+  "alternativas": [
+   "Um bambu",
+   "Uma máscara",
+   "Um doce",
+   "Uma flauta"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-050",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem de Demon Slayer usa uma máscara de javali?",
+  "alternativas": [
+   "Zenitsu",
+   "Inosuke",
+   "Giyu",
+   "Genya"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-051",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem de Demon Slayer luta com a Respiração do Trovão?",
+  "alternativas": [
+   "Inosuke",
+   "Rengoku",
+   "Zenitsu",
+   "Tengen"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-052",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual estúdio japonês animou Demon Slayer?",
+  "alternativas": [
+   "MAPPA",
+   "Bones",
+   "Madhouse",
+   "Ufotable"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-053",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual filme de Demon Slayer se passa em um trem?",
+  "alternativas": [
+   "Trem Infinito",
+   "Navio Fantasma",
+   "Metrô da Morte",
+   "Expresso Sombrio"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-054",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o protagonista de Jujutsu Kaisen, que engole um dedo amaldiçoado?",
+  "alternativas": [
+   "Megumi Fushiguro",
+   "Yuji Itadori",
+   "Satoru Gojo",
+   "Nobara Kugisaki"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-055",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual feiticeiro de venda nos olhos é professor em Jujutsu Kaisen?",
+  "alternativas": [
+   "Kento Nanami",
+   "Suguru Geto",
+   "Satoru Gojo",
+   "Toji Fushiguro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-056",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a energia usada pelos feiticeiros em Jujutsu Kaisen?",
+  "alternativas": [
+   "Chakra",
+   "Haki",
+   "Reiatsu",
+   "Energia amaldiçoada"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-057",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou o mangá Jujutsu Kaisen?",
+  "alternativas": [
+   "Gege Akutami",
+   "Koyoharu Gotouge",
+   "Hajime Isayama",
+   "Eiichiro Oda"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-058",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual maldição é chamada de Rei das Maldições em Jujutsu Kaisen?",
+  "alternativas": [
+   "Mahito",
+   "Sukuna",
+   "Jogo",
+   "Toji"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-059",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Quem é o herói número 1 e símbolo da paz em My Hero Academia?",
+  "alternativas": [
+   "Endeavor",
+   "Hawks",
+   "All Might",
+   "Gran Torino"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-060",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome verdadeiro de Deku, de My Hero Academia?",
+  "alternativas": [
+   "Katsuki Bakugo",
+   "Shoto Todoroki",
+   "Tenya Iida",
+   "Izuku Midoriya"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-061",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do poder que All Might passa para Deku?",
+  "alternativas": [
+   "One For All",
+   "All For One",
+   "Plus Ultra",
+   "Full Cowling"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-062",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do irmão mais novo de Edward Elric?",
+  "alternativas": [
+   "Roy",
+   "Alphonse",
+   "Scar",
+   "Maes"
+  ],
+  "correta": 1,
+  "curiosidade": "Alphonse teve a alma presa numa armadura gigante."
+ },
+ {
+  "id": "mc-anime-063",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o princípio básico da alquimia em Fullmetal Alchemist?",
+  "alternativas": [
+   "Poder infinito",
+   "Energia solar",
+   "Troca equivalente",
+   "Sacrifício livre"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-064",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Quem é conhecido como Alquimista das Chamas em Fullmetal Alchemist?",
+  "alternativas": [
+   "Edward Elric",
+   "Alex Armstrong",
+   "Maes Hughes",
+   "Roy Mustang"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-065",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual objeto lendário amplia o poder dos alquimistas em Fullmetal Alchemist?",
+  "alternativas": [
+   "Pedra Filosofal",
+   "Cristal Dourado",
+   "Livro Proibido",
+   "Espada Sagrada"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-066",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o melhor amigo de Gon, vindo da família Zoldyck?",
+  "alternativas": [
+   "Kurapika",
+   "Killua",
+   "Leorio",
+   "Hisoka"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-067",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual personagem de Hunter x Hunter tem olhos que ficam escarlates?",
+  "alternativas": [
+   "Leorio",
+   "Killua",
+   "Kurapika",
+   "Hisoka"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-068",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou o mangá Hunter x Hunter?",
+  "alternativas": [
+   "Tite Kubo",
+   "Eiichiro Oda",
+   "Kohei Horikoshi",
+   "Yoshihiro Togashi"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-069",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Como são chamados os ceifadores de almas em Bleach?",
+  "alternativas": [
+   "Shinigamis",
+   "Quincys",
+   "Arrancars",
+   "Hollows"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-070",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual ceifadora passa seus poderes a Ichigo, em Bleach?",
+  "alternativas": [
+   "Orihime Inoue",
+   "Rukia Kuchiki",
+   "Rangiku Matsumoto",
+   "Yoruichi"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-071",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem de Yu Yu Hakusho é um demônio de fogo com um terceiro olho?",
+  "alternativas": [
+   "Kurama",
+   "Kuwabara",
+   "Hiei",
+   "Toguro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-072",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual mestra de artes espirituais treina Yusuke em Yu Yu Hakusho?",
+  "alternativas": [
+   "Koenma",
+   "Botan",
+   "Yukina",
+   "Genkai"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-073",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o aparelho que liga cada criança ao seu Digimon?",
+  "alternativas": [
+   "Digivice",
+   "Pokédex",
+   "Tamagotchi",
+   "Pokébola"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-074",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual estúdio japonês criou A Viagem de Chihiro e Meu Amigo Totoro?",
+  "alternativas": [
+   "Toei Animation",
+   "Studio Ghibli",
+   "Pixar",
+   "Madhouse"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-075",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "O que é o Gatobus, de Meu Amigo Totoro?",
+  "alternativas": [
+   "Um trem voador",
+   "Um barco falante",
+   "Um ônibus em forma de gato",
+   "Uma bicicleta mágica"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-076",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Quem dirigiu A Viagem de Chihiro e Princesa Mononoke?",
+  "alternativas": [
+   "Isao Takahata",
+   "Makoto Shinkai",
+   "Mamoru Hosoda",
+   "Hayao Miyazaki"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-077",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual espírito mascarado aparece na casa de banhos de A Viagem de Chihiro?",
+  "alternativas": [
+   "Sem Rosto",
+   "Haku",
+   "Yubaba",
+   "Boh"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-078",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Em Serviço de Entregas da Kiki, qual é o bichinho da bruxinha?",
+  "alternativas": [
+   "Uma coruja",
+   "Um gato preto",
+   "Um corvo",
+   "Um cachorro"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-079",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual filme do Studio Ghibli conta a história de uma peixinha que quer virar menina?",
+  "alternativas": [
+   "Princesa Mononoke",
+   "Castelo Animado",
+   "Ponyo",
+   "Meu Amigo Totoro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-080",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual filme de Hayao Miyazaki ganhou o Oscar de Melhor Animação?",
+  "alternativas": [
+   "Princesa Mononoke",
+   "Ponyo",
+   "O Castelo Animado",
+   "A Viagem de Chihiro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-081",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual doce o gato-robô Doraemon adora?",
+  "alternativas": [
+   "Dorayaki",
+   "Pudim",
+   "Mochi",
+   "Sorvete"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-082",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do garoto que Doraemon ajuda?",
+  "alternativas": [
+   "Suneo",
+   "Nobita",
+   "Gian",
+   "Dekisugi"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-083",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Em Spy x Family, qual é o nome do cachorro da família Forger?",
+  "alternativas": [
+   "Floco",
+   "Rex",
+   "Bond",
+   "Pipoca"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-084",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do discípulo ciborgue de Saitama, em One Punch Man?",
+  "alternativas": [
+   "Sonic",
+   "Garou",
+   "Mumen Rider",
+   "Genos"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-085",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou o mangá Chainsaw Man?",
+  "alternativas": [
+   "Tatsuki Fujimoto",
+   "Gege Akutami",
+   "Hajime Isayama",
+   "Kohei Horikoshi"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-086",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual esporte é o tema de Super Campeões?",
+  "alternativas": [
+   "Vôlei",
+   "Futebol",
+   "Basquete",
+   "Beisebol"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-087",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Como o protagonista de Super Campeões ficou conhecido no Brasil?",
+  "alternativas": [
+   "Benji Price",
+   "Pelé",
+   "Oliver Atom",
+   "Ronaldo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-088",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do jogo de cartas disputado em Yu-Gi-Oh!?",
+  "alternativas": [
+   "Truco de Monstros",
+   "Batalha Pokémon",
+   "Magia Sagrada",
+   "Duelo de Monstros"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-089",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual rival de Yugi tem o Dragão Branco de Olhos Azuis?",
+  "alternativas": [
+   "Seto Kaiba",
+   "Joey Wheeler",
+   "Marik",
+   "Pegasus"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-090",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Quem é o jovem piloto do Eva-01 em Neon Genesis Evangelion?",
+  "alternativas": [
+   "Rei Ayanami",
+   "Shinji Ikari",
+   "Asuka Langley",
+   "Kaworu Nagisa"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-091",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositora criou a trilha sonora de Cowboy Bebop?",
+  "alternativas": [
+   "Joe Hisaishi",
+   "Nobuo Uematsu",
+   "Yoko Kanno",
+   "Hans Zimmer"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-092",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Quem é conhecido como o pai do mangá moderno e criou Astro Boy?",
+  "alternativas": [
+   "Hayao Miyazaki",
+   "Akira Toriyama",
+   "Masashi Kishimoto",
+   "Osamu Tezuka"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-093",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Como se chamam as histórias em quadrinhos japonesas?",
+  "alternativas": [
+   "Mangás",
+   "Doramas",
+   "Haikus",
+   "Origamis"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-094",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "O que significa a palavra japonesa sensei?",
+  "alternativas": [
+   "Aluno",
+   "Professor",
+   "Amigo",
+   "Chefe"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-095",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual estúdio animou Dragon Ball, One Piece e Sailor Moon?",
+  "alternativas": [
+   "Studio Ghibli",
+   "MAPPA",
+   "Toei Animation",
+   "Ufotable"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-096",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual Pokémon inicial é uma tartaruga do tipo água?",
+  "alternativas": [
+   "Bulbasaur",
+   "Charmander",
+   "Psyduck",
+   "Squirtle"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-097",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual cavaleiro de bronze usa a armadura de Andrômeda?",
+  "alternativas": [
+   "Shun",
+   "Shiryu",
+   "Hyoga",
+   "Ikki"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-098",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual membro do Bando do Chapéu de Palha sonha ser um bravo guerreiro dos mares?",
+  "alternativas": [
+   "Sanji",
+   "Usopp",
+   "Franky",
+   "Chopper"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-099",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a cor do cabelo de Naruto Uzumaki?",
+  "alternativas": [
+   "Preto",
+   "Ruivo",
+   "Loiro",
+   "Azul"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-100",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do dragão que realiza desejos em Dragon Ball?",
+  "alternativas": [
+   "Dende",
+   "Popo",
+   "Kaioh",
+   "Shenlong"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-101",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual era o nome do avô adotivo que criou Goku no começo de Dragon Ball?",
+  "alternativas": [
+   "Gohan",
+   "Mestre Kame",
+   "Piccolo",
+   "Bardock"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-102",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dos três Sannin lendários de Naruto se torna a Quinta Hokage?",
+  "alternativas": [
+   "Jiraiya",
+   "Tsunade",
+   "Orochimaru",
+   "Kakashi"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-103",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o irmão adotivo de Luffy que morre na Guerra de Marineford, em One Piece?",
+  "alternativas": [
+   "Sabo",
+   "Shanks",
+   "Ace",
+   "Law"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-104",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "De qual cidade vem Ash Ketchum, o treinador de Pokémon?",
+  "alternativas": [
+   "Cerulean",
+   "Viridian",
+   "Pewter",
+   "Pallet"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-105",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual Pokémon evolui de Eevee quando recebe uma Pedra da Água?",
+  "alternativas": [
+   "Vaporeon",
+   "Jolteon",
+   "Flareon",
+   "Espeon"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-106",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da piloto do Eva-00 em Neon Genesis Evangelion?",
+  "alternativas": [
+   "Asuka",
+   "Rei Ayanami",
+   "Misato",
+   "Mari"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-107",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do demônio original e grande vilão de Demon Slayer?",
+  "alternativas": [
+   "Akaza",
+   "Kokushibo",
+   "Muzan",
+   "Douma"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-108",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme do Studio Ghibli traz o demônio de fogo Calcifer?",
+  "alternativas": [
+   "Princesa Mononoke",
+   "Ponyo",
+   "Nausicaä",
+   "O Castelo Animado"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-109",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do garoto-dragão que ajuda Chihiro em A Viagem de Chihiro?",
+  "alternativas": [
+   "Haku",
+   "Kamaji",
+   "Zeniba",
+   "Bô"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-110",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do jovem protagonista de Princesa Mononoke?",
+  "alternativas": [
+   "Jigo",
+   "Ashitaka",
+   "Eboshi",
+   "Okkoto"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-111",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual mestre treinou o Cavaleiro de Cisne, Hyoga, em Os Cavaleiros do Zodíaco?",
+  "alternativas": [
+   "Milo de Escorpião",
+   "Mu de Áries",
+   "Camus de Aquário",
+   "Shaka de Virgem"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-112",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual técnica Goku aprendeu com os habitantes do planeta Yardrat?",
+  "alternativas": [
+   "Kaioken",
+   "Genki Dama",
+   "Fusão",
+   "Teletransporte"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-113",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual planeta nasceu Goku?",
+  "alternativas": [
+   "Planeta Vegeta",
+   "Namekusei",
+   "Terra",
+   "Yardrat"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-114",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o grande inimigo de All Might em My Hero Academia?",
+  "alternativas": [
+   "Stain",
+   "All For One",
+   "Overhaul",
+   "Endeavor"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-115",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o mestre que treina Goku e Kuririn usando um casco de tartaruga?",
+  "alternativas": [
+   "Mestre Karin",
+   "Mestre Shen",
+   "Mestre Kame",
+   "Mestre Kaioh"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-116",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual vilão de Dragon Ball Z absorve os androides 17 e 18?",
+  "alternativas": [
+   "Majin Boo",
+   "Freeza",
+   "Dabura",
+   "Cell"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-117",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da fruta do diabo que dá a Luffy o corpo de borracha?",
+  "alternativas": [
+   "Gomu Gomu",
+   "Mera Mera",
+   "Hana Hana",
+   "Hito Hito"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-118",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual shinigami deixa o Death Note cair no mundo humano?",
+  "alternativas": [
+   "Rem",
+   "Ryuk",
+   "Gelus",
+   "Sidoh"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-119",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual capitão baixinho e habilidoso luta contra os titãs em Attack on Titan?",
+  "alternativas": [
+   "Erwin",
+   "Hange",
+   "Levi",
+   "Jean"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-120",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o Digimon parceiro de Taichi, o protagonista de Digimon?",
+  "alternativas": [
+   "Gabumon",
+   "Patamon",
+   "Gomamon",
+   "Agumon"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-121",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cavaleiro de ouro, guardião de Libra, é o mestre de Shiryu?",
+  "alternativas": [
+   "Dohko",
+   "Mu",
+   "Aldebaran",
+   "Milo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-122",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cavaleiro de ouro de Virgem é chamado de o homem mais próximo de Deus?",
+  "alternativas": [
+   "Mu",
+   "Shaka",
+   "Camus",
+   "Máscara da Morte"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-123",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o número do Pikachu na Pokédex?",
+  "alternativas": [
+   "1",
+   "52",
+   "25",
+   "133"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-124",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o Pokémon de número 151 na Pokédex?",
+  "alternativas": [
+   "Mewtwo",
+   "Celebi",
+   "Jirachi",
+   "Mew"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-125",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro Pokémon capturado por Ash no anime?",
+  "alternativas": [
+   "Caterpie",
+   "Pidgey",
+   "Rattata",
+   "Butterfree"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-126",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome humano de Kurama, de Yu Yu Hakusho?",
+  "alternativas": [
+   "Kazuma Kuwabara",
+   "Shuichi Minamino",
+   "Koenma",
+   "Hiei Jaganshi"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-127",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do segundo navio do Bando do Chapéu de Palha?",
+  "alternativas": [
+   "Moby Dick",
+   "Red Force",
+   "Thousand Sunny",
+   "Oro Jackson"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-128",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual mar lendário, com peixes de todos os oceanos, Sanji sonha encontrar?",
+  "alternativas": [
+   "Raftel",
+   "Grand Line",
+   "Red Line",
+   "All Blue"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-129",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cavaleiro de ouro guarda a Casa de Leão em Os Cavaleiros do Zodíaco?",
+  "alternativas": [
+   "Aiolia",
+   "Aioros",
+   "Milo",
+   "Shura"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-130",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da irmã desaparecida de Seiya?",
+  "alternativas": [
+   "Marin",
+   "Seika",
+   "Shaina",
+   "June"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-131",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cavaleiro de ouro de Peixes luta com rosas?",
+  "alternativas": [
+   "Máscara da Morte",
+   "Saga",
+   "Afrodite",
+   "Camus"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-132",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Quantos Pokémon formam a primeira geração, a de Kanto?",
+  "alternativas": [
+   "150",
+   "100",
+   "251",
+   "151"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-133",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do rival de Ash, neto do Professor Carvalho?",
+  "alternativas": [
+   "Gary Oak",
+   "Paul",
+   "Drew",
+   "Trip"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-134",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o golpe em que Yusuke dispara energia pelo dedo, em Yu Yu Hakusho?",
+  "alternativas": [
+   "Kamehameha",
+   "Leigan",
+   "Hadouken",
+   "Rasengan"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-135",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual amigo de Yusuke luta com a Espada Espiritual?",
+  "alternativas": [
+   "Hiei",
+   "Kurama",
+   "Kuwabara",
+   "Toguro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-136",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do chefe do Mundo Espiritual que dá missões a Yusuke?",
+  "alternativas": [
+   "Botan",
+   "Genkai",
+   "Enma",
+   "Koenma"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-137",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual era o nome do Rei dos Piratas executado no começo de One Piece?",
+  "alternativas": [
+   "Gol D. Roger",
+   "Barba Branca",
+   "Shanks",
+   "Barba Negra"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-138",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da arqueóloga do Bando do Chapéu de Palha?",
+  "alternativas": [
+   "Nami",
+   "Nico Robin",
+   "Boa Hancock",
+   "Vivi"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-139",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do local das Doze Casas, em Os Cavaleiros do Zodíaco?",
+  "alternativas": [
+   "Olimpo",
+   "Asgard",
+   "Santuário",
+   "Atlântida"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-140",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual cavaleiro de bronze usa a armadura do Dragão?",
+  "alternativas": [
+   "Seiya",
+   "Hyoga",
+   "Ikki",
+   "Shiryu"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-141",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ex-caçador de demônios treina Tanjiro nos primeiros episódios de Demon Slayer?",
+  "alternativas": [
+   "Sakonji Urokodaki",
+   "Giyu Tomioka",
+   "Kyojuro Rengoku",
+   "Sanemi Shinazugawa"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-142",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual Pilar de Demon Slayer é o Pilar da Água?",
+  "alternativas": [
+   "Shinobu Kocho",
+   "Giyu Tomioka",
+   "Tengen Uzui",
+   "Mitsuri Kanroji"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-143",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos Pilares (Hashira) existem em Demon Slayer?",
+  "alternativas": [
+   "Cinco",
+   "Sete",
+   "Nove",
+   "Doze"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-144",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual personagem de Attack on Titan carrega o Titã Blindado?",
+  "alternativas": [
+   "Bertholdt Hoover",
+   "Annie Leonhart",
+   "Zeke Jaeger",
+   "Reiner Braun"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-145",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Quem é o dono do Titã Fera em Attack on Titan?",
+  "alternativas": [
+   "Zeke Jaeger",
+   "Porco Galliard",
+   "Falco Grice",
+   "Pieck Finger"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-146",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Quais são os nomes das três muralhas de Attack on Titan?",
+  "alternativas": [
+   "Maria, Eldia e Sina",
+   "Maria, Rose e Sina",
+   "Rose, Sina e Shiganshina",
+   "Maria, Karanes e Trost"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-147",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da expansão de domínio de Gojo, em Jujutsu Kaisen?",
+  "alternativas": [
+   "Santuário Malevolente",
+   "Caixão da Montanha de Ferro",
+   "Vazio Ilimitado",
+   "Jardim Sombrio"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-148",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos dedos tem Sukuna em Jujutsu Kaisen?",
+  "alternativas": [
+   "Dez",
+   "Quinze",
+   "Trinta",
+   "Vinte"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-149",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou o mangá My Hero Academia?",
+  "alternativas": [
+   "Kohei Horikoshi",
+   "Tite Kubo",
+   "Gege Akutami",
+   "Eiichiro Oda"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-150",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor fez a trilha dos filmes de Hayao Miyazaki?",
+  "alternativas": [
+   "Ryuichi Sakamoto",
+   "Joe Hisaishi",
+   "Yoko Kanno",
+   "Hans Zimmer"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-151",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro filme produzido pelo Studio Ghibli, em 1986?",
+  "alternativas": [
+   "Meu Amigo Totoro",
+   "O Túmulo dos Vagalumes",
+   "O Castelo no Céu",
+   "Nausicaä do Vale do Vento"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-152",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual estilo de respiração Tanjiro aprende primeiro, em Demon Slayer?",
+  "alternativas": [
+   "Respiração do Fogo",
+   "Respiração do Trovão",
+   "Respiração do Vento",
+   "Respiração da Água"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-153",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual Pilar morre protegendo os passageiros do Trem Infinito?",
+  "alternativas": [
+   "Kyojuro Rengoku",
+   "Giyu Tomioka",
+   "Tengen Uzui",
+   "Muichiro Tokito"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-154",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual Titã Eren Jaeger herda do pai em Attack on Titan?",
+  "alternativas": [
+   "Titã Colossal",
+   "Titã de Ataque",
+   "Titã Blindado",
+   "Titã Fera"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-155",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual feiticeira de Jujutsu Kaisen luta com martelo e pregos?",
+  "alternativas": [
+   "Maki Zenin",
+   "Mai Zenin",
+   "Nobara Kugisaki",
+   "Yuki Tsukumo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-156",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é a individualidade do explosivo Katsuki Bakugo, em My Hero Academia?",
+  "alternativas": [
+   "Endurecimento",
+   "Gelo e Fogo",
+   "Super Velocidade",
+   "Explosão"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-157",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual aluno de My Hero Academia tem a individualidade de gelo e fogo?",
+  "alternativas": [
+   "Shoto Todoroki",
+   "Katsuki Bakugo",
+   "Tenya Iida",
+   "Eijiro Kirishima"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-158",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Quem lidera a Liga dos Vilões em My Hero Academia?",
+  "alternativas": [
+   "Dabi",
+   "Tomura Shigaraki",
+   "Stain",
+   "Overhaul"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-159",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual filme de Miyazaki ganhou o Oscar de melhor animação em 2024?",
+  "alternativas": [
+   "Vidas ao Vento",
+   "Ponyo",
+   "O Menino e a Garça",
+   "Princesa Mononoke"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-160",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Quem criou a menina San, em Princesa Mononoke?",
+  "alternativas": [
+   "Javalis",
+   "Macacos",
+   "Ursos",
+   "Lobos"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-161",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual bruxa comanda a casa de banhos em A Viagem de Chihiro?",
+  "alternativas": [
+   "Yubaba",
+   "Zeniba",
+   "Bruxa das Terras Desoladas",
+   "Kiki"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-162",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual Akatsuki é o parceiro de Itachi Uchiha em Naruto?",
+  "alternativas": [
+   "Deidara",
+   "Sasori",
+   "Hidan",
+   "Kisame Hoshigaki"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-163",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual Akatsuki é imortal e segue a religião de Jashin em Naruto Shippuden?",
+  "alternativas": [
+   "Kakuzu",
+   "Sasori",
+   "Hidan",
+   "Zetsu"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-164",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual Akatsuki é o mestre das marionetes em Naruto Shippuden?",
+  "alternativas": [
+   "Sasori",
+   "Deidara",
+   "Kakuzu",
+   "Hidan"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-165",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Quem mata Jiraiya em Naruto Shippuden?",
+  "alternativas": [
+   "Itachi",
+   "Orochimaru",
+   "Kakuzu",
+   "Pain"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-166",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual capitão da 11ª Divisão de Bleach vive atrás de grandes lutas?",
+  "alternativas": [
+   "Byakuya Kuchiki",
+   "Kenpachi Zaraki",
+   "Toshiro Hitsugaya",
+   "Gin Ichimaru"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-167",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Quem é o grande vilão da saga dos Arrancar em Bleach?",
+  "alternativas": [
+   "Ulquiorra",
+   "Kenpachi Zaraki",
+   "Sosuke Aizen",
+   "Byakuya Kuchiki"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-168",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do pai de Edward e Alphonse Elric em Fullmetal Alchemist?",
+  "alternativas": [
+   "Roy Mustang",
+   "Maes Hughes",
+   "Van Hohenheim",
+   "Alex Armstrong"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-169",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual alquimista treina Edward e Alphonse numa ilha, em Fullmetal Alchemist?",
+  "alternativas": [
+   "Olivier Armstrong",
+   "Riza Hawkeye",
+   "Izumi Curtis",
+   "Winry Rockbell"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-170",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidadezinha rural nasceram os irmãos Elric?",
+  "alternativas": [
+   "Central City",
+   "Resembool",
+   "Liore",
+   "Xing"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-171",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da irmã de Light Yagami em Death Note?",
+  "alternativas": [
+   "Misa Amane",
+   "Sachiko",
+   "Sayu",
+   "Naomi Misora"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-172",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Quais são os dois sucessores de L, criados no orfanato Wammy's House, em Death Note?",
+  "alternativas": [
+   "Near e Mello",
+   "Matt e Mello",
+   "Near e Matt",
+   "Light e Ryuk"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-173",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da espada de Ichigo Kurosaki em Bleach?",
+  "alternativas": [
+   "Zangetsu",
+   "Senbonzakura",
+   "Zabimaru",
+   "Hyorinmaru"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-174",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Quem é o jinchuriki do Shukaku, o monstro de uma cauda, em Naruto?",
+  "alternativas": [
+   "Gaara",
+   "Sasuke",
+   "Neji",
+   "Kiba"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-175",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual técnica de Sasuke concentra relâmpagos na mão?",
+  "alternativas": [
+   "Rasengan",
+   "Chidori",
+   "Amaterasu",
+   "Kagebunshin"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-176",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual Sannin lendário de Naruto é o mestre das cobras?",
+  "alternativas": [
+   "Jiraiya",
+   "Orochimaru",
+   "Tsunade",
+   "Madara"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-177",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem de Bleach é um Quincy e melhor amigo rival de Ichigo?",
+  "alternativas": [
+   "Renji Abarai",
+   "Chad",
+   "Kon",
+   "Uryu Ishida"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-178",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o mundo dos ceifadores de almas em Bleach?",
+  "alternativas": [
+   "Soul Society",
+   "Hueco Mundo",
+   "Valhalla",
+   "Asgard"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-179",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem de Fullmetal Alchemist tem uma cicatriz em X e quer vingança contra alquimistas estatais?",
+  "alternativas": [
+   "Roy Mustang",
+   "Scar",
+   "Envy",
+   "Greed"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-180",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da jovem fã de Light que vira a segunda Kira em Death Note?",
+  "alternativas": [
+   "Sayu Yagami",
+   "Naomi Misora",
+   "Rem",
+   "Misa Amane"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-181",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "O que o detetive L, de Death Note, mais adora comer?",
+  "alternativas": [
+   "Maçãs",
+   "Sushi",
+   "Ramen",
+   "Doces"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-182",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual ninja de Naruto tem sobrancelhas grossas e é mestre de taijutsu?",
+  "alternativas": [
+   "Rock Lee",
+   "Neji Hyuga",
+   "Might Guy",
+   "Shikamaru"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-183",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou Neon Genesis Evangelion?",
+  "alternativas": [
+   "Hayao Miyazaki",
+   "Yoshiyuki Tomino",
+   "Satoshi Kon",
+   "Hideaki Anno"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-184",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rival de Amuro Ray em Mobile Suit Gundam é conhecido como o Cometa Vermelho?",
+  "alternativas": [
+   "Char Aznable",
+   "Bright Noa",
+   "Kai Shiden",
+   "Ramba Ral"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-185",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual outro mangá de sucesso Akira Toriyama criou antes de Dragon Ball?",
+  "alternativas": [
+   "Sand Land",
+   "Dr. Slump",
+   "Cowa!",
+   "Kajika"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-186",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual mangaká criou Inuyasha e Ranma ½?",
+  "alternativas": [
+   "Naoko Takeuchi",
+   "Masami Kurumada",
+   "Rumiko Takahashi",
+   "Hiromu Arakawa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-187",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da escola do time de basquete de Hanamichi Sakuragi em Slam Dunk?",
+  "alternativas": [
+   "Ryonan",
+   "Kainan",
+   "Shoyo",
+   "Shohoku"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-188",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da escola de Hinata e Kageyama em Haikyu!!?",
+  "alternativas": [
+   "Karasuno",
+   "Nekoma",
+   "Aoba Johsai",
+   "Shiratorizawa"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-189",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou o mangá Slam Dunk?",
+  "alternativas": [
+   "Haruichi Furudate",
+   "Takehiko Inoue",
+   "Tsugumi Ohba",
+   "Yoshihiro Togashi"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-190",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o verdadeiro nome do Barba Branca em One Piece?",
+  "alternativas": [
+   "Gol D. Roger",
+   "Marshall D. Teach",
+   "Edward Newgate",
+   "Monkey D. Garp"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-191",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual objeto os heróis de Inuyasha procuram juntar, em fragmentos?",
+  "alternativas": [
+   "Espada Tessaiga",
+   "Pedra Filosofal",
+   "Cristal do Milênio",
+   "Joia de Quatro Almas"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-192",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do cão ninja pug de Kakashi, em Naruto?",
+  "alternativas": [
+   "Pakkun",
+   "Akamaru",
+   "Kuromaru",
+   "Gamakichi"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-193",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Como é chamado no Brasil o artilheiro de chute potente conhecido como Tigre, rival de Oliver Atom?",
+  "alternativas": [
+   "Benji Price",
+   "Mark Lenders",
+   "Tom Becker",
+   "Steve Hyuga"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-194",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome brasileiro do goleiro Genzo Wakabayashi, de Super Campeões?",
+  "alternativas": [
+   "Mark Lenders",
+   "Tom Becker",
+   "Benji Price",
+   "Jack Morris"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-195",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o protagonista ruivo de Slam Dunk?",
+  "alternativas": [
+   "Kaede Rukawa",
+   "Hisashi Mitsui",
+   "Takenori Akagi",
+   "Hanamichi Sakuragi"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-196",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual levantador genial é parceiro e rival de Hinata em Haikyu!!?",
+  "alternativas": [
+   "Tobio Kageyama",
+   "Koshi Sugawara",
+   "Kei Tsukishima",
+   "Tetsuro Kuroo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-197",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da piloto ruiva do Eva-02 em Neon Genesis Evangelion?",
+  "alternativas": [
+   "Rei Ayanami",
+   "Asuka Langley",
+   "Misato Katsuragi",
+   "Ritsuko Akagi"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-198",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do jovem piloto do Gundam original, de 1979?",
+  "alternativas": [
+   "Char Aznable",
+   "Bright Noa",
+   "Amuro Ray",
+   "Kai Shiden"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-anime-199",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual membro do Bando do Chapéu de Palha é um esqueleto músico?",
+  "alternativas": [
+   "Franky",
+   "Usopp",
+   "Jinbe",
+   "Brook"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-anime-200",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da estudante que viaja ao Japão feudal em Inuyasha?",
+  "alternativas": [
+   "Kagome Higurashi",
+   "Sango",
+   "Kikyo",
+   "Rin"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-anime-201",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "O que acontece com Ranma ao ser molhado com água fria, em Ranma ½?",
+  "alternativas": [
+   "Vira panda",
+   "Vira garota",
+   "Fica invisível",
+   "Perde a força"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-anime-202",
+  "tipo": "multipla",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da mãe de Naruto, de cabelos vermelhos?",
+  "alternativas": [
+   "Tsunade",
+   "Mikoto",
+   "Kushina",
+   "Hinata"
+  ],
+  "correta": 2
+ }
+]

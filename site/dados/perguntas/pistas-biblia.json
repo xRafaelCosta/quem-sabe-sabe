@@ -83,7 +83,7 @@
     "id": "tp-biblia-006",
     "tipo": "pistas",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Rei sábio",
@@ -135,7 +135,7 @@
     "id": "tp-biblia-009",
     "tipo": "pistas",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Antes chamado Saulo",
@@ -167,7 +167,7 @@
     "id": "tp-biblia-011",
     "tipo": "pistas",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Marido de Sara",
@@ -217,7 +217,7 @@
     "id": "tp-biblia-014",
     "tipo": "pistas",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Rainha",
@@ -234,7 +234,7 @@
     "id": "tp-biblia-015",
     "tipo": "pistas",
     "categoria": "biblia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Viúva",
@@ -250,7 +250,7 @@
     "id": "tp-biblia-016",
     "tipo": "pistas",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Túnica colorida",
@@ -300,7 +300,7 @@
     "id": "tp-biblia-019",
     "tipo": "pistas",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Lugar",
     "pistas": [
       "Cidade de José",
@@ -368,7 +368,7 @@
     "id": "tp-biblia-023",
     "tipo": "pistas",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Lugar",
     "pistas": [
       "Montanha",
@@ -402,7 +402,7 @@
     "id": "tp-biblia-025",
     "tipo": "pistas",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Lugar",
     "pistas": [
       "Torre",
@@ -418,7 +418,7 @@
     "id": "tp-biblia-026",
     "tipo": "pistas",
     "categoria": "biblia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Objeto",
     "pistas": [
       "Caixa dourada",
@@ -436,7 +436,7 @@
     "id": "tp-biblia-027",
     "tipo": "pistas",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Objeto",
     "pistas": [
       "Arma de pastor",
@@ -482,7 +482,7 @@
     "id": "tp-biblia-030",
     "tipo": "pistas",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Animal",
     "pistas": [
       "Felino",

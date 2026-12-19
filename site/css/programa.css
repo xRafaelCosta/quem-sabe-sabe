@@ -630,3 +630,65 @@
 .foto-cel figcaption { position: absolute; left: 50%; bottom: 1.2vw; transform: translateX(-50%); max-width: 92%; padding: .4vw 2vw; border-radius: 2vw;
   background: rgba(0,0,0,.6); font-size: 2.6vw; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .foto-cel.erro { padding: 6vw; border-radius: 3vw; background: rgba(0,0,0,.3); font-weight: 700; }
+.emoji-tipo { align-self: center; font-size: 50px; font-weight: 700; opacity: .95; }
+.emoji-tipo b { color: var(--q2, #ffbe0b); }
+.emoji-dica .letras { font-size: 64px; letter-spacing: .14em; font-family: ui-monospace, Consolas, monospace; }
+/* mini-game "Quem acertar primeiro leva" */
+.faixa-mini { position: absolute; top: 150px; left: 50%; transform: translateX(-50%); z-index: 5; padding: 10px 34px; border-radius: 999px;
+  background: linear-gradient(90deg, #ff006e, #ffbe0b); color: #fff; font-weight: 900; font-size: 34px; letter-spacing: .02em;
+  box-shadow: 0 0 0 4px rgba(255,255,255,.6), 0 0 40px rgba(255,0,110,.6); animation: carimbo-ok .4s cubic-bezier(.2, 1.4, .4, 1); white-space: nowrap; }
+.faixa-mini b { color: #2a1600; background: #fff; border-radius: 999px; padding: 0 14px; margin-left: 8px; }
+/* Vem pro X1: placar da melhor de 3 (duas bolinhas) */
+.painel-x1 .vs { color: var(--qa, #ffbe0b); }
+.x1-placar { display: flex; gap: 10px; justify-content: center; margin-top: 6px; }
+.x1-placar i { width: 28px; height: 28px; border-radius: 50%; border: 4px solid rgba(255,255,255,.8); background: rgba(0,0,0,.35); }
+.x1-placar i.cheio { background: var(--qa, #ffbe0b); box-shadow: 0 0 18px var(--qa, #ffbe0b); animation: carimbo-ok .4s cubic-bezier(.2, 1.4, .4, 1); }
+
+/* Code BOOM (o Zé fica no canto esquerdo: o conteúdo começa depois dele) */
+.tela-boom { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; padding: 100px 60px 34px 400px; gap: 16px; }
+.tela-boom .titulo b { color: var(--qa, #ef476f); }
+.boom-turno { margin: -8px 0 0; font-size: 34px; font-weight: 800; opacity: .9; }
+.boom-palco { display: grid; grid-template-columns: 300px 1fr 640px; gap: 40px; width: 100%; align-items: start; }
+.boom-alvo { position: relative; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.boom-cadeado { display: flex; gap: 12px; }
+.boom-dig { display: inline-grid; place-items: center; width: 90px; height: 106px; border-radius: 18px; font: 900 68px var(--fonte-forte, sans-serif); background: rgba(0,0,0,.45); border: 4px solid rgba(255,255,255,.4); color: #fff; }
+.boom-dig.verde { background: #06d6a0; border-color: #b8ffe9; color: #053; }
+.boom-dig.vermelho { background: #ef476f; border-color: #ffc2d0; }
+.boom-dig.novo { animation: carimbo-ok .45s cubic-bezier(.2, 1.4, .4, 1); }
+.boom-chutes h2, .boom-possiveis h2 { margin: 0 0 14px; font-size: 38px; color: var(--qa, #ef476f); text-shadow: 0 3px 0 rgba(0,0,0,.4); }
+.boom-lista { display: flex; flex-direction: column; gap: 10px; }
+.boom-linha { display: flex; align-items: center; gap: 16px; background: rgba(0,0,0,.45); border-radius: 18px; padding: 8px 18px; }
+.boom-linha .boom-dig { width: 66px; height: 76px; font-size: 48px; }
+.boom-linha.novo { outline: 4px solid var(--ouro, #ffd23f); }
+.boom-quem { flex: 1; font-size: 36px; font-weight: 800; }
+.boom-vazio { font-size: 34px; opacity: .8; margin: 0; }
+.boom-possiveis { background: rgba(0,0,0,.4); border-radius: 22px; padding: 18px 22px; }
+.boom-pos { display: flex; align-items: center; gap: 7px; margin-bottom: 14px; }
+.boom-pos small { width: 52px; font-size: 30px; font-weight: 800; }
+.boom-mini { width: 50px; height: 62px; display: grid; place-items: center; border-radius: 10px; font-weight: 900; font-size: 36px; background: rgba(255,255,255,.2); }
+.boom-mini.verde { background: #06d6a0; color: #053; }
+.boom-mini.vermelho { background: rgba(239,71,111,.4); color: rgba(255,255,255,.45); text-decoration: line-through; }
+.boom-jogadores { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; margin-top: auto; }
+.boom-j { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 32px; font-weight: 800; position: relative; }
+.boom-j.alvo { transform: scale(1.12); filter: drop-shadow(0 0 16px var(--qa, #ef476f)); }
+.boom-j.destruido { filter: grayscale(1) brightness(.6); }
+.boom-cod { font-size: 36px; letter-spacing: 6px; color: var(--qa, #ef476f); }
+.boom-ok { position: absolute; top: -6px; right: -10px; background: #06d6a0; color: #053; border-radius: 50%; width: 44px; height: 44px; display: grid; place-items: center; font-size: 28px; }
+.boom-explosao { position: absolute; top: 0; font-size: 220px; animation: boom-estoura .7s ease-out both; pointer-events: none; }
+.tela-boom .roubo-dica { font-size: 30px; }
+.tela-boom.explodiu .boom-alvo { animation: boom-treme .5s linear 2; }
+@keyframes boom-estoura { 0% { transform: scale(.2); opacity: 0; } 40% { transform: scale(1.3); opacity: 1; } 100% { transform: scale(1); opacity: .9; } }
+@keyframes boom-treme { 25% { transform: translate(-8px, 4px); } 50% { transform: translate(7px, -5px); } 75% { transform: translate(-5px, -3px); } }
+
+/* Mini-games */
+.alt.sumiu { opacity: 0; transform: scale(.85); transition: opacity .5s, transform .5s; pointer-events: none; }
+.alternativas.sem-texto .alt-texto { visibility: hidden; }
+.cegas-aviso { color: var(--ouro, #ffd23f); }
+.faixa-mini.ouro { background: linear-gradient(90deg, #ffd23f, #fff3b0, #ffd23f); color: #4a2c00; }
+.faixa-mini.equipes .equipe { padding: 0 10px; border-radius: 999px; }
+.faixa-mini.equipes .equipe.ok { background: #06d6a0; color: #053; }
+.faixa-mini.equipes .equipe.nao { opacity: .6; text-decoration: line-through; }
+.faixa-mini.equipes i { font-style: normal; opacity: .7; }
+.coringa-temas .roubo-alvo { min-width: 260px; padding: 26px 20px; background: rgba(0,0,0,.4); border-radius: 22px; }
+.coringa-temas .roubo-nome { font-size: 34px; }
+.aviso-campainha .castigo { display: block; font-size: .7em; opacity: .9; margin-top: 4px; }

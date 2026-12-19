@@ -64,7 +64,7 @@
   "id": "tp-jogos-005",
   "tipo": "pistas",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "tema": "Personagem",
   "pistas": [
    "Irmão encanador",
@@ -94,7 +94,7 @@
   "id": "tp-jogos-007",
   "tipo": "pistas",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "tema": "Personagem",
   "pistas": [
    "Gorila",
@@ -110,7 +110,7 @@
   "id": "tp-jogos-008",
   "tipo": "pistas",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "tema": "Personagem",
   "pistas": [
    "Rosa e redondo",
@@ -124,7 +124,7 @@
   "id": "tp-jogos-009",
   "tipo": "pistas",
   "categoria": "jogos",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "tema": "Personagem",
   "pistas": [
    "Soldado espacial",
@@ -154,7 +154,7 @@
   "id": "tp-jogos-011",
   "tipo": "pistas",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "tema": "Personagem",
   "pistas": [
    "Arqueóloga",
@@ -170,7 +170,7 @@
   "id": "tp-jogos-012",
   "tipo": "pistas",
   "categoria": "jogos",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "tema": "Personagem",
   "pistas": [
    "Marsupial laranja",
@@ -200,7 +200,7 @@
   "id": "tp-jogos-014",
   "tipo": "pistas",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "tema": "Jogo",
   "pistas": [
    "Casas e famílias",
@@ -217,7 +217,7 @@
   "id": "tp-jogos-015",
   "tipo": "pistas",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "tema": "Jogo",
   "pistas": [
    "Impostor",
@@ -233,7 +233,7 @@
   "id": "tp-jogos-016",
   "tipo": "pistas",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "tema": "Jogo",
   "pistas": [
    "Ilha com cem jogadores",
@@ -293,7 +293,7 @@
   "id": "tp-jogos-020",
   "tipo": "pistas",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "tema": "Objeto",
   "pistas": [
    "Seis faces",
@@ -310,7 +310,7 @@
   "id": "tp-jogos-021",
   "tipo": "pistas",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "tema": "Objeto",
   "pistas": [
    "Peças com pontos",
@@ -342,7 +342,7 @@
   "id": "tp-jogos-023",
   "tipo": "pistas",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "tema": "Jogo",
   "pistas": [
    "Tabuleiro quadriculado",
@@ -375,7 +375,7 @@
   "id": "tp-jogos-025",
   "tipo": "pistas",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "tema": "Jogo",
   "pistas": [
    "Conquista de territórios",
@@ -403,7 +403,7 @@
   "id": "tp-jogos-027",
   "tipo": "pistas",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "tema": "Marca",
   "pistas": [
    "Japonesa",
@@ -417,7 +417,7 @@
   "id": "tp-jogos-028",
   "tipo": "pistas",
   "categoria": "jogos",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "tema": "Marca",
   "pistas": [
    "Americana",
@@ -431,7 +431,7 @@
   "id": "tp-jogos-029",
   "tipo": "pistas",
   "categoria": "jogos",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "tema": "Marca",
   "pistas": [
    "Brasileira",
@@ -445,7 +445,7 @@
   "id": "tp-jogos-030",
   "tipo": "pistas",
   "categoria": "jogos",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "tema": "Jogo",
   "pistas": [
    "Cartas de baralho",

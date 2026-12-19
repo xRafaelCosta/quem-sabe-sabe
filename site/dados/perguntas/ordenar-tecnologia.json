@@ -22,7 +22,7 @@
   "id": "or-tecnologia-002",
   "tipo": "ordenar",
   "categoria": "tecnologia",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do produto da Apple mais antigo para o mais novo.",
   "itens": [
    "iPod",
@@ -41,7 +41,7 @@
   "id": "or-tecnologia-003",
   "tipo": "ordenar",
   "categoria": "tecnologia",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do mais antigo para o mais recente.",
   "itens": [
    "Google",
@@ -79,7 +79,7 @@
   "id": "or-tecnologia-005",
   "tipo": "ordenar",
   "categoria": "tecnologia",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Da versão do Windows mais antiga para a mais recente.",
   "itens": [
    "Windows 95",
@@ -98,7 +98,7 @@
   "id": "or-tecnologia-006",
   "tipo": "ordenar",
   "categoria": "tecnologia",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do videogame mais antigo para o mais recente.",
   "itens": [
    "Atari 2600",
@@ -117,7 +117,7 @@
   "id": "or-tecnologia-007",
   "tipo": "ordenar",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Do mais antigo para o mais recente.",
   "itens": [
    "Primeiro e-mail",

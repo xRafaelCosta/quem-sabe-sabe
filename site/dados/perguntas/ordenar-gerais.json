@@ -60,7 +60,7 @@
     "id": "or-gerais-004",
     "tipo": "ordenar",
     "categoria": "gerais",
-    "dificuldade": "facil",
+    "dificuldade": "media",
     "enunciado": "Do menor para o maior número.",
     "itens": [
       "XIV",
@@ -79,7 +79,7 @@
     "id": "or-gerais-005",
     "tipo": "ordenar",
     "categoria": "gerais",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "enunciado": "Da era mais antiga para a mais recente.",
     "itens": [
       "Idade da Pedra",
@@ -117,7 +117,7 @@
     "id": "or-gerais-007",
     "tipo": "ordenar",
     "categoria": "gerais",
-    "dificuldade": "facil",
+    "dificuldade": "media",
     "enunciado": "Da pessoa que nasceu primeiro para a que nasceu por último.",
     "itens": [
       "Leonardo da Vinci",
@@ -193,7 +193,7 @@
     "id": "or-gerais-011",
     "tipo": "ordenar",
     "categoria": "gerais",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "enunciado": "Do mais lento para o mais rápido.",
     "itens": [
       "Caminhada",
@@ -231,7 +231,7 @@
     "id": "or-gerais-013",
     "tipo": "ordenar",
     "categoria": "gerais",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "enunciado": "Da civilização mais antiga para a mais recente.",
     "itens": [
       "Egito Antigo",

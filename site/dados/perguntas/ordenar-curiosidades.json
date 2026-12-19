@@ -3,7 +3,7 @@
   "id": "or-curiosidades-001",
   "tipo": "ordenar",
   "categoria": "curiosidades",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do alimento menos calórico para o mais calórico, em 100 g.",
   "itens": [
    "Alface",
@@ -79,7 +79,7 @@
   "id": "or-curiosidades-005",
   "tipo": "ordenar",
   "categoria": "curiosidades",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Na ordem das fases da Lua, a partir da Lua nova.",
   "itens": [
    "Lua nova",
@@ -117,7 +117,7 @@
   "id": "or-curiosidades-007",
   "tipo": "ordenar",
   "categoria": "curiosidades",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "enunciado": "Do mais leve para o mais pesado.",
   "itens": [
    "Moeda de um real",
@@ -155,7 +155,7 @@
   "id": "or-curiosidades-009",
   "tipo": "ordenar",
   "categoria": "curiosidades",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "enunciado": "Da invenção mais antiga para a mais recente.",
   "itens": [
    "Roda",
@@ -250,7 +250,7 @@
   "id": "or-curiosidades-014",
   "tipo": "ordenar",
   "categoria": "curiosidades",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Da data comemorativa mais cedo para a mais tarde no ano.",
   "itens": [
    "Dia da Mulher",

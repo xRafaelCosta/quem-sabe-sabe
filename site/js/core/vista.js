@@ -1,7 +1,8 @@
 // O que cada celular precisa mostrar. A TV manda isto a cada mudança; o celular
 // só desenha. Nunca inclui a resposta certa antes da revelação.
-import { textoResposta, textoValor, formatarNumero, textoAnos, mascaraPalavra } from './leitura.js';
-import { CATEGORIAS } from './conteudo.js';
+import { possibilidades } from './codeboom.js';
+import { textoResposta, textoValor, formatarNumero, textoAnos, mascaraPalavra, dicaLetras } from './leitura.js';
+import { CATEGORIAS, TEMAS } from './conteudo.js';
 import { CHANCES_EMOJI } from './config.js';
 
 /** O texto que a TV mostra como pergunta (quem joga de longe lê no celular). */
@@ -38,9 +39,17 @@ function controles(p, id, agora) {
     // para quem joga longe da TV: o que está escrito na tela (nunca a resposta certa)
     texto: textoNaTela(q),
     categoria: CATEGORIAS[q.categoria] ?? null,
+    primeiroLeva: Boolean(q.primeiroLeva) && !p.desempate,
+    ouro: Boolean(q.ouro) && q.tipo === 'vf',
+    mini: vistaMini(p, id, agora),
   };
   if (['multipla', 'logica', 'memoria', 'ditado'].includes(q.tipo)) c.alternativas = q.alternativas.slice();
   if (q.tipo === 'maioria') c.alternativas = q.opcoes.slice();
+  // Às Cegas: primeiro só as alternativas; depois a pergunta, com os botões sem texto
+  if (c.mini?.tipo === 'cegas' && p.fase !== 'revelando') {
+    if (c.mini.etapa === 'alternativas') c.texto = null;
+    else c.alternativas = c.alternativas.map(() => '');
+  }
   if (q.tipo === 'provavel') {
     c.candidatos = (p.candidatos ?? []).map((x) => ({ nome: p.jogador(x).nome, personagem: p.jogador(x).personagem, eu: x === id }));
     const voto = p.respostas.get(id)?.valor;
@@ -49,7 +58,8 @@ function controles(p, id, agora) {
   if (q.tipo === 'emoji') {
     const r = p.respostas.get(id);
     c.emojis = q.emojis;
-    c.dica = p.dicaEmoji || p.fase === 'revelando' ? q.dica : null;
+    c.tipoEmoji = q.dica; // filme, ditado, música… aparece desde o começo
+    c.dica = p.dicaEmoji || p.fase === 'revelando' ? dicaLetras(q.resposta) : null;
     c.chutes = (p.chutesEmoji.get(id) ?? []).filter((x) => !r?.acertou || x !== r.valor);
     c.chances = CHANCES_EMOJI - (p.chutesEmoji.get(id)?.length ?? 0);
     c.acertei = Boolean(r?.acertou);
@@ -190,9 +200,10 @@ export function vistaCelular(p, id, agora = 0) {
     v.campainha = {
       vez: vez ? { nome: vez.nome, personagem: vez.personagem } : null,
       minhaVez: c.vez === id,
-      naFila: c.fila.includes(id),
       tentei: Boolean(tentei),
-      podeApertar: p.fase === 'respondendo' && p.participantes().includes(id) && !tentei && c.vez !== id && !c.fila.includes(id),
+      // depois do primeiro aperto, ninguém mais aperta
+      castigo: c.castigo.includes(id),
+      podeApertar: p.fase === 'respondendo' && p.participantes().includes(id) && !c.vez && !c.tentativas.length && !c.castigo.includes(id),
       erros: c.tentativas.filter((t) => !t.acertou).map((t) => ({ nome: p.jogador(t.id).nome, valor: t.valor })),
     };
   }
@@ -217,6 +228,39 @@ export function vistaCelular(p, id, agora = 0) {
       restanteMs: p.prazo != null ? Math.max(0, p.prazo - agora) : null,
     };
   }
+  // Code BOOM: meu código (só eu vejo), o alvo da vez e tudo que já foi chutado contra ele
+  if (p.boom && p.modo === 'codeboom') v.boom = vistaBoom(p, id, agora);
+  // Vem pro X1: quem desafia, quem foi chamado e o placar do duelo
+  const x = p.x1;
+  if (x && p.modo === 'x1') {
+    const pessoa = (i) => (i && p.jogador(i) ? { nome: p.jogador(i).nome, personagem: p.jogador(i).personagem } : null);
+    v.x1 = {
+      desafiante: pessoa(x.desafiante),
+      souDesafiante: x.desafiante === id,
+      alvos: p.fase === 'desafiando' && x.desafiante === id && !x.escolhido ? x.alvos.map(pessoa) : null,
+      escolhido: pessoa(x.escolhido),
+      souEscolhido: x.escolhido === id,
+      automatico: Boolean(x.automatico),
+      repescagem: Boolean(x.repescagem),
+      duelo: x.duelo ? x.duelo.ids.map((i) => ({ ...pessoa(i), placar: x.duelo.placar[i], eu: i === id })) : null,
+      jaDuelei: x.usados.includes(id) && !(x.duelo?.ids.includes(id)),
+      restanteMs: p.fase === 'desafiando' && p.prazo != null ? Math.max(0, p.prazo - agora) : null,
+    };
+  }
+  // Coringa do Lanterna: o último colocado escolhe o tema da próxima pergunta
+  if (p.fase === 'coringa' && p.coringa) {
+    const c = p.coringa;
+    v.coringa = {
+      quem: { nome: p.jogador(c.quem)?.nome ?? '', personagem: p.jogador(c.quem)?.personagem },
+      souEu: c.quem === id,
+      temas: c.quem === id && !c.escolhido ? c.temas.map((t) => TEMAS[t] ?? t) : null,
+      escolhido: c.escolhido ? TEMAS[c.escolhido] ?? c.escolhido : null,
+      automatico: c.automatico,
+      restanteMs: p.prazo != null ? Math.max(0, p.prazo - agora) : null,
+    };
+  }
+  // Escudo: quem tem (aparece no celular de quem tem)
+  v.escudo = Boolean(p.jogador(id)?.escudo);
   const fasePergunta = ['apostando', 'lendo', 'respondendo', 'revelando'].includes(p.fase);
   if (p.pergunta && fasePergunta) v.pergunta = controles(p, id, agora);
   // quem já respondeu (o que a TV mostra com o ✔ embaixo de cada personagem)
@@ -240,7 +284,8 @@ export function vistaCelular(p, id, agora = 0) {
       opcoes: p.fase === 'apostando' && p.modo === 'aposta' ? p.opcoesDe(id) : null,
       sorteado: s ? { nome: s.nome, personagem: s.personagem } : null,
       souSorteado: p.sorteado === id,
-      categoria: CATEGORIAS[p.pergunta.categoria] ?? null,
+      // na Aposta o tema fica escondido (aposta às cegas); na Berlinda aparece
+      categoria: p.modo === 'berlinda' ? CATEGORIAS[p.pergunta.categoria] ?? null : null,
     };
   }
   if (p.fase === 'revelando' && p.resultado) {
@@ -255,7 +300,7 @@ export function vistaCelular(p, id, agora = 0) {
       certo: pensou ? (p.resultado.grupos?.[0]?.rotulo ?? '')
         : rb ? (rb.pergunta ? `${formatarNumero(rb.pergunta.resposta)}${rb.pergunta.unidade ? ` ${rb.pergunta.unidade}` : ''}` : '')
           : q.imagem ? `${q.lugar} (${q.onde})` : textoResposta(q),
-      minha: meu.respondeu && !meu.apostador
+      minha: meu.respondeu && !meu.apostador && !meu.palpiteiro
         ? (q.tipo === 'provavel' ? p.jogador(meu.valor)?.nome ?? ''
           : q.tipo === 'lorota' ? p.resultado.lorota?.opcoes[meu.valor]?.texto ?? ''
             : q.tipo === 'local' ? textoValor(q, { km: meu.km })
@@ -273,6 +318,17 @@ export function vistaCelular(p, id, agora = 0) {
       apertou: Boolean(meu.apertou),
       campainhaRodada: Boolean(p.resultado.campainha),
       comDica: Boolean(meu.comDica),
+      x1: p.resultado.x1 ? {
+        ponto: p.jogador(p.resultado.x1.ponto)?.nome ?? null,
+        souPonto: p.resultado.x1.ponto === id,
+        fim: p.resultado.x1.fim,
+        vencedor: p.jogador(p.resultado.x1.vencedor)?.nome ?? null,
+        souVencedor: p.resultado.x1.vencedor === id,
+        placar: p.resultado.x1.ids.map((i) => ({ nome: p.jogador(i)?.nome ?? '', n: p.resultado.x1.placar[i] })),
+      } : null,
+      primeiroLeva: p.resultado.primeiroLeva
+        ? { vencedor: p.jogador(p.resultado.primeiroLeva.vencedor)?.nome ?? null, souEu: p.resultado.primeiroLeva.vencedor === id }
+        : null,
     };
     // o que cada um respondeu (na TV aparece embaixo de cada personagem)
     if (!rb && !p.resultado.rabisco && !p.resultado.lorota && !p.resultado.provavel && !p.duelo && !b) {
@@ -340,3 +396,77 @@ export function vistaCelular(p, id, agora = 0) {
   return v;
 }
 
+
+/** Code BOOM visto por um jogador (o código dos outros nunca vai para o celular antes de cair). */
+export function vistaBoom(p, id, agora) {
+  const b = p.boom;
+  const pessoa = (i) => ({ id: i, nome: p.jogador(i)?.nome ?? '', personagem: p.jogador(i)?.personagem });
+  const historicoDe = (alvo) => (b.chutes[alvo] ?? []).map((c) => ({ ...pessoa(c.por), codigo: c.codigo, cores: c.cores, turno: c.turno, eu: c.por === id }));
+  const destruido = (i) => b.destruidos.find((d) => d.id === i);
+  const chutadores = p.fase === 'chutandoBoom' ? p.chutadoresBoom() : [];
+  return {
+    participo: b.ids.includes(id),
+    meuCodigo: b.codigos[id] ?? null,
+    souDestruido: Boolean(destruido(id)),
+    escolhendo: p.fase === 'escolhendoCodigo',
+    faltamEscolher: b.ids.filter((i) => !b.codigos[i]).length,
+    turno: b.turno,
+    maxTurnos: b.maxTurnos,
+    alvo: b.alvo ? pessoa(b.alvo) : null,
+    souAlvo: b.alvo === id,
+    possoChutar: chutadores.includes(id) && !b.atuais[id] && p.prazo != null,
+    meuChute: b.atuais[id] ?? null,
+    chutaram: chutadores.filter((i) => b.atuais[i]).length,
+    chutadores: chutadores.length,
+    historico: b.alvo ? historicoDe(b.alvo) : [],
+    possibilidades: b.alvo ? possibilidades(b.chutes[b.alvo] ?? []) : null,
+    jogadores: b.ids.map((i) => ({
+      ...pessoa(i), vivo: b.vivos.includes(i), eu: i === id,
+      codigo: destruido(i)?.codigo ?? (p.fase === 'boomFinal' ? b.codigos[i] : null),
+    })),
+    resultado: p.resultado?.boom ? {
+      ...p.resultado.boom,
+      acertaram: (p.resultado.boom.acertaram ?? []).map((i) => pessoa(i).nome),
+      acertei: (p.resultado.boom.acertaram ?? []).includes(id),
+      sobreviventes: (p.resultado.boom.sobreviventes ?? []).map((i) => pessoa(i).nome),
+      sobrevivi: (p.resultado.boom.sobreviventes ?? []).includes(id),
+      pontos: p.resultado.porJogador?.[id]?.pontos ?? 0,
+      chutes: undefined,
+    } : null,
+    restanteMs: ['escolhendoCodigo', 'chutandoBoom'].includes(p.fase) && p.prazo != null ? Math.max(0, p.prazo - agora) : null,
+  };
+}
+
+/** Mini-game da pergunta, como o celular de um jogador vê. */
+export function vistaMini(p, id, agora) {
+  const m = p.mini;
+  if (!m || p.desempate) return null;
+  const nome = (i) => p.jogador(i)?.nome ?? '';
+  const pessoa = (i) => ({ nome: nome(i), personagem: p.jogador(i)?.personagem, eu: i === id });
+  const r = p.fase === 'revelando' ? p.resultado?.mini : null;
+  const base = { tipo: m.tipo };
+  if (m.tipo === 'sumindo') return { ...base, sumidas: p.sumidas(agora) };
+  if (m.tipo === 'cegas') return { ...base, etapa: m.etapa };
+  if (m.tipo === 'equipes') {
+    const minha = m.equipes.findIndex((eq) => eq.includes(id));
+    return {
+      ...base, minha,
+      equipes: m.equipes.map((eq, k) => ({ membros: eq.map(pessoa), acertou: r ? r.equipes[k].acertou : null })),
+    };
+  }
+  if (m.tipo === 'derruba') return { ...base, lider: pessoa(m.lider), souLider: m.lider === id, liderAcertou: r ? r.liderAcertou : null };
+  if (m.tipo === 'dueloSurpresa') {
+    return {
+      ...base,
+      duelistas: m.ids.map(pessoa),
+      souDuelista: m.ids.includes(id),
+      meuPalpite: m.palpites[id] ? m.ids.indexOf(m.palpites[id]) : null,
+      podePalpitar: !m.ids.includes(id) && !m.palpites[id] && ['lendo', 'respondendo'].includes(p.fase) && Boolean(p.jogador(id)?.ativo),
+      palpites: Object.keys(m.palpites).length,
+      vencedor: r ? (r.vencedor ? nome(r.vencedor) : '') : null,
+    };
+  }
+  if (m.tipo === 'escudo') return { ...base, ganhou: r ? (r.ganhou ? nome(r.ganhou) : '') : null, ganhei: r ? r.ganhou === id : false };
+  if (m.tipo === 'coringa') return { ...base, quem: nome(m.quem), tema: m.tema ? TEMAS[m.tema] ?? m.tema : null };
+  return base;
+}

@@ -1,0 +1,287 @@
+[
+  {
+    "id": "or-anime-001",
+    "tipo": "ordenar",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, pelo início do mangá.",
+    "itens": [
+      "Dragon Ball",
+      "Os Cavaleiros do Zodíaco",
+      "Yu Yu Hakusho",
+      "Sailor Moon"
+    ],
+    "valores": [
+      "1984",
+      "1986",
+      "1990",
+      "1991"
+    ]
+  },
+  {
+    "id": "or-anime-002",
+    "tipo": "ordenar",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, pelo início do mangá.",
+    "itens": [
+      "Naruto",
+      "Death Note",
+      "Attack on Titan",
+      "Demon Slayer"
+    ],
+    "valores": [
+      "1999",
+      "2003",
+      "2009",
+      "2016"
+    ]
+  },
+  {
+    "id": "or-anime-003",
+    "tipo": "ordenar",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, pelo início do mangá.",
+    "itens": [
+      "One Piece",
+      "Naruto",
+      "Death Note",
+      "Jujutsu Kaisen"
+    ],
+    "valores": [
+      "1997",
+      "1999",
+      "2003",
+      "2018"
+    ]
+  },
+  {
+    "id": "or-anime-004",
+    "tipo": "ordenar",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, pela estreia do anime na TV.",
+    "itens": [
+      "Dragon Ball",
+      "Dragon Ball Z",
+      "Pokémon",
+      "Naruto"
+    ],
+    "valores": [
+      "1986",
+      "1989",
+      "1997",
+      "2002"
+    ]
+  },
+  {
+    "id": "or-anime-005",
+    "tipo": "ordenar",
+    "categoria": "anime",
+    "dificuldade": "dificil",
+    "enunciado": "Do mais antigo para o mais recente, pela estreia do anime na TV.",
+    "itens": [
+      "Os Cavaleiros do Zodíaco",
+      "Yu Yu Hakusho",
+      "Digimon Adventure",
+      "Fullmetal Alchemist Brotherhood"
+    ],
+    "valores": [
+      "1986",
+      "1992",
+      "1999",
+      "2009"
+    ]
+  },
+  {
+    "id": "or-anime-006",
+    "tipo": "ordenar",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, pelo lançamento do filme.",
+    "itens": [
+      "Meu Amigo Totoro",
+      "Serviço de Entregas da Kiki",
+      "Princesa Mononoke",
+      "A Viagem de Chihiro"
+    ],
+    "valores": [
+      "1988",
+      "1989",
+      "1997",
+      "2001"
+    ]
+  },
+  {
+    "id": "or-anime-007",
+    "tipo": "ordenar",
+    "categoria": "anime",
+    "dificuldade": "dificil",
+    "enunciado": "Do mais antigo para o mais recente, pelo lançamento do filme.",
+    "itens": [
+      "Princesa Mononoke",
+      "O Castelo Animado",
+      "Ponyo",
+      "Vidas ao Vento"
+    ],
+    "valores": [
+      "1997",
+      "2004",
+      "2008",
+      "2013"
+    ]
+  },
+  {
+    "id": "or-anime-008",
+    "tipo": "ordenar",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "enunciado": "Do que tem menos episódios para o que tem mais.",
+    "itens": [
+      "Cowboy Bebop",
+      "Death Note",
+      "Fullmetal Alchemist Brotherhood",
+      "Naruto clássico"
+    ],
+    "valores": [
+      "26 episódios",
+      "37 episódios",
+      "64 episódios",
+      "220 episódios"
+    ]
+  },
+  {
+    "id": "or-anime-009",
+    "tipo": "ordenar",
+    "categoria": "anime",
+    "dificuldade": "dificil",
+    "enunciado": "Do mais antigo para o mais recente, pelos jogos japoneses de Pokémon.",
+    "itens": [
+      "Red e Green",
+      "Gold e Silver",
+      "Ruby e Sapphire",
+      "X e Y"
+    ],
+    "valores": [
+      "1996",
+      "1999",
+      "2002",
+      "2013"
+    ]
+  },
+  {
+    "id": "or-anime-010",
+    "tipo": "ordenar",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "enunciado": "Na ordem em que acontecem em Dragon Ball Z.",
+    "itens": [
+      "Saga dos Saiyajins",
+      "Saga de Freeza",
+      "Saga de Cell",
+      "Saga de Majin Boo"
+    ],
+    "valores": [
+      "1ª saga",
+      "2ª saga",
+      "3ª saga",
+      "4ª saga"
+    ]
+  },
+  {
+    "id": "or-anime-011",
+    "tipo": "ordenar",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "enunciado": "Do rank ninja mais baixo para o mais alto, em Naruto.",
+    "itens": [
+      "Genin",
+      "Chunin",
+      "Jounin",
+      "Hokage"
+    ],
+    "valores": [
+      "1º degrau",
+      "2º degrau",
+      "3º degrau",
+      "4º degrau"
+    ]
+  },
+  {
+    "id": "or-anime-012",
+    "tipo": "ordenar",
+    "categoria": "anime",
+    "dificuldade": "dificil",
+    "enunciado": "Do mais antigo para o mais recente, pelo início do mangá.",
+    "itens": [
+      "Yu-Gi-Oh!",
+      "Hunter x Hunter",
+      "Bleach",
+      "My Hero Academia"
+    ],
+    "valores": [
+      "1996",
+      "1998",
+      "2001",
+      "2014"
+    ]
+  },
+  {
+    "id": "or-anime-013",
+    "tipo": "ordenar",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, pela estreia do anime na TV.",
+    "itens": [
+      "Sailor Moon",
+      "Neon Genesis Evangelion",
+      "Cowboy Bebop",
+      "Spy x Family"
+    ],
+    "valores": [
+      "1992",
+      "1995",
+      "1998",
+      "2022"
+    ]
+  },
+  {
+    "id": "or-anime-014",
+    "tipo": "ordenar",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, pela estreia do anime na TV.",
+    "itens": [
+      "Attack on Titan",
+      "Demon Slayer",
+      "Jujutsu Kaisen",
+      "Chainsaw Man"
+    ],
+    "valores": [
+      "2013",
+      "2019",
+      "2020",
+      "2022"
+    ]
+  },
+  {
+    "id": "or-anime-015",
+    "tipo": "ordenar",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, pela estreia do anime na TV.",
+    "itens": [
+      "Naruto",
+      "Death Note",
+      "One Punch Man",
+      "Demon Slayer"
+    ],
+    "valores": [
+      "2002",
+      "2006",
+      "2015",
+      "2019"
+    ]
+  }
+]

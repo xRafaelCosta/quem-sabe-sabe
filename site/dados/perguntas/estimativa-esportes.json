@@ -3,7 +3,7 @@
   "id": "es-esportes-001",
   "tipo": "estimativa",
   "categoria": "esportes",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos metros de comprimento tem um campo de futebol em jogos internacionais?",
   "resposta": 105,
   "unidade": "metros"
@@ -39,7 +39,7 @@
   "id": "es-esportes-005",
   "tipo": "estimativa",
   "categoria": "esportes",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "enunciado": "Quantos quilômetros de bicicleta tem a prova de Ironman?",
   "resposta": 180,
   "unidade": "km"
@@ -93,7 +93,7 @@
   "id": "es-esportes-011",
   "tipo": "estimativa",
   "categoria": "esportes",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "enunciado": "Quantos centímetros tem a largura do gol de futebol?",
   "resposta": 732,
   "unidade": "centímetros"

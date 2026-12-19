@@ -120,7 +120,7 @@
   "id": "es-tecnologia-014",
   "tipo": "estimativa",
   "categoria": "tecnologia",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos megabytes cabem num DVD de camada simples?",
   "resposta": 4700,
   "unidade": "megabytes"
@@ -219,7 +219,7 @@
   "id": "es-tecnologia-025",
   "tipo": "estimativa",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "enunciado": "Quantos minutos de música cabiam num CD no padrão original?",
   "resposta": 74,
   "unidade": "minutos"

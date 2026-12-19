@@ -22,7 +22,7 @@
   "id": "or-brasil-002",
   "tipo": "ordenar",
   "categoria": "brasil",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "enunciado": "Da cidade mais antiga para a mais nova, pela fundação.",
   "itens": [
    "Salvador",
@@ -41,7 +41,7 @@
   "id": "or-brasil-003",
   "tipo": "ordenar",
   "categoria": "brasil",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do maior para o menor estado em área.",
   "itens": [
    "Amazonas",
@@ -60,7 +60,7 @@
   "id": "or-brasil-004",
   "tipo": "ordenar",
   "categoria": "brasil",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do estado mais populoso para o menos populoso.",
   "itens": [
    "São Paulo",
@@ -136,7 +136,7 @@
   "id": "or-brasil-008",
   "tipo": "ordenar",
   "categoria": "brasil",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Do ponto mais alto para o mais baixo.",
   "itens": [
    "Pico da Neblina",
@@ -155,7 +155,7 @@
   "id": "or-brasil-009",
   "tipo": "ordenar",
   "categoria": "brasil",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Da cidade mais perto para a mais longe de São Paulo, em linha reta.",
   "itens": [
    "Rio de Janeiro",
@@ -193,7 +193,7 @@
   "id": "or-brasil-011",
   "tipo": "ordenar",
   "categoria": "brasil",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "enunciado": "Do livro mais antigo para o mais recente.",
   "itens": [
    "Dom Casmurro",
@@ -250,7 +250,7 @@
   "id": "or-brasil-014",
   "tipo": "ordenar",
   "categoria": "brasil",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do maior para o menor bioma em área.",
   "itens": [
    "Amazônia",
@@ -307,7 +307,7 @@
   "id": "or-brasil-017",
   "tipo": "ordenar",
   "categoria": "brasil",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do primeiro para o último feriado do ano.",
   "itens": [
    "Tiradentes",
@@ -402,7 +402,7 @@
   "id": "or-brasil-022",
   "tipo": "ordenar",
   "categoria": "brasil",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "enunciado": "Do mais antigo para o mais recente.",
   "itens": [
    "Inconfidência Mineira",
@@ -421,7 +421,7 @@
   "id": "or-brasil-023",
   "tipo": "ordenar",
   "categoria": "brasil",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Da maior para a menor ilha em área.",
   "itens": [
    "Ilha de Marajó",
@@ -440,7 +440,7 @@
   "id": "or-brasil-024",
   "tipo": "ordenar",
   "categoria": "brasil",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Da cidade mais antiga para a mais nova, pela fundação.",
   "itens": [
    "Teresina",
@@ -497,7 +497,7 @@
   "id": "or-brasil-027",
   "tipo": "ordenar",
   "categoria": "brasil",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Da região com mais para a com menos estados.",
   "itens": [
    "Nordeste",
@@ -554,7 +554,7 @@
   "id": "or-brasil-030",
   "tipo": "ordenar",
   "categoria": "brasil",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do mais antigo para o mais recente.",
   "itens": [
    "Primeira TV do Brasil",

@@ -51,7 +51,7 @@
     "id": "vf-biblia-007",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "afirmacao": "O rei Salomão construiu o Templo em Jerusalém.",
     "verdadeiro": true
   },
@@ -75,7 +75,7 @@
     "id": "vf-biblia-010",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "afirmacao": "Daniel passou uma noite na cova dos leões sem sofrer dano.",
     "verdadeiro": true
   },
@@ -91,7 +91,7 @@
     "id": "vf-biblia-012",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "afirmacao": "Jesus transformou água em vinho numa festa de casamento em Caná.",
     "verdadeiro": true
   },
@@ -99,7 +99,7 @@
     "id": "vf-biblia-013",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "afirmacao": "O apóstolo Paulo também era chamado de Saulo.",
     "verdadeiro": true
   },
@@ -115,7 +115,7 @@
     "id": "vf-biblia-015",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "afirmacao": "O livro de Salmos reúne 150 salmos.",
     "verdadeiro": true
   },
@@ -163,7 +163,7 @@
     "id": "vf-biblia-021",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "afirmacao": "As muralhas de Jericó caíram depois que o povo deu voltas ao redor da cidade.",
     "verdadeiro": true
   },
@@ -171,7 +171,7 @@
     "id": "vf-biblia-022",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "afirmacao": "Rute era viúva e foi viver em Belém com a sogra Noemi.",
     "verdadeiro": true
   },
@@ -187,7 +187,7 @@
     "id": "vf-biblia-024",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "afirmacao": "Noé tinha três filhos: Sem, Cam e Jafé.",
     "verdadeiro": true
   },
@@ -195,7 +195,7 @@
     "id": "vf-biblia-025",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "afirmacao": "Jesus passou a infância em Nazaré, na Galileia.",
     "verdadeiro": true
   },
@@ -203,7 +203,7 @@
     "id": "vf-biblia-026",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "afirmacao": "Moisés abriu o mar Vermelho com uma espada.",
     "verdadeiro": false,
     "explicacao": "Ele estendeu a mão sobre o mar, por ordem de Deus."
@@ -230,7 +230,7 @@
     "id": "vf-biblia-029",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "afirmacao": "Judas traiu Jesus por quinze moedas de prata.",
     "verdadeiro": false,
     "explicacao": "Foram trinta moedas de prata."
@@ -248,7 +248,7 @@
     "id": "vf-biblia-031",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "afirmacao": "Abraão era filho de Noé.",
     "verdadeiro": false,
     "explicacao": "Abraão era descendente de Sem, filho de Noé, muitas gerações depois."
@@ -257,7 +257,7 @@
     "id": "vf-biblia-032",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "facil",
+    "dificuldade": "media",
     "afirmacao": "Moisés recebeu os Dez Mandamentos no monte Carmelo.",
     "verdadeiro": false,
     "explicacao": "Foi no monte Sinai."
@@ -266,7 +266,7 @@
     "id": "vf-biblia-033",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "afirmacao": "Caim era o irmão mais novo de Abel.",
     "verdadeiro": false,
     "explicacao": "Caim era o mais velho."
@@ -275,7 +275,7 @@
     "id": "vf-biblia-034",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "afirmacao": "Salomão foi o primeiro rei de Israel.",
     "verdadeiro": false,
     "explicacao": "O primeiro rei foi Saul."
@@ -302,7 +302,7 @@
     "id": "vf-biblia-037",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "afirmacao": "Os magos levaram ouro, prata e mirra a Jesus.",
     "verdadeiro": false,
     "explicacao": "Levaram ouro, incenso e mirra."
@@ -320,7 +320,7 @@
     "id": "vf-biblia-039",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "afirmacao": "Êxodo é o terceiro livro da Bíblia.",
     "verdadeiro": false,
     "explicacao": "Êxodo é o segundo, depois de Gênesis."
@@ -329,7 +329,7 @@
     "id": "vf-biblia-040",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "afirmacao": "A cidade de Nínive, para onde Jonas foi enviado, ficava no Egito.",
     "verdadeiro": false,
     "explicacao": "Nínive ficava na Assíria."
@@ -365,7 +365,7 @@
     "id": "vf-biblia-044",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "facil",
+    "dificuldade": "media",
     "afirmacao": "Josué liderou o povo na saída do Egito.",
     "verdadeiro": false,
     "explicacao": "Quem liderou a saída foi Moisés."
@@ -392,7 +392,7 @@
     "id": "vf-biblia-047",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "afirmacao": "Jacó e Esaú eram filhos de Abraão.",
     "verdadeiro": false,
     "explicacao": "Eram filhos de Isaque e netos de Abraão."
@@ -401,7 +401,7 @@
     "id": "vf-biblia-048",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "facil",
+    "dificuldade": "media",
     "afirmacao": "João Batista batizava no rio Nilo.",
     "verdadeiro": false,
     "explicacao": "Ele batizava no rio Jordão."
@@ -410,7 +410,7 @@
     "id": "vf-biblia-049",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "facil",
+    "dificuldade": "media",
     "afirmacao": "Jesus alimentou a multidão com dez pães e dois peixes.",
     "verdadeiro": false,
     "explicacao": "Foram cinco pães e dois peixes."
@@ -419,9 +419,476 @@
     "id": "vf-biblia-050",
     "tipo": "vf",
     "categoria": "biblia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "afirmacao": "Sara era a esposa de Isaque.",
     "verdadeiro": false,
     "explicacao": "Sara era mãe de Isaque; a esposa dele era Rebeca."
+  },
+  {
+    "id": "vf-biblia-051",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Enoque foi levado por Deus sem passar pela morte.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-052",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Melquisedeque era rei de Salém e sacerdote do Deus Altíssimo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-053",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Obadias é o menor livro do Antigo Testamento.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-054",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "O Salmo 119 é o capítulo mais longo da Bíblia.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-055",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "O Evangelho de Lucas e o livro de Atos foram dirigidos a Teófilo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-056",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Rute e Ester são os únicos livros da Bíblia com nome de mulher.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-057",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Josias começou a reinar sobre Judá ainda criança, aos oito anos.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-058",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Eliseu foi o sucessor do profeta Elias.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-059",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "O comandante Naamã foi curado da lepra ao mergulhar sete vezes no Jordão.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-060",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Barnabé acompanhou Paulo na primeira viagem missionária.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-061",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Lídia, que ouviu Paulo em Filipos, vendia tecidos de púrpura.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-062",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Beltessazar era o nome babilônico dado a Daniel.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-063",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Zípora era a esposa de Moisés.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-064",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Rute, bisavó de Davi, era moabita.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-065",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Josué e Calebe foram os espias que confiaram que Israel venceria em Canaã.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-066",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Lázaro já estava no túmulo havia quatro dias quando Jesus o ressuscitou.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-067",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Mateus e Lucas registram genealogias de Jesus.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-068",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Jonas tentou fugir de Deus embarcando num navio para Társis.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-069",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Abraão tinha cem anos quando nasceu Isaque.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-070",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Estêvão foi o primeiro mártir cristão registrado no livro de Atos.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-071",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Matusalém foi o pai de Enoque.",
+    "verdadeiro": false,
+    "explicacao": "Ao contrário: Enoque era o pai de Matusalém."
+  },
+  {
+    "id": "vf-biblia-072",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Abraão tinha 75 anos quando nasceu Isaque.",
+    "verdadeiro": false,
+    "explicacao": "Tinha cem anos; os 75 eram a idade em que saiu de Harã."
+  },
+  {
+    "id": "vf-biblia-073",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "O Salmo 23 é o capítulo mais longo da Bíblia.",
+    "verdadeiro": false,
+    "explicacao": "O mais longo é o Salmo 119; o Salmo 23 é curto."
+  },
+  {
+    "id": "vf-biblia-074",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Jetro, que aconselhou Moisés, era seu irmão.",
+    "verdadeiro": false,
+    "explicacao": "Jetro era sogro de Moisés."
+  },
+  {
+    "id": "vf-biblia-075",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Gideão foi o primeiro juiz de Israel.",
+    "verdadeiro": false,
+    "explicacao": "O primeiro juiz citado em Juízes é Otniel."
+  },
+  {
+    "id": "vf-biblia-076",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Dos dez leprosos curados por Jesus, todos voltaram para agradecer.",
+    "verdadeiro": false,
+    "explicacao": "Apenas um voltou, e era samaritano."
+  },
+  {
+    "id": "vf-biblia-077",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Lázaro ficou três dias no túmulo antes de ser ressuscitado.",
+    "verdadeiro": false,
+    "explicacao": "Eram quatro dias, segundo João 11."
+  },
+  {
+    "id": "vf-biblia-078",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Mateus escreveu o Evangelho mais curto.",
+    "verdadeiro": false,
+    "explicacao": "O Evangelho mais curto é o de Marcos."
+  },
+  {
+    "id": "vf-biblia-079",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "O apóstolo Pedro escreveu o livro de Apocalipse.",
+    "verdadeiro": false,
+    "explicacao": "O Apocalipse foi escrito por João."
+  },
+  {
+    "id": "vf-biblia-080",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "O profeta Amós era sacerdote no Templo de Jerusalém.",
+    "verdadeiro": false,
+    "explicacao": "Amós era pastor e cultivador de sicômoros, em Tecoa."
+  },
+  {
+    "id": "vf-biblia-081",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "A mão que escreveu na parede apareceu diante do rei Dario.",
+    "verdadeiro": false,
+    "explicacao": "Foi diante de Belsazar, em Daniel 5."
+  },
+  {
+    "id": "vf-biblia-082",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Estêvão era um dos doze apóstolos escolhidos por Jesus.",
+    "verdadeiro": false,
+    "explicacao": "Estêvão foi escolhido depois, para servir a igreja em Jerusalém."
+  },
+  {
+    "id": "vf-biblia-083",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Barrabás foi crucificado ao lado de Jesus.",
+    "verdadeiro": false,
+    "explicacao": "Barrabás foi solto no lugar de Jesus."
+  },
+  {
+    "id": "vf-biblia-084",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Caifás era o governador romano da Judeia.",
+    "verdadeiro": false,
+    "explicacao": "Caifás era sumo sacerdote; o governador era Pilatos."
+  },
+  {
+    "id": "vf-biblia-085",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Zaqueu era cobrador de impostos em Cafarnaum.",
+    "verdadeiro": false,
+    "explicacao": "Zaqueu vivia em Jericó."
+  },
+  {
+    "id": "vf-biblia-086",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Elias foi sucedido pelo profeta Isaías.",
+    "verdadeiro": false,
+    "explicacao": "O sucessor de Elias foi Eliseu."
+  },
+  {
+    "id": "vf-biblia-087",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Roboão foi o pai do rei Salomão.",
+    "verdadeiro": false,
+    "explicacao": "Roboão era filho de Salomão."
+  },
+  {
+    "id": "vf-biblia-088",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Nabucodonosor era rei da Pérsia.",
+    "verdadeiro": false,
+    "explicacao": "Nabucodonosor era rei da Babilônia."
+  },
+  {
+    "id": "vf-biblia-089",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Barnabé foi escolhido para ocupar o lugar de Judas entre os apóstolos.",
+    "verdadeiro": false,
+    "explicacao": "Quem foi escolhido foi Matias."
+  },
+  {
+    "id": "vf-biblia-090",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Tito recebeu duas cartas de Paulo no Novo Testamento.",
+    "verdadeiro": false,
+    "explicacao": "Tito recebeu uma carta; as duas cartas foram para Timóteo."
+  },
+  {
+    "id": "vf-biblia-091",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Ismael era filho de Abraão e de Hagar.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-092",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Eli foi o sacerdote que criou o menino Samuel.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-093",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Golias era um guerreiro filisteu.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-094",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Neemias reconstruiu os muros de Jerusalém.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-095",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Na parábola das dez virgens, cinco eram prudentes e cinco eram insensatas.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-096",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "O Novo Testamento tem vinte e sete livros.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-097",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Malaquias é o último livro do Antigo Testamento.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-098",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Jeremias é conhecido como o profeta chorão.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-099",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "O Sermão do Monte está no Evangelho de João.",
+    "verdadeiro": false,
+    "explicacao": "Está no Evangelho de Mateus, capítulos 5 a 7."
+  },
+  {
+    "id": "vf-biblia-100",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Daniel foi lançado na fornalha ardente por Nabucodonosor.",
+    "verdadeiro": false,
+    "explicacao": "A fornalha foi para Sadraque, Mesaque e Abede-Nego."
+  },
+  {
+    "id": "vf-biblia-101",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "O livro de Josué faz parte do Pentateuco.",
+    "verdadeiro": false,
+    "explicacao": "O Pentateuco vai de Gênesis a Deuteronômio."
+  },
+  {
+    "id": "vf-biblia-102",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Noemi era a nora de Rute.",
+    "verdadeiro": false,
+    "explicacao": "Noemi era a sogra de Rute."
+  },
+  {
+    "id": "vf-biblia-103",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Samuel foi o primeiro rei de Israel.",
+    "verdadeiro": false,
+    "explicacao": "O primeiro rei foi Saul; Samuel era profeta e juiz."
+  },
+  {
+    "id": "vf-biblia-104",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Eclesiastes é um dos livros do Novo Testamento.",
+    "verdadeiro": false,
+    "explicacao": "Eclesiastes pertence ao Antigo Testamento."
+  },
+  {
+    "id": "vf-biblia-105",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "O Evangelho de João é o primeiro livro do Novo Testamento.",
+    "verdadeiro": false,
+    "explicacao": "O primeiro livro do Novo Testamento é Mateus."
   }
 ]

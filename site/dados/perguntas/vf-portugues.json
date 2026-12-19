@@ -1,513 +1,980 @@
 [
- {
-  "id": "vf-portugues-001",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "Estar com a corda toda significa estar muito animado.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-002",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "afirmacao": "Matar a charada significa descobrir a solução de um enigma.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-003",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "O feminino de padrasto é padrastra.",
-  "verdadeiro": false,
-  "explicacao": "O feminino de padrasto é madrasta."
- },
- {
-  "id": "vf-portugues-004",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "Paquerar é o mesmo que flertar.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-005",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "A palavra sol tem duas sílabas.",
-  "verdadeiro": false,
-  "explicacao": "Sol tem uma sílaba só."
- },
- {
-  "id": "vf-portugues-006",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "afirmacao": "O escritor Eça de Queirós era brasileiro.",
-  "verdadeiro": false,
-  "explicacao": "Eça de Queirós era português."
- },
- {
-  "id": "vf-portugues-007",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "Dar com a língua nos dentes significa revelar um segredo.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-008",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "O plural de mão é mãos.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-009",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "afirmacao": "A palavra tomate vem do tupi.",
-  "verdadeiro": false,
-  "explicacao": "Tomate vem do náuatle, língua dos astecas."
- },
- {
-  "id": "vf-portugues-010",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "afirmacao": "A palavra lâmpada é paroxítona.",
-  "verdadeiro": false,
-  "explicacao": "Lâmpada é proparoxítona: a sílaba mais forte é a antepenúltima."
- },
- {
-  "id": "vf-portugues-011",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "Ter sangue frio significa manter a calma em situações difíceis.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-012",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "Dar a volta por cima significa desistir.",
-  "verdadeiro": false,
-  "explicacao": "Dar a volta por cima significa superar uma dificuldade."
- },
- {
-  "id": "vf-portugues-013",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "afirmacao": "O feminino de frade é freira.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-014",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "A palavra bonito é um verbo.",
-  "verdadeiro": false,
-  "explicacao": "Bonito é um adjetivo."
- },
- {
-  "id": "vf-portugues-015",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "Cutucar onça com vara curta significa provocar alguém perigoso.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-016",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "Pisar na bola significa acertar em cheio.",
-  "verdadeiro": false,
-  "explicacao": "Pisar na bola significa errar ou decepcionar."
- },
- {
-  "id": "vf-portugues-017",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "Sinônimos são palavras de sentido parecido.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-018",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "afirmacao": "A palavra cadê vem da expressão que é de.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-019",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "afirmacao": "Carlos Drummond de Andrade era poeta gaúcho.",
-  "verdadeiro": false,
-  "explicacao": "Drummond nasceu em Itabira, Minas Gerais."
- },
- {
-  "id": "vf-portugues-020",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "O antônimo de alto é largo.",
-  "verdadeiro": false,
-  "explicacao": "O antônimo de alto é baixo."
- },
- {
-  "id": "vf-portugues-021",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "Pegar no pé de alguém significa insistir e incomodar.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-022",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "afirmacao": "Um elefante branco é algo caro e inútil.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-023",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "Ficar de molho significa descansar, em geral por motivo de saúde.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-024",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "Abrir mão de algo significa agarrar com força.",
-  "verdadeiro": false,
-  "explicacao": "Abrir mão significa desistir ou renunciar."
- },
- {
-  "id": "vf-portugues-025",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "Pé-frio é a pessoa que dá sorte.",
-  "verdadeiro": false,
-  "explicacao": "Pé-frio é a pessoa que dá azar."
- },
- {
-  "id": "vf-portugues-026",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "Substantivo é a palavra que dá nome a seres e coisas.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-027",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "afirmacao": "A palavra você veio de vossa mercê.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-028",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "O feminino de rei é reina.",
-  "verdadeiro": false,
-  "explicacao": "O feminino de rei é rainha."
- },
- {
-  "id": "vf-portugues-029",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "Feliz e triste são sinônimos.",
-  "verdadeiro": false,
-  "explicacao": "Feliz e triste são antônimos."
- },
- {
-  "id": "vf-portugues-030",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "O plural de mal é males.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-031",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "A palavra correr é um substantivo.",
-  "verdadeiro": false,
-  "explicacao": "Correr é um verbo."
- },
- {
-  "id": "vf-portugues-032",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "Meter a colher significa cozinhar.",
-  "verdadeiro": false,
-  "explicacao": "Meter a colher é se intrometer na conversa dos outros."
- },
- {
-  "id": "vf-portugues-033",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "A gíria tá ligado quer dizer está entendendo.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-034",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "Colocar lenha na fogueira significa piorar uma situação.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-035",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "Choro de crocodilo é um choro falso.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-036",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "A palavra quarentena vem do número quarenta.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-037",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "afirmacao": "A palavra sorvete vem do alemão.",
-  "verdadeiro": false,
-  "explicacao": "Sorvete vem do árabe, passando pelo italiano."
- },
- {
-  "id": "vf-portugues-038",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "A palavra ontem é um advérbio de lugar.",
-  "verdadeiro": false,
-  "explicacao": "Ontem é um advérbio de tempo."
- },
- {
-  "id": "vf-portugues-039",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "Tirar o corpo fora significa fazer exercício.",
-  "verdadeiro": false,
-  "explicacao": "Tirar o corpo fora significa fugir de uma responsabilidade."
- },
- {
-  "id": "vf-portugues-040",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "O feminino de herói é heroa.",
-  "verdadeiro": false,
-  "explicacao": "O feminino de herói é heroína."
- },
- {
-  "id": "vf-portugues-041",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "Rodar a baiana significa viajar para a Bahia.",
-  "verdadeiro": false,
-  "explicacao": "Rodar a baiana é fazer um escândalo."
- },
- {
-  "id": "vf-portugues-042",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "Morrer na praia significa fracassar quase no fim.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-043",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "Fazer uma vaquinha significa juntar dinheiro entre várias pessoas.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-044",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "O feminino de bode é cabra.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-045",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "Antônimos são palavras de sentido oposto.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-046",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "Pagar mico significa ganhar dinheiro.",
-  "verdadeiro": false,
-  "explicacao": "Pagar mico significa passar vergonha."
- },
- {
-  "id": "vf-portugues-047",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "Dar bobeira significa agir com muita atenção.",
-  "verdadeiro": false,
-  "explicacao": "Dar bobeira significa descuidar-se."
- },
- {
-  "id": "vf-portugues-048",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "A palavra futebol vem do espanhol.",
-  "verdadeiro": false,
-  "explicacao": "Futebol vem do inglês football."
- },
- {
-  "id": "vf-portugues-049",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "afirmacao": "A palavra biscoito vem de uma expressão que significa cozido duas vezes.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-050",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "Estar por um triz significa estar muito perto de acontecer.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-051",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "A palavra rapidamente é um adjetivo.",
-  "verdadeiro": false,
-  "explicacao": "Rapidamente é um advérbio."
- },
- {
-  "id": "vf-portugues-052",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "Estar nas nuvens significa estar muito cansado.",
-  "verdadeiro": false,
-  "explicacao": "Estar nas nuvens significa estar distraído."
- },
- {
-  "id": "vf-portugues-053",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "Fernando Pessoa era um poeta brasileiro.",
-  "verdadeiro": false,
-  "explicacao": "Fernando Pessoa era português."
- },
- {
-  "id": "vf-portugues-054",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "A palavra casa tem três sílabas.",
-  "verdadeiro": false,
-  "explicacao": "Casa tem duas sílabas."
- },
- {
-  "id": "vf-portugues-055",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "Pôr a mão no fogo por alguém significa desconfiar dele.",
-  "verdadeiro": false,
-  "explicacao": "Significa garantir que a pessoa é confiável."
- },
- {
-  "id": "vf-portugues-056",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "Cara de pau é uma pessoa muito tímida.",
-  "verdadeiro": false,
-  "explicacao": "Cara de pau é uma pessoa descarada."
- },
- {
-  "id": "vf-portugues-057",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "dificil",
-  "afirmacao": "O feminino de réu é ré.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-058",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "Dar o braço a torcer significa admitir que errou.",
-  "verdadeiro": true
- },
- {
-  "id": "vf-portugues-059",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "media",
-  "afirmacao": "Fazer vista grossa significa enxergar mal.",
-  "verdadeiro": false,
-  "explicacao": "Fazer vista grossa é fingir que não vê um erro."
- },
- {
-  "id": "vf-portugues-060",
-  "tipo": "vf",
-  "categoria": "portugues",
-  "dificuldade": "facil",
-  "afirmacao": "O feminino de poeta é poetisa.",
-  "verdadeiro": true
- }
+  {
+    "id": "vf-portugues-001",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Estar com a corda toda significa estar muito animado.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-002",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Matar a charada significa descobrir a solução de um enigma.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-003",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "O feminino de padrasto é padrastra.",
+    "verdadeiro": false,
+    "explicacao": "O feminino de padrasto é madrasta."
+  },
+  {
+    "id": "vf-portugues-004",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Paquerar é o mesmo que flertar.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-005",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "A palavra sol tem duas sílabas.",
+    "verdadeiro": false,
+    "explicacao": "Sol tem uma sílaba só."
+  },
+  {
+    "id": "vf-portugues-006",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "O escritor Eça de Queirós era brasileiro.",
+    "verdadeiro": false,
+    "explicacao": "Eça de Queirós era português."
+  },
+  {
+    "id": "vf-portugues-007",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Dar com a língua nos dentes significa revelar um segredo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-008",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "O plural de mão é mãos.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-009",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "A palavra tomate vem do tupi.",
+    "verdadeiro": false,
+    "explicacao": "Tomate vem do náuatle, língua dos astecas."
+  },
+  {
+    "id": "vf-portugues-010",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra lâmpada é paroxítona.",
+    "verdadeiro": false,
+    "explicacao": "Lâmpada é proparoxítona: a sílaba mais forte é a antepenúltima."
+  },
+  {
+    "id": "vf-portugues-011",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Ter sangue frio significa manter a calma em situações difíceis.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-012",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Dar a volta por cima significa desistir.",
+    "verdadeiro": false,
+    "explicacao": "Dar a volta por cima significa superar uma dificuldade."
+  },
+  {
+    "id": "vf-portugues-013",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "O feminino de frade é freira.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-014",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "A palavra bonito é um verbo.",
+    "verdadeiro": false,
+    "explicacao": "Bonito é um adjetivo."
+  },
+  {
+    "id": "vf-portugues-015",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Cutucar onça com vara curta significa provocar alguém perigoso.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-016",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Pisar na bola significa acertar em cheio.",
+    "verdadeiro": false,
+    "explicacao": "Pisar na bola significa errar ou decepcionar."
+  },
+  {
+    "id": "vf-portugues-017",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Sinônimos são palavras de sentido parecido.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-018",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "A palavra cadê vem da expressão que é de.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-019",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Carlos Drummond de Andrade era poeta gaúcho.",
+    "verdadeiro": false,
+    "explicacao": "Drummond nasceu em Itabira, Minas Gerais."
+  },
+  {
+    "id": "vf-portugues-020",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "O antônimo de alto é largo.",
+    "verdadeiro": false,
+    "explicacao": "O antônimo de alto é baixo."
+  },
+  {
+    "id": "vf-portugues-021",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Pegar no pé de alguém significa insistir e incomodar.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-022",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Um elefante branco é algo caro e inútil.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-023",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Ficar de molho significa descansar, em geral por motivo de saúde.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-024",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Abrir mão de algo significa agarrar com força.",
+    "verdadeiro": false,
+    "explicacao": "Abrir mão significa desistir ou renunciar."
+  },
+  {
+    "id": "vf-portugues-025",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Pé-frio é a pessoa que dá sorte.",
+    "verdadeiro": false,
+    "explicacao": "Pé-frio é a pessoa que dá azar."
+  },
+  {
+    "id": "vf-portugues-026",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Substantivo é a palavra que dá nome a seres e coisas.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-027",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "A palavra você veio de vossa mercê.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-028",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "O feminino de rei é reina.",
+    "verdadeiro": false,
+    "explicacao": "O feminino de rei é rainha."
+  },
+  {
+    "id": "vf-portugues-029",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Feliz e triste são sinônimos.",
+    "verdadeiro": false,
+    "explicacao": "Feliz e triste são antônimos."
+  },
+  {
+    "id": "vf-portugues-030",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "O plural de mal é males.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-031",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "A palavra correr é um substantivo.",
+    "verdadeiro": false,
+    "explicacao": "Correr é um verbo."
+  },
+  {
+    "id": "vf-portugues-032",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Meter a colher significa cozinhar.",
+    "verdadeiro": false,
+    "explicacao": "Meter a colher é se intrometer na conversa dos outros."
+  },
+  {
+    "id": "vf-portugues-033",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "A gíria tá ligado quer dizer está entendendo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-034",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Colocar lenha na fogueira significa piorar uma situação.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-035",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Choro de crocodilo é um choro falso.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-036",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "A palavra quarentena vem do número quarenta.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-037",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "A palavra sorvete vem do alemão.",
+    "verdadeiro": false,
+    "explicacao": "Sorvete vem do árabe, passando pelo italiano."
+  },
+  {
+    "id": "vf-portugues-038",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "A palavra ontem é um advérbio de lugar.",
+    "verdadeiro": false,
+    "explicacao": "Ontem é um advérbio de tempo."
+  },
+  {
+    "id": "vf-portugues-039",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Tirar o corpo fora significa fazer exercício.",
+    "verdadeiro": false,
+    "explicacao": "Tirar o corpo fora significa fugir de uma responsabilidade."
+  },
+  {
+    "id": "vf-portugues-040",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "O feminino de herói é heroa.",
+    "verdadeiro": false,
+    "explicacao": "O feminino de herói é heroína."
+  },
+  {
+    "id": "vf-portugues-041",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Rodar a baiana significa viajar para a Bahia.",
+    "verdadeiro": false,
+    "explicacao": "Rodar a baiana é fazer um escândalo."
+  },
+  {
+    "id": "vf-portugues-042",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Morrer na praia significa fracassar quase no fim.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-043",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Fazer uma vaquinha significa juntar dinheiro entre várias pessoas.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-044",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "O feminino de bode é cabra.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-045",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Antônimos são palavras de sentido oposto.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-046",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Pagar mico significa ganhar dinheiro.",
+    "verdadeiro": false,
+    "explicacao": "Pagar mico significa passar vergonha."
+  },
+  {
+    "id": "vf-portugues-047",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Dar bobeira significa agir com muita atenção.",
+    "verdadeiro": false,
+    "explicacao": "Dar bobeira significa descuidar-se."
+  },
+  {
+    "id": "vf-portugues-048",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "A palavra futebol vem do espanhol.",
+    "verdadeiro": false,
+    "explicacao": "Futebol vem do inglês football."
+  },
+  {
+    "id": "vf-portugues-049",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "A palavra biscoito vem de uma expressão que significa cozido duas vezes.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-050",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Estar por um triz significa estar muito perto de acontecer.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-051",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "A palavra rapidamente é um adjetivo.",
+    "verdadeiro": false,
+    "explicacao": "Rapidamente é um advérbio."
+  },
+  {
+    "id": "vf-portugues-052",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Estar nas nuvens significa estar muito cansado.",
+    "verdadeiro": false,
+    "explicacao": "Estar nas nuvens significa estar distraído."
+  },
+  {
+    "id": "vf-portugues-053",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Fernando Pessoa era um poeta brasileiro.",
+    "verdadeiro": false,
+    "explicacao": "Fernando Pessoa era português."
+  },
+  {
+    "id": "vf-portugues-054",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "A palavra casa tem três sílabas.",
+    "verdadeiro": false,
+    "explicacao": "Casa tem duas sílabas."
+  },
+  {
+    "id": "vf-portugues-055",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Pôr a mão no fogo por alguém significa desconfiar dele.",
+    "verdadeiro": false,
+    "explicacao": "Significa garantir que a pessoa é confiável."
+  },
+  {
+    "id": "vf-portugues-056",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Cara de pau é uma pessoa muito tímida.",
+    "verdadeiro": false,
+    "explicacao": "Cara de pau é uma pessoa descarada."
+  },
+  {
+    "id": "vf-portugues-057",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "O feminino de réu é ré.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-058",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Dar o braço a torcer significa admitir que errou.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-059",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "Fazer vista grossa significa enxergar mal.",
+    "verdadeiro": false,
+    "explicacao": "Fazer vista grossa é fingir que não vê um erro."
+  },
+  {
+    "id": "vf-portugues-060",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "facil",
+    "afirmacao": "O feminino de poeta é poetisa.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-061",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra antissocial se escreve com hífen: anti-social.",
+    "verdadeiro": false,
+    "explicacao": "Antes de s, o prefixo anti não leva hífen e o s dobra: antissocial."
+  },
+  {
+    "id": "vf-portugues-062",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A frase Haviam muitas pessoas na fila está de acordo com a norma culta.",
+    "verdadeiro": false,
+    "explicacao": "O verbo haver, no sentido de existir, é impessoal: Havia muitas pessoas."
+  },
+  {
+    "id": "vf-portugues-063",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Matilha é o coletivo de cães.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-064",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra salário vem de uma palavra que significa ouro.",
+    "verdadeiro": false,
+    "explicacao": "Salário se liga a sal, usado antigamente como pagamento."
+  },
+  {
+    "id": "vf-portugues-065",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Infligir significa desrespeitar uma lei.",
+    "verdadeiro": false,
+    "explicacao": "Desrespeitar é infringir; infligir é aplicar uma pena ou castigo."
+  },
+  {
+    "id": "vf-portugues-066",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Em Dom Casmurro, o narrador é Bento Santiago, o Bentinho.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-067",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "O Visconde de Sabugosa, de Monteiro Lobato, é feito de sabugo de milho.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-068",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Corpo docente é o conjunto de professores de uma escola.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-069",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Dom Casmurro foi escrito por José de Alencar.",
+    "verdadeiro": false,
+    "explicacao": "Dom Casmurro é de Machado de Assis."
+  },
+  {
+    "id": "vf-portugues-070",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Os Lusíadas, de Camões, foram escritos em versos decassílabos.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-071",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra salário tem origem ligada ao sal.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-072",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "O romance Vidas Secas foi escrito por Jorge Amado.",
+    "verdadeiro": false,
+    "explicacao": "Vidas Secas é de Graciliano Ramos."
+  },
+  {
+    "id": "vf-portugues-073",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra micro-ondas se escreve sem hífen: microondas.",
+    "verdadeiro": false,
+    "explicacao": "O hífen se mantém: micro-ondas, pois o prefixo termina em o e a palavra seguinte começa com o."
+  },
+  {
+    "id": "vf-portugues-074",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "A palavra pipoca vem do inglês.",
+    "verdadeiro": false,
+    "explicacao": "Pipoca vem do tupi."
+  },
+  {
+    "id": "vf-portugues-075",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra boicote vem do sobrenome de um administrador de terras irlandês.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-076",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra heroico ainda leva acento agudo no o, depois do Acordo.",
+    "verdadeiro": false,
+    "explicacao": "Desde o Acordo Ortográfico, escreve-se heroico, sem acento."
+  },
+  {
+    "id": "vf-portugues-077",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "O plural de álcool é álcoois.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-078",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Esdrúxulo significa estranho, extravagante.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-079",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Morte e Vida Severina é uma obra de João Cabral de Melo Neto.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-080",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "A Semana de Arte Moderna, de 1922, aconteceu no Rio de Janeiro.",
+    "verdadeiro": false,
+    "explicacao": "Ela aconteceu em São Paulo."
+  },
+  {
+    "id": "vf-portugues-081",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra ideia não tem acento desde o Acordo Ortográfico.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-082",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Eça de Queirós é o autor de Os Lusíadas.",
+    "verdadeiro": false,
+    "explicacao": "Os Lusíadas é de Camões; Eça escreveu O Primo Basílio."
+  },
+  {
+    "id": "vf-portugues-083",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Em ele aspira ao cargo, o verbo aspirar é transitivo indireto.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-084",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Tampouco se escreve tão pouco quando quer dizer também não.",
+    "verdadeiro": false,
+    "explicacao": "No sentido de também não, escreve-se tampouco, junto."
+  },
+  {
+    "id": "vf-portugues-085",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Uma explicação sucinta é uma explicação longa e detalhada.",
+    "verdadeiro": false,
+    "explicacao": "Sucinto é breve, resumido."
+  },
+  {
+    "id": "vf-portugues-086",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Fernando Pessoa criou heterônimos, como Álvaro de Campos.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-087",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Chamar de pé da mesa a parte que sustenta o tampo é um caso de catacrese.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-088",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Ratificar significa corrigir um erro.",
+    "verdadeiro": false,
+    "explicacao": "Ratificar é confirmar; corrigir é retificar."
+  },
+  {
+    "id": "vf-portugues-089",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Iracema, de José de Alencar, é anagrama de América.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-090",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Oswald de Andrade escreveu o Manifesto Antropófago.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-091",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra dó, no sentido de pena, é feminina.",
+    "verdadeiro": false,
+    "explicacao": "Diz-se o dó: é palavra masculina."
+  },
+  {
+    "id": "vf-portugues-092",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Descriminar significa tratar alguém com preconceito.",
+    "verdadeiro": false,
+    "explicacao": "Isso é discriminar. Descriminar é tirar o caráter de crime."
+  },
+  {
+    "id": "vf-portugues-093",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Os Sertões é um romance de José de Alencar.",
+    "verdadeiro": false,
+    "explicacao": "Os Sertões é de Euclides da Cunha e trata da Guerra de Canudos."
+  },
+  {
+    "id": "vf-portugues-094",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "O poema O Navio Negreiro é de Gonçalves Dias.",
+    "verdadeiro": false,
+    "explicacao": "O Navio Negreiro é de Castro Alves."
+  },
+  {
+    "id": "vf-portugues-095",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "O escritor Graciliano Ramos nasceu em Alagoas.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-096",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra voo é escrita sem acento circunflexo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-097",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Em Havia muitas pessoas na fila, o verbo haver fica no singular.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-098",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Abotoar o paletó é uma expressão que significa morrer.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-099",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra tchau vem do italiano.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-100",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra ketchup tem origem chinesa.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-101",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Machado de Assis escreveu o romance O Cortiço.",
+    "verdadeiro": false,
+    "explicacao": "O Cortiço é de Aluísio Azevedo."
+  },
+  {
+    "id": "vf-portugues-102",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Passar a perna em alguém significa ajudar essa pessoa.",
+    "verdadeiro": false,
+    "explicacao": "Passar a perna é enganar alguém."
+  },
+  {
+    "id": "vf-portugues-103",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "A Canção do Exílio, que começa com Minha terra tem palmeiras, é de Castro Alves.",
+    "verdadeiro": false,
+    "explicacao": "A Canção do Exílio é de Gonçalves Dias."
+  },
+  {
+    "id": "vf-portugues-104",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Luís de Camões foi um poeta português do século XIX.",
+    "verdadeiro": false,
+    "explicacao": "Camões viveu no século XVI."
+  },
+  {
+    "id": "vf-portugues-105",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "A palavra pipoca vem do tupi.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-106",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Algo obsoleto é algo muito novo.",
+    "verdadeiro": false,
+    "explicacao": "Obsoleto é o que está ultrapassado, fora de uso."
+  },
+  {
+    "id": "vf-portugues-107",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Machado de Assis foi o primeiro presidente da Academia Brasileira de Letras.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-108",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "O nome sanduíche vem do título de um conde inglês.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-109",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "O plural de abaixo-assinado é abaixos-assinados.",
+    "verdadeiro": false,
+    "explicacao": "Apenas o segundo elemento varia: abaixo-assinados."
+  },
+  {
+    "id": "vf-portugues-110",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Estoico é quem reage com desespero diante da dor.",
+    "verdadeiro": false,
+    "explicacao": "Estoico é quem suporta a dor com serenidade."
+  },
+  {
+    "id": "vf-portugues-111",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Panapaná é um coletivo de borboletas.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-112",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Hipérbato é a repetição de uma palavra no início de frases seguidas.",
+    "verdadeiro": false,
+    "explicacao": "Isso é anáfora. Hipérbato é a inversão da ordem natural das palavras."
+  },
+  {
+    "id": "vf-portugues-113",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Baleia é o nome da cachorra de Vidas Secas.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-114",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Macunaíma foi escrito por Oswald de Andrade.",
+    "verdadeiro": false,
+    "explicacao": "Macunaíma é de Mário de Andrade."
+  },
+  {
+    "id": "vf-portugues-115",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Procrastinar significa adiar o que deveria ser feito.",
+    "verdadeiro": true
+  }
 ]

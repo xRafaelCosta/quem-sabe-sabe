@@ -1,102 +1,1960 @@
 [
-{"id":"mc-folclore-001","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Em qual estado fica Pirenópolis, famosa pelas Cavalhadas, encenação feita a cavalo?","alternativas":["Goiás","Minas Gerais","Mato Grosso","Bahia"],"correta":0,"curiosidade":"Os cavaleiros representam mouros e cristãos."},
-{"id":"mc-folclore-002","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual santo é lembrado em 24 de junho, o dia mais famoso das festas juninas?","alternativas":["São Pedro","São João","Santo Antônio","São Sebastião"],"correta":1},
-{"id":"mc-folclore-003","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"A peteca, brincadeira de bater com a mão, tem origem em qual povo?","alternativas":["Africanos","Portugueses","Chineses","Indígenas brasileiros"],"correta":3,"curiosidade":"O nome vem do tupi e quer dizer bater."},
-{"id":"mc-folclore-004","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Quem escreveu o Dicionário do Folclore Brasileiro, publicado em 1954?","alternativas":["Mário de Andrade","Gilberto Freyre","Câmara Cascudo","Sílvio Romero"],"correta":2,"curiosidade":"Ele nasceu em Natal, no Rio Grande do Norte."},
-{"id":"mc-folclore-005","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Qual cor representa o boi Caprichoso, do Festival de Parintins?","alternativas":["Vermelho","Azul","Verde","Amarelo"],"correta":1,"curiosidade":"O boi rival, o Garantido, é vermelho."},
-{"id":"mc-folclore-006","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Como se chama o casal que defende e carrega a bandeira da escola de samba?","alternativas":["Puxador e cantora","Passista e destaque","Diretor e presidente","Mestre-sala e porta-bandeira"],"correta":3},
-{"id":"mc-folclore-007","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Qual dança caipira, feita em duas fileiras, mistura palmas, sapateado e viola?","alternativas":["Lundu","Jongo","Catira","Maxixe"],"correta":2},
-{"id":"mc-folclore-008","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Como se chama a camiseta usada pelos foliões dos blocos de trio elétrico?","alternativas":["Alpargata","Abadá","Quimono","Bata"],"correta":1},
-{"id":"mc-folclore-009","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Como se diz Terça-feira Gorda em francês, nome da grande festa de Nova Orleans?","alternativas":["Jeudi Gras","Mardi Gras","Dimanche Gras","Soirée Gras"],"correta":1,"curiosidade":"A festa termina na véspera da Quaresma."},
-{"id":"mc-folclore-010","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Qual dança nordestina nasceu entre os cangaceiros, marcada pelo arrastar das alpercatas?","alternativas":["Baião","Xote","Coco","Xaxado"],"correta":3},
-{"id":"mc-folclore-011","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Como se chama o grupo de percussionistas de uma escola de samba?","alternativas":["Ala de compositores","Ala das crianças","Velha-guarda","Bateria"],"correta":3},
-{"id":"mc-folclore-012","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual embarcação de troncos amarrados é símbolo dos pescadores do Nordeste?","alternativas":["Canoa","Gôndola","Jangada","Caravela"],"correta":2},
-{"id":"mc-folclore-013","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual ave costuma ser a estrela da ceia de Natal no Brasil?","alternativas":["Pato","Faisão","Peru","Codorna"],"correta":2},
-{"id":"mc-folclore-014","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Qual viola é escavada num único pedaço de madeira e típica do Pantanal?","alternativas":["Viola caipira","Viola de arame","Viola de cocho","Viola de buriti"],"correta":2,"curiosidade":"Cocho é um recipiente escavado em madeira."},
-{"id":"mc-folclore-015","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual cor domina as decorações do Ano-Novo Chinês, símbolo de sorte?","alternativas":["Azul","Verde","Branco","Vermelho"],"correta":3},
-{"id":"mc-folclore-016","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual lenda urbana fala de uma moça loira que aparece no banheiro da escola?","alternativas":["A Loira do Banheiro","A Noiva da Estrada","A Moça do Elevador","A Menina do Espelho"],"correta":0},
-{"id":"mc-folclore-017","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Qual afoxé de Salvador desfila de branco, com colares azuis, no carnaval?","alternativas":["Olodum","Filhos de Gandhy","Ilê Aiyê","Timbalada"],"correta":1,"curiosidade":"Ele foi fundado em 1949."},
-{"id":"mc-folclore-018","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Como se chama a literatura popular de folhetos com versos, vendidos pendurados em barbantes?","alternativas":["Romance de folhetim","Poesia concreta","Crônica de jornal","Literatura de cordel"],"correta":3},
-{"id":"mc-folclore-019","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Em que data se comemora o Dia do Folclore Brasileiro?","alternativas":["12 de outubro","24 de junho","22 de agosto","20 de novembro"],"correta":2},
-{"id":"mc-folclore-020","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"O jongo, dança de roda com tambores de origem africana, é típico de qual região do Brasil?","alternativas":["Sudeste","Norte","Sul","Centro-Oeste"],"correta":0},
-{"id":"mc-folclore-021","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual personagem do folclore é uma sereia dos rios, que atrai pescadores com o canto?","alternativas":["Caipora","Iara","Cuca","Mapinguari"],"correta":1,"curiosidade":"O nome vem do tupi e lembra a senhora das águas."},
-{"id":"mc-folclore-022","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"O boi-bumbá de Parintins é uma versão amazônica de qual folguedo?","alternativas":["Cavalo-marinho","Marujada","Bumba meu boi","Pastoril"],"correta":2},
-{"id":"mc-folclore-023","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Em qual mês é celebrado o Dia dos Mortos no México?","alternativas":["Outubro","Dezembro","Novembro","Janeiro"],"correta":2,"curiosidade":"Nas casas, as famílias montam altares com fotos e flores."},
-{"id":"mc-folclore-024","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual brinquedo de festa mexicano, recheado de doces, é quebrado com um bastão?","alternativas":["Piñata","Caixa-surpresa","Balão","Lanterna"],"correta":0},
-{"id":"mc-folclore-025","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Qual flor alaranjada enfeita os altares do Dia dos Mortos mexicano?","alternativas":["Cempasúchil","Dália","Girassol","Hibisco"],"correta":0,"curiosidade":"No Brasil, ela é chamada de cravo-de-defunto."},
-{"id":"mc-folclore-026","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Qual dança afro-brasileira da Bahia é feita em duplas, com bastões batidos no ritmo?","alternativas":["Maculelê","Jongo","Cacuriá","Coco"],"correta":0,"curiosidade":"Os bastões se chamam grimas."},
-{"id":"mc-folclore-027","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"De qual estado vem a lenda do Negrinho do Pastoreio?","alternativas":["Rio Grande do Sul","Bahia","Pará","Pernambuco"],"correta":0,"curiosidade":"Reza a lenda que ele ajuda a achar objetos perdidos."},
-{"id":"mc-folclore-028","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Além do confete, qual tira de papel colorida é lançada nos bailes de Carnaval?","alternativas":["Fita","Serpentina","Pluma","Purpurina"],"correta":1},
-{"id":"mc-folclore-029","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Em qual mês acontece o Círio de Nazaré, a grande procissão do Pará?","alternativas":["Dezembro","Junho","Outubro","Março"],"correta":2},
-{"id":"mc-folclore-030","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual cereal é o astro da comida de festa junina, em pamonha, pipoca e bolo?","alternativas":["Arroz","Milho","Trigo","Aveia"],"correta":1},
-{"id":"mc-folclore-031","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual legume é esculpido com uma cara assustadora para enfeitar o Halloween?","alternativas":["Chuchu","Repolho","Beterraba","Abóbora"],"correta":3},
-{"id":"mc-folclore-032","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Em qual cidade catarinense acontece o Festival de Dança, que reúne bailarinos do mundo todo?","alternativas":["Itajaí","Brusque","Joinville","Tubarão"],"correta":2,"curiosidade":"O festival reúne milhares de bailarinos."},
-{"id":"mc-folclore-033","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Qual tambor alto, tocado com as mãos, marca o ritmo das rodas de capoeira?","alternativas":["Surdo","Atabaque","Bumbo","Caixa"],"correta":1},
-{"id":"mc-folclore-034","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Em qual brincadeira alguém esconde um anel entre as mãos e os outros tentam adivinhar com quem ficou?","alternativas":["Pique-bandeira","Passa-anel","Cabra-cega","Amarelinha"],"correta":1},
-{"id":"mc-folclore-035","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual cor é a marca do Dia de São Patrício, na Irlanda?","alternativas":["Azul","Verde","Vermelho","Amarelo"],"correta":1},
-{"id":"mc-folclore-036","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Qual pássaro amazônico, famoso pelo canto, é personagem de lendas de amor e sorte?","alternativas":["Sabiá","Tucano","Arara","Uirapuru"],"correta":3,"curiosidade":"Dizem que quem ouve seu canto tem sorte."},
-{"id":"mc-folclore-037","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Em qual estado nasce o artesanato de capim dourado, de brilho parecido com o do ouro?","alternativas":["Piauí","Maranhão","Tocantins","Acre"],"correta":2},
-{"id":"mc-folclore-038","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Em qual brincadeira de festa junina se sobe num mastro escorregadio para ganhar prêmios?","alternativas":["Tiro ao alvo","Pescaria","Argola","Pau de sebo"],"correta":3},
-{"id":"mc-folclore-039","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual personagem natalino entra pela chaminé para deixar presentes?","alternativas":["Coelhinho da Páscoa","Papai Noel","Saci-Pererê","Barba Azul"],"correta":1},
-{"id":"mc-folclore-040","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual é o primeiro dia da Quaresma, logo depois do Carnaval?","alternativas":["Sexta-feira Santa","Quarta-feira de Cinzas","Domingo de Páscoa","Quinta-feira Santa"],"correta":1},
-{"id":"mc-folclore-041","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Qual ala da escola de samba reúne mulheres de saias rodadas que rodopiam?","alternativas":["Ala dos passistas","Ala das baianas","Ala de compositores","Velha-guarda"],"correta":1,"curiosidade":"É uma das alas mais tradicionais das escolas."},
-{"id":"mc-folclore-042","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Qual instrumento do samba tem uma varinha presa dentro da pele e faz um som agudo, parecido com um guincho?","alternativas":["Surdo","Cuíca","Reco-reco","Tamborim"],"correta":1,"curiosidade":"O som lembra um riso ou um choro."},
-{"id":"mc-folclore-043","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Como se chama a cantoria nordestina em que dois violeiros improvisam versos num desafio?","alternativas":["Seresta","Repente","Modinha","Toada"],"correta":1},
-{"id":"mc-folclore-044","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual lenda brasileira fala de uma serpente de fogo que protege as matas?","alternativas":["Boiúna","Mapinguari","Boitatá","Caipora"],"correta":2,"curiosidade":"O nome vem do tupi e quer dizer cobra de fogo."},
-{"id":"mc-folclore-045","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual doce de festa junina leva amendoim e rapadura ou açúcar queimado?","alternativas":["Quindim","Brigadeiro","Pé de moleque","Beijinho"],"correta":2},
-{"id":"mc-folclore-046","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Qual cidade paraibana usa o slogan O Maior São João do Mundo?","alternativas":["Campina Grande","João Pessoa","Patos","Sousa"],"correta":0},
-{"id":"mc-folclore-047","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Em qual data é comemorado o Dia do Gaúcho, lembrando o início da Revolução Farroupilha?","alternativas":["20 de setembro","7 de setembro","15 de novembro","12 de outubro"],"correta":0},
-{"id":"mc-folclore-048","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Qual dança tem dançarinos que trançam fitas coloridas em volta de um mastro?","alternativas":["Dança das fitas","Cacuriá","Fandango","Quadrilha"],"correta":0},
-{"id":"mc-folclore-049","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Em qual estado ficam as paneleiras de Goiabeiras, que modelam panelas de barro?","alternativas":["Bahia","Pará","Sergipe","Espírito Santo"],"correta":3},
-{"id":"mc-folclore-050","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual cidade paulista é famosa pela festa do peão, com rodeio e shows sertanejos?","alternativas":["Campinas","Ribeirão Preto","Sorocaba","Barretos"],"correta":3},
-{"id":"mc-folclore-051","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual tecido estampado de flores coloridas é a cara da festa junina?","alternativas":["Chita","Seda","Veludo","Cetim"],"correta":0},
-{"id":"mc-folclore-052","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual cidade de Santa Catarina é famosa por uma Oktoberfest inspirada na festa alemã?","alternativas":["Blumenau","Chapecó","Criciúma","Lages"],"correta":0},
-{"id":"mc-folclore-053","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Qual figura esculpida em madeira enfeitava a proa dos barcos do rio São Francisco, para afastar maus espíritos?","alternativas":["Gárgula","Totem","Mascarão","Carranca"],"correta":3},
-{"id":"mc-folclore-054","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Qual dança de roda típica de Pernambuco tem Lia de Itamaracá como grande nome?","alternativas":["Caboclinho","Coco","Forró","Ciranda"],"correta":3},
-{"id":"mc-folclore-055","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Qual caveira elegante, de chapéu enfeitado, virou símbolo do Dia dos Mortos?","alternativas":["La Catrina","La Llorona","La Malinche","La Calavera Azul"],"correta":0,"curiosidade":"Ela foi criada pelo gravurista José Guadalupe Posada."},
-{"id":"mc-folclore-056","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Na lenda amazônica, o boto vira um rapaz elegante e vai às festas. Que peça ele usa?","alternativas":["Máscara","Chapéu","Capa","Luvas"],"correta":1,"curiosidade":"O chapéu serviria para esconder o buraco que ele tem na cabeça."},
-{"id":"mc-folclore-057","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Qual ilha paraense é famosa pela cerâmica indígena de desenhos geométricos?","alternativas":["Mosqueiro","Cotijuba","Marajó","Algodoal"],"correta":2,"curiosidade":"A tradição vem de povos que viveram na ilha há muitos séculos."},
-{"id":"mc-folclore-058","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"A quadrilha junina é uma adaptação de uma dança de salão de qual país?","alternativas":["Itália","Espanha","França","Alemanha"],"correta":2,"curiosidade":"Por isso o marcador grita palavras que lembram o francês, como anarriê."},
-{"id":"mc-folclore-059","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Em qual cidade desfila o bloco Galo da Madrugada, no carnaval?","alternativas":["Salvador","Fortaleza","Rio de Janeiro","Recife"],"correta":3},
-{"id":"mc-folclore-060","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"No Halloween, as crianças batem nas portas atrás de quê?","alternativas":["Moedas","Doces","Brinquedos","Flores"],"correta":1},
-{"id":"mc-folclore-061","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Quem escreveu a peça O Auto da Compadecida, inspirada na cultura popular nordestina?","alternativas":["Jorge Amado","Graciliano Ramos","Ariano Suassuna","Guimarães Rosa"],"correta":2,"curiosidade":"Ele também criou o Movimento Armorial, ligado à cultura popular."},
-{"id":"mc-folclore-062","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Quem projetou o Sambódromo do Rio de Janeiro?","alternativas":["Lúcio Costa","Oscar Niemeyer","Burle Marx","Lina Bo Bardi"],"correta":1},
-{"id":"mc-folclore-063","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Quantas ondinhas muita gente pula na praia na virada do ano?","alternativas":["Três","Sete","Nove","Doze"],"correta":1},
-{"id":"mc-folclore-064","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Qual doce junino cremoso é feito de milho verde ralado, leite e canela?","alternativas":["Arroz-doce","Curau","Quindim","Pudim"],"correta":1},
-{"id":"mc-folclore-065","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Qual teatro de bonecos do Nordeste, com bonecos de luva, é patrimônio cultural do Brasil?","alternativas":["Cavalo-marinho","Pastoril","Mamulengo","Reisado"],"correta":2},
-{"id":"mc-folclore-066","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Qual brinquedo de madeira rodopia no chão depois de lançado com uma fieira?","alternativas":["Pião","Ioiô","Bilboquê","Peteca"],"correta":0},
-{"id":"mc-folclore-067","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Segundo uma lenda, qual animal perdeu a corrida e ficou fora do zodíaco chinês?","alternativas":["Porco","Coelho","Macaco","Gato"],"correta":3,"curiosidade":"Na lenda, o rato enganou o gato e chegou primeiro."},
-{"id":"mc-folclore-068","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Qual antiga brincadeira, que antecedeu o carnaval no Brasil, tinha água, farinha e limões de cheiro?","alternativas":["Corso","Entrudo","Cordão","Maxixe"],"correta":1,"curiosidade":"Ele veio de Portugal com os colonizadores."},
-{"id":"mc-folclore-069","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Como se chama a arena do Festival de Parintins, onde os bois se apresentam?","alternativas":["Sambódromo","Boiódromo","Arena do Boi","Bumbódromo"],"correta":3,"curiosidade":"O nome mistura bumbá com o final de hipódromo."},
-{"id":"mc-folclore-070","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Em qual mês os baianos fazem a festa de Iemanjá, com presentes levados ao mar, no Rio Vermelho?","alternativas":["Janeiro","Maio","Setembro","Fevereiro"],"correta":3,"curiosidade":"Os presentes são levados ao mar em barcos."},
-{"id":"mc-folclore-071","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Qual fantasia clássica de carnaval tem roupa de losangos coloridos?","alternativas":["Colombina","Palhaço","Pirata","Arlequim"],"correta":3},
-{"id":"mc-folclore-072","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Em qual brincadeira de festa junina se mandam bilhetes anônimos para os amigos?","alternativas":["Correio elegante","Boca do palhaço","Cadeia","Pescaria"],"correta":0},
-{"id":"mc-folclore-073","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Em qual fase da lua o lobisomem se transforma, segundo a lenda?","alternativas":["Lua cheia","Lua nova","Quarto crescente","Quarto minguante"],"correta":0},
-{"id":"mc-folclore-074","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Qual planta aquática nasceu, segundo a lenda indígena, de uma jovem apaixonada pela Lua?","alternativas":["Aguapé","Lótus","Vitória-régia","Nenúfar"],"correta":2,"curiosidade":"As folhas gigantes flutuam nos rios da Amazônia."},
-{"id":"mc-folclore-075","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"O personagem que recebe a chave da cidade para abrir o Carnaval foi inspirado em um deus de qual povo?","alternativas":["Os romanos","Os egípcios","Os vikings","Os gregos"],"correta":3},
-{"id":"mc-folclore-076","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Quem, segundo a tradição, troca o dente de leite debaixo do travesseiro por uma moeda?","alternativas":["O Papai Noel","A Fada do Dente","O Duende Verde","A Fada Madrinha"],"correta":1},
-{"id":"mc-folclore-077","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual criatura do folclore é um animal que solta fogo pelo pescoço, no lugar da cabeça?","alternativas":["Cavalo sem cauda","Mula sem cabeça","Burro sem orelhas","Jegue sem patas"],"correta":1},
-{"id":"mc-folclore-078","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Qual instrumento de percussão tem duas campânulas de metal de tons diferentes?","alternativas":["Triângulo","Prato","Agogô","Gongo"],"correta":2,"curiosidade":"Ele veio da África."},
-{"id":"mc-folclore-079","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Em qual mês acontece a Lavagem do Bonfim, com baianas lavando as escadarias da igreja?","alternativas":["Janeiro","Março","Junho","Dezembro"],"correta":0,"curiosidade":"As baianas costumam vestir branco."},
-{"id":"mc-folclore-080","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Quem recebe a chave da cidade para abrir o Carnaval?","alternativas":["O puxador de samba","O diretor de bateria","Rei Momo","O mestre de cerimônias"],"correta":2},
-{"id":"mc-folclore-081","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Qual boneco gigante, com nome de horário, abre o carnaval de Olinda?","alternativas":["Mulher do Dia","Menino da Tarde","Homem da Meia-Noite","Galo da Madrugada"],"correta":2},
-{"id":"mc-folclore-082","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Qual artista de Caruaru ficou famoso pelas figuras de barro que retratam a vida no sertão?","alternativas":["Mestre Vitalino","Mestre Didi","Aleijadinho","Mestre Ataíde"],"correta":0,"curiosidade":"Ele viveu no Alto do Moura, em Caruaru."},
-{"id":"mc-folclore-083","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual encenação da festa junina tem noivos, padre e delegado?","alternativas":["Casamento caipira","Pastoril","Reisado","Bumba meu boi"],"correta":0},
-{"id":"mc-folclore-084","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual fruta muita gente come na virada do ano, guardando as sementes na carteira?","alternativas":["Cereja","Manga","Laranja","Romã"],"correta":3},
-{"id":"mc-folclore-085","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Qual cidade gaúcha é famosa pela tradicional Festa da Uva?","alternativas":["Pelotas","Santa Maria","Uruguaiana","Caxias do Sul"],"correta":3},
-{"id":"mc-folclore-086","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Qual ritmo pernambucano tem cortejo com rei, rainha e tambores graves, chamado nação?","alternativas":["Maracatu","Cavalo-marinho","Coco","Caboclinho"],"correta":0},
-{"id":"mc-folclore-087","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Quantos desejos se faz ao amarrar a fitinha do Senhor do Bonfim no pulso?","alternativas":["Três","Um","Dois","Quatro"],"correta":0,"curiosidade":"Segundo a crença popular, o desejo só vale se a fita arrebentar sozinha."},
-{"id":"mc-folclore-088","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual árvore de flores rosadas é a estrela da tradição japonesa do hanami?","alternativas":["Ipê","Jacarandá","Magnólia","Cerejeira"],"correta":3},
-{"id":"mc-folclore-089","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Qual fruta amazônica nasceu, segundo a lenda, da dor de uma índia chamada Iaçá?","alternativas":["Cupuaçu","Buriti","Açaí","Bacuri"],"correta":2,"curiosidade":"Lido de trás para a frente, o nome do açaí forma o nome da índia."},
-{"id":"mc-folclore-090","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Em qual mês começa a Oktoberfest alemã, apesar do nome?","alternativas":["Outubro","Setembro","Agosto","Novembro"],"correta":1,"curiosidade":"Ela termina no primeiro domingo de outubro."},
-{"id":"mc-folclore-091","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual festival da Índia é famoso por pessoas jogando pós coloridos umas nas outras?","alternativas":["Diwali","Navratri","Pongal","Holi"],"correta":3,"curiosidade":"A festa marca a chegada da primavera."},
-{"id":"mc-folclore-092","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Em qual cidade nasceu o trio elétrico, símbolo do carnaval?","alternativas":["Salvador","Recife","Rio de Janeiro","Belém"],"correta":0,"curiosidade":"Tudo começou com dois amigos, Dodô e Osmar, em cima de um carro velho."},
-{"id":"mc-folclore-093","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Qual grupo abre o desfile da escola de samba, com uma coreografia que apresenta o tema?","alternativas":["Comissão de frente","Passistas","Harmonia","Velha-guarda"],"correta":0,"curiosidade":"É a primeira ala a entrar na avenida."},
-{"id":"mc-folclore-094","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Que objeto colorido os dançarinos de frevo usam para se equilibrar nas acrobacias?","alternativas":["Leque","Bengala","Sombrinha","Lenço"],"correta":2},
-{"id":"mc-folclore-095","tipo":"multipla","categoria":"folclore","dificuldade":"dificil","pergunta":"Qual raiz, segundo a lenda indígena, nasceu do corpo de uma menina chamada Mani?","alternativas":["Batata-doce","Inhame","Mandioca","Cará"],"correta":2,"curiosidade":"O nome mandioca viria de casa de Mani."},
-{"id":"mc-folclore-096","tipo":"multipla","categoria":"folclore","dificuldade":"media","pergunta":"Como se chama a música que cada escola de samba leva à avenida, contando o tema do desfile?","alternativas":["Samba-enredo","Samba-canção","Samba de roda","Samba-exaltação"],"correta":0,"curiosidade":"Cada escola escolhe um tema novo a cada desfile."},
-{"id":"mc-folclore-097","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual doce de festa junina é uma fruta no palito coberta de calda vermelha?","alternativas":["Pera ao vinho","Banana caramelada","Maçã do amor","Abacaxi assado"],"correta":2},
-{"id":"mc-folclore-098","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual cor de roupa muita gente usa na virada do ano, para atrair paz?","alternativas":["Roxo","Cinza","Marrom","Branco"],"correta":3},
-{"id":"mc-folclore-099","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual calça larga, presa na bota, é peça típica do gaúcho?","alternativas":["Bombacha","Pantalona","Bermuda","Jogger"],"correta":0},
-{"id":"mc-folclore-100","tipo":"multipla","categoria":"folclore","dificuldade":"facil","pergunta":"Qual animal traz os ovos de chocolate, na tradição da Páscoa?","alternativas":["Galinha","Pato","Cordeiro","Coelho"],"correta":3}
+ {
+  "id": "mc-folclore-001",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual estado fica Pirenópolis, famosa pelas Cavalhadas, encenação feita a cavalo?",
+  "alternativas": [
+   "Goiás",
+   "Minas Gerais",
+   "Mato Grosso",
+   "Bahia"
+  ],
+  "correta": 0,
+  "curiosidade": "Os cavaleiros representam mouros e cristãos."
+ },
+ {
+  "id": "mc-folclore-002",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual santo é lembrado em 24 de junho, o dia mais famoso das festas juninas?",
+  "alternativas": [
+   "São Pedro",
+   "São João",
+   "Santo Antônio",
+   "São Sebastião"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-003",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "A peteca, brincadeira de bater com a mão, tem origem em qual povo?",
+  "alternativas": [
+   "Africanos",
+   "Portugueses",
+   "Chineses",
+   "Indígenas brasileiros"
+  ],
+  "correta": 3,
+  "curiosidade": "O nome vem do tupi e quer dizer bater."
+ },
+ {
+  "id": "mc-folclore-004",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Quem escreveu o Dicionário do Folclore Brasileiro, publicado em 1954?",
+  "alternativas": [
+   "Mário de Andrade",
+   "Gilberto Freyre",
+   "Câmara Cascudo",
+   "Sílvio Romero"
+  ],
+  "correta": 2,
+  "curiosidade": "Ele nasceu em Natal, no Rio Grande do Norte."
+ },
+ {
+  "id": "mc-folclore-005",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual cor representa o boi Caprichoso, do Festival de Parintins?",
+  "alternativas": [
+   "Vermelho",
+   "Azul",
+   "Verde",
+   "Amarelo"
+  ],
+  "correta": 1,
+  "curiosidade": "O boi rival, o Garantido, é vermelho."
+ },
+ {
+  "id": "mc-folclore-006",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama o casal que defende e carrega a bandeira da escola de samba?",
+  "alternativas": [
+   "Puxador e cantora",
+   "Passista e destaque",
+   "Diretor e presidente",
+   "Mestre-sala e porta-bandeira"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-007",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual dança caipira, feita em duas fileiras, mistura palmas, sapateado e viola?",
+  "alternativas": [
+   "Lundu",
+   "Jongo",
+   "Catira",
+   "Maxixe"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-008",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama a camiseta usada pelos foliões dos blocos de trio elétrico?",
+  "alternativas": [
+   "Alpargata",
+   "Abadá",
+   "Quimono",
+   "Bata"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-009",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Como se diz Terça-feira Gorda em francês, nome da grande festa de Nova Orleans?",
+  "alternativas": [
+   "Jeudi Gras",
+   "Mardi Gras",
+   "Dimanche Gras",
+   "Soirée Gras"
+  ],
+  "correta": 1,
+  "curiosidade": "A festa termina na véspera da Quaresma."
+ },
+ {
+  "id": "mc-folclore-010",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual dança nordestina nasceu entre os cangaceiros, marcada pelo arrastar das alpercatas?",
+  "alternativas": [
+   "Baião",
+   "Xote",
+   "Coco",
+   "Xaxado"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-011",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama o grupo de percussionistas de uma escola de samba?",
+  "alternativas": [
+   "Ala de compositores",
+   "Ala das crianças",
+   "Velha-guarda",
+   "Bateria"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-012",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual embarcação de troncos amarrados é símbolo dos pescadores do Nordeste?",
+  "alternativas": [
+   "Canoa",
+   "Gôndola",
+   "Jangada",
+   "Caravela"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-013",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual ave costuma ser a estrela da ceia de Natal no Brasil?",
+  "alternativas": [
+   "Pato",
+   "Faisão",
+   "Peru",
+   "Codorna"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-014",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual viola é escavada num único pedaço de madeira e típica do Pantanal?",
+  "alternativas": [
+   "Viola caipira",
+   "Viola de arame",
+   "Viola de cocho",
+   "Viola de buriti"
+  ],
+  "correta": 2,
+  "curiosidade": "Cocho é um recipiente escavado em madeira."
+ },
+ {
+  "id": "mc-folclore-015",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual cor domina as decorações do Ano-Novo Chinês, símbolo de sorte?",
+  "alternativas": [
+   "Azul",
+   "Verde",
+   "Branco",
+   "Vermelho"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-016",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual lenda urbana fala de uma moça loira que aparece no banheiro da escola?",
+  "alternativas": [
+   "A Loira do Banheiro",
+   "A Noiva da Estrada",
+   "A Moça do Elevador",
+   "A Menina do Espelho"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-017",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual afoxé de Salvador desfila de branco, com colares azuis, no carnaval?",
+  "alternativas": [
+   "Olodum",
+   "Filhos de Gandhy",
+   "Ilê Aiyê",
+   "Timbalada"
+  ],
+  "correta": 1,
+  "curiosidade": "Ele foi fundado em 1949."
+ },
+ {
+  "id": "mc-folclore-018",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama a literatura popular de folhetos com versos, vendidos pendurados em barbantes?",
+  "alternativas": [
+   "Romance de folhetim",
+   "Poesia concreta",
+   "Crônica de jornal",
+   "Literatura de cordel"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-019",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Em que data se comemora o Dia do Folclore Brasileiro?",
+  "alternativas": [
+   "12 de outubro",
+   "24 de junho",
+   "22 de agosto",
+   "20 de novembro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-020",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "O jongo, dança de roda com tambores de origem africana, é típico de qual região do Brasil?",
+  "alternativas": [
+   "Sudeste",
+   "Norte",
+   "Sul",
+   "Centro-Oeste"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-021",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual personagem do folclore é uma sereia dos rios, que atrai pescadores com o canto?",
+  "alternativas": [
+   "Caipora",
+   "Iara",
+   "Cuca",
+   "Mapinguari"
+  ],
+  "correta": 1,
+  "curiosidade": "O nome vem do tupi e lembra a senhora das águas."
+ },
+ {
+  "id": "mc-folclore-022",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "O boi-bumbá de Parintins é uma versão amazônica de qual folguedo?",
+  "alternativas": [
+   "Cavalo-marinho",
+   "Marujada",
+   "Bumba meu boi",
+   "Pastoril"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-023",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Em qual mês é celebrado o Dia dos Mortos no México?",
+  "alternativas": [
+   "Outubro",
+   "Dezembro",
+   "Novembro",
+   "Janeiro"
+  ],
+  "correta": 2,
+  "curiosidade": "Nas casas, as famílias montam altares com fotos e flores."
+ },
+ {
+  "id": "mc-folclore-024",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual brinquedo de festa mexicano, recheado de doces, é quebrado com um bastão?",
+  "alternativas": [
+   "Piñata",
+   "Caixa-surpresa",
+   "Balão",
+   "Lanterna"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-025",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual flor alaranjada enfeita os altares do Dia dos Mortos mexicano?",
+  "alternativas": [
+   "Cempasúchil",
+   "Dália",
+   "Girassol",
+   "Hibisco"
+  ],
+  "correta": 0,
+  "curiosidade": "No Brasil, ela é chamada de cravo-de-defunto."
+ },
+ {
+  "id": "mc-folclore-026",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual dança afro-brasileira da Bahia é feita em duplas, com bastões batidos no ritmo?",
+  "alternativas": [
+   "Maculelê",
+   "Jongo",
+   "Cacuriá",
+   "Coco"
+  ],
+  "correta": 0,
+  "curiosidade": "Os bastões se chamam grimas."
+ },
+ {
+  "id": "mc-folclore-027",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "De qual estado vem a lenda do Negrinho do Pastoreio?",
+  "alternativas": [
+   "Rio Grande do Sul",
+   "Bahia",
+   "Pará",
+   "Pernambuco"
+  ],
+  "correta": 0,
+  "curiosidade": "Reza a lenda que ele ajuda a achar objetos perdidos."
+ },
+ {
+  "id": "mc-folclore-028",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Além do confete, qual tira de papel colorida é lançada nos bailes de Carnaval?",
+  "alternativas": [
+   "Fita",
+   "Serpentina",
+   "Pluma",
+   "Purpurina"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-029",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Em qual mês acontece o Círio de Nazaré, a grande procissão do Pará?",
+  "alternativas": [
+   "Dezembro",
+   "Junho",
+   "Outubro",
+   "Março"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-030",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual cereal é o astro da comida de festa junina, em pamonha, pipoca e bolo?",
+  "alternativas": [
+   "Arroz",
+   "Milho",
+   "Trigo",
+   "Aveia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-031",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual legume é esculpido com uma cara assustadora para enfeitar o Halloween?",
+  "alternativas": [
+   "Chuchu",
+   "Repolho",
+   "Beterraba",
+   "Abóbora"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-032",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade catarinense acontece o Festival de Dança, que reúne bailarinos do mundo todo?",
+  "alternativas": [
+   "Itajaí",
+   "Brusque",
+   "Joinville",
+   "Tubarão"
+  ],
+  "correta": 2,
+  "curiosidade": "O festival reúne milhares de bailarinos."
+ },
+ {
+  "id": "mc-folclore-033",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual tambor alto, tocado com as mãos, marca o ritmo das rodas de capoeira?",
+  "alternativas": [
+   "Surdo",
+   "Atabaque",
+   "Bumbo",
+   "Caixa"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-034",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Em qual brincadeira alguém esconde um anel entre as mãos e os outros tentam adivinhar com quem ficou?",
+  "alternativas": [
+   "Pique-bandeira",
+   "Passa-anel",
+   "Cabra-cega",
+   "Amarelinha"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-035",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual cor é a marca do Dia de São Patrício, na Irlanda?",
+  "alternativas": [
+   "Azul",
+   "Verde",
+   "Vermelho",
+   "Amarelo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-036",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual pássaro amazônico, famoso pelo canto, é personagem de lendas de amor e sorte?",
+  "alternativas": [
+   "Sabiá",
+   "Tucano",
+   "Arara",
+   "Uirapuru"
+  ],
+  "correta": 3,
+  "curiosidade": "Dizem que quem ouve seu canto tem sorte."
+ },
+ {
+  "id": "mc-folclore-037",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual estado nasce o artesanato de capim dourado, de brilho parecido com o do ouro?",
+  "alternativas": [
+   "Piauí",
+   "Maranhão",
+   "Tocantins",
+   "Acre"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-038",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Em qual brincadeira de festa junina se sobe num mastro escorregadio para ganhar prêmios?",
+  "alternativas": [
+   "Tiro ao alvo",
+   "Pescaria",
+   "Argola",
+   "Pau de sebo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-039",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual personagem natalino entra pela chaminé para deixar presentes?",
+  "alternativas": [
+   "Coelhinho da Páscoa",
+   "Papai Noel",
+   "Saci-Pererê",
+   "Barba Azul"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-040",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o primeiro dia da Quaresma, logo depois do Carnaval?",
+  "alternativas": [
+   "Sexta-feira Santa",
+   "Quarta-feira de Cinzas",
+   "Domingo de Páscoa",
+   "Quinta-feira Santa"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-041",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual ala da escola de samba reúne mulheres de saias rodadas que rodopiam?",
+  "alternativas": [
+   "Ala dos passistas",
+   "Ala das baianas",
+   "Ala de compositores",
+   "Velha-guarda"
+  ],
+  "correta": 1,
+  "curiosidade": "É uma das alas mais tradicionais das escolas."
+ },
+ {
+  "id": "mc-folclore-042",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual instrumento do samba tem uma varinha presa dentro da pele e faz um som agudo, parecido com um guincho?",
+  "alternativas": [
+   "Surdo",
+   "Cuíca",
+   "Reco-reco",
+   "Tamborim"
+  ],
+  "correta": 1,
+  "curiosidade": "O som lembra um riso ou um choro."
+ },
+ {
+  "id": "mc-folclore-043",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama a cantoria nordestina em que dois violeiros improvisam versos num desafio?",
+  "alternativas": [
+   "Seresta",
+   "Repente",
+   "Modinha",
+   "Toada"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-044",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual lenda brasileira fala de uma serpente de fogo que protege as matas?",
+  "alternativas": [
+   "Boiúna",
+   "Mapinguari",
+   "Boitatá",
+   "Caipora"
+  ],
+  "correta": 2,
+  "curiosidade": "O nome vem do tupi e quer dizer cobra de fogo."
+ },
+ {
+  "id": "mc-folclore-045",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual doce de festa junina leva amendoim e rapadura ou açúcar queimado?",
+  "alternativas": [
+   "Quindim",
+   "Brigadeiro",
+   "Pé de moleque",
+   "Beijinho"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-046",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade paraibana usa o slogan O Maior São João do Mundo?",
+  "alternativas": [
+   "Campina Grande",
+   "João Pessoa",
+   "Patos",
+   "Sousa"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-047",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Em qual data é comemorado o Dia do Gaúcho, lembrando o início da Revolução Farroupilha?",
+  "alternativas": [
+   "20 de setembro",
+   "7 de setembro",
+   "15 de novembro",
+   "12 de outubro"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-048",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual dança tem dançarinos que trançam fitas coloridas em volta de um mastro?",
+  "alternativas": [
+   "Dança das fitas",
+   "Cacuriá",
+   "Fandango",
+   "Quadrilha"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-049",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual estado ficam as paneleiras de Goiabeiras, que modelam panelas de barro?",
+  "alternativas": [
+   "Bahia",
+   "Pará",
+   "Sergipe",
+   "Espírito Santo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-050",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade paulista é famosa pela festa do peão, com rodeio e shows sertanejos?",
+  "alternativas": [
+   "Campinas",
+   "Ribeirão Preto",
+   "Sorocaba",
+   "Barretos"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-051",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual tecido estampado de flores coloridas é a cara da festa junina?",
+  "alternativas": [
+   "Chita",
+   "Seda",
+   "Veludo",
+   "Cetim"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-052",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade de Santa Catarina é famosa por uma Oktoberfest inspirada na festa alemã?",
+  "alternativas": [
+   "Blumenau",
+   "Chapecó",
+   "Criciúma",
+   "Lages"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-053",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual figura esculpida em madeira enfeitava a proa dos barcos do rio São Francisco, para afastar maus espíritos?",
+  "alternativas": [
+   "Gárgula",
+   "Totem",
+   "Mascarão",
+   "Carranca"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-054",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual dança de roda típica de Pernambuco tem Lia de Itamaracá como grande nome?",
+  "alternativas": [
+   "Caboclinho",
+   "Coco",
+   "Forró",
+   "Ciranda"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-055",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual caveira elegante, de chapéu enfeitado, virou símbolo do Dia dos Mortos?",
+  "alternativas": [
+   "La Catrina",
+   "La Llorona",
+   "La Malinche",
+   "La Calavera Azul"
+  ],
+  "correta": 0,
+  "curiosidade": "Ela foi criada pelo gravurista José Guadalupe Posada."
+ },
+ {
+  "id": "mc-folclore-056",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Na lenda amazônica, o boto vira um rapaz elegante e vai às festas. Que peça ele usa?",
+  "alternativas": [
+   "Máscara",
+   "Chapéu",
+   "Capa",
+   "Luvas"
+  ],
+  "correta": 1,
+  "curiosidade": "O chapéu serviria para esconder o buraco que ele tem na cabeça."
+ },
+ {
+  "id": "mc-folclore-057",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual ilha paraense é famosa pela cerâmica indígena de desenhos geométricos?",
+  "alternativas": [
+   "Mosqueiro",
+   "Cotijuba",
+   "Marajó",
+   "Algodoal"
+  ],
+  "correta": 2,
+  "curiosidade": "A tradição vem de povos que viveram na ilha há muitos séculos."
+ },
+ {
+  "id": "mc-folclore-058",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "A quadrilha junina é uma adaptação de uma dança de salão de qual país?",
+  "alternativas": [
+   "Itália",
+   "Espanha",
+   "França",
+   "Alemanha"
+  ],
+  "correta": 2,
+  "curiosidade": "Por isso o marcador grita palavras que lembram o francês, como anarriê."
+ },
+ {
+  "id": "mc-folclore-059",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Em qual cidade desfila o bloco Galo da Madrugada, no carnaval?",
+  "alternativas": [
+   "Salvador",
+   "Fortaleza",
+   "Rio de Janeiro",
+   "Recife"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-060",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "No Halloween, as crianças batem nas portas atrás de quê?",
+  "alternativas": [
+   "Moedas",
+   "Doces",
+   "Brinquedos",
+   "Flores"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-061",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Quem escreveu a peça O Auto da Compadecida, inspirada na cultura popular nordestina?",
+  "alternativas": [
+   "Jorge Amado",
+   "Graciliano Ramos",
+   "Ariano Suassuna",
+   "Guimarães Rosa"
+  ],
+  "correta": 2,
+  "curiosidade": "Ele também criou o Movimento Armorial, ligado à cultura popular."
+ },
+ {
+  "id": "mc-folclore-062",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Quem projetou o Sambódromo do Rio de Janeiro?",
+  "alternativas": [
+   "Lúcio Costa",
+   "Oscar Niemeyer",
+   "Burle Marx",
+   "Lina Bo Bardi"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-063",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Quantas ondinhas muita gente pula na praia na virada do ano?",
+  "alternativas": [
+   "Três",
+   "Sete",
+   "Nove",
+   "Doze"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-064",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual doce junino cremoso é feito de milho verde ralado, leite e canela?",
+  "alternativas": [
+   "Arroz-doce",
+   "Curau",
+   "Quindim",
+   "Pudim"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-065",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual teatro de bonecos do Nordeste, com bonecos de luva, é patrimônio cultural do Brasil?",
+  "alternativas": [
+   "Cavalo-marinho",
+   "Pastoril",
+   "Mamulengo",
+   "Reisado"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-066",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual brinquedo de madeira rodopia no chão depois de lançado com uma fieira?",
+  "alternativas": [
+   "Pião",
+   "Ioiô",
+   "Bilboquê",
+   "Peteca"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-067",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Segundo uma lenda, qual animal perdeu a corrida e ficou fora do zodíaco chinês?",
+  "alternativas": [
+   "Porco",
+   "Coelho",
+   "Macaco",
+   "Gato"
+  ],
+  "correta": 3,
+  "curiosidade": "Na lenda, o rato enganou o gato e chegou primeiro."
+ },
+ {
+  "id": "mc-folclore-068",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual antiga brincadeira, que antecedeu o carnaval no Brasil, tinha água, farinha e limões de cheiro?",
+  "alternativas": [
+   "Corso",
+   "Entrudo",
+   "Cordão",
+   "Maxixe"
+  ],
+  "correta": 1,
+  "curiosidade": "Ele veio de Portugal com os colonizadores."
+ },
+ {
+  "id": "mc-folclore-069",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama a arena do Festival de Parintins, onde os bois se apresentam?",
+  "alternativas": [
+   "Sambódromo",
+   "Boiódromo",
+   "Arena do Boi",
+   "Bumbódromo"
+  ],
+  "correta": 3,
+  "curiosidade": "O nome mistura bumbá com o final de hipódromo."
+ },
+ {
+  "id": "mc-folclore-070",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Em qual mês os baianos fazem a festa de Iemanjá, com presentes levados ao mar, no Rio Vermelho?",
+  "alternativas": [
+   "Janeiro",
+   "Maio",
+   "Setembro",
+   "Fevereiro"
+  ],
+  "correta": 3,
+  "curiosidade": "Os presentes são levados ao mar em barcos."
+ },
+ {
+  "id": "mc-folclore-071",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual fantasia clássica de carnaval tem roupa de losangos coloridos?",
+  "alternativas": [
+   "Colombina",
+   "Palhaço",
+   "Pirata",
+   "Arlequim"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-072",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Em qual brincadeira de festa junina se mandam bilhetes anônimos para os amigos?",
+  "alternativas": [
+   "Correio elegante",
+   "Boca do palhaço",
+   "Cadeia",
+   "Pescaria"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-073",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Em qual fase da lua o lobisomem se transforma, segundo a lenda?",
+  "alternativas": [
+   "Lua cheia",
+   "Lua nova",
+   "Quarto crescente",
+   "Quarto minguante"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-074",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual planta aquática nasceu, segundo a lenda indígena, de uma jovem apaixonada pela Lua?",
+  "alternativas": [
+   "Aguapé",
+   "Lótus",
+   "Vitória-régia",
+   "Nenúfar"
+  ],
+  "correta": 2,
+  "curiosidade": "As folhas gigantes flutuam nos rios da Amazônia."
+ },
+ {
+  "id": "mc-folclore-075",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "O personagem que recebe a chave da cidade para abrir o Carnaval foi inspirado em um deus de qual povo?",
+  "alternativas": [
+   "Os romanos",
+   "Os egípcios",
+   "Os vikings",
+   "Os gregos"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-076",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Quem, segundo a tradição, troca o dente de leite debaixo do travesseiro por uma moeda?",
+  "alternativas": [
+   "O Papai Noel",
+   "A Fada do Dente",
+   "O Duende Verde",
+   "A Fada Madrinha"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-077",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual criatura do folclore é um animal que solta fogo pelo pescoço, no lugar da cabeça?",
+  "alternativas": [
+   "Cavalo sem cauda",
+   "Mula sem cabeça",
+   "Burro sem orelhas",
+   "Jegue sem patas"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-078",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual instrumento de percussão tem duas campânulas de metal de tons diferentes?",
+  "alternativas": [
+   "Triângulo",
+   "Prato",
+   "Agogô",
+   "Gongo"
+  ],
+  "correta": 2,
+  "curiosidade": "Ele veio da África."
+ },
+ {
+  "id": "mc-folclore-079",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Em qual mês acontece a Lavagem do Bonfim, com baianas lavando as escadarias da igreja?",
+  "alternativas": [
+   "Janeiro",
+   "Março",
+   "Junho",
+   "Dezembro"
+  ],
+  "correta": 0,
+  "curiosidade": "As baianas costumam vestir branco."
+ },
+ {
+  "id": "mc-folclore-080",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Quem recebe a chave da cidade para abrir o Carnaval?",
+  "alternativas": [
+   "O puxador de samba",
+   "O diretor de bateria",
+   "Rei Momo",
+   "O mestre de cerimônias"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-081",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual boneco gigante, com nome de horário, abre o carnaval de Olinda?",
+  "alternativas": [
+   "Mulher do Dia",
+   "Menino da Tarde",
+   "Homem da Meia-Noite",
+   "Galo da Madrugada"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-082",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual artista de Caruaru ficou famoso pelas figuras de barro que retratam a vida no sertão?",
+  "alternativas": [
+   "Mestre Vitalino",
+   "Mestre Didi",
+   "Aleijadinho",
+   "Mestre Ataíde"
+  ],
+  "correta": 0,
+  "curiosidade": "Ele viveu no Alto do Moura, em Caruaru."
+ },
+ {
+  "id": "mc-folclore-083",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual encenação da festa junina tem noivos, padre e delegado?",
+  "alternativas": [
+   "Casamento caipira",
+   "Pastoril",
+   "Reisado",
+   "Bumba meu boi"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-084",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual fruta muita gente come na virada do ano, guardando as sementes na carteira?",
+  "alternativas": [
+   "Cereja",
+   "Manga",
+   "Laranja",
+   "Romã"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-085",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual cidade gaúcha é famosa pela tradicional Festa da Uva?",
+  "alternativas": [
+   "Pelotas",
+   "Santa Maria",
+   "Uruguaiana",
+   "Caxias do Sul"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-086",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual ritmo pernambucano tem cortejo com rei, rainha e tambores graves, chamado nação?",
+  "alternativas": [
+   "Maracatu",
+   "Cavalo-marinho",
+   "Coco",
+   "Caboclinho"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-087",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Quantos desejos se faz ao amarrar a fitinha do Senhor do Bonfim no pulso?",
+  "alternativas": [
+   "Três",
+   "Um",
+   "Dois",
+   "Quatro"
+  ],
+  "correta": 0,
+  "curiosidade": "Segundo a crença popular, o desejo só vale se a fita arrebentar sozinha."
+ },
+ {
+  "id": "mc-folclore-088",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual árvore de flores rosadas é a estrela da tradição japonesa do hanami?",
+  "alternativas": [
+   "Ipê",
+   "Jacarandá",
+   "Magnólia",
+   "Cerejeira"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-089",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual fruta amazônica nasceu, segundo a lenda, da dor de uma índia chamada Iaçá?",
+  "alternativas": [
+   "Cupuaçu",
+   "Buriti",
+   "Açaí",
+   "Bacuri"
+  ],
+  "correta": 2,
+  "curiosidade": "Lido de trás para a frente, o nome do açaí forma o nome da índia."
+ },
+ {
+  "id": "mc-folclore-090",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Em qual mês começa a Oktoberfest alemã, apesar do nome?",
+  "alternativas": [
+   "Outubro",
+   "Setembro",
+   "Agosto",
+   "Novembro"
+  ],
+  "correta": 1,
+  "curiosidade": "Ela termina no primeiro domingo de outubro."
+ },
+ {
+  "id": "mc-folclore-091",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual festival da Índia é famoso por pessoas jogando pós coloridos umas nas outras?",
+  "alternativas": [
+   "Diwali",
+   "Navratri",
+   "Pongal",
+   "Holi"
+  ],
+  "correta": 3,
+  "curiosidade": "A festa marca a chegada da primavera."
+ },
+ {
+  "id": "mc-folclore-092",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade nasceu o trio elétrico, símbolo do carnaval?",
+  "alternativas": [
+   "Salvador",
+   "Recife",
+   "Rio de Janeiro",
+   "Belém"
+  ],
+  "correta": 0,
+  "curiosidade": "Tudo começou com dois amigos, Dodô e Osmar, em cima de um carro velho."
+ },
+ {
+  "id": "mc-folclore-093",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual grupo abre o desfile da escola de samba, com uma coreografia que apresenta o tema?",
+  "alternativas": [
+   "Comissão de frente",
+   "Passistas",
+   "Harmonia",
+   "Velha-guarda"
+  ],
+  "correta": 0,
+  "curiosidade": "É a primeira ala a entrar na avenida."
+ },
+ {
+  "id": "mc-folclore-094",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Que objeto colorido os dançarinos de frevo usam para se equilibrar nas acrobacias?",
+  "alternativas": [
+   "Leque",
+   "Bengala",
+   "Sombrinha",
+   "Lenço"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-095",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual raiz, segundo a lenda indígena, nasceu do corpo de uma menina chamada Mani?",
+  "alternativas": [
+   "Batata-doce",
+   "Inhame",
+   "Mandioca",
+   "Cará"
+  ],
+  "correta": 2,
+  "curiosidade": "O nome mandioca viria de casa de Mani."
+ },
+ {
+  "id": "mc-folclore-096",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama a música que cada escola de samba leva à avenida, contando o tema do desfile?",
+  "alternativas": [
+   "Samba-enredo",
+   "Samba-canção",
+   "Samba de roda",
+   "Samba-exaltação"
+  ],
+  "correta": 0,
+  "curiosidade": "Cada escola escolhe um tema novo a cada desfile."
+ },
+ {
+  "id": "mc-folclore-097",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual doce de festa junina é uma fruta no palito coberta de calda vermelha?",
+  "alternativas": [
+   "Pera ao vinho",
+   "Banana caramelada",
+   "Maçã do amor",
+   "Abacaxi assado"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-098",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual cor de roupa muita gente usa na virada do ano, para atrair paz?",
+  "alternativas": [
+   "Roxo",
+   "Cinza",
+   "Marrom",
+   "Branco"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-099",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual calça larga, presa na bota, é peça típica do gaúcho?",
+  "alternativas": [
+   "Bombacha",
+   "Pantalona",
+   "Bermuda",
+   "Jogger"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-100",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "facil",
+  "pergunta": "Qual animal traz os ovos de chocolate, na tradição da Páscoa?",
+  "alternativas": [
+   "Galinha",
+   "Pato",
+   "Cordeiro",
+   "Coelho"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-101",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual criatura amazônica é um gigante fedorento, de um olho só?",
+  "alternativas": [
+   "Mapinguari",
+   "Curupira",
+   "Matinta Perera",
+   "Boto-cor-de-rosa"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-102",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual outro nome da Cobra Grande, serpente gigante dos rios amazônicos?",
+  "alternativas": [
+   "Boitatá",
+   "Boiúna",
+   "Iara",
+   "Mapinguari"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-103",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual folguedo catarinense, de origem açoriana, tem boi, cavalinho e bernúncia?",
+  "alternativas": [
+   "Cavalo-marinho",
+   "Congada",
+   "Boi-de-mamão",
+   "Reisado"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-104",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Campina Grande disputa o título de maior São João do mundo com qual cidade?",
+  "alternativas": [
+   "Mossoró",
+   "Juazeiro do Norte",
+   "Feira de Santana",
+   "Caruaru"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-105",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual festa de Pirenópolis, em Goiás, encena batalhas com cavaleiros mascarados?",
+  "alternativas": [
+   "Cavalhadas",
+   "Folia de Reis",
+   "Congada",
+   "Reisado"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-106",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dança gaúcha é dançada por homens que batem os pés, com esporas, em disputa?",
+  "alternativas": [
+   "Fandango",
+   "Chula",
+   "Xote",
+   "Maxixe"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-107",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "No folclore gaúcho, a quem se pede ajuda para encontrar objetos perdidos?",
+  "alternativas": [
+   "Saci",
+   "Curupira",
+   "Negrinho do Pastoreio",
+   "Boitatá"
+  ],
+  "correta": 2,
+  "curiosidade": "Acende-se uma vela e faz-se o pedido."
+ },
+ {
+  "id": "mc-folclore-108",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Segundo a lenda, a Mula sem Cabeça é uma mulher castigada por se envolver com quem?",
+  "alternativas": [
+   "Um soldado",
+   "Um fazendeiro",
+   "Um rei",
+   "Um padre"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-109",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "O jongo, dança de origem africana, é tradicional de qual região do Brasil?",
+  "alternativas": [
+   "Sudeste",
+   "Nordeste",
+   "Sul",
+   "Norte"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-110",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "A dança da quadrilha junina é inspirada em uma dança de salão de qual país?",
+  "alternativas": [
+   "Portugal",
+   "França",
+   "Espanha",
+   "Itália"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-111",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "O Halloween tem origem na festa celta chamada:",
+  "alternativas": [
+   "Beltane",
+   "Imbolc",
+   "Samhain",
+   "Yule"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-112",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país o Sinterklaas chega todo ano de barco, vindo da Espanha?",
+  "alternativas": [
+   "Alemanha",
+   "Bélgica",
+   "Suíça",
+   "Países Baixos"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-113",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual festa maranhense virou Patrimônio Imaterial da Humanidade pela Unesco, em 2019?",
+  "alternativas": [
+   "Bumba meu boi",
+   "Tambor de crioula",
+   "Festa do Divino",
+   "Reisado"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-114",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual é a cor do boi Caprichoso, no Festival de Parintins?",
+  "alternativas": [
+   "Vermelho",
+   "Azul",
+   "Verde",
+   "Branco"
+  ],
+  "correta": 1,
+  "curiosidade": "O adversário é o Garantido, de vermelho."
+ },
+ {
+  "id": "mc-folclore-115",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual santo inspirou a figura do Papai Noel?",
+  "alternativas": [
+   "São Francisco",
+   "São José",
+   "São Nicolau",
+   "São Jorge"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-116",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Em que país se celebra o Dia dos Mortos com caveiras coloridas?",
+  "alternativas": [
+   "Peru",
+   "Espanha",
+   "Cuba",
+   "México"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-117",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "A procissão do Círio de Nazaré acontece todo ano em qual cidade?",
+  "alternativas": [
+   "Belém",
+   "Salvador",
+   "Recife",
+   "São Luís"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-118",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual orixá é homenageado com oferendas ao mar em 2 de fevereiro, na Bahia?",
+  "alternativas": [
+   "Oxum",
+   "Iemanjá",
+   "Iansã",
+   "Nanã"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-119",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "A Festa do Divino Espírito Santo foi trazida ao Brasil por colonizadores de qual país?",
+  "alternativas": [
+   "Espanha",
+   "Itália",
+   "Portugal",
+   "França"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-120",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual lenda do Piauí fala de um homem de cabeça em forma de cuia, que assombra os rios de Teresina?",
+  "alternativas": [
+   "Capelobo",
+   "Comadre Fulozinha",
+   "Quibungo",
+   "Cabeça de Cuia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-121",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Segundo a lenda dos Sateré-Mawé, o guaraná nasceu de qual parte do corpo de um menino?",
+  "alternativas": [
+   "Dos cabelos",
+   "Dos olhos",
+   "Do coração",
+   "Das mãos"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-122",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade baiana acontece a Festa da Boa Morte, de uma irmandade de mulheres negras?",
+  "alternativas": [
+   "Santo Amaro",
+   "Cachoeira",
+   "Porto Seguro",
+   "Ilhéus"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-123",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade paulista, no Vale do Paraíba, é famosa pelo carnaval de marchinhas e pela Festa do Divino?",
+  "alternativas": [
+   "Cunha",
+   "Ubatuba",
+   "São Luiz do Paraitinga",
+   "Taubaté"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-124",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "No bumba meu boi, quem mata o boi do patrão para realizar o desejo da esposa grávida?",
+  "alternativas": [
+   "Mateus",
+   "Pai Francisco",
+   "Cazumbá",
+   "O Capitão"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-125",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "A micareta, carnaval fora de época, nasceu em qual cidade baiana?",
+  "alternativas": [
+   "Vitória da Conquista",
+   "Ilhéus",
+   "Feira de Santana",
+   "Juazeiro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-126",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual lenda gaúcha fala de uma lagartixa que vira princesa moura numa gruta do cerro do Jarau?",
+  "alternativas": [
+   "A Salamanca do Jarau",
+   "A Mãe do Ouro",
+   "O Boitatá",
+   "O Negrinho do Pastoreio"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-127",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade italiana realiza o Palio, corrida de cavalos entre bairros, numa praça pública?",
+  "alternativas": [
+   "Florença",
+   "Veneza",
+   "Pisa",
+   "Siena"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-128",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "A guerra de água é a marca do Songkran, o Ano-Novo de qual país?",
+  "alternativas": [
+   "Tailândia",
+   "Vietnã",
+   "Japão",
+   "Filipinas"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-129",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país queima bonecos e solta fogos em 5 de novembro, lembrando a Conspiração da Pólvora?",
+  "alternativas": [
+   "Estados Unidos",
+   "Reino Unido",
+   "Irlanda",
+   "França"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-130",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual criatura do folclore tem os pés virados para trás, para despistar quem a persegue?",
+  "alternativas": [
+   "Curupira",
+   "Saci",
+   "Boitatá",
+   "Cuca"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-131",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "A Cuca, vilã do Sítio do Picapau Amarelo, tem a aparência de qual animal?",
+  "alternativas": [
+   "Jacaré",
+   "Coruja",
+   "Cobra",
+   "Onça"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-132",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual instrumento, feito de um arco e uma cabaça, comanda a roda de capoeira?",
+  "alternativas": [
+   "Cavaquinho",
+   "Pandeiro",
+   "Berimbau",
+   "Reco-reco"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-133",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Quais instrumentos formam o trio clássico do forró pé de serra?",
+  "alternativas": [
+   "Sanfona, zabumba e triângulo",
+   "Violão, pandeiro e cuíca",
+   "Viola, rabeca e atabaque",
+   "Sanfona, violão e agogô"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-134",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual festa de Pamplona, na Espanha, tem corrida de touros pelas ruas?",
+  "alternativas": [
+   "La Tomatina",
+   "San Fermín",
+   "Las Fallas",
+   "Feria de Abril"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-135",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade do Ceará é o maior centro de romarias a Padre Cícero?",
+  "alternativas": [
+   "Canindé",
+   "Sobral",
+   "Crato",
+   "Juazeiro do Norte"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-136",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual é o Dia de Reis, que encerra o ciclo natalino com as folias de Reis?",
+  "alternativas": [
+   "1º de janeiro",
+   "25 de dezembro",
+   "6 de janeiro",
+   "20 de janeiro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-137",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual festa das luzes, com lamparinas e fogos, é uma das maiores celebrações da Índia?",
+  "alternativas": [
+   "Holi",
+   "Vesak",
+   "Hanami",
+   "Diwali"
+  ],
+  "correta": 3
+ }
 ]

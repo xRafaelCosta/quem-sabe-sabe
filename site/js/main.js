@@ -122,7 +122,7 @@ function mostrarInicio() {
     <div class="logo grande"><span class="logo-1">Quem Sabe,</span><span class="logo-2">Sabe!</span></div>
     <p class="inicio-sub">O jogo de perguntas da sala de casa</p>
     <button id="btn-tv" class="botao grande" autofocus>Abrir o jogo nesta TV</button>
-    <button id="btn-cel" class="botao fino">Vou jogar pelo celular</button>
+    <button id="btn-cel" class="botao fino">Vou jogar pelo celular ou computador</button>
     <button id="btn-som" class="botao fino">Testar o som</button>
     <p id="res-som" class="dica">Na TV, aperte o botão do meio do controle.</p>
   </div>`;

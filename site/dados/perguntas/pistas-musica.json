@@ -17,7 +17,7 @@
     "id": "tp-musica-002",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Compositor italiano",
@@ -33,7 +33,7 @@
     "id": "tp-musica-003",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Música ou banda",
     "pistas": [
       "Banda britânica",
@@ -77,7 +77,7 @@
     "id": "tp-musica-006",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Compositor alemão",
@@ -93,7 +93,7 @@
     "id": "tp-musica-007",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Cantora gaúcha",
@@ -123,7 +123,7 @@
     "id": "tp-musica-009",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Cantor jamaicano",
@@ -139,7 +139,7 @@
     "id": "tp-musica-010",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Música ou banda",
     "pistas": [
       "Banda britânica",
@@ -216,7 +216,7 @@
     "id": "tp-musica-015",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Maestro carioca",
@@ -233,7 +233,7 @@
     "id": "tp-musica-016",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Cantor baiano",
@@ -249,7 +249,7 @@
     "id": "tp-musica-017",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Cantor baiano",
@@ -265,7 +265,7 @@
     "id": "tp-musica-018",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Ritmo brasileiro",
@@ -279,7 +279,7 @@
     "id": "tp-musica-019",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Ritmo brasileiro",
@@ -293,7 +293,7 @@
     "id": "tp-musica-020",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Guitarrista americano",
@@ -309,7 +309,7 @@
     "id": "tp-musica-021",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Cantor britânico",
@@ -351,7 +351,7 @@
     "id": "tp-musica-024",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Música ou banda",
     "pistas": [
       "Banda americana",
@@ -365,7 +365,7 @@
     "id": "tp-musica-025",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Compositor austríaco",
@@ -381,7 +381,7 @@
     "id": "tp-musica-026",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Chorão carioca",
@@ -426,7 +426,7 @@
     "id": "tp-musica-029",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Compositor carioca",
@@ -442,7 +442,7 @@
     "id": "tp-musica-030",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Música ou banda",
     "pistas": [
       "Grupo sueco",
@@ -502,7 +502,7 @@
     "id": "tp-musica-034",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Ritmo baiano",
@@ -530,7 +530,7 @@
     "id": "tp-musica-036",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Cantor pernambucano",
@@ -546,7 +546,7 @@
     "id": "tp-musica-037",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Cantor carioca",
@@ -560,7 +560,7 @@
     "id": "tp-musica-038",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Cantora paulistana",
@@ -574,7 +574,7 @@
     "id": "tp-musica-039",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Compositor russo",
@@ -591,7 +591,7 @@
     "id": "tp-musica-040",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Compositor alemão",
@@ -637,7 +637,7 @@
     "id": "tp-musica-043",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Cantor italiano de ópera",
@@ -653,7 +653,7 @@
     "id": "tp-musica-044",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Música ou banda",
     "pistas": [
       "Banda irlandesa",
@@ -667,7 +667,7 @@
     "id": "tp-musica-045",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Sambista carioca",
@@ -695,7 +695,7 @@
     "id": "tp-musica-047",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Objeto",
     "pistas": [
       "Instrumento de um arco",
@@ -709,7 +709,7 @@
     "id": "tp-musica-048",
     "tipo": "pistas",
     "categoria": "musica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Cantor americano",

@@ -22,7 +22,7 @@
   "id": "or-mundo-002",
   "tipo": "ordenar",
   "categoria": "mundo",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "enunciado": "Do menor para o maior planeta.",
   "itens": [
    "Mercúrio",
@@ -41,7 +41,7 @@
   "id": "or-mundo-003",
   "tipo": "ordenar",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "enunciado": "Do mais perto para o mais longe do Sol.",
   "itens": [
    "Terra",
@@ -79,7 +79,7 @@
   "id": "or-mundo-005",
   "tipo": "ordenar",
   "categoria": "mundo",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "enunciado": "Da montanha mais alta para a mais baixa.",
   "itens": [
    "Everest",
@@ -136,7 +136,7 @@
   "id": "or-mundo-008",
   "tipo": "ordenar",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "enunciado": "Do maior para o menor oceano.",
   "itens": [
    "Pacífico",
@@ -174,7 +174,7 @@
   "id": "or-mundo-010",
   "tipo": "ordenar",
   "categoria": "mundo",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "enunciado": "Da cidade mais ao norte para a mais ao sul.",
   "itens": [
    "Oslo",
@@ -193,7 +193,7 @@
   "id": "or-mundo-011",
   "tipo": "ordenar",
   "categoria": "mundo",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do mais antigo para o mais recente.",
   "itens": [
    "Independência dos EUA",
@@ -250,7 +250,7 @@
   "id": "or-mundo-014",
   "tipo": "ordenar",
   "categoria": "mundo",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do país mais populoso para o menos populoso.",
   "itens": [
    "China",
@@ -307,7 +307,7 @@
   "id": "or-mundo-017",
   "tipo": "ordenar",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Do mais antigo para o mais recente.",
   "itens": [
    "Pirâmide de Gizé",
@@ -326,7 +326,7 @@
   "id": "or-mundo-018",
   "tipo": "ordenar",
   "categoria": "mundo",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do maior para o menor país em área.",
   "itens": [
    "Brasil",
@@ -383,7 +383,7 @@
   "id": "or-mundo-021",
   "tipo": "ordenar",
   "categoria": "mundo",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do menor para o maior país em área.",
   "itens": [
    "Vaticano",
@@ -497,7 +497,7 @@
   "id": "or-mundo-027",
   "tipo": "ordenar",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Da capital mais alta para a mais baixa em altitude.",
   "itens": [
    "Quito",
@@ -516,7 +516,7 @@
   "id": "or-mundo-028",
   "tipo": "ordenar",
   "categoria": "mundo",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Da cidade mais ao norte para a mais ao sul.",
   "itens": [
    "Londres",
@@ -535,7 +535,7 @@
   "id": "or-mundo-029",
   "tipo": "ordenar",
   "categoria": "mundo",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do continente mais populoso para o menos populoso.",
   "itens": [
    "Ásia",
@@ -554,7 +554,7 @@
   "id": "or-mundo-030",
   "tipo": "ordenar",
   "categoria": "mundo",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Da construção mais antiga para a mais recente.",
   "itens": [
    "Torre Eiffel",

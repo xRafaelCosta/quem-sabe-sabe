@@ -118,7 +118,7 @@
   "id": "mc-fitness-009",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "O latíssimo do dorso é o nome técnico de qual músculo?",
   "alternativas": [
    "Trapézio",
@@ -162,7 +162,7 @@
   "id": "mc-fitness-012",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual músculo forma o tanquinho da barriga?",
   "alternativas": [
    "Oblíquo externo",
@@ -219,7 +219,7 @@
   "id": "mc-fitness-016",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Quantos exercícios o bi-set junta, um logo após o outro?",
   "alternativas": [
    "Três",
@@ -276,7 +276,7 @@
   "id": "mc-fitness-020",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual destes é uma postura de yoga?",
   "alternativas": [
    "Gladiador",
@@ -333,7 +333,7 @@
   "id": "mc-fitness-024",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual equipamento parece uma bola de ferro com alça?",
   "alternativas": [
    "Anilha",
@@ -390,7 +390,7 @@
   "id": "mc-fitness-028",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Quantas vezes Arnold Schwarzenegger ganhou o Mister Olympia?",
   "alternativas": [
    "Cinco",
@@ -448,7 +448,7 @@
   "id": "mc-fitness-032",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "A frequência cardíaca é medida em qual unidade?",
   "alternativas": [
    "Quilos por minuto",
@@ -477,7 +477,7 @@
   "id": "mc-fitness-034",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "A quilocaloria mede qual grandeza?",
   "alternativas": [
    "Energia",
@@ -521,7 +521,7 @@
   "id": "mc-fitness-037",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual nutriente é formado por aminoácidos?",
   "alternativas": [
    "Carboidrato",
@@ -535,7 +535,7 @@
   "id": "mc-fitness-038",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual nutriente é a principal fonte de energia rápida do corpo?",
   "alternativas": [
    "Carboidrato",
@@ -563,7 +563,7 @@
   "id": "mc-fitness-040",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual aparelho de cardio simula uma caminhada com pedais em arco?",
   "alternativas": [
    "Esteira",
@@ -591,7 +591,7 @@
   "id": "mc-fitness-042",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual exercício junta agachamento, prancha e salto?",
   "alternativas": [
    "Burpee",
@@ -649,7 +649,7 @@
   "id": "mc-fitness-046",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "facil",
   "pergunta": "Onde ficam os músculos isquiotibiais?",
   "alternativas": [
    "Atrás da coxa",
@@ -663,7 +663,7 @@
   "id": "mc-fitness-047",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "O exercício desenvolvimento trabalha mais qual músculo?",
   "alternativas": [
    "Panturrilhas",
@@ -705,7 +705,7 @@
   "id": "mc-fitness-050",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "O que é a volta à calma no fim do treino?",
   "alternativas": [
    "Exercícios leves para baixar o ritmo",
@@ -747,7 +747,7 @@
   "id": "mc-fitness-053",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual qualidade física uma corrida longa mais exige?",
   "alternativas": [
    "Flexibilidade",
@@ -761,7 +761,7 @@
   "id": "mc-fitness-054",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "A aula de dança Zumba nasceu em qual país?",
   "alternativas": [
    "Colômbia",
@@ -790,7 +790,7 @@
   "id": "mc-fitness-056",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual é o estilo de natação mais rápido?",
   "alternativas": [
    "Peito",
@@ -875,7 +875,7 @@
   "id": "mc-fitness-062",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "O que é o longão para quem corre?",
   "alternativas": [
    "Um treino longo de corrida",
@@ -889,7 +889,7 @@
   "id": "mc-fitness-063",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Quantas provas tem o decatlo?",
   "alternativas": [
    "Oito",
@@ -904,7 +904,7 @@
   "id": "mc-fitness-064",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Quantas provas tem o heptatlo?",
   "alternativas": [
    "Cinco",
@@ -932,7 +932,7 @@
   "id": "mc-fitness-066",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual nutriente tem cerca de 9 quilocalorias por grama?",
   "alternativas": [
    "Gordura",
@@ -1004,7 +1004,7 @@
   "id": "mc-fitness-071",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Quais são os três movimentos do powerlifting?",
   "alternativas": [
    "Agachamento, remada e rosca",
@@ -1018,7 +1018,7 @@
   "id": "mc-fitness-072",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Quais são os dois movimentos do levantamento de peso olímpico?",
   "alternativas": [
    "Supino e agachamento",
@@ -1033,7 +1033,7 @@
   "id": "mc-fitness-073",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Como se chama o aumento do tamanho do músculo?",
   "alternativas": [
    "Atrofia",
@@ -1047,7 +1047,7 @@
   "id": "mc-fitness-074",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "O teste de Cooper mede a distância percorrida em quantos minutos?",
   "alternativas": [
    "12",
@@ -1062,7 +1062,7 @@
   "id": "mc-fitness-075",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Quanto mede uma volta na pista oficial de atletismo?",
   "alternativas": [
    "200 metros",
@@ -1134,7 +1134,7 @@
   "id": "mc-fitness-080",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "A prancha é um exemplo de qual tipo de contração muscular?",
   "alternativas": [
    "Concêntrica",
@@ -1148,7 +1148,7 @@
   "id": "mc-fitness-081",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "O coração é formado por qual tipo de músculo?",
   "alternativas": [
    "Liso",
@@ -1177,7 +1177,7 @@
   "id": "mc-fitness-083",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "O músculo masseter ajuda a fazer o quê?",
   "alternativas": [
    "Piscar",
@@ -1191,7 +1191,7 @@
   "id": "mc-fitness-084",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "O músculo sóleo fica em qual parte do corpo?",
   "alternativas": [
    "No antebraço",
@@ -1205,7 +1205,7 @@
   "id": "mc-fitness-085",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Onde ficam os músculos adutores?",
   "alternativas": [
    "Costas",
@@ -1219,7 +1219,7 @@
   "id": "mc-fitness-086",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Em qual parte da perna fica o tibial anterior?",
   "alternativas": [
    "Na frente da canela",
@@ -1233,7 +1233,7 @@
   "id": "mc-fitness-087",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Na academia, o que é o core?",
   "alternativas": [
    "Os pés",
@@ -1262,7 +1262,7 @@
   "id": "mc-fitness-089",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual aparelho trabalha o quadríceps esticando os joelhos, sentado?",
   "alternativas": [
    "Mesa flexora",
@@ -1276,7 +1276,7 @@
   "id": "mc-fitness-090",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual exercício apoia as costas no banco e sobe o quadril com uma barra?",
   "alternativas": [
    "Elevação pélvica",
@@ -1291,7 +1291,7 @@
   "id": "mc-fitness-091",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual acessório cilíndrico de espuma é usado para massagear os músculos?",
   "alternativas": [
    "Anilha",
@@ -1306,7 +1306,7 @@
   "id": "mc-fitness-092",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Como se chama a bola pesada usada em treinos de força?",
   "alternativas": [
    "Bola de tênis",
@@ -1334,7 +1334,7 @@
   "id": "mc-fitness-094",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual cor tem a camisa do líder do Tour de France?",
   "alternativas": [
    "Amarela",
@@ -1348,7 +1348,7 @@
   "id": "mc-fitness-095",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Ao descer o peso controlando, o músculo faz qual contração?",
   "alternativas": [
    "Concêntrica",
@@ -1362,7 +1362,7 @@
   "id": "mc-fitness-096",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Na corrida, o que é um tiro?",
   "alternativas": [
    "Um trecho longo e lento",
@@ -1376,7 +1376,7 @@
   "id": "mc-fitness-097",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual aparelho trabalha a parte de trás da coxa, dobrando os joelhos?",
   "alternativas": [
    "Cadeira extensora",
@@ -1404,7 +1404,7 @@
   "id": "mc-fitness-099",
   "tipo": "multipla",
   "categoria": "fitness",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual exercício trabalha a panturrilha?",
   "alternativas": [
    "Rosca direta",
@@ -1428,5 +1428,537 @@
   ],
   "correta": 2,
   "curiosidade": "A primeira edição teve apenas 15 competidores."
+ },
+ {
+  "id": "mc-fitness-101",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Na musculação, o que significa 1RM?",
+  "alternativas": [
+   "A carga máxima para uma repetição",
+   "O descanso mínimo entre as séries",
+   "Uma série feita em um minuto",
+   "A repetição mais lenta do treino"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-102",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o maior músculo do corpo humano em massa?",
+  "alternativas": [
+   "Quadríceps",
+   "Glúteo máximo",
+   "Latíssimo do dorso",
+   "Peitoral maior"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-103",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "A dor muscular que aparece um ou dois dias após o treino vem de quê?",
+  "alternativas": [
+   "Ácido lático acumulado por dias",
+   "Falta de oxigênio no sangue",
+   "Microlesões nas fibras musculares",
+   "Inflamação nos ossos"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-104",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o método em que a carga sobe a cada série e as repetições diminuem?",
+  "alternativas": [
+   "Drop set",
+   "Bi-set",
+   "Super-série",
+   "Pirâmide crescente"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-105",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual técnica usa um parceiro para ajudar nas últimas repetições, depois da falha?",
+  "alternativas": [
+   "Repetição forçada",
+   "Pirâmide",
+   "Drop set",
+   "Rest-pause"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-106",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Na maratona, o que os corredores chamam de “muro”?",
+  "alternativas": [
+   "Subida mais íngreme do percurso",
+   "Queda brusca de energia perto do km 30",
+   "Pausa obrigatória para hidratação",
+   "Cerca de contenção na largada"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-107",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos minutos de atividade aeróbica moderada por semana a OMS recomenda a adultos, no mínimo?",
+  "alternativas": [
+   "60",
+   "90",
+   "150",
+   "240"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-108",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Por quanto tempo se costuma manter um alongamento estático?",
+  "alternativas": [
+   "2 a 5 segundos",
+   "2 minutos",
+   "5 minutos",
+   "20 a 30 segundos"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-109",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos aminoácidos são essenciais, que o corpo humano não produz?",
+  "alternativas": [
+   "Nove",
+   "Cinco",
+   "Doze",
+   "Vinte"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-110",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual faixa de IMC é considerada normal para adultos?",
+  "alternativas": [
+   "15 a 18",
+   "18,5 a 24,9",
+   "25 a 29,9",
+   "30 a 35"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-111",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual exercício sobe os ombros em direção às orelhas, com halteres ou barra?",
+  "alternativas": [
+   "Remada alta",
+   "Elevação lateral",
+   "Encolhimento",
+   "Desenvolvimento"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-112",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Na pegada pronada, como ficam as palmas das mãos?",
+  "alternativas": [
+   "Voltadas para cima",
+   "Voltadas uma para a outra",
+   "Uma para cima, outra para baixo",
+   "Voltadas para baixo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-113",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "No treino de corrida, o que é o fartlek?",
+  "alternativas": [
+   "Variação livre de ritmos durante o treino",
+   "Corrida só em subidas",
+   "Corrida com pesos nas pernas",
+   "Revezamento entre corredores"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-114",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "O que o VO2 máx mede?",
+  "alternativas": [
+   "Volume total de sangue",
+   "O máximo de oxigênio usado no esforço",
+   "Velocidade máxima de corrida",
+   "Peso máximo levantado"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-115",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o princípio de aumentar a carga do treino aos poucos, ao longo das semanas?",
+  "alternativas": [
+   "Treino em circuito",
+   "Descarga muscular",
+   "Sobrecarga progressiva",
+   "Adaptação reversa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-116",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual postura de yoga lembra um V invertido, com mãos e pés no chão?",
+  "alternativas": [
+   "Guerreiro",
+   "Árvore",
+   "Cobra",
+   "Cachorro olhando para baixo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-117",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos quilômetros de natação tem a prova completa do Ironman?",
+  "alternativas": [
+   "3,8 km",
+   "1,5 km",
+   "2,5 km",
+   "5 km"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-118",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o objetivo da “carga de carboidratos” antes de uma maratona?",
+  "alternativas": [
+   "Perder peso rapidamente",
+   "Encher os estoques de glicogênio",
+   "Ganhar massa muscular",
+   "Evitar a sede na prova"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-119",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama a reserva de carboidrato guardada no fígado e nos músculos?",
+  "alternativas": [
+   "Glucagon",
+   "Glicerol",
+   "Glicogênio",
+   "Colesterol"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-120",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Na rosca direta, o bíceps é o agonista. Que papel faz o tríceps?",
+  "alternativas": [
+   "Sinergista",
+   "Estabilizador",
+   "Motor principal",
+   "Antagonista"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-121",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou o CrossFit?",
+  "alternativas": [
+   "Greg Glassman",
+   "Joe Weider",
+   "Jack LaLanne",
+   "Arnold Schwarzenegger"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-122",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual músculo profundo, ligado à lombar, ajuda a flexionar o quadril?",
+  "alternativas": [
+   "Piriforme",
+   "Psoas",
+   "Glúteo médio",
+   "Adutor longo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-123",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama a técnica de prender o ar para estabilizar o tronco em levantamentos pesados?",
+  "alternativas": [
+   "Manobra de Heimlich",
+   "Respiração diafragmática",
+   "Manobra de Valsalva",
+   "Respiração em tempos"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-124",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Quem venceu oito Mister Olympia seguidos, de 1998 a 2005?",
+  "alternativas": [
+   "Lee Haney",
+   "Dorian Yates",
+   "Phil Heath",
+   "Ronnie Coleman"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-125",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Quem foi o primeiro homem a correr uma milha em menos de quatro minutos, em 1954?",
+  "alternativas": [
+   "Roger Bannister",
+   "Sebastian Coe",
+   "Steve Ovett",
+   "Emil Zátopek"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-126",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual vitamina costuma faltar em dietas veganas e precisa ser suplementada?",
+  "alternativas": [
+   "Vitamina C",
+   "Vitamina B12",
+   "Vitamina A",
+   "Vitamina K"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-127",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "No agachamento, o que significa o “valgo” do joelho?",
+  "alternativas": [
+   "Joelhos que abrem para fora",
+   "Joelhos travados no fim",
+   "Joelhos que se fecham para dentro",
+   "Calcanhares que saem do chão"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-128",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Como se calcula o IMC?",
+  "alternativas": [
+   "Peso multiplicado pela altura",
+   "Altura dividida pelo peso",
+   "Peso dividido pela idade",
+   "Peso dividido pela altura ao quadrado"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-129",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual é a distância aproximada da corrida de São Silvestre?",
+  "alternativas": [
+   "15 km",
+   "10 km",
+   "21 km",
+   "5 km"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-130",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual é a distância aproximada de uma meia maratona?",
+  "alternativas": [
+   "15 km",
+   "21 km",
+   "25 km",
+   "30 km"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-131",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual tipo de alongamento mantém a posição parada, sem movimento?",
+  "alternativas": [
+   "Dinâmico",
+   "Balístico",
+   "Estático",
+   "Rítmico"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-132",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual tecido liga o músculo ao osso?",
+  "alternativas": [
+   "Ligamento",
+   "Cartilagem",
+   "Fáscia",
+   "Tendão"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-133",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "A banana é rica em qual mineral?",
+  "alternativas": [
+   "Potássio",
+   "Ferro",
+   "Sódio",
+   "Zinco"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-134",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual nome popular tem a dor na canela comum em quem corre muito?",
+  "alternativas": [
+   "Fascite plantar",
+   "Canelite",
+   "Bursite",
+   "Tendinite de Aquiles"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-135",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual exercício leva halteres para os lados até a altura dos ombros?",
+  "alternativas": [
+   "Elevação frontal",
+   "Remada alta",
+   "Elevação lateral",
+   "Crucifixo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-136",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual fórmula clássica estima a frequência cardíaca máxima?",
+  "alternativas": [
+   "180 menos a idade",
+   "200 menos a idade",
+   "250 menos a idade",
+   "220 menos a idade"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-137",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a fase do movimento em que o músculo encurta ao fazer força?",
+  "alternativas": [
+   "Concêntrica",
+   "Excêntrica",
+   "Isométrica",
+   "Isocinética"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-138",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual apelido tinha Arnold Schwarzenegger no fisiculturismo?",
+  "alternativas": [
+   "Touro Alemão",
+   "Carvalho Austríaco",
+   "Leão de Viena",
+   "Gigante Loiro"
+  ],
+  "correta": 1
  }
 ]

@@ -1,102 +1,2823 @@
 [
-{"id":"mc-infantil-001","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual robô da Pixar passa os dias compactando lixo na Terra?","alternativas":["Baymax","R2-D2","WALL-E","Robbie"],"correta":2,"curiosidade":"No começo do filme, o único amigo dele é uma barata."},
-{"id":"mc-infantil-002","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Quem é o aprendiz de feiticeiro do Castelo Rá-Tim-Bum?","alternativas":["Nino","Pedro","Biba","Zeca"],"correta":0},
-{"id":"mc-infantil-003","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Em que animal o patinho feio se transforma no fim da história?","alternativas":["Pato","Ganso","Cisne","Pavão"],"correta":2,"curiosidade":"A história é de Hans Christian Andersen."},
-{"id":"mc-infantil-004","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual bicho é o Remy, cozinheiro do filme Ratatouille?","alternativas":["Gato","Rato","Coelho","Esquilo"],"correta":1},
-{"id":"mc-infantil-005","tipo":"multipla","categoria":"infantil","dificuldade":"dificil","pergunta":"Qual é o nome da gata de Alice no País das Maravilhas?","alternativas":["Duquesa","Dinah","Mingau","Frajola"],"correta":1},
-{"id":"mc-infantil-006","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual jogo usa uma bola pesada para derrubar pinos?","alternativas":["Boliche","Críquete","Bocha","Golfe"],"correta":0},
-{"id":"mc-infantil-007","tipo":"multipla","categoria":"infantil","dificuldade":"dificil","pergunta":"Em qual cidadezinha mora o Chico Bento?","alternativas":["Vila Sésamo","Vila Feliz","Vila Abobrinha","Vila Pinhão"],"correta":2},
-{"id":"mc-infantil-008","tipo":"multipla","categoria":"infantil","dificuldade":"dificil","pergunta":"O nome Teddy bear, do ursinho de pelúcia, vem do apelido de qual presidente americano?","alternativas":["Theodore Roosevelt","Abraham Lincoln","George Washington","John Kennedy"],"correta":0},
-{"id":"mc-infantil-009","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Quantos anões moram com a Branca de Neve na casa da floresta?","alternativas":["Cinco","Sete","Seis","Nove"],"correta":1,"curiosidade":"Um deles, o Dunga, nunca fala."},
-{"id":"mc-infantil-010","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual personagem do Sítio é um sabugo de milho muito sábio?","alternativas":["Marquês de Rabicó","Visconde de Sabugosa","Tio Barnabé","Quindim"],"correta":1},
-{"id":"mc-infantil-011","tipo":"multipla","categoria":"infantil","dificuldade":"dificil","pergunta":"Qual tubarão de Procurando Nemo tenta ser vegetariano?","alternativas":["Bruce","Dory","Gill","Crush"],"correta":0},
-{"id":"mc-infantil-012","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual personagem do folclore tem os pés virados para trás?","alternativas":["Saci","Curupira","Boto","Iara"],"correta":1,"curiosidade":"Ele protege as florestas."},
-{"id":"mc-infantil-013","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Que bicho de estimação tem a família Flintstone?","alternativas":["Um mamute","Um dinossauro","Um tigre-dentes-de-sabre","Um pterodátilo"],"correta":1},
-{"id":"mc-infantil-014","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual é o nome da gata da Magali, da Turma da Mônica?","alternativas":["Mingau","Floquinho","Bidu","Sansão"],"correta":0},
-{"id":"mc-infantil-015","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual brinquedo de Toy Story é um astronauta?","alternativas":["Rex","Buzz Lightyear","Hamm","Slinky"],"correta":1},
-{"id":"mc-infantil-016","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Em qual brincadeira dois times puxam uma corda para lados opostos?","alternativas":["Pula-corda","Cama de gato","Cabo de guerra","Amarelinha"],"correta":2},
-{"id":"mc-infantil-017","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual urso preguiçoso e divertido é amigo do Mogli?","alternativas":["Pooh","Paddington","Baloo","Zé Colmeia"],"correta":2},
-{"id":"mc-infantil-018","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"O que o Menino Maluquinho tem na cabeça?","alternativas":["Um chapéu","Um boné","Uma panela","Um capacete"],"correta":2,"curiosidade":"O livro é de Ziraldo e saiu em 1980."},
-{"id":"mc-infantil-019","tipo":"multipla","categoria":"infantil","dificuldade":"dificil","pergunta":"A bruxa Cuca, do Sítio do Picapau Amarelo, tem cabeça de qual animal?","alternativas":["Sapo","Jacaré","Lobo","Coruja"],"correta":1},
-{"id":"mc-infantil-020","tipo":"multipla","categoria":"infantil","dificuldade":"dificil","pergunta":"Qual cachorro cuida das crianças Darling em Peter Pan?","alternativas":["Pluto","Totó","Nana","Bidu"],"correta":2},
-{"id":"mc-infantil-021","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual personagem de O Rei Leão é um javali?","alternativas":["Pumba","Timão","Zazu","Rafiki"],"correta":0},
-{"id":"mc-infantil-022","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual é o nome do boneco de neve de Frozen?","alternativas":["Sven","Kristoff","Hans","Olaf"],"correta":3,"curiosidade":"Ele sonha com o verão."},
-{"id":"mc-infantil-023","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual animal é o Perry, de Phineas e Ferb?","alternativas":["Castor","Lontra","Tamanduá","Ornitorrinco"],"correta":3,"curiosidade":"Ele vive como agente secreto disfarçado de bicho de estimação."},
-{"id":"mc-infantil-024","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual é o nome do cachorro falante de Up?","alternativas":["Kevin","Russell","Muntz","Dug"],"correta":3,"curiosidade":"A coleira dele traduz o que ele pensa."},
-{"id":"mc-infantil-025","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"De que é feita a casa da bruxa em João e Maria?","alternativas":["Doces","Tijolos","Madeira","Gelo"],"correta":0},
-{"id":"mc-infantil-026","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual brincadeira se joga pulando em casas desenhadas no chão?","alternativas":["Pega-pega","Esconde-esconde","Amarelinha","Passa-anel"],"correta":2,"curiosidade":"Em Portugal, ela costuma ser chamada de jogo da macaca."},
-{"id":"mc-infantil-027","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual boneca russa guarda várias bonecas menores dentro dela?","alternativas":["Boneca de pano","Matrioska","Boneca de porcelana","Kokeshi"],"correta":1,"curiosidade":"Cada boneca se abre ao meio e guarda outra menor."},
-{"id":"mc-infantil-028","tipo":"multipla","categoria":"infantil","dificuldade":"dificil","pergunta":"Qual ave é o Zazu, assistente do rei em O Rei Leão?","alternativas":["Tucano","Calau","Papagaio","Coruja"],"correta":1},
-{"id":"mc-infantil-029","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual animal é o Tigrão, amigo do Ursinho Pooh?","alternativas":["Tigre","Leão","Onça","Gato"],"correta":0,"curiosidade":"O Tigrão adora pular."},
-{"id":"mc-infantil-030","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Como se chama a fadinha amiga de Peter Pan?","alternativas":["Sininho","Fada Madrinha","Fada Azul","Flora"],"correta":0,"curiosidade":"Em inglês, ela se chama Tinker Bell."},
-{"id":"mc-infantil-031","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual é o nome do carro de corrida vermelho protagonista de Carros?","alternativas":["Mate","Doc Hudson","Luigi","Relâmpago McQueen"],"correta":3,"curiosidade":"O número dele é 95."},
-{"id":"mc-infantil-032","tipo":"multipla","categoria":"infantil","dificuldade":"dificil","pergunta":"Qual é o nome do porquinho de Chico Bento?","alternativas":["Rabicó","Babe","Peppa","Torresmo"],"correta":3},
-{"id":"mc-infantil-033","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual tartaruga surfista aparece em Procurando Nemo?","alternativas":["Bruce","Crush","Gill","Nigel"],"correta":1},
-{"id":"mc-infantil-034","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual brinquedo de Toy Story é um dinossauro verde?","alternativas":["Slinky","Hamm","Rex","Sr. Cabeça de Batata"],"correta":2},
-{"id":"mc-infantil-035","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual bichinho faz o papel de consciência do Pinóquio?","alternativas":["Uma formiga","Uma cigarra","Um grilo","Uma joaninha"],"correta":2},
-{"id":"mc-infantil-036","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual elefantinho da Disney tem orelhas tão grandes que consegue voar?","alternativas":["Babar","Horton","Dumbo","Tantor"],"correta":2,"curiosidade":"O filme é de 1941."},
-{"id":"mc-infantil-037","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual flor mágica vai perdendo pétalas em A Bela e a Fera?","alternativas":["Margarida","Rosa","Tulipa","Girassol"],"correta":1},
-{"id":"mc-infantil-038","tipo":"multipla","categoria":"infantil","dificuldade":"dificil","pergunta":"Qual é o dinossauro verde criado por Mauricio de Sousa?","alternativas":["Dino","Horácio","Rex","Barney"],"correta":1},
-{"id":"mc-infantil-039","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual alienígena azul se torna amigo da menina Lilo?","alternativas":["Jumba","Pleakley","Stitch","Gantu"],"correta":2,"curiosidade":"A história se passa no Havaí."},
-{"id":"mc-infantil-040","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual dragãozinho é o companheiro de Mulan?","alternativas":["Pumba","Sebastião","Abu","Mushu"],"correta":3},
-{"id":"mc-infantil-041","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual é a comida preferida da Magali, da Turma da Mônica?","alternativas":["Pizza","Sorvete","Bolo de chocolate","Melancia"],"correta":3},
-{"id":"mc-infantil-042","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual é o nome da sereia protagonista de A Pequena Sereia?","alternativas":["Aurora","Bela","Tiana","Ariel"],"correta":3,"curiosidade":"Ela troca a voz por pernas."},
-{"id":"mc-infantil-043","tipo":"multipla","categoria":"infantil","dificuldade":"dificil","pergunta":"Qual Pokémon tem o número 1 na Pokédex?","alternativas":["Pikachu","Charmander","Bulbasaur","Squirtle"],"correta":2},
-{"id":"mc-infantil-044","tipo":"multipla","categoria":"infantil","dificuldade":"dificil","pergunta":"Quem escreveu Peter Pan?","alternativas":["Lewis Carroll","J. M. Barrie","Roald Dahl","Monteiro Lobato"],"correta":1},
-{"id":"mc-infantil-045","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Quem sai da lâmpada mágica de Aladdin para realizar desejos?","alternativas":["O Mago","A Fada","O Gênio","O Sultão"],"correta":2},
-{"id":"mc-infantil-046","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual emoção é amarela em Divertida Mente?","alternativas":["Tristeza","Alegria","Raiva","Nojinho"],"correta":1},
-{"id":"mc-infantil-047","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Com que objeto a princesa Aurora fura o dedo na Bela Adormecida?","alternativas":["Espinho de rosa","Alfinete de costura","Ponta de tesoura","Fuso de uma roca"],"correta":3},
-{"id":"mc-infantil-048","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual bruxa mora no Castelo Rá-Tim-Bum com o Nino?","alternativas":["Morgana","Cuca","Malévola","Úrsula"],"correta":0},
-{"id":"mc-infantil-049","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual personagem do folclore pula numa perna só e usa gorro vermelho?","alternativas":["Curupira","Boitatá","Saci","Iara"],"correta":2,"curiosidade":"O Dia do Saci é comemorado em 31 de outubro."},
-{"id":"mc-infantil-050","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual monstro tem um olho só e é amigo do Sulley em Monstros S.A.?","alternativas":["Mike Wazowski","Randall","Boo","Roz"],"correta":0},
-{"id":"mc-infantil-051","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Na fábula da lebre e da tartaruga, quem vence a corrida?","alternativas":["A lebre","A tartaruga","O coelho","O sapo"],"correta":1,"curiosidade":"A fábula é atribuída a Esopo."},
-{"id":"mc-infantil-052","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"No conto João e o Pé de Feijão, o que João troca pelos feijões mágicos?","alternativas":["Um cavalo","A vaca da família","Uma galinha","A casa da família"],"correta":1},
-{"id":"mc-infantil-053","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Quem é o melhor amigo de Relâmpago McQueen, um guincho?","alternativas":["Doc Hudson","Sally","Luigi","Mate"],"correta":3},
-{"id":"mc-infantil-054","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual animal é o Bambi?","alternativas":["Cervo","Alce","Cavalo","Cabra"],"correta":0},
-{"id":"mc-infantil-055","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual amigo do Ursinho Pooh é um burrinho pessimista?","alternativas":["Tigrão","Bisonho","Leitão","Abel"],"correta":1,"curiosidade":"O Bisonho vive perdendo o próprio rabo."},
-{"id":"mc-infantil-056","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Em que a abóbora de Cinderela se transforma?","alternativas":["Numa carruagem","Numa casa","Num cavalo","Num vestido"],"correta":0,"curiosidade":"Os ratinhos viram cavalos."},
-{"id":"mc-infantil-057","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual flor o Pequeno Príncipe cuida no seu planeta?","alternativas":["Uma margarida","Uma rosa","Uma tulipa","Uma violeta"],"correta":1,"curiosidade":"O livro é de Antoine de Saint-Exupéry."},
-{"id":"mc-infantil-058","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual vilã quer fazer casacos com a pele de filhotes em 101 Dálmatas?","alternativas":["Malévola","Úrsula","Madame Min","Cruella"],"correta":3},
-{"id":"mc-infantil-059","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual animal engana a Chapeuzinho Vermelho fingindo ser a vovó?","alternativas":["Raposa","Urso","Gato","Lobo"],"correta":3},
-{"id":"mc-infantil-060","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Que bicho é o Abu, companheiro do Aladdin?","alternativas":["Macaco","Papagaio","Tigre","Cachorro"],"correta":0},
-{"id":"mc-infantil-061","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual é a cor do vestido da Mônica?","alternativas":["Azul","Verde","Amarelo","Vermelho"],"correta":3,"curiosidade":"Ela é a dona da rua."},
-{"id":"mc-infantil-062","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual é o vilão pirata que tem um gancho no lugar da mão em Peter Pan?","alternativas":["Barba Negra","Capitão Gancho","Capitão Nemo","Long John Silver"],"correta":1},
-{"id":"mc-infantil-063","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual é o restaurante onde o Bob Esponja trabalha?","alternativas":["Balde de Lixo","Siri Cascudo","Lanchonete do Lula","Delícia do Mar"],"correta":1,"curiosidade":"O patrão dele é o Sr. Siriguejo."},
-{"id":"mc-infantil-064","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual brincadeira usa uma venda nos olhos?","alternativas":["Cabra-cega","Pique-esconde","Cinco Marias","Passa-anel"],"correta":0},
-{"id":"mc-infantil-065","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual princesa tem cabelos enormes e vive presa numa torre?","alternativas":["Ariel","Bela","Jasmine","Rapunzel"],"correta":3,"curiosidade":"O filme da Disney com ela se chama Enrolados."},
-{"id":"mc-infantil-066","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual é o nome do cachorro do Mickey?","alternativas":["Bidu","Rex","Totó","Pluto"],"correta":3,"curiosidade":"Pluto não fala, mas o Pateta, outro cachorro, fala."},
-{"id":"mc-infantil-067","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual amigo de Dorothy quer ganhar um cérebro?","alternativas":["Espantalho","Homem de Lata","Leão Covarde","Totó"],"correta":0},
-{"id":"mc-infantil-068","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual é o protagonista de Kung Fu Panda?","alternativas":["Shifu","Po","Tigresa","Oogway"],"correta":1},
-{"id":"mc-infantil-069","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual brinquedo de papel e linha sobe no céu com a ajuda do vento?","alternativas":["Pião","Bumerangue","Pipa","Ioiô"],"correta":2},
-{"id":"mc-infantil-070","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Quem é a namorada do Mickey Mouse?","alternativas":["Minnie","Margarida","Clarabela","Pateta"],"correta":0},
-{"id":"mc-infantil-071","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual ave é o Piu-Piu, que vive fugindo do gato Frajola?","alternativas":["Pardal","Canário","Pintinho","Beija-flor"],"correta":1},
-{"id":"mc-infantil-072","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Quem é o vizinho e melhor amigo de Fred Flintstone?","alternativas":["George Jetson","Dick Vigarista","Barney Rubble","Zé Colmeia"],"correta":2},
-{"id":"mc-infantil-073","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual animal é o Quindim, do Sítio do Picapau Amarelo?","alternativas":["Hipopótamo","Elefante","Búfalo","Rinoceronte"],"correta":3},
-{"id":"mc-infantil-074","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual menino é criado por lobos na selva em O Livro da Selva?","alternativas":["Tarzan","Peter Pan","Mogli","Aladdin"],"correta":2,"curiosidade":"A história foi escrita por Rudyard Kipling."},
-{"id":"mc-infantil-075","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"O que o velho Carl amarra na casa para voar no filme Up?","alternativas":["Foguetes","Hélices","Asas","Balões"],"correta":3,"curiosidade":"O filme é de 2009."},
-{"id":"mc-infantil-076","tipo":"multipla","categoria":"infantil","dificuldade":"dificil","pergunta":"Quem publicou em 1697 os Contos da Mamãe Gansa?","alternativas":["Irmãos Grimm","Hans Andersen","Esopo","Charles Perrault"],"correta":3},
-{"id":"mc-infantil-077","tipo":"multipla","categoria":"infantil","dificuldade":"dificil","pergunta":"Qual é o grande pássaro amarelo da Vila Sésamo brasileira?","alternativas":["Come-Come","Beto","Garibaldo","Ênio"],"correta":2},
-{"id":"mc-infantil-078","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Onde mora o Bob Esponja?","alternativas":["Num abacaxi","Numa concha","Numa bota velha","Numa lata"],"correta":0,"curiosidade":"O vizinho Lula Molusco mora numa casa que parece uma estátua da Ilha de Páscoa."},
-{"id":"mc-infantil-079","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual é o superpoder do Sr. Incrível?","alternativas":["Voar","Super força","Ficar invisível","Esticar o corpo"],"correta":1},
-{"id":"mc-infantil-080","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual é o nome do coelhinho amigo de Bambi?","alternativas":["Flor","Pernalonga","Tambor","Coelho Branco"],"correta":2},
-{"id":"mc-infantil-081","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual é a cor do Pluto, o cachorro do Mickey?","alternativas":["Azul","Preto","Verde","Amarelo"],"correta":3},
-{"id":"mc-infantil-082","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual animal Alice segue até o País das Maravilhas?","alternativas":["Coelho branco","Gato preto","Tatu","Gambá"],"correta":0},
-{"id":"mc-infantil-083","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Onde o Chaves costuma se esconder?","alternativas":["Num baú","Numa caixa","Num armário","Num barril"],"correta":3,"curiosidade":"Chaves é um seriado mexicano."},
-{"id":"mc-infantil-084","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual livro de Roald Dahl fala de um menino que ganha ingresso para uma fábrica de doces?","alternativas":["A Fantástica Fábrica de Chocolate","Matilda","O Bom Gigante Amigo","As Bruxas"],"correta":0},
-{"id":"mc-infantil-085","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Quem escreveu Alice no País das Maravilhas?","alternativas":["Roald Dahl","C. S. Lewis","Lewis Carroll","J. M. Barrie"],"correta":2},
-{"id":"mc-infantil-086","tipo":"multipla","categoria":"infantil","dificuldade":"dificil","pergunta":"Qual cavalo persegue Flynn Rider em Enrolados?","alternativas":["Maximus","Pégaso","Khan","Spirit"],"correta":0},
-{"id":"mc-infantil-087","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual tigre é o vilão de O Livro da Selva?","alternativas":["Scar","Rajá","Shere Khan","Tigrão"],"correta":2},
-{"id":"mc-infantil-088","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual personagem de Alice some e deixa só o sorriso no ar?","alternativas":["Chapeleiro Maluco","Lagarta azul","Coelho Branco","Gato de Cheshire"],"correta":3},
-{"id":"mc-infantil-089","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual princesa se casa com o ogro Shrek?","alternativas":["Rapunzel","Bela","Jasmine","Fiona"],"correta":3,"curiosidade":"Shrek mora num pântano."},
-{"id":"mc-infantil-090","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual é o nome do cachorro azul do Franjinha?","alternativas":["Floquinho","Mingau","Bidu","Astronauta"],"correta":2,"curiosidade":"O Bidu foi um dos primeiros personagens de Mauricio de Sousa."},
-{"id":"mc-infantil-091","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual animal é o Pascal, amigo da Rapunzel?","alternativas":["Sapo","Lagarto","Papagaio","Camaleão"],"correta":3},
-{"id":"mc-infantil-092","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual ursinho adora mel e vive no Bosque dos Cem Acres?","alternativas":["Paddington","Ursinho Pooh","Baloo","Lotso"],"correta":1,"curiosidade":"O criador do Pooh foi o escritor A. A. Milne."},
-{"id":"mc-infantil-093","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual é o nome da menina de O Mágico de Oz?","alternativas":["Alice","Wendy","Dorothy","Heidi"],"correta":2},
-{"id":"mc-infantil-094","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Em que época se passa o desenho Os Jetsons?","alternativas":["No futuro","Na Idade da Pedra","Na Idade Média","No faroeste"],"correta":0,"curiosidade":"Os Jetsons foram criados pelos mesmos autores de Os Flintstones."},
-{"id":"mc-infantil-095","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual animal é o Sebastião, amigo da Ariel?","alternativas":["Caranguejo","Polvo","Lagosta","Tartaruga"],"correta":0},
-{"id":"mc-infantil-096","tipo":"multipla","categoria":"infantil","dificuldade":"facil","pergunta":"Qual peixe azul de memória curta ajuda Marlin a encontrar o filho?","alternativas":["Dory","Bruce","Gill","Peixe-Lua"],"correta":0},
-{"id":"mc-infantil-097","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual é o nome do pai de Nemo?","alternativas":["Gill","Bruce","Crush","Marlin"],"correta":3,"curiosidade":"O Marlin também é um peixe-palhaço."},
-{"id":"mc-infantil-098","tipo":"multipla","categoria":"infantil","dificuldade":"dificil","pergunta":"Qual é o nome do gato malvado da madrasta de Cinderela?","alternativas":["Tom","Félix","Lúcifer","Garfield"],"correta":2},
-{"id":"mc-infantil-099","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Qual é o nome do irmão caçula da Peppa Pig?","alternativas":["Pedro","Danny","Suzy","George"],"correta":3,"curiosidade":"O George adora o brinquedo de dinossauro dele."},
-{"id":"mc-infantil-100","tipo":"multipla","categoria":"infantil","dificuldade":"media","pergunta":"Em Moana, qual semideus tem um anzol mágico?","alternativas":["Maui","Tamatoa","Heihei","Kakamora"],"correta":0}
+ {
+  "id": "mc-infantil-001",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual robô da Pixar passa os dias compactando lixo na Terra?",
+  "alternativas": [
+   "Baymax",
+   "R2-D2",
+   "WALL-E",
+   "Robbie"
+  ],
+  "correta": 2,
+  "curiosidade": "No começo do filme, o único amigo dele é uma barata."
+ },
+ {
+  "id": "mc-infantil-002",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Quem é o aprendiz de feiticeiro do Castelo Rá-Tim-Bum?",
+  "alternativas": [
+   "Nino",
+   "Pedro",
+   "Biba",
+   "Zeca"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-003",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Em que animal o patinho feio se transforma no fim da história?",
+  "alternativas": [
+   "Pato",
+   "Ganso",
+   "Cisne",
+   "Pavão"
+  ],
+  "correta": 2,
+  "curiosidade": "A história é de Hans Christian Andersen."
+ },
+ {
+  "id": "mc-infantil-004",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual bicho é o Remy, cozinheiro do filme Ratatouille?",
+  "alternativas": [
+   "Gato",
+   "Rato",
+   "Coelho",
+   "Esquilo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-005",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da gata de Alice no País das Maravilhas?",
+  "alternativas": [
+   "Duquesa",
+   "Dinah",
+   "Mingau",
+   "Frajola"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-006",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual jogo usa uma bola pesada para derrubar pinos?",
+  "alternativas": [
+   "Boliche",
+   "Críquete",
+   "Bocha",
+   "Golfe"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-007",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidadezinha mora o Chico Bento?",
+  "alternativas": [
+   "Vila Sésamo",
+   "Vila Feliz",
+   "Vila Abobrinha",
+   "Vila Pinhão"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-008",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "O nome Teddy bear, do ursinho de pelúcia, vem do apelido de qual presidente americano?",
+  "alternativas": [
+   "Theodore Roosevelt",
+   "Abraham Lincoln",
+   "George Washington",
+   "John Kennedy"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-009",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Quantos anões moram com a Branca de Neve na casa da floresta?",
+  "alternativas": [
+   "Cinco",
+   "Sete",
+   "Seis",
+   "Nove"
+  ],
+  "correta": 1,
+  "curiosidade": "Um deles, o Dunga, nunca fala."
+ },
+ {
+  "id": "mc-infantil-010",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual personagem do Sítio é um sabugo de milho muito sábio?",
+  "alternativas": [
+   "Marquês de Rabicó",
+   "Visconde de Sabugosa",
+   "Tio Barnabé",
+   "Quindim"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-011",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual tubarão de Procurando Nemo tenta ser vegetariano?",
+  "alternativas": [
+   "Bruce",
+   "Dory",
+   "Gill",
+   "Crush"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-012",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual personagem do folclore tem os pés virados para trás?",
+  "alternativas": [
+   "Saci",
+   "Curupira",
+   "Boto",
+   "Iara"
+  ],
+  "correta": 1,
+  "curiosidade": "Ele protege as florestas."
+ },
+ {
+  "id": "mc-infantil-013",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Que bicho de estimação tem a família Flintstone?",
+  "alternativas": [
+   "Um mamute",
+   "Um dinossauro",
+   "Um tigre-dentes-de-sabre",
+   "Um pterodátilo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-014",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da gata da Magali, da Turma da Mônica?",
+  "alternativas": [
+   "Mingau",
+   "Floquinho",
+   "Bidu",
+   "Sansão"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-015",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual brinquedo de Toy Story é um astronauta?",
+  "alternativas": [
+   "Rex",
+   "Buzz Lightyear",
+   "Hamm",
+   "Slinky"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-016",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Em qual brincadeira dois times puxam uma corda para lados opostos?",
+  "alternativas": [
+   "Pula-corda",
+   "Cama de gato",
+   "Cabo de guerra",
+   "Amarelinha"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-017",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual urso preguiçoso e divertido é amigo do Mogli?",
+  "alternativas": [
+   "Pooh",
+   "Paddington",
+   "Baloo",
+   "Zé Colmeia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-018",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "O que o Menino Maluquinho tem na cabeça?",
+  "alternativas": [
+   "Um chapéu",
+   "Um boné",
+   "Uma panela",
+   "Um capacete"
+  ],
+  "correta": 2,
+  "curiosidade": "O livro é de Ziraldo e saiu em 1980."
+ },
+ {
+  "id": "mc-infantil-019",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "A bruxa Cuca, do Sítio do Picapau Amarelo, tem cabeça de qual animal?",
+  "alternativas": [
+   "Sapo",
+   "Jacaré",
+   "Lobo",
+   "Coruja"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-020",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual cachorro cuida das crianças Darling em Peter Pan?",
+  "alternativas": [
+   "Pluto",
+   "Totó",
+   "Nana",
+   "Bidu"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-021",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual personagem de O Rei Leão é um javali?",
+  "alternativas": [
+   "Pumba",
+   "Timão",
+   "Zazu",
+   "Rafiki"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-022",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do boneco de neve de Frozen?",
+  "alternativas": [
+   "Sven",
+   "Kristoff",
+   "Hans",
+   "Olaf"
+  ],
+  "correta": 3,
+  "curiosidade": "Ele sonha com o verão."
+ },
+ {
+  "id": "mc-infantil-023",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual animal é o Perry, de Phineas e Ferb?",
+  "alternativas": [
+   "Castor",
+   "Lontra",
+   "Tamanduá",
+   "Ornitorrinco"
+  ],
+  "correta": 3,
+  "curiosidade": "Ele vive como agente secreto disfarçado de bicho de estimação."
+ },
+ {
+  "id": "mc-infantil-024",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do cachorro falante de Up?",
+  "alternativas": [
+   "Kevin",
+   "Russell",
+   "Muntz",
+   "Dug"
+  ],
+  "correta": 3,
+  "curiosidade": "A coleira dele traduz o que ele pensa."
+ },
+ {
+  "id": "mc-infantil-025",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "De que é feita a casa da bruxa em João e Maria?",
+  "alternativas": [
+   "Doces",
+   "Tijolos",
+   "Madeira",
+   "Gelo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-026",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual brincadeira se joga pulando em casas desenhadas no chão?",
+  "alternativas": [
+   "Pega-pega",
+   "Esconde-esconde",
+   "Amarelinha",
+   "Passa-anel"
+  ],
+  "correta": 2,
+  "curiosidade": "Em Portugal, ela costuma ser chamada de jogo da macaca."
+ },
+ {
+  "id": "mc-infantil-027",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual boneca russa guarda várias bonecas menores dentro dela?",
+  "alternativas": [
+   "Boneca de pano",
+   "Matrioska",
+   "Boneca de porcelana",
+   "Kokeshi"
+  ],
+  "correta": 1,
+  "curiosidade": "Cada boneca se abre ao meio e guarda outra menor."
+ },
+ {
+  "id": "mc-infantil-028",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ave é o Zazu, assistente do rei em O Rei Leão?",
+  "alternativas": [
+   "Tucano",
+   "Calau",
+   "Papagaio",
+   "Coruja"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-029",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual animal é o Tigrão, amigo do Ursinho Pooh?",
+  "alternativas": [
+   "Tigre",
+   "Leão",
+   "Onça",
+   "Gato"
+  ],
+  "correta": 0,
+  "curiosidade": "O Tigrão adora pular."
+ },
+ {
+  "id": "mc-infantil-030",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama a fadinha amiga de Peter Pan?",
+  "alternativas": [
+   "Sininho",
+   "Fada Madrinha",
+   "Fada Azul",
+   "Flora"
+  ],
+  "correta": 0,
+  "curiosidade": "Em inglês, ela se chama Tinker Bell."
+ },
+ {
+  "id": "mc-infantil-031",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do carro de corrida vermelho protagonista de Carros?",
+  "alternativas": [
+   "Mate",
+   "Doc Hudson",
+   "Luigi",
+   "Relâmpago McQueen"
+  ],
+  "correta": 3,
+  "curiosidade": "O número dele é 95."
+ },
+ {
+  "id": "mc-infantil-032",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do porquinho de Chico Bento?",
+  "alternativas": [
+   "Rabicó",
+   "Babe",
+   "Peppa",
+   "Torresmo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-033",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual tartaruga surfista aparece em Procurando Nemo?",
+  "alternativas": [
+   "Bruce",
+   "Crush",
+   "Gill",
+   "Nigel"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-034",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual brinquedo de Toy Story é um dinossauro verde?",
+  "alternativas": [
+   "Slinky",
+   "Hamm",
+   "Rex",
+   "Sr. Cabeça de Batata"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-035",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual bichinho faz o papel de consciência do Pinóquio?",
+  "alternativas": [
+   "Uma formiga",
+   "Uma cigarra",
+   "Um grilo",
+   "Uma joaninha"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-036",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual elefantinho da Disney tem orelhas tão grandes que consegue voar?",
+  "alternativas": [
+   "Babar",
+   "Horton",
+   "Dumbo",
+   "Tantor"
+  ],
+  "correta": 2,
+  "curiosidade": "O filme é de 1941."
+ },
+ {
+  "id": "mc-infantil-037",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual flor mágica vai perdendo pétalas em A Bela e a Fera?",
+  "alternativas": [
+   "Margarida",
+   "Rosa",
+   "Tulipa",
+   "Girassol"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-038",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o dinossauro verde criado por Mauricio de Sousa?",
+  "alternativas": [
+   "Dino",
+   "Horácio",
+   "Rex",
+   "Barney"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-039",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual alienígena azul se torna amigo da menina Lilo?",
+  "alternativas": [
+   "Jumba",
+   "Pleakley",
+   "Stitch",
+   "Gantu"
+  ],
+  "correta": 2,
+  "curiosidade": "A história se passa no Havaí."
+ },
+ {
+  "id": "mc-infantil-040",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual dragãozinho é o companheiro de Mulan?",
+  "alternativas": [
+   "Pumba",
+   "Sebastião",
+   "Abu",
+   "Mushu"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-041",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a comida preferida da Magali, da Turma da Mônica?",
+  "alternativas": [
+   "Pizza",
+   "Sorvete",
+   "Bolo de chocolate",
+   "Melancia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-042",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome da sereia protagonista de A Pequena Sereia?",
+  "alternativas": [
+   "Aurora",
+   "Bela",
+   "Tiana",
+   "Ariel"
+  ],
+  "correta": 3,
+  "curiosidade": "Ela troca a voz por pernas."
+ },
+ {
+  "id": "mc-infantil-043",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual Pokémon tem o número 1 na Pokédex?",
+  "alternativas": [
+   "Pikachu",
+   "Charmander",
+   "Bulbasaur",
+   "Squirtle"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-044",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Quem escreveu Peter Pan?",
+  "alternativas": [
+   "Lewis Carroll",
+   "J. M. Barrie",
+   "Roald Dahl",
+   "Monteiro Lobato"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-045",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Quem sai da lâmpada mágica de Aladdin para realizar desejos?",
+  "alternativas": [
+   "O Mago",
+   "A Fada",
+   "O Gênio",
+   "O Sultão"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-046",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual emoção é amarela em Divertida Mente?",
+  "alternativas": [
+   "Tristeza",
+   "Alegria",
+   "Raiva",
+   "Nojinho"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-047",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Com que objeto a princesa Aurora fura o dedo na Bela Adormecida?",
+  "alternativas": [
+   "Espinho de rosa",
+   "Alfinete de costura",
+   "Ponta de tesoura",
+   "Fuso de uma roca"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-048",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual bruxa mora no Castelo Rá-Tim-Bum com o Nino?",
+  "alternativas": [
+   "Morgana",
+   "Cuca",
+   "Malévola",
+   "Úrsula"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-049",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual personagem do folclore pula numa perna só e usa gorro vermelho?",
+  "alternativas": [
+   "Curupira",
+   "Boitatá",
+   "Saci",
+   "Iara"
+  ],
+  "correta": 2,
+  "curiosidade": "O Dia do Saci é comemorado em 31 de outubro."
+ },
+ {
+  "id": "mc-infantil-050",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual monstro tem um olho só e é amigo do Sulley em Monstros S.A.?",
+  "alternativas": [
+   "Mike Wazowski",
+   "Randall",
+   "Boo",
+   "Roz"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-051",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Na fábula da lebre e da tartaruga, quem vence a corrida?",
+  "alternativas": [
+   "A lebre",
+   "A tartaruga",
+   "O coelho",
+   "O sapo"
+  ],
+  "correta": 1,
+  "curiosidade": "A fábula é atribuída a Esopo."
+ },
+ {
+  "id": "mc-infantil-052",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "No conto João e o Pé de Feijão, o que João troca pelos feijões mágicos?",
+  "alternativas": [
+   "Um cavalo",
+   "A vaca da família",
+   "Uma galinha",
+   "A casa da família"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-053",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Quem é o melhor amigo de Relâmpago McQueen, um guincho?",
+  "alternativas": [
+   "Doc Hudson",
+   "Sally",
+   "Luigi",
+   "Mate"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-054",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual animal é o Bambi?",
+  "alternativas": [
+   "Cervo",
+   "Alce",
+   "Cavalo",
+   "Cabra"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-055",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual amigo do Ursinho Pooh é um burrinho pessimista?",
+  "alternativas": [
+   "Tigrão",
+   "Bisonho",
+   "Leitão",
+   "Abel"
+  ],
+  "correta": 1,
+  "curiosidade": "O Bisonho vive perdendo o próprio rabo."
+ },
+ {
+  "id": "mc-infantil-056",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Em que a abóbora de Cinderela se transforma?",
+  "alternativas": [
+   "Numa carruagem",
+   "Numa casa",
+   "Num cavalo",
+   "Num vestido"
+  ],
+  "correta": 0,
+  "curiosidade": "Os ratinhos viram cavalos."
+ },
+ {
+  "id": "mc-infantil-057",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual flor o Pequeno Príncipe cuida no seu planeta?",
+  "alternativas": [
+   "Uma margarida",
+   "Uma rosa",
+   "Uma tulipa",
+   "Uma violeta"
+  ],
+  "correta": 1,
+  "curiosidade": "O livro é de Antoine de Saint-Exupéry."
+ },
+ {
+  "id": "mc-infantil-058",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual vilã quer fazer casacos com a pele de filhotes em 101 Dálmatas?",
+  "alternativas": [
+   "Malévola",
+   "Úrsula",
+   "Madame Min",
+   "Cruella"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-059",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual animal engana a Chapeuzinho Vermelho fingindo ser a vovó?",
+  "alternativas": [
+   "Raposa",
+   "Urso",
+   "Gato",
+   "Lobo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-060",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Que bicho é o Abu, companheiro do Aladdin?",
+  "alternativas": [
+   "Macaco",
+   "Papagaio",
+   "Tigre",
+   "Cachorro"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-061",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a cor do vestido da Mônica?",
+  "alternativas": [
+   "Azul",
+   "Verde",
+   "Amarelo",
+   "Vermelho"
+  ],
+  "correta": 3,
+  "curiosidade": "Ela é a dona da rua."
+ },
+ {
+  "id": "mc-infantil-062",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o vilão pirata que tem um gancho no lugar da mão em Peter Pan?",
+  "alternativas": [
+   "Barba Negra",
+   "Capitão Gancho",
+   "Capitão Nemo",
+   "Long John Silver"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-063",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o restaurante onde o Bob Esponja trabalha?",
+  "alternativas": [
+   "Balde de Lixo",
+   "Siri Cascudo",
+   "Lanchonete do Lula",
+   "Delícia do Mar"
+  ],
+  "correta": 1,
+  "curiosidade": "O patrão dele é o Sr. Siriguejo."
+ },
+ {
+  "id": "mc-infantil-064",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual brincadeira usa uma venda nos olhos?",
+  "alternativas": [
+   "Cabra-cega",
+   "Pique-esconde",
+   "Cinco Marias",
+   "Passa-anel"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-065",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual princesa tem cabelos enormes e vive presa numa torre?",
+  "alternativas": [
+   "Ariel",
+   "Bela",
+   "Jasmine",
+   "Rapunzel"
+  ],
+  "correta": 3,
+  "curiosidade": "O filme da Disney com ela se chama Enrolados."
+ },
+ {
+  "id": "mc-infantil-066",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do cachorro do Mickey?",
+  "alternativas": [
+   "Bidu",
+   "Rex",
+   "Totó",
+   "Pluto"
+  ],
+  "correta": 3,
+  "curiosidade": "Pluto não fala, mas o Pateta, outro cachorro, fala."
+ },
+ {
+  "id": "mc-infantil-067",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual amigo de Dorothy quer ganhar um cérebro?",
+  "alternativas": [
+   "Espantalho",
+   "Homem de Lata",
+   "Leão Covarde",
+   "Totó"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-068",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o protagonista de Kung Fu Panda?",
+  "alternativas": [
+   "Shifu",
+   "Po",
+   "Tigresa",
+   "Oogway"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-069",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual brinquedo de papel e linha sobe no céu com a ajuda do vento?",
+  "alternativas": [
+   "Pião",
+   "Bumerangue",
+   "Pipa",
+   "Ioiô"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-070",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Quem é a namorada do Mickey Mouse?",
+  "alternativas": [
+   "Minnie",
+   "Margarida",
+   "Clarabela",
+   "Pateta"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-071",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual ave é o Piu-Piu, que vive fugindo do gato Frajola?",
+  "alternativas": [
+   "Pardal",
+   "Canário",
+   "Pintinho",
+   "Beija-flor"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-072",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Quem é o vizinho e melhor amigo de Fred Flintstone?",
+  "alternativas": [
+   "George Jetson",
+   "Dick Vigarista",
+   "Barney Rubble",
+   "Zé Colmeia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-073",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual animal é o Quindim, do Sítio do Picapau Amarelo?",
+  "alternativas": [
+   "Hipopótamo",
+   "Elefante",
+   "Búfalo",
+   "Rinoceronte"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-074",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual menino é criado por lobos na selva em O Livro da Selva?",
+  "alternativas": [
+   "Tarzan",
+   "Peter Pan",
+   "Mogli",
+   "Aladdin"
+  ],
+  "correta": 2,
+  "curiosidade": "A história foi escrita por Rudyard Kipling."
+ },
+ {
+  "id": "mc-infantil-075",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "O que o velho Carl amarra na casa para voar no filme Up?",
+  "alternativas": [
+   "Foguetes",
+   "Hélices",
+   "Asas",
+   "Balões"
+  ],
+  "correta": 3,
+  "curiosidade": "O filme é de 2009."
+ },
+ {
+  "id": "mc-infantil-076",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem publicou em 1697 os Contos da Mamãe Gansa?",
+  "alternativas": [
+   "Irmãos Grimm",
+   "Hans Andersen",
+   "Esopo",
+   "Charles Perrault"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-077",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o grande pássaro amarelo da Vila Sésamo brasileira?",
+  "alternativas": [
+   "Come-Come",
+   "Beto",
+   "Garibaldo",
+   "Ênio"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-078",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Onde mora o Bob Esponja?",
+  "alternativas": [
+   "Num abacaxi",
+   "Numa concha",
+   "Numa bota velha",
+   "Numa lata"
+  ],
+  "correta": 0,
+  "curiosidade": "O vizinho Lula Molusco mora numa casa que parece uma estátua da Ilha de Páscoa."
+ },
+ {
+  "id": "mc-infantil-079",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o superpoder do Sr. Incrível?",
+  "alternativas": [
+   "Voar",
+   "Super força",
+   "Ficar invisível",
+   "Esticar o corpo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-080",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do coelhinho amigo de Bambi?",
+  "alternativas": [
+   "Flor",
+   "Pernalonga",
+   "Tambor",
+   "Coelho Branco"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-081",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é a cor do Pluto, o cachorro do Mickey?",
+  "alternativas": [
+   "Azul",
+   "Preto",
+   "Verde",
+   "Amarelo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-082",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual animal Alice segue até o País das Maravilhas?",
+  "alternativas": [
+   "Coelho branco",
+   "Gato preto",
+   "Tatu",
+   "Gambá"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-083",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Onde o Chaves costuma se esconder?",
+  "alternativas": [
+   "Num baú",
+   "Numa caixa",
+   "Num armário",
+   "Num barril"
+  ],
+  "correta": 3,
+  "curiosidade": "Chaves é um seriado mexicano."
+ },
+ {
+  "id": "mc-infantil-084",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual livro de Roald Dahl fala de um menino que ganha ingresso para uma fábrica de doces?",
+  "alternativas": [
+   "A Fantástica Fábrica de Chocolate",
+   "Matilda",
+   "O Bom Gigante Amigo",
+   "As Bruxas"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-085",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Quem escreveu Alice no País das Maravilhas?",
+  "alternativas": [
+   "Roald Dahl",
+   "C. S. Lewis",
+   "Lewis Carroll",
+   "J. M. Barrie"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-086",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual cavalo persegue Flynn Rider em Enrolados?",
+  "alternativas": [
+   "Maximus",
+   "Pégaso",
+   "Khan",
+   "Spirit"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-087",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual tigre é o vilão de O Livro da Selva?",
+  "alternativas": [
+   "Scar",
+   "Rajá",
+   "Shere Khan",
+   "Tigrão"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-088",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual personagem de Alice some e deixa só o sorriso no ar?",
+  "alternativas": [
+   "Chapeleiro Maluco",
+   "Lagarta azul",
+   "Coelho Branco",
+   "Gato de Cheshire"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-089",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual princesa se casa com o ogro Shrek?",
+  "alternativas": [
+   "Rapunzel",
+   "Bela",
+   "Jasmine",
+   "Fiona"
+  ],
+  "correta": 3,
+  "curiosidade": "Shrek mora num pântano."
+ },
+ {
+  "id": "mc-infantil-090",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do cachorro azul do Franjinha?",
+  "alternativas": [
+   "Floquinho",
+   "Mingau",
+   "Bidu",
+   "Astronauta"
+  ],
+  "correta": 2,
+  "curiosidade": "O Bidu foi um dos primeiros personagens de Mauricio de Sousa."
+ },
+ {
+  "id": "mc-infantil-091",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual animal é o Pascal, amigo da Rapunzel?",
+  "alternativas": [
+   "Sapo",
+   "Lagarto",
+   "Papagaio",
+   "Camaleão"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-092",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual ursinho adora mel e vive no Bosque dos Cem Acres?",
+  "alternativas": [
+   "Paddington",
+   "Ursinho Pooh",
+   "Baloo",
+   "Lotso"
+  ],
+  "correta": 1,
+  "curiosidade": "O criador do Pooh foi o escritor A. A. Milne."
+ },
+ {
+  "id": "mc-infantil-093",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome da menina de O Mágico de Oz?",
+  "alternativas": [
+   "Alice",
+   "Wendy",
+   "Dorothy",
+   "Heidi"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-094",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Em que época se passa o desenho Os Jetsons?",
+  "alternativas": [
+   "No futuro",
+   "Na Idade da Pedra",
+   "Na Idade Média",
+   "No faroeste"
+  ],
+  "correta": 0,
+  "curiosidade": "Os Jetsons foram criados pelos mesmos autores de Os Flintstones."
+ },
+ {
+  "id": "mc-infantil-095",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual animal é o Sebastião, amigo da Ariel?",
+  "alternativas": [
+   "Caranguejo",
+   "Polvo",
+   "Lagosta",
+   "Tartaruga"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-096",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual peixe azul de memória curta ajuda Marlin a encontrar o filho?",
+  "alternativas": [
+   "Dory",
+   "Bruce",
+   "Gill",
+   "Peixe-Lua"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-097",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Qual é o nome do pai de Nemo?",
+  "alternativas": [
+   "Gill",
+   "Bruce",
+   "Crush",
+   "Marlin"
+  ],
+  "correta": 3,
+  "curiosidade": "O Marlin também é um peixe-palhaço."
+ },
+ {
+  "id": "mc-infantil-098",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do gato malvado da madrasta de Cinderela?",
+  "alternativas": [
+   "Tom",
+   "Félix",
+   "Lúcifer",
+   "Garfield"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-099",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do irmão caçula da Peppa Pig?",
+  "alternativas": [
+   "Pedro",
+   "Danny",
+   "Suzy",
+   "George"
+  ],
+  "correta": 3,
+  "curiosidade": "O George adora o brinquedo de dinossauro dele."
+ },
+ {
+  "id": "mc-infantil-100",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "pergunta": "Em Moana, qual semideus tem um anzol mágico?",
+  "alternativas": [
+   "Maui",
+   "Tamatoa",
+   "Heihei",
+   "Kakamora"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-101",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual brinquedo é o vilão do urso rosa com cheiro de morango em Toy Story 3?",
+  "alternativas": [
+   "Lotso",
+   "Zurg",
+   "Sid",
+   "Big Baby"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-102",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Os nomes das Tartarugas Ninja homenageiam artistas de qual período?",
+  "alternativas": [
+   "Barroco",
+   "Renascimento",
+   "Impressionismo",
+   "Idade Média"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-103",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou o Pica-Pau?",
+  "alternativas": [
+   "Walt Disney",
+   "Chuck Jones",
+   "Walter Lantz",
+   "Tex Avery"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-104",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dupla criou o gato Tom e o rato Jerry?",
+  "alternativas": [
+   "Walt Disney e Ub Iwerks",
+   "Chuck Jones e Tex Avery",
+   "Max e Dave Fleischer",
+   "William Hanna e Joseph Barbera"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-105",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual escritor italiano criou o boneco Pinóquio?",
+  "alternativas": [
+   "Carlo Collodi",
+   "Gianni Rodari",
+   "Italo Calvino",
+   "Umberto Eco"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-106",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem escreveu O Mágico de Oz?",
+  "alternativas": [
+   "Lewis Carroll",
+   "L. Frank Baum",
+   "J. M. Barrie",
+   "Roald Dahl"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-107",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o segundo longa-metragem da Pixar, lançado em 1998?",
+  "alternativas": [
+   "Toy Story 2",
+   "Monstros S.A.",
+   "Vida de Inseto",
+   "Procurando Nemo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-108",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual animação brasileira foi indicada ao Oscar de melhor animação em 2016?",
+  "alternativas": [
+   "Rio",
+   "Uma História de Amor e Fúria",
+   "Turma da Mônica: Laços",
+   "O Menino e o Mundo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-109",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual desenho clássico aparecem Dick Vigarista e Penélope Charmosa?",
+  "alternativas": [
+   "Corrida Maluca",
+   "Os Jetsons",
+   "Manda-Chuva",
+   "Os Flintstones"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-110",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "O Rei Leão tem a trama inspirada em qual peça de Shakespeare?",
+  "alternativas": [
+   "Macbeth",
+   "Hamlet",
+   "Romeu e Julieta",
+   "Otelo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-111",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o número do experimento de Stitch, o alienígena azul da Disney?",
+  "alternativas": [
+   "625",
+   "627",
+   "626",
+   "616"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-112",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país se passa a história da menina Heidi?",
+  "alternativas": [
+   "Áustria",
+   "Alemanha",
+   "Noruega",
+   "Suíça"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-113",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem escreveu as histórias do Ursinho Pooh?",
+  "alternativas": [
+   "A. A. Milne",
+   "Beatrix Potter",
+   "Kenneth Grahame",
+   "C. S. Lewis"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-114",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem escreveu O Livro da Selva, que inspirou o filme do Mogli?",
+  "alternativas": [
+   "Mark Twain",
+   "Rudyard Kipling",
+   "Jack London",
+   "Robert Louis Stevenson"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-115",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual dos sete anões não fala e não tem barba?",
+  "alternativas": [
+   "Soneca",
+   "Mestre",
+   "Dunga",
+   "Feliz"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-116",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual animal é o Timão, amigo de Simba em O Rei Leão?",
+  "alternativas": [
+   "Mangusto",
+   "Hiena",
+   "Javali",
+   "Suricato"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-117",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do rato cozinheiro de Ratatouille?",
+  "alternativas": [
+   "Remy",
+   "Emile",
+   "Gusteau",
+   "Linguini"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-118",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual filme da Pixar se inspira no Dia dos Mortos mexicano?",
+  "alternativas": [
+   "Valente",
+   "Coco",
+   "Soul",
+   "Viva"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-119",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o amigo imaginário de Riley em Divertida Mente?",
+  "alternativas": [
+   "Zip Zap",
+   "Bubo",
+   "Bing Bong",
+   "Sparky"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-120",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do cachorrinho do Cebolinha na Turma da Mônica?",
+  "alternativas": [
+   "Bidu",
+   "Pluto",
+   "Rex",
+   "Floquinho"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-121",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o vilão do começo de Os Incríveis que usa bombas num assalto?",
+  "alternativas": [
+   "Bomba Voyage",
+   "Gazerbeam",
+   "Mirage",
+   "Screech"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-122",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o cavalo de Woody em Toy Story 2?",
+  "alternativas": [
+   "Trovão",
+   "Bala no Alvo",
+   "Pé de Vento",
+   "Relâmpago"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-123",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a cor da bandana de Donatello, das Tartarugas Ninja?",
+  "alternativas": [
+   "Azul",
+   "Vermelha",
+   "Roxa",
+   "Laranja"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-124",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem é o grande vilão que persegue os jovens em Caverna do Dragão?",
+  "alternativas": [
+   "Mestre dos Magos",
+   "Merlin",
+   "Mago Negro",
+   "Vingador"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-125",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da irmã de Dexter em O Laboratório de Dexter?",
+  "alternativas": [
+   "Dee Dee",
+   "Mandy",
+   "Courtney",
+   "Blossom"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-126",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual carro trapaceia para ganhar a Copa Pistão em Carros?",
+  "alternativas": [
+   "Doc Hudson",
+   "Chick Hicks",
+   "Tex Dinoco",
+   "Fillmore"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-127",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da mãe de Simba em O Rei Leão?",
+  "alternativas": [
+   "Nala",
+   "Sarafina",
+   "Sarabi",
+   "Zira"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-128",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do cavalo de Mulan?",
+  "alternativas": [
+   "Maximus",
+   "Samson",
+   "Pégaso",
+   "Khan"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-129",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual parque vive o Zé Colmeia?",
+  "alternativas": [
+   "Jellystone",
+   "Yosemite",
+   "Yellowstone",
+   "Sequoia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-130",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do brinquedo feito de garfo descartável em Toy Story 4?",
+  "alternativas": [
+   "Espetinho",
+   "Garfinho",
+   "Colherzinha",
+   "Palito"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-131",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme ganhou o primeiro Oscar de melhor animação, em 2002?",
+  "alternativas": [
+   "Monstros S.A.",
+   "Toy Story 2",
+   "Shrek",
+   "Jimmy Nêutron"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-132",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do esquilo de A Era do Gelo que vive atrás de uma bolota?",
+  "alternativas": [
+   "Sid",
+   "Diego",
+   "Manny",
+   "Scrat"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-133",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual mestre de kung fu treina Po em Kung Fu Panda?",
+  "alternativas": [
+   "Mestre Shifu",
+   "Mestre Splinter",
+   "Mestre Kame",
+   "Mestre Miyagi"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-134",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o protagonista viking de Como Treinar o Seu Dragão?",
+  "alternativas": [
+   "Stoico",
+   "Soluço",
+   "Astrid",
+   "Gobber"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-135",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o dono do gato Garfield?",
+  "alternativas": [
+   "Jim Davis",
+   "Lyman",
+   "Jon Arbuckle",
+   "Binky"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-136",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do cachorro da família Jetson?",
+  "alternativas": [
+   "Rufus",
+   "Scooby",
+   "Brutus",
+   "Astro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-137",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Quem criou Os Simpsons?",
+  "alternativas": [
+   "Matt Groening",
+   "Seth MacFarlane",
+   "Trey Parker",
+   "Mike Judge"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-138",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da cidade onde vivem as Meninas Superpoderosas?",
+  "alternativas": [
+   "Springfield",
+   "Townsville",
+   "Bikini Bottom",
+   "Quahog"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-139",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do vilão caveira que quer dominar o Castelo de Grayskull em He-Man?",
+  "alternativas": [
+   "Mumm-Ra",
+   "Destro",
+   "Esqueleto",
+   "Lord Dread"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-140",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do pai da Ariel em A Pequena Sereia?",
+  "alternativas": [
+   "Rei Netuno",
+   "Rei Midas",
+   "Rei Arthur",
+   "Rei Tritão"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-141",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ratinho é o melhor amigo e conselheiro do elefante Dumbo?",
+  "alternativas": [
+   "Timóteo",
+   "Jaq",
+   "Bernardo",
+   "Tico"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-142",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quais são as três fadas madrinhas da princesa Aurora, em A Bela Adormecida?",
+  "alternativas": [
+   "Flora, Fauna e Verão",
+   "Flora, Fauna e Primavera",
+   "Pérola, Safira e Rubi",
+   "Aurora, Fauna e Esmeralda"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-143",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos filhotes têm Pongo e Perdita no início de 101 Dálmatas?",
+  "alternativas": [
+   "8",
+   "12",
+   "15",
+   "99"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-144",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de 1989 deu início ao chamado Renascimento da Disney?",
+  "alternativas": [
+   "A Bela e a Fera",
+   "Aladdin",
+   "Oliver e Sua Turma",
+   "A Pequena Sereia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-145",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor fez as músicas de A Pequena Sereia, A Bela e a Fera e Aladdin?",
+  "alternativas": [
+   "Alan Menken",
+   "Elton John",
+   "Randy Newman",
+   "Phil Collins"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-146",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro programa infantil de Xuxa, exibido na TV Manchete em 1983?",
+  "alternativas": [
+   "Xou da Xuxa",
+   "Clube da Criança",
+   "Planeta Xuxa",
+   "Xuxa Park"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-147",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cineasta dirigiu o Castelo Rá-Tim-Bum e depois o filme O Ano em que Meus Pais Saíram de Férias?",
+  "alternativas": [
+   "Bruno Barreto",
+   "Walter Salles",
+   "Cao Hamburger",
+   "Laís Bodanzky"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-148",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cantora mirim fazia parte da Turma do Balão Mágico, com Mike, Jairzinho e Tob?",
+  "alternativas": [
+   "Angélica",
+   "Eliana",
+   "Sandy",
+   "Simony"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-149",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual anão de Branca de Neve é tímido e fica vermelho de vergonha?",
+  "alternativas": [
+   "Dengoso",
+   "Zangado",
+   "Soneca",
+   "Atchim"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-150",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme da Disney, de 1940, ganhou o Oscar de melhor canção com When You Wish Upon a Star?",
+  "alternativas": [
+   "Fantasia",
+   "Pinóquio",
+   "Dumbo",
+   "Bambi"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-151",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual cantor fez as músicas do filme Tarzan, da Disney, de 1999?",
+  "alternativas": [
+   "Elton John",
+   "Sting",
+   "Phil Collins",
+   "Peter Gabriel"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-152",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual papel o Mickey faz no segmento mais famoso de Fantasia, de 1940?",
+  "alternativas": [
+   "Maestro da orquestra",
+   "Mágico de circo",
+   "Domador de dragões",
+   "Aprendiz de feiticeiro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-153",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Quais ratinhos ajudam Cinderela a preparar o vestido para o baile?",
+  "alternativas": [
+   "Jaq e Gus",
+   "Tico e Teco",
+   "Bernardo e Bianca",
+   "Timóteo e Mickey"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-154",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual deus do mundo dos mortos é o vilão de Hércules, da Disney?",
+  "alternativas": [
+   "Zeus",
+   "Hades",
+   "Poseidon",
+   "Ares"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-155",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do guaxinim amigo de Pocahontas?",
+  "alternativas": [
+   "Flit",
+   "Percy",
+   "Meeko",
+   "Rocky"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-156",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Em que ano estreou o Castelo Rá-Tim-Bum na TV Cultura?",
+  "alternativas": [
+   "1990",
+   "1986",
+   "1998",
+   "1994"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-157",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual animal é o herói do filme Robin Hood, da Disney, de 1973?",
+  "alternativas": [
+   "Raposa",
+   "Lobo",
+   "Gato",
+   "Coelho"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-158",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual emissora exibia o programa infantil TV Colosso, nos anos 1990?",
+  "alternativas": [
+   "TV Cultura",
+   "Globo",
+   "SBT",
+   "Manchete"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-159",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Em que ano o Xou da Xuxa estreou na Globo?",
+  "alternativas": [
+   "1983",
+   "1989",
+   "1986",
+   "1992"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-160",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do ursinho amigo do Zé Colmeia?",
+  "alternativas": [
+   "Pepe Legal",
+   "Dick Vigarista",
+   "Catatau",
+   "Mutley"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-161",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual caçador careca de voz engraçada vive atrás do Pernalonga e do Patolino?",
+  "alternativas": [
+   "Gaguinho",
+   "Hortelino Trocaletra",
+   "Marvin, o Marciano",
+   "Eufrazino"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-162",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual vilão demoníaco de Samurai Jack joga o herói para o futuro?",
+  "alternativas": [
+   "Mojo Jojo",
+   "Vilgax",
+   "Aku",
+   "Mandark"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-163",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos Oscars de curta de animação Tom e Jerry ganharam?",
+  "alternativas": [
+   "Três",
+   "Cinco",
+   "Sete",
+   "Doze"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-164",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o verdadeiro nome do Salsicha, amigo do Scooby-Doo?",
+  "alternativas": [
+   "Norville",
+   "Norman",
+   "Newton",
+   "Nathaniel"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-165",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o cachorro que ri baixinho das trapalhadas de Dick Vigarista?",
+  "alternativas": [
+   "Astro",
+   "Dino",
+   "Bidu",
+   "Mutley"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-166",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do grande rival de Dexter em O Laboratório de Dexter?",
+  "alternativas": [
+   "Mandark",
+   "Mojo Jojo",
+   "Him",
+   "Vilgax"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-167",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro filme da Pixar a ganhar o Oscar de melhor animação?",
+  "alternativas": [
+   "Os Incríveis",
+   "Monstros S.A.",
+   "Toy Story 2",
+   "Procurando Nemo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-168",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual criador de Samurai Jack também criou O Laboratório de Dexter?",
+  "alternativas": [
+   "Craig McCracken",
+   "Pendleton Ward",
+   "Genndy Tartakovsky",
+   "Matt Groening"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-169",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou o desenho Hora de Aventura, do Cartoon Network?",
+  "alternativas": [
+   "Genndy Tartakovsky",
+   "Craig McCracken",
+   "Butch Hartman",
+   "Pendleton Ward"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-170",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual filme da Disney, de 1942, o Zé Carioca estreou?",
+  "alternativas": [
+   "Os Três Cavaleiros",
+   "Fantasia",
+   "Alô, Amigos",
+   "Bambi"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-171",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual foi a primeira princesa negra da Disney, em 2009?",
+  "alternativas": [
+   "Moana",
+   "Tiana",
+   "Jasmine",
+   "Mulan"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-172",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a bebê de Fred e Wilma Flintstone?",
+  "alternativas": [
+   "Bam-Bam",
+   "Pedrita",
+   "Wilminha",
+   "Betty"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-173",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do gato líder da turma que vive em latas de lixo, da Hanna-Barbera?",
+  "alternativas": [
+   "Manda-Chuva",
+   "Frajola",
+   "Tom",
+   "Garfield"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-174",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Em qual desenho do Cartoon Network a Morte é amiga de duas crianças?",
+  "alternativas": [
+   "Coragem, o Cão Covarde",
+   "Ben 10",
+   "Titio Avô",
+   "Billy e Mandy"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-175",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem de Looney Tunes é o Diabo da Tasmânia?",
+  "alternativas": [
+   "Taz",
+   "Frajola",
+   "Piu-Piu",
+   "Hortelino"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-176",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é a frase clássica do Pernalonga, na dublagem brasileira?",
+  "alternativas": [
+   "O que é que há, velhinho?",
+   "Isso é tudo, pessoal!",
+   "Cadê o coelho?",
+   "Estou ficando maluco!"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-177",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Em qual desenho do Cartoon Network o herói Finn tem um cachorro mágico chamado Jake?",
+  "alternativas": [
+   "Ben 10",
+   "As Meninas Superpoderosas",
+   "Samurai Jack",
+   "Hora de Aventura"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-178",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Em qual filme da Disney a menina Mirabel vive numa casa mágica?",
+  "alternativas": [
+   "Moana",
+   "Encanto",
+   "Raya",
+   "Frozen"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-179",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual menino da Turma da Mônica é o inventor e cientista da turma?",
+  "alternativas": [
+   "Cascão",
+   "Franjinha",
+   "Cebolinha",
+   "Jotalhão"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-180",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Em Encanto, qual irmã Madrigal tem o dom da superforça?",
+  "alternativas": [
+   "Isabela",
+   "Luisa",
+   "Dolores",
+   "Pepa"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-181",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do caranguejo gigante e brilhante, que adora tesouros, em Moana?",
+  "alternativas": [
+   "Te Kā",
+   "Kakamora",
+   "Tamatoa",
+   "Heihei"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-182",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o reino de Lord Farquaad em Shrek?",
+  "alternativas": [
+   "Tão Tão Distante",
+   "Camelot",
+   "Arendelle",
+   "Duloc"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-183",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do cientista de cabelos brancos que inventa as armas de Gru?",
+  "alternativas": [
+   "Dr. Nefário",
+   "Professor Pardal",
+   "Dr. Doofenshmirtz",
+   "Dr. Brainiac"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-184",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual vilão jovem rouba a Pirâmide de Gizé no primeiro Meu Malvado Favorito?",
+  "alternativas": [
+   "El Macho",
+   "Vector",
+   "Balthazar Bratt",
+   "Scarlett Overkill"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-185",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do vilão leopardo-das-neves do primeiro Kung Fu Panda?",
+  "alternativas": [
+   "Lord Shen",
+   "Kai",
+   "Tai Lung",
+   "Camaleoa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-186",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual vilão constrói o Colisor, que abre a ponte entre universos, no Aranhaverso?",
+  "alternativas": [
+   "Duende Verde",
+   "Doutor Octopus",
+   "Mancha",
+   "Rei do Crime"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-187",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o governador ambicioso e vilão de Pocahontas?",
+  "alternativas": [
+   "Ratcliffe",
+   "John Smith",
+   "Kocoum",
+   "Powhatan"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-188",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem rouba o Woody para vender a um museu em Toy Story 2?",
+  "alternativas": [
+   "Sid",
+   "Al",
+   "Lotso",
+   "Zurg"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-189",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem é o vilão disfarçado de Rei Doce em Detona Ralph?",
+  "alternativas": [
+   "Sargento Calhoun",
+   "Félix",
+   "Turbo",
+   "Zangief"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-190",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da avó da família Madrigal em Encanto?",
+  "alternativas": [
+   "Pepa",
+   "Julieta",
+   "Dolores",
+   "Alma"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-191",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do príncipe vilão que engana Anna em Frozen?",
+  "alternativas": [
+   "Hans",
+   "Kristoff",
+   "Duque de Weselton",
+   "Eugene"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-192",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o reino de Elsa e Anna em Frozen?",
+  "alternativas": [
+   "Corona",
+   "Arendelle",
+   "DunBroch",
+   "Atlântida"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-193",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual ator dá voz a Maui na versão original de Moana?",
+  "alternativas": [
+   "Vin Diesel",
+   "Jason Momoa",
+   "Dwayne Johnson",
+   "Chris Hemsworth"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-194",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem é a mãe do Príncipe Encantado e vilã de Shrek 2?",
+  "alternativas": [
+   "Rainha Lillian",
+   "Madrasta",
+   "Bruxa Má",
+   "Fada Madrinha"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-195",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Quais são os nomes das três meninas adotadas por Gru em Meu Malvado Favorito?",
+  "alternativas": [
+   "Margo, Edith e Agnes",
+   "Lucy, Edith e Agnes",
+   "Margo, Nina e Agnes",
+   "Margo, Edith e Lucy"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-196",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual animal é o Mestre Oogway, de Kung Fu Panda?",
+  "alternativas": [
+   "Garça",
+   "Tartaruga",
+   "Panda-vermelho",
+   "Grou"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-197",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do vilão de Os Incríveis que foi fã do Sr. Incrível?",
+  "alternativas": [
+   "Mirage",
+   "Sr. Frio",
+   "Síndrome",
+   "Monstro das Neves"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-198",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do crítico gastronômico de Ratatouille?",
+  "alternativas": [
+   "Gusteau",
+   "Skinner",
+   "Linguini",
+   "Anton Ego"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-199",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem do Aranhaverso é um porco em estilo cartoon?",
+  "alternativas": [
+   "Porco-Aranha",
+   "Peni Parker",
+   "Aranha Noir",
+   "Spider-Gwen"
+  ],
+  "correta": 0
+ }
 ]

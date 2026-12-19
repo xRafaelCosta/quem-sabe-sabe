@@ -33,12 +33,13 @@ function partidaCom(rodadas, nomes = ['a', 'b', 'c']) {
 }
 
 test('regras: opções de aposta, ganho em dobro e perda sem passar de zero', () => {
-  assert.deepEqual(opcoesAposta(0), [100, 250, 500, 1000]);
-  assert.deepEqual(opcoesAposta(3456), [350, 860, 1730, 3456]);
-  assert.equal(resultadoAposta(500, true, 200), 1000);
+  assert.deepEqual(opcoesAposta(), [100, 250, 500, 750], 'valores fixos, tenha quanto tiver');
+  assert.equal(resultadoAposta(500, true, 200), 500);
   assert.equal(resultadoAposta(500, false, 200), -200);
-  assert.equal(pontosPensou(3, 3), 1000);
+  assert.equal(pontosPensou(3, 3), 500);
   assert.equal(pontosPensou(1, 4), 250);
+  assert.equal(pontosPensou(2, 4), 250);
+  assert.equal(pontosPensou(1, 9), 250, 'combinou com alguém: pelo menos 250');
   assert.equal(pontosPensou(0, 4), 0);
 });
 
@@ -61,7 +62,7 @@ test('Pensou Igual: pontos pelo número de pessoas que escreveram igual', () => 
   p.responder('c', 'protetor solar', 1300);
   assert.equal(p.responder('d', 'cerveja', 1400).fechou, true);
   const r = p.resultado.porJogador;
-  assert.equal(r.a.pontos, 670, '2 dos 3 outros escreveram igual');
+  assert.equal(r.a.pontos, 250, '2 dos 3 outros escreveram igual');
   assert.equal(r.d.pontos, 0);
   assert.equal(p.resultado.grupos[0].rotulo, 'Protetor solar');
   const v = vistaCelular(p, 'a', 1500);
@@ -87,7 +88,8 @@ test('Aposta: aposta antes da pergunta; acertou ganha o dobro, errou perde', () 
   assert.ok(pa > 1000);
   assert.equal(p.abrirApostas(5000), true);
   const v = vistaCelular(p, 'a', 5000);
-  assert.deepEqual(v.aposta.opcoes, opcoesAposta(pa));
+  assert.deepEqual(v.aposta.opcoes, [100, 250, 500, 750]);
+  assert.equal(v.aposta.categoria, null, 'na Aposta o tema fica escondido');
   assert.equal(p.apostar('a', 12345).ok, false, 'só vale um valor oferecido');
   assert.ok(p.apostar('a', v.aposta.opcoes[3]).ok);
   assert.ok(p.apostar('b', 500).ok);
@@ -99,10 +101,10 @@ test('Aposta: aposta antes da pergunta; acertou ganha o dobro, errou perde', () 
   p.responder('a', (p.pergunta.correta + 1) % 4, 20100);
   p.responder('b', p.pergunta.correta, 20100);
   p.responder('c', (p.pergunta.correta + 1) % 4, 20100);
-  assert.equal(p.jogador('a').pontos, 0, 'apostou tudo e errou');
-  assert.equal(p.jogador('b').pontos, 1000, 'apostou 500 e acertou: ganha o dobro');
+  assert.equal(p.jogador('a').pontos, pa - 750, 'apostou 750 e errou');
+  assert.equal(p.jogador('b').pontos, 500, 'apostou 500 e acertou: ganha o que apostou');
   assert.equal(p.jogador('c').pontos, 0, 'perde no máximo o que tem');
-  assert.equal(p.resultado.porJogador.a.pontos, -pa);
+  assert.equal(p.resultado.porJogador.a.pontos, -750);
 });
 
 test('Na Berlinda: cada um responde uma vez por volta; quem apostou certo ganha', () => {
@@ -123,7 +125,7 @@ test('Na Berlinda: cada um responde uma vez por volta; quem apostou certo ganha'
     assert.equal(p.responder(outros[0], 0, 10).ok, false, 'só o sorteado responde');
     const antes = Object.fromEntries(['a', 'b', 'c'].map((x) => [x, p.jogador(x).pontos]));
     assert.equal(p.responder(s, p.pergunta.correta, 10).fechou, true);
-    assert.equal(p.jogador(s).pontos - antes[s], 1000);
+    assert.equal(p.jogador(s).pontos - antes[s], 500);
     assert.equal(p.jogador(outros[0]).pontos - antes[outros[0]], 500, 'botou fé e acertou');
     assert.equal(p.jogador(outros[1]).pontos - antes[outros[1]], 0);
     assert.equal(p.resultado.berlinda.acertou, true);
@@ -195,7 +197,7 @@ test('Balão-Bomba: chuta até o valor exato com "mais"/"menos"; acertou passa o
   assert.ok(!JSON.stringify(v).includes('estouraEm'), 'o celular nunca sabe quando estoura');
   const antes = p.jogador(primeiro).pontos;
   assert.equal(p.responder(primeiro, String(q.resposta), 300).acertou, true);
-  assert.equal(p.jogador(primeiro).pontos, antes + 300);
+  assert.equal(p.jogador(primeiro).pontos, antes + 250);
   assert.notEqual(p.bomba.dono, primeiro, 'o balão passou');
   assert.notEqual(p.perguntaBomba, q, 'pergunta nova para o próximo');
   const mostradas = p.bomba.fila.slice(0, p.bomba.qIdx + 1).map((x) => x.id).filter((x) => x.startsWith('bb-'));
@@ -216,7 +218,7 @@ test('Balão-Bomba: estourou, quem está com ele perde (sem passar de zero); o p
   assert.equal(p.resultado.bomba.estourou, d2);
   assert.equal(p.resultado.bomba.perda, 450, 'perde até zerar, nunca negativo');
   assert.equal(p.jogador(d2).pontos, 0);
-  assert.equal(p.resultado.porJogador[d1].pontos, 300);
+  assert.equal(p.resultado.porJogador[d1].pontos, 250);
   assert.equal(p.resultado.porJogador[d2].pontos, -450);
   const v = vistaCelular(p, d2, 0);
   assert.equal(v.resultado.bomba.estourouComigo, true);

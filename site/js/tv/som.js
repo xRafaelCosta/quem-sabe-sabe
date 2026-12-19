@@ -260,6 +260,17 @@ const EFEITOS = {
     [0, 0.3].forEach((x) => bumbo(t + x, canalEfeitos, 0.9));
     arpejo(['A3', 'C4', 'E4', 'A4', 'C5'], t + 0.55, 0.09, { tipo: 'sawtooth', vol: 0.12 });
   },
+  'jingle-codeboom': (t) => {
+    arpejo(['C5', 'E5', 'G5', 'C6'], t, 0.05, { tipo: 'square', vol: 0.1 });
+    arpejo(['B5', 'G5', 'E5'], t + 0.3, 0.05, { tipo: 'square', vol: 0.1 });
+    bumbo(t + 0.62, canalEfeitos, 1);
+    chiado(t + 0.62, 0.45, { vol: 0.16, freq: 900 });
+  },
+  'jingle-x1': (t) => {
+    [0, 0.18, 0.36].forEach((x) => bumbo(t + x, canalEfeitos, 0.9));
+    arpejo(['D4', 'F4', 'A4', 'D5'], t + 0.55, 0.08, { tipo: 'sawtooth', vol: 0.13 });
+    nota(hz(midi('A5')), t + 0.95, 0.45, { tipo: 'square', vol: 0.12, deslize: hz(midi('D6')) });
+  },
   'jingle-ladrao': (t) => {
     arpejo(['E4', 'F4', 'E4', 'D#4'], t, 0.14, { tipo: 'triangle', vol: 0.3 });
     nota(hz(midi('E5')), t + 0.6, 0.5, { tipo: 'triangle', vol: 0.25 });

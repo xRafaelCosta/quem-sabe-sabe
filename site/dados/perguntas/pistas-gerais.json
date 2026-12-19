@@ -3,7 +3,7 @@
     "id": "tp-gerais-001",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Imperador francês",
@@ -19,7 +19,7 @@
     "id": "tp-gerais-002",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Mercador italiano",
@@ -33,7 +33,7 @@
     "id": "tp-gerais-003",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Rainha antiga",
@@ -47,7 +47,7 @@
     "id": "tp-gerais-004",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Alemão",
@@ -63,7 +63,7 @@
     "id": "tp-gerais-005",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Dramaturgo inglês",
@@ -226,7 +226,7 @@
     "id": "tp-gerais-015",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Pintor holandês",
@@ -242,7 +242,7 @@
     "id": "tp-gerais-016",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Artista italiano",
@@ -256,7 +256,7 @@
     "id": "tp-gerais-017",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Pintora mexicana",
@@ -320,7 +320,7 @@
     "id": "tp-gerais-021",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Pastor americano",
@@ -337,7 +337,7 @@
     "id": "tp-gerais-022",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Heroína francesa",
@@ -365,7 +365,7 @@
     "id": "tp-gerais-024",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Rei da Macedônia",
@@ -382,7 +382,7 @@
     "id": "tp-gerais-025",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Filósofo grego",
@@ -412,7 +412,7 @@
     "id": "tp-gerais-027",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Presidente americano",
@@ -428,7 +428,7 @@
     "id": "tp-gerais-028",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Pioneiros da aviação",
@@ -460,7 +460,7 @@
     "id": "tp-gerais-030",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Inventor do telefone",
@@ -493,7 +493,7 @@
     "id": "tp-gerais-032",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Físico britânico",
@@ -509,7 +509,7 @@
     "id": "tp-gerais-033",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
       "Fidalgo espanhol",
@@ -572,7 +572,7 @@
     "id": "tp-gerais-037",
     "tipo": "pistas",
     "categoria": "gerais",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Presente de grego",

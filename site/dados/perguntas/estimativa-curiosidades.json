@@ -12,7 +12,7 @@
   "id": "es-curiosidades-002",
   "tipo": "estimativa",
   "categoria": "curiosidades",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos centímetros de altura tem uma porta residencial padrão?",
   "resposta": 210,
   "unidade": "centímetros"
@@ -30,7 +30,7 @@
   "id": "es-curiosidades-004",
   "tipo": "estimativa",
   "categoria": "curiosidades",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos fios de cabelo tem, em média, uma cabeça humana?",
   "resposta": 100000,
   "unidade": "fios"
@@ -39,7 +39,7 @@
   "id": "es-curiosidades-005",
   "tipo": "estimativa",
   "categoria": "curiosidades",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "enunciado": "Quantos ossos tem um pé humano adulto?",
   "resposta": 26,
   "unidade": "ossos"
@@ -66,7 +66,7 @@
   "id": "es-curiosidades-008",
   "tipo": "estimativa",
   "categoria": "curiosidades",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "A que velocidade de cruzeiro, em quilômetros por hora, voa um avião comercial a jato?",
   "resposta": 900,
   "unidade": "km/h"
@@ -129,7 +129,7 @@
   "id": "es-curiosidades-015",
   "tipo": "estimativa",
   "categoria": "curiosidades",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos centímetros tem um pé, a medida inglesa?",
   "resposta": 30,
   "unidade": "centímetros"
@@ -336,7 +336,7 @@
   "id": "es-curiosidades-038",
   "tipo": "estimativa",
   "categoria": "curiosidades",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos quilos pesa um saco de cimento comum?",
   "resposta": 50,
   "unidade": "quilos"

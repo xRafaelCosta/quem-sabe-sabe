@@ -19,7 +19,7 @@
     "id": "tp-fitness-002",
     "tipo": "pistas",
     "categoria": "fitness",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Objeto",
     "pistas": [
       "Redonda",
@@ -35,7 +35,7 @@
     "id": "tp-fitness-003",
     "tipo": "pistas",
     "categoria": "fitness",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Objeto",
     "pistas": [
       "Origem russa",
@@ -99,7 +99,7 @@
     "id": "tp-fitness-007",
     "tipo": "pistas",
     "categoria": "fitness",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Objeto",
     "pistas": [
       "Borracha",
@@ -130,7 +130,7 @@
     "id": "tp-fitness-009",
     "tipo": "pistas",
     "categoria": "fitness",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Objeto",
     "pistas": [
       "Fica no alto",
@@ -179,7 +179,7 @@
     "id": "tp-fitness-012",
     "tipo": "pistas",
     "categoria": "fitness",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Objeto",
     "pistas": [
       "Cilindro",
@@ -195,7 +195,7 @@
     "id": "tp-fitness-013",
     "tipo": "pistas",
     "categoria": "fitness",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Objeto",
     "pistas": [
       "Bola grande",
@@ -244,7 +244,7 @@
     "id": "tp-fitness-016",
     "tipo": "pistas",
     "categoria": "fitness",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Esporte",
     "pistas": [
       "WOD",
@@ -261,7 +261,7 @@
     "id": "tp-fitness-017",
     "tipo": "pistas",
     "categoria": "fitness",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Esporte",
     "pistas": [
       "Força máxima",
@@ -324,7 +324,7 @@
     "id": "tp-fitness-021",
     "tipo": "pistas",
     "categoria": "fitness",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Intervalos",
@@ -357,7 +357,7 @@
     "id": "tp-fitness-023",
     "tipo": "pistas",
     "categoria": "fitness",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Mede energia",
@@ -404,7 +404,7 @@
     "id": "tp-fitness-026",
     "tipo": "pistas",
     "categoria": "fitness",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Coisa",
     "pistas": [
       "20 segundos",
@@ -420,7 +420,7 @@
     "id": "tp-fitness-027",
     "tipo": "pistas",
     "categoria": "fitness",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Nasceu na Prússia",
@@ -469,7 +469,7 @@
     "id": "tp-fitness-030",
     "tipo": "pistas",
     "categoria": "fitness",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Profissão",
     "pistas": [
       "Atleta",

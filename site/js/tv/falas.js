@@ -79,16 +79,16 @@ export const FALAS = {
     'Pensou Igual! Aqui não tem resposta certa: quanto mais gente escrever o mesmo que você, mais ponto. Pense como a maioria!',
   ],
   aposta: [
-    'Rodada da Aposta! Antes de cada pergunta, você vê o tema e escolhe quanto arrisca. Acertou, ganha o dobro. Errou, perde o que apostou!',
-    'Aposta na área! Quem confia no que sabe arrisca alto. Acertou, leva o dobro. Errou, a aposta fica comigo!',
+    'Rodada da Aposta! Antes de cada pergunta, sem saber o tema, você escolhe quanto arrisca. Acertou, ganha o que apostou. Errou, perde!',
+    'Aposta na área! Quem confia no que sabe arrisca alto. Acertou, leva o que apostou. Errou, a aposta fica comigo!',
   ],
   berlinda: [
     'Rodada Na Berlinda! A cada pergunta eu sorteio uma pessoa para responder. Os outros apostam: vai acertar ou vai errar?',
     'Na Berlinda! Uma pessoa responde e o resto aposta. Quem adivinhar o resultado leva ponto, e quem está na berlinda só ganha se acertar!',
   ],
   facaApostas: [
-    'Façam suas apostas! Olhem o tema e escolham quanto querem arriscar.',
-    'Hora de apostar! Quanto você confia nesse tema?',
+    'Façam suas apostas! Sem saber o tema, quanto vocês querem arriscar?',
+    'Hora de apostar! Quanto você confia no que sabe?',
   ],
   apostemBerlinda: [
     'Olha quem está na berlinda! E aí, vai acertar ou vai errar? Apostem!',
@@ -194,16 +194,27 @@ export const FALAS = {
   ],
   campainha: [
     'Mão na Campainha! Leu a pergunta e sabe a resposta? Aperta primeiro! Mas cuidado: errou, perde ponto.',
-    'Campainha na mão! Só responde quem apertar primeiro. Acertou, leva oitocentos. Errou, perde trezentos!',
+    'Campainha na mão! Só responde quem apertar primeiro. Acertou, leva quinhentos. Errou, perde duzentos e cinquenta e fica sem apertar na próxima!',
+  ],
+  // mini-game dentro da múltipla: o primeiro acerto encerra a pergunta e leva tudo
+  primeiroLeva: [
+    'Atenção, mini-game! Nesta pergunta, quem acertar primeiro leva quinhentos pontos, e mais ninguém!',
+    'Surpresa! Quem acertar primeiro leva tudo! Rapidez e certeza!',
+  ],
+  primeiroLevaGanhou: [
+    'Mais rápido que todo mundo! Levou os quinhentos pontos sozinho!',
+    'Acertou primeiro e levou tudo!',
+  ],
+  primeiroLevaNinguem: [
+    'Ninguém acertou! Os quinhentos pontos ficaram comigo.',
   ],
   campainhaAbriu: [
     'Valendo! Quem sabe, aperta!',
     'Campainha liberada!',
   ],
   campainhaErrou: [
-    'Errou! Perdeu ponto, e a vez passa!',
-    'Não é essa! Quem será o próximo?',
-    'Errou! A campainha está livre de novo!',
+    'Errou! Apertou primeiro, mas a campainha cobrou caro!',
+    'Não é essa! Perdeu ponto!',
   ],
   campainhaAcertou: [
     'Apertou e acertou! Mão rápida e cabeça boa!',
@@ -212,6 +223,7 @@ export const FALAS = {
   campainhaNinguem: [
     'Ninguém acertou essa! A campainha ficou com vergonha.',
     'Sem acerto nenhum! Essa ficou para a plateia.',
+    'Ninguém teve coragem de apertar? Essa passou!',
   ],
   antesdepois: [
     'Antes ou Depois! Duas coisas na tela: toque na que veio primeiro. É rapidinho, e acerto seguido multiplica os pontos!',
@@ -222,7 +234,7 @@ export const FALAS = {
     'Qual veio antes?',
   ],
   ultimo: [
-    'Último de Pé! Errou, está fora da rodada. Quem ficar de pé até o fim leva mil pontos de bônus!',
+    'Último de Pé! Errou, está fora da rodada. Quem ficar de pé até o fim leva quinhentos pontos de bônus!',
     'Rodada Último de Pé! As perguntas vão ficando difíceis. Errou, caiu. Sobreviva!',
   ],
   ultimoCaiu: [
@@ -234,15 +246,147 @@ export const FALAS = {
     'Erro geral! Ninguém sai dessa vez.',
   ],
   ultimoVencedor: [
-    'Temos o último de pé! Mil pontos de bônus!',
+    'Temos o último de pé! Quinhentos pontos de bônus!',
     'Sobreviveu a tudo! O bônus é seu!',
   ],
   ultimoVarios: [
     'Acabaram as perguntas e ainda tem gente de pé! Todo mundo que sobrou leva o bônus!',
   ],
   ladrao: [
-    'Ladrão de Pontos! Quem acertar mais rápido escolhe de quem roubar trezentos pontos!',
+    'Ladrão de Pontos! Quem acertar mais rápido escolhe de quem roubar duzentos e cinquenta pontos!',
     'Cuidado com o bolso! Acertou primeiro, rouba de quem quiser!',
+  ],
+  // ------------------------------------------------------------ mini-games
+  miniSumindo: [
+    'Mini-game! Alternativas Sumindo! A cada quatro segundos some uma errada. Respondeu cedo, vale quinhentos. Esperou, vale menos!',
+  ],
+  miniRelampago: [
+    'Relâmpago! Só cinco segundos para responder, valendo quinhentos!',
+    'Pergunta relâmpago! Dedo rápido, cinco segundos!',
+  ],
+  miniCegas: [
+    'Mini-game Às Cegas! Primeiro as respostas, sem a pergunta. Decore bem, porque depois elas somem!',
+  ],
+  miniEquipes: [
+    'Todos ou Ninguém! As equipes estão na tela. Se a equipe inteira acertar, cada um leva duzentos e cinquenta!',
+    'Hora do trabalho em equipe! Equipe que acertar inteira leva duzentos e cinquenta pra cada um!',
+  ],
+  miniEquipesOk: [
+    'Equipe afinada! Bônus no bolso!',
+  ],
+  miniEquipesNao: [
+    'Ih, alguém da equipe vacilou! Nada de bônus!',
+  ],
+  miniDerruba: [
+    'Derruba o Líder! Se quem está na frente errar, todo mundo que acertar leva duzentos e cinquenta!',
+  ],
+  miniDerrubaSegurou: [
+    'O líder segurou a coroa! Mais duzentos e cinquenta pra ele!',
+  ],
+  miniDerrubaCaiu: [
+    'O líder tropeçou! Bônus pra quem acertou!',
+  ],
+  miniEscudo: [
+    'Vale escudo! Quem acertar primeiro fica protegido na próxima vez que ia perder pontos!',
+  ],
+  miniEscudoGanhou: [
+    'Escudo garantido! Pode ficar tranquilo na próxima perda!',
+  ],
+  miniDuelo: [
+    'Duelo Surpresa! Só esses dois respondem. O resto, palpite no celular em quem ganha!',
+  ],
+  miniDueloVenceu: [
+    'Temos um vencedor no duelo! E quem apostou nele também leva!',
+  ],
+  miniDueloNinguem: [
+    'Nenhum dos dois acertou! Ninguém leva nada!',
+  ],
+  miniCoringa: [
+    'Coringa! Quem está em último escolhe o tema da próxima pergunta!',
+    'Hora do coringa! O lanterna escolhe o tema agora!',
+  ],
+  miniOuro: [
+    'Frase de ouro! Acertou essa, leva o máximo, setecentos e cinquenta!',
+  ],
+  miniEmoji: [
+    'Emoji relâmpago! O primeiro que acertar a charada leva quinhentos sozinho!',
+  ],
+  codeboom: [
+    'Code BOOM! Cada um esconde um código de dois números. Em cada turno, cada jogador vira alvo e todo mundo chuta o código dele ao mesmo tempo. Verde, acertou o número. Vermelho, errou. Descobriu o código inteiro? BOOM! Duzentos e cinquenta pontos. E quem sobrar com o código inteiro leva setecentos e cinquenta!',
+    'Hora do Code BOOM! Esconda bem seus dois números. Quem descobrir o código de alguém destrói esse jogador e leva quinhentos pontos. Sobreviveu até o fim? Mil pontos!',
+  ],
+  boomEscolha: [
+    'Escondam seus códigos! Dois números de zero a nove, no celular. Ninguém pode ver!',
+    'Pode escolher! Dois números, e não conta pra ninguém!',
+  ],
+  boomAlvo: [
+    'Atenção! Todo mundo mira no próximo alvo. Olhe os chutes que já deram e mande o seu!',
+    'Próximo alvo na mira! Veja o que já foi chutado e capriche!',
+  ],
+  boomTurno: [
+    'Turno novo! Todo mundo vira alvo de novo!',
+    'Mais um turno! Os códigos continuam na mira!',
+  ],
+  boomUltimoTurno: [
+    'Último turno! Quem sobreviver leva setecentos e cinquenta pontos!',
+  ],
+  boomProximo: [
+    'Próximo alvo!',
+    'Mira no próximo!',
+    'Agora é esse!',
+  ],
+  boomDestruiu: [
+    'BOOM! Código descoberto! Mais um que foi pelos ares!',
+    'Kabum! Esse código não resistiu!',
+  ],
+  boomQuase: [
+    'Quase! Tem número verde aí, hein!',
+    'Passou perto! Um dos números já caiu!',
+  ],
+  boomNinguem: [
+    'Código intacto! Por enquanto...',
+    'Ninguém acertou! Esse cofre segurou!',
+  ],
+  boomSobreviveu: [
+    'Fim do Code BOOM! Sobreviveu com o código inteiro e leva setecentos e cinquenta pontos!',
+  ],
+  boomVarios: [
+    'Acabaram os turnos e ainda tem código de pé! Cada sobrevivente leva setecentos e cinquenta pontos!',
+  ],
+  boomNinguemSobrou: [
+    'Fim do Code BOOM! Todo mundo foi pelos ares!',
+  ],
+  x1: [
+    'Vem pro X1! Do líder até o último, cada um chama alguém pra um duelo. Melhor de três: quem acertar primeiro marca o ponto. Fez dois, leva quinhentos pontos!',
+    'Hora do X1! Escolha seu adversário. Quem acertar primeiro marca, e quem marcar dois leva quinhentos pontos!',
+  ],
+  x1Escolha: [
+    'Quem vai pro X1? Escolha seu adversário no celular!',
+    'Pode escolher! Quem você chama pro X1?',
+  ],
+  x1Chamou: [
+    'Desafio aceito! Que comece o duelo!',
+    'Está feito o X1! Só os dois respondem, o resto torce!',
+  ],
+  x1Repescagem: [
+    'Sobrou alguém sem par? Aqui ninguém fica de fora! Repescagem: escolha qual dos perdedores você quer enfrentar!',
+  ],
+  x1Sorteio: [
+    'Demorou pra escolher? Eu escolhi por você!',
+  ],
+  x1Ponto: [
+    'Ponto! Mais rápido no gatilho!',
+    'Marcou! O placar mexeu!',
+  ],
+  x1NinguemPonto: [
+    'Ninguém acertou! Vamos pra próxima!',
+  ],
+  x1Venceu: [
+    'Fim de duelo! Levou o X1 e os quinhentos pontos!',
+    'Vitória no X1! Mil pontos no bolso!',
+  ],
+  x1Empate: [
+    'Acabaram as perguntas e ficou empatado! Ninguém leva o X1.',
   ],
   rouboEscolha: [
     'Quem acertou mais rápido, escolha: de quem você vai roubar?',
@@ -260,8 +404,8 @@ export const FALAS = {
     'Demorou para escolher? Então vai no sorteio!',
   ],
   emoji: [
-    'Emojinário! Os emojis contam uma história: filme, música, ditado... Digite o que é. Três chances, e quem acertar antes da dica ganha mais!',
-    'Rodada Emojinário! Olha os desenhos, pensa rápido e escreve a resposta no celular. Depois de um tempinho eu dou uma dica!',
+    'Emojinário! Os emojis contam uma história: filme, música, ditado... Eu digo o que é, e você digita. Três chances, e quem acertar antes da dica das letras ganha mais!',
+    'Rodada Emojinário! Olha os desenhos, pensa rápido e escreve a resposta no celular. Depois de um tempinho eu mostro as primeiras letras!',
   ],
   emojiLeitura: [
     'Que charada é essa?',
@@ -269,7 +413,7 @@ export const FALAS = {
     'E essa aqui? Decifra pra mim!',
   ],
   fuja: [
-    'Fuja da Maioria! Aqui não tem resposta certa: ganha quem escolher o que pouca gente escolheu. Ficou sozinho? Mil pontos!',
+    'Fuja da Maioria! Aqui não tem resposta certa: ganha quem escolher o que pouca gente escolheu. Ficou sozinho? Setecentos e cinquenta pontos!',
     'Rodada Fuja da Maioria! Pense no que a turma vai escolher... e escolha o contrário!',
   ],
   fujaVenceu: [
@@ -277,7 +421,7 @@ export const FALAS = {
     'A minoria venceu essa!',
   ],
   fujaSozinho: [
-    'Teve gente sozinha numa opção! Mil pontos para quem fugiu de todo mundo!',
+    'Teve gente sozinha numa opção! Setecentos e cinquenta pontos para quem fugiu de todo mundo!',
   ],
   fujaEmpate: [
     'Empate! Ninguém conseguiu fugir da turma.',
@@ -367,19 +511,21 @@ export const FALAS = {
   rabiscoNinguem: [
     'Ninguém acertou! Esse desenho vai para o museu do mistério.',
   ],
-  // Emojinário: a dica de cada tipo de charada (frases fixas para terem voz gravada)
-  dicaEmojiFilme: ['Dica: é um filme!'],
-  dicaEmojiSerie: ['Dica: é uma série!'],
-  dicaEmojiDesenho: ['Dica: é um desenho!'],
-  dicaEmojiNovela: ['Dica: é uma novela!'],
-  dicaEmojiMusica: ['Dica: é uma música!'],
-  dicaEmojiDitado: ['Dica: é um ditado!'],
-  dicaEmojiExpressao: ['Dica: é uma expressão!'],
-  dicaEmojiLugar: ['Dica: é um lugar!'],
-  dicaEmojiPersonagem: ['Dica: é um personagem!'],
-  dicaEmojiJogo: ['Dica: é um jogo!'],
-  dicaEmojiLivro: ['Dica: é um livro!'],
-  dicaEmojiComida: ['Dica: é uma comida!'],
+  // Emojinário: o tipo de cada charada, dito na leitura (frases fixas para terem voz gravada)
+  dicaEmojiFilme: ['É um filme!'],
+  dicaEmojiSerie: ['É uma série!'],
+  dicaEmojiDesenho: ['É um desenho!'],
+  dicaEmojiNovela: ['É uma novela!'],
+  dicaEmojiMusica: ['É uma música!'],
+  dicaEmojiDitado: ['É um ditado!'],
+  dicaEmojiExpressao: ['É uma expressão!'],
+  dicaEmojiLugar: ['É um lugar!'],
+  dicaEmojiPersonagem: ['É um personagem!'],
+  dicaEmojiJogo: ['É um jogo!'],
+  dicaEmojiLivro: ['É um livro!'],
+  dicaEmojiComida: ['É uma comida!'],
+  // Emojinário: a dica do meio do tempo são as primeiras letras
+  emojiLetras: ['Dica: olhem as primeiras letras!', 'Ajudinha: aí estão as primeiras letras!'],
   pausa: ['Intervalo! Já voltamos.'],
   // dicas do Balão-Bomba: frases fixas para terem voz gravada (o Fire TV não tem voz do sistema)
   dicaMais: ['Mais!'],

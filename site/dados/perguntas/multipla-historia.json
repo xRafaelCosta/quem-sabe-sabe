@@ -1,102 +1,1957 @@
 [
-{"id":"mc-historia-001","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Qual líder comandou a Revolução Farroupilha, no Rio Grande do Sul?","alternativas":["Borges de Medeiros","Duque de Caxias","Bento Gonçalves","Osório"],"correta":2,"curiosidade":"O conflito durou de 1835 a 1845."},
-{"id":"mc-historia-002","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Como os europeus passaram a chamar a América depois da viagem de Colombo?","alternativas":["Terra Nova","Novo Mundo","Mundo Perdido","Ilha Grande"],"correta":1},
-{"id":"mc-historia-003","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Entre quais rios nasceu a civilização da Mesopotâmia?","alternativas":["Nilo e Congo","Ganges e Indo","Danúbio e Reno","Tigre e Eufrates"],"correta":3},
-{"id":"mc-historia-004","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Em qual ilha nasceu Napoleão Bonaparte?","alternativas":["Córsega","Elba","Sardenha","Santa Helena"],"correta":0,"curiosidade":"Ele nasceu na cidade de Ajaccio, em 1769."},
-{"id":"mc-historia-005","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Quem é o patrono do Exército Brasileiro?","alternativas":["Duque de Caxias","Marechal Deodoro","Marechal Rondon","Almirante Tamandaré"],"correta":0,"curiosidade":"O Dia do Soldado, 25 de agosto, é a data de nascimento dele."},
-{"id":"mc-historia-006","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual língua falavam os antigos romanos?","alternativas":["Latim","Grego","Italiano","Etrusco"],"correta":0},
-{"id":"mc-historia-007","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Nas datas, o que significa a sigla a.C.?","alternativas":["Após o calendário","Antes de Cristo","Antes da civilização","Ano comum"],"correta":1,"curiosidade":"Nas datas a.C., os anos são contados de trás para a frente."},
-{"id":"mc-historia-008","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Como se chamavam os guerreiros do Japão feudal?","alternativas":["Gueixas","Sumôs","Samurais","Mandarins"],"correta":2},
-{"id":"mc-historia-009","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual médico da Grécia Antiga é chamado de pai da Medicina?","alternativas":["Hipócrates","Galeno","Aristóteles","Pitágoras"],"correta":0},
-{"id":"mc-historia-010","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual czar russo fundou a cidade de São Petersburgo, em 1703?","alternativas":["Ivan, o Terrível","Nicolau Segundo","Alexandre Primeiro","Pedro, o Grande"],"correta":3,"curiosidade":"A cidade foi capital da Rússia por cerca de duzentos anos."},
-{"id":"mc-historia-011","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Em que ano as mulheres conquistaram o direito de votar no Brasil?","alternativas":["1889","1945","1932","1964"],"correta":2},
-{"id":"mc-historia-012","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual invenção dos irmãos Montgolfier levou pessoas ao ar pela primeira vez, em 1783?","alternativas":["O planador","O balão de ar quente","O paraquedas","O dirigível"],"correta":1,"curiosidade":"O primeiro voo tripulado durou pouco mais de vinte minutos."},
-{"id":"mc-historia-013","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual era o título dos governantes do Império Otomano?","alternativas":["Faraó","Xá","Sultão","Czar"],"correta":2},
-{"id":"mc-historia-014","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual povo da Antiguidade criou a democracia, em Atenas?","alternativas":["Os romanos","Os egípcios","Os persas","Os gregos"],"correta":3},
-{"id":"mc-historia-015","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual mês do ano leva o nome de Júlio César?","alternativas":["Janeiro","Março","Setembro","Julho"],"correta":3,"curiosidade":"Agosto, o mês seguinte, homenageia o imperador Augusto."},
-{"id":"mc-historia-016","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual navio levou os peregrinos ingleses à América do Norte, em 1620?","alternativas":["Santa Maria","Beagle","Mayflower","Victory"],"correta":2,"curiosidade":"A viagem durou mais de dois meses."},
-{"id":"mc-historia-017","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual movimento do século 18, com pensadores como Voltaire, defendia a razão e a ciência?","alternativas":["Barroco","Romantismo","Iluminismo","Realismo"],"correta":2},
-{"id":"mc-historia-018","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual infante português, chamado de O Navegador, incentivou as viagens marítimas no século 15?","alternativas":["Dom Manuel","Dom Henrique","Dom Sebastião","Dom Afonso"],"correta":1},
-{"id":"mc-historia-019","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual país colonizou a maior parte da América do Sul falante de espanhol?","alternativas":["França","Espanha","Inglaterra","Itália"],"correta":1},
-{"id":"mc-historia-020","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Como se chamam os desenhos feitos nas paredes das cavernas pela humanidade pré-histórica?","alternativas":["Murais barrocos","Afrescos romanos","Pinturas rupestres","Grafites antigos"],"correta":2},
-{"id":"mc-historia-021","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Em que ano terminou a Primeira Guerra Mundial?","alternativas":["1916","1920","1922","1918"],"correta":3},
-{"id":"mc-historia-022","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual faraó mandou construir a Grande Pirâmide de Gizé?","alternativas":["Tutmés","Quéops","Ramsés","Amenófis"],"correta":1},
-{"id":"mc-historia-023","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual foi a primeira vila fundada pelos portugueses no Brasil, em 1532?","alternativas":["São Vicente","Olinda","Santos","Porto Seguro"],"correta":0,"curiosidade":"Ela fica no litoral de São Paulo."},
-{"id":"mc-historia-024","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual lei de 1871 declarou livres os filhos de mulheres escravizadas nascidos no Brasil?","alternativas":["Lei Áurea","Lei Eusébio de Queirós","Lei dos Sexagenários","Lei do Ventre Livre"],"correta":3},
-{"id":"mc-historia-025","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Qual imperador romano mandou construir um muro na Britânia, que leva seu nome?","alternativas":["Nero","Adriano","Calígula","Marco Aurélio"],"correta":1},
-{"id":"mc-historia-026","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual cidade foi a capital do Império Inca?","alternativas":["Lima","Quito","La Paz","Cusco"],"correta":3,"curiosidade":"Cusco fica nos Andes, a mais de 3 mil metros de altitude."},
-{"id":"mc-historia-027","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Em qual país nasceu o Renascimento?","alternativas":["França","Itália","Espanha","Alemanha"],"correta":1,"curiosidade":"O movimento começou em cidades como Florença, no século 14."},
-{"id":"mc-historia-028","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Como se chamava a carruagem de duas rodas puxada por dois cavalos, usada pelos romanos nas corridas?","alternativas":["Quadriga","Liteira","Biga","Carroça"],"correta":2},
-{"id":"mc-historia-029","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Qual duque britânico comandou os exércitos que derrotaram Napoleão em Waterloo?","alternativas":["Almirante Nelson","Duque de Marlborough","Lorde Byron","Duque de Wellington"],"correta":3},
-{"id":"mc-historia-030","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Qual pintor brasileiro criou o quadro Independência ou Morte, de 1888?","alternativas":["Victor Meirelles","Candido Portinari","Pedro Américo","Almeida Júnior"],"correta":2,"curiosidade":"O quadro fica no Museu do Ipiranga, em São Paulo."},
-{"id":"mc-historia-031","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Em que ano é marcado o fim do Império Romano do Ocidente?","alternativas":["476","395","410","800"],"correta":0,"curiosidade":"Esse ano costuma marcar o começo da Idade Média."},
-{"id":"mc-historia-032","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual máquina movida a carvão impulsionou a Revolução Industrial?","alternativas":["O motor elétrico","O motor a gasolina","A turbina eólica","A máquina a vapor"],"correta":3},
-{"id":"mc-historia-033","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Em que ano os Aliados desembarcaram na Normandia, no chamado Dia D?","alternativas":["1944","1942","1943","1945"],"correta":0},
-{"id":"mc-historia-034","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual era o título dos imperadores da Rússia antes da revolução de 1917?","alternativas":["Sultão","Xá","Kaiser","Czar"],"correta":3,"curiosidade":"A palavra czar vem de César, o título dos imperadores romanos."},
-{"id":"mc-historia-035","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Com quantos anos Dom Pedro II se tornou imperador do Brasil, em 1831?","alternativas":["Dez anos","Quinze anos","Dezoito anos","Cinco anos"],"correta":3,"curiosidade":"Ele só passou a governar de fato aos 14 anos, em 1840."},
-{"id":"mc-historia-036","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual cidade italiana, construída sobre canais, foi uma poderosa república marítima?","alternativas":["Florença","Milão","Veneza","Nápoles"],"correta":2},
-{"id":"mc-historia-037","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual cidade mineira era chamada de Vila Rica no auge do ciclo do ouro?","alternativas":["Ouro Preto","Mariana","Diamantina","Tiradentes"],"correta":0},
-{"id":"mc-historia-038","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual urbanista criou o Plano Piloto de Brasília?","alternativas":["Lúcio Costa","Oscar Niemeyer","Burle Marx","Le Corbusier"],"correta":0},
-{"id":"mc-historia-039","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Quem governou a parte holandesa do Nordeste do Brasil no século 17, com sede em Recife?","alternativas":["Duarte Coelho","Maurício de Nassau","Tomé de Sousa","Mem de Sá"],"correta":1,"curiosidade":"Ele trouxe artistas e cientistas para a cidade."},
-{"id":"mc-historia-040","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual jovem faraó teve a tumba encontrada quase intacta, em 1922?","alternativas":["Ramsés","Quéops","Tutancâmon","Akhenaton"],"correta":2,"curiosidade":"O tesouro da tumba inclui uma famosa máscara de ouro."},
-{"id":"mc-historia-041","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Em que ano ocorreu o Grande Incêndio de Londres?","alternativas":["1605","1707","1666","1789"],"correta":2},
-{"id":"mc-historia-042","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual inventor sueco criou a dinamite, em 1867?","alternativas":["Anders Celsius","Alfred Nobel","Gustaf Dalén","John Ericsson"],"correta":1,"curiosidade":"Os prêmios Nobel são pagos com a herança que ele deixou."},
-{"id":"mc-historia-043","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual explorador italiano deu seu nome ao continente americano?","alternativas":["Cristóvão Colombo","Américo Vespúcio","Marco Polo","Giovanni Caboto"],"correta":1,"curiosidade":"América vem da forma latina do primeiro nome dele, Américo."},
-{"id":"mc-historia-044","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Qual general argentino ajudou a libertar a Argentina, o Chile e o Peru?","alternativas":["José de San Martín","Manuel Belgrano","Bernardo O'Higgins","Francisco de Miranda"],"correta":0},
-{"id":"mc-historia-045","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual cidade-estado grega era rival de Atenas e famosa por seus guerreiros?","alternativas":["Tebas","Corinto","Esparta","Siracusa"],"correta":2},
-{"id":"mc-historia-046","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual navegador inglês chegou à costa leste da Austrália em 1770?","alternativas":["Francis Drake","Walter Raleigh","William Dampier","James Cook"],"correta":3,"curiosidade":"Ele fez três grandes viagens de exploração pelo Pacífico."},
-{"id":"mc-historia-047","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Em que ano a Índia se tornou independente do Reino Unido?","alternativas":["1947","1931","1952","1960"],"correta":0},
-{"id":"mc-historia-048","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Em que ano os turcos otomanos tomaram Constantinopla, pondo fim ao Império Bizantino?","alternativas":["1453","1204","1492","1517"],"correta":0},
-{"id":"mc-historia-049","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Como se chama a escrita em forma de cunha, feita em tábuas de argila na Mesopotâmia?","alternativas":["Rúnica","Demótica","Cuneiforme","Fonética"],"correta":2,"curiosidade":"O nome vem da palavra latina para cunha."},
-{"id":"mc-historia-050","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Para onde Cristóvão Colombo achava que estava navegando ao chegar à América?","alternativas":["Para a África","Para a Austrália","Para as Índias","Para a Groenlândia"],"correta":2,"curiosidade":"Por causa desse engano, os povos nativos ficaram conhecidos como índios."},
-{"id":"mc-historia-051","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual rainha espanhola financiou a viagem de Cristóvão Colombo?","alternativas":["Isabel de Castela","Joana, a Louca","Catarina de Aragão","Maria Antonieta"],"correta":0},
-{"id":"mc-historia-052","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual general de Cartago atravessou os Alpes com elefantes para atacar Roma?","alternativas":["Aquiles","Leônidas","Aníbal","Brutus"],"correta":2},
-{"id":"mc-historia-053","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Em qual palácio francês foi assinado o tratado de paz que encerrou a Primeira Guerra?","alternativas":["Fontainebleau","Versalhes","Louvre","Tulherias"],"correta":1},
-{"id":"mc-historia-054","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual madeira deu nome ao Brasil e foi a primeira riqueza explorada pelos portugueses?","alternativas":["Pau-brasil","Jacarandá","Mogno","Ipê"],"correta":0,"curiosidade":"A madeira fornecia um corante de cor vermelha."},
-{"id":"mc-historia-055","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Segundo a lenda, quais irmãos fundaram a cidade de Roma?","alternativas":["Castor e Pólux","Rômulo e Nero","Caio e Tibério","Rômulo e Remo"],"correta":3,"curiosidade":"A lenda conta que os gêmeos foram amamentados por uma loba."},
-{"id":"mc-historia-056","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Quem comandou o último navio da primeira volta ao mundo, após a morte de Magalhães?","alternativas":["Francis Drake","Vasco Núñez de Balboa","Pedro de Valdívia","Juan Sebastián Elcano"],"correta":3},
-{"id":"mc-historia-057","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Qual navegador viking chegou à América do Norte por volta do ano 1000?","alternativas":["Erik, o Vermelho","Ragnar Lodbrok","Harald Hardrada","Leif Erikson"],"correta":3,"curiosidade":"Isso foi quase quinhentos anos antes de Colombo."},
-{"id":"mc-historia-058","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual povo da Mesopotâmia criou o Código de Hamurabi, um dos primeiros conjuntos de leis?","alternativas":["Os persas","Os babilônios","Os hititas","Os egípcios"],"correta":1},
-{"id":"mc-historia-059","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual rota comercial terrestre levava a seda da China ao Ocidente?","alternativas":["Estrada Real","Caminho do Ouro","Rota do Sal","Rota da Seda"],"correta":3},
-{"id":"mc-historia-060","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Quem foi o principal redator da Declaração de Independência dos Estados Unidos?","alternativas":["George Washington","Benjamin Franklin","Thomas Jefferson","John Adams"],"correta":2},
-{"id":"mc-historia-061","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual libertador deu nome ao país chamado Bolívia?","alternativas":["José de San Martín","Simón Bolívar","Bernardo O'Higgins","Antonio José de Sucre"],"correta":1},
-{"id":"mc-historia-062","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual conquistador espanhol derrubou o Império Asteca, no século 16?","alternativas":["Hernán Cortés","Francisco Pizarro","Pedro de Valdívia","Vasco Núñez de Balboa"],"correta":0},
-{"id":"mc-historia-063","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual prisão de Paris foi tomada pelo povo em 14 de julho de 1789?","alternativas":["Louvre","Versalhes","Bastilha","Torre de Londres"],"correta":2},
-{"id":"mc-historia-064","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual enfermeira britânica é considerada a fundadora da enfermagem moderna?","alternativas":["Marie Curie","Florence Nightingale","Clara Barton","Madre Teresa"],"correta":1,"curiosidade":"Ela ficou conhecida como a Dama da Lâmpada."},
-{"id":"mc-historia-065","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual heroína francesa ficou conhecida como a Donzela de Orleans?","alternativas":["Joana d'Arc","Maria Antonieta","Catarina de Médici","Josefina"],"correta":0},
-{"id":"mc-historia-066","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual sábio grego teria gritado Eureka ao descobrir como medir o volume de um objeto?","alternativas":["Pitágoras","Sócrates","Euclides","Arquimedes"],"correta":3,"curiosidade":"Reza a lenda que a ideia surgiu quando ele entrou numa banheira."},
-{"id":"mc-historia-067","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Qual foi o primeiro país da América Latina a se tornar independente, em 1804?","alternativas":["México","Brasil","Haiti","Cuba"],"correta":2},
-{"id":"mc-historia-068","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Quem fundou o Império Mongol, no início do século 13?","alternativas":["Átila","Kublai Khan","Tamerlão","Gengis Khan"],"correta":3,"curiosidade":"Foi o maior império contínuo por terra da história."},
-{"id":"mc-historia-069","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual país europeu foi pioneiro nas Grandes Navegações do século 15?","alternativas":["Holanda","Portugal","Inglaterra","Itália"],"correta":1},
-{"id":"mc-historia-070","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual navio leve e veloz foi símbolo das Navegações portuguesas?","alternativas":["Trirreme","Drácar","Galeão","Caravela"],"correta":3},
-{"id":"mc-historia-071","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Qual povo criou os algarismos que usamos hoje, depois levados à Europa pelos árabes?","alternativas":["Os gregos","Os indianos","Os romanos","Os egípcios"],"correta":1,"curiosidade":"Por isso eles também são chamados de indo-arábicos."},
-{"id":"mc-historia-072","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Como se chamavam as grandes unidades do exército romano, com milhares de soldados?","alternativas":["Falanges","Legiões","Batalhões","Esquadrões"],"correta":1},
-{"id":"mc-historia-073","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Qual povo antigo esculpiu a cidade de Petra na rocha, onde hoje é a Jordânia?","alternativas":["Os nabateus","Os hititas","Os assírios","Os babilônios"],"correta":0,"curiosidade":"Petra é chamada de cidade rosa por causa da cor da pedra."},
-{"id":"mc-historia-074","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Qual neto de Gengis Khan fundou a dinastia Yuan, na China?","alternativas":["Átila","Tamerlão","Kublai Khan","Saladino"],"correta":2},
-{"id":"mc-historia-075","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Qual povo marinheiro fundou a cidade de Cartago, no norte da África?","alternativas":["Os gregos","Os fenícios","Os etruscos","Os egípcios"],"correta":1},
-{"id":"mc-historia-076","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual navegador português foi o primeiro a contornar o extremo sul da África, em 1488?","alternativas":["Vasco da Gama","Pedro Álvares Cabral","Fernão de Magalhães","Bartolomeu Dias"],"correta":3},
-{"id":"mc-historia-077","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual líder religioso comandou o arraial de Canudos, no sertão da Bahia?","alternativas":["Antônio Conselheiro","Padre Cícero","Lampião","Frei Caneca"],"correta":0},
-{"id":"mc-historia-078","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Segundo a lenda, em que tipo de mesa os cavaleiros do Rei Artur se reuniam?","alternativas":["Mesa quadrada","Mesa redonda","Mesa comprida","Mesa de pedra"],"correta":1,"curiosidade":"A forma redonda mostrava que nenhum cavaleiro era mais importante."},
-{"id":"mc-historia-079","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual mercador italiano viajou até a China no século 13 e escreveu um célebre livro de viagens?","alternativas":["Américo Vespúcio","Cristóvão Colombo","Marco Polo","Vasco da Gama"],"correta":2},
-{"id":"mc-historia-080","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Quais eram as três embarcações da primeira viagem de Colombo?","alternativas":["Victoria, Pinta e Niña","Santa Maria, Beagle e Pinta","Santa Maria, Pinta e Niña","Mayflower, Pinta e Niña"],"correta":2},
-{"id":"mc-historia-081","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual filósofo grego foi tutor de Alexandre, o Grande?","alternativas":["Platão","Sócrates","Diógenes","Aristóteles"],"correta":3},
-{"id":"mc-historia-082","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual tratado, assinado em 1494, dividiu as terras do Novo Mundo entre Portugal e Espanha?","alternativas":["Tratado de Madri","Tratado de Tordesilhas","Tratado de Versalhes","Tratado de Utrecht"],"correta":1},
-{"id":"mc-historia-083","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual povo é conhecido pelos drácares, navios de proa em forma de dragão?","alternativas":["Os romanos","Os mongóis","Os fenícios","Os vikings"],"correta":3,"curiosidade":"Os drácares eram leves e podiam navegar também em rios."},
-{"id":"mc-historia-084","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual produto, como pimenta e canela, motivou a busca por caminhos marítimos até as Índias?","alternativas":["Petróleo","Carvão","Algodão","Especiarias"],"correta":3},
-{"id":"mc-historia-085","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual produto era fabricado nos engenhos do Brasil colonial?","alternativas":["Café","Açúcar","Borracha","Charque"],"correta":1,"curiosidade":"O Nordeste concentrou essa produção nos primeiros séculos."},
-{"id":"mc-historia-086","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Qual ave era o símbolo das legiões romanas?","alternativas":["Águia","Leão","Lobo","Falcão"],"correta":0},
-{"id":"mc-historia-087","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Qual faraó mandou construir os templos de Abu Simbel?","alternativas":["Quéfren","Ramsés Segundo","Tutmés Terceiro","Seti Primeiro"],"correta":1,"curiosidade":"Na década de 1960, os templos foram desmontados e movidos para escapar das águas de uma represa."},
-{"id":"mc-historia-088","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual imperador romano deu nome à cidade de Constantinopla?","alternativas":["Nero","Trajano","Constantino","Diocleciano"],"correta":2},
-{"id":"mc-historia-089","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Qual arquiteto catalão projetou a Sagrada Família, em Barcelona?","alternativas":["Salvador Dalí","Antoni Gaudí","Joan Miró","Pablo Picasso"],"correta":1},
-{"id":"mc-historia-090","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Como se chamou o sistema que dividiu o Brasil em grandes faixas de terra entregues a donatários?","alternativas":["Sesmarias","Bandeiras","Capitanias hereditárias","Províncias"],"correta":2},
-{"id":"mc-historia-091","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual cientista francês criou a vacina contra a raiva e deu nome à pasteurização?","alternativas":["Louis Pasteur","Claude Bernard","Marie Curie","Antoine Lavoisier"],"correta":0},
-{"id":"mc-historia-092","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual povo esculpiu as estátuas moai da Ilha de Páscoa?","alternativas":["Os maias","Os maoris","Os incas","Os rapa nui"],"correta":3,"curiosidade":"Muitos moais têm vários metros de altura."},
-{"id":"mc-historia-093","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual estadista é chamado de Patriarca da Independência do Brasil?","alternativas":["Tiradentes","Marechal Deodoro","José Bonifácio","Duque de Caxias"],"correta":2},
-{"id":"mc-historia-094","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Como se chama a técnica usada pelos egípcios para preservar o corpo dos mortos?","alternativas":["Petrificação","Cremação","Sepultamento","Mumificação"],"correta":3},
-{"id":"mc-historia-095","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Qual rei normando conquistou a Inglaterra em 1066?","alternativas":["Guilherme, o Conquistador","Ricardo Coração de Leão","Henrique Quinto","Eduardo, o Confessor"],"correta":0},
-{"id":"mc-historia-096","tipo":"multipla","categoria":"historia","dificuldade":"facil","pergunta":"Como se chama a ciência que estuda o passado por meio de ruínas e objetos antigos?","alternativas":["Arqueologia","Paleontologia","Geologia","Astronomia"],"correta":0},
-{"id":"mc-historia-097","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Qual povo construiu o templo de Angkor Wat, no Camboja?","alternativas":["Os khmers","Os tailandeses","Os vietnamitas","Os birmaneses"],"correta":0,"curiosidade":"O templo aparece na bandeira do Camboja."},
-{"id":"mc-historia-098","tipo":"multipla","categoria":"historia","dificuldade":"dificil","pergunta":"Em que ano o rei da Inglaterra assinou a Magna Carta, que limitou o poder real?","alternativas":["1066","1215","1348","1492"],"correta":1,"curiosidade":"O rei era João Sem Terra."},
-{"id":"mc-historia-099","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual cidade do Egito foi fundada por Alexandre, o Grande, e tinha um famoso farol?","alternativas":["Alexandria","Cairo","Luxor","Tebas"],"correta":0},
-{"id":"mc-historia-100","tipo":"multipla","categoria":"historia","dificuldade":"media","pergunta":"Qual imperador da China foi enterrado com um exército de soldados de terracota?","alternativas":["Qin Shi Huang","Kublai Khan","Confúcio","Sun Tzu"],"correta":0}
+ {
+  "id": "mc-historia-001",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual líder comandou a Revolução Farroupilha, no Rio Grande do Sul?",
+  "alternativas": [
+   "Borges de Medeiros",
+   "Duque de Caxias",
+   "Bento Gonçalves",
+   "Osório"
+  ],
+  "correta": 2,
+  "curiosidade": "O conflito durou de 1835 a 1845."
+ },
+ {
+  "id": "mc-historia-002",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Como os europeus passaram a chamar a América depois da viagem de Colombo?",
+  "alternativas": [
+   "Terra Nova",
+   "Novo Mundo",
+   "Mundo Perdido",
+   "Ilha Grande"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-003",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Entre quais rios nasceu a civilização da Mesopotâmia?",
+  "alternativas": [
+   "Nilo e Congo",
+   "Ganges e Indo",
+   "Danúbio e Reno",
+   "Tigre e Eufrates"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-004",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Em qual ilha nasceu Napoleão Bonaparte?",
+  "alternativas": [
+   "Córsega",
+   "Elba",
+   "Sardenha",
+   "Santa Helena"
+  ],
+  "correta": 0,
+  "curiosidade": "Ele nasceu na cidade de Ajaccio, em 1769."
+ },
+ {
+  "id": "mc-historia-005",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Quem é o patrono do Exército Brasileiro?",
+  "alternativas": [
+   "Duque de Caxias",
+   "Marechal Deodoro",
+   "Marechal Rondon",
+   "Almirante Tamandaré"
+  ],
+  "correta": 0,
+  "curiosidade": "O Dia do Soldado, 25 de agosto, é a data de nascimento dele."
+ },
+ {
+  "id": "mc-historia-006",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual língua falavam os antigos romanos?",
+  "alternativas": [
+   "Latim",
+   "Grego",
+   "Italiano",
+   "Etrusco"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-007",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Nas datas, o que significa a sigla a.C.?",
+  "alternativas": [
+   "Após o calendário",
+   "Antes de Cristo",
+   "Antes da civilização",
+   "Ano comum"
+  ],
+  "correta": 1,
+  "curiosidade": "Nas datas a.C., os anos são contados de trás para a frente."
+ },
+ {
+  "id": "mc-historia-008",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Como se chamavam os guerreiros do Japão feudal?",
+  "alternativas": [
+   "Gueixas",
+   "Sumôs",
+   "Samurais",
+   "Mandarins"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-009",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual médico da Grécia Antiga é chamado de pai da Medicina?",
+  "alternativas": [
+   "Hipócrates",
+   "Galeno",
+   "Aristóteles",
+   "Pitágoras"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-010",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual czar russo fundou a cidade de São Petersburgo, em 1703?",
+  "alternativas": [
+   "Ivan, o Terrível",
+   "Nicolau Segundo",
+   "Alexandre Primeiro",
+   "Pedro, o Grande"
+  ],
+  "correta": 3,
+  "curiosidade": "A cidade foi capital da Rússia por cerca de duzentos anos."
+ },
+ {
+  "id": "mc-historia-011",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano as mulheres conquistaram o direito de votar no Brasil?",
+  "alternativas": [
+   "1889",
+   "1945",
+   "1932",
+   "1964"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-012",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual invenção dos irmãos Montgolfier levou pessoas ao ar pela primeira vez, em 1783?",
+  "alternativas": [
+   "O planador",
+   "O balão de ar quente",
+   "O paraquedas",
+   "O dirigível"
+  ],
+  "correta": 1,
+  "curiosidade": "O primeiro voo tripulado durou pouco mais de vinte minutos."
+ },
+ {
+  "id": "mc-historia-013",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual era o título dos governantes do Império Otomano?",
+  "alternativas": [
+   "Faraó",
+   "Xá",
+   "Sultão",
+   "Czar"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-014",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual povo da Antiguidade criou a democracia, em Atenas?",
+  "alternativas": [
+   "Os romanos",
+   "Os egípcios",
+   "Os persas",
+   "Os gregos"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-015",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual mês do ano leva o nome de Júlio César?",
+  "alternativas": [
+   "Janeiro",
+   "Março",
+   "Setembro",
+   "Julho"
+  ],
+  "correta": 3,
+  "curiosidade": "Agosto, o mês seguinte, homenageia o imperador Augusto."
+ },
+ {
+  "id": "mc-historia-016",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual navio levou os peregrinos ingleses à América do Norte, em 1620?",
+  "alternativas": [
+   "Santa Maria",
+   "Beagle",
+   "Mayflower",
+   "Victory"
+  ],
+  "correta": 2,
+  "curiosidade": "A viagem durou mais de dois meses."
+ },
+ {
+  "id": "mc-historia-017",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual movimento do século 18, com pensadores como Voltaire, defendia a razão e a ciência?",
+  "alternativas": [
+   "Barroco",
+   "Romantismo",
+   "Iluminismo",
+   "Realismo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-018",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual infante português, chamado de O Navegador, incentivou as viagens marítimas no século 15?",
+  "alternativas": [
+   "Dom Manuel",
+   "Dom Henrique",
+   "Dom Sebastião",
+   "Dom Afonso"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-019",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual país colonizou a maior parte da América do Sul falante de espanhol?",
+  "alternativas": [
+   "França",
+   "Espanha",
+   "Inglaterra",
+   "Itália"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-020",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Como se chamam os desenhos feitos nas paredes das cavernas pela humanidade pré-histórica?",
+  "alternativas": [
+   "Murais barrocos",
+   "Afrescos romanos",
+   "Pinturas rupestres",
+   "Grafites antigos"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-021",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Em que ano terminou a Primeira Guerra Mundial?",
+  "alternativas": [
+   "1916",
+   "1920",
+   "1922",
+   "1918"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-022",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual faraó mandou construir a Grande Pirâmide de Gizé?",
+  "alternativas": [
+   "Tutmés",
+   "Quéops",
+   "Ramsés",
+   "Amenófis"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-023",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual foi a primeira vila fundada pelos portugueses no Brasil, em 1532?",
+  "alternativas": [
+   "São Vicente",
+   "Olinda",
+   "Santos",
+   "Porto Seguro"
+  ],
+  "correta": 0,
+  "curiosidade": "Ela fica no litoral de São Paulo."
+ },
+ {
+  "id": "mc-historia-024",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual lei de 1871 declarou livres os filhos de mulheres escravizadas nascidos no Brasil?",
+  "alternativas": [
+   "Lei Áurea",
+   "Lei Eusébio de Queirós",
+   "Lei dos Sexagenários",
+   "Lei do Ventre Livre"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-025",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual imperador romano mandou construir um muro na Britânia, que leva seu nome?",
+  "alternativas": [
+   "Nero",
+   "Adriano",
+   "Calígula",
+   "Marco Aurélio"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-026",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade foi a capital do Império Inca?",
+  "alternativas": [
+   "Lima",
+   "Quito",
+   "La Paz",
+   "Cusco"
+  ],
+  "correta": 3,
+  "curiosidade": "Cusco fica nos Andes, a mais de 3 mil metros de altitude."
+ },
+ {
+  "id": "mc-historia-027",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Em qual país nasceu o Renascimento?",
+  "alternativas": [
+   "França",
+   "Itália",
+   "Espanha",
+   "Alemanha"
+  ],
+  "correta": 1,
+  "curiosidade": "O movimento começou em cidades como Florença, no século 14."
+ },
+ {
+  "id": "mc-historia-028",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Como se chamava a carruagem de duas rodas puxada por dois cavalos, usada pelos romanos nas corridas?",
+  "alternativas": [
+   "Quadriga",
+   "Liteira",
+   "Biga",
+   "Carroça"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-029",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual duque britânico comandou os exércitos que derrotaram Napoleão em Waterloo?",
+  "alternativas": [
+   "Almirante Nelson",
+   "Duque de Marlborough",
+   "Lorde Byron",
+   "Duque de Wellington"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-030",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual pintor brasileiro criou o quadro Independência ou Morte, de 1888?",
+  "alternativas": [
+   "Victor Meirelles",
+   "Candido Portinari",
+   "Pedro Américo",
+   "Almeida Júnior"
+  ],
+  "correta": 2,
+  "curiosidade": "O quadro fica no Museu do Ipiranga, em São Paulo."
+ },
+ {
+  "id": "mc-historia-031",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano é marcado o fim do Império Romano do Ocidente?",
+  "alternativas": [
+   "476",
+   "395",
+   "410",
+   "800"
+  ],
+  "correta": 0,
+  "curiosidade": "Esse ano costuma marcar o começo da Idade Média."
+ },
+ {
+  "id": "mc-historia-032",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual máquina movida a carvão impulsionou a Revolução Industrial?",
+  "alternativas": [
+   "O motor elétrico",
+   "O motor a gasolina",
+   "A turbina eólica",
+   "A máquina a vapor"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-033",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Em que ano os Aliados desembarcaram na Normandia, no chamado Dia D?",
+  "alternativas": [
+   "1944",
+   "1942",
+   "1943",
+   "1945"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-034",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual era o título dos imperadores da Rússia antes da revolução de 1917?",
+  "alternativas": [
+   "Sultão",
+   "Xá",
+   "Kaiser",
+   "Czar"
+  ],
+  "correta": 3,
+  "curiosidade": "A palavra czar vem de César, o título dos imperadores romanos."
+ },
+ {
+  "id": "mc-historia-035",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Com quantos anos Dom Pedro II se tornou imperador do Brasil, em 1831?",
+  "alternativas": [
+   "Dez anos",
+   "Quinze anos",
+   "Dezoito anos",
+   "Cinco anos"
+  ],
+  "correta": 3,
+  "curiosidade": "Ele só passou a governar de fato aos 14 anos, em 1840."
+ },
+ {
+  "id": "mc-historia-036",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual cidade italiana, construída sobre canais, foi uma poderosa república marítima?",
+  "alternativas": [
+   "Florença",
+   "Milão",
+   "Veneza",
+   "Nápoles"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-037",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual cidade mineira era chamada de Vila Rica no auge do ciclo do ouro?",
+  "alternativas": [
+   "Ouro Preto",
+   "Mariana",
+   "Diamantina",
+   "Tiradentes"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-038",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual urbanista criou o Plano Piloto de Brasília?",
+  "alternativas": [
+   "Lúcio Costa",
+   "Oscar Niemeyer",
+   "Burle Marx",
+   "Le Corbusier"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-039",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Quem governou a parte holandesa do Nordeste do Brasil no século 17, com sede em Recife?",
+  "alternativas": [
+   "Duarte Coelho",
+   "Maurício de Nassau",
+   "Tomé de Sousa",
+   "Mem de Sá"
+  ],
+  "correta": 1,
+  "curiosidade": "Ele trouxe artistas e cientistas para a cidade."
+ },
+ {
+  "id": "mc-historia-040",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual jovem faraó teve a tumba encontrada quase intacta, em 1922?",
+  "alternativas": [
+   "Ramsés",
+   "Quéops",
+   "Tutancâmon",
+   "Akhenaton"
+  ],
+  "correta": 2,
+  "curiosidade": "O tesouro da tumba inclui uma famosa máscara de ouro."
+ },
+ {
+  "id": "mc-historia-041",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano ocorreu o Grande Incêndio de Londres?",
+  "alternativas": [
+   "1605",
+   "1707",
+   "1666",
+   "1789"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-042",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual inventor sueco criou a dinamite, em 1867?",
+  "alternativas": [
+   "Anders Celsius",
+   "Alfred Nobel",
+   "Gustaf Dalén",
+   "John Ericsson"
+  ],
+  "correta": 1,
+  "curiosidade": "Os prêmios Nobel são pagos com a herança que ele deixou."
+ },
+ {
+  "id": "mc-historia-043",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual explorador italiano deu seu nome ao continente americano?",
+  "alternativas": [
+   "Cristóvão Colombo",
+   "Américo Vespúcio",
+   "Marco Polo",
+   "Giovanni Caboto"
+  ],
+  "correta": 1,
+  "curiosidade": "América vem da forma latina do primeiro nome dele, Américo."
+ },
+ {
+  "id": "mc-historia-044",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual general argentino ajudou a libertar a Argentina, o Chile e o Peru?",
+  "alternativas": [
+   "José de San Martín",
+   "Manuel Belgrano",
+   "Bernardo O'Higgins",
+   "Francisco de Miranda"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-045",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual cidade-estado grega era rival de Atenas e famosa por seus guerreiros?",
+  "alternativas": [
+   "Tebas",
+   "Corinto",
+   "Esparta",
+   "Siracusa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-046",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual navegador inglês chegou à costa leste da Austrália em 1770?",
+  "alternativas": [
+   "Francis Drake",
+   "Walter Raleigh",
+   "William Dampier",
+   "James Cook"
+  ],
+  "correta": 3,
+  "curiosidade": "Ele fez três grandes viagens de exploração pelo Pacífico."
+ },
+ {
+  "id": "mc-historia-047",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Em que ano a Índia se tornou independente do Reino Unido?",
+  "alternativas": [
+   "1947",
+   "1931",
+   "1952",
+   "1960"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-048",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Em que ano os turcos otomanos tomaram Constantinopla, pondo fim ao Império Bizantino?",
+  "alternativas": [
+   "1453",
+   "1204",
+   "1492",
+   "1517"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-049",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a escrita em forma de cunha, feita em tábuas de argila na Mesopotâmia?",
+  "alternativas": [
+   "Rúnica",
+   "Demótica",
+   "Cuneiforme",
+   "Fonética"
+  ],
+  "correta": 2,
+  "curiosidade": "O nome vem da palavra latina para cunha."
+ },
+ {
+  "id": "mc-historia-050",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Para onde Cristóvão Colombo achava que estava navegando ao chegar à América?",
+  "alternativas": [
+   "Para a África",
+   "Para a Austrália",
+   "Para as Índias",
+   "Para a Groenlândia"
+  ],
+  "correta": 2,
+  "curiosidade": "Por causa desse engano, os povos nativos ficaram conhecidos como índios."
+ },
+ {
+  "id": "mc-historia-051",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual rainha espanhola financiou a viagem de Cristóvão Colombo?",
+  "alternativas": [
+   "Isabel de Castela",
+   "Joana, a Louca",
+   "Catarina de Aragão",
+   "Maria Antonieta"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-052",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual general de Cartago atravessou os Alpes com elefantes para atacar Roma?",
+  "alternativas": [
+   "Aquiles",
+   "Leônidas",
+   "Aníbal",
+   "Brutus"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-053",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Em qual palácio francês foi assinado o tratado de paz que encerrou a Primeira Guerra?",
+  "alternativas": [
+   "Fontainebleau",
+   "Versalhes",
+   "Louvre",
+   "Tulherias"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-054",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual madeira deu nome ao Brasil e foi a primeira riqueza explorada pelos portugueses?",
+  "alternativas": [
+   "Pau-brasil",
+   "Jacarandá",
+   "Mogno",
+   "Ipê"
+  ],
+  "correta": 0,
+  "curiosidade": "A madeira fornecia um corante de cor vermelha."
+ },
+ {
+  "id": "mc-historia-055",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Segundo a lenda, quais irmãos fundaram a cidade de Roma?",
+  "alternativas": [
+   "Castor e Pólux",
+   "Rômulo e Nero",
+   "Caio e Tibério",
+   "Rômulo e Remo"
+  ],
+  "correta": 3,
+  "curiosidade": "A lenda conta que os gêmeos foram amamentados por uma loba."
+ },
+ {
+  "id": "mc-historia-056",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Quem comandou o último navio da primeira volta ao mundo, após a morte de Magalhães?",
+  "alternativas": [
+   "Francis Drake",
+   "Vasco Núñez de Balboa",
+   "Pedro de Valdívia",
+   "Juan Sebastián Elcano"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-057",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual navegador viking chegou à América do Norte por volta do ano 1000?",
+  "alternativas": [
+   "Erik, o Vermelho",
+   "Ragnar Lodbrok",
+   "Harald Hardrada",
+   "Leif Erikson"
+  ],
+  "correta": 3,
+  "curiosidade": "Isso foi quase quinhentos anos antes de Colombo."
+ },
+ {
+  "id": "mc-historia-058",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual povo da Mesopotâmia criou o Código de Hamurabi, um dos primeiros conjuntos de leis?",
+  "alternativas": [
+   "Os persas",
+   "Os babilônios",
+   "Os hititas",
+   "Os egípcios"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-059",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual rota comercial terrestre levava a seda da China ao Ocidente?",
+  "alternativas": [
+   "Estrada Real",
+   "Caminho do Ouro",
+   "Rota do Sal",
+   "Rota da Seda"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-060",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Quem foi o principal redator da Declaração de Independência dos Estados Unidos?",
+  "alternativas": [
+   "George Washington",
+   "Benjamin Franklin",
+   "Thomas Jefferson",
+   "John Adams"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-061",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual libertador deu nome ao país chamado Bolívia?",
+  "alternativas": [
+   "José de San Martín",
+   "Simón Bolívar",
+   "Bernardo O'Higgins",
+   "Antonio José de Sucre"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-062",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual conquistador espanhol derrubou o Império Asteca, no século 16?",
+  "alternativas": [
+   "Hernán Cortés",
+   "Francisco Pizarro",
+   "Pedro de Valdívia",
+   "Vasco Núñez de Balboa"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-063",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual prisão de Paris foi tomada pelo povo em 14 de julho de 1789?",
+  "alternativas": [
+   "Louvre",
+   "Versalhes",
+   "Bastilha",
+   "Torre de Londres"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-064",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual enfermeira britânica é considerada a fundadora da enfermagem moderna?",
+  "alternativas": [
+   "Marie Curie",
+   "Florence Nightingale",
+   "Clara Barton",
+   "Madre Teresa"
+  ],
+  "correta": 1,
+  "curiosidade": "Ela ficou conhecida como a Dama da Lâmpada."
+ },
+ {
+  "id": "mc-historia-065",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual heroína francesa ficou conhecida como a Donzela de Orleans?",
+  "alternativas": [
+   "Joana d'Arc",
+   "Maria Antonieta",
+   "Catarina de Médici",
+   "Josefina"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-066",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual sábio grego teria gritado Eureka ao descobrir como medir o volume de um objeto?",
+  "alternativas": [
+   "Pitágoras",
+   "Sócrates",
+   "Euclides",
+   "Arquimedes"
+  ],
+  "correta": 3,
+  "curiosidade": "Reza a lenda que a ideia surgiu quando ele entrou numa banheira."
+ },
+ {
+  "id": "mc-historia-067",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual foi o primeiro país da América Latina a se tornar independente, em 1804?",
+  "alternativas": [
+   "México",
+   "Brasil",
+   "Haiti",
+   "Cuba"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-068",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Quem fundou o Império Mongol, no início do século 13?",
+  "alternativas": [
+   "Átila",
+   "Kublai Khan",
+   "Tamerlão",
+   "Gengis Khan"
+  ],
+  "correta": 3,
+  "curiosidade": "Foi o maior império contínuo por terra da história."
+ },
+ {
+  "id": "mc-historia-069",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual país europeu foi pioneiro nas Grandes Navegações do século 15?",
+  "alternativas": [
+   "Holanda",
+   "Portugal",
+   "Inglaterra",
+   "Itália"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-070",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual navio leve e veloz foi símbolo das Navegações portuguesas?",
+  "alternativas": [
+   "Trirreme",
+   "Drácar",
+   "Galeão",
+   "Caravela"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-071",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual povo criou os algarismos que usamos hoje, depois levados à Europa pelos árabes?",
+  "alternativas": [
+   "Os gregos",
+   "Os indianos",
+   "Os romanos",
+   "Os egípcios"
+  ],
+  "correta": 1,
+  "curiosidade": "Por isso eles também são chamados de indo-arábicos."
+ },
+ {
+  "id": "mc-historia-072",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Como se chamavam as grandes unidades do exército romano, com milhares de soldados?",
+  "alternativas": [
+   "Falanges",
+   "Legiões",
+   "Batalhões",
+   "Esquadrões"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-073",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual povo antigo esculpiu a cidade de Petra na rocha, onde hoje é a Jordânia?",
+  "alternativas": [
+   "Os nabateus",
+   "Os hititas",
+   "Os assírios",
+   "Os babilônios"
+  ],
+  "correta": 0,
+  "curiosidade": "Petra é chamada de cidade rosa por causa da cor da pedra."
+ },
+ {
+  "id": "mc-historia-074",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual neto de Gengis Khan fundou a dinastia Yuan, na China?",
+  "alternativas": [
+   "Átila",
+   "Tamerlão",
+   "Kublai Khan",
+   "Saladino"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-075",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual povo marinheiro fundou a cidade de Cartago, no norte da África?",
+  "alternativas": [
+   "Os gregos",
+   "Os fenícios",
+   "Os etruscos",
+   "Os egípcios"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-076",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual navegador português foi o primeiro a contornar o extremo sul da África, em 1488?",
+  "alternativas": [
+   "Vasco da Gama",
+   "Pedro Álvares Cabral",
+   "Fernão de Magalhães",
+   "Bartolomeu Dias"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-077",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual líder religioso comandou o arraial de Canudos, no sertão da Bahia?",
+  "alternativas": [
+   "Antônio Conselheiro",
+   "Padre Cícero",
+   "Lampião",
+   "Frei Caneca"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-078",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Segundo a lenda, em que tipo de mesa os cavaleiros do Rei Artur se reuniam?",
+  "alternativas": [
+   "Mesa quadrada",
+   "Mesa redonda",
+   "Mesa comprida",
+   "Mesa de pedra"
+  ],
+  "correta": 1,
+  "curiosidade": "A forma redonda mostrava que nenhum cavaleiro era mais importante."
+ },
+ {
+  "id": "mc-historia-079",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual mercador italiano viajou até a China no século 13 e escreveu um célebre livro de viagens?",
+  "alternativas": [
+   "Américo Vespúcio",
+   "Cristóvão Colombo",
+   "Marco Polo",
+   "Vasco da Gama"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-080",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Quais eram as três embarcações da primeira viagem de Colombo?",
+  "alternativas": [
+   "Victoria, Pinta e Niña",
+   "Santa Maria, Beagle e Pinta",
+   "Santa Maria, Pinta e Niña",
+   "Mayflower, Pinta e Niña"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-081",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual filósofo grego foi tutor de Alexandre, o Grande?",
+  "alternativas": [
+   "Platão",
+   "Sócrates",
+   "Diógenes",
+   "Aristóteles"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-082",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual tratado, assinado em 1494, dividiu as terras do Novo Mundo entre Portugal e Espanha?",
+  "alternativas": [
+   "Tratado de Madri",
+   "Tratado de Tordesilhas",
+   "Tratado de Versalhes",
+   "Tratado de Utrecht"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-083",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual povo é conhecido pelos drácares, navios de proa em forma de dragão?",
+  "alternativas": [
+   "Os romanos",
+   "Os mongóis",
+   "Os fenícios",
+   "Os vikings"
+  ],
+  "correta": 3,
+  "curiosidade": "Os drácares eram leves e podiam navegar também em rios."
+ },
+ {
+  "id": "mc-historia-084",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual produto, como pimenta e canela, motivou a busca por caminhos marítimos até as Índias?",
+  "alternativas": [
+   "Petróleo",
+   "Carvão",
+   "Algodão",
+   "Especiarias"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-085",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual produto era fabricado nos engenhos do Brasil colonial?",
+  "alternativas": [
+   "Café",
+   "Açúcar",
+   "Borracha",
+   "Charque"
+  ],
+  "correta": 1,
+  "curiosidade": "O Nordeste concentrou essa produção nos primeiros séculos."
+ },
+ {
+  "id": "mc-historia-086",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual ave era o símbolo das legiões romanas?",
+  "alternativas": [
+   "Águia",
+   "Leão",
+   "Lobo",
+   "Falcão"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-087",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual faraó mandou construir os templos de Abu Simbel?",
+  "alternativas": [
+   "Quéfren",
+   "Ramsés Segundo",
+   "Tutmés Terceiro",
+   "Seti Primeiro"
+  ],
+  "correta": 1,
+  "curiosidade": "Na década de 1960, os templos foram desmontados e movidos para escapar das águas de uma represa."
+ },
+ {
+  "id": "mc-historia-088",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual imperador romano deu nome à cidade de Constantinopla?",
+  "alternativas": [
+   "Nero",
+   "Trajano",
+   "Constantino",
+   "Diocleciano"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-089",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual arquiteto catalão projetou a Sagrada Família, em Barcelona?",
+  "alternativas": [
+   "Salvador Dalí",
+   "Antoni Gaudí",
+   "Joan Miró",
+   "Pablo Picasso"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-090",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Como se chamou o sistema que dividiu o Brasil em grandes faixas de terra entregues a donatários?",
+  "alternativas": [
+   "Sesmarias",
+   "Bandeiras",
+   "Capitanias hereditárias",
+   "Províncias"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-091",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual cientista francês criou a vacina contra a raiva e deu nome à pasteurização?",
+  "alternativas": [
+   "Louis Pasteur",
+   "Claude Bernard",
+   "Marie Curie",
+   "Antoine Lavoisier"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-092",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual povo esculpiu as estátuas moai da Ilha de Páscoa?",
+  "alternativas": [
+   "Os maias",
+   "Os maoris",
+   "Os incas",
+   "Os rapa nui"
+  ],
+  "correta": 3,
+  "curiosidade": "Muitos moais têm vários metros de altura."
+ },
+ {
+  "id": "mc-historia-093",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual estadista é chamado de Patriarca da Independência do Brasil?",
+  "alternativas": [
+   "Tiradentes",
+   "Marechal Deodoro",
+   "José Bonifácio",
+   "Duque de Caxias"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-094",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama a técnica usada pelos egípcios para preservar o corpo dos mortos?",
+  "alternativas": [
+   "Petrificação",
+   "Cremação",
+   "Sepultamento",
+   "Mumificação"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-095",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual rei normando conquistou a Inglaterra em 1066?",
+  "alternativas": [
+   "Guilherme, o Conquistador",
+   "Ricardo Coração de Leão",
+   "Henrique Quinto",
+   "Eduardo, o Confessor"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-096",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Como se chama a ciência que estuda o passado por meio de ruínas e objetos antigos?",
+  "alternativas": [
+   "Arqueologia",
+   "Paleontologia",
+   "Geologia",
+   "Astronomia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-097",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual povo construiu o templo de Angkor Wat, no Camboja?",
+  "alternativas": [
+   "Os khmers",
+   "Os tailandeses",
+   "Os vietnamitas",
+   "Os birmaneses"
+  ],
+  "correta": 0,
+  "curiosidade": "O templo aparece na bandeira do Camboja."
+ },
+ {
+  "id": "mc-historia-098",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Em que ano o rei da Inglaterra assinou a Magna Carta, que limitou o poder real?",
+  "alternativas": [
+   "1066",
+   "1215",
+   "1348",
+   "1492"
+  ],
+  "correta": 1,
+  "curiosidade": "O rei era João Sem Terra."
+ },
+ {
+  "id": "mc-historia-099",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "pergunta": "Qual cidade do Egito foi fundada por Alexandre, o Grande, e tinha um famoso farol?",
+  "alternativas": [
+   "Alexandria",
+   "Cairo",
+   "Luxor",
+   "Tebas"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-100",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual imperador da China foi enterrado com um exército de soldados de terracota?",
+  "alternativas": [
+   "Qin Shi Huang",
+   "Kublai Khan",
+   "Confúcio",
+   "Sun Tzu"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-101",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o último imperador a governar todo o Império Romano, morto em 395?",
+  "alternativas": [
+   "Teodósio I",
+   "Constantino",
+   "Diocleciano",
+   "Justiniano"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-102",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual batalha, em 1066, levou os normandos a conquistar a Inglaterra?",
+  "alternativas": [
+   "Agincourt",
+   "Hastings",
+   "Crécy",
+   "Waterloo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-103",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rei inglês assinou a Magna Carta, em 1215?",
+  "alternativas": [
+   "Ricardo Coração de Leão",
+   "Henrique VIII",
+   "João Sem Terra",
+   "Guilherme, o Conquistador"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-104",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Quanto tempo durou, de fato, a Guerra dos Cem Anos?",
+  "alternativas": [
+   "100 anos",
+   "87 anos",
+   "130 anos",
+   "116 anos"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-105",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual acordo, de 1648, encerrou a Guerra dos Trinta Anos?",
+  "alternativas": [
+   "Paz de Westfália",
+   "Paz de Augsburgo",
+   "Tratado de Versalhes",
+   "Congresso de Viena"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-106",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual líder da Revolução Francesa era chamado de 'o Incorruptível'?",
+  "alternativas": [
+   "Danton",
+   "Robespierre",
+   "Marat",
+   "Lafayette"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-107",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Para qual ilha Napoleão foi exilado em 1814, antes de voltar ao poder?",
+  "alternativas": [
+   "Santa Helena",
+   "Córsega",
+   "Elba",
+   "Sardenha"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-108",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual czar russo fundou a cidade de São Petersburgo?",
+  "alternativas": [
+   "Ivan, o Terrível",
+   "Alexandre I",
+   "Nicolau II",
+   "Pedro, o Grande"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-109",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual conferência, em 1884-85, estabeleceu regras para a partilha da África?",
+  "alternativas": [
+   "Conferência de Berlim",
+   "Conferência de Viena",
+   "Conferência de Yalta",
+   "Tratado de Versalhes"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-110",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual operação aliada desembarcou na Normandia, em 6 de junho de 1944?",
+  "alternativas": [
+   "Barbarossa",
+   "Overlord",
+   "Market Garden",
+   "Torch"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-111",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual navegador português contornou o Cabo da Boa Esperança em 1488?",
+  "alternativas": [
+   "Vasco da Gama",
+   "Pedro Álvares Cabral",
+   "Bartolomeu Dias",
+   "Fernão de Magalhães"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-112",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dinastia chinesa construiu a maior parte da Muralha que vemos hoje?",
+  "alternativas": [
+   "Qin",
+   "Han",
+   "Tang",
+   "Ming"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-113",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual povo, sob o comando de Alarico, saqueou Roma em 410?",
+  "alternativas": [
+   "Visigodos",
+   "Hunos",
+   "Vândalos",
+   "Ostrogodos"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-114",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual general cartaginês atravessou os Alpes com elefantes para atacar Roma?",
+  "alternativas": [
+   "Cipião",
+   "Aníbal",
+   "Átila",
+   "Péricles"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-115",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual conquistador espanhol derrubou o Império Inca?",
+  "alternativas": [
+   "Hernán Cortés",
+   "Cristóvão Colombo",
+   "Francisco Pizarro",
+   "Vasco Núñez de Balboa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-116",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual acontecimento marcou o início da Revolução Francesa, em 14 de julho de 1789?",
+  "alternativas": [
+   "Execução de Luís XVI",
+   "Golpe de Napoleão",
+   "Tomada das Tulherias",
+   "Queda da Bastilha"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-117",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual crise de 1962 levou EUA e URSS à beira de uma guerra nuclear?",
+  "alternativas": [
+   "Crise dos Mísseis de Cuba",
+   "Crise de Suez",
+   "Bloqueio de Berlim",
+   "Guerra do Vietnã"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-118",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual imperador romano concedeu liberdade de culto aos cristãos, no Édito de Milão?",
+  "alternativas": [
+   "Nero",
+   "Constantino",
+   "Trajano",
+   "Augusto"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-119",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rei da Babilônia teria mandado construir os Jardins Suspensos?",
+  "alternativas": [
+   "Hamurabi",
+   "Dario I",
+   "Nabucodonosor II",
+   "Ciro, o Grande"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-120",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual estudioso francês decifrou os hieróglifos egípcios, em 1822?",
+  "alternativas": [
+   "Howard Carter",
+   "Jean-François Champollion",
+   "Heinrich Schliemann",
+   "Auguste Mariette"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-121",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual papa convocou a Primeira Cruzada, em 1095?",
+  "alternativas": [
+   "Gregório VII",
+   "Inocêncio III",
+   "Leão X",
+   "Urbano II"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-122",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual lugar da Grécia, segundo a tradição, começaram os Jogos Olímpicos da Antiguidade?",
+  "alternativas": [
+   "Atenas",
+   "Olímpia",
+   "Esparta",
+   "Tebas"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-123",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Nefertiti foi esposa de qual faraó, que tentou impor o culto ao deus Aton?",
+  "alternativas": [
+   "Tutancâmon",
+   "Aquenáton",
+   "Ramsés II",
+   "Tutmés III"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-124",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rei persa foi derrotado por Alexandre, o Grande, na Batalha de Gaugamela?",
+  "alternativas": [
+   "Xerxes I",
+   "Dario III",
+   "Ciro II",
+   "Dario I"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-125",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual imperador bizantino mandou construir a basílica de Santa Sofia, em Constantinopla?",
+  "alternativas": [
+   "Constantino",
+   "Teodósio I",
+   "Heráclio",
+   "Justiniano"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-126",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rei dos hunos ficou conhecido como o Flagelo de Deus?",
+  "alternativas": [
+   "Gengis Khan",
+   "Genserico",
+   "Tamerlão",
+   "Átila"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-127",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual humanista holandês escreveu o livro Elogio da Loucura?",
+  "alternativas": [
+   "Thomas More",
+   "Maquiavel",
+   "Erasmo de Roterdã",
+   "Martinho Lutero"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-128",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Quantas esposas teve o rei inglês Henrique VIII?",
+  "alternativas": [
+   "Seis",
+   "Três",
+   "Quatro",
+   "Oito"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-129",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual mulher governou como faraó do Egito, no século 15 a.C.?",
+  "alternativas": [
+   "Hatshepsut",
+   "Nefertiti",
+   "Cleópatra",
+   "Nefertari"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-130",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual santuário grego abrigava o oráculo mais famoso da Antiguidade?",
+  "alternativas": [
+   "Delfos",
+   "Epidauro",
+   "Micenas",
+   "Corinto"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-131",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Em qual batalha, em 480 a.C., trezentos espartanos de Leônidas enfrentaram o exército persa?",
+  "alternativas": [
+   "Maratona",
+   "Salamina",
+   "Termópilas",
+   "Plateias"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-132",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual filósofo grego foi condenado a beber cicuta, em Atenas?",
+  "alternativas": [
+   "Sócrates",
+   "Platão",
+   "Aristóteles",
+   "Diógenes"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-133",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual epidemia do século 14 matou cerca de um terço da população da Europa?",
+  "alternativas": [
+   "Varíola",
+   "Peste Negra",
+   "Cólera",
+   "Gripe espanhola"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-134",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual pintor renascentista criou o quadro O Nascimento de Vênus?",
+  "alternativas": [
+   "Rafael",
+   "Ticiano",
+   "Botticelli",
+   "Giotto"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-135",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual família de banqueiros governou Florença e patrocinou artistas do Renascimento?",
+  "alternativas": [
+   "Bórgia",
+   "Sforza",
+   "Habsburgo",
+   "Médici"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-136",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual monge alemão deu início à Reforma Protestante, em 1517?",
+  "alternativas": [
+   "João Calvino",
+   "Ulrico Zuínglio",
+   "Martinho Lutero",
+   "Jan Hus"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-137",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual rio Júlio César atravessou com suas tropas, em 49 a.C., iniciando a guerra civil?",
+  "alternativas": [
+   "Rio Rubicão",
+   "Rio Tibre",
+   "Rio Pó",
+   "Rio Danúbio"
+  ],
+  "correta": 0
+ }
 ]

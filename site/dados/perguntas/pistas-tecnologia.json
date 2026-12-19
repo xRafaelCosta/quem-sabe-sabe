@@ -3,7 +3,7 @@
     "id": "tp-tecnologia-001",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Coisa",
     "pistas": [
       "Tecnologia sem fio",
@@ -17,7 +17,7 @@
     "id": "tp-tecnologia-002",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Objeto",
     "pistas": [
       "Equipamento",
@@ -31,7 +31,7 @@
     "id": "tp-tecnologia-003",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Marca",
     "pistas": [
       "Sistema operacional",
@@ -45,7 +45,7 @@
     "id": "tp-tecnologia-004",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Marca",
     "pistas": [
       "Sistema operacional",
@@ -59,7 +59,7 @@
     "id": "tp-tecnologia-005",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Marca",
     "pistas": [
       "Marca",
@@ -87,7 +87,7 @@
     "id": "tp-tecnologia-007",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Coisa",
     "pistas": [
       "Linguagem das máquinas",
@@ -104,7 +104,7 @@
     "id": "tp-tecnologia-008",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "dificil",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Localização",
@@ -182,7 +182,7 @@
     "id": "tp-tecnologia-013",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Carinhas",
@@ -212,7 +212,7 @@
     "id": "tp-tecnologia-015",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Coisa",
     "pistas": [
       "Sistema operacional",
@@ -226,7 +226,7 @@
     "id": "tp-tecnologia-016",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Objeto",
     "pistas": [
       "Armazenamento",
@@ -240,7 +240,7 @@
     "id": "tp-tecnologia-017",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Marca",
     "pistas": [
       "Streaming",
@@ -254,7 +254,7 @@
     "id": "tp-tecnologia-018",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Quadrado",
@@ -375,7 +375,7 @@
     "id": "tp-tecnologia-026",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Guarda arquivos online",
@@ -392,7 +392,7 @@
     "id": "tp-tecnologia-027",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Máquinas que aprendem",
@@ -409,7 +409,7 @@
     "id": "tp-tecnologia-028",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Cofundador da Apple",
@@ -425,7 +425,7 @@
     "id": "tp-tecnologia-029",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Cofundador da Microsoft",
@@ -487,7 +487,7 @@
     "id": "tp-tecnologia-033",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Objeto",
     "pistas": [
       "Armazenamento",
@@ -504,7 +504,7 @@
     "id": "tp-tecnologia-034",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Moeda digital",
@@ -518,7 +518,7 @@
     "id": "tp-tecnologia-035",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Coisa",
     "pistas": [
       "Passo a passo",
@@ -560,7 +560,7 @@
     "id": "tp-tecnologia-038",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Marca",
     "pistas": [
       "Console japonês",
@@ -576,7 +576,7 @@
     "id": "tp-tecnologia-039",
     "tipo": "pistas",
     "categoria": "tecnologia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Coisa",
     "pistas": [
       "Enciclopédia online",

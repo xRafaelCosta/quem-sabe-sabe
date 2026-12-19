@@ -11,7 +11,7 @@
   "id": "vf-cultura-pop-002",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "A Pequena Sereia foi criada pelo escritor dinamarquês Hans Christian Andersen.",
   "verdadeiro": true
  },
@@ -19,7 +19,7 @@
   "id": "vf-cultura-pop-003",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Buzz Lightyear, de Toy Story, é um cowboy.",
   "verdadeiro": false,
   "explicacao": "Buzz é um astronauta de brinquedo; o cowboy é o Woody."
@@ -36,7 +36,7 @@
   "id": "vf-cultura-pop-005",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Homem-Aranha é um herói da DC Comics.",
   "verdadeiro": false,
   "explicacao": "Ele é da Marvel."
@@ -45,7 +45,7 @@
   "id": "vf-cultura-pop-006",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Em Procurando Nemo, a Dory é um tubarão.",
   "verdadeiro": false,
   "explicacao": "A Dory é um peixe azul, e não um tubarão."
@@ -54,7 +54,7 @@
   "id": "vf-cultura-pop-007",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O mestre Yoda é um personagem de Star Trek.",
   "verdadeiro": false,
   "explicacao": "Yoda é de Star Wars."
@@ -63,7 +63,7 @@
   "id": "vf-cultura-pop-008",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Em Star Wars, o Chewbacca é um robô.",
   "verdadeiro": false,
   "explicacao": "Chewbacca é um wookiee, uma criatura peluda."
@@ -80,7 +80,7 @@
   "id": "vf-cultura-pop-010",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Em Frozen, a irmã da Elsa se chama Moana.",
   "verdadeiro": false,
   "explicacao": "A irmã da Elsa se chama Anna."
@@ -89,7 +89,7 @@
   "id": "vf-cultura-pop-011",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Timão, de O Rei Leão, é um suricato.",
   "verdadeiro": true
  },
@@ -97,7 +97,7 @@
   "id": "vf-cultura-pop-012",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "No filme Matrix, o herói escolhe entre uma pílula vermelha e uma azul.",
   "verdadeiro": true
  },
@@ -114,7 +114,7 @@
   "id": "vf-cultura-pop-014",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O filme Avatar se passa em Marte.",
   "verdadeiro": false,
   "explicacao": "A história se passa em Pandora, uma lua fictícia."
@@ -123,7 +123,7 @@
   "id": "vf-cultura-pop-015",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "Em Chaves, o Seu Madruga vive devendo o aluguel ao Seu Barriga.",
   "verdadeiro": true
  },
@@ -131,7 +131,7 @@
   "id": "vf-cultura-pop-016",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Pernalonga é um personagem da Disney.",
   "verdadeiro": false,
   "explicacao": "O Pernalonga é da Warner."
@@ -140,7 +140,7 @@
   "id": "vf-cultura-pop-017",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Seu Madruga é o pai do Chaves.",
   "verdadeiro": false,
   "explicacao": "O Chaves é órfão; o Seu Madruga é pai da Chiquinha."
@@ -181,7 +181,7 @@
   "id": "vf-cultura-pop-022",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O livro O Hobbit foi escrito por C. S. Lewis.",
   "verdadeiro": false,
   "explicacao": "O autor é J. R. R. Tolkien."
@@ -240,7 +240,7 @@
   "id": "vf-cultura-pop-029",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "Em Toy Story, o dono dos brinquedos se chama Sid.",
   "verdadeiro": false,
   "explicacao": "O dono se chama Andy; Sid é o vizinho malvado."
@@ -257,7 +257,7 @@
   "id": "vf-cultura-pop-031",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Peter Pan vive na Terra do Nunca.",
   "verdadeiro": true
  },
@@ -265,7 +265,7 @@
   "id": "vf-cultura-pop-032",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O Mágico de Oz é uma história escrita por Lewis Carroll.",
   "verdadeiro": false,
   "explicacao": "O autor é L. Frank Baum; Lewis Carroll escreveu Alice no País das Maravilhas."
@@ -274,7 +274,7 @@
   "id": "vf-cultura-pop-033",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Harry Potter estuda na escola de magia Durmstrang.",
   "verdadeiro": false,
   "explicacao": "Harry estuda em Hogwarts."
@@ -283,7 +283,7 @@
   "id": "vf-cultura-pop-034",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Homem de Ferro é o alter ego de Bruce Wayne.",
   "verdadeiro": false,
   "explicacao": "O Homem de Ferro é Tony Stark; Bruce Wayne é o Batman."
@@ -292,7 +292,7 @@
   "id": "vf-cultura-pop-035",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Em O Rei Leão, o vilão se chama Jafar.",
   "verdadeiro": false,
   "explicacao": "O vilão se chama Scar; Jafar é de Aladdin."
@@ -301,7 +301,7 @@
   "id": "vf-cultura-pop-036",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A Mulher-Maravilha é uma heroína da Marvel.",
   "verdadeiro": false,
   "explicacao": "Ela é da DC Comics."
@@ -310,7 +310,7 @@
   "id": "vf-cultura-pop-037",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O Chaves mora em uma vila, na casa de número oito.",
   "verdadeiro": true
  },
@@ -318,7 +318,7 @@
   "id": "vf-cultura-pop-038",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Os Três Porquinhos construíram casas de palha, de madeira e de tijolos.",
   "verdadeiro": true
  },
@@ -326,7 +326,7 @@
   "id": "vf-cultura-pop-039",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "Em Jurassic Park, os dinossauros são recriados com DNA preservado em âmbar.",
   "verdadeiro": true
  },
@@ -350,7 +350,7 @@
   "id": "vf-cultura-pop-042",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Em Os Simpsons, o Bart é o filho mais novo da família.",
   "verdadeiro": false,
   "explicacao": "O mais novo é o bebê Maggie."
@@ -359,7 +359,7 @@
   "id": "vf-cultura-pop-043",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Pateta é um gato.",
   "verdadeiro": false,
   "explicacao": "O Pateta é um cachorro."
@@ -376,7 +376,7 @@
   "id": "vf-cultura-pop-045",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O Scooby-Doo é da raça dogue alemão.",
   "verdadeiro": true
  },
@@ -384,7 +384,7 @@
   "id": "vf-cultura-pop-046",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "Dorothy, de O Mágico de Oz, vive no Texas.",
   "verdadeiro": false,
   "explicacao": "Dorothy vive no Kansas."
@@ -393,7 +393,7 @@
   "id": "vf-cultura-pop-047",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O filme sul-coreano Parasita ganhou o Oscar de melhor filme.",
   "verdadeiro": true
  },
@@ -418,7 +418,7 @@
   "id": "vf-cultura-pop-050",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A série Game of Thrones é baseada em livros de J. R. R. Tolkien.",
   "verdadeiro": false,
   "explicacao": "Ela é baseada nos livros de George R. R. Martin."
@@ -427,7 +427,7 @@
   "id": "vf-cultura-pop-051",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Tio Patinhas é sobrinho do Pato Donald.",
   "verdadeiro": false,
   "explicacao": "O Tio Patinhas é tio do Donald."
@@ -436,7 +436,7 @@
   "id": "vf-cultura-pop-052",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Homem-Aranha ganhou seus poderes depois da picada de uma aranha radioativa.",
   "verdadeiro": true
  },
@@ -453,7 +453,7 @@
   "id": "vf-cultura-pop-054",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O escudo do Capitão América é feito de vibranium.",
   "verdadeiro": true
  },
@@ -461,7 +461,7 @@
   "id": "vf-cultura-pop-055",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A série Stranger Things se passa nos anos 1960.",
   "verdadeiro": false,
   "explicacao": "A história se passa nos anos 1980."
@@ -486,7 +486,7 @@
   "id": "vf-cultura-pop-058",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "Fred Flintstone trabalha em uma pedreira.",
   "verdadeiro": true
  },
@@ -494,7 +494,7 @@
   "id": "vf-cultura-pop-059",
   "tipo": "vf",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Em Pokémon, o Pikachu evolui para Charizard.",
   "verdadeiro": false,
   "explicacao": "O Pikachu evolui para Raichu."
@@ -505,6 +505,564 @@
   "categoria": "cultura-pop",
   "dificuldade": "facil",
   "afirmacao": "Shrek é um ogro verde.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-061",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Cidade de Deus foi indicado ao Oscar de melhor direção.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-062",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O filme Central do Brasil ganhou o Oscar de melhor filme estrangeiro.",
+  "verdadeiro": false,
+  "explicacao": "Foi indicado, mas perdeu para A Vida é Bela."
+ },
+ {
+  "id": "vf-cultura-pop-063",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Titanic foi o primeiro filme a passar de um bilhão de dólares nas bilheterias.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-064",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Steven Spielberg ganhou o Oscar de melhor diretor por Tubarão.",
+  "verdadeiro": false,
+  "explicacao": "Ele nem foi indicado por Tubarão; seus Oscars de direção vieram de A Lista de Schindler e O Resgate do Soldado Ryan."
+ },
+ {
+  "id": "vf-cultura-pop-065",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Os Simpsons é o seriado americano mais longevo em horário nobre.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-066",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O Mágico de Oz, de 1939, foi o primeiro filme colorido da história.",
+  "verdadeiro": false,
+  "explicacao": "Já existiam filmes coloridos antes; o clássico de 1939 ficou famoso pelo uso do Technicolor."
+ },
+ {
+  "id": "vf-cultura-pop-067",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O filme Ainda Estou Aqui é baseado em um livro de Marcelo Rubens Paiva.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-068",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Walter Salles dirigiu Cidade de Deus.",
+  "verdadeiro": false,
+  "explicacao": "Cidade de Deus foi dirigido por Fernando Meirelles, com Kátia Lund."
+ },
+ {
+  "id": "vf-cultura-pop-069",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Charles Chaplin nunca fez um filme com falas.",
+  "verdadeiro": false,
+  "explicacao": "Em O Grande Ditador, de 1940, ele já fala."
+ },
+ {
+  "id": "vf-cultura-pop-070",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O Auto da Compadecida foi exibido como minissérie na TV antes de virar filme.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-071",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Sônia Braga e José Wilker estrelaram Dona Flor e Seus Dois Maridos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-072",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "A novela Pantanal, de 1990, foi escrita por Benedito Ruy Barbosa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-073",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "A novela Vale Tudo foi exibida pela Record.",
+  "verdadeiro": false,
+  "explicacao": "Vale Tudo foi exibida pela Globo, em 1988."
+ },
+ {
+  "id": "vf-cultura-pop-074",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "O criador de Chaves, Roberto Gómez Bolaños, era conhecido como Chespirito.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-075",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "O livro O Poderoso Chefão foi escrito por Stephen King.",
+  "verdadeiro": false,
+  "explicacao": "O autor é Mario Puzo."
+ },
+ {
+  "id": "vf-cultura-pop-076",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O filme Ben-Hur ganhou 11 Oscars.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-077",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Casablanca foi dirigido por Alfred Hitchcock.",
+  "verdadeiro": false,
+  "explicacao": "O diretor foi Michael Curtiz."
+ },
+ {
+  "id": "vf-cultura-pop-078",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Martin Scorsese ganhou o Oscar de melhor diretor por Taxi Driver.",
+  "verdadeiro": false,
+  "explicacao": "Ele ganhou por Os Infiltrados."
+ },
+ {
+  "id": "vf-cultura-pop-079",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Larry David é cocriador da série Seinfeld.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-080",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "A novela O Salvador da Pátria foi exibida pela Globo em 1989.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-081",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Fernanda Montenegro foi a primeira brasileira indicada ao Oscar de melhor atriz.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-082",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "A novela Tieta foi escrita por Gilberto Braga.",
+  "verdadeiro": false,
+  "explicacao": "Tieta foi escrita por Aguinaldo Silva."
+ },
+ {
+  "id": "vf-cultura-pop-083",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "A série Downton Abbey se passa na Inglaterra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-084",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Em Friends, Chandler se casa com a Mônica.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-085",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Edward Mãos de Tesoura foi dirigido por Tim Burton.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-086",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Forrest Gump foi dirigido por Ridley Scott.",
+  "verdadeiro": false,
+  "explicacao": "O diretor foi Robert Zemeckis."
+ },
+ {
+  "id": "vf-cultura-pop-087",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Em Friends, o personagem Joey trabalha como dentista.",
+  "verdadeiro": false,
+  "explicacao": "Joey é ator."
+ },
+ {
+  "id": "vf-cultura-pop-088",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Julia Roberts ganhou o Oscar de melhor atriz por Uma Linda Mulher.",
+  "verdadeiro": false,
+  "explicacao": "Ela ganhou por Erin Brockovich."
+ },
+ {
+  "id": "vf-cultura-pop-089",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Central do Brasil ganhou o Urso de Ouro no Festival de Berlim, em 1998.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-090",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O Pagador de Promessas, Palma de Ouro em Cannes, em 1962, foi dirigido por Glauber Rocha.",
+  "verdadeiro": false,
+  "explicacao": "O diretor foi Anselmo Duarte."
+ },
+ {
+  "id": "vf-cultura-pop-091",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "William Hurt ganhou o Oscar de melhor ator por O Beijo da Mulher-Aranha, de Hector Babenco.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-092",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Federico Fellini dirigiu o filme A Vida é Bela.",
+  "verdadeiro": false,
+  "explicacao": "A Vida é Bela foi dirigido por Roberto Benigni."
+ },
+ {
+  "id": "vf-cultura-pop-093",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Ennio Morricone ganhou seu primeiro Oscar competitivo pela trilha de Os Oito Odiados, de Tarantino.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-094",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "A série Round 6 é japonesa.",
+  "verdadeiro": false,
+  "explicacao": "Round 6 é uma série sul-coreana."
+ },
+ {
+  "id": "vf-cultura-pop-095",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O Quatrilho foi indicado ao Oscar de melhor filme estrangeiro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-096",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Em Friends, o personagem Ross é paleontólogo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-097",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Em The Office americana, Michael Scott é o dono da empresa.",
+  "verdadeiro": false,
+  "explicacao": "Ele é o gerente regional da filial de Scranton."
+ },
+ {
+  "id": "vf-cultura-pop-098",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "A série Breaking Bad se passa no estado americano do Novo México.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-099",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Hans Zimmer compôs a trilha sonora de Star Wars.",
+  "verdadeiro": false,
+  "explicacao": "A trilha de Star Wars é de John Williams."
+ },
+ {
+  "id": "vf-cultura-pop-100",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "A série La Casa de Papel é originalmente italiana.",
+  "verdadeiro": false,
+  "explicacao": "A série é espanhola."
+ },
+ {
+  "id": "vf-cultura-pop-101",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Paulo Gustavo estrelou o filme Minha Mãe É uma Peça.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-102",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "George Lazenby interpretou James Bond em apenas um filme.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-103",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro filme de James Bond estreou nos cinemas em 1962.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-104",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Alien, o Oitavo Passageiro foi dirigido por James Cameron.",
+  "verdadeiro": false,
+  "explicacao": "Foi dirigido por Ridley Scott. Cameron dirigiu a sequência, Aliens, o Resgate."
+ },
+ {
+  "id": "vf-cultura-pop-105",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "No primeiro Sexta-Feira 13, de 1980, a assassina é a mãe de Jason.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-106",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "A primeira edição do Big Brother Brasil foi vencida por Jean Wyllys.",
+  "verdadeiro": false,
+  "explicacao": "Quem venceu em 2002 foi Kleber Bambam. Jean Wyllys ganhou a edição de 2005."
+ },
+ {
+  "id": "vf-cultura-pop-107",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O líder da equipe na série de TV original de Missão Impossível era Ethan Hunt.",
+  "verdadeiro": false,
+  "explicacao": "Ethan Hunt foi criado para os filmes. Na série, o líder mais famoso era Jim Phelps."
+ },
+ {
+  "id": "vf-cultura-pop-108",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Mussum foi integrante do grupo Os Originais do Samba antes dos Trapalhões.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-109",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "James Bond é um agente do serviço secreto britânico MI6.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-110",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Em Velozes e Furiosos, Vin Diesel interpreta Dominic Toretto.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-111",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Em Matrix, Neo toma a pílula azul para descobrir a verdade.",
+  "verdadeiro": false,
+  "explicacao": "Neo escolhe a pílula vermelha. A azul o manteria na ilusão."
+ },
+ {
+  "id": "vf-cultura-pop-112",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Pedro Bial apresentou as primeiras edições do Big Brother Brasil.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-113",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Os Trapalhões ficaram famosos como programa da TV Record.",
+  "verdadeiro": false,
+  "explicacao": "O programa marcou época na TV Globo."
+ },
+ {
+  "id": "vf-cultura-pop-114",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Em Alien, o Oitavo Passageiro, a história se passa na Terra.",
+  "verdadeiro": false,
+  "explicacao": "A trama acontece numa nave espacial chamada Nostromo."
+ },
+ {
+  "id": "vf-cultura-pop-115",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Oppenheimer, de Nolan, usou película IMAX em preto e branco em parte das cenas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-116",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Cães de Aluguel, de Tarantino, estreou antes de Pulp Fiction.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-117",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O Resgate do Soldado Ryan deu a Spielberg seu primeiro Oscar de melhor diretor.",
+  "verdadeiro": false,
+  "explicacao": "O primeiro foi por A Lista de Schindler, de 1993."
+ },
+ {
+  "id": "vf-cultura-pop-118",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Avatar superou a bilheteria de Titanic, outro filme de James Cameron.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-119",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "No final de A Origem, o pião cai e prova que Cobb está na realidade.",
+  "verdadeiro": false,
+  "explicacao": "O filme corta com o pião ainda girando; o final fica em aberto."
+ },
+ {
+  "id": "vf-cultura-pop-120",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O diretor Denis Villeneuve é canadense.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-121",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Christopher Nolan dirigiu Batman Begins, mas não O Cavaleiro das Trevas Ressurge.",
+  "verdadeiro": false,
+  "explicacao": "Nolan dirigiu os três filmes da trilogia."
+ },
+ {
+  "id": "vf-cultura-pop-122",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "O seriado Sai de Baixo era exibido pela Record.",
+  "verdadeiro": false,
+  "explicacao": "Sai de Baixo era um programa da Globo."
+ },
+ {
+  "id": "vf-cultura-pop-123",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "A novela juvenil Malhação estreou na Globo em 1995.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-124",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Em Kill Bill, a Noiva é interpretada por Lucy Liu.",
+  "verdadeiro": false,
+  "explicacao": "A Noiva é vivida por Uma Thurman; Lucy Liu faz a O-Ren Ishii."
+ },
+ {
+  "id": "vf-cultura-pop-125",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Tom Hardy interpretou o vilão Bane em O Cavaleiro das Trevas Ressurge.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-126",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Fernanda Torres e Luiz Fernando Guimarães protagonizaram o seriado Os Normais.",
   "verdadeiro": true
  }
 ]

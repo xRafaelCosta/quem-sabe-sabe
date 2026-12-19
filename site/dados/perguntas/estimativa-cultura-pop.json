@@ -3,7 +3,7 @@
   "id": "es-cultura-pop-001",
   "tipo": "estimativa",
   "categoria": "cultura-pop",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos minutos dura, aproximadamente, o filme Titanic?",
   "resposta": 194,
   "unidade": "minutos"
@@ -21,7 +21,7 @@
   "id": "es-cultura-pop-003",
   "tipo": "estimativa",
   "categoria": "cultura-pop",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos episódios teve a série Friends, somando todas as temporadas?",
   "resposta": 236,
   "unidade": "episódios"
@@ -30,7 +30,7 @@
   "id": "es-cultura-pop-004",
   "tipo": "estimativa",
   "categoria": "cultura-pop",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos centímetros de altura tem a estatueta do Oscar?",
   "resposta": 34,
   "unidade": "cm"
@@ -201,7 +201,7 @@
   "id": "es-cultura-pop-023",
   "tipo": "estimativa",
   "categoria": "cultura-pop",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Quantas fases tem o jogo Super Mario Bros. original, somando todos os mundos?",
   "resposta": 32,
   "unidade": "fases"

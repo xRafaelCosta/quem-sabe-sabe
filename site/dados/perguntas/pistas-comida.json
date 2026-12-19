@@ -33,7 +33,7 @@
     "id": "tp-comida-003",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Comida",
     "pistas": [
       "Nordeste",
@@ -63,7 +63,7 @@
     "id": "tp-comida-005",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Comida",
     "pistas": [
       "Japão",
@@ -79,7 +79,7 @@
     "id": "tp-comida-006",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Comida",
     "pistas": [
       "Salgado de festa",
@@ -107,7 +107,7 @@
     "id": "tp-comida-008",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Comida",
     "pistas": [
       "Domingo em família",
@@ -123,7 +123,7 @@
     "id": "tp-comida-009",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Comida",
     "pistas": [
       "Fruta da Amazônia",
@@ -153,7 +153,7 @@
     "id": "tp-comida-011",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Comida",
     "pistas": [
       "Festa junina",
@@ -184,7 +184,7 @@
     "id": "tp-comida-013",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Comida",
     "pistas": [
       "Origem italiana",
@@ -200,7 +200,7 @@
     "id": "tp-comida-014",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Comida",
     "pistas": [
       "Acompanhamento",
@@ -214,7 +214,7 @@
     "id": "tp-comida-015",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Comida",
     "pistas": [
       "Bahia",
@@ -228,7 +228,7 @@
     "id": "tp-comida-016",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Comida",
     "pistas": [
       "Feira livre",
@@ -256,7 +256,7 @@
     "id": "tp-comida-018",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Objeto",
     "pistas": [
       "Talher",
@@ -270,7 +270,7 @@
     "id": "tp-comida-019",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Objeto",
     "pistas": [
       "Utensílio de cozinha",
@@ -286,7 +286,7 @@
     "id": "tp-comida-020",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Profissão",
     "pistas": [
       "Acorda de madrugada",
@@ -302,7 +302,7 @@
     "id": "tp-comida-021",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Comida",
     "pistas": [
       "Nordeste",
@@ -330,7 +330,7 @@
     "id": "tp-comida-023",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Comida",
     "pistas": [
       "Carne com creme",
@@ -349,7 +349,7 @@
     "id": "tp-comida-024",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Comida",
     "pistas": [
       "Doce de festa",
@@ -423,7 +423,7 @@
     "id": "tp-comida-029",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Comida",
     "pistas": [
       "Peixe",
@@ -511,7 +511,7 @@
     "id": "tp-comida-035",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Comida",
     "pistas": [
       "Petisco de bar",
@@ -556,7 +556,7 @@
     "id": "tp-comida-038",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Comida",
     "pistas": [
       "Pasta verde",
@@ -584,7 +584,7 @@
     "id": "tp-comida-040",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Comida",
     "pistas": [
       "Sobremesa",
@@ -600,7 +600,7 @@
     "id": "tp-comida-041",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Comida",
     "pistas": [
       "Prato baiano",
@@ -614,7 +614,7 @@
     "id": "tp-comida-042",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Comida",
     "pistas": [
       "Nordeste",
@@ -628,7 +628,7 @@
     "id": "tp-comida-043",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Comida",
     "pistas": [
       "Nordeste",
@@ -656,7 +656,7 @@
     "id": "tp-comida-045",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Comida",
     "pistas": [
       "Festa junina",
@@ -670,7 +670,7 @@
     "id": "tp-comida-046",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Comida",
     "pistas": [
       "Doce de Natal",
@@ -684,7 +684,7 @@
     "id": "tp-comida-047",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Comida",
     "pistas": [
       "Festa junina",
@@ -698,7 +698,7 @@
     "id": "tp-comida-048",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Comida",
     "pistas": [
       "Drinque brasileiro",
@@ -728,7 +728,7 @@
     "id": "tp-comida-050",
     "tipo": "pistas",
     "categoria": "comida",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Comida",
     "pistas": [
       "Origem árabe",

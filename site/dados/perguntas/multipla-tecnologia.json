@@ -31,7 +31,7 @@
   "id": "mc-tecnologia-003",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual rede social de empregos a Microsoft comprou em 2016?",
   "alternativas": [
    "Facebook",
@@ -143,7 +143,7 @@
   "id": "mc-tecnologia-011",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Em que ano foi lançado o primeiro iPhone?",
   "alternativas": [
    "2005",
@@ -199,7 +199,7 @@
   "id": "mc-tecnologia-015",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual matemático britânico ajudou a decifrar a máquina Enigma?",
   "alternativas": [
    "Charles Babbage",
@@ -213,7 +213,7 @@
   "id": "mc-tecnologia-016",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual computador eletrônico de uso geral foi apresentado nos EUA, em 1946?",
   "alternativas": [
    "UNIVAC",
@@ -381,7 +381,7 @@
   "id": "mc-tecnologia-028",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Como a Netflix começou, antes do streaming?",
   "alternativas": [
    "Vendendo fitas VHS",
@@ -395,7 +395,7 @@
   "id": "mc-tecnologia-029",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "O que a Nintendo fabricava quando foi fundada, em 1889?",
   "alternativas": [
    "Cartas de baralho",
@@ -521,7 +521,7 @@
   "id": "mc-tecnologia-038",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual empresa vendia o Mega Drive no Brasil?",
   "alternativas": [
    "Gradiente",
@@ -549,7 +549,7 @@
   "id": "mc-tecnologia-040",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual empresa comprou o Minecraft por 2,5 bilhões de dólares, em 2014?",
   "alternativas": [
    "Google",
@@ -577,7 +577,7 @@
   "id": "mc-tecnologia-042",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual inventor americano criou o para-raios?",
   "alternativas": [
    "Thomas Edison",
@@ -591,7 +591,7 @@
   "id": "mc-tecnologia-043",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Quem inventou a pilha elétrica, em 1800?",
   "alternativas": [
    "Isaac Newton",
@@ -605,7 +605,7 @@
   "id": "mc-tecnologia-044",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual símbolo Ray Tomlinson escolheu para o endereço de e-mail?",
   "alternativas": [
    "Cerquilha",
@@ -619,7 +619,7 @@
   "id": "mc-tecnologia-045",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual rede americana de 1969 é considerada a mãe da internet?",
   "alternativas": [
    "ARPANET",
@@ -647,7 +647,7 @@
   "id": "mc-tecnologia-047",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual aparelho deu origem ao teclado QWERTY?",
   "alternativas": [
    "Telégrafo",
@@ -675,7 +675,7 @@
   "id": "mc-tecnologia-049",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "O nome Bluetooth, dente azul, homenageia quem?",
   "alternativas": [
    "Um rei viking",
@@ -717,7 +717,7 @@
   "id": "mc-tecnologia-052",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Em qual país surgiram os emojis?",
   "alternativas": [
    "Estados Unidos",
@@ -745,7 +745,7 @@
   "id": "mc-tecnologia-054",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual inseto achado em um computador, em 1947, ficou famoso na história do termo bug?",
   "alternativas": [
    "Barata",
@@ -759,7 +759,7 @@
   "id": "mc-tecnologia-055",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual empresa criou a primeira câmera digital, em 1975?",
   "alternativas": [
    "Canon",
@@ -787,7 +787,7 @@
   "id": "mc-tecnologia-057",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual formato de fita venceu a disputa com o Betamax?",
   "alternativas": [
    "VHS",
@@ -801,7 +801,7 @@
   "id": "mc-tecnologia-058",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual brasileiro pediu à Cartier um relógio de pulso para usar nos voos?",
   "alternativas": [
    "Machado de Assis",
@@ -829,7 +829,7 @@
   "id": "mc-tecnologia-060",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual atriz de Hollywood ajudou a inventar o salto de frequência, base do Wi-Fi?",
   "alternativas": [
    "Marilyn Monroe",
@@ -843,7 +843,7 @@
   "id": "mc-tecnologia-061",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual inventor ficou famoso pela corrente alternada e dá nome a uma marca de carros elétricos?",
   "alternativas": [
    "Nikola Tesla",
@@ -857,7 +857,7 @@
   "id": "mc-tecnologia-062",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "O que significa a sigla LED?",
   "alternativas": [
    "Lâmpada elétrica digital",
@@ -899,7 +899,7 @@
   "id": "mc-tecnologia-065",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "O que significa a sigla CPU?",
   "alternativas": [
    "Unidade central de processamento",
@@ -927,7 +927,7 @@
   "id": "mc-tecnologia-067",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual empresa criou o formato de documento PDF?",
   "alternativas": [
    "Microsoft",
@@ -941,7 +941,7 @@
   "id": "mc-tecnologia-068",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "O que significa a sigla SMS, das mensagens de celular?",
   "alternativas": [
    "Sistema de som móvel",
@@ -955,7 +955,7 @@
   "id": "mc-tecnologia-069",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "facil",
   "pergunta": "O que significa a sigla DVD?",
   "alternativas": [
    "Disco digital versátil",
@@ -1011,7 +1011,7 @@
   "id": "mc-tecnologia-073",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual aparelho da Apple, de 1984, popularizou o mouse e as janelas?",
   "alternativas": [
    "Macintosh",
@@ -1053,7 +1053,7 @@
   "id": "mc-tecnologia-076",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual animal aparece no primeiro vídeo do YouTube, de 2005?",
   "alternativas": [
    "Girafa",
@@ -1179,7 +1179,7 @@
   "id": "mc-tecnologia-085",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Em que lugar nasceu a Apple, em 1976?",
   "alternativas": [
    "Em uma garagem",
@@ -1193,7 +1193,7 @@
   "id": "mc-tecnologia-086",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual empresa tem o apelido Big Blue, ou Gigante Azul?",
   "alternativas": [
    "Microsoft",
@@ -1305,7 +1305,7 @@
   "id": "mc-tecnologia-094",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Quem fez o primeiro voo de avião com motor, em 1903, nos Estados Unidos?",
   "alternativas": [
    "Santos Dumont",
@@ -1347,7 +1347,7 @@
   "id": "mc-tecnologia-097",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual escocês aperfeiçoou a máquina a vapor no século 18?",
   "alternativas": [
    "James Watt",
@@ -1375,7 +1375,7 @@
   "id": "mc-tecnologia-099",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual húngaro patenteou a caneta esferográfica, em 1938?",
   "alternativas": [
    "Marcel Bich",
@@ -1389,7 +1389,7 @@
   "id": "mc-tecnologia-100",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Quem criou a Pascalina, máquina de somar do século 17?",
   "alternativas": [
    "Isaac Newton",
@@ -1417,7 +1417,7 @@
   "id": "mc-tecnologia-102",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual engenheiro alemão criou o motor movido a óleo diesel?",
   "alternativas": [
    "Karl Benz",
@@ -1431,7 +1431,7 @@
   "id": "mc-tecnologia-103",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual italiano ganhou o Nobel de Física de 1909 por seus trabalhos com a telegrafia sem fio?",
   "alternativas": [
    "Alessandro Volta",
@@ -1515,7 +1515,7 @@
   "id": "mc-tecnologia-109",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual foi o último console da Sega, lançado em 1998?",
   "alternativas": [
    "Dreamcast",
@@ -1599,7 +1599,7 @@
   "id": "mc-tecnologia-115",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual jogo de Atari tem uma nave que atira em asteroides?",
   "alternativas": [
    "Pong",
@@ -1627,7 +1627,7 @@
   "id": "mc-tecnologia-117",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "O nome da linguagem Python homenageia qual grupo?",
   "alternativas": [
    "Monty Python",
@@ -1655,7 +1655,7 @@
   "id": "mc-tecnologia-119",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual país é a origem do papel, da pólvora e da bússola?",
   "alternativas": [
    "Egito",
@@ -1669,7 +1669,7 @@
   "id": "mc-tecnologia-120",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual francês criou o sistema de leitura em relevo para cegos?",
   "alternativas": [
    "Louis Pasteur",
@@ -1697,7 +1697,7 @@
   "id": "mc-tecnologia-122",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual empresa criou o programa de edição de imagens Photoshop?",
   "alternativas": [
    "Microsoft",
@@ -1711,7 +1711,7 @@
   "id": "mc-tecnologia-123",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual jogo de 1993 popularizou os tiros em primeira pessoa nos computadores?",
   "alternativas": [
    "Tetris",
@@ -1739,7 +1739,7 @@
   "id": "mc-tecnologia-125",
   "tipo": "multipla",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual computador colorido e translúcido a Apple lançou em 1998?",
   "alternativas": [
    "iMac",
@@ -1748,5 +1748,425 @@
    "Newton"
   ],
   "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-126",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou a World Wide Web, em 1989?",
+  "alternativas": [
+   "Tim Berners-Lee",
+   "Vint Cerf",
+   "Marc Andreessen",
+   "Linus Torvalds"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-127",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual era o nome do primeiro celular comercial, da Motorola?",
+  "alternativas": [
+   "StarTAC",
+   "RAZR",
+   "DynaTAC",
+   "Nokia 1011"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-128",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Quem é considerado o pai da computação teórica e da máquina universal?",
+  "alternativas": [
+   "Charles Babbage",
+   "Alan Turing",
+   "John von Neumann",
+   "Konrad Zuse"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-129",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual empresa lançou o primeiro microprocessador comercial, o 4004?",
+  "alternativas": [
+   "Motorola",
+   "IBM",
+   "Texas Instruments",
+   "Intel"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-130",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual atriz de Hollywood ajudou a criar uma técnica que inspirou o Wi-Fi?",
+  "alternativas": [
+   "Audrey Hepburn",
+   "Grace Kelly",
+   "Marilyn Monroe",
+   "Hedy Lamarr"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-131",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro computador eletrônico de uso geral?",
+  "alternativas": [
+   "UNIVAC",
+   "ENIAC",
+   "Altair",
+   "Apple I"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-132",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual sistema operacional a Microsoft forneceu ao primeiro PC da IBM?",
+  "alternativas": [
+   "CP/M",
+   "UNIX",
+   "MS-DOS",
+   "OS/2"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-133",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rede militar deu origem à internet?",
+  "alternativas": [
+   "ARPANET",
+   "Ethernet",
+   "Usenet",
+   "Bitnet"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-134",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual era o nome do projeto que deu origem ao Google?",
+  "alternativas": [
+   "BackRub",
+   "Googol",
+   "PageRank",
+   "Alphabet"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-135",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual navegador popularizou a web nos anos 90 e inspirou o Netscape?",
+  "alternativas": [
+   "Opera",
+   "Safari",
+   "Mosaic",
+   "Lynx"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-136",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual empresa criou a linguagem Java?",
+  "alternativas": [
+   "Microsoft",
+   "Sun Microsystems",
+   "IBM",
+   "Apple"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-137",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual empresa desenvolveu o Alto, um dos primeiros computadores com mouse?",
+  "alternativas": [
+   "IBM",
+   "Apple",
+   "Microsoft",
+   "Xerox"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-138",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual brasileiro foi pioneiro na transmissão de voz sem fio?",
+  "alternativas": [
+   "Santos Dumont",
+   "Carlos Chagas",
+   "Oswaldo Cruz",
+   "Roberto Landell de Moura"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-139",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cofundador do Instagram nasceu em São Paulo?",
+  "alternativas": [
+   "Kevin Systrom",
+   "Mike Krieger",
+   "Jack Dorsey",
+   "Evan Spiegel"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-140",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cofundador do Facebook nasceu no Brasil?",
+  "alternativas": [
+   "Dustin Moskovitz",
+   "Chris Hughes",
+   "Eduardo Saverin",
+   "Sean Parker"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-141",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual empresa criou o formato de arquivo PDF?",
+  "alternativas": [
+   "Adobe",
+   "Microsoft",
+   "Apple",
+   "Xerox"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-142",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual instituto alemão desenvolveu o formato MP3?",
+  "alternativas": [
+   "Fraunhofer",
+   "Siemens",
+   "Bosch",
+   "Philips"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-143",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "De qual país é a empresa Arm, cujos projetos de chip estão nos celulares?",
+  "alternativas": [
+   "Estados Unidos",
+   "Japão",
+   "Reino Unido",
+   "Coreia do Sul"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-144",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual era o nome do primeiro mecanismo de busca da internet?",
+  "alternativas": [
+   "Yahoo",
+   "Archie",
+   "AltaVista",
+   "Google"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-145",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país foi criado o código QR?",
+  "alternativas": [
+   "China",
+   "Coreia do Sul",
+   "Estados Unidos",
+   "Japão"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-146",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual empresa lançou o primeiro disco rígido comercial, em 1956?",
+  "alternativas": [
+   "Intel",
+   "HP",
+   "Seagate",
+   "IBM"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-147",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Quem criou o kernel do sistema Linux?",
+  "alternativas": [
+   "Richard Stallman",
+   "Linus Torvalds",
+   "Dennis Ritchie",
+   "Ken Thompson"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-148",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual linguagem de programação foi criada por Guido van Rossum?",
+  "alternativas": [
+   "Java",
+   "Ruby",
+   "Python",
+   "PHP"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-149",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual empresa fabrica os processadores Ryzen?",
+  "alternativas": [
+   "AMD",
+   "Intel",
+   "Nvidia",
+   "Qualcomm"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-150",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual empresa começou vendendo livros pela internet?",
+  "alternativas": [
+   "Amazon",
+   "eBay",
+   "Google",
+   "Alibaba"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-tecnologia-151",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual empresa começou alugando DVDs pelo correio?",
+  "alternativas": [
+   "YouTube",
+   "Spotify",
+   "Netflix",
+   "Hulu"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-tecnologia-152",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual pseudônimo assina a criação do Bitcoin?",
+  "alternativas": [
+   "Vitalik Buterin",
+   "Satoshi Nakamoto",
+   "Charlie Lee",
+   "Changpeng Zhao"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-tecnologia-153",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "De qual país é a fabricante de celulares Nokia?",
+  "alternativas": [
+   "Suécia",
+   "Noruega",
+   "Dinamarca",
+   "Finlândia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-154",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Qual tecnologia permite pagar por aproximação com o celular?",
+  "alternativas": [
+   "GPS",
+   "LTE",
+   "USB",
+   "NFC"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-tecnologia-155",
+  "tipo": "multipla",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "pergunta": "Quem fundou a Microsoft junto com Bill Gates?",
+  "alternativas": [
+   "Steve Wozniak",
+   "Paul Allen",
+   "Steve Ballmer",
+   "Larry Ellison"
+  ],
+  "correta": 1
  }
 ]

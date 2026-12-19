@@ -2,11 +2,11 @@
  {"id":"es-animais-001","tipo":"estimativa","categoria":"animais","dificuldade":"media","enunciado":"Quantos quilos pesa um rinoceronte-branco macho adulto?","resposta":2300,"unidade":"quilos"},
  {"id":"es-animais-002","tipo":"estimativa","categoria":"animais","dificuldade":"media","enunciado":"A que profundidade, em metros, o pinguim-imperador mergulha?","resposta":500,"unidade":"metros"},
  {"id":"es-animais-003","tipo":"estimativa","categoria":"animais","dificuldade":"dificil","enunciado":"Quantos dentes tem um tubarão-branco, somando todas as fileiras?","resposta":300,"unidade":"dentes"},
- {"id":"es-animais-004","tipo":"estimativa","categoria":"animais","dificuldade":"facil","enunciado":"Quantos centímetros de altura chega a ter um avestruz adulto?","resposta":250,"unidade":"centímetros"},
+ {"id":"es-animais-004","tipo":"estimativa","categoria":"animais","dificuldade":"media","enunciado":"Quantos centímetros de altura chega a ter um avestruz adulto?","resposta":250,"unidade":"centímetros"},
  {"id":"es-animais-005","tipo":"estimativa","categoria":"animais","dificuldade":"media","enunciado":"Quantos dias dura a gestação de uma égua?","resposta":340,"unidade":"dias"},
  {"id":"es-animais-006","tipo":"estimativa","categoria":"animais","dificuldade":"dificil","enunciado":"Quantos ovos por dia uma abelha-rainha chega a pôr?","resposta":1500,"unidade":"ovos"},
- {"id":"es-animais-007","tipo":"estimativa","categoria":"animais","dificuldade":"facil","enunciado":"Quantos ovos põe por ano uma galinha poedeira de granja?","resposta":300,"unidade":"ovos"},
+ {"id":"es-animais-007","tipo":"estimativa","categoria":"animais","dificuldade":"media","enunciado":"Quantos ovos põe por ano uma galinha poedeira de granja?","resposta":300,"unidade":"ovos"},
  {"id":"es-animais-008","tipo":"estimativa","categoria":"animais","dificuldade":"media","enunciado":"Quantos quilômetros por hora chega a nadar uma orca?","resposta":56,"unidade":"km/h"},
- {"id":"es-animais-009","tipo":"estimativa","categoria":"animais","dificuldade":"facil","enunciado":"Quantos quilos de plantas um elefante come por dia, em média?","resposta":150,"unidade":"quilos"},
- {"id":"es-animais-010","tipo":"estimativa","categoria":"animais","dificuldade":"facil","enunciado":"Quantos quilos pesa um urso-polar macho adulto?","resposta":450,"unidade":"quilos"}
+ {"id":"es-animais-009","tipo":"estimativa","categoria":"animais","dificuldade":"media","enunciado":"Quantos quilos de plantas um elefante come por dia, em média?","resposta":150,"unidade":"quilos"},
+ {"id":"es-animais-010","tipo":"estimativa","categoria":"animais","dificuldade":"media","enunciado":"Quantos quilos pesa um urso-polar macho adulto?","resposta":450,"unidade":"quilos"}
 ]

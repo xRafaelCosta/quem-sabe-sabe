@@ -22,7 +22,7 @@
     "id": "or-jogos-002",
     "tipo": "ordenar",
     "categoria": "jogos",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
     "itens": [
       "Game Boy",
@@ -41,7 +41,7 @@
     "id": "or-jogos-003",
     "tipo": "ordenar",
     "categoria": "jogos",
-    "dificuldade": "facil",
+    "dificuldade": "media",
     "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
     "itens": [
       "Nintendo 64",
@@ -79,7 +79,7 @@
     "id": "or-jogos-005",
     "tipo": "ordenar",
     "categoria": "jogos",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
     "itens": [
       "Xbox",
@@ -212,7 +212,7 @@
     "id": "or-jogos-012",
     "tipo": "ordenar",
     "categoria": "jogos",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
     "itens": [
       "The Legend of Zelda",
@@ -250,7 +250,7 @@
     "id": "or-jogos-014",
     "tipo": "ordenar",
     "categoria": "jogos",
-    "dificuldade": "media",
+    "dificuldade": "dificil",
     "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
     "itens": [
       "Game & Watch",

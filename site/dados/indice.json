@@ -1,5 +1,5 @@
 {
-  "total": 7907,
+  "total": 10327,
   "arquivos": [
     {
       "nome": "bomba-gerais.json",
@@ -39,6 +39,10 @@
     },
     {
       "nome": "estimativa-animais.json",
+      "quantidade": 10
+    },
+    {
+      "nome": "estimativa-anime.json",
       "quantidade": 10
     },
     {
@@ -111,11 +115,11 @@
     },
     {
       "nome": "foto-brasil.json",
-      "quantidade": 172
+      "quantidade": 136
     },
     {
       "nome": "foto-mundo.json",
-      "quantidade": 282
+      "quantidade": 340
     },
     {
       "nome": "local-brasil.json",
@@ -139,86 +143,94 @@
     },
     {
       "nome": "multipla-animais.json",
-      "quantidade": 100
+      "quantidade": 185
+    },
+    {
+      "nome": "multipla-anime.json",
+      "quantidade": 202
     },
     {
       "nome": "multipla-biblia.json",
-      "quantidade": 100
+      "quantidade": 185
     },
     {
       "nome": "multipla-brasil.json",
-      "quantidade": 125
+      "quantidade": 172
     },
     {
       "nome": "multipla-ciencia.json",
-      "quantidade": 125
+      "quantidade": 155
     },
     {
       "nome": "multipla-comida.json",
-      "quantidade": 125
+      "quantidade": 210
     },
     {
       "nome": "multipla-corpo.json",
-      "quantidade": 100
+      "quantidade": 125
     },
     {
       "nome": "multipla-cultura-pop.json",
-      "quantidade": 125
+      "quantidade": 248
     },
     {
       "nome": "multipla-curiosidades.json",
-      "quantidade": 125
+      "quantidade": 167
     },
     {
       "nome": "multipla-esportes.json",
-      "quantidade": 125
+      "quantidade": 172
     },
     {
       "nome": "multipla-fitness.json",
-      "quantidade": 100
+      "quantidade": 138
     },
     {
       "nome": "multipla-folclore.json",
-      "quantidade": 100
+      "quantidade": 137
     },
     {
       "nome": "multipla-gerais.json",
-      "quantidade": 125
+      "quantidade": 168
     },
     {
       "nome": "multipla-historia.json",
-      "quantidade": 100
+      "quantidade": 137
     },
     {
       "nome": "multipla-infantil.json",
-      "quantidade": 100
+      "quantidade": 199
     },
     {
       "nome": "multipla-jogos.json",
-      "quantidade": 100
+      "quantidade": 185
     },
     {
       "nome": "multipla-mundo.json",
-      "quantidade": 125
+      "quantidade": 172
     },
     {
       "nome": "multipla-musica.json",
-      "quantidade": 125
+      "quantidade": 210
     },
     {
       "nome": "multipla-nerd.json",
-      "quantidade": 100
+      "quantidade": 201
     },
     {
       "nome": "multipla-portugues.json",
-      "quantidade": 125
+      "quantidade": 210
     },
     {
       "nome": "multipla-tecnologia.json",
-      "quantidade": 125
+      "quantidade": 155
     },
     {
       "nome": "ordenar-animais.json",
+      "quantidade": 15
+    },
+    {
+      "nome": "ordenar-anime.json",
       "quantidade": 15
     },
     {
@@ -299,6 +311,10 @@
     },
     {
       "nome": "pistas-animais.json",
+      "quantidade": 30
+    },
+    {
+      "nome": "pistas-anime.json",
       "quantidade": 30
     },
     {
@@ -407,83 +423,87 @@
     },
     {
       "nome": "vf-animais.json",
-      "quantidade": 50
+      "quantidade": 105
+    },
+    {
+      "nome": "vf-anime.json",
+      "quantidade": 103
     },
     {
       "nome": "vf-biblia.json",
-      "quantidade": 50
+      "quantidade": 105
     },
     {
       "nome": "vf-brasil.json",
-      "quantidade": 60
+      "quantidade": 89
     },
     {
       "nome": "vf-ciencia.json",
-      "quantidade": 60
+      "quantidade": 79
     },
     {
       "nome": "vf-comida.json",
-      "quantidade": 60
+      "quantidade": 115
     },
     {
       "nome": "vf-corpo.json",
-      "quantidade": 50
+      "quantidade": 67
     },
     {
       "nome": "vf-cultura-pop.json",
-      "quantidade": 60
+      "quantidade": 126
     },
     {
       "nome": "vf-curiosidades.json",
-      "quantidade": 60
+      "quantidade": 87
     },
     {
       "nome": "vf-esportes.json",
-      "quantidade": 60
+      "quantidade": 90
     },
     {
       "nome": "vf-fitness.json",
-      "quantidade": 50
+      "quantidade": 75
     },
     {
       "nome": "vf-folclore.json",
-      "quantidade": 50
+      "quantidade": 73
     },
     {
       "nome": "vf-gerais.json",
-      "quantidade": 60
+      "quantidade": 88
     },
     {
       "nome": "vf-historia.json",
-      "quantidade": 50
+      "quantidade": 73
     },
     {
       "nome": "vf-infantil.json",
-      "quantidade": 50
+      "quantidade": 108
     },
     {
       "nome": "vf-jogos.json",
-      "quantidade": 50
+      "quantidade": 105
     },
     {
       "nome": "vf-mundo.json",
-      "quantidade": 60
+      "quantidade": 90
     },
     {
       "nome": "vf-musica.json",
-      "quantidade": 60
+      "quantidade": 115
     },
     {
       "nome": "vf-nerd.json",
-      "quantidade": 50
+      "quantidade": 108
     },
     {
       "nome": "vf-portugues.json",
-      "quantidade": 60
+      "quantidade": 115
     },
     {
       "nome": "vf-tecnologia.json",
-      "quantidade": 60
+      "quantidade": 79
     }
   ]
 }

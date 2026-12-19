@@ -1,0 +1,869 @@
+[
+ {
+  "id": "vf-anime-001",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Goku é um saiyajin criado na Terra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-002",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Naruto sonha em ser o Rei dos Piratas.",
+  "verdadeiro": false,
+  "explicacao": "Naruto sonha em ser Hokage. O Rei dos Piratas é o sonho de Luffy, em One Piece."
+ },
+ {
+  "id": "vf-anime-003",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Squirtle é um Pokémon do tipo água.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-004",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Em One Piece, Luffy comeu uma fruta que deixou seu corpo de borracha.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-005",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Ash Ketchum começa sua jornada com um Charmander.",
+  "verdadeiro": false,
+  "explicacao": "O primeiro Pokémon de Ash é um Pikachu."
+ },
+ {
+  "id": "vf-anime-006",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Totoro é o espírito da floresta de Meu Amigo Totoro, do Studio Ghibli.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-007",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Em Death Note, o caderno mata quem tem o nome escrito nele.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-008",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Freeza destruiu o planeta Vegeta em Dragon Ball.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-009",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Dragon Ball foi criado por Akira Toriyama.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-010",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Fullmetal Alchemist, Edward Elric é o irmão mais novo.",
+  "verdadeiro": false,
+  "explicacao": "Edward é o mais velho. O mais novo é Alphonse."
+ },
+ {
+  "id": "vf-anime-011",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Naruto, Sasuke pertence ao clã Uchiha.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-012",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Eren Jaeger é o personagem principal de Demon Slayer.",
+  "verdadeiro": false,
+  "explicacao": "Eren é de Attack on Titan. O protagonista de Demon Slayer é Tanjiro."
+ },
+ {
+  "id": "vf-anime-013",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Demon Slayer, Nezuko vira demônio, mas mantém a humanidade.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-014",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "O Studio Ghibli foi fundado por Akira Toriyama.",
+  "verdadeiro": false,
+  "explicacao": "Foi fundado por Hayao Miyazaki, Isao Takahata e Toshio Suzuki."
+ },
+ {
+  "id": "vf-anime-015",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "O Cavaleiro Seiya usa a armadura de Pégaso.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-016",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Kurama, de Yu Yu Hakusho, é um espírito de raposa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-017",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Fullmetal Alchemist, Alphonse Elric teve a alma presa numa armadura.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-018",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Spy x Family, a pequena Anya consegue ler mentes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-019",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Spy x Family, Loid Forger é um assassino de aluguel.",
+  "verdadeiro": false,
+  "explicacao": "Loid é um espião. Quem é assassina é Yor, sua esposa de fachada."
+ },
+ {
+  "id": "vf-anime-020",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Doraemon é um gato-robô que veio do futuro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-021",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Nobita é o melhor aluno da classe.",
+  "verdadeiro": false,
+  "explicacao": "Nobita costuma tirar notas baixas e viver em apuros."
+ },
+ {
+  "id": "vf-anime-022",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Bulbasaur é um Pokémon dos tipos planta e veneno.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-023",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Charizard é um Pokémon do tipo água.",
+  "verdadeiro": false,
+  "explicacao": "Charizard é do tipo fogo e voador."
+ },
+ {
+  "id": "vf-anime-024",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Saitama, de One Punch Man, vence quase todo inimigo com um soco.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-025",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Em One Punch Man, Saitama é famoso pelo cabelão.",
+  "verdadeiro": false,
+  "explicacao": "Saitama é careca. Foi o treino que o deixou assim."
+ },
+ {
+  "id": "vf-anime-026",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Edward Elric é chamado de Alquimista de Aço.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-027",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Goku nasceu com o nome saiyajin Kakarotto.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-028",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Dragon Ball Z estreou no Japão antes de Dragon Ball.",
+  "verdadeiro": false,
+  "explicacao": "Dragon Ball estreou em 1986 e Dragon Ball Z em 1989."
+ },
+ {
+  "id": "vf-anime-029",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Death Note tem mais de 50 volumes de mangá.",
+  "verdadeiro": false,
+  "explicacao": "Death Note tem 12 volumes."
+ },
+ {
+  "id": "vf-anime-030",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Chainsaw Man, Denji faz contrato com o cão-demônio Pochita.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-031",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Hunter x Hunter, Gon quer ser rei dos piratas.",
+  "verdadeiro": false,
+  "explicacao": "Gon quer ser Hunter e encontrar seu pai. Rei dos piratas é o sonho de Luffy."
+ },
+ {
+  "id": "vf-anime-032",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Jujutsu Kaisen, Yuji engole um dedo do demônio Sukuna.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-033",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Em My Hero Academia, All Might é o vilão principal.",
+  "verdadeiro": false,
+  "explicacao": "All Might é o maior herói. O vilão é All For One."
+ },
+ {
+  "id": "vf-anime-034",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em My Hero Academia, Deku nasce sem poder e herda um de All Might.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-035",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Cowboy Bebop, Spike Spiegel é caçador de recompensas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-036",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Em Neon Genesis Evangelion, Shinji pilota um Gundam.",
+  "verdadeiro": false,
+  "explicacao": "Shinji pilota o Eva-01, um robô biológico."
+ },
+ {
+  "id": "vf-anime-037",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Yu-Gi-Oh!, Yugi monta o Quebra-Cabeça do Milênio.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-038",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Pokémon, Mewtwo foi criado a partir do DNA de Pikachu.",
+  "verdadeiro": false,
+  "explicacao": "Mewtwo foi criado a partir de Mew."
+ },
+ {
+  "id": "vf-anime-039",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Os mangás são tradicionalmente lidos da direita para a esquerda.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-040",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Em Naruto, Kakashi é o professor do Time 7.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-041",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Em One Piece, Zoro luta com duas espadas.",
+  "verdadeiro": false,
+  "explicacao": "Zoro luta com três espadas, uma delas na boca."
+ },
+ {
+  "id": "vf-anime-042",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Sailor Moon foi criada pela mangaká Naoko Takeuchi.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-043",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Meu Amigo Totoro foi dirigido por Isao Takahata.",
+  "verdadeiro": false,
+  "explicacao": "Meu Amigo Totoro foi dirigido por Hayao Miyazaki."
+ },
+ {
+  "id": "vf-anime-044",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Attack on Titan, as muralhas protegem a humanidade dos titãs.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-045",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Super Campeões se chama Captain Tsubasa no Japão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-046",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Em Pokémon, a Pokébola serve para capturar monstrinhos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-047",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "facil",
+  "afirmacao": "Em Dragon Ball, as esferas do dragão são seis.",
+  "verdadeiro": false,
+  "explicacao": "São sete esferas do dragão."
+ },
+ {
+  "id": "vf-anime-048",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Digimon, os monstros digitais evoluem para formas mais fortes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-049",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Yu Yu Hakusho foi criado por Eiichiro Oda.",
+  "verdadeiro": false,
+  "explicacao": "Foi criado por Yoshihiro Togashi. Oda criou One Piece."
+ },
+ {
+  "id": "vf-anime-050",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "No começo da jornada, Ash viaja com Brock e Misty.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-051",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Dragon Ball foi inspirado no romance chinês Jornada ao Oeste.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-052",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "One Piece já vendeu mais de 500 milhões de exemplares no mundo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-053",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "A Viagem de Chihiro ganhou o Urso de Ouro no Festival de Berlim.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-054",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Attack on Titan, Eren é o Titã Colossal.",
+  "verdadeiro": false,
+  "explicacao": "O Titã Colossal é Bertholdt; Eren é o Titã de Ataque."
+ },
+ {
+  "id": "vf-anime-055",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Satoshi Tajiri é o criador de Pokémon.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-056",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "O filme Your Name foi feito pelo Studio Ghibli.",
+  "verdadeiro": false,
+  "explicacao": "Your Name é de Makoto Shinkai, produzido pela CoMix Wave Films."
+ },
+ {
+  "id": "vf-anime-057",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em One Piece, quem come uma fruta do diabo ganha a capacidade de nadar melhor.",
+  "verdadeiro": false,
+  "explicacao": "Quem come uma fruta do diabo perde a capacidade de nadar."
+ },
+ {
+  "id": "vf-anime-058",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Hayao Miyazaki fundou o Studio Ghibli junto com Isao Takahata.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-059",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Os Cavaleiros do Zodíaco foi criado por Eiichiro Oda.",
+  "verdadeiro": false,
+  "explicacao": "O criador é Masami Kurumada; Eiichiro Oda criou One Piece."
+ },
+ {
+  "id": "vf-anime-060",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Demon Slayer, Tanjiro tem uma cicatriz na testa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-061",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Pikachu evolui para Raichu com a Pedra da Água.",
+  "verdadeiro": false,
+  "explicacao": "Pikachu evolui para Raichu com a Pedra do Trovão."
+ },
+ {
+  "id": "vf-anime-062",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Death Note, o caderno só funciona se quem escreve conhece o rosto da vítima.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-063",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Yoshihiro Togashi criou Yu Yu Hakusho e Hunter x Hunter.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-064",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "O anime de Pokémon estreou no Japão em 1997.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-065",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Brock é o líder do ginásio de Pewter em Pokémon.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-066",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "A Pokédex original tem 251 Pokémon.",
+  "verdadeiro": false,
+  "explicacao": "A primeira geração tem 151 Pokémon."
+ },
+ {
+  "id": "vf-anime-067",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Princesa Mononoke foi dirigido por Isao Takahata.",
+  "verdadeiro": false,
+  "explicacao": "O diretor foi Hayao Miyazaki."
+ },
+ {
+  "id": "vf-anime-068",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "O mangá de Naruto foi publicado na revista Weekly Shonen Magazine.",
+  "verdadeiro": false,
+  "explicacao": "Naruto saiu na Weekly Shonen Jump."
+ },
+ {
+  "id": "vf-anime-069",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "No começo de Yu Yu Hakusho, Yusuke morre ao salvar uma criança.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-070",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Os Cavaleiros do Zodíaco, existem doze cavaleiros de ouro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-071",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Os Cavaleiros do Zodíaco, Seiya é um cavaleiro de ouro.",
+  "verdadeiro": false,
+  "explicacao": "Seiya é cavaleiro de bronze."
+ },
+ {
+  "id": "vf-anime-072",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Yu Yu Hakusho, Kuwabara é um demônio.",
+  "verdadeiro": false,
+  "explicacao": "Kuwabara é humano."
+ },
+ {
+  "id": "vf-anime-073",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "O filme Demon Slayer: Trem Infinito superou A Viagem de Chihiro nas bilheterias do Japão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-074",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Princesa Mononoke foi a maior bilheteria do cinema japonês quando estreou, em 1997.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-075",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "O Castelo Animado foi dirigido por Isao Takahata.",
+  "verdadeiro": false,
+  "explicacao": "O diretor foi Hayao Miyazaki."
+ },
+ {
+  "id": "vf-anime-076",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Hayao Miyazaki não foi à cerimônia buscar o Oscar de A Viagem de Chihiro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-077",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Hayao Miyazaki dirigiu O Túmulo dos Vagalumes.",
+  "verdadeiro": false,
+  "explicacao": "O filme foi dirigido por Isao Takahata."
+ },
+ {
+  "id": "vf-anime-078",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "A temporada final de Attack on Titan foi animada pelo estúdio MAPPA.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-079",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Jujutsu Kaisen, Satoru Gojo é aluno do primeiro ano.",
+  "verdadeiro": false,
+  "explicacao": "Gojo é professor da escola de feitiçaria."
+ },
+ {
+  "id": "vf-anime-080",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "O anime Haikyu!! tem o vôlei como tema.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-081",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em My Hero Academia, a maioria da população nasce sem individualidade.",
+  "verdadeiro": false,
+  "explicacao": "Cerca de 80% da população tem uma individualidade."
+ },
+ {
+  "id": "vf-anime-082",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Totoro é o mascote do Studio Ghibli.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-083",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Naruto, Kisame é o parceiro de Itachi na Akatsuki.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-084",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Naruto Shippuden, Jiraiya é morto por Pain.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-085",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Fullmetal Alchemist foi criado pela mangaká Hiromu Arakawa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-086",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Death Note foi criado por Eiichiro Oda.",
+  "verdadeiro": false,
+  "explicacao": "Foi criado por Tsugumi Ohba e Takeshi Obata. Oda criou One Piece."
+ },
+ {
+  "id": "vf-anime-087",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Bleach, Ichigo já nasce como ceifador de almas.",
+  "verdadeiro": false,
+  "explicacao": "Ele ganha os poderes de Rukia, quando a salva de um Hollow."
+ },
+ {
+  "id": "vf-anime-088",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Fullmetal Alchemist, a Pedra Filosofal é feita de ouro puro.",
+  "verdadeiro": false,
+  "explicacao": "A pedra é feita de almas humanas."
+ },
+ {
+  "id": "vf-anime-089",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Bleach foi criado pelo mangaká Tite Kubo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-090",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Naruto, Rock Lee não consegue usar ninjutsu.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-091",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Naruto, o Rasengan foi criado por Sasuke.",
+  "verdadeiro": false,
+  "explicacao": "O Rasengan foi criado por Minato, o Quarto Hokage."
+ },
+ {
+  "id": "vf-anime-092",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Naruto, Gaara guarda dentro de si a raposa Kurama.",
+  "verdadeiro": false,
+  "explicacao": "Gaara guarda o Shukaku. Kurama está em Naruto."
+ },
+ {
+  "id": "vf-anime-093",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Neon Genesis Evangelion estreou na TV japonesa em 1995.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-094",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro Mobile Suit Gundam estreou em 1999.",
+  "verdadeiro": false,
+  "explicacao": "O primeiro Gundam estreou em 1979."
+ },
+ {
+  "id": "vf-anime-095",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Akira Toriyama desenhou os personagens do jogo Chrono Trigger.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-096",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "O mangá de One Piece foi publicado pela primeira vez na revista Weekly Shonen Magazine.",
+  "verdadeiro": false,
+  "explicacao": "One Piece estreou na Weekly Shonen Jump, em 1997."
+ },
+ {
+  "id": "vf-anime-097",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "O mangá Haikyu!! foi publicado na revista Weekly Shonen Jump.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-098",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Slam Dunk, Sakuragi já é um craque de basquete quando entra no time.",
+  "verdadeiro": false,
+  "explicacao": "Ele é um novato que entra no time por causa de Haruko."
+ },
+ {
+  "id": "vf-anime-099",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Evangelion, os inimigos gigantes que atacam a Terra são chamados de Anjos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-100",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Inuyasha foi criado por Masashi Kishimoto, o autor de Naruto.",
+  "verdadeiro": false,
+  "explicacao": "Inuyasha é de Rumiko Takahashi."
+ },
+ {
+  "id": "vf-anime-101",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Super Campeões, Oliver Atom joga como goleiro.",
+  "verdadeiro": false,
+  "explicacao": "Oliver Atom é meio-campista e atacante."
+ },
+ {
+  "id": "vf-anime-102",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Haikyu!!, o protagonista Hinata é baixinho, mas salta muito alto.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-103",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Gundam, os robôs gigantes pilotados pelos heróis são chamados de mobile suits.",
+  "verdadeiro": true
+ }
+]

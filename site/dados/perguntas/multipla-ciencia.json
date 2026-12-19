@@ -59,7 +59,7 @@
   "id": "mc-ciencia-005",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual parte colorida do olho controla a entrada de luz?",
   "alternativas": [
    "Íris",
@@ -87,7 +87,7 @@
   "id": "mc-ciencia-007",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual vitamina evita o escorbuto?",
   "alternativas": [
    "Vitamina A",
@@ -115,7 +115,7 @@
   "id": "mc-ciencia-009",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual mineral é essencial para a hemoglobina do sangue?",
   "alternativas": [
    "Ferro",
@@ -129,7 +129,7 @@
   "id": "mc-ciencia-010",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual órgão produz a insulina?",
   "alternativas": [
    "Fígado",
@@ -143,7 +143,7 @@
   "id": "mc-ciencia-011",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual tipo de sangue é considerado receptor universal?",
   "alternativas": [
    "O negativo",
@@ -227,7 +227,7 @@
   "id": "mc-ciencia-017",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual célula do sangue ajuda na coagulação?",
   "alternativas": [
    "Plaqueta",
@@ -269,7 +269,7 @@
   "id": "mc-ciencia-020",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual formato tem a molécula de DNA?",
   "alternativas": [
    "Espiral simples",
@@ -283,7 +283,7 @@
   "id": "mc-ciencia-021",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual parte do cérebro controla o equilíbrio e a coordenação dos movimentos?",
   "alternativas": [
    "Cerebelo",
@@ -325,7 +325,7 @@
   "id": "mc-ciencia-024",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual ave bota os maiores ovos?",
   "alternativas": [
    "Ema",
@@ -339,7 +339,7 @@
   "id": "mc-ciencia-025",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual inseto produz a seda?",
   "alternativas": [
    "Bicho-da-seda",
@@ -395,7 +395,7 @@
   "id": "mc-ciencia-029",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual animal marinho se orienta por ecolocalização, como os morcegos?",
   "alternativas": [
    "Golfinho",
@@ -493,7 +493,7 @@
   "id": "mc-ciencia-036",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual peixe nada contra a correnteza dos rios para desovar?",
   "alternativas": [
    "Atum",
@@ -591,7 +591,7 @@
   "id": "mc-ciencia-043",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual é o maior primata do mundo?",
   "alternativas": [
    "Orangotango",
@@ -619,7 +619,7 @@
   "id": "mc-ciencia-045",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Como se chama o estudo dos insetos?",
   "alternativas": [
    "Entomologia",
@@ -675,7 +675,7 @@
   "id": "mc-ciencia-049",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual grande ave australiana não voa e é parente do avestruz?",
   "alternativas": [
    "Emu",
@@ -703,7 +703,7 @@
   "id": "mc-ciencia-051",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual pigmento dá a cor verde às plantas?",
   "alternativas": [
    "Melanina",
@@ -787,7 +787,7 @@
   "id": "mc-ciencia-057",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual árvore do Sul do Brasil dá o pinhão?",
   "alternativas": [
    "Araucária",
@@ -871,7 +871,7 @@
   "id": "mc-ciencia-063",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual gás é produzido pelas vacas e contribui para o efeito estufa?",
   "alternativas": [
    "Oxigênio",
@@ -885,7 +885,7 @@
   "id": "mc-ciencia-064",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual gás tem cheiro de ovo podre?",
   "alternativas": [
    "Metano",
@@ -913,7 +913,7 @@
   "id": "mc-ciencia-066",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual é a substância natural mais dura que existe?",
   "alternativas": [
    "Ferro",
@@ -927,7 +927,7 @@
   "id": "mc-ciencia-067",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual unidade mede a força?",
   "alternativas": [
    "Joule",
@@ -941,7 +941,7 @@
   "id": "mc-ciencia-068",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual unidade mede a tensão elétrica?",
   "alternativas": [
    "Ampère",
@@ -955,7 +955,7 @@
   "id": "mc-ciencia-069",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual unidade mede a resistência elétrica?",
   "alternativas": [
    "Ohm",
@@ -983,7 +983,7 @@
   "id": "mc-ciencia-071",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual cientista dá nome à escala de temperatura que começa no zero absoluto?",
   "alternativas": [
    "Celsius",
@@ -1053,7 +1053,7 @@
   "id": "mc-ciencia-076",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Como se chama a passagem direta do estado sólido para o gasoso?",
   "alternativas": [
    "Fusão",
@@ -1123,7 +1123,7 @@
   "id": "mc-ciencia-081",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual instrumento mede a velocidade do vento?",
   "alternativas": [
    "Anemômetro",
@@ -1151,7 +1151,7 @@
   "id": "mc-ciencia-083",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual ácido existe no suco gástrico do estômago?",
   "alternativas": [
    "Ácido sulfúrico",
@@ -1165,7 +1165,7 @@
   "id": "mc-ciencia-084",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual é o principal componente do sal de cozinha?",
   "alternativas": [
    "Cloreto de potássio",
@@ -1179,7 +1179,7 @@
   "id": "mc-ciencia-085",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual liga metálica é feita de cobre e estanho?",
   "alternativas": [
    "Bronze",
@@ -1193,7 +1193,7 @@
   "id": "mc-ciencia-086",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual liga metálica é feita de cobre e zinco?",
   "alternativas": [
    "Bronze",
@@ -1207,7 +1207,7 @@
   "id": "mc-ciencia-087",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual é o principal metal que compõe o aço?",
   "alternativas": [
    "Cobre",
@@ -1235,7 +1235,7 @@
   "id": "mc-ciencia-089",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual partícula do átomo tem carga elétrica negativa?",
   "alternativas": [
    "Elétron",
@@ -1291,7 +1291,7 @@
   "id": "mc-ciencia-093",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual planeta tem a Grande Mancha Vermelha?",
   "alternativas": [
    "Júpiter",
@@ -1375,7 +1375,7 @@
   "id": "mc-ciencia-099",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual eclipse acontece quando a Lua passa entre a Terra e o Sol?",
   "alternativas": [
    "Eclipse lunar",
@@ -1389,7 +1389,7 @@
   "id": "mc-ciencia-100",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual veículo da NASA pousou em Marte em 2021?",
   "alternativas": [
    "Spirit",
@@ -1403,7 +1403,7 @@
   "id": "mc-ciencia-101",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual animal foi o primeiro a orbitar a Terra, em 1957?",
   "alternativas": [
    "Laika, uma cadela",
@@ -1431,7 +1431,7 @@
   "id": "mc-ciencia-103",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual é a galáxia grande mais próxima da Via Láctea?",
   "alternativas": [
    "Triângulo",
@@ -1459,7 +1459,7 @@
   "id": "mc-ciencia-105",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual constelação em forma de cruz é famosa no céu do hemisfério sul?",
   "alternativas": [
    "Cruzeiro do Sul",
@@ -1473,7 +1473,7 @@
   "id": "mc-ciencia-106",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual planeta é o mais brilhante no céu, visto da Terra?",
   "alternativas": [
    "Júpiter",
@@ -1515,7 +1515,7 @@
   "id": "mc-ciencia-109",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual é o ponto mais profundo dos oceanos?",
   "alternativas": [
    "Fossa das Marianas",
@@ -1529,7 +1529,7 @@
   "id": "mc-ciencia-110",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual é a camada central da Terra?",
   "alternativas": [
    "Manto",
@@ -1613,7 +1613,7 @@
   "id": "mc-ciencia-116",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual tipo de nuvem forma as tempestades com trovoadas?",
   "alternativas": [
    "Cirrus",
@@ -1627,7 +1627,7 @@
   "id": "mc-ciencia-117",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "O que chega primeiro até nós: o relâmpago ou o trovão?",
   "alternativas": [
    "O relâmpago",
@@ -1669,7 +1669,7 @@
   "id": "mc-ciencia-120",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Em qual oceano fica o Triângulo das Bermudas?",
   "alternativas": [
    "Pacífico",
@@ -1683,7 +1683,7 @@
   "id": "mc-ciencia-121",
   "tipo": "multipla",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual é o rio mais extenso da África?",
   "alternativas": [
    "Nilo",
@@ -1748,5 +1748,425 @@
    "SpaceX"
   ],
   "correta": 0
+ },
+ {
+  "id": "mc-ciencia-126",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual planeta do Sistema Solar tem o dia mais longo que o próprio ano?",
+  "alternativas": [
+   "Vênus",
+   "Mercúrio",
+   "Marte",
+   "Netuno"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-127",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o símbolo químico do tungstênio?",
+  "alternativas": [
+   "T",
+   "Tu",
+   "W",
+   "Tg"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-128",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Quem formulou as três leis do movimento dos planetas?",
+  "alternativas": [
+   "Galileu Galilei",
+   "Johannes Kepler",
+   "Nicolau Copérnico",
+   "Tycho Brahe"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-129",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual lua de Júpiter tem vulcões em atividade?",
+  "alternativas": [
+   "Europa",
+   "Ganimedes",
+   "Calisto",
+   "Io"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-130",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual lua de Saturno tem atmosfera densa e lagos de metano?",
+  "alternativas": [
+   "Encélado",
+   "Reia",
+   "Mimas",
+   "Titã"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-131",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "A quantos kelvins a água ferve, aproximadamente, ao nível do mar?",
+  "alternativas": [
+   "273 K",
+   "373 K",
+   "173 K",
+   "473 K"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-132",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Quem descobriu o nêutron, em 1932?",
+  "alternativas": [
+   "Ernest Rutherford",
+   "Niels Bohr",
+   "James Chadwick",
+   "J. J. Thomson"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-133",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Quem propôs o modelo atômico com elétrons em níveis de energia?",
+  "alternativas": [
+   "Niels Bohr",
+   "John Dalton",
+   "J. J. Thomson",
+   "Max Planck"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-134",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o elemento mais abundante na crosta terrestre?",
+  "alternativas": [
+   "Oxigênio",
+   "Silício",
+   "Alumínio",
+   "Ferro"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-135",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual estrela é a mais próxima do Sol?",
+  "alternativas": [
+   "Sirius",
+   "Vega",
+   "Proxima Centauri",
+   "Betelgeuse"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-136",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Quem formulou a seleção natural de forma independente de Darwin?",
+  "alternativas": [
+   "Jean-Baptiste Lamarck",
+   "Alfred Russel Wallace",
+   "Thomas Huxley",
+   "Gregor Mendel"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-137",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Quem organizou a tabela periódica pela massa atômica, em 1869?",
+  "alternativas": [
+   "Antoine Lavoisier",
+   "John Dalton",
+   "Marie Curie",
+   "Dmitri Mendeleiev"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-138",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual físico brasileiro participou da descoberta do méson pi?",
+  "alternativas": [
+   "Mário Schenberg",
+   "José Leite Lopes",
+   "Carlos Chagas",
+   "César Lattes"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-139",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Quem foi a primeira mulher a viajar ao espaço?",
+  "alternativas": [
+   "Sally Ride",
+   "Valentina Tereshkova",
+   "Svetlana Savitskaya",
+   "Mae Jemison"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-140",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual planeta tem o maior número de luas conhecidas?",
+  "alternativas": [
+   "Júpiter",
+   "Urano",
+   "Saturno",
+   "Netuno"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-141",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual camada da atmosfera fica a camada de ozônio?",
+  "alternativas": [
+   "Estratosfera",
+   "Troposfera",
+   "Mesosfera",
+   "Termosfera"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-142",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual fenômeno explica por que o céu é azul durante o dia?",
+  "alternativas": [
+   "Espalhamento da luz",
+   "Reflexo do mar",
+   "Absorção pelo ozônio",
+   "Refração nas nuvens"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-143",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "A esmeralda é uma variedade de qual mineral?",
+  "alternativas": [
+   "Coríndon",
+   "Quartzo",
+   "Berilo",
+   "Topázio"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-144",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "O rubi e a safira são variedades de qual mineral?",
+  "alternativas": [
+   "Berilo",
+   "Coríndon",
+   "Quartzo",
+   "Espinélio"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-145",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual tipo de divisão celular produz os gametas?",
+  "alternativas": [
+   "Mitose",
+   "Fissão binária",
+   "Brotamento",
+   "Meiose"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-146",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Quem descobriu o planeta Urano, em 1781?",
+  "alternativas": [
+   "Galileu Galilei",
+   "Edmond Halley",
+   "Johannes Kepler",
+   "William Herschel"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-147",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a função dos ribossomos na célula?",
+  "alternativas": [
+   "Gerar energia",
+   "Produzir proteínas",
+   "Digerir resíduos",
+   "Guardar o DNA"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-148",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual é o elemento mais abundante do universo?",
+  "alternativas": [
+   "Hélio",
+   "Oxigênio",
+   "Hidrogênio",
+   "Carbono"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-149",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual tipo de rocha é o mármore?",
+  "alternativas": [
+   "Metamórfica",
+   "Ígnea",
+   "Sedimentária",
+   "Vulcânica"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-150",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a passagem direta de sólido para gás?",
+  "alternativas": [
+   "Sublimação",
+   "Condensação",
+   "Fusão",
+   "Vaporização"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-ciencia-151",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Quanto tempo a luz do Sol leva para chegar à Terra?",
+  "alternativas": [
+   "Cerca de 8 segundos",
+   "Cerca de 8 horas",
+   "Cerca de 8 minutos",
+   "Cerca de 1 dia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-ciencia-152",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Como se chamava o supercontinente que reunia todas as terras?",
+  "alternativas": [
+   "Gondwana",
+   "Pangeia",
+   "Laurásia",
+   "Rodínia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-ciencia-153",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual cientista descobriu as leis da hereditariedade com ervilhas?",
+  "alternativas": [
+   "Charles Darwin",
+   "Louis Pasteur",
+   "Alexander Fleming",
+   "Gregor Mendel"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-154",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Qual destes mamíferos põe ovos?",
+  "alternativas": [
+   "Tamanduá",
+   "Morcego",
+   "Gambá",
+   "Ornitorrinco"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-ciencia-155",
+  "tipo": "multipla",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "pergunta": "Quais são as quatro bases nitrogenadas do DNA?",
+  "alternativas": [
+   "Adenina, uracila, citosina e guanina",
+   "Adenina, timina, citosina e guanina",
+   "Adenina, timina, citosina e uracila",
+   "Timina, uracila, guanina e lisina"
+  ],
+  "correta": 1
  }
 ]

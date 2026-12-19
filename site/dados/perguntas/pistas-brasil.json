@@ -17,7 +17,7 @@
     "id": "tp-brasil-002",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Animal",
     "pistas": [
       "Mamífero amazônico",
@@ -50,7 +50,7 @@
     "id": "tp-brasil-004",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Lugar",
     "pistas": [
       "Ponto mais alto",
@@ -78,7 +78,7 @@
     "id": "tp-brasil-006",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
       "Folclore",
@@ -136,7 +136,7 @@
     "id": "tp-brasil-010",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Escritor baiano",
@@ -150,7 +150,7 @@
     "id": "tp-brasil-011",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Imperador",
@@ -167,7 +167,7 @@
     "id": "tp-brasil-012",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Lugar",
     "pistas": [
       "Bahia",
@@ -195,7 +195,7 @@
     "id": "tp-brasil-014",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Mártir da Inconfidência",
@@ -227,7 +227,7 @@
     "id": "tp-brasil-016",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Lugar",
     "pistas": [
       "Maranhão",
@@ -241,7 +241,7 @@
     "id": "tp-brasil-017",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Lugar",
     "pistas": [
       "Paraná",
@@ -290,7 +290,7 @@
     "id": "tp-brasil-020",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Lugar",
     "pistas": [
       "Capital amazônica",
@@ -304,7 +304,7 @@
     "id": "tp-brasil-021",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Lugar",
     "pistas": [
       "Mercado a céu aberto",
@@ -351,7 +351,7 @@
     "id": "tp-brasil-024",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Marca",
     "pistas": [
       "Marca brasileira",
@@ -440,7 +440,7 @@
     "id": "tp-brasil-030",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Lugar",
     "pistas": [
       "Ilha",
@@ -456,7 +456,7 @@
     "id": "tp-brasil-031",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Animal",
     "pistas": [
       "Felino",
@@ -472,7 +472,7 @@
     "id": "tp-brasil-032",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Compositor",
@@ -518,7 +518,7 @@
     "id": "tp-brasil-035",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Cantora",
@@ -532,7 +532,7 @@
     "id": "tp-brasil-036",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Lugar",
     "pistas": [
       "Mato Grosso do Sul",
@@ -546,7 +546,7 @@
     "id": "tp-brasil-037",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Escultor barroco",
@@ -562,7 +562,7 @@
     "id": "tp-brasil-038",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Escritor carioca",
@@ -578,7 +578,7 @@
     "id": "tp-brasil-039",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Lugar",
     "pistas": [
       "Serra gaúcha",
@@ -624,7 +624,7 @@
     "id": "tp-brasil-042",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Regente do Império",
@@ -654,7 +654,7 @@
     "id": "tp-brasil-044",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Cangaceiro nordestino",
@@ -684,7 +684,7 @@
     "id": "tp-brasil-046",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Personagem",
     "pistas": [
       "Heroína indígena",
@@ -714,7 +714,7 @@
     "id": "tp-brasil-048",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Lugar",
     "pistas": [
       "Centro histórico",
@@ -728,7 +728,7 @@
     "id": "tp-brasil-049",
     "tipo": "pistas",
     "categoria": "brasil",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Líder quilombola",

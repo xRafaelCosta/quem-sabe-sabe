@@ -1,0 +1,478 @@
+[
+  {
+    "id": "tp-anime-001",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Saiyajin criado na Terra",
+      "Cabelo dourado",
+      "Golpe Kamehameha"
+    ],
+    "resposta": "Goku",
+    "aceitas": [
+      "Son Goku",
+      "Kakarotto"
+    ]
+  },
+  {
+    "id": "tp-anime-002",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Ninja médica",
+      "Cabelo rosa",
+      "Colega de Naruto"
+    ],
+    "resposta": "Sakura Haruno",
+    "aceitas": [
+      "Sakura"
+    ]
+  },
+  {
+    "id": "tp-anime-003",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Corpo de borracha",
+      "Chapéu de palha",
+      "Quer ser Rei dos Piratas"
+    ],
+    "resposta": "Luffy",
+    "aceitas": [
+      "Monkey D. Luffy",
+      "Monkey Luffy"
+    ]
+  },
+  {
+    "id": "tp-anime-004",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Dragão laranja",
+      "Cauda em chamas",
+      "Evolução de Charmeleon"
+    ],
+    "resposta": "Charizard",
+    "aceitas": [
+      "Charizard X"
+    ]
+  },
+  {
+    "id": "tp-anime-005",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Narigudo",
+      "Atirador do bando",
+      "Conta histórias exageradas"
+    ],
+    "resposta": "Usopp",
+    "aceitas": [
+      "Ussop"
+    ]
+  },
+  {
+    "id": "tp-anime-006",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Criatura da floresta",
+      "Grande e peluda",
+      "Ponto de ônibus na chuva"
+    ],
+    "resposta": "Totoro",
+    "aceitas": [
+      "Meu Amigo Totoro"
+    ]
+  },
+  {
+    "id": "tp-anime-007",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Deus da morte",
+      "Adora maçãs",
+      "Dono do caderno"
+    ],
+    "resposta": "Ryuk",
+    "aceitas": []
+  },
+  {
+    "id": "tp-anime-008",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Estudante genial",
+      "Justiceiro Kira",
+      "Rival chamado L"
+    ],
+    "resposta": "Light Yagami",
+    "aceitas": [
+      "Light",
+      "Kira"
+    ]
+  },
+  {
+    "id": "tp-anime-009",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Careca",
+      "Herói por hobby",
+      "Vence com um soco"
+    ],
+    "resposta": "Saitama",
+    "aceitas": [
+      "One Punch Man"
+    ]
+  },
+  {
+    "id": "tp-anime-010",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Gato azul",
+      "Veio do futuro",
+      "Bolso mágico na barriga"
+    ],
+    "resposta": "Doraemon",
+    "aceitas": []
+  },
+  {
+    "id": "tp-anime-011",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Armadura de bronze",
+      "Constelação do cavalo alado",
+      "Protege Atena"
+    ],
+    "resposta": "Seiya",
+    "aceitas": [
+      "Seiya de Pégaso"
+    ]
+  },
+  {
+    "id": "tp-anime-012",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Brinco hanafuda",
+      "Cicatriz na testa",
+      "Irmã vira demônio"
+    ],
+    "resposta": "Tanjiro",
+    "aceitas": [
+      "Tanjiro Kamado"
+    ]
+  },
+  {
+    "id": "tp-anime-013",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Quer exterminar os titãs",
+      "Amigo de Mikasa",
+      "Muralha Maria"
+    ],
+    "resposta": "Eren Jaeger",
+    "aceitas": [
+      "Eren",
+      "Eren Yeager"
+    ]
+  },
+  {
+    "id": "tp-anime-014",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Braço de metal",
+      "Irmão de armadura",
+      "Busca a Pedra Filosofal"
+    ],
+    "resposta": "Edward Elric",
+    "aceitas": [
+      "Ed",
+      "Edward",
+      "Alquimista de Aço"
+    ]
+  },
+  {
+    "id": "tp-anime-015",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Vara de pesca",
+      "Quer achar o pai",
+      "Exame Hunter"
+    ],
+    "resposta": "Gon",
+    "aceitas": [
+      "Gon Freecss"
+    ]
+  },
+  {
+    "id": "tp-anime-016",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Cabelo laranja",
+      "Espada enorme",
+      "Ceifador substituto"
+    ],
+    "resposta": "Ichigo",
+    "aceitas": [
+      "Ichigo Kurosaki"
+    ]
+  },
+  {
+    "id": "tp-anime-017",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Detetive espiritual",
+      "Briguento",
+      "Morreu e voltou"
+    ],
+    "resposta": "Yusuke Urameshi",
+    "aceitas": [
+      "Yusuke"
+    ]
+  },
+  {
+    "id": "tp-anime-018",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Dinossauro laranja",
+      "Parceiro digital",
+      "Evolui para Greymon"
+    ],
+    "resposta": "Agumon",
+    "aceitas": []
+  },
+  {
+    "id": "tp-anime-019",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Cabelo rosa",
+      "Lê mentes",
+      "Ama amendoim"
+    ],
+    "resposta": "Anya Forger",
+    "aceitas": [
+      "Anya"
+    ]
+  },
+  {
+    "id": "tp-anime-020",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "dificil",
+    "tema": "Personagem",
+    "pistas": [
+      "Motosserra no corpo",
+      "Caçador de demônios",
+      "Amigo Pochita"
+    ],
+    "resposta": "Denji",
+    "aceitas": []
+  },
+  {
+    "id": "tp-anime-021",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "tema": "Pessoa",
+    "pistas": [
+      "Cineasta japonês",
+      "Fundou o Studio Ghibli",
+      "Dirigiu Totoro"
+    ],
+    "resposta": "Hayao Miyazaki",
+    "aceitas": [
+      "Miyazaki"
+    ]
+  },
+  {
+    "id": "tp-anime-022",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "tema": "Filme ou série",
+    "pistas": [
+      "Casa de banhos",
+      "Pais viram porcos",
+      "Oscar de Melhor Animação"
+    ],
+    "resposta": "A Viagem de Chihiro",
+    "aceitas": [
+      "Viagem de Chihiro",
+      "Chihiro"
+    ]
+  },
+  {
+    "id": "tp-anime-023",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "tema": "Personagem",
+    "pistas": [
+      "Cientista",
+      "Cabelo azul",
+      "Radar do dragão"
+    ],
+    "resposta": "Bulma",
+    "aceitas": []
+  },
+  {
+    "id": "tp-anime-024",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "tema": "Objeto",
+    "pistas": [
+      "Esfera vermelha e branca",
+      "Captura monstrinhos",
+      "Treinadores a jogam"
+    ],
+    "resposta": "Pokébola",
+    "aceitas": [
+      "Pokeball",
+      "Poké Bola"
+    ]
+  },
+  {
+    "id": "tp-anime-025",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "tema": "Profissão",
+    "pistas": [
+      "Líder da vila ninja",
+      "Chapéu e capa",
+      "Cabeça na montanha"
+    ],
+    "resposta": "Hokage",
+    "aceitas": []
+  },
+  {
+    "id": "tp-anime-026",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Rival de Naruto",
+      "Clã Uchiha",
+      "Olhos Sharingan"
+    ],
+    "resposta": "Sasuke",
+    "aceitas": [
+      "Sasuke Uchiha"
+    ]
+  },
+  {
+    "id": "tp-anime-027",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Vilões que querem Pikachu",
+      "Jessie e James",
+      "Com o gato Meowth"
+    ],
+    "resposta": "Equipe Rocket",
+    "aceitas": [
+      "Team Rocket"
+    ]
+  },
+  {
+    "id": "tp-anime-028",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Cabelo prateado",
+      "Máscara no rosto",
+      "Sensei do Time 7"
+    ],
+    "resposta": "Kakashi",
+    "aceitas": [
+      "Kakashi Hatake"
+    ]
+  },
+  {
+    "id": "tp-anime-029",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Espadachim",
+      "Cabelo verde",
+      "Usa três espadas"
+    ],
+    "resposta": "Zoro",
+    "aceitas": [
+      "Roronoa Zoro"
+    ]
+  },
+  {
+    "id": "tp-anime-030",
+    "tipo": "pistas",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "tema": "Personagem",
+    "pistas": [
+      "Príncipe saiyajin",
+      "Muito orgulhoso",
+      "Rival de Goku"
+    ],
+    "resposta": "Vegeta",
+    "aceitas": [
+      "Príncipe Vegeta"
+    ]
+  }
+]

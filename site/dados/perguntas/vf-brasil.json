@@ -3,7 +3,7 @@
   "id": "vf-brasil-001",
   "tipo": "vf",
   "categoria": "brasil",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Pantanal ocupa parte de Mato Grosso e de Mato Grosso do Sul.",
   "verdadeiro": true
  },
@@ -11,7 +11,7 @@
   "id": "vf-brasil-002",
   "tipo": "vf",
   "categoria": "brasil",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "Dom Pedro II nasceu em Portugal.",
   "verdadeiro": false,
   "explicacao": "Dom Pedro II nasceu no Rio de Janeiro."
@@ -37,7 +37,7 @@
   "id": "vf-brasil-005",
   "tipo": "vf",
   "categoria": "brasil",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O Teatro Amazonas foi construído com a riqueza do ouro.",
   "verdadeiro": false,
   "explicacao": "Ele foi construído com a riqueza da borracha."
@@ -46,7 +46,7 @@
   "id": "vf-brasil-006",
   "tipo": "vf",
   "categoria": "brasil",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "Machado de Assis foi um dos fundadores da Academia Brasileira de Letras.",
   "verdadeiro": true
  },
@@ -54,7 +54,7 @@
   "id": "vf-brasil-007",
   "tipo": "vf",
   "categoria": "brasil",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O Brasil foi o último país das Américas a abolir a escravidão.",
   "verdadeiro": true,
   "explicacao": "A abolição foi em 1888."
@@ -124,7 +124,7 @@
   "id": "vf-brasil-015",
   "tipo": "vf",
   "categoria": "brasil",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Gramado fica no Rio Grande do Sul.",
   "verdadeiro": true
  },
@@ -183,7 +183,7 @@
   "id": "vf-brasil-022",
   "tipo": "vf",
   "categoria": "brasil",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Rio Grande do Sul faz fronteira com o Uruguai.",
   "verdadeiro": true
  },
@@ -208,7 +208,7 @@
   "id": "vf-brasil-025",
   "tipo": "vf",
   "categoria": "brasil",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Foz do Iguaçu faz fronteira com o Uruguai.",
   "verdadeiro": false,
   "explicacao": "Foz do Iguaçu faz fronteira com o Paraguai e a Argentina."
@@ -226,7 +226,7 @@
   "id": "vf-brasil-027",
   "tipo": "vf",
   "categoria": "brasil",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O Rio Amazonas nasce nos Andes, no Peru.",
   "verdadeiro": true
  },
@@ -243,7 +243,7 @@
   "id": "vf-brasil-029",
   "tipo": "vf",
   "categoria": "brasil",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O livro Os Sertões, de Euclides da Cunha, conta a Guerra de Canudos.",
   "verdadeiro": true
  },
@@ -260,7 +260,7 @@
   "id": "vf-brasil-031",
   "tipo": "vf",
   "categoria": "brasil",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O pão de queijo é uma receita típica do Nordeste.",
   "verdadeiro": false,
   "explicacao": "O pão de queijo é típico de Minas Gerais."
@@ -285,7 +285,7 @@
   "id": "vf-brasil-034",
   "tipo": "vf",
   "categoria": "brasil",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "Carmen Miranda nasceu no Brasil.",
   "verdadeiro": false,
   "explicacao": "Ela nasceu em Portugal e veio para o Brasil ainda bebê."
@@ -343,7 +343,7 @@
   "id": "vf-brasil-041",
   "tipo": "vf",
   "categoria": "brasil",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "A Floresta Amazônica produz a maior parte do oxigênio do planeta.",
   "verdadeiro": false,
   "explicacao": "A maior parte do oxigênio vem dos oceanos; a floresta consome quase o que produz."
@@ -449,7 +449,7 @@
   "id": "vf-brasil-053",
   "tipo": "vf",
   "categoria": "brasil",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O português é o único idioma falado no Brasil.",
   "verdadeiro": false,
   "explicacao": "Também são falados idiomas indígenas, de imigrantes e a Libras."
@@ -501,7 +501,7 @@
   "id": "vf-brasil-059",
   "tipo": "vf",
   "categoria": "brasil",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Machado de Assis nasceu em Portugal.",
   "verdadeiro": false,
   "explicacao": "Machado nasceu no Rio de Janeiro."
@@ -513,5 +513,253 @@
   "dificuldade": "media",
   "afirmacao": "O Rio São Francisco nasce em Minas Gerais.",
   "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-061",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Brasil faz fronteira com o Chile.",
+  "verdadeiro": false,
+  "explicacao": "O Brasil faz fronteira com dez países da América do Sul. Chile e Equador ficam de fora."
+ },
+ {
+  "id": "vf-brasil-062",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Tiradentes foi enforcado em Ouro Preto.",
+  "verdadeiro": false,
+  "explicacao": "Ele foi executado no Rio de Janeiro, em 21 de abril de 1792."
+ },
+ {
+  "id": "vf-brasil-063",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A primeira Constituição do Brasil foi outorgada por Dom Pedro I, em 1824.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-064",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Lei Áurea foi assinada por Dom Pedro II.",
+  "verdadeiro": false,
+  "explicacao": "Foi assinada pela princesa Isabel, que governava como regente."
+ },
+ {
+  "id": "vf-brasil-065",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Guerra de Canudos aconteceu no sertão do Ceará.",
+  "verdadeiro": false,
+  "explicacao": "Canudos ficava no sertão da Bahia."
+ },
+ {
+  "id": "vf-brasil-066",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Cerrado é chamado de berço das águas por abrigar nascentes de grandes bacias.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-067",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Pico da Neblina fica no estado do Acre.",
+  "verdadeiro": false,
+  "explicacao": "Fica no Amazonas, na divisa com a Venezuela."
+ },
+ {
+  "id": "vf-brasil-068",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A cidade histórica de Paraty fica no estado de São Paulo.",
+  "verdadeiro": false,
+  "explicacao": "Paraty fica no litoral sul do estado do Rio de Janeiro."
+ },
+ {
+  "id": "vf-brasil-069",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Ouro Preto foi o primeiro sítio brasileiro declarado Patrimônio Mundial pela Unesco.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-070",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Getúlio Vargas chegou ao poder em 1930 por meio de eleição direta.",
+  "verdadeiro": false,
+  "explicacao": "Ele chegou ao poder pela Revolução de 1930. Só foi eleito pelo voto direto em 1950."
+ },
+ {
+  "id": "vf-brasil-071",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A cidade de São Paulo foi fundada por jesuítas, em 1554.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-072",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Salvador e Recife já foram, as duas, capitais do Brasil.",
+  "verdadeiro": false,
+  "explicacao": "Antes de Brasília, só Salvador e o Rio de Janeiro foram capitais."
+ },
+ {
+  "id": "vf-brasil-073",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Brasil já teve um imperador nascido em Portugal.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-074",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "A Revolução Constitucionalista de 1932 foi um movimento de São Paulo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-075",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O ciclo da borracha teve seu centro no Sul do Brasil.",
+  "verdadeiro": false,
+  "explicacao": "O ciclo da borracha girou em torno da Amazônia, com Manaus e Belém."
+ },
+ {
+  "id": "vf-brasil-076",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Guerra do Paraguai terminou com a morte de Solano López, em 1870.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-077",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A independência do Brasil foi conquistada sem nenhum combate.",
+  "verdadeiro": false,
+  "explicacao": "Houve batalhas contra tropas portuguesas na Bahia, no Maranhão e no Piauí, até 1823."
+ },
+ {
+  "id": "vf-brasil-078",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Ceará aboliu a escravidão em 1884, quatro anos antes da Lei Áurea.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-079",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Inconfidência Mineira derrubou o governo português e criou uma república em 1789.",
+  "verdadeiro": false,
+  "explicacao": "O movimento foi denunciado antes de começar, e seus líderes foram presos."
+ },
+ {
+  "id": "vf-brasil-080",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Dom Pedro II morreu no exílio, em Paris, em 1891.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-081",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Guerra do Paraguai começou quando o Brasil invadiu território paraguaio.",
+  "verdadeiro": false,
+  "explicacao": "A guerra começou em 1864, quando o Paraguai invadiu o Mato Grosso."
+ },
+ {
+  "id": "vf-brasil-082",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Amazônia Legal inclui o estado de Mato Grosso.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-083",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Balaiada foi uma revolta popular que aconteceu no Rio Grande do Sul.",
+  "verdadeiro": false,
+  "explicacao": "A Balaiada aconteceu no Maranhão, entre 1838 e 1841."
+ },
+ {
+  "id": "vf-brasil-084",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "A Constituição de 1988 é conhecida como Constituição Cidadã.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-085",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Plano Real foi lançado no governo de Fernando Collor.",
+  "verdadeiro": false,
+  "explicacao": "O Plano Real foi lançado em 1994, no governo de Itamar Franco."
+ },
+ {
+  "id": "vf-brasil-086",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Brasil é cortado pela Linha do Equador e pelo Trópico de Capricórnio.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-087",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Os holandeses ocuparam o Nordeste do Brasil no século 18.",
+  "verdadeiro": false,
+  "explicacao": "A ocupação holandesa foi no século 17, de 1630 a 1654."
+ },
+ {
+  "id": "vf-brasil-088",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O ponto extremo sul do Brasil fica no Arroio Chuí, no Rio Grande do Sul.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-089",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Estado Novo, de Getúlio Vargas, foi um período de eleições livres.",
+  "verdadeiro": false,
+  "explicacao": "Foi uma ditadura, entre 1937 e 1945, sem eleições e sem partidos."
  }
 ]

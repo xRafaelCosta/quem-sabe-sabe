@@ -69,9 +69,9 @@ test('Lorota: escrever, votar; acertou +500 e cada enganado +300 para o autor', 
   p.responder('d', chapeu, 800);
   assert.equal(p.fase, 'revelando');
   const r = p.resultado.porJogador;
-  assert.equal(r.a.pontos, 500 + 2 * 300); // acertou + enganou B e D
-  assert.equal(r.c.pontos, 2 * 300); // coautor do chapéu
-  assert.equal(r.b.pontos, 300); // enganou C
+  assert.equal(r.a.pontos, 500 + 2 * 250); // acertou + enganou B e D
+  assert.equal(r.c.pontos, 2 * 250); // coautor do chapéu
+  assert.equal(r.b.pontos, 250); // enganou C
   assert.equal(r.d.pontos, 0);
   const vr = vistaCelular(p, 'd').resultado;
   assert.equal(vr.lorota.autoresDoMeuVoto.length, 2);
@@ -112,9 +112,9 @@ test('Onde Fica?: pontos pela distância; o mais perto leva bônus; ponto fora d
   const r = p.resultado.porJogador;
   assert.equal(r.a.km, 0);
   assert.ok(r.a.maisPerto);
-  assert.equal(r.a.pontos, 1000 + 200);
-  assert.ok(r.b.pontos > 500 && r.b.pontos < 700, `b fez ${r.b.pontos}`);
-  assert.ok(r.c.pontos < 50);
+  assert.equal(r.a.pontos, 750 + 250);
+  assert.ok([250, 500].includes(r.b.pontos), `b fez ${r.b.pontos}`);
+  assert.equal(r.c.pontos, 0);
   assert.equal(vistaCelular(p, 'b').resultado.minha, `${r.b.km} km`);
   assert.equal(vistaCelular(p, 'b').resultado.certo, 'Bahia');
   assert.equal(textoRevelacao(p.pergunta), `${p.pergunta.lugar}: Bahia!`);
@@ -132,7 +132,7 @@ test('Onde Fica?: pino marcado e não confirmado vale quando o tempo acaba', () 
   const r = p.resultado.porJogador;
   assert.equal(r.a.km, 0);
   assert.ok(r.b.respondeu, 'o pino do b virou resposta');
-  assert.ok(r.b.pontos > 500, `b fez ${r.b.pontos}`);
+  assert.ok(r.b.pontos >= 250, `b fez ${r.b.pontos}`);
   assert.ok(!r.c.respondeu && !r.c.pontos);
   assert.ok(!r.d.respondeu);
 });
@@ -171,7 +171,7 @@ test('Rabisco: um desenha por vez; chutes errados ficam; acerto pontua pela rapi
   const r = p.resultado.porJogador;
   assert.equal(r[outros[0]].pontos, pontosRabisco(2000, p.limiteMs()));
   assert.ok(r[outros[0]].pontos > r[outros[1]].pontos);
-  assert.equal(r[outros[2]].pontos, 300);
+  assert.equal(r[outros[2]].pontos, 100);
   assert.equal(r[des].pontos, 3 * 250);
   assert.equal(r[des].desenhista, true);
   assert.deepEqual(p.resultado.rabisco.ordem, outros);

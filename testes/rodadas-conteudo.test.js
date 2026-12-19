@@ -4,7 +4,8 @@ import assert from 'node:assert/strict';
 import { Partida } from '../site/js/core/partida.js';
 import { criarRng } from '../site/js/core/aleatorio.js';
 import { vistaCelular } from '../site/js/core/vista.js';
-import { trechosDaPergunta, textoRevelacao, textoLeitura } from '../site/js/core/leitura.js';
+import { trechosDaPergunta, textoRevelacao, textoLeitura, dicaLetras } from '../site/js/core/leitura.js';
+import { confereFrase } from '../site/js/core/respostas.js';
 import { ajustarAoGrupo, configDoPacote, sortearRodadas, PACOTES, tempoRespostaMs } from '../site/js/core/config.js';
 import { pontosEmoji, resultadoFuja, maisVotados } from '../site/js/core/pontuacao.js';
 
@@ -36,11 +37,12 @@ function partidaCom(rodadas, nomes = ['a', 'b', 'c', 'd']) {
 
 // ------------------------------------------------------------ Emojinário
 
-test('Emojinário: pontos caem com o tempo e caem pela metade depois da dica', () => {
-  assert.equal(pontosEmoji(0, 10000, 30000), 1000);
-  assert.equal(pontosEmoji(9999, 10000, 30000), 700);
-  assert.equal(pontosEmoji(10000, 10000, 30000), 500);
-  assert.equal(pontosEmoji(30000, 10000, 30000), 200);
+test('Emojinário: 500 na 1ª metade antes da dica, 250 na 2ª, 100 depois da dica', () => {
+  assert.equal(pontosEmoji(0, 10000, 30000), 500);
+  assert.equal(pontosEmoji(4999, 10000, 30000), 500);
+  assert.equal(pontosEmoji(9999, 10000, 30000), 250);
+  assert.equal(pontosEmoji(10000, 10000, 30000), 100);
+  assert.equal(pontosEmoji(30000, 10000, 30000), 100);
 });
 
 test('Emojinário: 3 chances; errado não fecha; a dica abre no tique; quem acerta pontua', () => {
@@ -48,6 +50,7 @@ test('Emojinário: 3 chances; errado não fecha; a dica abre no tique; quem acer
   assert.equal(p.pergunta.tipo, 'emoji');
   p.abrirRespostas(1000);
   assert.equal(vistaCelular(p, 'a', 1000).pergunta.dica, null, 'a dica não vai antes da hora');
+  assert.equal(vistaCelular(p, 'a', 1000).pergunta.tipoEmoji, 'Filme');
   // a: acerta de primeira (sem artigo e sem acento)
   assert.equal(p.responder('a', 'rei leao', 2000).acertou, true);
   assert.equal(vistaCelular(p, 'a', 2000).pergunta.acertei, true);
@@ -59,7 +62,8 @@ test('Emojinário: 3 chances; errado não fecha; a dica abre no tique; quem acer
   assert.equal(p.tique(1000 + 9000), false, 'antes de 10 s nada muda');
   assert.equal(p.tique(1000 + 10000), true);
   assert.equal(p.dicaEmoji, true);
-  assert.equal(vistaCelular(p, 'b', 11000).pergunta.dica, 'Filme');
+  assert.equal(vistaCelular(p, 'b', 11000).pergunta.dica, 'O  R__  L___', 'a dica são as primeiras letras');
+  assert.equal(vistaCelular(p, 'b', 11000).pergunta.tipoEmoji, 'Filme', 'o tipo vai desde o começo');
   p.responder('b', 'Lion King', 16000);
   // c: gasta as 3 chances
   ['a', 'b', 'c'].forEach((x) => p.responder('c', x, 17000));
@@ -91,14 +95,14 @@ test('Emojinário: todos acertando fecha na hora', () => {
 // ------------------------------------------------------------ Fuja da Maioria
 
 test('Fuja da Maioria: a regra da minoria', () => {
-  assert.deepEqual(resultadoFuja([3, 1, 0]), { vencedoras: [1], valor: 1000 });
-  assert.deepEqual(resultadoFuja([3, 2, 2]), { vencedoras: [1, 2], valor: 600 });
+  assert.deepEqual(resultadoFuja([3, 1, 0]), { vencedoras: [1], valor: 500 });
+  assert.deepEqual(resultadoFuja([3, 2, 2]), { vencedoras: [1, 2], valor: 250 });
   assert.deepEqual(resultadoFuja([2, 2, 0]), { vencedoras: [], valor: 0 }, 'empate: ninguém');
   assert.deepEqual(resultadoFuja([4, 0, 0]), { vencedoras: [], valor: 0 }, 'todos iguais: ninguém');
   assert.deepEqual(resultadoFuja([0, 0, 0]), { vencedoras: [], valor: 0 });
 });
 
-test('Fuja da Maioria: quem fica sozinho leva 1000; a maioria fica sem nada', () => {
+test('Fuja da Maioria: quem fica sozinho leva 750; a maioria fica sem nada', () => {
   const p = partidaCom([{ tipo: 'fuja', perguntas: 3 }, { tipo: 'multipla', perguntas: 2 }]);
   assert.equal(p.pergunta.tipo, 'maioria');
   assert.deepEqual(vistaCelular(p, 'a').pergunta.alternativas, ['X', 'Y', 'Z']);
@@ -109,7 +113,7 @@ test('Fuja da Maioria: quem fica sozinho leva 1000; a maioria fica sem nada', ()
   p.responder('c', 0, 300);
   assert.equal(p.responder('d', 2, 400).fechou, true);
   const r = p.resultado.porJogador;
-  assert.equal(r.d.pontos, 1000);
+  assert.equal(r.d.pontos, 500);
   assert.equal(r.a.pontos + r.b.pontos + r.c.pontos, 0);
   assert.deepEqual(p.resultado.distribuicao, [3, 0, 1]);
   assert.equal(p.resultado.fuja.sozinho, true);
@@ -150,7 +154,7 @@ test('Complete o Ditado: é uma múltipla escolha; a revelação lê o ditado in
   p.responder('b', 0, 1000);
   const r = p.resultado.porJogador;
   assert.equal(r.a.acertou, true);
-  assert.ok(r.a.pontos > 900);
+  assert.equal(r.a.pontos, 600, 'acerto rápido: 500 + 100');
   assert.equal(r.b.pontos, 0);
   assert.deepEqual(p.resultado.distribuicao, [1, 1, 0, 0]);
 });
@@ -215,4 +219,37 @@ test('Partida pronta com 2 jogadores troca as rodadas de votar; a personalizada 
   const pers = { pacote: 'personalizado', rodadas: [{ tipo: 'fuja', perguntas: 5 }], tempo: 'normal', categorias: [] };
   assert.equal(ajustarAoGrupo(pers, 2), pers);
   assert.ok(sortearRodadas('longa', criarRng(1), 2).every((r) => r.tipo !== 'fuja' && r.tipo !== 'provavel'));
+});
+
+test('Emojinário: frase longa vale com as palavras certas em qualquer ordem e faltando uma', () => {
+  const certas = ['A cavalo dado não se olha os dentes'];
+  assert.equal(confereFrase('cavalo dado nao se olha os dentes', certas), true);
+  assert.equal(confereFrase('cavalo dado nao olha dente', certas), true, 'erro de digitação e palavrinha esquecida');
+  assert.equal(confereFrase('dado cavalo dentes', certas), true, 'faltando uma das 4 palavras fortes');
+  assert.equal(confereFrase('cavalo', certas), false);
+  assert.equal(confereFrase('leao rei', ['O Rei Leão']), true, 'ordem trocada');
+  assert.equal(confereFrase('rei', ['O Rei Leão']), false, 'só uma palavra de duas não vale');
+  assert.equal(confereFrase('Frozen', ['Frozen']), true);
+  assert.equal(dicaLetras('Cachorro-quente'), 'C_______-Q_____');
+  assert.equal(dicaLetras("Dar com os burros n'água"), "D__  C__  O_  B_____  N'____");
+});
+
+test('dificuldade: 25/40/35 na média da partida, começando um pouco mais leve; Emojinário com poucas difíceis', async () => {
+  const { pesosDificuldade } = await import('../site/js/core/selecao.js');
+  const ini = pesosDificuldade('multipla', 0);
+  const fim = pesosDificuldade('multipla', 1);
+  const meio = pesosDificuldade('multipla', 0.5);
+  assert.ok(fim.dificil > ini.dificil && fim.facil < ini.facil, 'sobe ao longo da partida');
+  for (const [k, v] of Object.entries({ facil: 0.25, media: 0.4, dificil: 0.35 })) assert.ok(Math.abs(meio[k] - v) < 1e-9, k);
+  for (const p of [ini, fim]) assert.ok(Math.abs(p.facil + p.media + p.dificil - 1) < 1e-9);
+  assert.deepEqual(pesosDificuldade('aposta', 0.5), { facil: 0.25, media: 0.4, dificil: 0.35 });
+  assert.ok(pesosDificuldade('emoji', 1).dificil <= 0.15);
+});
+
+test('histórico do celular: o que ele já viu entra na TV como o mais antigo', async () => {
+  const { juntarVistas } = await import('../site/js/tv/banco.js');
+  const h = new Set(['a', 'b']);
+  assert.equal(juntarVistas(h, ['x', 'a', 'y', 5]), 2);
+  assert.deepEqual([...h], ['x', 'y', 'a', 'b']);
+  assert.equal(juntarVistas(h, 'lixo'), 0);
 });

@@ -60,7 +60,7 @@
   "id": "or-biblia-004",
   "tipo": "ordenar",
   "categoria": "biblia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "enunciado": "Pela ordem das pragas do Egito.",
   "itens": [
    "Água em sangue",
@@ -155,7 +155,7 @@
   "id": "or-biblia-009",
   "tipo": "ordenar",
   "categoria": "biblia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "enunciado": "Pela ordem da história de Jonas.",
   "itens": [
    "Foge de barco",
@@ -212,7 +212,7 @@
   "id": "or-biblia-012",
   "tipo": "ordenar",
   "categoria": "biblia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "enunciado": "Na ordem dos cinco primeiros livros da Bíblia.",
   "itens": [
    "Gênesis",

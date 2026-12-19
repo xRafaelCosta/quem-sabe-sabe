@@ -1,52 +1,916 @@
 [
-{"id":"vf-infantil-001","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"O Patolino é um pato.","verdadeiro":true},
-{"id":"vf-infantil-002","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"A Branca de Neve tem cabelos loiros.","verdadeiro":false,"explicacao":"A Branca de Neve tem cabelos pretos."},
-{"id":"vf-infantil-003","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"A vilã Úrsula, de A Pequena Sereia, é uma baleia.","verdadeiro":false,"explicacao":"A Úrsula é metade mulher e metade polvo."},
-{"id":"vf-infantil-004","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"O Bob Esponja é uma estrela-do-mar.","verdadeiro":false,"explicacao":"O Bob é uma esponja; a estrela-do-mar é o Patrick."},
-{"id":"vf-infantil-005","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"A Chapeuzinho Vermelho usa uma capa azul.","verdadeiro":false,"explicacao":"A capa dela é vermelha, como diz o nome."},
-{"id":"vf-infantil-006","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"O Mickey Mouse usa luvas brancas.","verdadeiro":true},
-{"id":"vf-infantil-007","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"A personagem principal de Divertida Mente se chama Riley.","verdadeiro":true},
-{"id":"vf-infantil-008","tipo":"vf","categoria":"infantil","dificuldade":"dificil","afirmacao":"Em Moana, o galo atrapalhado se chama Pua.","verdadeiro":false,"explicacao":"O galo se chama Heihei; Pua é o porquinho."},
-{"id":"vf-infantil-009","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"O Papai Smurf usa roupas vermelhas.","verdadeiro":true},
-{"id":"vf-infantil-010","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"O Gato de Botas aparece nos filmes do Shrek.","verdadeiro":true},
-{"id":"vf-infantil-011","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"Em Procurando Nemo, a aventura acontece num lago.","verdadeiro":false,"explicacao":"A aventura acontece no oceano."},
-{"id":"vf-infantil-012","tipo":"vf","categoria":"infantil","dificuldade":"dificil","afirmacao":"Em Toy Story, o cachorro de mola se chama Slinky.","verdadeiro":true},
-{"id":"vf-infantil-013","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"O filme O Rei Leão se passa na Antártida.","verdadeiro":false,"explicacao":"A história se passa na savana africana."},
-{"id":"vf-infantil-014","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"Leitão, um porquinho, é amigo do Ursinho Pooh.","verdadeiro":true},
-{"id":"vf-infantil-015","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"O Burro é o amigo falante do ogro Shrek.","verdadeiro":true},
-{"id":"vf-infantil-016","tipo":"vf","categoria":"infantil","dificuldade":"dificil","afirmacao":"A boneca Barbie foi lançada em 1959.","verdadeiro":true},
-{"id":"vf-infantil-017","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"O Leão Covarde de O Mágico de Oz quer ganhar um coração.","verdadeiro":false,"explicacao":"Ele quer coragem; quem quer um coração é o Homem de Lata."},
-{"id":"vf-infantil-018","tipo":"vf","categoria":"infantil","dificuldade":"dificil","afirmacao":"No Castelo Rá-Tim-Bum, o aprendiz de feiticeiro Nino tem 30 anos.","verdadeiro":false,"explicacao":"O Nino tem 300 anos."},
-{"id":"vf-infantil-019","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"Nos episódios clássicos de Scooby-Doo, os monstros são sempre de verdade.","verdadeiro":false,"explicacao":"Quase sempre, o monstro é alguém fantasiado."},
-{"id":"vf-infantil-020","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"Os Smurfs são pequenos seres vermelhos.","verdadeiro":false,"explicacao":"Os Smurfs são azuis."},
-{"id":"vf-infantil-021","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"O Bob Esponja trabalha fazendo hambúrgueres.","verdadeiro":true},
-{"id":"vf-infantil-022","tipo":"vf","categoria":"infantil","dificuldade":"dificil","afirmacao":"Em Monstros S.A., o Sulley é um monstro cor-de-rosa.","verdadeiro":false,"explicacao":"O Sulley é azul, com pintas roxas."},
-{"id":"vf-infantil-023","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"Na Bela Adormecida, uma fada má lança uma maldição sobre a princesa.","verdadeiro":true},
-{"id":"vf-infantil-024","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"A Chapeuzinho Vermelho passeia perto da praia.","verdadeiro":false,"explicacao":"Ela passeia pela floresta, a caminho da casa da vovó."},
-{"id":"vf-infantil-025","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"Em Frozen, a rena de Kristoff se chama Sven.","verdadeiro":true},
-{"id":"vf-infantil-026","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"A Galinha Pintadinha é uma personagem de músicas infantis.","verdadeiro":true},
-{"id":"vf-infantil-027","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"O filme Ratatouille se passa em Roma.","verdadeiro":false,"explicacao":"A história se passa em Paris."},
-{"id":"vf-infantil-028","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"A Pequena Sereia tem cabelos azuis.","verdadeiro":false,"explicacao":"A Ariel tem cabelos ruivos."},
-{"id":"vf-infantil-029","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"Os Minions são pequenos seres amarelos.","verdadeiro":true},
-{"id":"vf-infantil-030","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"A Mônica é irmã da Magali.","verdadeiro":false,"explicacao":"Mônica e Magali são amigas da turma, não irmãs."},
-{"id":"vf-infantil-031","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"Em Up, a casa de Carl voa até a América do Sul.","verdadeiro":true},
-{"id":"vf-infantil-032","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"A Margarida é a namorada do Mickey Mouse.","verdadeiro":false,"explicacao":"A namorada do Mickey é a Minnie; a Margarida namora o Pato Donald."},
-{"id":"vf-infantil-033","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"O Pinóquio foi feito de ferro pelo Gepeto.","verdadeiro":false,"explicacao":"O Gepeto fez o Pinóquio de madeira."},
-{"id":"vf-infantil-034","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"Em Peter Pan, o pó de fada ajuda as crianças a voar.","verdadeiro":true},
-{"id":"vf-infantil-035","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"Em Carros, o amigo Mate é um carro de corrida.","verdadeiro":false,"explicacao":"O Mate é um guincho velho e simpático."},
-{"id":"vf-infantil-036","tipo":"vf","categoria":"infantil","dificuldade":"dificil","afirmacao":"Em Madagascar, o amigo Marty é uma girafa.","verdadeiro":false,"explicacao":"O Marty é uma zebra; a girafa é o Melman."},
-{"id":"vf-infantil-037","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"O Pequeno Príncipe vive no planeta Terra.","verdadeiro":false,"explicacao":"Ele vive num pequeno asteroide, que se chama B-612."},
-{"id":"vf-infantil-038","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"Dorothy, de O Mágico de Oz, tem um cachorrinho chamado Totó.","verdadeiro":true},
-{"id":"vf-infantil-039","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"Em Alice no País das Maravilhas, existe uma Rainha de Copas.","verdadeiro":true},
-{"id":"vf-infantil-040","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"Em Moana, a história se passa nas ilhas do Oceano Pacífico.","verdadeiro":true},
-{"id":"vf-infantil-041","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"No conto João e o Pé de Feijão, o pé de feijão leva ao fundo do mar.","verdadeiro":false,"explicacao":"O pé de feijão cresce até o céu, onde fica o castelo de um gigante."},
-{"id":"vf-infantil-042","tipo":"vf","categoria":"infantil","dificuldade":"dificil","afirmacao":"No Sítio do Picapau Amarelo, Narizinho é neta de Dona Benta.","verdadeiro":true},
-{"id":"vf-infantil-043","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"Em Aladdin, a princesa Jasmine tem um tigre de estimação.","verdadeiro":true},
-{"id":"vf-infantil-044","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"A Violeta, de Os Incríveis, consegue ficar invisível.","verdadeiro":true},
-{"id":"vf-infantil-045","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"Em Peter Pan, o Capitão Gancho é grande amigo de Peter.","verdadeiro":false,"explicacao":"O Capitão Gancho é o maior inimigo de Peter Pan."},
-{"id":"vf-infantil-046","tipo":"vf","categoria":"infantil","dificuldade":"media","afirmacao":"Em A Bela e a Fera, a Fera volta a ser um príncipe no final.","verdadeiro":true},
-{"id":"vf-infantil-047","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"O Capitão Gancho tem um gancho no lugar de uma perna.","verdadeiro":false,"explicacao":"O gancho dele fica no lugar de uma das mãos."},
-{"id":"vf-infantil-048","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"Em Os Incríveis, a família é formada por vilões.","verdadeiro":false,"explicacao":"A família é formada por super-heróis."},
-{"id":"vf-infantil-049","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"A Minnie usa um laço na cabeça.","verdadeiro":true},
-{"id":"vf-infantil-050","tipo":"vf","categoria":"infantil","dificuldade":"facil","afirmacao":"O Bob Esponja usa calças quadradas.","verdadeiro":true}
+ {
+  "id": "vf-infantil-001",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "O Patolino é um pato.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-002",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "A Branca de Neve tem cabelos loiros.",
+  "verdadeiro": false,
+  "explicacao": "A Branca de Neve tem cabelos pretos."
+ },
+ {
+  "id": "vf-infantil-003",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "A vilã Úrsula, de A Pequena Sereia, é uma baleia.",
+  "verdadeiro": false,
+  "explicacao": "A Úrsula é metade mulher e metade polvo."
+ },
+ {
+  "id": "vf-infantil-004",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "O Bob Esponja é uma estrela-do-mar.",
+  "verdadeiro": false,
+  "explicacao": "O Bob é uma esponja; a estrela-do-mar é o Patrick."
+ },
+ {
+  "id": "vf-infantil-005",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "A Chapeuzinho Vermelho usa uma capa azul.",
+  "verdadeiro": false,
+  "explicacao": "A capa dela é vermelha, como diz o nome."
+ },
+ {
+  "id": "vf-infantil-006",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "O Mickey Mouse usa luvas brancas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-007",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "A personagem principal de Divertida Mente se chama Riley.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-008",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em Moana, o galo atrapalhado se chama Pua.",
+  "verdadeiro": false,
+  "explicacao": "O galo se chama Heihei; Pua é o porquinho."
+ },
+ {
+  "id": "vf-infantil-009",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "O Papai Smurf usa roupas vermelhas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-010",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "O Gato de Botas aparece nos filmes do Shrek.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-011",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "Em Procurando Nemo, a aventura acontece num lago.",
+  "verdadeiro": false,
+  "explicacao": "A aventura acontece no oceano."
+ },
+ {
+  "id": "vf-infantil-012",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em Toy Story, o cachorro de mola se chama Slinky.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-013",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "O filme O Rei Leão se passa na Antártida.",
+  "verdadeiro": false,
+  "explicacao": "A história se passa na savana africana."
+ },
+ {
+  "id": "vf-infantil-014",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "Leitão, um porquinho, é amigo do Ursinho Pooh.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-015",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "O Burro é o amigo falante do ogro Shrek.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-016",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "A boneca Barbie foi lançada em 1959.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-017",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "O Leão Covarde de O Mágico de Oz quer ganhar um coração.",
+  "verdadeiro": false,
+  "explicacao": "Ele quer coragem; quem quer um coração é o Homem de Lata."
+ },
+ {
+  "id": "vf-infantil-018",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "No Castelo Rá-Tim-Bum, o aprendiz de feiticeiro Nino tem 30 anos.",
+  "verdadeiro": false,
+  "explicacao": "O Nino tem 300 anos."
+ },
+ {
+  "id": "vf-infantil-019",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "Nos episódios clássicos de Scooby-Doo, os monstros são sempre de verdade.",
+  "verdadeiro": false,
+  "explicacao": "Quase sempre, o monstro é alguém fantasiado."
+ },
+ {
+  "id": "vf-infantil-020",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "Os Smurfs são pequenos seres vermelhos.",
+  "verdadeiro": false,
+  "explicacao": "Os Smurfs são azuis."
+ },
+ {
+  "id": "vf-infantil-021",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "O Bob Esponja trabalha fazendo hambúrgueres.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-022",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "Em Monstros S.A., o Sulley é um monstro cor-de-rosa.",
+  "verdadeiro": false,
+  "explicacao": "O Sulley é azul, com pintas roxas."
+ },
+ {
+  "id": "vf-infantil-023",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "Na Bela Adormecida, uma fada má lança uma maldição sobre a princesa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-024",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "A Chapeuzinho Vermelho passeia perto da praia.",
+  "verdadeiro": false,
+  "explicacao": "Ela passeia pela floresta, a caminho da casa da vovó."
+ },
+ {
+  "id": "vf-infantil-025",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em Frozen, a rena de Kristoff se chama Sven.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-026",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "A Galinha Pintadinha é uma personagem de músicas infantis.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-027",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "O filme Ratatouille se passa em Roma.",
+  "verdadeiro": false,
+  "explicacao": "A história se passa em Paris."
+ },
+ {
+  "id": "vf-infantil-028",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "A Pequena Sereia tem cabelos azuis.",
+  "verdadeiro": false,
+  "explicacao": "A Ariel tem cabelos ruivos."
+ },
+ {
+  "id": "vf-infantil-029",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "Os Minions são pequenos seres amarelos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-030",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "A Mônica é irmã da Magali.",
+  "verdadeiro": false,
+  "explicacao": "Mônica e Magali são amigas da turma, não irmãs."
+ },
+ {
+  "id": "vf-infantil-031",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em Up, a casa de Carl voa até a América do Sul.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-032",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "A Margarida é a namorada do Mickey Mouse.",
+  "verdadeiro": false,
+  "explicacao": "A namorada do Mickey é a Minnie; a Margarida namora o Pato Donald."
+ },
+ {
+  "id": "vf-infantil-033",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "O Pinóquio foi feito de ferro pelo Gepeto.",
+  "verdadeiro": false,
+  "explicacao": "O Gepeto fez o Pinóquio de madeira."
+ },
+ {
+  "id": "vf-infantil-034",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "Em Peter Pan, o pó de fada ajuda as crianças a voar.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-035",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "Em Carros, o amigo Mate é um carro de corrida.",
+  "verdadeiro": false,
+  "explicacao": "O Mate é um guincho velho e simpático."
+ },
+ {
+  "id": "vf-infantil-036",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em Madagascar, o amigo Marty é uma girafa.",
+  "verdadeiro": false,
+  "explicacao": "O Marty é uma zebra; a girafa é o Melman."
+ },
+ {
+  "id": "vf-infantil-037",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "O Pequeno Príncipe vive no planeta Terra.",
+  "verdadeiro": false,
+  "explicacao": "Ele vive num pequeno asteroide, que se chama B-612."
+ },
+ {
+  "id": "vf-infantil-038",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "Dorothy, de O Mágico de Oz, tem um cachorrinho chamado Totó.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-039",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "Em Alice no País das Maravilhas, existe uma Rainha de Copas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-040",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "Em Moana, a história se passa nas ilhas do Oceano Pacífico.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-041",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "No conto João e o Pé de Feijão, o pé de feijão leva ao fundo do mar.",
+  "verdadeiro": false,
+  "explicacao": "O pé de feijão cresce até o céu, onde fica o castelo de um gigante."
+ },
+ {
+  "id": "vf-infantil-042",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "No Sítio do Picapau Amarelo, Narizinho é neta de Dona Benta.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-043",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em Aladdin, a princesa Jasmine tem um tigre de estimação.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-044",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "A Violeta, de Os Incríveis, consegue ficar invisível.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-045",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "Em Peter Pan, o Capitão Gancho é grande amigo de Peter.",
+  "verdadeiro": false,
+  "explicacao": "O Capitão Gancho é o maior inimigo de Peter Pan."
+ },
+ {
+  "id": "vf-infantil-046",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "Em A Bela e a Fera, a Fera volta a ser um príncipe no final.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-047",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "O Capitão Gancho tem um gancho no lugar de uma perna.",
+  "verdadeiro": false,
+  "explicacao": "O gancho dele fica no lugar de uma das mãos."
+ },
+ {
+  "id": "vf-infantil-048",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "Em Os Incríveis, a família é formada por vilões.",
+  "verdadeiro": false,
+  "explicacao": "A família é formada por super-heróis."
+ },
+ {
+  "id": "vf-infantil-049",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "A Minnie usa um laço na cabeça.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-050",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "facil",
+  "afirmacao": "O Bob Esponja usa calças quadradas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-051",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Em suaíli, Simba significa leão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-052",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Hakuna Matata é uma expressão em japonês.",
+  "verdadeiro": false,
+  "explicacao": "É uma expressão em suaíli, língua africana."
+ },
+ {
+  "id": "vf-infantil-053",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Gepeto, o criador do Pinóquio, é sapateiro.",
+  "verdadeiro": false,
+  "explicacao": "Gepeto é marceneiro, fabricante de bonecos de madeira."
+ },
+ {
+  "id": "vf-infantil-054",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Procurando Nemo, a mãe do peixe-palhaço some logo no começo do filme.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-055",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Ursinho Pooh foi inspirado no ursinho de pelúcia do filho do autor.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-056",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Mickey Mouse foi o primeiro personagem criado por Walt Disney.",
+  "verdadeiro": false,
+  "explicacao": "Antes dele veio Oswald, o Coelho Sortudo."
+ },
+ {
+  "id": "vf-infantil-057",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Toy Story 3 ganhou o Oscar de melhor animação.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-058",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Mauricio de Sousa começou publicando as tirinhas do Bidu e do Franjinha em jornal.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-059",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Moana, a avó Tala reaparece como uma arraia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-060",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Corcunda de Notre Dame se passa na cidade de Londres.",
+  "verdadeiro": false,
+  "explicacao": "A história se passa em Paris."
+ },
+ {
+  "id": "vf-infantil-061",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Branca de Neve e os Sete Anões foi o primeiro longa de animação da Disney.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-062",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "O Sítio do Picapau Amarelo foi escrito por Ziraldo.",
+  "verdadeiro": false,
+  "explicacao": "O criador do Sítio foi Monteiro Lobato."
+ },
+ {
+  "id": "vf-infantil-063",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "O Castelo Rá-Tim-Bum foi exibido pela TV Cultura.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-064",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Pateta é um cachorro e o Pluto é um gato.",
+  "verdadeiro": false,
+  "explicacao": "Os dois são cachorros."
+ },
+ {
+  "id": "vf-infantil-065",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "O nome completo do Woody, de Toy Story, é Woody Pride.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-066",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Os Flintstones foi a primeira série animada exibida em horário nobre nos Estados Unidos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-067",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "O filme Shrek é baseado em um livro ilustrado de William Steig.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-068",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Mulan é filha do imperador da China.",
+  "verdadeiro": false,
+  "explicacao": "Mulan é filha de um guerreiro, e não da realeza."
+ },
+ {
+  "id": "vf-infantil-069",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "A bruxa Cuca, do Sítio do Picapau Amarelo, vem de um conto dos irmãos Grimm.",
+  "verdadeiro": false,
+  "explicacao": "A Cuca foi criada por Monteiro Lobato."
+ },
+ {
+  "id": "vf-infantil-070",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Pequena Sereia foi a primeira princesa da Disney.",
+  "verdadeiro": false,
+  "explicacao": "A primeira foi a Branca de Neve."
+ },
+ {
+  "id": "vf-infantil-071",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "A Vila Sésamo estreou no Brasil nos anos 1970.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-072",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "O gato Garfield foi criado por Jim Davis.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-073",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Frozen é inspirado em um conto de Hans Christian Andersen chamado A Rainha da Neve.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-074",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "O Rei Leão é um filme da Pixar.",
+  "verdadeiro": false,
+  "explicacao": "O filme é da Disney."
+ },
+ {
+  "id": "vf-infantil-075",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "O filme Coco, da Pixar, se passa no Brasil.",
+  "verdadeiro": false,
+  "explicacao": "A história se passa no México."
+ },
+ {
+  "id": "vf-infantil-076",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "O filme Bambi foi lançado em 1942.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-077",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Cinderela, de 1950, foi o primeiro longa de animação da Disney.",
+  "verdadeiro": false,
+  "explicacao": "O primeiro foi Branca de Neve e os Sete Anões, de 1937."
+ },
+ {
+  "id": "vf-infantil-078",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Na Bela Adormecida, a vilã Malévola se transforma em um tigre.",
+  "verdadeiro": false,
+  "explicacao": "Ela se transforma em um dragão."
+ },
+ {
+  "id": "vf-infantil-079",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Livro da Selva, de 1967, foi o último longa de animação em que Walt Disney trabalhou.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-080",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Turma do Balão Mágico era exibida pela Globo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-081",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Aladdin, da Disney, foi inspirado em um conto de Hans Christian Andersen.",
+  "verdadeiro": false,
+  "explicacao": "A história vem de As Mil e Uma Noites."
+ },
+ {
+  "id": "vf-infantil-082",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "O programa infantil Cocoricó era exibido pela TV Cultura.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-083",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em O Rei Leão, Scar é o pai de Simba.",
+  "verdadeiro": false,
+  "explicacao": "Scar é o tio de Simba; o pai é Mufasa."
+ },
+ {
+  "id": "vf-infantil-084",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em Frozen, é a Anna quem tem o poder de criar gelo.",
+  "verdadeiro": false,
+  "explicacao": "Quem tem o poder do gelo é a Elsa."
+ },
+ {
+  "id": "vf-infantil-085",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Max é o filho do Pateta.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-086",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Rafiki, o sábio de O Rei Leão, é um mandril.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-087",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Zé Carioca estreou num filme da Disney lançado em 1942.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-088",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Tom e Jerry ganharam sete Oscars de melhor curta de animação.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-089",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Manda-Chuva e sua turma foram criados pelos estúdios Disney.",
+  "verdadeiro": false,
+  "explicacao": "Foram criados pela Hanna-Barbera."
+ },
+ {
+  "id": "vf-infantil-090",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Pernalonga foi criado pelo estúdio Hanna-Barbera.",
+  "verdadeiro": false,
+  "explicacao": "Ele é dos Looney Tunes, da Warner Bros."
+ },
+ {
+  "id": "vf-infantil-091",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Hora de Aventura foi criado por Genndy Tartakovsky.",
+  "verdadeiro": false,
+  "explicacao": "O criador é Pendleton Ward. Tartakovsky criou Dexter e Samurai Jack."
+ },
+ {
+  "id": "vf-infantil-092",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Corrida Maluca, o cachorro Mutley ri baixinho das trapalhadas do dono.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-093",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "O Piteco, da Turma da Mônica, vive na Idade da Pedra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-094",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "O Franjinha é o inventor da Turma da Mônica.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-095",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Scooby-Doo foi criado pela Hanna-Barbera.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-096",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "O Gaguinho, dos Looney Tunes, é um cachorro.",
+  "verdadeiro": false,
+  "explicacao": "O Gaguinho é um porquinho."
+ },
+ {
+  "id": "vf-infantil-097",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "O Taz, o Diabo da Tasmânia, é um personagem da Disney.",
+  "verdadeiro": false,
+  "explicacao": "Ele faz parte dos Looney Tunes, da Warner Bros."
+ },
+ {
+  "id": "vf-infantil-098",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Frozen, foi Anna quem criou o boneco de neve Olaf.",
+  "verdadeiro": false,
+  "explicacao": "Foi Elsa quem criou Olaf, com seus poderes de gelo."
+ },
+ {
+  "id": "vf-infantil-099",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Shrek, a música All Star, do Smash Mouth, toca na abertura do filme.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-100",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Meu Malvado Favorito, quem rouba a Pirâmide de Gizé é o rival Vector.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-101",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Capitão Gancho foi criado pela Disney para o filme Peter Pan.",
+  "verdadeiro": false,
+  "explicacao": "O Capitão Gancho foi criado por J. M. Barrie, autor de Peter Pan."
+ },
+ {
+  "id": "vf-infantil-102",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Moana, o semideus Maui consegue se transformar em animais.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-103",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Em A Bela e a Fera, o candelabro falante se chama Lumière.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-104",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em Encanto, Mirabel é a única da família Madrigal sem um dom especial.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-105",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em Kung Fu Panda, Po foi criado por um pai adotivo que é um ganso.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-106",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em Meu Malvado Favorito, Gru adota três meninas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-107",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "No Aranhaverso, o Rei do Crime é o Duende Verde.",
+  "verdadeiro": false,
+  "explicacao": "O vilão é Wilson Fisk, o Rei do Crime."
+ },
+ {
+  "id": "vf-infantil-108",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em Kung Fu Panda, o Mestre Shifu é um panda gigante.",
+  "verdadeiro": false,
+  "explicacao": "Shifu é um panda-vermelho."
+ }
 ]

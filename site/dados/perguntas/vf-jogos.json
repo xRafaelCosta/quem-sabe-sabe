@@ -3,7 +3,7 @@
   "id": "vf-jogos-001",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "As peças do Tetris são formadas por quatro quadradinhos.",
   "verdadeiro": true
  },
@@ -29,7 +29,7 @@
   "id": "vf-jogos-004",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "A Triforce, de Zelda, é formada por três triângulos.",
   "verdadeiro": true
  },
@@ -45,7 +45,7 @@
   "id": "vf-jogos-006",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Game Boy original tinha tela colorida.",
   "verdadeiro": false,
   "explicacao": "A tela era em tons de verde. O colorido veio com o Game Boy Color."
@@ -71,7 +71,7 @@
   "id": "vf-jogos-009",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Nintendo Switch funciona na TV e também como portátil.",
   "verdadeiro": true
  },
@@ -79,7 +79,7 @@
   "id": "vf-jogos-010",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Sonic é o mascote da Nintendo.",
   "verdadeiro": false,
   "explicacao": "O Sonic é o mascote da Sega."
@@ -97,7 +97,7 @@
   "id": "vf-jogos-012",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O Game Boy Advance foi lançado depois do Game Boy Color.",
   "verdadeiro": true
  },
@@ -105,7 +105,7 @@
   "id": "vf-jogos-013",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O Pac-Man foi criado pelo japonês Toru Iwatani.",
   "verdadeiro": true
  },
@@ -122,7 +122,7 @@
   "id": "vf-jogos-015",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "No xadrez, o rei é capturado e retirado do tabuleiro.",
   "verdadeiro": false,
   "explicacao": "A partida termina em xeque-mate. O rei nunca é capturado."
@@ -131,7 +131,7 @@
   "id": "vf-jogos-016",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "Cloud é o protagonista de Final Fantasy VII.",
   "verdadeiro": true
  },
@@ -165,7 +165,7 @@
   "id": "vf-jogos-020",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Em Fortnite, os jogadores podem construir estruturas.",
   "verdadeiro": true
  },
@@ -173,7 +173,7 @@
   "id": "vf-jogos-021",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Pokémon Go usa realidade aumentada na tela do celular.",
   "verdadeiro": true
  },
@@ -199,7 +199,7 @@
   "id": "vf-jogos-024",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Super Nintendo foi lançado depois do Nintendinho.",
   "verdadeiro": true
  },
@@ -207,7 +207,7 @@
   "id": "vf-jogos-025",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "Toad é um personagem cogumelo do universo do Mario.",
   "verdadeiro": true
  },
@@ -215,7 +215,7 @@
   "id": "vf-jogos-026",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O jogo de damas brasileiro é jogado em um tabuleiro de cem casas.",
   "verdadeiro": false,
   "explicacao": "O tabuleiro do padrão brasileiro tem 64 casas."
@@ -249,7 +249,7 @@
   "id": "vf-jogos-030",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O Master System foi um console da Nintendo.",
   "verdadeiro": false,
   "explicacao": "O Master System foi lançado pela Sega."
@@ -258,7 +258,7 @@
   "id": "vf-jogos-031",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "No Minecraft, o Creeper é um monstro que solta fogo pela boca.",
   "verdadeiro": false,
   "explicacao": "O Creeper se aproxima do jogador e explode."
@@ -275,7 +275,7 @@
   "id": "vf-jogos-033",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O cubo mágico tradicional tem seis cores.",
   "verdadeiro": true
  },
@@ -309,7 +309,7 @@
   "id": "vf-jogos-037",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O jogo de damas é jogado nas casas escuras do tabuleiro.",
   "verdadeiro": true
  },
@@ -317,7 +317,7 @@
   "id": "vf-jogos-038",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Tetris foi criado pela primeira vez em 2001.",
   "verdadeiro": false,
   "explicacao": "O Tetris foi criado em 1984, na União Soviética."
@@ -326,7 +326,7 @@
   "id": "vf-jogos-039",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O primeiro PlayStation usava cartuchos em vez de discos.",
   "verdadeiro": false,
   "explicacao": "O primeiro PlayStation usava CD-ROM."
@@ -335,7 +335,7 @@
   "id": "vf-jogos-040",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "No jogo War, as batalhas são decididas com dados.",
   "verdadeiro": true
  },
@@ -369,7 +369,7 @@
   "id": "vf-jogos-044",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O UNO tem cartas de quatro cores.",
   "verdadeiro": true
  },
@@ -377,7 +377,7 @@
   "id": "vf-jogos-045",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "No Lig 4, vence quem alinha quatro peças da mesma cor.",
   "verdadeiro": true
  },
@@ -385,7 +385,7 @@
   "id": "vf-jogos-046",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O Nintendo 64 foi lançado antes do Super Nintendo.",
   "verdadeiro": false,
   "explicacao": "O Super Nintendo veio primeiro. O Nintendo 64 saiu em 1996."
@@ -403,7 +403,7 @@
   "id": "vf-jogos-048",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "A Sega fabricou o console Saturn.",
   "verdadeiro": true
  },
@@ -411,7 +411,7 @@
   "id": "vf-jogos-049",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O PlayStation 3 lia discos Blu-ray.",
   "verdadeiro": true
  },
@@ -419,9 +419,477 @@
   "id": "vf-jogos-050",
   "tipo": "vf",
   "categoria": "jogos",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O jogo Fortnite foi criado pela Nintendo.",
   "verdadeiro": false,
   "explicacao": "O Fortnite foi criado pela Epic Games."
+ },
+ {
+  "id": "vf-jogos-051",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O nome Pac-Man vem de \"paku paku\", o som de abrir e fechar a boca em japonês.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-052",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O criador do Game Boy foi Gunpei Yokoi.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-053",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O controle do primeiro PlayStation, de 1994, não tinha direcionais analógicos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-054",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Dreamcast, da Sega, vinha com modem para jogar online.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-055",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O criador do Minecraft é de nacionalidade sueca.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-056",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O xadrez moderno descende de um jogo indiano antigo, o chaturanga.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-057",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O dominó duplo-nove tem 55 peças.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-058",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O jogo Go surgiu na China há milhares de anos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-059",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "A Sega deixou de fabricar consoles depois do Dreamcast.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-060",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Crash Bandicoot foi criado pelo estúdio Naughty Dog.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-061",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O jogo Halo foi anunciado, no início, também para computadores Mac.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-062",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "No pôquer tradicional, um full house vence um flush.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-063",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Flappy Bird foi retirado das lojas pelo próprio criador.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-064",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Angry Birds foi criado por uma empresa finlandesa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-065",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Donkey Kong Country foi desenvolvido pela Rare, empresa britânica.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-066",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Game Boy Advance era um console portátil de 32 bits.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-067",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "A série Final Fantasy recebeu esse nome porque seu criador achava que seria seu último jogo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-068",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "No jogo de damas brasileiro, a peça comum também pode capturar para trás.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-069",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "Uma torre de Jenga começa com 54 blocos de madeira.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-070",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Tetris foi criado por um programador japonês.",
+  "verdadeiro": false,
+  "explicacao": "Foi criado por Alexey Pajitnov, na União Soviética."
+ },
+ {
+  "id": "vf-jogos-071",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro PlayStation foi lançado antes do Super Nintendo.",
+  "verdadeiro": false,
+  "explicacao": "O Super Nintendo saiu em 1990; o PlayStation, em 1994."
+ },
+ {
+  "id": "vf-jogos-072",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro Zelda foi lançado para o Super Nintendo.",
+  "verdadeiro": false,
+  "explicacao": "Saiu em 1986, para o Famicom Disk System, antes do Super Nintendo."
+ },
+ {
+  "id": "vf-jogos-073",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Minecraft foi lançado primeiro para consoles de videogame.",
+  "verdadeiro": false,
+  "explicacao": "Começou em 2009 como jogo para computador."
+ },
+ {
+  "id": "vf-jogos-074",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O modo battle royale do Fortnite surgiu antes do PUBG.",
+  "verdadeiro": false,
+  "explicacao": "O PUBG saiu em março de 2017; o modo do Fortnite, em setembro."
+ },
+ {
+  "id": "vf-jogos-075",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O cubo mágico foi criado por um engenheiro japonês.",
+  "verdadeiro": false,
+  "explicacao": "Foi criado pelo húngaro Ernő Rubik, em 1974."
+ },
+ {
+  "id": "vf-jogos-076",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Sonic estreou no Super Nintendo.",
+  "verdadeiro": false,
+  "explicacao": "O Sonic estreou no Mega Drive, da Sega, em 1991."
+ },
+ {
+  "id": "vf-jogos-077",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "A Atari foi fundada no Japão.",
+  "verdadeiro": false,
+  "explicacao": "A Atari foi fundada nos Estados Unidos, em 1972."
+ },
+ {
+  "id": "vf-jogos-078",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Scrabble foi criado por Charles Darrow.",
+  "verdadeiro": false,
+  "explicacao": "Charles Darrow é ligado ao Monopoly; o Scrabble é de Alfred Butts."
+ },
+ {
+  "id": "vf-jogos-079",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Candy Crush Saga foi criado pela Supercell.",
+  "verdadeiro": false,
+  "explicacao": "Foi criado pela King, da Suécia."
+ },
+ {
+  "id": "vf-jogos-080",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Tamagotchi foi lançado pela Nintendo.",
+  "verdadeiro": false,
+  "explicacao": "O Tamagotchi é da Bandai, lançado em 1996."
+ },
+ {
+  "id": "vf-jogos-081",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "A série Dragon Quest é da Sega.",
+  "verdadeiro": false,
+  "explicacao": "Dragon Quest foi criada pela Enix, hoje parte da Square Enix."
+ },
+ {
+  "id": "vf-jogos-082",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Dreamcast foi lançado depois do PlayStation 2.",
+  "verdadeiro": false,
+  "explicacao": "O Dreamcast saiu em 1998; o PlayStation 2, em 2000."
+ },
+ {
+  "id": "vf-jogos-083",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "Wario é o irmão gêmeo do Mario.",
+  "verdadeiro": false,
+  "explicacao": "Wario é um rival do Mario; o nome mistura \"mau\" e Mario."
+ },
+ {
+  "id": "vf-jogos-084",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "A série Final Fantasy foi criada pela Capcom.",
+  "verdadeiro": false,
+  "explicacao": "Foi criada pela Square, hoje Square Enix."
+ },
+ {
+  "id": "vf-jogos-085",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Game Boy foi lançado antes do Atari 2600.",
+  "verdadeiro": false,
+  "explicacao": "O Atari 2600 saiu em 1977; o Game Boy, em 1989."
+ },
+ {
+  "id": "vf-jogos-086",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Xbox original foi lançado antes do PlayStation 2.",
+  "verdadeiro": false,
+  "explicacao": "O PlayStation 2 saiu em 2000; o Xbox, em 2001."
+ },
+ {
+  "id": "vf-jogos-087",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Wii foi lançado antes do Xbox 360.",
+  "verdadeiro": false,
+  "explicacao": "O Xbox 360 saiu em 2005; o Wii, em 2006."
+ },
+ {
+  "id": "vf-jogos-088",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "A série Metal Gear Solid é da Capcom.",
+  "verdadeiro": false,
+  "explicacao": "Metal Gear Solid é da Konami."
+ },
+ {
+  "id": "vf-jogos-089",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Master System foi lançado depois do Super Nintendo.",
+  "verdadeiro": false,
+  "explicacao": "O Master System é de 1985; o Super Nintendo, de 1990."
+ },
+ {
+  "id": "vf-jogos-090",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Tetris foi criado na antiga União Soviética.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-091",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Super Mario Bros. original saiu em 1985, no Japão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-092",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Mortal Kombat chegou aos fliperamas em 1992.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-093",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Fortnite é gratuito para jogar.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-094",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Nintendo Switch 2 foi lançado em 2025.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-095",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Kinect lia os movimentos do corpo no Xbox 360.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-096",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "A série Resident Evil é da Capcom.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-097",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Pac-Man foi criado pela Nintendo.",
+  "verdadeiro": false,
+  "explicacao": "O Pac-Man foi criado pela Namco, do Japão."
+ },
+ {
+  "id": "vf-jogos-098",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Nintendo 64 usava CDs como mídia dos jogos.",
+  "verdadeiro": false,
+  "explicacao": "O Nintendo 64 usava cartuchos."
+ },
+ {
+  "id": "vf-jogos-099",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O jogo Gran Turismo é exclusivo do Xbox.",
+  "verdadeiro": false,
+  "explicacao": "Gran Turismo é uma série do PlayStation."
+ },
+ {
+  "id": "vf-jogos-100",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Mega Drive era um console de 32 bits.",
+  "verdadeiro": false,
+  "explicacao": "O Mega Drive era de 16 bits."
+ },
+ {
+  "id": "vf-jogos-101",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O jogo Overwatch foi criado pela Riot Games.",
+  "verdadeiro": false,
+  "explicacao": "Foi criado pela Blizzard; a Riot criou League of Legends."
+ },
+ {
+  "id": "vf-jogos-102",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Pikachu é um Pokémon do tipo fogo.",
+  "verdadeiro": false,
+  "explicacao": "O Pikachu é do tipo elétrico."
+ },
+ {
+  "id": "vf-jogos-103",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "No xadrez, a rainha pode pular outras peças.",
+  "verdadeiro": false,
+  "explicacao": "Só o cavalo pula outras peças no xadrez."
+ },
+ {
+  "id": "vf-jogos-104",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O protagonista da série Zelda se chama Zelda.",
+  "verdadeiro": false,
+  "explicacao": "O protagonista é Link; Zelda é a princesa."
+ },
+ {
+  "id": "vf-jogos-105",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "A série Silent Hill foi criada pela Konami.",
+  "verdadeiro": true
  }
 ]

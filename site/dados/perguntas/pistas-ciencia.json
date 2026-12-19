@@ -47,7 +47,7 @@
     "id": "tp-ciencia-004",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Coisa",
     "pistas": [
       "Quadro de química",
@@ -75,7 +75,7 @@
     "id": "tp-ciencia-006",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Lugar",
     "pistas": [
       "Supercontinente",
@@ -119,7 +119,7 @@
     "id": "tp-ciencia-009",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Coisa",
     "pistas": [
       "Aquecimento do planeta",
@@ -133,7 +133,7 @@
     "id": "tp-ciencia-010",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Coisa",
     "pistas": [
       "Origem do universo",
@@ -147,7 +147,7 @@
     "id": "tp-ciencia-011",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "dificil",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Antigo nono planeta",
@@ -163,7 +163,7 @@
     "id": "tp-ciencia-012",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Animal",
     "pistas": [
       "Animal marinho",
@@ -191,7 +191,7 @@
     "id": "tp-ciencia-014",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Aplicada com agulha",
@@ -219,7 +219,7 @@
     "id": "tp-ciencia-016",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Coisa",
     "pistas": [
       "Célula",
@@ -306,7 +306,7 @@
     "id": "tp-ciencia-022",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Animal",
     "pistas": [
       "Vive no deserto",
@@ -334,7 +334,7 @@
     "id": "tp-ciencia-024",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Animal",
     "pistas": [
       "Dorme muito",
@@ -350,7 +350,7 @@
     "id": "tp-ciencia-025",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Animal",
     "pistas": [
       "Mamífero voador",
@@ -378,7 +378,7 @@
     "id": "tp-ciencia-027",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Planta",
@@ -392,7 +392,7 @@
     "id": "tp-ciencia-028",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Planta",
@@ -406,7 +406,7 @@
     "id": "tp-ciencia-029",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Planeta",
@@ -462,7 +462,7 @@
     "id": "tp-ciencia-033",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Animal",
     "pistas": [
       "Vive na China",
@@ -478,7 +478,7 @@
     "id": "tp-ciencia-034",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Palavra japonesa",
@@ -580,7 +580,7 @@
     "id": "tp-ciencia-041",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Molécula",
@@ -610,7 +610,7 @@
     "id": "tp-ciencia-043",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Coisa",
     "pistas": [
       "Parte da célula",
@@ -624,7 +624,7 @@
     "id": "tp-ciencia-044",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Animal",
     "pistas": [
       "Marsupial",
@@ -694,7 +694,7 @@
     "id": "tp-ciencia-049",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Animal",
     "pistas": [
       "Mamífero",
@@ -708,7 +708,7 @@
     "id": "tp-ciencia-050",
     "tipo": "pistas",
     "categoria": "ciencia",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Animal",
     "pistas": [
       "Mamífero marinho",

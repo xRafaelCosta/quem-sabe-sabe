@@ -3,7 +3,7 @@
   "id": "vf-musica-001",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Renato Russo era o vocalista do Capital Inicial.",
   "verdadeiro": false,
   "explicacao": "Renato Russo era o vocalista da Legião Urbana."
@@ -12,7 +12,7 @@
   "id": "vf-musica-002",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O contrabaixo é o maior instrumento de cordas de uma orquestra.",
   "verdadeiro": true
  },
@@ -20,7 +20,7 @@
   "id": "vf-musica-003",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "Noel Rosa é lembrado como um grande sambista de Vila Isabel.",
   "verdadeiro": true
  },
@@ -53,7 +53,7 @@
   "id": "vf-musica-007",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "facil",
   "afirmacao": "A capa do álbum Abbey Road, dos Beatles, mostra a banda atravessando uma faixa de pedestres.",
   "verdadeiro": true
  },
@@ -61,7 +61,7 @@
   "id": "vf-musica-008",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "facil",
   "afirmacao": "Paul McCartney tocava baixo nos Beatles.",
   "verdadeiro": true
  },
@@ -86,7 +86,7 @@
   "id": "vf-musica-011",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "John Williams compôs a trilha sonora de Star Wars.",
   "verdadeiro": true
  },
@@ -94,7 +94,7 @@
   "id": "vf-musica-012",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A bossa nova nasceu em São Paulo.",
   "verdadeiro": false,
   "explicacao": "A bossa nova nasceu no Rio de Janeiro."
@@ -112,7 +112,7 @@
   "id": "vf-musica-014",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "A ópera Carmen se passa na Espanha.",
   "verdadeiro": true,
   "explicacao": "A história acontece em Sevilha."
@@ -130,7 +130,7 @@
   "id": "vf-musica-016",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Metallica é uma banda inglesa.",
   "verdadeiro": false,
   "explicacao": "O Metallica é americano."
@@ -139,7 +139,7 @@
   "id": "vf-musica-017",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "Os Bee Gees eram um trio de irmãos.",
   "verdadeiro": true
  },
@@ -164,7 +164,7 @@
   "id": "vf-musica-020",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Chico Buarque também é escritor.",
   "verdadeiro": true,
   "explicacao": "Ele publicou romances, como Budapeste."
@@ -190,7 +190,7 @@
   "id": "vf-musica-023",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Iron Maiden é uma banda americana.",
   "verdadeiro": false,
   "explicacao": "O Iron Maiden é inglês."
@@ -217,7 +217,7 @@
   "id": "vf-musica-026",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "Adoniran Barbosa ficou famoso por sambas que falam de São Paulo.",
   "verdadeiro": true
  },
@@ -225,7 +225,7 @@
   "id": "vf-musica-027",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Chico Buarque nasceu na Bahia.",
   "verdadeiro": false,
   "explicacao": "Chico Buarque nasceu no Rio de Janeiro."
@@ -234,7 +234,7 @@
   "id": "vf-musica-028",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A voz de soprano é mais grave que a de barítono.",
   "verdadeiro": false,
   "explicacao": "O soprano é uma voz aguda; o barítono é grave."
@@ -277,7 +277,7 @@
   "id": "vf-musica-033",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Johann Sebastian Bach nasceu na Itália.",
   "verdadeiro": false,
   "explicacao": "Bach nasceu na Alemanha."
@@ -294,7 +294,7 @@
   "id": "vf-musica-035",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O cantor Elton John é americano.",
   "verdadeiro": false,
   "explicacao": "Elton John é inglês."
@@ -303,7 +303,7 @@
   "id": "vf-musica-036",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "A cantora Celine Dion é americana.",
   "verdadeiro": false,
   "explicacao": "Celine Dion é canadense."
@@ -312,7 +312,7 @@
   "id": "vf-musica-037",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O cantor Justin Bieber é inglês.",
   "verdadeiro": false,
   "explicacao": "Justin Bieber é canadense."
@@ -321,7 +321,7 @@
   "id": "vf-musica-038",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Tim Maia era gaúcho.",
   "verdadeiro": false,
   "explicacao": "Tim Maia nasceu no Rio de Janeiro."
@@ -339,7 +339,7 @@
   "id": "vf-musica-040",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "Dorival Caymmi ficou famoso por canções sobre o mar da Bahia.",
   "verdadeiro": true
  },
@@ -381,7 +381,7 @@
   "id": "vf-musica-045",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Roberto Carlos nasceu em Salvador.",
   "verdadeiro": false,
   "explicacao": "Roberto Carlos nasceu em Cachoeiro de Itapemirim, no Espírito Santo."
@@ -390,7 +390,7 @@
   "id": "vf-musica-046",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O jazz nasceu entre a comunidade negra dos Estados Unidos.",
   "verdadeiro": true
  },
@@ -423,7 +423,7 @@
   "id": "vf-musica-050",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A Quinta Sinfonia de Beethoven começa com quatro notas famosas.",
   "verdadeiro": true
  },
@@ -431,7 +431,7 @@
   "id": "vf-musica-051",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O pagode é um estilo derivado do samba.",
   "verdadeiro": true
  },
@@ -456,7 +456,7 @@
   "id": "vf-musica-054",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Mozart compôs a Nona Sinfonia, com o Hino à Alegria.",
   "verdadeiro": false,
   "explicacao": "A Nona Sinfonia é de Beethoven."
@@ -508,9 +508,477 @@
   "id": "vf-musica-060",
   "tipo": "vf",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Mozart começou a compor ainda criança.",
   "verdadeiro": true,
   "explicacao": "Ele compôs suas primeiras peças por volta dos cinco anos."
+ },
+ {
+  "id": "vf-musica-061",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "A viola de orquestra é maior e mais grave que o violoncelo.",
+  "verdadeiro": false,
+  "explicacao": "A viola é um pouco maior que o violino, mas menor e mais aguda que o violoncelo."
+ },
+ {
+  "id": "vf-musica-062",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Tom Jobim nasceu em São Paulo.",
+  "verdadeiro": false,
+  "explicacao": "Tom Jobim nasceu no Rio de Janeiro."
+ },
+ {
+  "id": "vf-musica-063",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O trombone é um instrumento de palheta.",
+  "verdadeiro": false,
+  "explicacao": "O trombone é um instrumento de metal, tocado com bocal."
+ },
+ {
+  "id": "vf-musica-064",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Um quarteto de cordas tem dois violinos, uma viola e um violoncelo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-065",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O saxofone é classificado como instrumento de madeira, mesmo sendo feito de metal.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-066",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O álbum Abbey Road, dos Beatles, foi gravado em estúdios de Liverpool.",
+  "verdadeiro": false,
+  "explicacao": "Foi gravado em Londres, nos estúdios que deram nome ao disco."
+ },
+ {
+  "id": "vf-musica-067",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Celine Dion venceu o Eurovision, em 1988, representando a Suíça.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-068",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Elvis Presley gravou seus primeiros discos na Sun Records, em Memphis.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-069",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Kurt Cobain tocava bateria no Nirvana.",
+  "verdadeiro": false,
+  "explicacao": "Kurt Cobain era vocalista e guitarrista. A bateria era de Dave Grohl."
+ },
+ {
+  "id": "vf-musica-070",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "A cantora Edith Piaf era italiana.",
+  "verdadeiro": false,
+  "explicacao": "Edith Piaf era francesa."
+ },
+ {
+  "id": "vf-musica-071",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O piano foi inventado na Itália, por Bartolomeo Cristofori, por volta de 1700.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-072",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "As Quatro Estações, de Vivaldi, são quatro concertos, um para cada estação do ano.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-073",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O acorde de Dó maior é formado pelas notas Dó, Mi e Sol.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-074",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Uma semínima dura mais tempo que uma mínima.",
+  "verdadeiro": false,
+  "explicacao": "A mínima dura o dobro da semínima."
+ },
+ {
+  "id": "vf-musica-075",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Bach compôs a ópera A Flauta Mágica.",
+  "verdadeiro": false,
+  "explicacao": "A Flauta Mágica é uma ópera de Mozart."
+ },
+ {
+  "id": "vf-musica-076",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O violoncelo é tocado de pé, apoiado no ombro.",
+  "verdadeiro": false,
+  "explicacao": "O violoncelo é tocado sentado, apoiado no chão por uma ponta."
+ },
+ {
+  "id": "vf-musica-077",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O fagote é um instrumento de palheta dupla.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-078",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Os violinos Stradivarius levam o nome de uma família de Cremona, na Itália.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-079",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Beethoven estava quase totalmente surdo quando estreou a Nona Sinfonia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-080",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Milton Nascimento nasceu no Rio de Janeiro, embora seja associado a Minas Gerais.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-081",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Gilberto Gil foi ministro da Educação do Brasil.",
+  "verdadeiro": false,
+  "explicacao": "Gil foi ministro da Cultura, de 2003 a 2008."
+ },
+ {
+  "id": "vf-musica-082",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O cantor Ed Sheeran é escocês.",
+  "verdadeiro": false,
+  "explicacao": "Ed Sheeran é inglês."
+ },
+ {
+  "id": "vf-musica-083",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Legião Urbana e Capital Inicial surgiram em Brasília.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-084",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O tango nasceu no Chile.",
+  "verdadeiro": false,
+  "explicacao": "O tango nasceu na região do Rio da Prata, entre Argentina e Uruguai."
+ },
+ {
+  "id": "vf-musica-085",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Luiz Gonzaga nasceu em Exu, no sertão de Pernambuco.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-086",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "A Sagração da Primavera, de Stravinsky, causou tumulto na estreia, em Paris, em 1913.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-087",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "A banda Black Sabbath surgiu em Birmingham, na Inglaterra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-088",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O Daft Punk era uma dupla de músicos franceses.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-089",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O rapper Eminem é natural de Nova York.",
+  "verdadeiro": false,
+  "explicacao": "Eminem é de Detroit, em Michigan."
+ },
+ {
+  "id": "vf-musica-090",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O ABBA venceu o Eurovision de 1974 com a canção Waterloo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-091",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "A banda U2 é de Dublin, na Irlanda.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-092",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Jimi Hendrix era canhoto e tocava com a guitarra invertida.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-093",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Bob Marley nasceu na capital jamaicana, Kingston.",
+  "verdadeiro": false,
+  "explicacao": "Ele nasceu em Nine Mile, um vilarejo, e só depois foi viver em Kingston."
+ },
+ {
+  "id": "vf-musica-094",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Chico Buarque ganhou o Prêmio Camões, o maior da língua portuguesa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-095",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Yesterday, Paul McCartney é o único Beatle que toca, acompanhado de um quarteto de cordas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-096",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "A ópera Aida, de Verdi, se passa na Índia.",
+  "verdadeiro": false,
+  "explicacao": "Aida se passa no Egito antigo."
+ },
+ {
+  "id": "vf-musica-097",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O cantor Sting foi baixista e vocalista do U2.",
+  "verdadeiro": false,
+  "explicacao": "Sting foi vocalista e baixista do The Police."
+ },
+ {
+  "id": "vf-musica-098",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Numa orquestra, é o oboé que costuma dar a nota Lá para afinar os demais instrumentos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-099",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "João Gilberto nasceu em Juazeiro, na Bahia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-100",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "A bossa nova surgiu nos anos 1930.",
+  "verdadeiro": false,
+  "explicacao": "A bossa nova surgiu no fim dos anos 1950."
+ },
+ {
+  "id": "vf-musica-101",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "John Lennon nasceu em Londres.",
+  "verdadeiro": false,
+  "explicacao": "Lennon nasceu em Liverpool."
+ },
+ {
+  "id": "vf-musica-102",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "A cantora Cesária Évora, a Diva dos Pés Descalços, era de Angola.",
+  "verdadeiro": false,
+  "explicacao": "Cesária Évora era de Cabo Verde."
+ },
+ {
+  "id": "vf-musica-103",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O Metallica foi formado em Nova York.",
+  "verdadeiro": false,
+  "explicacao": "O Metallica foi formado em Los Angeles, em 1981."
+ },
+ {
+  "id": "vf-musica-104",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Bob Dylan nasceu em Nova York.",
+  "verdadeiro": false,
+  "explicacao": "Dylan nasceu em Duluth, no estado de Minnesota."
+ },
+ {
+  "id": "vf-musica-105",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Ludwig van Beethoven nasceu em Viena.",
+  "verdadeiro": false,
+  "explicacao": "Beethoven nasceu em Bonn, na Alemanha, e depois foi viver em Viena."
+ },
+ {
+  "id": "vf-musica-106",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "A capa do álbum Nevermind, do Nirvana, mostra um bebê debaixo d'água.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-107",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Antonio Vivaldi nasceu em Florença.",
+  "verdadeiro": false,
+  "explicacao": "Vivaldi nasceu em Veneza."
+ },
+ {
+  "id": "vf-musica-108",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O balé O Lago dos Cisnes é de Stravinsky.",
+  "verdadeiro": false,
+  "explicacao": "O Lago dos Cisnes foi composto por Tchaikovsky."
+ },
+ {
+  "id": "vf-musica-109",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "A banda alemã Rammstein canta quase sempre em inglês.",
+  "verdadeiro": false,
+  "explicacao": "A Rammstein canta principalmente em alemão."
+ },
+ {
+  "id": "vf-musica-110",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Adoniran Barbosa nasceu na capital paulista.",
+  "verdadeiro": false,
+  "explicacao": "Adoniran nasceu em Valinhos, no interior de São Paulo."
+ },
+ {
+  "id": "vf-musica-111",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O oboé é um instrumento de metal.",
+  "verdadeiro": false,
+  "explicacao": "O oboé é de madeira e tem palheta dupla."
+ },
+ {
+  "id": "vf-musica-112",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Ô Abre Alas, de Chiquinha Gonzaga, é considerada a primeira marcha de carnaval.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-113",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O metrônomo marca o andamento da música em batidas por minuto.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-114",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O compositor Heitor Villa-Lobos tocava violoncelo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-115",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "A clave de fá é usada para escrever notas agudas, como as do violino.",
+  "verdadeiro": false,
+  "explicacao": "A clave de sol é a das notas agudas. A clave de fá escreve as graves."
  }
 ]

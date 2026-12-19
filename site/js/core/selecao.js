@@ -1,5 +1,5 @@
 // Monta as rodadas da partida a partir do banco, sem repetir pergunta já usada.
-import { RODADAS, DIFICULDADES } from './conteudo.js';
+import { RODADAS, DIFICULDADES, temaDe } from './conteudo.js';
 import { embaralhar, sortear } from './aleatorio.js';
 import { gerarMemoria, gerarConta, gerarBomba } from './gerados.js';
 import { distanciaKm } from './mapa.js';
@@ -9,6 +9,8 @@ import { LIMITES_CONFIG, POR_PESSOA } from './config.js';
 const CICLO_RACIOCINIO = ['logica', 'estimativa', 'conta', 'logica', 'ordenar', 'estimativa', 'memoria'];
 // Balão-Bomba: perguntas na fila de cada balão (sobra: o balão passa por muita gente)
 const FILA_BALAO = 14;
+// Vem pro X1: perguntas no máximo por duelo (melhor de 3, com sobra para quando ninguém acerta)
+export const MAX_PERGUNTAS_X1 = 5;
 
 /**
  * Instância da pergunta como ela vai para a tela. Múltipla e lógica NÃO são
@@ -59,21 +61,45 @@ function gerar(tipo, rng) {
 }
 
 /**
+ * Quanto sai de cada dificuldade (fácil, média, difícil): 25/40/35 na média da partida, que
+ * começa um pouco mais leve e fica um pouco mais difícil até o fim (progresso de 0 a 1).
+ * A Aposta tem a mistura dela, e o Emojinário quase não tem charada difícil (cansa).
+ */
+export function pesosDificuldade(tipoRodada, progresso = 0) {
+  if (tipoRodada === 'aposta') return { facil: 0.25, media: 0.4, dificil: 0.35 };
+  if (tipoRodada === 'emoji') return { facil: 0.45, media: 0.4, dificil: 0.15 };
+  // em média 25% fáceis, 40% médias e 35% difíceis (começa um pouco mais leve)
+  const f = Math.min(Math.max(progresso, 0), 1);
+  return { facil: 0.3 - 0.1 * f, media: 0.4, dificil: 0.3 + 0.1 * f };
+}
+
+/** Sorteia a dificuldade pelos pesos e fica só com as perguntas dela (se não houver, todas). */
+function naDificuldade(lista, pesos, rng) {
+  if (!pesos || !lista.length) return lista;
+  let x = rng() * (pesos.facil + pesos.media + pesos.dificil);
+  let alvo = 'dificil';
+  for (const d of ['facil', 'media']) { if (x < pesos[d]) { alvo = d; break; } x -= pesos[d]; }
+  const daVez = lista.filter((q) => q.dificuldade === alvo);
+  return daVez.length ? daVez : lista;
+}
+
+/**
  * Sorteia uma pergunta do tipo, preferindo: categorias escolhidas e não usadas
  * (nem no histórico, nem nesta partida). Se todas já saíram, volta uma das que saíram
- * há mais tempo (o histórico guarda a ordem: a mais antiga primeiro).
+ * há mais tempo (o histórico guarda a ordem: a mais antiga primeiro). Dentro disso, a
+ * dificuldade segue os pesos.
  */
-function escolher(tipo, porTipo, categorias, historico, usadasAgora, rng) {
+function escolher(tipo, porTipo, categorias, historico, usadasAgora, rng, pesos = null) {
   const todas = porTipo.get(tipo) ?? [];
   const naoUsadaAgora = todas.filter((q) => !usadasAgora.has(q.id));
   const novas = [
-    naoUsadaAgora.filter((q) => categorias.has(q.categoria) && !historico.has(q.id)),
+    naoUsadaAgora.filter((q) => categorias.has(temaDe(q.categoria)) && !historico.has(q.id)),
     naoUsadaAgora.filter((q) => !historico.has(q.id)),
   ].find((t) => t.length);
-  if (novas) return sortear(novas, rng);
-  const velhas = maisAntigas(naoUsadaAgora.filter((q) => categorias.has(q.categoria)), historico)
+  if (novas) return sortear(naDificuldade(novas, pesos, rng), rng);
+  const velhas = maisAntigas(naoUsadaAgora.filter((q) => categorias.has(temaDe(q.categoria))), historico)
     ?? maisAntigas(naoUsadaAgora, historico);
-  return velhas ? sortear(velhas, rng) : null;
+  return velhas ? sortear(naDificuldade(velhas, pesos, rng), rng) : null;
 }
 
 /** O quarto mais antigo do histórico entre as perguntas dadas (ou null se não há nenhuma). */
@@ -123,7 +149,7 @@ function escolherAntesDepois(n, pares, categorias, historico, usadasAgora, rng) 
   const escolhidos = [];
   const livres = () => pares.filter((q) => !usadasAgora.has(q.id));
   const filtros = [
-    (q) => categorias.has(q.categoria) && !historico.has(q.id) && !origens.has(q.origem),
+    (q) => categorias.has(temaDe(q.categoria)) && !historico.has(q.id) && !origens.has(q.origem),
     (q) => !historico.has(q.id) && !origens.has(q.origem),
     (q) => !origens.has(q.origem),
     () => true,
@@ -145,6 +171,9 @@ function escolherAntesDepois(n, pares, categorias, historico, usadasAgora, rng) 
  * Nas Três Pistas são pelo menos 4 duelos (dois jogadores com "1 por pessoa" fariam só 2).
  */
 export function perguntasDaRodada(r, nJogadores = 1) {
+  // Vem pro X1: até MAX_PERGUNTAS_X1 perguntas por duelo, um duelo por dupla
+  // número ímpar: um duelo a mais (a repescagem de quem sobrou)
+  if (r.tipo === 'x1') return Math.min(40, MAX_PERGUNTAS_X1 * Math.max(1, Math.ceil(nJogadores / 2)));
   if (!POR_PESSOA.has(r.tipo)) return r.perguntas;
   const n = Math.max(1, nJogadores);
   let voltas = r.perguntas;
@@ -186,6 +215,10 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
       const dobroB = idx === config.rodadas.length - 1;
       return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: dobroB, perguntas: baloes };
     }
+    // Code BOOM: não usa perguntas; a quantidade configurada é o máximo de turnos
+    if (r.tipo === 'codeboom') {
+      return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: idx === config.rodadas.length - 1, turnos: r.perguntas, perguntas: [{ id: `boom-${idx + 1}`, tipo: 'boom' }] };
+    }
     if (r.tipo === 'antesdepois') {
       const pares = escolherAntesDepois(n, paresAntesDepois(banco), categorias, historico, usadasAgora, rng);
       return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: idx === config.rodadas.length - 1, perguntas: pares };
@@ -198,11 +231,12 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
       tipos = Array(n).fill(RODADAS[r.tipo].tipos[0]);
     }
     const perguntas = [];
-    for (const tipo of tipos) {
+    for (const [k, tipo] of tipos.entries()) {
       let q = null;
       if (tipo === 'memoria' || tipo === 'conta') q = gerar(tipo, rng);
       else {
-        q = escolher(tipo, porTipo, categorias, historico, usadasAgora, rng);
+        const progresso = (idx + k / tipos.length) / Math.max(1, config.rodadas.length);
+        q = escolher(tipo, porTipo, categorias, historico, usadasAgora, rng, pesosDificuldade(r.tipo, progresso));
         if (q) usadasAgora.add(q.id);
         else if (r.tipo === 'raciocinio') q = gerar('memoria', rng);
       }
@@ -215,7 +249,73 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
     const dobro = idx === config.rodadas.length - 1 && r.tipo !== 'aposta';
     return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro, perguntas };
   }).filter((r) => r.perguntas.length);
+  sortearMiniGames(rodadas, rng, config.miniGames, nJogadores);
   return { rodadas, usadas: [...usadasAgora].filter((id) => !reservadasBomba.has(id)) };
+}
+
+// Mini-games: surpresas dentro das rodadas. Os de múltipla escolha só entram nas rodadas de
+// Múltipla escolha (nunca na primeira pergunta da rodada), no máximo um por pergunta e em no
+// máximo metade das perguntas de cada rodada. A Frase de Ouro é do Verdadeiro ou Falso e o
+// Emoji Relâmpago, do Emojinário.
+export const CHANCE_PRIMEIRO_LEVA = 0.5;
+
+/** Marcas de mini-game nas perguntas de múltipla escolha. */
+export const MINI_MULTIPLA = ['primeiroLeva', 'sumindo', 'relampago', 'cegas', 'equipes', 'derruba', 'coringa', 'escudo', 'dueloSurpresa'];
+
+/** Rodadas em que alguém pode perder pontos (o Escudo só serve antes de uma delas). */
+const RODADAS_COM_PERDA = new Set(['campainha', 'bomba', 'ladrao', 'aposta']);
+
+export const temMiniGame = (q) => MINI_MULTIPLA.some((m) => q[m]);
+
+export function sortearMiniGames(rodadas, rng, ligado = true, nJogadores = 1) {
+  if (ligado === false) return;
+  const total = rodadas.length;
+  const vagasDe = (r) => (r.tipo === 'multipla'
+    ? r.perguntas.filter((q, i) => q.tipo === 'multipla' && (i > 0 || r.perguntas.length === 1)) : []);
+  const usados = new Map();
+  const cabe = (r) => (usados.get(r) ?? 0) < Math.ceil(r.perguntas.length / 2);
+  const chance = (x) => rng() < x;
+  function marcar(marca, { rodada = () => true, pergunta = () => true, preferir = null } = {}) {
+    const vagas = [];
+    rodadas.forEach((r, idx) => {
+      if (!rodada(r, idx) || !cabe(r)) return;
+      for (const q of vagasDe(r)) if (!temMiniGame(q) && pergunta(q)) vagas.push([r, q]);
+    });
+    if (!vagas.length) return false;
+    const melhores = preferir ? vagas.filter(([, q]) => preferir(q)) : [];
+    const [r, q] = sortear(melhores.length ? melhores : vagas, rng);
+    q[marca] = true;
+    usados.set(r, (usados.get(r) ?? 0) + 1);
+    return true;
+  }
+  const idxMultipla = rodadas.map((r, i) => (r.tipo === 'multipla' ? i : -1)).filter((i) => i >= 0);
+  // Coringa do Lanterna: a rodada de múltipla escolha mais perto do meio (nunca a última com placar)
+  const meio = (total - 1) / 2;
+  const idxCoringa = idxMultipla.filter((i) => total === 1 || i < total - 1)
+    .sort((a, b) => Math.abs(a - meio) - Math.abs(b - meio))[0];
+  const ultimaComPerda = rodadas.reduce((u, r, i) => (RODADAS_COM_PERDA.has(r.tipo) ? i : u), -1);
+  const temBerlinda = rodadas.some((r) => r.tipo === 'berlinda');
+  // a ordem das tentativas é sorteada: nenhum mini-game pega sempre as vagas primeiro
+  const tentativas = [
+    () => chance(CHANCE_PRIMEIRO_LEVA) && marcar('primeiroLeva'),
+    () => chance(0.5) && marcar('sumindo'),
+    () => chance(0.5) && marcar('relampago', { pergunta: (q) => q.dificuldade !== 'dificil' && String(q.pergunta ?? '').length <= 80 }),
+    () => chance(1 / 3) && marcar('cegas'),
+    () => nJogadores >= 4 && nJogadores % 2 === 0 && chance(1 / 3) && marcar('equipes', { preferir: (q) => q.dificuldade === 'facil' }),
+    () => total >= 3 && chance(0.5) && marcar('derruba', { rodada: (r, i) => i >= Math.floor(total / 2) && i < total - 1 }),
+    () => nJogadores >= 2 && idxCoringa != null && marcar('coringa', { rodada: (r, i) => i === idxCoringa }),
+    () => ultimaComPerda > 0 && chance(0.5) && marcar('escudo', { rodada: (r, i) => i < ultimaComPerda }),
+    () => nJogadores >= 4 && !temBerlinda && chance(0.5) && marcar('dueloSurpresa'),
+  ];
+  for (const t of embaralhar(tentativas, rng)) t();
+  // Frase de Ouro: em todo Verdadeiro ou Falso, uma frase depois da 3ª vale o triplo
+  for (const r of rodadas) {
+    if (r.tipo !== 'vf' || !r.perguntas.length) continue;
+    sortear(r.perguntas.slice(Math.min(3, r.perguntas.length - 1)), rng).ouro = true;
+  }
+  // Emoji Relâmpago: em metade das partidas com Emojinário, o primeiro acerto leva
+  const emojis = rodadas.filter((r) => r.tipo === 'emoji').flatMap((r) => r.perguntas.filter((q) => q.tipo === 'emoji'));
+  if (emojis.length && chance(0.5)) sortear(emojis, rng).primeiroLeva = true;
 }
 
 /** Pergunta de desempate: uma estimativa ainda não usada (ou uma conta difícil). */

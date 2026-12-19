@@ -3,7 +3,7 @@
   "id": "es-gerais-001",
   "tipo": "estimativa",
   "categoria": "gerais",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos países são membros da ONU?",
   "resposta": 193,
   "unidade": "países"
@@ -102,7 +102,7 @@
   "id": "es-gerais-012",
   "tipo": "estimativa",
   "categoria": "gerais",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Em quantos graus Fahrenheit a água ferve?",
   "resposta": 212,
   "unidade": "graus"
@@ -111,7 +111,7 @@
   "id": "es-gerais-013",
   "tipo": "estimativa",
   "categoria": "gerais",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Quantos números tem uma roleta europeia, contando o zero?",
   "resposta": 37,
   "unidade": "números"
@@ -129,7 +129,7 @@
   "id": "es-gerais-015",
   "tipo": "estimativa",
   "categoria": "gerais",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantas peças tem um jogo de damas, somando as duas cores?",
   "resposta": 24,
   "unidade": "peças"

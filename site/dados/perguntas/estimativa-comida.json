@@ -3,7 +3,7 @@
   "id": "es-comida-001",
   "tipo": "estimativa",
   "categoria": "comida",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Quantos litros de água são gastos, em média, para produzir 1 quilo de carne bovina?",
   "resposta": 15000,
   "unidade": "litros"
@@ -57,7 +57,7 @@
   "id": "es-comida-007",
   "tipo": "estimativa",
   "categoria": "comida",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantas calorias tem 100 gramas de arroz branco cozido?",
   "resposta": 130,
   "unidade": "calorias"
@@ -66,7 +66,7 @@
   "id": "es-comida-008",
   "tipo": "estimativa",
   "categoria": "comida",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantas calorias tem 100 gramas de pão francês?",
   "resposta": 300,
   "unidade": "calorias"
@@ -84,7 +84,7 @@
   "id": "es-comida-010",
   "tipo": "estimativa",
   "categoria": "comida",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantas calorias tem um ovo cozido?",
   "resposta": 78,
   "unidade": "calorias"
@@ -129,7 +129,7 @@
   "id": "es-comida-015",
   "tipo": "estimativa",
   "categoria": "comida",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos mililitros tem uma lata de refrigerante padrão?",
   "resposta": 350,
   "unidade": "mililitros"
@@ -237,7 +237,7 @@
   "id": "es-comida-027",
   "tipo": "estimativa",
   "categoria": "comida",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos gramas tem uma caixinha de creme de leite?",
   "resposta": 200,
   "unidade": "gramas"

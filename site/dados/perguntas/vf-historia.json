@@ -1,52 +1,623 @@
 [
-{"id":"vf-historia-001","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"O papel foi inventado na China.","verdadeiro":true},
-{"id":"vf-historia-002","tipo":"vf","categoria":"historia","dificuldade":"facil","afirmacao":"Dom Pedro I era filho de Dom Pedro II.","verdadeiro":false,"explicacao":"Foi o contrário: Dom Pedro II era filho de Dom Pedro I."},
-{"id":"vf-historia-003","tipo":"vf","categoria":"historia","dificuldade":"facil","afirmacao":"A Revolução Industrial trocou o trabalho artesanal pelo trabalho em fábricas.","verdadeiro":true},
-{"id":"vf-historia-004","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"A Grécia Clássica veio depois do Império Romano.","verdadeiro":false,"explicacao":"A Grécia Clássica veio antes do Império Romano."},
-{"id":"vf-historia-005","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"A cidade de Troia ficava onde hoje é a Turquia.","verdadeiro":true},
-{"id":"vf-historia-006","tipo":"vf","categoria":"historia","dificuldade":"dificil","afirmacao":"O Império Inca ficava na América Central.","verdadeiro":false,"explicacao":"O Império Inca ficava nos Andes, na América do Sul."},
-{"id":"vf-historia-007","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"Segundo a lenda, a Guerra de Troia durou um único dia.","verdadeiro":false,"explicacao":"Segundo a lenda, a guerra durou dez anos."},
-{"id":"vf-historia-008","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"O Império Otomano tinha Atenas como capital.","verdadeiro":false,"explicacao":"A capital otomana era Constantinopla, hoje Istambul."},
-{"id":"vf-historia-009","tipo":"vf","categoria":"historia","dificuldade":"facil","afirmacao":"Dom Pedro II foi imperador do Brasil por mais de 40 anos.","verdadeiro":true},
-{"id":"vf-historia-010","tipo":"vf","categoria":"historia","dificuldade":"facil","afirmacao":"A Rússia já foi governada por imperadores chamados czares.","verdadeiro":true},
-{"id":"vf-historia-011","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"Dom Pedro I voltou para Portugal depois de deixar o trono brasileiro.","verdadeiro":true},
-{"id":"vf-historia-012","tipo":"vf","categoria":"historia","dificuldade":"facil","afirmacao":"Dom João VI nasceu no Brasil.","verdadeiro":false,"explicacao":"Dom João VI nasceu em Portugal."},
-{"id":"vf-historia-013","tipo":"vf","categoria":"historia","dificuldade":"dificil","afirmacao":"Os incas registravam informações com cordas de nós chamadas quipos.","verdadeiro":true},
-{"id":"vf-historia-014","tipo":"vf","categoria":"historia","dificuldade":"facil","afirmacao":"Os portugueses conquistaram o Império Inca.","verdadeiro":false,"explicacao":"Foram os espanhóis, liderados por Francisco Pizarro."},
-{"id":"vf-historia-015","tipo":"vf","categoria":"historia","dificuldade":"dificil","afirmacao":"Os Estados Unidos compraram a Louisiana da França, em 1803.","verdadeiro":true},
-{"id":"vf-historia-016","tipo":"vf","categoria":"historia","dificuldade":"facil","afirmacao":"As Grandes Navegações aconteceram principalmente no século 12.","verdadeiro":false,"explicacao":"Elas aconteceram principalmente nos séculos 15 e 16."},
-{"id":"vf-historia-017","tipo":"vf","categoria":"historia","dificuldade":"facil","afirmacao":"Os gregos antigos tinham muitos deuses, como Zeus e Atena.","verdadeiro":true},
-{"id":"vf-historia-018","tipo":"vf","categoria":"historia","dificuldade":"facil","afirmacao":"O Brasil já se chamava Brasil quando os portugueses chegaram, em 1500.","verdadeiro":false,"explicacao":"Cabral chamou a terra de Vera Cruz; o nome Brasil veio depois."},
-{"id":"vf-historia-019","tipo":"vf","categoria":"historia","dificuldade":"dificil","afirmacao":"A Austrália foi colonizada primeiro pelos espanhóis.","verdadeiro":false,"explicacao":"A colonização europeia da Austrália foi britânica, a partir de 1788."},
-{"id":"vf-historia-020","tipo":"vf","categoria":"historia","dificuldade":"dificil","afirmacao":"A primeira pirâmide do Egito, a de Djoser, tem formato de degraus.","verdadeiro":true},
-{"id":"vf-historia-021","tipo":"vf","categoria":"historia","dificuldade":"dificil","afirmacao":"O sistema métrico foi criado na França, na época da Revolução Francesa.","verdadeiro":true},
-{"id":"vf-historia-022","tipo":"vf","categoria":"historia","dificuldade":"dificil","afirmacao":"O relógio de pêndulo é mais antigo que o relógio de sol.","verdadeiro":false,"explicacao":"O relógio de sol vem da Antiguidade; o de pêndulo surgiu no século 17."},
-{"id":"vf-historia-023","tipo":"vf","categoria":"historia","dificuldade":"facil","afirmacao":"O automóvel a gasolina foi criado no século 16.","verdadeiro":false,"explicacao":"Ele foi criado no século 19, em 1886."},
-{"id":"vf-historia-024","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"O ábaco foi inventado no século 20.","verdadeiro":false,"explicacao":"O ábaco é antiquíssimo e já era usado há milhares de anos."},
-{"id":"vf-historia-025","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"O Império Romano chegou a dominar todo o litoral do Mar Mediterrâneo.","verdadeiro":true},
-{"id":"vf-historia-026","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"O Brasil lutou sozinho na Guerra do Paraguai.","verdadeiro":false,"explicacao":"O Brasil lutou ao lado da Argentina e do Uruguai, na Tríplice Aliança."},
-{"id":"vf-historia-027","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"A lâmpada elétrica foi inventada antes da máquina a vapor.","verdadeiro":false,"explicacao":"A máquina a vapor foi aperfeiçoada no século 18; a lâmpada prática, em 1879."},
-{"id":"vf-historia-028","tipo":"vf","categoria":"historia","dificuldade":"facil","afirmacao":"Os antigos egípcios adoravam deuses como Zeus e Atena.","verdadeiro":false,"explicacao":"Zeus e Atena eram deuses gregos; os egípcios adoravam Rá, Ísis e Osíris."},
-{"id":"vf-historia-029","tipo":"vf","categoria":"historia","dificuldade":"facil","afirmacao":"Os maias criaram um calendário muito preciso.","verdadeiro":true},
-{"id":"vf-historia-030","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"Dom Pedro I proclamou a Independência às margens do Rio Amazonas.","verdadeiro":false,"explicacao":"O grito foi dado às margens do riacho Ipiranga, em São Paulo."},
-{"id":"vf-historia-031","tipo":"vf","categoria":"historia","dificuldade":"facil","afirmacao":"O Império Persa foi um dos maiores da Antiguidade.","verdadeiro":true},
-{"id":"vf-historia-032","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"O Império Romano do Oriente ficou conhecido como Império Bizantino.","verdadeiro":true},
-{"id":"vf-historia-033","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"Alexandre, o Grande, morreu antes de completar 35 anos.","verdadeiro":true},
-{"id":"vf-historia-034","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"Os maias viviam na região dos Andes.","verdadeiro":false,"explicacao":"Os maias viviam na América Central e no sul do México."},
-{"id":"vf-historia-035","tipo":"vf","categoria":"historia","dificuldade":"dificil","afirmacao":"O Império Mongol chegou a ligar a China à Europa Oriental.","verdadeiro":true},
-{"id":"vf-historia-036","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"Cabral chegou ao Brasil com uma frota de apenas três navios.","verdadeiro":false,"explicacao":"A frota de Cabral tinha treze navios."},
-{"id":"vf-historia-037","tipo":"vf","categoria":"historia","dificuldade":"dificil","afirmacao":"O Quilombo dos Palmares ficava no atual Rio Grande do Sul.","verdadeiro":false,"explicacao":"Palmares ficava na Serra da Barriga, no atual estado de Alagoas."},
-{"id":"vf-historia-038","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"A Revolução Francesa começou no reinado de Luís Quatorze.","verdadeiro":false,"explicacao":"Ela começou no reinado de Luís Dezesseis, em 1789."},
-{"id":"vf-historia-039","tipo":"vf","categoria":"historia","dificuldade":"dificil","afirmacao":"Os romanos chamavam o Mar Mediterrâneo de Mare Nostrum, que quer dizer Nosso Mar.","verdadeiro":true},
-{"id":"vf-historia-040","tipo":"vf","categoria":"historia","dificuldade":"dificil","afirmacao":"As pirâmides de Teotihuacán ficam no Peru.","verdadeiro":false,"explicacao":"Teotihuacán fica no México."},
-{"id":"vf-historia-041","tipo":"vf","categoria":"historia","dificuldade":"facil","afirmacao":"Os antigos egípcios dependiam das cheias do Rio Nilo para plantar.","verdadeiro":true},
-{"id":"vf-historia-042","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"A Revolução Industrial fez as pessoas saírem das cidades para morar no campo.","verdadeiro":false,"explicacao":"Foi o contrário: as pessoas foram do campo para as cidades."},
-{"id":"vf-historia-043","tipo":"vf","categoria":"historia","dificuldade":"dificil","afirmacao":"O telefone foi inventado antes do telégrafo.","verdadeiro":false,"explicacao":"O telégrafo veio nos anos 1830 e 1840; o telefone, em 1876."},
-{"id":"vf-historia-044","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"Na Idade Média, muitos senhores feudais moravam em castelos.","verdadeiro":true},
-{"id":"vf-historia-045","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"Antes de virar república, Roma foi governada por reis.","verdadeiro":true},
-{"id":"vf-historia-046","tipo":"vf","categoria":"historia","dificuldade":"dificil","afirmacao":"Os normandos eram vikings que se instalaram no norte da França.","verdadeiro":true},
-{"id":"vf-historia-047","tipo":"vf","categoria":"historia","dificuldade":"facil","afirmacao":"A Idade da Pedra veio antes da Idade dos Metais.","verdadeiro":true},
-{"id":"vf-historia-048","tipo":"vf","categoria":"historia","dificuldade":"facil","afirmacao":"Astecas e maias eram o mesmo povo.","verdadeiro":false,"explicacao":"Eram povos diferentes, com cidades e impérios próprios."},
-{"id":"vf-historia-049","tipo":"vf","categoria":"historia","dificuldade":"facil","afirmacao":"O Brasil foi colônia de Portugal por mais de 300 anos.","verdadeiro":true},
-{"id":"vf-historia-050","tipo":"vf","categoria":"historia","dificuldade":"media","afirmacao":"A Idade Média durou cerca de mil anos.","verdadeiro":true}
+ {
+  "id": "vf-historia-001",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "O papel foi inventado na China.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-002",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "Dom Pedro I era filho de Dom Pedro II.",
+  "verdadeiro": false,
+  "explicacao": "Foi o contrário: Dom Pedro II era filho de Dom Pedro I."
+ },
+ {
+  "id": "vf-historia-003",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "A Revolução Industrial trocou o trabalho artesanal pelo trabalho em fábricas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-004",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "A Grécia Clássica veio depois do Império Romano.",
+  "verdadeiro": false,
+  "explicacao": "A Grécia Clássica veio antes do Império Romano."
+ },
+ {
+  "id": "vf-historia-005",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "A cidade de Troia ficava onde hoje é a Turquia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-006",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "O Império Inca ficava na América Central.",
+  "verdadeiro": false,
+  "explicacao": "O Império Inca ficava nos Andes, na América do Sul."
+ },
+ {
+  "id": "vf-historia-007",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Segundo a lenda, a Guerra de Troia durou um único dia.",
+  "verdadeiro": false,
+  "explicacao": "Segundo a lenda, a guerra durou dez anos."
+ },
+ {
+  "id": "vf-historia-008",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "O Império Otomano tinha Atenas como capital.",
+  "verdadeiro": false,
+  "explicacao": "A capital otomana era Constantinopla, hoje Istambul."
+ },
+ {
+  "id": "vf-historia-009",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "Dom Pedro II foi imperador do Brasil por mais de 40 anos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-010",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "A Rússia já foi governada por imperadores chamados czares.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-011",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Dom Pedro I voltou para Portugal depois de deixar o trono brasileiro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-012",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "Dom João VI nasceu no Brasil.",
+  "verdadeiro": false,
+  "explicacao": "Dom João VI nasceu em Portugal."
+ },
+ {
+  "id": "vf-historia-013",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Os incas registravam informações com cordas de nós chamadas quipos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-014",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "Os portugueses conquistaram o Império Inca.",
+  "verdadeiro": false,
+  "explicacao": "Foram os espanhóis, liderados por Francisco Pizarro."
+ },
+ {
+  "id": "vf-historia-015",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Os Estados Unidos compraram a Louisiana da França, em 1803.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-016",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "As Grandes Navegações aconteceram principalmente no século 12.",
+  "verdadeiro": false,
+  "explicacao": "Elas aconteceram principalmente nos séculos 15 e 16."
+ },
+ {
+  "id": "vf-historia-017",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "Os gregos antigos tinham muitos deuses, como Zeus e Atena.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-018",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "O Brasil já se chamava Brasil quando os portugueses chegaram, em 1500.",
+  "verdadeiro": false,
+  "explicacao": "Cabral chamou a terra de Vera Cruz; o nome Brasil veio depois."
+ },
+ {
+  "id": "vf-historia-019",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "A Austrália foi colonizada primeiro pelos espanhóis.",
+  "verdadeiro": false,
+  "explicacao": "A colonização europeia da Austrália foi britânica, a partir de 1788."
+ },
+ {
+  "id": "vf-historia-020",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "A primeira pirâmide do Egito, a de Djoser, tem formato de degraus.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-021",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "O sistema métrico foi criado na França, na época da Revolução Francesa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-022",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "O relógio de pêndulo é mais antigo que o relógio de sol.",
+  "verdadeiro": false,
+  "explicacao": "O relógio de sol vem da Antiguidade; o de pêndulo surgiu no século 17."
+ },
+ {
+  "id": "vf-historia-023",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "O automóvel a gasolina foi criado no século 16.",
+  "verdadeiro": false,
+  "explicacao": "Ele foi criado no século 19, em 1886."
+ },
+ {
+  "id": "vf-historia-024",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "O ábaco foi inventado no século 20.",
+  "verdadeiro": false,
+  "explicacao": "O ábaco é antiquíssimo e já era usado há milhares de anos."
+ },
+ {
+  "id": "vf-historia-025",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "O Império Romano chegou a dominar todo o litoral do Mar Mediterrâneo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-026",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "O Brasil lutou sozinho na Guerra do Paraguai.",
+  "verdadeiro": false,
+  "explicacao": "O Brasil lutou ao lado da Argentina e do Uruguai, na Tríplice Aliança."
+ },
+ {
+  "id": "vf-historia-027",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "A lâmpada elétrica foi inventada antes da máquina a vapor.",
+  "verdadeiro": false,
+  "explicacao": "A máquina a vapor foi aperfeiçoada no século 18; a lâmpada prática, em 1879."
+ },
+ {
+  "id": "vf-historia-028",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "Os antigos egípcios adoravam deuses como Zeus e Atena.",
+  "verdadeiro": false,
+  "explicacao": "Zeus e Atena eram deuses gregos; os egípcios adoravam Rá, Ísis e Osíris."
+ },
+ {
+  "id": "vf-historia-029",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "Os maias criaram um calendário muito preciso.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-030",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "Dom Pedro I proclamou a Independência às margens do Rio Amazonas.",
+  "verdadeiro": false,
+  "explicacao": "O grito foi dado às margens do riacho Ipiranga, em São Paulo."
+ },
+ {
+  "id": "vf-historia-031",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "O Império Persa foi um dos maiores da Antiguidade.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-032",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "O Império Romano do Oriente ficou conhecido como Império Bizantino.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-033",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Alexandre, o Grande, morreu antes de completar 35 anos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-034",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "Os maias viviam na região dos Andes.",
+  "verdadeiro": false,
+  "explicacao": "Os maias viviam na América Central e no sul do México."
+ },
+ {
+  "id": "vf-historia-035",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "O Império Mongol chegou a ligar a China à Europa Oriental.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-036",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Cabral chegou ao Brasil com uma frota de apenas três navios.",
+  "verdadeiro": false,
+  "explicacao": "A frota de Cabral tinha treze navios."
+ },
+ {
+  "id": "vf-historia-037",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "O Quilombo dos Palmares ficava no atual Rio Grande do Sul.",
+  "verdadeiro": false,
+  "explicacao": "Palmares ficava na Serra da Barriga, no atual estado de Alagoas."
+ },
+ {
+  "id": "vf-historia-038",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "A Revolução Francesa começou no reinado de Luís Quatorze.",
+  "verdadeiro": false,
+  "explicacao": "Ela começou no reinado de Luís Dezesseis, em 1789."
+ },
+ {
+  "id": "vf-historia-039",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Os romanos chamavam o Mar Mediterrâneo de Mare Nostrum, que quer dizer Nosso Mar.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-040",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "As pirâmides de Teotihuacán ficam no Peru.",
+  "verdadeiro": false,
+  "explicacao": "Teotihuacán fica no México."
+ },
+ {
+  "id": "vf-historia-041",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "Os antigos egípcios dependiam das cheias do Rio Nilo para plantar.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-042",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "A Revolução Industrial fez as pessoas saírem das cidades para morar no campo.",
+  "verdadeiro": false,
+  "explicacao": "Foi o contrário: as pessoas foram do campo para as cidades."
+ },
+ {
+  "id": "vf-historia-043",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "O telefone foi inventado antes do telégrafo.",
+  "verdadeiro": false,
+  "explicacao": "O telégrafo veio nos anos 1830 e 1840; o telefone, em 1876."
+ },
+ {
+  "id": "vf-historia-044",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "Na Idade Média, muitos senhores feudais moravam em castelos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-045",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Antes de virar república, Roma foi governada por reis.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-046",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Os normandos eram vikings que se instalaram no norte da França.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-047",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "A Idade da Pedra veio antes da Idade dos Metais.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-048",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "Astecas e maias eram o mesmo povo.",
+  "verdadeiro": false,
+  "explicacao": "Eram povos diferentes, com cidades e impérios próprios."
+ },
+ {
+  "id": "vf-historia-049",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "O Brasil foi colônia de Portugal por mais de 300 anos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-050",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "facil",
+  "afirmacao": "A Idade Média durou cerca de mil anos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-051",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Napoleão Bonaparte tinha cerca de 1,50 m de altura.",
+  "verdadeiro": false,
+  "explicacao": "Tinha cerca de 1,68 m, altura comum na época. O mito vem de confusão de medidas."
+ },
+ {
+  "id": "vf-historia-052",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Cleópatra viveu mais perto da era do iPhone do que da construção da Grande Pirâmide.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-053",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Com a queda de Roma, em 476, acabou todo o Império Romano.",
+  "verdadeiro": false,
+  "explicacao": "Caiu só o lado Ocidental. O Oriente, o Império Bizantino, durou até 1453."
+ },
+ {
+  "id": "vf-historia-054",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "O Império Mongol foi o maior império de terras contínuas da história.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-055",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Joana d'Arc foi queimada viva na cidade de Londres.",
+  "verdadeiro": false,
+  "explicacao": "Ela foi queimada em Rouen, na França, em 1431."
+ },
+ {
+  "id": "vf-historia-056",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Nelson Mandela passou 27 anos na prisão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-057",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Cristóvão Colombo foi o primeiro europeu a chegar à América.",
+  "verdadeiro": false,
+  "explicacao": "Os vikings, liderados por Leif Erikson, chegaram séculos antes."
+ },
+ {
+  "id": "vf-historia-058",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Alexandre, o Grande, morreu com cerca de 32 anos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-059",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Carlos Magno foi coroado imperador pelo papa, no ano 800.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-060",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "A Revolução Francesa começou em 1799.",
+  "verdadeiro": false,
+  "explicacao": "Começou em 1789. Em 1799 Napoleão deu o golpe que a encerrou."
+ },
+ {
+  "id": "vf-historia-061",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "A Segunda Guerra Mundial terminou na Europa em maio de 1945.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-062",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "A Estátua da Liberdade foi um presente da Inglaterra aos Estados Unidos.",
+  "verdadeiro": false,
+  "explicacao": "Foi um presente da França."
+ },
+ {
+  "id": "vf-historia-063",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "A história do Egito dos faraós é dividida em mais de trinta dinastias.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-064",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Os vikings usavam capacetes com chifres nas batalhas.",
+  "verdadeiro": false,
+  "explicacao": "O capacete com chifres é um mito popular, criado séculos depois."
+ },
+ {
+  "id": "vf-historia-065",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Esparta, os meninos começavam o treino militar por volta dos sete anos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-066",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Júlio César foi o primeiro imperador de Roma.",
+  "verdadeiro": false,
+  "explicacao": "Ele foi ditador. O primeiro imperador foi Augusto, seu sobrinho-neto."
+ },
+ {
+  "id": "vf-historia-067",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Cleópatra pertencia a uma dinastia de origem grega.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-068",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Maria Antonieta disse Que comam brioches ao saber que o povo não tinha pão.",
+  "verdadeiro": false,
+  "explicacao": "Não há prova de que ela tenha dito isso. A frase já circulava antes dela."
+ },
+ {
+  "id": "vf-historia-069",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "O assassinato do arquiduque Francisco Ferdinando, em Sarajevo, foi o estopim da Primeira Guerra Mundial.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-070",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Os gladiadores romanos sempre lutavam até a morte.",
+  "verdadeiro": false,
+  "explicacao": "Muitas lutas terminavam sem mortes, pois gladiadores eram caros e treinados."
+ },
+ {
+  "id": "vf-historia-071",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Ciro, o Grande, fundou o Império Persa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-072",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Os egípcios usaram escravos judeus para construir as pirâmides.",
+  "verdadeiro": false,
+  "explicacao": "Não há provas disso. As obras foram feitas por trabalhadores egípcios."
+ },
+ {
+  "id": "vf-historia-073",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Na Idade Média, os estudiosos acreditavam que a Terra era plana.",
+  "verdadeiro": false,
+  "explicacao": "Os sábios medievais já sabiam que a Terra era redonda."
+ }
 ]

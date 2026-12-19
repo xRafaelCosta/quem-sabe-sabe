@@ -41,7 +41,7 @@
   "id": "or-ciencia-003",
   "tipo": "ordenar",
   "categoria": "ciencia",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do menor para o maior número atômico.",
   "itens": [
    "Hidrogênio",
@@ -155,7 +155,7 @@
   "id": "or-ciencia-009",
   "tipo": "ordenar",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "enunciado": "Do cientista mais velho para o mais novo, pelo nascimento.",
   "itens": [
    "Galileu Galilei",
@@ -212,7 +212,7 @@
   "id": "or-ciencia-012",
   "tipo": "ordenar",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Do dia mais curto para o mais longo (uma volta completa).",
   "itens": [
    "Júpiter",
@@ -440,7 +440,7 @@
   "id": "or-ciencia-024",
   "tipo": "ordenar",
   "categoria": "ciencia",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do material menos denso para o mais denso.",
   "itens": [
    "Ar",
@@ -478,7 +478,7 @@
   "id": "or-ciencia-026",
   "tipo": "ordenar",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Do acontecimento mais antigo para o mais recente.",
   "itens": [
    "Big Bang",
@@ -497,7 +497,7 @@
   "id": "or-ciencia-027",
   "tipo": "ordenar",
   "categoria": "ciencia",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do mais antigo para o mais recente.",
   "itens": [
    "Primeira vacina (varíola)",
@@ -554,7 +554,7 @@
   "id": "or-ciencia-030",
   "tipo": "ordenar",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "enunciado": "Do menor para o maior.",
   "itens": [
    "Átomo",

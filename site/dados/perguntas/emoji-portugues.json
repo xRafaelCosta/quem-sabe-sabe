@@ -98,7 +98,7 @@
   "tipo": "emoji",
   "categoria": "portugues",
   "dificuldade": "facil",
-  "emojis": "👄🦀",
+  "emojis": "🤐🦀",
   "dica": "Expressão",
   "resposta": "Boca de siri",
   "aceitas": []
@@ -108,7 +108,7 @@
   "tipo": "emoji",
   "categoria": "portugues",
   "dificuldade": "facil",
-  "emojis": "😐🌳",
+  "emojis": "😐🪵",
   "dica": "Expressão",
   "resposta": "Cara de pau",
   "aceitas": []
@@ -118,7 +118,7 @@
   "tipo": "emoji",
   "categoria": "portugues",
   "dificuldade": "facil",
-  "emojis": "😴🗿",
+  "emojis": "😴🪨",
   "dica": "Expressão",
   "resposta": "Dormir como uma pedra",
   "aceitas": [
@@ -323,14 +323,16 @@
   "tipo": "emoji",
   "categoria": "portugues",
   "dificuldade": "dificil",
-  "emojis": "⚡🥛",
+  "emojis": "⛈️🥛",
   "dica": "Expressão",
   "resposta": "Tempestade em copo d'água",
   "aceitas": [
    "tempestade em um copo dagua",
    "tempestade em copo dagua",
    "tempestade em copo de agua",
-   "tempestade em um copo d agua"
+   "tempestade em um copo d agua",
+   "tempestade num copo d agua",
+   "tempestade num copo de agua"
   ]
  },
  {
@@ -338,7 +340,7 @@
   "tipo": "emoji",
   "categoria": "portugues",
   "dificuldade": "dificil",
-  "emojis": "🐦🚫🌞",
+  "emojis": "🐦☝️🚫☀️",
   "dica": "Ditado",
   "resposta": "Uma andorinha só não faz verão",
   "aceitas": [

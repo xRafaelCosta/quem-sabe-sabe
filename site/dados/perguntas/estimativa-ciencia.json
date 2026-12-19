@@ -48,7 +48,7 @@
   "id": "es-ciencia-006",
   "tipo": "estimativa",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "enunciado": "Quantos segundos a luz do Sol leva para chegar até a Terra?",
   "resposta": 500,
   "unidade": "segundos"
@@ -66,7 +66,7 @@
   "id": "es-ciencia-008",
   "tipo": "estimativa",
   "categoria": "ciencia",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantas vezes o coração humano bate por dia, aproximadamente?",
   "resposta": 100000,
   "unidade": "batidas"
@@ -84,7 +84,7 @@
   "id": "es-ciencia-010",
   "tipo": "estimativa",
   "categoria": "ciencia",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos metros mede, no máximo, uma baleia-azul adulta?",
   "resposta": 30,
   "unidade": "metros"
@@ -111,7 +111,7 @@
   "id": "es-ciencia-013",
   "tipo": "estimativa",
   "categoria": "ciencia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "enunciado": "A temperatura mais baixa possível, o zero absoluto, fica quantos graus Celsius abaixo de zero?",
   "resposta": 273,
   "unidade": "graus"
@@ -174,7 +174,7 @@
   "id": "es-ciencia-020",
   "tipo": "estimativa",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Quantos metros de profundidade têm, em média, os oceanos?",
   "resposta": 3700,
   "unidade": "metros"
@@ -201,7 +201,7 @@
   "id": "es-ciencia-023",
   "tipo": "estimativa",
   "categoria": "ciencia",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos quilômetros por hora corre um guepardo, no máximo?",
   "resposta": 110,
   "unidade": "km/h"
@@ -273,7 +273,7 @@
   "id": "es-ciencia-031",
   "tipo": "estimativa",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Quantos quilômetros de diâmetro tem Júpiter, o maior planeta do Sistema Solar?",
   "resposta": 139820,
   "unidade": "km"
@@ -282,7 +282,7 @@
   "id": "es-ciencia-032",
   "tipo": "estimativa",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Quantos quilômetros de diâmetro tem Saturno?",
   "resposta": 116460,
   "unidade": "km"
@@ -291,7 +291,7 @@
   "id": "es-ciencia-033",
   "tipo": "estimativa",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Quantos quilômetros de diâmetro tem Marte?",
   "resposta": 6779,
   "unidade": "km"
@@ -372,7 +372,7 @@
   "id": "es-ciencia-042",
   "tipo": "estimativa",
   "categoria": "ciencia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "enunciado": "Quantos quilômetros a luz percorre em um segundo?",
   "resposta": 299792,
   "unidade": "km"

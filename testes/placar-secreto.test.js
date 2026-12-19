@@ -29,7 +29,7 @@ function jogarRodada(p) {
   while (p.fase !== 'fimRodada') {
     if (p.fase === 'lendo') p.abrirRespostas(t);
     if (p.fase === 'respondendo') {
-      for (const id of p.participantes()) p.responder(id, id === 'c' ? 0 : 2, t + (id === 'a' ? 100 : 3000));
+      for (const id of p.participantes()) p.responder(id, id === 'c' ? 0 : 2, t + (id === 'a' ? 100 : 15000));
       if (p.fase === 'respondendo') p.fecharRespostas(t + 200);
     }
     assert.ok(p.avancar(), `avançou de ${p.fase}`);

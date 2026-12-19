@@ -80,6 +80,15 @@ export function mascaraPalavra(palavra, primeira = false) {
   }).join(' ')).join('   ');
 }
 
+/** Emojinário: a dica mostra a primeira letra de cada palavra ("O R__ L___"). */
+export function dicaLetras(resposta) {
+  // a primeira letra de cada palavra (e depois do hífen: "Cachorro-quente" → "C_______-Q_____")
+  return String(resposta).split(' ').filter(Boolean).map((p) => [...p].map((ch, i, cs) => {
+    if (i === 0 || cs[i - 1] === '-' || !/\p{L}|\p{N}/u.test(ch)) return ch.toUpperCase();
+    return '_';
+  }).join('')).join('  ');
+}
+
 /** O que um jogador respondeu, em texto curto (revelação no celular e na TV). */
 export function textoValor(q, valor) {
   if (valor == null) return '';

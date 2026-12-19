@@ -3,7 +3,7 @@
   "id": "vf-tecnologia-001",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O Windows foi criado pela IBM.",
   "verdadeiro": false,
   "explicacao": "O Windows é da Microsoft."
@@ -37,7 +37,7 @@
   "id": "vf-tecnologia-005",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O HD tradicional guarda os dados em discos que giram.",
   "verdadeiro": true
  },
@@ -45,7 +45,7 @@
   "id": "vf-tecnologia-006",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "facil",
   "afirmacao": "O primeiro celular comercial era pequeno e leve.",
   "verdadeiro": false,
   "explicacao": "Ele era grande e pesava quase um quilo."
@@ -63,7 +63,7 @@
   "id": "vf-tecnologia-008",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O rádio foi inventado depois da televisão.",
   "verdadeiro": false,
   "explicacao": "O rádio veio antes da televisão."
@@ -81,7 +81,7 @@
   "id": "vf-tecnologia-010",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O bit é a menor unidade de informação digital.",
   "verdadeiro": true
  },
@@ -125,7 +125,7 @@
   "id": "vf-tecnologia-015",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O cabo HDMI transmite imagem e som.",
   "verdadeiro": true
  },
@@ -141,7 +141,7 @@
   "id": "vf-tecnologia-017",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O navegador Chrome é da Microsoft.",
   "verdadeiro": false,
   "explicacao": "O Chrome é do Google."
@@ -159,7 +159,7 @@
   "id": "vf-tecnologia-019",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A memória RAM do computador perde os dados quando ele é desligado.",
   "verdadeiro": true
  },
@@ -167,7 +167,7 @@
   "id": "vf-tecnologia-020",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O YouTube pertence à Apple.",
   "verdadeiro": false,
   "explicacao": "O YouTube pertence ao Google."
@@ -176,7 +176,7 @@
   "id": "vf-tecnologia-021",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O Tetris foi criado por um programador russo.",
   "verdadeiro": true,
   "explicacao": "Alexey Pajitnov o criou em 1984."
@@ -185,7 +185,7 @@
   "id": "vf-tecnologia-022",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Wi-Fi transmite dados por ondas de rádio.",
   "verdadeiro": true
  },
@@ -193,7 +193,7 @@
   "id": "vf-tecnologia-023",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Em geral, um SSD é mais rápido que um HD tradicional.",
   "verdadeiro": true
  },
@@ -201,7 +201,7 @@
   "id": "vf-tecnologia-024",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Phishing é um golpe que usa mensagens falsas para roubar dados.",
   "verdadeiro": true
  },
@@ -233,7 +233,7 @@
   "id": "vf-tecnologia-028",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O e-mail é mais antigo que a World Wide Web.",
   "verdadeiro": true,
   "explicacao": "O e-mail surgiu em 1971; a web, em 1989."
@@ -242,7 +242,7 @@
   "id": "vf-tecnologia-029",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "Shigeru Miyamoto é o criador do Super Mario.",
   "verdadeiro": true
  },
@@ -250,7 +250,7 @@
   "id": "vf-tecnologia-030",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Facebook nasceu dentro de uma universidade.",
   "verdadeiro": true,
   "explicacao": "Ele nasceu em Harvard."
@@ -267,7 +267,7 @@
   "id": "vf-tecnologia-032",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O formato MP3 aumenta o tamanho do arquivo de música.",
   "verdadeiro": false,
   "explicacao": "O MP3 comprime a música e reduz o tamanho do arquivo."
@@ -284,7 +284,7 @@
   "id": "vf-tecnologia-034",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O avião foi inventado antes do automóvel.",
   "verdadeiro": false,
   "explicacao": "O automóvel é de 1886; o avião, de 1903."
@@ -302,7 +302,7 @@
   "id": "vf-tecnologia-036",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Linux é um sistema operacional de código aberto.",
   "verdadeiro": true
  },
@@ -310,7 +310,7 @@
   "id": "vf-tecnologia-037",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O laser é um feixe de som concentrado.",
   "verdadeiro": false,
   "explicacao": "O laser é um feixe de luz."
@@ -335,7 +335,7 @@
   "id": "vf-tecnologia-040",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Um pen drive guarda os dados em discos que giram.",
   "verdadeiro": false,
   "explicacao": "O pen drive usa memória flash, sem partes móveis."
@@ -344,7 +344,7 @@
   "id": "vf-tecnologia-041",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "A expressão inteligência artificial surgiu nos anos 2020.",
   "verdadeiro": false,
   "explicacao": "A expressão existe desde os anos 1950."
@@ -353,7 +353,7 @@
   "id": "vf-tecnologia-042",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O primeiro computador eletrônico cabia em cima de uma mesa.",
   "verdadeiro": false,
   "explicacao": "Ele ocupava uma sala inteira."
@@ -395,7 +395,7 @@
   "id": "vf-tecnologia-047",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "facil",
   "afirmacao": "A fita cassete guardava músicas em formato digital.",
   "verdadeiro": false,
   "explicacao": "A fita cassete é analógica."
@@ -422,7 +422,7 @@
   "id": "vf-tecnologia-050",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A impressora 3D constrói objetos camada por camada.",
   "verdadeiro": true
  },
@@ -446,7 +446,7 @@
   "id": "vf-tecnologia-053",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A Alexa é um assistente virtual da Apple.",
   "verdadeiro": false,
   "explicacao": "A Alexa é da Amazon; a assistente da Apple é a Siri."
@@ -455,7 +455,7 @@
   "id": "vf-tecnologia-054",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O sistema macOS é da Microsoft.",
   "verdadeiro": false,
   "explicacao": "O macOS é da Apple."
@@ -481,7 +481,7 @@
   "id": "vf-tecnologia-057",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O pixel é o menor ponto de uma imagem digital.",
   "verdadeiro": true
  },
@@ -489,7 +489,7 @@
   "id": "vf-tecnologia-058",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O Waze é um aplicativo de mapas criado pela Apple.",
   "verdadeiro": false,
   "explicacao": "O Waze nasceu em Israel e depois foi comprado pelo Google."
@@ -498,7 +498,7 @@
   "id": "vf-tecnologia-059",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O Google nasceu como um serviço de e-mail.",
   "verdadeiro": false,
   "explicacao": "O Google nasceu como um site de buscas."
@@ -507,8 +507,169 @@
   "id": "vf-tecnologia-060",
   "tipo": "vf",
   "categoria": "tecnologia",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A fibra óptica transmite dados por pulsos de luz.",
   "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-061",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro celular comercial pesava mais de um quilo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-062",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O e-mail foi inventado depois da World Wide Web.",
+  "verdadeiro": false,
+  "explicacao": "O e-mail existe desde 1971. A web surgiu em 1989."
+ },
+ {
+  "id": "vf-tecnologia-063",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "A internet e a World Wide Web não são a mesma coisa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-064",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro site da história foi criado no CERN, na Europa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-065",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O sistema Android é baseado no kernel do Linux.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-066",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O nome Bluetooth homenageia um rei viking.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-067",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O Android foi criado pelo Google desde o início.",
+  "verdadeiro": false,
+  "explicacao": "Foi criado pela Android Inc., que o Google comprou em 2005."
+ },
+ {
+  "id": "vf-tecnologia-068",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O Bitcoin é uma moeda sem limite de unidades.",
+  "verdadeiro": false,
+  "explicacao": "O limite do Bitcoin é de 21 milhões de unidades."
+ },
+ {
+  "id": "vf-tecnologia-069",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro e-mail entre computadores em rede foi enviado por Ray Tomlinson, que escolheu o @.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-070",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O iPhone foi o primeiro celular com tela sensível ao toque.",
+  "verdadeiro": false,
+  "explicacao": "O IBM Simon, de 1994, já tinha tela de toque."
+ },
+ {
+  "id": "vf-tecnologia-071",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "A Nokia sempre fabricou celulares, desde que foi fundada.",
+  "verdadeiro": false,
+  "explicacao": "Fundada em 1865, a Nokia começou fabricando papel."
+ },
+ {
+  "id": "vf-tecnologia-072",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O YouTube foi criado pelo Google.",
+  "verdadeiro": false,
+  "explicacao": "Foi criado em 2005 por ex-funcionários do PayPal. O Google o comprou em 2006."
+ },
+ {
+  "id": "vf-tecnologia-073",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro mouse de computador era feito de madeira.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-074",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "afirmacao": "A maior parte da internet entre continentes viaja por cabos no fundo do mar.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-075",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A Apple foi fundada por Steve Jobs e Bill Gates.",
+  "verdadeiro": false,
+  "explicacao": "Foi fundada por Steve Jobs, Steve Wozniak e Ronald Wayne."
+ },
+ {
+  "id": "vf-tecnologia-076",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "O Google foi criado antes da Microsoft.",
+  "verdadeiro": false,
+  "explicacao": "A Microsoft é de 1975. O Google surgiu em 1998."
+ },
+ {
+  "id": "vf-tecnologia-077",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "A Amazon começou vendendo livros pela internet.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-078",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Um terabyte tem mais de mil gigabytes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-tecnologia-079",
+  "tipo": "vf",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "afirmacao": "Um megabyte é maior que um gigabyte.",
+  "verdadeiro": false,
+  "explicacao": "Um gigabyte equivale a cerca de mil megabytes."
  }
 ]

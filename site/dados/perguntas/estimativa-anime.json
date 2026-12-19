@@ -1,0 +1,92 @@
+[
+  {
+    "id": "es-anime-001",
+    "tipo": "estimativa",
+    "categoria": "anime",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos episódios tem a primeira série de Naruto, sem contar Shippuden?",
+    "resposta": 220,
+    "unidade": "episódios"
+  },
+  {
+    "id": "es-anime-002",
+    "tipo": "estimativa",
+    "categoria": "anime",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos episódios tem Naruto Shippuden?",
+    "resposta": 500,
+    "unidade": "episódios"
+  },
+  {
+    "id": "es-anime-003",
+    "tipo": "estimativa",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "enunciado": "Quantos episódios tem o anime Death Note?",
+    "resposta": 37,
+    "unidade": "episódios"
+  },
+  {
+    "id": "es-anime-004",
+    "tipo": "estimativa",
+    "categoria": "anime",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos episódios tem Fullmetal Alchemist: Brotherhood?",
+    "resposta": 64,
+    "unidade": "episódios"
+  },
+  {
+    "id": "es-anime-005",
+    "tipo": "estimativa",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "enunciado": "Quantos episódios tem Neon Genesis Evangelion, na série de TV?",
+    "resposta": 26,
+    "unidade": "episódios"
+  },
+  {
+    "id": "es-anime-006",
+    "tipo": "estimativa",
+    "categoria": "anime",
+    "dificuldade": "media",
+    "enunciado": "Em que ano foi lançado o filme A Viagem de Chihiro no Japão?",
+    "resposta": 2001,
+    "unidade": "ano"
+  },
+  {
+    "id": "es-anime-007",
+    "tipo": "estimativa",
+    "categoria": "anime",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos volumes tem o mangá de Dragon Ball?",
+    "resposta": 42,
+    "unidade": "volumes"
+  },
+  {
+    "id": "es-anime-008",
+    "tipo": "estimativa",
+    "categoria": "anime",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos volumes tem o mangá de Naruto?",
+    "resposta": 72,
+    "unidade": "volumes"
+  },
+  {
+    "id": "es-anime-009",
+    "tipo": "estimativa",
+    "categoria": "anime",
+    "dificuldade": "facil",
+    "enunciado": "Quantas casas do zodíaco os Cavaleiros de Ouro protegem?",
+    "resposta": 12,
+    "unidade": "casas"
+  },
+  {
+    "id": "es-anime-010",
+    "tipo": "estimativa",
+    "categoria": "anime",
+    "dificuldade": "dificil",
+    "enunciado": "Quantos volumes tem o mangá de Bleach?",
+    "resposta": 74,
+    "unidade": "volumes"
+  }
+]

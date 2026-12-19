@@ -3,7 +3,7 @@
     "id": "tp-esportes-001",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Esporte",
     "pistas": [
       "Esporte coletivo",
@@ -19,7 +19,7 @@
     "id": "tp-esportes-002",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Esporte",
     "pistas": [
       "Esporte aquático",
@@ -50,7 +50,7 @@
     "id": "tp-esportes-004",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Torneio de tênis",
@@ -97,7 +97,7 @@
     "id": "tp-esportes-007",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Ponta-direita",
@@ -130,7 +130,7 @@
     "id": "tp-esportes-009",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Esporte",
     "pistas": [
       "Corrida",
@@ -144,7 +144,7 @@
     "id": "tp-esportes-010",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Atacante brasileiro",
@@ -162,7 +162,7 @@
     "id": "tp-esportes-011",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Esporte",
     "pistas": [
       "Arte marcial japonesa",
@@ -176,7 +176,7 @@
     "id": "tp-esportes-012",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Tenista brasileiro",
@@ -226,7 +226,7 @@
     "id": "tp-esportes-015",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Tenista espanhol",
@@ -257,7 +257,7 @@
     "id": "tp-esportes-017",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Meia brasileiro",
@@ -290,7 +290,7 @@
     "id": "tp-esportes-019",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Jogadora brasileira",
@@ -304,7 +304,7 @@
     "id": "tp-esportes-020",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Esporte",
     "pistas": [
       "Jogo de tabuleiro",
@@ -318,7 +318,7 @@
     "id": "tp-esportes-021",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Lenda do boxe americano",
@@ -335,7 +335,7 @@
     "id": "tp-esportes-022",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Esporte",
     "pistas": [
       "Esporte",
@@ -365,7 +365,7 @@
     "id": "tp-esportes-024",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Esporte",
     "pistas": [
       "Esporte coletivo",
@@ -444,7 +444,7 @@
     "id": "tp-esportes-029",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Piloto alemão",
@@ -461,7 +461,7 @@
     "id": "tp-esportes-030",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Piloto brasileiro",
@@ -508,7 +508,7 @@
     "id": "tp-esportes-033",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Esporte",
     "pistas": [
       "Prancha com rodas",
@@ -538,7 +538,7 @@
     "id": "tp-esportes-035",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Esporte",
     "pistas": [
       "Esporte americano",
@@ -552,7 +552,7 @@
     "id": "tp-esportes-036",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Esporte",
     "pistas": [
       "Origem inglesa",
@@ -584,7 +584,7 @@
     "id": "tp-esportes-038",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Basquetebolista brasileiro",
@@ -600,7 +600,7 @@
     "id": "tp-esportes-039",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Pessoa",
     "pistas": [
       "Ginasta brasileira",
@@ -644,7 +644,7 @@
     "id": "tp-esportes-042",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Coisa",
     "pistas": [
       "Torneio sul-americano",
@@ -660,7 +660,7 @@
     "id": "tp-esportes-043",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Esporte",
     "pistas": [
       "Esporte olímpico",
@@ -691,7 +691,7 @@
     "id": "tp-esportes-045",
     "tipo": "pistas",
     "categoria": "esportes",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Esporte",
     "pistas": [
       "Esporte no gelo",

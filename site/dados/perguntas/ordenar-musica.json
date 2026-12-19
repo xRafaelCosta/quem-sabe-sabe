@@ -3,7 +3,7 @@
     "id": "or-musica-001",
     "tipo": "ordenar",
     "categoria": "musica",
-    "dificuldade": "facil",
+    "dificuldade": "media",
     "enunciado": "Do mais antigo para o mais recente, pela formação da banda.",
     "itens": [
       "The Beatles",
@@ -60,7 +60,7 @@
     "id": "or-musica-004",
     "tipo": "ordenar",
     "categoria": "musica",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "enunciado": "Do andamento mais lento para o mais rápido.",
     "itens": [
       "Adagio",
@@ -79,7 +79,7 @@
     "id": "or-musica-005",
     "tipo": "ordenar",
     "categoria": "musica",
-    "dificuldade": "facil",
+    "dificuldade": "media",
     "enunciado": "Do álbum mais antigo para o mais recente.",
     "itens": [
       "Sgt. Pepper's, dos Beatles",
@@ -193,7 +193,7 @@
     "id": "or-musica-011",
     "tipo": "ordenar",
     "categoria": "musica",
-    "dificuldade": "facil",
+    "dificuldade": "media",
     "enunciado": "Da cantora que nasceu primeiro para a que nasceu por último.",
     "itens": [
       "Elis Regina",
@@ -269,7 +269,7 @@
     "id": "or-musica-015",
     "tipo": "ordenar",
     "categoria": "musica",
-    "dificuldade": "facil",
+    "dificuldade": "media",
     "enunciado": "Da música mais antiga para a mais recente.",
     "itens": [
       "Hey Jude",

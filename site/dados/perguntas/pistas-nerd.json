@@ -3,7 +3,7 @@
     "id": "tp-nerd-001",
     "tipo": "pistas",
     "categoria": "nerd",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
       "Mago",
@@ -36,7 +36,7 @@
     "id": "tp-nerd-003",
     "tipo": "pistas",
     "categoria": "nerd",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
       "Rei africano",
@@ -53,7 +53,7 @@
     "id": "tp-nerd-004",
     "tipo": "pistas",
     "categoria": "nerd",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
       "Titã",
@@ -67,7 +67,7 @@
     "id": "tp-nerd-005",
     "tipo": "pistas",
     "categoria": "nerd",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
       "Ex-cirurgião",
@@ -115,7 +115,7 @@
     "id": "tp-nerd-008",
     "tipo": "pistas",
     "categoria": "nerd",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
       "Rei dos mares",
@@ -160,7 +160,7 @@
     "id": "tp-nerd-011",
     "tipo": "pistas",
     "categoria": "nerd",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
       "Elfo",
@@ -190,7 +190,7 @@
     "id": "tp-nerd-013",
     "tipo": "pistas",
     "categoria": "nerd",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
       "Ninja loiro",
@@ -206,7 +206,7 @@
     "id": "tp-nerd-014",
     "tipo": "pistas",
     "categoria": "nerd",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
       "Quadrinista",
@@ -234,7 +234,7 @@
     "id": "tp-nerd-016",
     "tipo": "pistas",
     "categoria": "nerd",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
       "Anime",
@@ -264,7 +264,7 @@
     "id": "tp-nerd-018",
     "tipo": "pistas",
     "categoria": "nerd",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
       "Anime",
@@ -343,7 +343,7 @@
     "id": "tp-nerd-023",
     "tipo": "pistas",
     "categoria": "nerd",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "tema": "Filme ou série",
     "pistas": [
       "Nave Nostromo",
@@ -409,7 +409,7 @@
     "id": "tp-nerd-027",
     "tipo": "pistas",
     "categoria": "nerd",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Objeto",
     "pistas": [
       "Jogo de RPG",
@@ -441,7 +441,7 @@
     "id": "tp-nerd-029",
     "tipo": "pistas",
     "categoria": "nerd",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Lugar",
     "pistas": [
       "Fantasia",
@@ -458,7 +458,7 @@
     "id": "tp-nerd-030",
     "tipo": "pistas",
     "categoria": "nerd",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "tema": "Lugar",
     "pistas": [
       "Dois sóis",

@@ -44,11 +44,11 @@ export function distanciaKm(lat1, lon1, lat2, lon2) {
 export const ESCALA_LOCAL = { brasil: { perto: 30, escala: 350 }, mundo: { perto: 150, escala: 1500 } };
 
 /** Pontos (0 a 1000) pela distância: cheio até `perto`, depois cai em exponencial. */
+/** Onde Fica? (mapa): pela distância, em faixas redondas: 750, 500, 250, 100 ou 0. */
 export function pontosLocal(km, mapa) {
   const { perto, escala } = ESCALA_LOCAL[mapa];
-  if (km <= perto) return 1000;
-  const p = Math.round((1000 * Math.exp(-(km - perto) / escala)) / 10) * 10;
-  return p < 20 ? 0 : p;
+  const p = km <= perto ? 1 : Math.exp(-(km - perto) / escala);
+  return p >= 0.9 ? 750 : p >= 0.6 ? 500 : p >= 0.3 ? 250 : p >= 0.1 ? 100 : 0;
 }
 
 export function dentroDoMapa(mapa, lat, lon) {

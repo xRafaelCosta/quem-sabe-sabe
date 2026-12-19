@@ -40,57 +40,82 @@ function partidaCom(rodadas, nomes = ['a', 'b', 'c']) {
 
 // ------------------------------------------------------------ Mão na Campainha
 
-test('Campainha: o primeiro que aperta responde; acertou, ganha 800 e fecha', () => {
+test('Campainha: só o primeiro que aperta responde; ninguém mais aperta; acertou, 750 e fecha', () => {
   const p = partidaCom([{ tipo: 'campainha', perguntas: 3 }, { tipo: 'multipla', perguntas: 2 }]);
   p.abrirRespostas(1000);
   assert.equal(p.responder('a', 2, 1100).erro, 'nao-e-sua-vez', 'sem apertar, não responde');
   assert.equal(p.apertar('b', 1200).vez, true);
-  assert.equal(p.apertar('a', 1300).vez, false, 'o segundo entra na fila');
+  assert.equal(p.apertar('a', 1300).erro, 'ja-apertaram', 'depois do primeiro, ninguém aperta');
   assert.equal(p.campainha.vez, 'b');
   assert.equal(vistaCelular(p, 'b', 1300).campainha.minhaVez, true);
-  assert.equal(vistaCelular(p, 'a', 1300).campainha.naFila, true);
-  assert.equal(vistaCelular(p, 'c', 1300).campainha.podeApertar, true);
+  assert.equal(vistaCelular(p, 'c', 1300).campainha.podeApertar, false);
+  assert.equal(p.responder('a', 2, 1400).erro, 'nao-e-sua-vez');
   assert.equal(p.responder('b', 2, 1500).fechou, true);
   assert.equal(p.fase, 'revelando');
-  assert.equal(p.resultado.porJogador.b.pontos, 800);
+  assert.equal(p.resultado.porJogador.b.pontos, 500);
   assert.equal(p.resultado.porJogador.a.pontos, 0);
   assert.equal(p.resultado.campainha.vencedor, 'b');
 });
 
-test('Campainha: errou perde 300 (sem ficar negativo) e a vez passa ao próximo da fila', () => {
+test('Campainha: quem apertou e errou perde 250 e a pergunta acaba na hora', () => {
   const p = partidaCom([{ tipo: 'campainha', perguntas: 3 }, { tipo: 'multipla', perguntas: 2 }]);
   p.jogador('a').pontos = 1000;
   p.abrirRespostas(1000);
   p.apertar('a', 1100);
-  p.apertar('b', 1150);
-  p.responder('a', 0, 1300);
-  assert.equal(p.campainha.vez, 'b', 'o segundo que apertou responde');
-  assert.equal(p.apertar('a', 1400).erro, 'ja-apertou', 'quem errou não aperta de novo');
-  p.responder('b', 1, 1500);
-  assert.equal(p.campainha.vez, null, 'sem fila, a campainha reabre');
-  assert.equal(p.fase, 'respondendo');
-  p.apertar('c', 1600);
-  p.responder('c', 3, 1700);
-  assert.equal(p.fase, 'revelando', 'todos tentaram: fecha');
+  assert.equal(p.responder('a', 0, 1300).fechou, true);
+  assert.equal(p.fase, 'revelando', 'errou: acabou, ninguém mais tenta');
   const r = p.resultado.porJogador;
-  assert.equal(r.a.pontos, -300);
-  assert.equal(r.b.pontos, 0, 'quem tem zero não perde');
-  assert.equal(p.jogador('a').pontos, 700);
+  assert.equal(r.a.pontos, -250);
+  assert.equal(r.b.pontos, 0);
+  assert.equal(p.jogador('a').pontos, 750);
   assert.equal(p.resultado.campainha.vencedor, null);
 });
 
-test('Campainha: quem apertou e não respondeu a tempo conta como erro; ninguém aperta, fecha', () => {
+test('Campainha: quem apertou e errou fica de castigo só na próxima pergunta da campainha', () => {
+  const p = partidaCom([{ tipo: 'campainha', perguntas: 3 }, { tipo: 'multipla', perguntas: 2 }]);
+  p.abrirRespostas(1000);
+  p.apertar('a', 1100);
+  p.responder('a', (p.pergunta.correta + 1) % 4, 1300);
+  p.avancar();
+  if (p.fase !== 'lendo') p.avancar();
+  assert.deepEqual(p.campainha.castigo, ['a']);
+  p.abrirRespostas(5000);
+  assert.equal(vistaCelular(p, 'a', 5100).campainha.castigo, true);
+  assert.equal(vistaCelular(p, 'a', 5100).campainha.podeApertar, false);
+  assert.equal(p.apertar('a', 5100).erro, 'castigo');
+  assert.ok(p.apertar('b', 5200).ok, 'os outros apertam normalmente');
+  p.responder('b', p.pergunta.correta, 5300);
+  p.avancar();
+  if (p.fase !== 'lendo') p.avancar();
+  assert.deepEqual(p.campainha.castigo, [], 'o castigo vale uma pergunta só');
+  p.abrirRespostas(9000);
+  assert.ok(p.apertar('a', 9100).ok);
+});
+
+test('Campainha: erro com zero pontos não fica negativo; quem apertou e demorou conta como erro', () => {
   const p = partidaCom([{ tipo: 'campainha', perguntas: 3 }, { tipo: 'multipla', perguntas: 2 }]);
   p.jogador('a').pontos = 500;
   p.abrirRespostas(0);
   p.apertar('a', 100);
   p.tique(100 + 8001);
-  assert.equal(p.campainha.tentativas[0].id, 'a');
-  assert.equal(p.campainha.vez, null);
-  p.tique(100 + 8001 + 8001); // a campainha reaberta também acaba
   assert.equal(p.fase, 'revelando');
-  assert.equal(p.resultado.porJogador.a.pontos, -300);
+  assert.equal(p.resultado.porJogador.a.pontos, -250);
   assert.equal(p.resultado.porJogador.a.respondeu, false);
+  p.avancar();
+  if (p.fase !== 'lendo') p.avancar();
+  p.abrirRespostas(50000);
+  p.apertar('b', 50100);
+  p.responder('b', 0, 50200);
+  assert.equal(p.resultado.porJogador.b.pontos, 0, 'quem tem zero não perde');
+});
+
+test('Campainha: ninguém apertou no tempo, fecha sem pontos', () => {
+  const p = partidaCom([{ tipo: 'campainha', perguntas: 3 }, { tipo: 'multipla', perguntas: 2 }]);
+  p.abrirRespostas(0);
+  p.tique(15001);
+  assert.equal(p.fase, 'revelando');
+  assert.equal(p.resultado.campainha.vencedor, null);
+  assert.ok(Object.values(p.resultado.porJogador).every((r) => r.pontos === 0));
 });
 
 // ------------------------------------------------------------ Antes ou Depois
@@ -123,12 +148,12 @@ test('Antes ou Depois: relâmpago com sequência multiplicando, como o V ou F', 
     assert.match(textoAnos(p.pergunta), /: \d{4} · /);
     p.avancar();
   }
-  assert.deepEqual(seq, [200, 400, 600]);
+  assert.deepEqual(seq, [250, 500, 750]);
 });
 
 // ------------------------------------------------------------ Último de Pé
 
-test('Último de Pé: perguntas do fácil ao difícil; quem erra sai; o último leva 1000', () => {
+test('Último de Pé: perguntas do fácil ao difícil; quem erra sai; o último leva +500', () => {
   const p = partidaCom([{ tipo: 'ultimo', perguntas: 6 }, { tipo: 'multipla', perguntas: 2 }]);
   const ordem = p.rodada.perguntas.map((q) => q.dificuldade);
   assert.deepEqual(ordem, ordem.slice().sort((a, b) => DIFS.indexOf(a) - DIFS.indexOf(b)));
@@ -145,7 +170,7 @@ test('Último de Pé: perguntas do fácil ao difícil; quem erra sai; o último 
   p.responder('b', 2, 10);
   p.responder('c', 1, 10);
   assert.deepEqual(p.resultado.ultimo.eliminados, ['c']);
-  assert.equal(p.resultado.porJogador.a.pontos, 200);
+  assert.equal(p.resultado.porJogador.a.pontos, 250);
   assert.equal(vistaCelular(p, 'c', 20).resultado.eliminado, true);
   p.avancar();
   assert.deepEqual(p.participantes(), ['a', 'b'], 'quem saiu não responde mais');
@@ -156,7 +181,7 @@ test('Último de Pé: perguntas do fácil ao difícil; quem erra sai; o último 
   p.fecharRespostas(20);
   assert.equal(p.resultado.ultimo.fim, true);
   assert.deepEqual(p.resultado.ultimo.campeoes, ['a']);
-  assert.equal(p.resultado.porJogador.a.pontos, 1200);
+  assert.equal(p.resultado.porJogador.a.pontos, 750, '250 da pergunta + 500 de último de pé');
   assert.equal(p.ultimaDaRodada, true, 'a rodada acaba antes das 6 perguntas');
   p.avancar();
   assert.equal(p.fase, 'fimRodada');
@@ -167,7 +192,7 @@ test('Último de Pé: perguntas do fácil ao difícil; quem erra sai; o último 
 
 // ------------------------------------------------------------ Ladrão de Pontos
 
-test('Ladrão: quem acertou mais rápido rouba 300 de quem escolher', () => {
+test('Ladrão: quem acertou mais rápido rouba 250 de quem escolher', () => {
   const p = partidaCom([{ tipo: 'ladrao', perguntas: 3 }, { tipo: 'multipla', perguntas: 2 }]);
   p.jogador('c').pontos = 1000;
   p.abrirRespostas(0);
@@ -187,8 +212,8 @@ test('Ladrão: quem acertou mais rápido rouba 300 de quem escolher', () => {
   assert.equal(p.roubar('a', 1).erro, 'nao-e-sua-vez');
   const antes = p.jogador('b').pontos;
   assert.ok(p.roubar('b', 1).ok);
-  assert.equal(p.jogador('c').pontos, 700);
-  assert.equal(p.jogador('b').pontos, antes + 300);
+  assert.equal(p.jogador('c').pontos, 750);
+  assert.equal(p.jogador('b').pontos, antes + 250);
   assert.equal(vistaCelular(p, 'c', 1100).roubo.souVitima, true);
   p.avancar();
   assert.equal(p.fase, 'lendo', 'segue para a próxima pergunta');
@@ -262,4 +287,177 @@ test('Partidas prontas: quadros sorteados, sem repetir, e a Aposta nunca fecha a
   const a = configDoPacote('normal', criarRng(1)).rodadas.map((r) => r.tipo).join();
   const b = configDoPacote('normal', criarRng(2)).rodadas.map((r) => r.tipo).join();
   assert.notEqual(a, b, 'cada escolha sorteia de novo');
+});
+
+// ------------------------------------------------------------ Mini-game: quem acertar primeiro leva
+
+test('Quem acertar primeiro leva: o primeiro acerto encerra e só ele pontua', () => {
+  const p = partidaCom([{ tipo: 'multipla', perguntas: 3 }, { tipo: 'multipla', perguntas: 2 }]);
+  p.pergunta.primeiroLeva = true;
+  assert.equal(vistaCelular(p, 'a', 0).pergunta?.primeiroLeva ?? true, true);
+  p.abrirRespostas(0);
+  assert.equal(p.responder('c', (p.pergunta.correta + 1) % 4, 100).fechou, false, 'errar não encerra');
+  assert.equal(p.responder('b', p.pergunta.correta, 200).fechou, true, 'o primeiro acerto encerra');
+  assert.equal(p.fase, 'revelando');
+  const r = p.resultado.porJogador;
+  assert.equal(r.b.pontos, 500);
+  assert.equal(r.a.pontos, 0);
+  assert.equal(r.c.pontos, 0);
+  assert.equal(p.resultado.primeiroLeva.vencedor, 'b');
+  assert.equal(vistaCelular(p, 'b', 300).resultado.primeiroLeva.souEu, true);
+});
+
+test('Quem acertar primeiro leva: sai em cerca de metade das partidas, numa múltipla que não é a primeira', async () => {
+  const { sortearMiniGames } = await import('../site/js/core/selecao.js');
+  const rng = criarRng(3);
+  let com = 0;
+  for (let i = 0; i < 400; i += 1) {
+    const rodadas = [{ tipo: 'multipla', perguntas: [1, 2, 3].map((k) => ({ tipo: 'multipla', id: k })) }, { tipo: 'vf', perguntas: [{ tipo: 'vf' }] }];
+    sortearMiniGames(rodadas, rng);
+    const marcadas = rodadas.flatMap((r) => r.perguntas).filter((q) => q.primeiroLeva);
+    assert.ok(marcadas.length <= 1);
+    if (marcadas.length) { com += 1; assert.notEqual(marcadas[0].id, 1, 'nunca a primeira da rodada'); assert.equal(marcadas[0].tipo, 'multipla'); }
+  }
+  assert.ok(com > 160 && com < 240, `saiu em ${com} de 400`);
+});
+
+// ------------------------------------------------------------ Vem pro X1
+
+/** Partida que começa no X1, com pontos já dados para definir a ordem (d > b > a > c > e). */
+function partidaX1(nomes = ['a', 'b', 'c', 'd', 'e'], dobro = false) {
+  const rodadas = dobro ? [{ tipo: 'x1', perguntas: 1 }] : [{ tipo: 'x1', perguntas: 1 }, { tipo: 'multipla', perguntas: 2 }];
+  const p = new Partida({ banco: banco(), rng: criarRng(11), historico: new Set() });
+  nomes.forEach((n) => p.entrar(n, n.toUpperCase()));
+  p.configurar('a', { rodadas, tempo: 'normal', categorias: ['gerais'] });
+  assert.ok(p.iniciar('a').ok);
+  const pts = { d: 900, b: 700, a: 500, c: 300, e: 100 };
+  for (const n of nomes) p.jogador(n).pontos = pts[n] ?? 0;
+  p.avancar(); // abertura -> primeiro desafio
+  return p;
+}
+
+/** Responde a pergunta do duelo: `quem` acerta primeiro (o outro erra depois), ou ninguém. */
+function pontoPara(p, quem, t) {
+  p.abrirRespostas(t);
+  const [x, y] = p.participantes();
+  if (quem) p.responder(quem, 2, t + 100);
+  else { p.responder(x, 0, t + 100); p.responder(y, 1, t + 200); }
+  assert.equal(p.fase, 'revelando');
+  return p.resultado.x1;
+}
+
+test('X1: do líder ao último, cada um chama quem ainda não duelou; melhor de 3 leva 1000', () => {
+  const p = partidaX1();
+  assert.equal(p.rodada.perguntas.length, 15, '5 jogadores: 2 duelos e a repescagem, até 5 perguntas cada');
+  assert.equal(p.fase, 'desafiando');
+  assert.equal(p.x1.desafiante, 'd', 'o líder escolhe primeiro');
+  assert.deepEqual(p.x1.alvos, ['b', 'a', 'c', 'e']);
+  assert.equal(p.desafiar('b', 0).erro, 'nao-e-sua-vez');
+  assert.equal(vistaCelular(p, 'd', 0).x1.alvos.length, 4);
+  assert.equal(vistaCelular(p, 'b', 0).x1.alvos, null, 'só quem desafia vê a lista');
+  assert.ok(p.desafiar('d', 3).ok); // chama o e
+  assert.equal(p.x1.escolhido, 'e');
+  assert.ok(p.avancar());
+  assert.equal(p.fase, 'lendo');
+  assert.deepEqual(p.participantes(), ['d', 'e'], 'só a dupla responde');
+  assert.equal(p.responder('a', 2, 0).erro, 'fora-de-hora');
+  // 1ª: e acerta primeiro e fecha na hora
+  p.abrirRespostas(1000);
+  assert.equal(p.responder('a', 2, 1050).erro, 'nao-participa');
+  assert.equal(p.responder('e', 2, 1100).fechou, true, 'o primeiro acerto encerra');
+  assert.deepEqual(p.resultado.x1.placar, { d: 0, e: 1 });
+  assert.equal(p.resultado.porJogador.e.pontos, 0, 'o ponto do duelo não vale pontos no placar');
+  p.avancar();
+  // 2ª: ninguém acerta; 3ª e 4ª: d acerta
+  assert.equal(pontoPara(p, null, 2000).ponto, null);
+  p.avancar();
+  pontoPara(p, 'd', 3000);
+  p.avancar();
+  const r = pontoPara(p, 'd', 4000);
+  assert.deepEqual(r.placar, { d: 2, e: 1 });
+  assert.equal(r.fim, true);
+  assert.equal(r.vencedor, 'd');
+  assert.equal(p.resultado.porJogador.d.pontos, 500);
+  assert.equal(p.jogador('d').pontos, 1400);
+  assert.equal(vistaCelular(p, 'd', 4100).resultado.x1.souVencedor, true);
+  // próximo desafio: b (o mais bem colocado que sobrou) escolhe entre a e c
+  p.avancar();
+  assert.equal(p.fase, 'desafiando');
+  assert.equal(p.x1.desafiante, 'b');
+  assert.deepEqual(p.x1.alvos, ['a', 'c'], 'quem já duelou não pode ser chamado');
+  // demorou: o jogo sorteia
+  p.abrirDesafio(10000);
+  assert.equal(p.tique(10000 + 12001), true);
+  assert.ok(['a', 'c'].includes(p.x1.escolhido));
+  assert.equal(p.x1.automatico, true);
+  p.avancar();
+  pontoPara(p, 'b', 20000);
+  p.avancar();
+  pontoPara(p, 'b', 21000);
+  assert.equal(p.ultimaDaRodada, false, 'sobrou um: ainda tem a repescagem');
+  const perdedorB = p.x1.escolhido;
+  p.avancar();
+  // número ímpar: quem sobrou (c ou a) escolhe qual dos perdedores enfrenta (e ou o que perdeu pro b)
+  assert.equal(p.fase, 'desafiando');
+  assert.equal(p.x1.repescagem, true);
+  assert.equal(p.x1.desafiante, ['a', 'c'].find((i) => i !== perdedorB));
+  assert.deepEqual(p.x1.alvos, ['e', perdedorB], 'só os perdedores podem ser escolhidos');
+  assert.equal(p.desafiar('d', 0).erro, 'nao-e-sua-vez');
+  assert.ok(p.desafiar(p.x1.desafiante, 1).ok);
+  assert.equal(p.x1.escolhido, perdedorB);
+  p.avancar();
+  const sobrou = p.x1.desafiante;
+  pontoPara(p, sobrou, 30000);
+  p.avancar();
+  pontoPara(p, sobrou, 31000);
+  assert.equal(p.jogador(sobrou).pontos >= 500, true, 'quem sobrou também pode ganhar');
+  assert.equal(p.ultimaDaRodada, true);
+  p.avancar();
+  assert.equal(p.fase, 'fimRodada');
+});
+
+test('X1: com 5 perguntas sem ninguém chegar a 2, vence quem está na frente; empatado, ninguém', () => {
+  const p = partidaX1(['a', 'b'], true);
+  assert.equal(p.x1.desafiante, 'b');
+  p.desafiar('b', 0);
+  p.avancar();
+  pontoPara(p, 'a', 0); p.avancar();
+  pontoPara(p, 'b', 1000); p.avancar();
+  pontoPara(p, null, 2000); p.avancar();
+  pontoPara(p, null, 3000); p.avancar();
+  const r = pontoPara(p, null, 4000);
+  assert.equal(r.fim, true);
+  assert.equal(r.vencedor, null, '1 a 1: ninguém leva');
+  p.avancar();
+  assert.equal(p.fase, 'fimRodada');
+});
+
+test('X1: na última rodada o bônus dobra', () => {
+  const p = partidaX1(['a', 'b'], true);
+  p.desafiar('b', 0);
+  p.avancar();
+  pontoPara(p, 'a', 0); p.avancar();
+  const r = pontoPara(p, 'a', 1000);
+  assert.equal(r.vencedor, 'a');
+  assert.equal(p.resultado.porJogador.a.pontos, 1000);
+});
+
+test('Três Pistas: com número par ou ímpar, todos começam e jogam o mesmo número de duelos', async () => {
+  const { perguntasDaRodada } = await import('../site/js/core/selecao.js');
+  for (const n of [2, 3, 4, 5, 6, 7]) {
+    for (const voltas of [1, 2, 3]) {
+      const p = new Partida({ banco: [], rng: criarRng(n * 10 + voltas), historico: new Set() });
+      for (let i = 0; i < n; i += 1) p.entrar(`j${i}`, `J${i}`);
+      const comeca = {}; const joga = {};
+      for (let i = 0; i < perguntasDaRodada({ tipo: 'pistas', perguntas: voltas }, n); i += 1) {
+        p.perguntaIdx = i;
+        const d = p.montarDuelo();
+        comeca[d.ids[0]] = (comeca[d.ids[0]] ?? 0) + 1;
+        for (const id of d.ids) joga[id] = (joga[id] ?? 0) + 1;
+      }
+      assert.equal(Object.keys(joga).length, n, `${n} jogadores: ninguém fica sem jogar`);
+      assert.equal(new Set(Object.values(joga)).size, 1, `${n} jogadores, ${voltas} voltas: todos jogam igual`);
+      assert.equal(new Set(Object.values(comeca)).size, 1, `${n} jogadores, ${voltas} voltas: todos começam igual`);
+    }
+  }
 });

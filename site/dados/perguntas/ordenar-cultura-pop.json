@@ -3,7 +3,7 @@
   "id": "or-cultura-pop-001",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do mais antigo para o mais recente.",
   "itens": [
    "Jurassic Park",
@@ -22,7 +22,7 @@
   "id": "or-cultura-pop-002",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do mais antigo para o mais recente.",
   "itens": [
    "E.T.",
@@ -60,7 +60,7 @@
   "id": "or-cultura-pop-004",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do jogo mais antigo para o mais recente.",
   "itens": [
    "Pac-Man",
@@ -79,7 +79,7 @@
   "id": "or-cultura-pop-005",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Da animação da Disney mais antiga para a mais recente.",
   "itens": [
    "Branca de Neve",
@@ -98,7 +98,7 @@
   "id": "or-cultura-pop-006",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do filme mais antigo para o mais recente.",
   "itens": [
    "Superman de Christopher Reeve",
@@ -117,7 +117,7 @@
   "id": "or-cultura-pop-007",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Do personagem criado há mais tempo para o mais recente.",
   "itens": [
    "Mickey Mouse",

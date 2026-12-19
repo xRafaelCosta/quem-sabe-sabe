@@ -1,3 +1,4 @@
+import { MINI_MULTIPLA } from '../site/js/core/selecao.js';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { Partida, MAX_JOGADORES } from '../site/js/core/partida.js';
@@ -47,6 +48,14 @@ function respostaErrada(q) {
   }
 }
 
+/** Tira o mini-game sorteado (estes testes são da regra normal). */
+function semMiniGame(p) {
+  const marcas = [...MINI_MULTIPLA, 'ouro'];
+  for (const r of p.rodadas) for (const q of r.perguntas) for (const m of marcas) delete q[m];
+  if (p.pergunta) for (const m of marcas) delete p.pergunta[m];
+  p.mini = null;
+}
+
 test('lobby: diretor é o 1º conectado e passa adiante se ele sair', () => {
   const p = novaPartida();
   p.entrar('a', 'Leo');
@@ -90,7 +99,7 @@ test('sala cheia recusa o 17º', () => {
 test('seleção: sem repetir na partida, respeita categoria e histórico', () => {
   const banco = bancoTeste();
   const historico = new Set(banco.filter((q) => q.id.endsWith('-001')).map((q) => q.id));
-  const cfg = { rodadas: [{ tipo: 'multipla', perguntas: 15 }, { tipo: 'multipla', perguntas: 10 }], tempo: 'normal', categorias: ['brasil'] };
+  const cfg = { rodadas: [{ tipo: 'multipla', perguntas: 15 }, { tipo: 'multipla', perguntas: 10 }], tempo: 'normal', categorias: ['mundo'] };
   const { rodadas, usadas } = montarRodadas(cfg, banco, historico, criarRng(3));
   const ids = rodadas.flatMap((r) => r.perguntas.map((q) => q.id));
   assert.equal(ids.length, 25);
@@ -129,13 +138,14 @@ test('partida inteira: acerto rápido, sequência, dobro na última e pódio', (
   p.configurar('a', { rodadas: [{ tipo: 'multipla', perguntas: 3 }, { tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
   assert.ok(p.iniciar('a').ok);
   assert.ok(p.jogador('b').personagem, 'personagem sorteado para quem não escolheu');
+  semMiniGame(p);
   let t = 1000;
   const ganhosA = [];
   while (p.fase !== 'podio') {
     if (p.fase === 'lendo') {
       p.abrirRespostas(t);
       const q = p.pergunta;
-      p.responder('a', respostaCerta(q), t);          // na hora: 1000
+      p.responder('a', respostaCerta(q), t);          // na hora: 500 + 250
       p.responder('b', respostaErrada(q), t + 500);   // erra
       assert.equal(p.fase, 'revelando', 'todos responderam -> fecha sozinho');
       ganhosA.push(p.resultado.porJogador.a.pontos);
@@ -145,9 +155,9 @@ test('partida inteira: acerto rápido, sequência, dobro na última e pódio', (
     }
     t += 10000;
   }
-  // rodada 1: 1000, 1100, 1200 ; rodada 2 (dobro): (1300)*2, (1400)*2
-  assert.deepEqual(ganhosA, [1000, 1100, 1200, 2600, 2800]);
-  assert.equal(p.jogador('a').pontos, 8700);
+  // rodada 1: 750, depois +100 pegando fogo ; rodada 2 (dobro): 850*2
+  assert.deepEqual(ganhosA, [600, 700, 700, 1400, 1400]);
+  assert.equal(p.jogador('a').pontos, 4800);
   assert.equal(p.ranking()[0].id, 'a');
   assert.equal(vistaCelular(p, 'a').podio[0].nome, 'Leo');
 });
@@ -165,7 +175,7 @@ test('tempo esgotado fecha a pergunta; quem não respondeu leva 0 e perde a sequ
   assert.equal(p.tique(19999), false);
   assert.equal(p.tique(20000), true);
   assert.equal(p.fase, 'revelando');
-  assert.equal(p.resultado.porJogador.a.pontos, 750);
+  assert.equal(p.resultado.porJogador.a.pontos, 550, 'respondeu no 2º terço do tempo');
   assert.equal(p.resultado.porJogador.b.respondeu, false);
   assert.equal(p.responder('b', 0, 20001).erro, 'fora-de-hora');
 });
@@ -187,7 +197,7 @@ test('V ou F: acertos seguidos multiplicam e não há ranking entre afirmações
     t += 7000;
   }
   // única rodada = última = dobro
-  assert.deepEqual(ganhos, [400, 800, 1200, 0, 400, 800]);
+  assert.deepEqual(ganhos, [500, 1000, 1500, 0, 500, 1000]);
   assert.equal(p.fase, 'fimRodada');
 });
 
@@ -212,7 +222,7 @@ test('três pistas: duelo, uma pista por vez; errou passa para o outro; erro de 
   assert.equal(p.daVez, x);
   p.responder(x, p.pergunta.resposta.toUpperCase().replace('RESPOSTA', 'RESPSOTA'), 22000);
   assert.equal(p.fase, 'revelando');
-  assert.equal(p.resultado.porJogador[x].pontos, 400);
+  assert.equal(p.resultado.porJogador[x].pontos, 250);
   assert.equal(p.resultado.porJogador[y].pontos, 0);
   assert.equal(p.resultado.duelo.vencedor, x);
   assert.deepEqual(p.resultado.duelo.tentativas.map((t) => t.id), [x, y, x]);
@@ -232,7 +242,7 @@ test('três pistas: cada um começa o mesmo número de vezes e o adversário gir
     duelos.push(p.duelo.ids.join(''));
     p.abrirRespostas(t);
     p.responder(p.daVez, p.pergunta.resposta, t + 10);
-    assert.equal(p.resultado.porJogador[p.duelo.ids[0]].pontos, 1000, 'acertou na 1ª pista');
+    assert.equal(p.resultado.porJogador[p.duelo.ids[0]].pontos, 750, 'acertou na 1ª pista');
     p.avancar();
     if (p.fase === 'ranking') p.avancar();
     t += 1000;
@@ -304,8 +314,8 @@ test('estimativa: mais perto ganha bônus', () => {
   p.abrirRespostas(t);
   p.responder('a', '900', t);
   p.responder('b', 600, t);
-  assert.equal(p.resultado.porJogador.a.pontos, 800 + 200 + 0);
-  assert.equal(p.resultado.porJogador.b.pontos, 200);
+  assert.equal(p.resultado.porJogador.a.pontos, 500 + 250, 'errou 10%: 500, mais o bônus de mais perto');
+  assert.equal(p.resultado.porJogador.b.pontos, 100, 'errou 40%: 100');
   assert.deepEqual(p.resultado.maisPerto, ['a']);
 });
 
@@ -316,6 +326,7 @@ test('empate no 1º lugar vai para o desempate por estimativa', () => {
   p.entrar('c', 'C');
   p.configurar('a', { rodadas: [{ tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
   p.iniciar('a');
+  semMiniGame(p);
   p.avancar();
   let t = 0;
   while (p.fase !== 'lendo' || !p.desempate) {

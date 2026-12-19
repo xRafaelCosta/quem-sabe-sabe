@@ -20,6 +20,21 @@ export function marcarUsadas(historico, ids) {
   for (const id of ids) { historico.delete(id); historico.add(id); }
 }
 
+/**
+ * Perguntas que um celular já viu (em outra TV ou navegador) entram no histórico desta TV
+ * como as mais antigas: não saem de novo enquanto houver pergunta nova.
+ * @returns {number} quantas entraram
+ */
+export function juntarVistas(historico, ids) {
+  if (!Array.isArray(ids)) return 0;
+  const novos = ids.filter((id) => typeof id === 'string' && id.length < 80 && !historico.has(id));
+  if (!novos.length) return 0;
+  const tudo = [...new Set(novos), ...historico];
+  historico.clear();
+  tudo.forEach((id) => historico.add(id));
+  return novos.length;
+}
+
 /** Guarda o histórico; quando quase tudo já saiu, esquece a metade mais antiga. */
 export function gravarHistorico(historico, totalBanco) {
   let ids = [...historico];

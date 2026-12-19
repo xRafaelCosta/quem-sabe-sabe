@@ -3,7 +3,7 @@
   "id": "es-mundo-001",
   "tipo": "estimativa",
   "categoria": "mundo",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos metros de altura tem a Estátua da Liberdade, do chão até a ponta da tocha?",
   "resposta": 93,
   "unidade": "metros"
@@ -12,7 +12,7 @@
   "id": "es-mundo-002",
   "tipo": "estimativa",
   "categoria": "mundo",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos metros de altura tem o Burj Khalifa, em Dubai?",
   "resposta": 828,
   "unidade": "metros"
@@ -57,7 +57,7 @@
   "id": "es-mundo-007",
   "tipo": "estimativa",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Quantos metros de altura tem o Salto Ángel, a maior cachoeira do mundo, na Venezuela?",
   "resposta": 979,
   "unidade": "metros"
@@ -66,7 +66,7 @@
   "id": "es-mundo-008",
   "tipo": "estimativa",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Quantos quilômetros de extensão tem o Grand Canyon, nos Estados Unidos?",
   "resposta": 446,
   "unidade": "km"
@@ -75,7 +75,7 @@
   "id": "es-mundo-009",
   "tipo": "estimativa",
   "categoria": "mundo",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos metros de altitude tem o Monte Fuji, no Japão?",
   "resposta": 3776,
   "unidade": "metros"
@@ -84,7 +84,7 @@
   "id": "es-mundo-010",
   "tipo": "estimativa",
   "categoria": "mundo",
-  "dificuldade": "facil",
+  "dificuldade": "dificil",
   "enunciado": "Quantos metros de altura tem o Taj Mahal, na Índia?",
   "resposta": 73,
   "unidade": "metros"
@@ -93,7 +93,7 @@
   "id": "es-mundo-011",
   "tipo": "estimativa",
   "categoria": "mundo",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos metros de altura tinha a Grande Pirâmide de Gizé, no Egito, quando foi construída?",
   "resposta": 147,
   "unidade": "metros"
@@ -102,7 +102,7 @@
   "id": "es-mundo-012",
   "tipo": "estimativa",
   "categoria": "mundo",
-  "dificuldade": "facil",
+  "dificuldade": "dificil",
   "enunciado": "Quantos metros de altura tem a torre do Big Ben, em Londres?",
   "resposta": 96,
   "unidade": "metros"
@@ -111,7 +111,7 @@
   "id": "es-mundo-013",
   "tipo": "estimativa",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "dificil",
   "enunciado": "Quantos metros de altura tem a Torre de Pisa, na Itália?",
   "resposta": 56,
   "unidade": "metros"
@@ -147,7 +147,7 @@
   "id": "es-mundo-017",
   "tipo": "estimativa",
   "categoria": "mundo",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos quilômetros separam Londres de Nova York, em linha reta?",
   "resposta": 5570,
   "unidade": "km"
@@ -165,7 +165,7 @@
   "id": "es-mundo-019",
   "tipo": "estimativa",
   "categoria": "mundo",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos andares tem o Empire State Building, em Nova York?",
   "resposta": 102,
   "unidade": "andares"
@@ -210,7 +210,7 @@
   "id": "es-mundo-024",
   "tipo": "estimativa",
   "categoria": "mundo",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "enunciado": "Quantos quilômetros quadrados tem a Rússia, o maior país do mundo?",
   "resposta": 17100000,
   "unidade": "km²"
@@ -228,7 +228,7 @@
   "id": "es-mundo-026",
   "tipo": "estimativa",
   "categoria": "mundo",
-  "dificuldade": "facil",
+  "dificuldade": "dificil",
   "enunciado": "Quantos metros de altura tem a Tokyo Skytree, no Japão?",
   "resposta": 634,
   "unidade": "metros"

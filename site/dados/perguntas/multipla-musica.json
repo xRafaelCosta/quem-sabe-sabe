@@ -172,7 +172,7 @@
   "id": "mc-musica-013",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Cartola foi um dos fundadores de qual escola de samba?",
   "alternativas": [
    "Mangueira",
@@ -200,7 +200,7 @@
   "id": "mc-musica-015",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual cantora brasileira era chamada de Pimentinha?",
   "alternativas": [
    "Gal Costa",
@@ -228,7 +228,7 @@
   "id": "mc-musica-017",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual banda mineira tem Samuel Rosa como vocalista?",
   "alternativas": [
    "Skank",
@@ -256,7 +256,7 @@
   "id": "mc-musica-019",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual cantora é chamada de Rainha do Rock brasileiro?",
   "alternativas": [
    "Cássia Eller",
@@ -284,7 +284,7 @@
   "id": "mc-musica-021",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual banda brasileira tem os integrantes Tony Bellotto e Paulo Miklos?",
   "alternativas": [
    "Titãs",
@@ -340,7 +340,7 @@
   "id": "mc-musica-025",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual cantor americano é chamado de The Boss?",
   "alternativas": [
    "Bruce Springsteen",
@@ -354,7 +354,7 @@
   "id": "mc-musica-026",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "pergunta": "Qual cantora é chamada de Rainha do Soul?",
   "alternativas": [
    "Diana Ross",
@@ -368,7 +368,7 @@
   "id": "mc-musica-027",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual álbum de Michael Jackson, lançado em 1982, é um dos mais vendidos da história?",
   "alternativas": [
    "Bad",
@@ -425,7 +425,7 @@
   "id": "mc-musica-031",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Quem compôs o Bolero, famoso por repetir a mesma melodia?",
   "alternativas": [
    "Claude Debussy",
@@ -439,7 +439,7 @@
   "id": "mc-musica-032",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual compositor brasileiro escreveu as Bachianas Brasileiras?",
   "alternativas": [
    "Carlos Gomes",
@@ -453,7 +453,7 @@
   "id": "mc-musica-033",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Quem compôs a ópera O Guarani, inspirada no romance de José de Alencar?",
   "alternativas": [
    "Carlos Gomes",
@@ -467,7 +467,7 @@
   "id": "mc-musica-034",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual instrumento tem uma moldura grande e dezenas de cordas dedilhadas?",
   "alternativas": [
    "Violão",
@@ -523,7 +523,7 @@
   "id": "mc-musica-038",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Em qual país nasceu a ópera, no fim do século 16?",
   "alternativas": [
    "França",
@@ -621,7 +621,7 @@
   "id": "mc-musica-045",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "De qual país é a banda de rock AC/DC?",
   "alternativas": [
    "Austrália",
@@ -691,7 +691,7 @@
   "id": "mc-musica-050",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual cantora lançou o álbum visual Lemonade, em 2016?",
   "alternativas": [
    "Rihanna",
@@ -789,7 +789,7 @@
   "id": "mc-musica-057",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Quem lançou o álbum Purple Rain, em 1984?",
   "alternativas": [
    "Prince",
@@ -859,7 +859,7 @@
   "id": "mc-musica-062",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Quantas cordas tem uma viola caipira tradicional?",
   "alternativas": [
    "Seis",
@@ -902,7 +902,7 @@
   "id": "mc-musica-065",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual movimento musical de Recife teve Chico Science e Nação Zumbi?",
   "alternativas": [
    "Manguebeat",
@@ -958,7 +958,7 @@
   "id": "mc-musica-069",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "De qual país vem o didgeridoo, um instrumento de sopro feito de tronco?",
   "alternativas": [
    "Austrália",
@@ -972,7 +972,7 @@
   "id": "mc-musica-070",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual instrumento indiano George Harrison aprendeu a tocar?",
   "alternativas": [
    "Tabla",
@@ -1042,7 +1042,7 @@
   "id": "mc-musica-075",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Quem compôs o oratório Messias, que tem o coro Aleluia?",
   "alternativas": [
    "Bach",
@@ -1056,7 +1056,7 @@
   "id": "mc-musica-076",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Quem compôs os Concertos de Brandenburgo?",
   "alternativas": [
    "Handel",
@@ -1070,7 +1070,7 @@
   "id": "mc-musica-077",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual compositor nascido na Polônia é famoso por suas peças para piano?",
   "alternativas": [
    "Chopin",
@@ -1098,7 +1098,7 @@
   "id": "mc-musica-079",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Quem compôs a valsa Danúbio Azul?",
   "alternativas": [
    "Franz Schubert",
@@ -1112,7 +1112,7 @@
   "id": "mc-musica-080",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Quem compôs as óperas Tosca e Madame Butterfly?",
   "alternativas": [
    "Verdi",
@@ -1126,7 +1126,7 @@
   "id": "mc-musica-081",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual tenor italiano integrou o trio Os Três Tenores?",
   "alternativas": [
    "Luciano Pavarotti",
@@ -1140,7 +1140,7 @@
   "id": "mc-musica-082",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Quem compôs o musical O Fantasma da Ópera?",
   "alternativas": [
    "Stephen Sondheim",
@@ -1210,7 +1210,7 @@
   "id": "mc-musica-087",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual cantor americano era conhecido como o Homem de Preto?",
   "alternativas": [
    "Elvis Presley",
@@ -1238,7 +1238,7 @@
   "id": "mc-musica-089",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual cantora de jazz era chamada de Lady Day?",
   "alternativas": [
    "Billie Holiday",
@@ -1280,7 +1280,7 @@
   "id": "mc-musica-092",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual banda foi a grande rival do Oasis no britpop dos anos 1990?",
   "alternativas": [
    "Radiohead",
@@ -1294,7 +1294,7 @@
   "id": "mc-musica-093",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual banda britânica tem Thom Yorke como vocalista?",
   "alternativas": [
    "Radiohead",
@@ -1322,7 +1322,7 @@
   "id": "mc-musica-095",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Quem lançou o álbum Back to Black, em 2006?",
   "alternativas": [
    "Adele",
@@ -1378,7 +1378,7 @@
   "id": "mc-musica-099",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "facil",
+  "dificuldade": "media",
   "pergunta": "Qual cantor britânico integrou a dupla Wham!?",
   "alternativas": [
    "Elton John",
@@ -1392,7 +1392,7 @@
   "id": "mc-musica-100",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual banda americana de punk rock tem Billie Joe Armstrong como vocalista?",
   "alternativas": [
    "Blink-182",
@@ -1406,7 +1406,7 @@
   "id": "mc-musica-101",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual banda britânica gravou Smoke on the Water?",
   "alternativas": [
    "Deep Purple",
@@ -1420,7 +1420,7 @@
   "id": "mc-musica-102",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual é o nome do mascote do Iron Maiden?",
   "alternativas": [
    "Vic Rattlehead",
@@ -1462,7 +1462,7 @@
   "id": "mc-musica-105",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual vocalista dos Doors era chamado de Rei Lagarto?",
   "alternativas": [
    "Jim Morrison",
@@ -1476,7 +1476,7 @@
   "id": "mc-musica-106",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual banda tem Ozzy Osbourne como vocalista original?",
   "alternativas": [
    "Judas Priest",
@@ -1518,7 +1518,7 @@
   "id": "mc-musica-109",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual instrumento, também chamado de gaita, é símbolo da música gaúcha?",
   "alternativas": [
    "Acordeão",
@@ -1532,7 +1532,7 @@
   "id": "mc-musica-110",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual apelido ficou famoso para o cantor Tim Maia?",
   "alternativas": [
    "Rei do Baião",
@@ -1546,7 +1546,7 @@
   "id": "mc-musica-111",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual cantor é irmão de Maria Bethânia?",
   "alternativas": [
    "Gilberto Gil",
@@ -1588,7 +1588,7 @@
   "id": "mc-musica-114",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Quem foi o vocalista do Charlie Brown Jr.?",
   "alternativas": [
    "Marcelo D2",
@@ -1602,7 +1602,7 @@
   "id": "mc-musica-115",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual banda carioca tinha Marcelo Camelo e Rodrigo Amarante?",
   "alternativas": [
    "Cidade Negra",
@@ -1616,7 +1616,7 @@
   "id": "mc-musica-116",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual cantor foi vocalista do grupo Cidade Negra?",
   "alternativas": [
    "Seu Jorge",
@@ -1644,7 +1644,7 @@
   "id": "mc-musica-118",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual instrumento de sopro tem palheta dupla e som anasalado?",
   "alternativas": [
    "Clarinete",
@@ -1658,7 +1658,7 @@
   "id": "mc-musica-119",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual festival de 1969 reuniu centenas de milhares de pessoas numa fazenda de Nova York?",
   "alternativas": [
    "Coachella",
@@ -1672,7 +1672,7 @@
   "id": "mc-musica-120",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual cantor lançou o sucesso Despacito, em 2017?",
   "alternativas": [
    "Enrique Iglesias",
@@ -1686,7 +1686,7 @@
   "id": "mc-musica-121",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "Qual cantor da Jovem Guarda era chamado de Tremendão?",
   "alternativas": [
    "Erasmo Carlos",
@@ -1714,7 +1714,7 @@
   "id": "mc-musica-123",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Em qual país nasceu Beethoven?",
   "alternativas": [
    "Áustria",
@@ -1728,7 +1728,7 @@
   "id": "mc-musica-124",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "pergunta": "Qual cantor criou o personagem Ziggy Stardust?",
   "alternativas": [
    "Elton John",
@@ -1742,13 +1742,1203 @@
   "id": "mc-musica-125",
   "tipo": "multipla",
   "categoria": "musica",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "pergunta": "De qual país é o grupo eletrônico Kraftwerk?",
   "alternativas": [
    "Alemanha",
    "Suécia",
    "Holanda",
    "Reino Unido"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-126",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual álbum do Queen, de 1975, traz Bohemian Rhapsody?",
+  "alternativas": [
+   "A Night at the Opera",
+   "A Day at the Races",
+   "News of the World",
+   "Sheer Heart Attack"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-127",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual clipe foi o primeiro exibido pela MTV, em 1981?",
+  "alternativas": [
+   "Billie Jean",
+   "Video Killed the Radio Star",
+   "Another Brick in the Wall",
+   "Take On Me"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-128",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual música de 1917, de Donga e Mauro de Almeida, é tida como o primeiro samba gravado?",
+  "alternativas": [
+   "Na Pavuna",
+   "Linda Flor",
+   "Pelo Telefone",
+   "Carinhoso"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-129",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem compôs Carmina Burana, cantata cênica com o famoso coro O Fortuna?",
+  "alternativas": [
+   "Gustav Holst",
+   "Sergei Prokofiev",
+   "Béla Bartók",
+   "Carl Orff"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-130",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Quantos semitons tem a escala cromática dentro de uma oitava?",
+  "alternativas": [
+   "12",
+   "8",
+   "10",
+   "14"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-131",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o intervalo de três tons, historicamente apelidado de diabo na música?",
+  "alternativas": [
+   "Quinta justa",
+   "Trítono",
+   "Oitava",
+   "Terça maior"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-132",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a música cantada sem acompanhamento de instrumentos?",
+  "alternativas": [
+   "Bel canto",
+   "Falsete",
+   "A cappella",
+   "Vibrato"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-133",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem compôs O Carnaval dos Animais, que inclui a peça O Cisne?",
+  "alternativas": [
+   "Maurice Ravel",
+   "Claude Debussy",
+   "Georges Bizet",
+   "Camille Saint-Saëns"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-134",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual disco duplo de 1972, de Milton Nascimento e Lô Borges, deu nome a um grupo musical mineiro?",
+  "alternativas": [
+   "Clube da Esquina",
+   "Minas",
+   "Geraes",
+   "Travessia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-135",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos bemóis tem a armadura da tonalidade de Fá maior?",
+  "alternativas": [
+   "Nenhum",
+   "Um",
+   "Dois",
+   "Três"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-136",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual estado brasileiro é o berço do carimbó?",
+  "alternativas": [
+   "Maranhão",
+   "Bahia",
+   "Pará",
+   "Pernambuco"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-137",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quantas teclas pretas tem um piano tradicional de 88 teclas?",
+  "alternativas": [
+   "32",
+   "40",
+   "44",
+   "36"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-138",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual instrumento o sanfoneiro Dominguinhos tocava com maestria?",
+  "alternativas": [
+   "Sanfona",
+   "Violão",
+   "Rabeca",
+   "Viola caipira"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-139",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem inventou o saxofone, na década de 1840?",
+  "alternativas": [
+   "Theobald Boehm",
+   "Adolphe Sax",
+   "Bartolomeo Cristofori",
+   "Leo Fender"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-140",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor italiano fez a trilha de Três Homens em Conflito, com assobio e uivo?",
+  "alternativas": [
+   "Nino Rota",
+   "Henry Mancini",
+   "Ennio Morricone",
+   "Lalo Schifrin"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-141",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor escreveu Assim Falou Zaratustra, tema do filme 2001: Uma Odisseia no Espaço?",
+  "alternativas": [
+   "Richard Wagner",
+   "Johann Strauss",
+   "Gustav Mahler",
+   "Richard Strauss"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-142",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor assinou a trilha instrumental de O Rei Leão, vencedora do Oscar?",
+  "alternativas": [
+   "Hans Zimmer",
+   "Alan Menken",
+   "Danny Elfman",
+   "James Newton Howard"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-143",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem foi o baterista oficial dos Beatles até 1962, substituído por Ringo Starr?",
+  "alternativas": [
+   "Jimmy Nicol",
+   "Pete Best",
+   "Charlie Watts",
+   "Keith Moon"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-144",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual grupo lançou o álbum Acabou Chorare, em 1972?",
+  "alternativas": [
+   "Os Mutantes",
+   "Secos & Molhados",
+   "Novos Baianos",
+   "Tamba Trio"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-145",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem compôs Hallelujah, regravada por Jeff Buckley?",
+  "alternativas": [
+   "Bob Dylan",
+   "Neil Young",
+   "Van Morrison",
+   "Leonard Cohen"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-146",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "De qual grupo Beyoncé fez parte antes da carreira solo?",
+  "alternativas": [
+   "Destiny's Child",
+   "TLC",
+   "En Vogue",
+   "Pussycat Dolls"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-147",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor austríaco é chamado de Pai da Sinfonia?",
+  "alternativas": [
+   "Wolfgang Mozart",
+   "Joseph Haydn",
+   "Ludwig van Beethoven",
+   "Franz Schubert"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-148",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade americana nasceu o techno, nos anos 1980?",
+  "alternativas": [
+   "Chicago",
+   "Nova York",
+   "Detroit",
+   "Los Angeles"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-149",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país ocorre o famoso Montreux Jazz Festival?",
+  "alternativas": [
+   "Áustria",
+   "Bélgica",
+   "Holanda",
+   "Suíça"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-150",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual sobrenome marca as valsas do tradicional Concerto de Ano Novo de Viena?",
+  "alternativas": [
+   "Strauss",
+   "Haydn",
+   "Schubert",
+   "Brahms"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-151",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual banda acompanhou Rita Lee no álbum Fruto Proibido, de 1975?",
+  "alternativas": [
+   "Os Mutantes",
+   "Tutti Frutti",
+   "Made in Brazil",
+   "Joelho de Porco"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-152",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Beethoven riscou a dedicatória da Sinfonia Eroica a qual líder, ao vê-lo se proclamar imperador?",
+  "alternativas": [
+   "Duque de Wellington",
+   "Czar Alexandre I",
+   "Napoleão Bonaparte",
+   "Príncipe Metternich"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-153",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a tonalidade relativa menor de Dó maior?",
+  "alternativas": [
+   "Mi menor",
+   "Ré menor",
+   "Sol menor",
+   "Lá menor"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-154",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem compôs A Sagração da Primavera, balé que causou tumulto na estreia, em Paris?",
+  "alternativas": [
+   "Igor Stravinsky",
+   "Maurice Ravel",
+   "Sergei Prokofiev",
+   "Dmitri Shostakovich"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-155",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor norueguês escreveu a suíte Peer Gynt, com Na Gruta do Rei da Montanha?",
+  "alternativas": [
+   "Jean Sibelius",
+   "Edvard Grieg",
+   "Carl Nielsen",
+   "Antonín Dvořák"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-156",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual compositor russo escreveu a Abertura 1812, que pode usar canhões de verdade?",
+  "alternativas": [
+   "Rimsky-Korsakov",
+   "Glinka",
+   "Tchaikovsky",
+   "Prokofiev"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-157",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual álbum dos Titãs, de 1986, traz Bichos Escrotos e Polícia?",
+  "alternativas": [
+   "Televisão",
+   "Jesus Não Tem Dentes...",
+   "Õ Blésq Blom",
+   "Cabeça Dinossauro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-158",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual é a nota da corda mais grave do violão na afinação padrão?",
+  "alternativas": [
+   "Mi",
+   "Lá",
+   "Ré",
+   "Si"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-159",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Quais três instrumentos formam o trio tradicional do forró pé-de-serra?",
+  "alternativas": [
+   "Viola, pandeiro e flauta",
+   "Sanfona, zabumba e triângulo",
+   "Violão, cuíca e surdo",
+   "Rabeca, bumbo e caixa"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-160",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual guitarrista britânico recebeu o apelido de Slowhand?",
+  "alternativas": [
+   "Jeff Beck",
+   "Jimmy Page",
+   "Eric Clapton",
+   "Mark Knopfler"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-161",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor húngaro escreveu as Rapsódias Húngaras para piano?",
+  "alternativas": [
+   "Béla Bartók",
+   "Johannes Brahms",
+   "Zoltán Kodály",
+   "Franz Liszt"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-162",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual banda Dave Grohl formou depois do fim do Nirvana?",
+  "alternativas": [
+   "Foo Fighters",
+   "Pearl Jam",
+   "Stone Temple Pilots",
+   "Alice in Chains"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-163",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual casa noturna de Liverpool ficou famosa pelos primeiros shows dos Beatles?",
+  "alternativas": [
+   "Hacienda",
+   "Cavern Club",
+   "Marquee",
+   "Roxy"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-164",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Em qual compasso é escrita a maioria das valsas?",
+  "alternativas": [
+   "2/4",
+   "4/4",
+   "3/4",
+   "6/8"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-165",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual banda britânica lançou God Save the Queen, em 1977, e simboliza o punk?",
+  "alternativas": [
+   "The Clash",
+   "The Damned",
+   "Buzzcocks",
+   "Sex Pistols"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-166",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Na partitura, o que significa o termo allegro?",
+  "alternativas": [
+   "Andamento rápido",
+   "Andamento lento",
+   "Som muito suave",
+   "Repetir o trecho"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-167",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual filme de 1977, com John Travolta, teve trilha dos Bee Gees?",
+  "alternativas": [
+   "Dirty Dancing",
+   "Os Embalos de Sábado à Noite",
+   "Flashdance",
+   "Footloose"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-168",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantor de soul, cego, cantou Georgia on My Mind e foi retratado no filme Ray?",
+  "alternativas": [
+   "Stevie Wonder",
+   "B.B. King",
+   "Ray Charles",
+   "Marvin Gaye"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-169",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dupla criou o trio elétrico, no carnaval de Salvador, em 1950?",
+  "alternativas": [
+   "Gil e Caetano",
+   "Moraes e Galvão",
+   "Tonho e Zeca",
+   "Dodô e Osmar"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-170",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual banda de Pelados em Santos e Robocop Gay terminou em 1996, em um acidente de avião?",
+  "alternativas": [
+   "Mamonas Assassinas",
+   "Raimundos",
+   "Os Replicantes",
+   "Jota Quest"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-171",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a voz feminina mais grave no canto lírico?",
+  "alternativas": [
+   "Soprano",
+   "Contralto",
+   "Mezzo-soprano",
+   "Soprano dramático"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-172",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual banda de Mark Knopfler lançou Sultans of Swing e Money for Nothing?",
+  "alternativas": [
+   "Status Quo",
+   "Supertramp",
+   "Dire Straits",
+   "Genesis"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-173",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual instrumento eletrônico se toca sem encostar nele, movendo as mãos perto de antenas?",
+  "alternativas": [
+   "Sintetizador",
+   "Mellotron",
+   "Órgão Hammond",
+   "Theremin"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-174",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem compôs a suíte para piano Quadros de uma Exposição, depois orquestrada por Ravel?",
+  "alternativas": [
+   "Modest Mussorgsky",
+   "Alexander Borodin",
+   "Sergei Rachmaninoff",
+   "Rimsky-Korsakov"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-175",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual banda Paul McCartney formou depois do fim dos Beatles?",
+  "alternativas": [
+   "Badfinger",
+   "Wings",
+   "Plastic Ono Band",
+   "Traveling Wilburys"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-176",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Em que tipo de local Johnny Cash gravou seu célebre álbum ao vivo de 1968?",
+  "alternativas": [
+   "Em um cassino",
+   "Em um navio",
+   "Em uma penitenciária",
+   "Em uma igreja batista"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-177",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país nasceu Carmen Miranda, a Pequena Notável?",
+  "alternativas": [
+   "Brasil",
+   "Argentina",
+   "Espanha",
+   "Portugal"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-178",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual teatro de ópera foi inaugurado em Manaus, em 1896, no auge da borracha?",
+  "alternativas": [
+   "Teatro Amazonas",
+   "Theatro da Paz",
+   "Theatro José de Alencar",
+   "Teatro Municipal de SP"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-179",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual álbum de 1997 dos Racionais MC's traz Diário de um Detento?",
+  "alternativas": [
+   "Raio X do Brasil",
+   "Sobrevivendo no Inferno",
+   "Holocausto Urbano",
+   "Nada Como um Dia..."
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-180",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual obra Mozart deixou inacabada ao morrer, em 1791?",
+  "alternativas": [
+   "Don Giovanni",
+   "A Flauta Mágica",
+   "Réquiem",
+   "Sinfonia Júpiter"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-181",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o último álbum de estúdio gravado pelos Beatles, lançado em 1969?",
+  "alternativas": [
+   "Let It Be",
+   "Revolver",
+   "Rubber Soul",
+   "Abbey Road"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-182",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual integrante do Queen concluiu doutorado em astrofísica?",
+  "alternativas": [
+   "Brian May",
+   "Roger Taylor",
+   "John Deacon",
+   "Freddie Mercury"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-183",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem compôs Como Nossos Pais, sucesso na voz de Elis Regina?",
+  "alternativas": [
+   "Ivan Lins",
+   "Belchior",
+   "Zé Ramalho",
+   "Fagner"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-184",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual era o nome de nascimento de Freddie Mercury?",
+  "alternativas": [
+   "Farouk Mahdi",
+   "Frederick Mercuri",
+   "Farrokh Bulsara",
+   "Freddy Melik"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-185",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual álbum do Sepultura, de 1996, traz Roots Bloody Roots e usa percussão brasileira?",
+  "alternativas": [
+   "Chaos A.D.",
+   "Arise",
+   "Beneath the Remains",
+   "Roots"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-186",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual banda lançou o álbum Rumours, de 1977, feito em meio a separações entre os integrantes?",
+  "alternativas": [
+   "Fleetwood Mac",
+   "Eagles",
+   "Steely Dan",
+   "The Doobie Brothers"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-187",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dupla é a grande referência do pagode de viola, com sucessos como Pagode em Brasília?",
+  "alternativas": [
+   "Tonico e Tinoco",
+   "Tião Carreiro e Pardinho",
+   "Milionário e José Rico",
+   "Pena Branca e Xavantinho"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-188",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual movimento musical dos anos 1960 teve Caetano Veloso, Gilberto Gil e Os Mutantes?",
+  "alternativas": [
+   "Jovem Guarda",
+   "Clube da Esquina",
+   "Tropicalismo",
+   "Bossa Nova"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-189",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade paulista nasceu o compositor Carlos Gomes, autor de O Guarani?",
+  "alternativas": [
+   "Santos",
+   "Sorocaba",
+   "Piracicaba",
+   "Campinas"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-190",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantora foi vocalista da Banda Eva antes da carreira solo?",
+  "alternativas": [
+   "Ivete Sangalo",
+   "Daniela Mercury",
+   "Claudia Leitte",
+   "Margareth Menezes"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-191",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem compôs Asa Branca ao lado de Luiz Gonzaga?",
+  "alternativas": [
+   "Zé Dantas",
+   "Humberto Teixeira",
+   "Jackson do Pandeiro",
+   "Dominguinhos"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-192",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual instrumento do samba produz um som roncado, esfregando-se uma vara por dentro?",
+  "alternativas": [
+   "Tamborim",
+   "Agogô",
+   "Cuíca",
+   "Reco-reco"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-193",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual frequência, em Hz, tem o Lá padrão usado para afinar instrumentos?",
+  "alternativas": [
+   "400 Hz",
+   "432 Hz",
+   "480 Hz",
+   "440 Hz"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-194",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor gaúcho escreveu Nervos de Aço e Volta, clássicos da dor de cotovelo?",
+  "alternativas": [
+   "Lupicínio Rodrigues",
+   "Adoniran Barbosa",
+   "Ismael Silva",
+   "Wilson Batista"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-195",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "De qual ópera de Verdi vem a ária La donna è mobile?",
+  "alternativas": [
+   "Aida",
+   "Rigoletto",
+   "Il Trovatore",
+   "Otello"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-196",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cantora gravou o álbum Falso Brilhante, de 1976?",
+  "alternativas": [
+   "Gal Costa",
+   "Maria Bethânia",
+   "Elis Regina",
+   "Nara Leão"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-197",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual álbum de 1973 Raul Seixas gravou Ouro de Tolo e Mosca na Sopa?",
+  "alternativas": [
+   "Gita",
+   "Novo Aeon",
+   "Há 10 Mil Anos Atrás",
+   "Krig-ha, Bandolo!"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-198",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Com quem Chico Buarque compôs Cálice, canção de protesto contra a censura?",
+  "alternativas": [
+   "Gilberto Gil",
+   "Caetano Veloso",
+   "Milton Nascimento",
+   "Tom Jobim"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-199",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual instrumento, parente do acordeão, é a alma sonora do tango argentino?",
+  "alternativas": [
+   "Charango",
+   "Bandoneon",
+   "Cuatro",
+   "Ocarina"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-200",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Quem forma o trio Tribalistas, ao lado de Marisa Monte?",
+  "alternativas": [
+   "Nando Reis e Samuel Rosa",
+   "Jorge Ben Jor e Seu Jorge",
+   "Arnaldo Antunes e Carlinhos Brown",
+   "Lenine e Zeca Baleiro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-201",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual álbum de 1959, de João Gilberto, é o marco inicial da bossa nova?",
+  "alternativas": [
+   "Getz/Gilberto",
+   "O Amor, o Sorriso e a Flor",
+   "Amoroso",
+   "Chega de Saudade"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-202",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual bloco baiano, do Pelourinho, é famoso pelo samba-reggae e pelos tambores?",
+  "alternativas": [
+   "Olodum",
+   "Filhos de Gandhy",
+   "Timbalada",
+   "Cheiro de Amor"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-203",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual diretor de Um Lobisomem Americano em Londres dirigiu o clipe de Thriller?",
+  "alternativas": [
+   "Wes Craven",
+   "John Landis",
+   "John Carpenter",
+   "Tobe Hooper"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-204",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual álbum dos Paralamas do Sucesso, de 1986, traz Alagados e Melô do Marinheiro?",
+  "alternativas": [
+   "O Passo do Lui",
+   "Bora Bora",
+   "Selvagem?",
+   "Big Bang"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-205",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual é a voz masculina mais grave no canto?",
+  "alternativas": [
+   "Tenor",
+   "Barítono",
+   "Contratenor",
+   "Baixo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-206",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual escola de samba carioca é a grande paixão do sambista Paulinho da Viola?",
+  "alternativas": [
+   "Portela",
+   "Mangueira",
+   "Salgueiro",
+   "Império Serrano"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-207",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual festival de 1967 Caetano Veloso apresentou Alegria, Alegria, com guitarras elétricas?",
+  "alternativas": [
+   "Festival de Águas Claras",
+   "Festival da TV Record",
+   "Festival Internacional da Canção",
+   "Phono 73"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-208",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem compôs a trilha sonora da trilogia O Senhor dos Anéis?",
+  "alternativas": [
+   "Hans Zimmer",
+   "James Horner",
+   "Howard Shore",
+   "John Williams"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-209",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor tcheco escreveu a Sinfonia do Novo Mundo?",
+  "alternativas": [
+   "Bedřich Smetana",
+   "Leoš Janáček",
+   "Gustav Mahler",
+   "Antonín Dvořák"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-210",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual festival de 1967 Jimi Hendrix incendiou sua guitarra no palco?",
+  "alternativas": [
+   "Monterey Pop",
+   "Woodstock",
+   "Isle of Wight",
+   "Altamont"
   ],
   "correta": 0
  }

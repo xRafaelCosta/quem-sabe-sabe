@@ -3,7 +3,7 @@
 import { html, render, useState, useEffect, useRef } from '../../vendor/preact-htm.js';
 import { conectar, idDoAparelho } from '../rede/controle.js';
 import { PERSONAGENS, personagem } from '../core/personagens.js';
-import { RODADAS, CATEGORIAS } from '../core/conteudo.js';
+import { RODADAS, TEMAS } from '../core/conteudo.js';
 import { PACOTES, LIMITES_CONFIG, configDoPacote, qtdPadrao, limitesQtd, rotuloQtd } from '../core/config.js';
 import { PONTOS } from '../core/pontuacao.js';
 import { TAMANHO_NOME } from '../core/partida.js';
@@ -28,7 +28,36 @@ if (new URLSearchParams(location.search).get('longe') === '1') {
   try { localStorage.setItem(CHAVE_LONGE, '1'); } catch { /* sem armazenamento */ }
 }
 const lerLonge = () => { try { return localStorage.getItem(CHAVE_LONGE) === '1'; } catch { return false; } };
+// no computador: a tela da TV espelhada e o painel de respostas ao lado. Liga sozinho em tela
+// grande com mouse; ?pc=1 / ?pc=0 forçam, e a escolha fica guardada.
+const CHAVE_PC = `qss-pc${SUFIXO ? `-${SUFIXO}` : ''}`;
+const parametroPc = new URLSearchParams(location.search).get('pc');
+if (parametroPc === '1' || parametroPc === '0') { try { localStorage.setItem(CHAVE_PC, parametroPc); } catch { /* sem armazenamento */ } }
+const telaDeComputador = () => window.innerWidth >= 1000 && window.matchMedia?.('(pointer: fine)').matches;
+const lerPc = () => {
+  try { const g = localStorage.getItem(CHAVE_PC); if (g === '1' || g === '0') return g === '1'; } catch { /* sem armazenamento */ }
+  return Boolean(telaDeComputador());
+};
+// o relógio da TV manda: no espelho os prazos vêm no horário dela
+const agoraReal = Date.now.bind(Date);
+function acertarRelogio(agoraTV) {
+  const dif = agoraTV - agoraReal();
+  Date.now = () => agoraReal() + dif;
+}
 let rede = null;
+
+// perguntas que este aparelho já viu (as mais recentes no fim), para a TV não repetir
+const CHAVE_VISTAS = `qss-vistas${SUFIXO ? `-${SUFIXO}` : ''}`;
+const MAX_VISTAS = 1500;
+function lerVistas() {
+  try { const l = JSON.parse(localStorage.getItem(CHAVE_VISTAS) || '[]'); return Array.isArray(l) ? l : []; } catch { return []; }
+}
+function guardarVistas(ids) {
+  if (!Array.isArray(ids) || !ids.length) return;
+  const novas = new Set(ids);
+  const tudo = [...lerVistas().filter((id) => !novas.has(id)), ...novas].slice(-MAX_VISTAS);
+  try { localStorage.setItem(CHAVE_VISTAS, JSON.stringify(tudo)); } catch { /* sem espaço: ignora */ }
+}
 
 function acao(nome, dados) {
   return rede ? rede.acao(nome, dados) : false;
@@ -139,7 +168,7 @@ function Configurar({ cfg }) {
       <div class="segmentos">${[['curto', 'Curto'], ['normal', 'Normal'], ['longo', 'Longo']].map(([k, n]) => html`
         <button class=${cfg.tempo === k ? 'sel' : ''} onClick=${() => personal({ tempo: k })}>${n}</button>`)}</div>
       <h3>Temas</h3>
-      <div class="temas">${Object.entries(CATEGORIAS).map(([k, n]) => {
+      <div class="temas">${Object.entries(TEMAS).map(([k, n]) => {
         const sel = cfg.categorias.includes(k);
         return html`<button class=${`tema ${sel ? 'sel' : ''}`}
           onClick=${() => personal({ categorias: sel ? cfg.categorias.filter((c) => c !== k) : [...cfg.categorias, k] })}>${n}</button>`;
@@ -197,11 +226,11 @@ function OndeEstou({ v }) {
 
 /** As regras do quadro; para quem está longe, sem mandar olhar a TV. */
 const COMO_JOGAR_LONGE = {
-  multipla: 'Leia a pergunta aqui e toque na alternativa certa. Quanto mais rápido, mais pontos.',
+  multipla: 'Leia a pergunta aqui e toque na alternativa certa. Acertou, +500, e quem responde rápido ganha um bônus (até +250).',
   pensou: 'Aparece um tema e você digita o que a maioria vai escrever. Quanto mais gente escrever igual a você, mais pontos.',
-  campainha: 'A pergunta aparece aqui e o celular vira uma campainha. Quem apertar primeiro responde sozinho: acertou, +800; errou, −300 e a vez passa.',
-  emoji: 'Os emojis contam um filme, uma música, um ditado... Digite o que é: você tem 3 chances. Antes da dica vale até 1000; depois, até 500.',
-  lorota: 'Aparece uma palavra rara. Invente um significado com cara de verdade. Depois todos votam na definição verdadeira: acertou, +500; cada um que cair na sua mentira dá +300 para você.',
+  campainha: 'A pergunta aparece aqui e o celular vira uma campainha. Quem apertar primeiro responde sozinho: acertou, +500; errou, −250 e fica sem apertar na próxima. Depois do primeiro aperto, ninguém mais aperta.',
+  emoji: 'Os emojis contam um filme, uma música, um ditado (aparece qual). Digite o que é: 3 chances. No meio do tempo aparecem as primeiras letras. Antes delas vale 500 ou 250; depois, 100.',
+  lorota: 'Aparece uma palavra rara. Invente um significado com cara de verdade. Depois todos votam na definição verdadeira: acertou, +500; cada um que cair na sua mentira dá +250 para você.',
   ondefica: 'Aparece o nome de um lugar. Toque no mapa (dá para aproximar) e confirme. Quanto mais perto, mais pontos; o mais perto de todos ganha bônus.',
   provavel: 'Aparece "quem é mais provável de..." e cada um vota em alguém da sala. Votou no mais votado, +500. Quem recebe os votos não perde nada.',
 };
@@ -289,15 +318,58 @@ function PlacarCel({ v, titulo }) {
 
 // ------------------------------------------------------------ respostas
 
-function Escolha({ aoResponder, alternativas }) {
+function Escolha({ aoResponder, alternativas, sumidas = [] }) {
+  // Alternativas Sumindo: a que sumiu fica invisível (sem mudar os outros de lugar)
+  const classe = (i) => `resp ${sumidas.includes(i) ? 'sumiu' : ''}`;
   // longe da TV, cada botão traz o texto da alternativa
   if (alternativas) {
     return html`<div class="botoes-resposta com-texto">${alternativas.map((a, i) => html`
-      <button class="resp" style=${`--cor:${CORES_RESPOSTA[i]}`} onClick=${() => aoResponder(i, `${LETRAS[i]} · ${a}`)}>
+      <button class=${classe(i)} style=${`--cor:${CORES_RESPOSTA[i]}`} onClick=${() => aoResponder(i, a ? `${LETRAS[i]} · ${a}` : LETRAS[i])}>
         <b>${LETRAS[i]}</b><span>${a}</span></button>`)}</div>`;
   }
   return html`<div class="botoes-resposta">${LETRAS.map((l, i) => html`
-    <button class="resp" style=${`--cor:${CORES_RESPOSTA[i]}`} onClick=${() => aoResponder(i, l)}>${l}</button>`)}</div>`;
+    <button class=${classe(i)} style=${`--cor:${CORES_RESPOSTA[i]}`} onClick=${() => aoResponder(i, l)}>${l}</button>`)}</div>`;
+}
+
+/** Faixa do mini-game no celular. */
+function FaixaMiniCel({ v }) {
+  const p = v.pergunta;
+  if (!p || v.fase === 'revelando') return null;
+  if (p.primeiroLeva) return html`<div class="faixa-mini">⚡ Quem acertar primeiro leva ${pontos(p.tipo === 'emoji' ? PONTOS.emojiRelampago : PONTOS.primeiroLeva)}!</div>`;
+  if (p.ouro) return html`<div class="faixa-mini">✨ Frase de Ouro: vale 750!</div>`;
+  const m = p.mini;
+  if (!m) return null;
+  const textos = {
+    sumindo: () => `👻 Some uma errada a cada 4 s: ${PONTOS.sumindo.join(' / ')}`,
+    relampago: () => `⚡ Relâmpago: 5 segundos, vale ${PONTOS.relampago}`,
+    cegas: () => m.etapa === 'alternativas' ? '🙈 Às Cegas: decore as respostas!' : '🙈 Às Cegas: lembra qual era qual?',
+    equipes: () => m.equipes ? `🤝 Sua equipe: ${m.minha >= 0 ? m.equipes[m.minha].membros.map((x) => (x.eu ? 'você' : x.nome)).join(', ') : '—'}. Todos acertam = +${PONTOS.equipe} cada` : '',
+    derruba: () => m.souLider ? '🎯 Você é o líder: acerte e leve +250!' : () => `🎯 Derruba o Líder: se ${m.lider?.nome} errar, quem acertar leva +250`,
+    escudo: () => '🛡️ Quem acertar primeiro ganha um escudo',
+    dueloSurpresa: () => m.souDuelista ? `⚔️ Duelo Surpresa! Acerte primeiro: +${PONTOS.dueloSurpresa}` : () => `⚔️ ${m.duelistas.map((x) => x.nome).join(' × ')}: palpite em quem ganha (+${PONTOS.palpiteDuelo})`,
+    coringa: () => `🃏 Tema escolhido por ${m.quem}${m.tema ? `: ${m.tema}` : ''}`,
+  };
+  return textos[m.tipo] ? html`<div class="faixa-mini">${textos[m.tipo]()}</div>` : null;
+}
+
+/** Duelo Surpresa: quem não está no duelo palpita em quem vai ganhar. */
+function PalpiteCel({ v }) {
+  const m = v.pergunta.mini;
+  return html`<div class="aviso-cel olhe"><b>Duelo Surpresa!</b><small>Só os dois respondem. Quem vai acertar primeiro?</small>
+    <div class="palpite-duelo">${m.duelistas.map((d, i) => html`<button class=${m.meuPalpite === i ? 'marcado' : ''} disabled=${!m.podePalpitar}
+      onClick=${() => { if (acao('palpitar', { alvo: i })) vibrar(40); }}><${Avatar} id=${d.personagem} tamanho="16vw" />${d.nome}</button>`)}</div>
+    ${m.meuPalpite != null ? html`<small>Palpite enviado!</small>` : ''}</div>`;
+}
+
+/** Coringa do Lanterna: o último colocado escolhe o tema da próxima pergunta. */
+function CoringaCel({ v }) {
+  const c = v.coringa;
+  if (c.escolhido) return html`<div class="aviso-cel olhe"><div class="olho">🃏</div>${c.souEu ? 'Você escolheu' : `${c.quem.nome} escolheu`}: <b>${c.escolhido}</b></div>`;
+  if (c.temas) {
+    return html`<div class="roubo-cel"><b>Coringa! Você está em último.</b><small>Escolha o tema da próxima pergunta:</small></div>
+      <div class="alvos-roubo">${c.temas.map((t, i) => html`<button class="alvo" onClick=${() => { if (acao('escolherTema', { alvo: i })) vibrar(60); }}><span>${t}</span></button>`)}</div>`;
+  }
+  return html`<div class="aviso-cel olhe"><${Avatar} id=${c.quem.personagem} tamanho="24vw" /><b>${c.quem.nome}</b> está escolhendo o tema…</div>`;
 }
 
 function VF({ aoResponder }) {
@@ -327,18 +399,129 @@ function CampainhaCel({ v, aoResponder }) {
       <${Escolha} aoResponder=${aoResponder} alternativas=${v.longe ? p.alternativas : null} />`;
   }
   if (c.tentei) {
-    return html`<div class="aviso-cel"><div class="olho">😬</div><b>Não foi dessa vez.</b>Agora é com os outros.</div>
+    return html`<div class="aviso-cel"><div class="olho">😬</div><b>Você já respondeu.</b>Agora é ver o resultado.</div>
       <${CartaoPergunta} v=${v} alternativas />`;
   }
-  if (c.naFila || (apertei && !c.podeApertar)) {
-    return html`<div class="aviso-cel"><div class="olho">✋</div><b>Você está na fila!</b>
-      ${c.vez ? html`Se <b>${c.vez.nome}</b> errar, é a sua vez.` : 'Já vai ser a sua vez.'}</div>
+  // errou a anterior: fica sem apertar nesta
+  if (c.castigo && !c.vez) {
+    return html`<div class="aviso-cel"><div class="olho">⛔</div><b>De castigo!</b>Você errou a pergunta anterior: nesta, não pode apertar.</div>
+      <${CartaoPergunta} v=${v} alternativas />`;
+  }
+  // alguém apertou antes: a campainha trava para todo mundo
+  if (c.vez || !c.podeApertar) {
+    return html`<div class="aviso-cel"><div class="olho">✋</div>
+      ${c.vez ? html`<b>${c.vez.nome}</b> apertou primeiro!<br />Só quem apertou responde.` : apertei ? html`<b>Já vai!</b>` : html`<b>Campainha travada.</b>`}</div>
       <${CartaoPergunta} v=${v} alternativas />`;
   }
   const apertar = () => { if (acao('apertar')) { vibrar(90); setApertei(true); } };
   return html`<${CartaoPergunta} v=${v} alternativas />
-    ${c.vez ? html`<p class="campainha-vez"><b>${c.vez.nome}</b> está respondendo. Aperte para entrar na fila!</p>` : ''}
     <button class="campainha-cel" onClick=${apertar}><span>APERTAR</span></button>`;
+}
+
+/** Code BOOM: dois dígitos lado a lado, verde (certo) ou vermelho (errado). */
+function CodigoMostra({ c, cores }) {
+  return html`<span class="boom-cod-cel">${c.map((d, i) => html`<i class=${cores ? (cores[i] === 'v' ? 'verde' : 'vermelho') : ''}>${d ?? '?'}</i>`)}</span>`;
+}
+
+/** Code BOOM: os chutes que já deram contra o alvo da vez (de todos). */
+function HistoricoBoom({ b }) {
+  if (!b.alvo) return null;
+  if (!b.historico.length) return html`<p class="boom-hist-vazio">Ninguém chutou em ${b.souAlvo ? 'você' : b.alvo.nome} ainda.</p>`;
+  return html`<div class="boom-hist"><small>Chutes contra ${b.souAlvo ? 'você' : b.alvo.nome}</small>
+    ${b.historico.slice().reverse().map((h) => html`<div class=${`boom-hist-l ${h.eu ? 'eu' : ''}`}><span>${h.eu ? 'Você' : h.nome}</span><${CodigoMostra} c=${h.codigo} cores=${h.cores} /></div>`)}</div>`;
+}
+
+/** Teclado do código: uma fileira de 0 a 9 por posição; no chute, a fileira mostra o que já se sabe. */
+function TecladoBoom({ valor, setValor, pos }) {
+  return html`<div class="boom-teclado">${[0, 1].map((i) => html`<div class="boom-fileira"><small>${i + 1}º número</small>
+    <div>${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((d) => {
+      const p = pos?.[i];
+      const cor = p ? (p.certo === d ? 'verde' : p.certo != null || p.fora.includes(d) ? 'vermelho' : '') : '';
+      return html`<button class=${`${cor} ${valor[i] === d ? 'marcado' : ''}`} onClick=${() => { const n = valor.slice(); n[i] = d; setValor(n); vibrar(15); }}>${d}</button>`;
+    })}</div></div>`)}</div>`;
+}
+
+/** Code BOOM no celular: esconder o código, ver o histórico do alvo, chutar e ver o resultado. */
+function BoomCel({ v }) {
+  const b = v.boom;
+  const [valor, setValor] = useState([null, null]);
+  const alvoId = b.alvo?.id ?? '';
+  // novo alvo: começa do zero, já com os números verdes marcados
+  useEffect(() => { setValor(b.possibilidades ? b.possibilidades.map((p) => p.certo) : [null, null]); }, [alvoId, b.turno, v.fase === 'escolhendoCodigo']);
+  const completo = valor.every((d) => d != null);
+  const meu = b.participo ? html`<div class=${`boom-meu ${b.souDestruido ? 'caiu' : ''}`}>${b.souDestruido ? '💥 Seu código caiu: ' : '🔒 Seu código: '}${b.meuCodigo ? html`<${CodigoMostra} c=${b.meuCodigo} />` : '—'}</div>` : null;
+  if (v.fase === 'escolhendoCodigo') {
+    if (!b.participo) return html`<div class="aviso-cel">Você entra na próxima rodada. Assista na TV!</div>`;
+    return html`<div class="boom-cel">
+      <b class="boom-tit">${b.meuCodigo ? 'Código escondido!' : 'Esconda seu código'}</b>
+      <small>${b.meuCodigo ? `Pode trocar até todos escolherem. ${b.faltamEscolher ? `Faltam ${b.faltamEscolher}.` : ''}` : '2 números de 0 a 9 (pode repetir). Não mostre para ninguém!'}</small>
+      ${b.meuCodigo ? html`<div class="boom-meu">🔒 <${CodigoMostra} c=${b.meuCodigo} /></div>` : ''}
+      <${TecladoBoom} valor=${valor} setValor=${setValor} />
+      <button class="botao" disabled=${!completo} onClick=${() => { if (acao('codigoBoom', { codigo: valor })) vibrar(60); }}>${b.meuCodigo ? 'Trocar código' : 'Esconder código'}</button>
+    </div>`;
+  }
+  if (v.fase === 'boomFinal') {
+    const r = b.resultado;
+    return html`<div class="boom-cel">${meu}
+      <div class="olho">${r?.sobrevivi ? '🏆' : '💣'}</div>
+      <b class="boom-tit">${r?.sobrevivi ? 'Você sobreviveu!' : r?.sobreviventes.length ? `Sobrou: ${r.sobreviventes.join(', ')}` : 'Ninguém sobrou!'}</b>
+      ${r?.pontos && !v.secreto ? html`<div class="res-pontos">+${pontos(r.pontos)}</div>` : ''}
+      <div class="boom-todos">${b.jogadores.map((j) => html`<span class=${j.vivo ? 'vivo' : 'caiu'}>${j.eu ? 'Você' : j.nome} ${j.codigo ? html`<${CodigoMostra} c=${j.codigo} />` : ''}</span>`)}</div>
+    </div>`;
+  }
+  if (v.fase === 'revelandoBoom') {
+    const r = b.resultado;
+    const meuChute = b.historico.filter((h) => h.eu && h.turno === b.turno).pop();
+    return html`<div class="boom-cel">${meu}
+      <b class="boom-tit">${r?.destruido ? (b.souAlvo ? '💥 Descobriram seu código!' : r.acertei ? '💥 BOOM! Você descobriu!' : `💥 ${r.acertaram.join(' e ')} descobriu!`) : b.souAlvo ? 'Seu código resistiu!' : 'Código intacto'}</b>
+      ${meuChute ? html`<p>Seu chute: <${CodigoMostra} c=${meuChute.codigo} cores=${meuChute.cores} /></p>` : ''}
+      ${r?.pontos && !v.secreto ? html`<div class="res-pontos">+${pontos(r.pontos)}</div>` : ''}
+      <${HistoricoBoom} b=${b} />
+    </div>`;
+  }
+  // chutandoBoom
+  if (b.souAlvo) {
+    return html`<div class="boom-cel">${meu}
+      <div class="olho">🎯</div><b class="boom-tit">Você é o alvo!</b>
+      <small>${b.chutaram} de ${b.chutadores} já chutaram. Segura o código!</small>
+      <${HistoricoBoom} b=${b} /></div>`;
+  }
+  if (b.meuChute || !b.possoChutar) {
+    return html`<div class="boom-cel">${meu}
+      <b class="boom-tit">Alvo: ${b.alvo?.nome}</b>
+      ${b.meuChute ? html`<p>Seu chute: <${CodigoMostra} c=${b.meuChute} /></p>` : html`<small>Prepare o chute: olhe o que já foi chutado.</small>`}
+      <small>${b.chutaram} de ${b.chutadores} já chutaram.</small>
+      <${HistoricoBoom} b=${b} /></div>`;
+  }
+  return html`<div class="boom-cel">${meu}
+    <b class="boom-tit">Chute o código de ${b.alvo?.nome}</b>
+    <small>Verde: já se sabe. Vermelho: já errado. Turno ${b.turno} de ${b.maxTurnos}.</small>
+    <${TecladoBoom} valor=${valor} setValor=${setValor} pos=${b.possibilidades} />
+    <button class="botao" disabled=${!completo} onClick=${() => { if (acao('chutarBoom', { codigo: valor })) vibrar(60); }}>Chutar ${completo ? valor.join(' ') : ''}</button>
+    <${HistoricoBoom} b=${b} />
+  </div>`;
+}
+
+/** Vem pro X1: quem desafia escolhe o adversário; os outros acompanham. */
+function DesafioCel({ v }) {
+  const x = v.x1;
+  if (x.escolhido) {
+    let texto;
+    if (x.souDesafiante) texto = html`Você vai pro X1 contra <b>${x.escolhido.nome}</b>!`;
+    else if (x.souEscolhido) texto = html`<b>${x.desafiante.nome}</b> chamou você pro X1!`;
+    else texto = html`<b>${x.desafiante.nome}</b> × <b>${x.escolhido.nome}</b>`;
+    return html`<div class=${`roubo-cel ${x.souDesafiante || x.souEscolhido ? 'ganhou' : ''}`}>
+      <div class="olho">⚔️</div>
+      ${x.repescagem ? html`<small>Repescagem: ninguém fica de fora</small>` : ''}
+      <p>${texto}</p><small>Melhor de 3. Quem fizer 2 leva 500!</small></div>`;
+  }
+  if (x.souDesafiante && x.alvos) {
+    return html`<div class="roubo-cel"><b>${x.repescagem ? 'Repescagem!' : 'Sua vez de chamar!'}</b><small>${x.repescagem ? 'Escolha qual dos perdedores você quer enfrentar.' : 'Quem vem pro X1 com você?'}</small></div>
+      <div class="alvos-roubo">${x.alvos.map((a, i) => html`<button class="alvo" onClick=${() => { if (acao('desafiar', { alvo: i })) vibrar(60); }}>
+        <${Avatar} id=${a.personagem} tamanho="14vw" /><span>${a.nome}</span></button>`)}</div>`;
+  }
+  return html`<div class="aviso-cel olhe"><${Avatar} id=${x.desafiante.personagem} tamanho="24vw" />
+    <b>${x.desafiante.nome}</b> está escolhendo quem vai pro X1…<small>${x.jaDuelei ? 'Você já duelou.' : 'Pode ser você!'}</small></div>`;
 }
 
 /** Ladrão de Pontos: quem rouba escolhe a vítima; os outros acompanham. */
@@ -371,8 +554,8 @@ function EmojiCel({ v }) {
   const [txt, setTxt] = useState('');
   const ref = useRef();
   useEffect(() => { setTxt(''); ref.current?.focus(); }, [p.n, p.chutes.length]);
-  const topo = html`${v.longe && p.categoria ? html`<small class="tema-cel">${p.categoria}</small>` : ''}<div class="emoji-cel">${p.emojis}</div>
-    ${p.dica ? html`<div class="emoji-dica-cel">Dica: <b>${p.dica}</b></div>` : ''}`;
+  const topo = html`${p.tipoEmoji ? html`<small class="tema-cel">É ${/^(Série|Novela|Música|Expressão|Comida)$/.test(p.tipoEmoji) ? 'uma' : 'um'} ${p.tipoEmoji.toLowerCase()}</small>` : ''}<div class="emoji-cel">${p.emojis}</div>
+    ${p.dica ? html`<div class="emoji-dica-cel">Dica: <b class="letras">${p.dica}</b></div>` : ''}`;
   if (p.acertei) {
     return html`${topo}<div class="enviado"><div class="check">✔</div><b>Acertou!</b><small>Os pontos aparecem na revelação.</small></div>`;
   }
@@ -387,7 +570,7 @@ function EmojiCel({ v }) {
   };
   return html`${topo}
     <form class="digitar" onSubmit=${enviar}>
-      <div class="valendo">${p.chances === 1 ? 'Última chance!' : `${p.chances} chances`} · ${p.dica ? 'valendo até 500' : 'valendo até 1000'}</div>
+      <div class="valendo">${p.chances === 1 ? 'Última chance!' : `${p.chances} chances`} · ${p.dica ? 'valendo 100' : 'valendo até 500'}</div>
       <input ref=${ref} value=${txt} maxlength="40" autocomplete="off" autocorrect="off" spellcheck="false"
         onInput=${(e) => setTxt(e.target.value)} placeholder="O que é?" />
       <button class="botao grande" type="submit" disabled=${!txt.trim()}>Enviar</button>
@@ -614,7 +797,7 @@ function Apostar({ v }) {
       <p class="apostar-regra">Quanto você aposta? Acertou, ganha o <b>dobro</b>. Errou, <b>perde</b> a aposta.</p>
       <div class="botoes-aposta">${(a.opcoes ?? []).map((x, i) => html`
         <button class="resp aposta" style=${`--cor:${CORES_RESPOSTA[i]}`} onClick=${() => apostar(x)}>
-          ${i === 3 && v.eu.pontos >= 1000 ? html`<small>Tudo!</small>` : ''}${pontos(x)}</button>`)}</div>
+          ${pontos(x)}</button>`)}</div>
     </div>`;
   }
   return html`<div class="apostar">
@@ -689,6 +872,12 @@ function Responder({ v }) {
     return html`<div class="aviso-cel"><div class="olho">🪦</div><b>Você caiu!</b>Torça (ou seque) quem ainda está de pé.</div>
       <${CartaoPergunta} v=${v} alternativas />`;
   }
+  if (!p.participa && v.x1?.duelo) {
+    const [a, b] = v.x1.duelo;
+    return html`<div class="aviso-cel olhe"><small>Vem pro X1</small><b>${a.nome} ${a.placar} × ${b.placar} ${b.nome}</b>
+      ${v.x1.jaDuelei ? 'Você já duelou. Torça!' : 'Aguarde: você ainda vai duelar.'}</div>${v.longe ? html`<${CartaoPergunta} v=${v} alternativas />` : ''}`;
+  }
+  if (!p.participa && p.mini?.tipo === 'dueloSurpresa') return html`<${PalpiteCel} v=${v} />${v.longe ? html`<${CartaoPergunta} v=${v} alternativas />` : ''}`;
   if (!p.participa) {
     if (v.longe) return html`<p class="so-assiste">${v.desempate ? 'Desempate entre os líderes' : 'Você entra na próxima rodada'}</p><${CartaoPergunta} v=${v} alternativas />`;
     return html`<div class="aviso-cel">${v.desempate ? 'Desempate entre os líderes. Assista na TV!' : 'Você entra na próxima rodada. Assista na TV!'}</div>`;
@@ -709,7 +898,7 @@ function Responder({ v }) {
 
 function botoesDeResposta(p, responder, comTexto) {
   switch (p.tipo) {
-    case 'multipla': case 'logica': case 'memoria': case 'ditado': return html`<${Escolha} aoResponder=${responder} alternativas=${comTexto ? p.alternativas : null} />`;
+    case 'multipla': case 'logica': case 'memoria': case 'ditado': return html`<${Escolha} aoResponder=${responder} alternativas=${comTexto ? p.alternativas : null} sumidas=${p.mini?.sumidas ?? []} />`;
     // opinião: as opções vão sempre escritas (são 2 a 4, curtas)
     case 'maioria': return html`<${Escolha} aoResponder=${responder} alternativas=${p.alternativas} />`;
     case 'provavel': return html`<${VotoCel} candidatos=${p.candidatos} aoResponder=${responder} />`;
@@ -727,7 +916,8 @@ function Relogio({ v }) {
   const estado = useRef({ n: null, v: null, total: 1, fim: 0 });
   const p = v.pergunta;
   // na campainha o relógio recomeça a cada vez; no roubo, conta o tempo do ladrão
-  const ms = v.fase === 'roubando' ? v.roubo?.restanteMs : p?.restanteMs;
+  const ms = v.fase === 'roubando' ? v.roubo?.restanteMs : v.fase === 'desafiando' ? v.x1?.restanteMs : v.fase === 'coringa' ? v.coringa?.restanteMs
+    : ['escolhendoCodigo', 'chutandoBoom'].includes(v.fase) ? v.boom?.restanteMs : p?.restanteMs;
   if (ms != null) {
     const e = estado.current;
     const vez = `${p?.n}-${v.fase}-${v.campainha?.vez?.nome ?? ''}-${v.campainha?.erros.length ?? ''}`;
@@ -738,7 +928,7 @@ function Relogio({ v }) {
     const t = setInterval(() => setN((n) => n + 1), 200);
     return () => clearInterval(t);
   }, []);
-  if (!['respondendo', 'apostando', 'roubando'].includes(v.fase) || ms == null) return null;
+  if (!['respondendo', 'apostando', 'roubando', 'desafiando', 'coringa', 'escolhendoCodigo', 'chutandoBoom'].includes(v.fase) || ms == null) return null;
   const e = estado.current;
   const resta = v.pausado ? ms : Math.max(0, e.fim - Date.now());
   return html`<div class="relogio-cel"><div style=${`width:${Math.min(100, (resta / e.total) * 100)}%`}></div><span>${Math.ceil(resta / 1000)}</span></div>`;
@@ -751,7 +941,7 @@ function Resultado({ v }) {
   useEffect(() => { if (r?.respondeu || r?.bomba) vibrar(feliz ? [60, 50, 60] : 250); }, [v.pergunta?.n]);
   if (!r) return html`<div class="aviso-cel">${v.longe ? 'Aguarde…' : 'Olhe a TV…'}</div>`;
   const caiuAntes = Boolean(v.ultimo && !v.ultimo.vivo && !r.eliminado);
-  const assistiu = (v.duelo && !v.duelo.euJogo) || (r.bomba && !r.bomba.estourouComigo && !r.bomba.passes) || caiuAntes;
+  const assistiu = (v.duelo && !v.duelo.euJogo) || (r.x1 && !v.x1?.duelo?.some((j) => j.eu)) || (r.bomba && !r.bomba.estourouComigo && !r.bomba.passes) || caiuAntes;
   const classe = assistiu ? 'nao' : feliz ? 'acertou' : r.respondeu ? 'errou' : 'nao';
   const tipo = v.pergunta?.tipo;
   let titulo = r.acertou ? 'Acertou!' : !r.respondeu ? 'Não respondeu' : (tipo === 'estimativa' && r.pontos ? 'Chegou perto!' : 'Errou!');
@@ -773,6 +963,20 @@ function Resultado({ v }) {
     titulo = 'Você está fora desta rodada';
   } else if (r.campeaoUltimo) {
     titulo = 'Ficou de pé até o fim!';
+  } else if (r.palpiteiro) {
+    titulo = r.acertou ? 'Acertou o palpite!' : 'Errou o palpite';
+    linha = html`Resposta: <b>${r.certo}</b>`;
+  } else if (r.x1) {
+    const x = r.x1;
+    const placar = x.placar.map((j) => `${j.nome} ${j.n}`).join(' × ');
+    const euJogo = v.x1?.duelo?.some((j) => j.eu);
+    if (x.fim) titulo = x.souVencedor ? '⚔️ Você venceu o X1!' : x.vencedor ? (euJogo ? 'Perdeu o X1!' : `${x.vencedor} venceu o X1`) : 'X1 empatado: ninguém leva';
+    else titulo = x.souPonto ? 'Ponto seu!' : x.ponto ? `Ponto de ${x.ponto}` : 'Ninguém marcou';
+    linha = html`${placar}<br />Resposta: <b>${r.certo}</b>`;
+  } else if (r.primeiroLeva) {
+    const pl = r.primeiroLeva;
+    titulo = pl.souEu ? '⚡ Acertou primeiro e levou!' : pl.vencedor ? `⚡ ${pl.vencedor} acertou primeiro` : 'Ninguém acertou!';
+    linha = html`Resposta: <b>${r.certo}</b>`;
   } else if (r.campainhaRodada) {
     titulo = r.acertou ? 'Apertou e acertou!' : !r.apertou ? 'Não apertou' : !r.respondeu ? 'Demorou!' : 'Errou!';
   } else if (r.fuja) {
@@ -932,6 +1136,21 @@ function Jogo({ v }) {
         </div>`;
         break;
       }
+      // Duelo Surpresa: quem está de fora já palpita enquanto o Zé lê
+      if (v.pergunta?.mini?.tipo === 'dueloSurpresa' && !v.pergunta.mini.souDuelista) {
+        corpo = html`<${PalpiteCel} v=${v} />`;
+        break;
+      }
+      if (v.x1?.duelo) {
+        const [a, b] = v.x1.duelo;
+        const euJogo = a.eu || b.eu;
+        corpo = html`<div class="aviso-cel olhe duelo-cel">
+          <p class="duelo-titulo">${euJogo ? 'Você está no X1!' : 'Vem pro X1'}</p>
+          <p><b>${a.nome}</b> ${a.placar} × ${b.placar} <b>${b.nome}</b></p>
+          <p>${euJogo ? 'Quem acertar primeiro marca o ponto. Faça 2 e leve 500!' : v.longe ? 'Acompanhe a pergunta aqui.' : 'Olhe para a TV'}</p>
+        </div>`;
+        break;
+      }
       if (v.duelo) {
         const d = v.duelo;
         corpo = html`<div class="aviso-cel olhe duelo-cel">
@@ -969,6 +1188,10 @@ function Jogo({ v }) {
       break;
     case 'respondendo': corpo = html`<${Relogio} v=${v} />${v.pergunta?.participa ? html`<${MinhaAposta} v=${v} />` : ''}<${Responder} v=${v} />
       ${v.longe || v.pergunta?.respondi || !v.pergunta?.participa ? html`<${QuemRespondeu} v=${v} />` : ''}`; break;
+    case 'coringa': corpo = v.coringa ? html`${v.coringa.temas ? html`<${Relogio} v=${v} />` : ''}<${CoringaCel} v=${v} />` : html`<div class="aviso-cel olhe">Olhe a TV…</div>`; break;
+    case 'escolhendoCodigo': case 'chutandoBoom': case 'revelandoBoom': case 'boomFinal':
+      corpo = v.boom ? html`<${Relogio} v=${v} /><${BoomCel} v=${v} />` : html`<div class="aviso-cel olhe">Olhe a TV…</div>`; break;
+    case 'desafiando': corpo = v.x1 ? html`${v.x1.alvos ? html`<${Relogio} v=${v} />` : ''}<${DesafioCel} v=${v} />` : html`<div class="aviso-cel olhe">Olhe a TV…</div>`; break;
     case 'roubando': corpo = v.roubo ? html`${v.roubo.souLadrao && !v.roubo.feito ? html`<${Relogio} v=${v} />` : ''}<${RouboCel} v=${v} />` : html`<div class="aviso-cel olhe">Olhe a TV…</div>`; break;
     case 'revelando':
       corpo = v.tv && !v.tv.revelado
@@ -1002,16 +1225,40 @@ function Jogo({ v }) {
       <${Avatar} id=${v.eu?.personagem} tamanho="11vw" />
       <span class="cel-nome">${v.eu?.nome}${v.souDiretor ? ' 👑' : ''}</span>
       <b class="cel-pts">${v.secreto ? html`<span title="Placar secreto até o pódio">🔒</span>` : pontos(ptsTopo)}${mostraPos ? html`<small class="cel-pos">${ordinal(v.eu.posicao)}</small>` : ''}</b>
-      ${v.fase !== 'lobby' ? html`<button class="cel-onde" title=${v.longe ? 'Estou longe da TV' : 'Estou vendo a TV'}
+      ${v.fase !== 'lobby' && !v.pc ? html`<button class="cel-onde" title=${v.longe ? 'Estou longe da TV' : 'Estou vendo a TV'}
         onClick=${() => v.mudarLonge(!v.longe)}>${v.longe ? '📱' : '📺'}</button>` : ''}
+      ${window.innerWidth >= 1000 ? html`<button class="cel-onde" title=${v.pc ? 'Voltar para a tela de celular' : 'Ver a tela da TV aqui no computador'}
+        onClick=${() => v.mudarPc(!v.pc)}>${v.pc ? '📱' : '💻'}</button>` : ''}
     </header>
-    <main class="cel-corpo"><${FalaZe} v=${v} />${corpo}</main>
+    <main class="cel-corpo"><${FalaZe} v=${v} />${v.escudo ? html`<div class="escudo-cel">🛡️ Escudo ativo</div>` : ''}<${FaixaMiniCel} v=${v} />${v.x1?.duelo && v.x1.duelo.some((j) => j.eu) && v.fase === 'respondendo' ? html`<div class="faixa-mini">⚔️ X1: ${v.x1.duelo.map((j) => `${j.eu ? 'Você' : j.nome} ${j.placar}`).join(' × ')}</div>` : ''}${corpo}</main>
     <footer class="cel-rodape">
       <${BarraReacoes} v=${v} />
       <${Diretor} v=${v} />
     </footer>
     ${v.pausado ? html`<div class="cel-pausa">Jogo pausado</div>` : ''}
   </div>`;
+}
+
+/** Computador: a tela da TV (o mesmo desenho), que recebe cada estado novo da partida. */
+function TelaEspelho({ estado }) {
+  const ref = useRef(null);
+  const atualizar = useRef(null);
+  const ultimo = useRef(estado);
+  ultimo.current = estado;
+  useEffect(() => {
+    let vivo = true;
+    import('../tv/app.js').then((m) => {
+      if (!vivo || !ref.current) return;
+      atualizar.current = m.iniciarEspelho(ref.current, {
+        id: idDoAparelho(SUFIXO),
+        responder: (valor) => { acao('responder', { valor }); },
+      });
+      if (ultimo.current) atualizar.current(ultimo.current);
+    });
+    return () => { vivo = false; };
+  }, []);
+  useEffect(() => { if (estado && atualizar.current) atualizar.current(estado); }, [estado]);
+  return html`<div class="pc-tv" ref=${ref}></div>`;
 }
 
 const MENSAGENS = {
@@ -1043,6 +1290,13 @@ function App({ codigoInicial }) {
   const [vista, setVista] = useState(null);
   const [status, setStatus] = useState(null);
   const [longe, setLonge] = useState(lerLonge);
+  const [pc, setPc] = useState(lerPc);
+  const [espelho, setEspelho] = useState(null);
+  const mudarPc = (sim) => {
+    setPc(sim);
+    acao('pc', { pc: sim });
+    try { localStorage.setItem(CHAVE_PC, sim ? '1' : '0'); } catch { /* sem armazenamento */ }
+  };
   const mudarLonge = (sim) => {
     setLonge(sim);
     acao('longe', { longe: sim });
@@ -1058,10 +1312,14 @@ function App({ codigoInicial }) {
       id: idDoAparelho(SUFIXO),
       nome: () => nome,
       aoVista: (v) => setVista(v),
+      aoEspelho: (e) => { acertarRelogio(e.agora); setEspelho(e); },
+      aoVistas: guardarVistas,
       aoStatus: (s, detalhe) => {
         setStatus({ s, detalhe });
         // a TV precisa saber quem joga longe (no Rabisco, o desenho vai para o celular)
         if (s === 'conectado' && lerLonge()) acao('longe', { longe: true });
+        if (s === 'conectado' && lerPc()) acao('pc', { pc: true });
+        if (s === 'conectado') { const vistas = lerVistas(); if (vistas.length) acao('vistas', { ids: vistas }); }
       },
     });
     history.replaceState(null, '', `?s=${codigo}${SUFIXO ? `&j=${SUFIXO}` : ''}`);
@@ -1072,7 +1330,13 @@ function App({ codigoInicial }) {
     ? html`<div class=${`faixa-status ${status.s}`}>${status.detalhe || MENSAGENS[status.s]}
         ${status.s === 'recusado' || status.s === 'sem-sala' ? html` <button class="botao fino" onClick=${() => { sessionStorage.removeItem(CHAVE_SALA); location.assign(location.pathname); }}>Voltar</button>` : ''}</div>`
     : null;
-  return html`${faixa}${vista ? html`<${Jogo} v=${{ ...vista, longe, mudarLonge, codigo: entrou.codigo }} />` : html`<div class="aviso-cel">Conectando na sala ${entrou.codigo}…</div>`}`;
+  if (!vista) return html`${faixa}<div class="aviso-cel">Conectando na sala ${entrou.codigo}…</div>`;
+  // no computador o painel é o mesmo do celular (perto da TV: a TV é o espelho ao lado)
+  const v = { ...vista, longe: pc ? false : longe, mudarLonge, codigo: entrou.codigo, pc, mudarPc };
+  if (pc && vista.fase !== 'lobby' && vista.fase !== 'fora') {
+    return html`${faixa}<div class="pc-grade"><${TelaEspelho} estado=${espelho} /><aside class="pc-lado"><${Jogo} v=${v} /></aside></div>`;
+  }
+  return html`${faixa}<div class=${pc ? 'pc-lobby' : ''}><${Jogo} v=${v} /></div>`;
 }
 
 export function iniciarCelular(raiz, codigo) {

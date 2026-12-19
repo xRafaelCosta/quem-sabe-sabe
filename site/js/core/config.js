@@ -1,5 +1,5 @@
 // Configuração da partida: pacotes prontos e o "Personalizar" do diretor.
-import { RODADAS, CATEGORIAS } from './conteudo.js';
+import { RODADAS, TEMAS, temaDe } from './conteudo.js';
 import { PONTOS as PONTOS_PAVIO } from './pontuacao.js';
 
 /** Segundos para responder, por tipo de pergunta (pistas = segundos de cada vez no duelo). */
@@ -35,18 +35,28 @@ export const DICA_EMOJI = 10;
 export const CHANCES_EMOJI = 3;
 
 /** Rodadas de votar na sala: com menos gente que isto não tem graça (cara ou coroa). */
-export const MIN_JOGADORES = { fuja: 3, provavel: 3, lorota: 3, rabisco: 2 };
+// Vem pro X1 funciona com 2, mas só entra nas partidas prontas com 4 ou mais (mais duelos)
+export const MIN_JOGADORES = { fuja: 3, provavel: 3, lorota: 3, rabisco: 2, x1: 4, codeboom: 2 };
 
 /** Rodadas compridas (cada pergunta passa de um minuto): ficam fora da partida Rápida. */
-export const DEMORADAS = new Set(['lorota', 'rabisco']);
+export const DEMORADAS = new Set(['lorota', 'rabisco', 'codeboom']);
 
-/** Mão na Campainha: segundos para apertar (e para reabrir depois de um erro) e para responder. */
+/** Mão na Campainha: segundos para alguém apertar e, depois, para quem apertou responder. */
 export const TEMPO_CAMPAINHA = 15;
-export const TEMPO_REABRE_CAMPAINHA = 8;
 export const TEMPO_VEZ_CAMPAINHA = 8;
 
 /** Ladrão de Pontos: segundos para escolher de quem roubar. */
 export const TEMPO_ROUBO = 12;
+
+/** Mini-games: Pergunta Relâmpago, Às Cegas (alternativas antes), Alternativas Sumindo e o Coringa. */
+export const TEMPO_RELAMPAGO = 5;
+export const TEMPO_CEGAS = 5;
+export const PASSO_SUMINDO = 4;
+export const TEMPO_CORINGA = 12;
+
+/** Code BOOM: segundos para esconder o código e para cada chute. */
+export const TEMPO_CODIGO_BOOM = 30;
+export const TEMPO_CHUTE_BOOM = 20;
 
 /** Segundos para apostar (Aposta e Na Berlinda). */
 export const TEMPO_APOSTA = 12;
@@ -78,7 +88,8 @@ export function qtdPadrao(tipo) {
   if (tipo === 'bomba') return 3;
   if (tipo === 'lorota') return 4;
   if (tipo === 'fotos') return 6;
-  if (POR_PESSOA.has(tipo)) return 1;
+  if (tipo === 'codeboom') return 6;
+  if (POR_PESSOA.has(tipo) || tipo === 'x1') return 1;
   return 5;
 }
 
@@ -86,6 +97,8 @@ export function limitesQtd(tipo) {
   const L = LIMITES_CONFIG;
   if (tipo === 'vf' || tipo === 'antesdepois') return { min: L.vfMin, max: L.vfMax };
   if (tipo === 'ultimo') return { min: L.ultimoMin, max: L.perguntasMax };
+  if (tipo === 'x1') return { min: 1, max: 1 };
+  if (tipo === 'codeboom') return { min: 3, max: 10 };
   if (POR_PESSOA.has(tipo)) return { min: L.voltasMin, max: L.voltasMax };
   if (tipo === 'bomba') return { min: L.baloesMin, max: L.baloesMax };
   return { min: L.perguntasMin, max: L.perguntasMax };
@@ -101,6 +114,8 @@ export function rotuloQtd(r) {
   if (r.tipo === 'antesdepois') return `${n} duplas`;
   if (r.tipo === 'ultimo') return `até ${n} perguntas`;
   if (r.tipo === 'fotos') return `${n} fotos`;
+  if (r.tipo === 'x1') return 'um duelo por dupla';
+  if (r.tipo === 'codeboom') return `até ${n} turnos`;
   return `${n} perguntas`;
 }
 
@@ -168,7 +183,7 @@ export function configDoPacote(pacote = 'normal', rng = Math.random) {
     pacote: PACOTES[pacote] ? pacote : 'normal',
     rodadas: sortearRodadas(PACOTES[pacote] ? pacote : 'normal', rng),
     tempo: 'normal',
-    categorias: Object.keys(CATEGORIAS),
+    categorias: Object.keys(TEMAS),
   };
 }
 
@@ -194,7 +209,8 @@ export function normalizarConfig(entrada) {
   if (rodadas.length < L.rodadasMin) rodadas = base.rodadas;
   const tempo = entrada.tempo in FATORES_TEMPO ? entrada.tempo : 'normal';
   let categorias = Array.isArray(entrada.categorias)
-    ? [...new Set(entrada.categorias.filter((c) => c in CATEGORIAS))]
+    // aceita também as categorias antigas (configuração guardada antes da união dos temas)
+    ? [...new Set(entrada.categorias.map(temaDe).filter((c) => c in TEMAS))]
     : base.categorias;
   if (!categorias.length) categorias = base.categorias;
   return { pacote: entrada.pacote in PACOTES ? entrada.pacote : 'personalizado', rodadas, tempo, categorias };

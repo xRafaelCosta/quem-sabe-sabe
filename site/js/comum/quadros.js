@@ -112,6 +112,16 @@ export const QUADROS = {
     slogan: 'Um desenha, a turma adivinha!',
     cores: ['#1b4332', '#52b788', '#ffd166'], musica: 'pensando', cenario: 'lobby',
   },
+  x1: {
+    nome: 'Vem pro X1', linhas: ['Vem pro', 'X1'], icone: 'espadas',
+    slogan: 'Escolha seu adversário. Melhor de 3, quem vencer leva mil!',
+    cores: ['#1a0526', '#ff006e', '#ffbe0b'], musica: 'coracao', cenario: 'desempate',
+  },
+  codeboom: {
+    nome: 'Code BOOM', linhas: ['Code', 'BOOM'], icone: 'cadeado',
+    slogan: 'Esconda seu código e descubra o dos outros. Descobriu? BOOM!',
+    cores: ['#0d1b2a', '#06d6a0', '#ef476f'], musica: 'misterio', cenario: 'raciocinio',
+  },
   desempate: {
     nome: 'Desempate', linhas: ['Desempate'], icone: 'espadas',
     slogan: 'Empate no topo. Só um sai daqui campeão.',
@@ -203,6 +213,8 @@ const ICONES = {
     <circle cx="50" cy="57" r="22" fill="#fff" /><circle cx="50" cy="57" r="13" /><circle cx="80" cy="40" r="5" fill="#fff" /></svg>`,
   lapis: html`<svg viewBox="0 0 100 100"><path d="M68 8 L92 32 L36 88 L12 88 L12 64 Z" />
     <path d="M12 64 L36 88 L12 88 Z" fill="#fff" opacity=".85" /><path d="M58 18 L82 42" stroke="#fff" stroke-width="6" opacity=".7" /></svg>`,
+  cadeado: html`<svg viewBox="0 0 100 100"><path d="M30 44 V30 A20 20 0 0 1 70 30 V44" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" />
+    <rect x="16" y="42" width="68" height="52" rx="9" /><circle cx="50" cy="63" r="7" fill="#fff" /><rect x="47" y="64" width="6" height="16" rx="3" fill="#fff" /></svg>`,
   trofeu: html`<svg viewBox="0 0 100 100"><path d="M27 8 H73 V30 C73 48 63 58 50 60 C37 58 27 48 27 30 Z" />
     <path d="M28 15 H12 C12 33 20 40 31 43 M72 15 H88 C88 33 80 40 69 43" fill="none" stroke="currentColor" stroke-width="7" />
     <rect x="44" y="59" width="12" height="17" /><rect x="31" y="75" width="38" height="10" rx="3" /><rect x="24" y="87" width="52" height="10" rx="3" /></svg>`,

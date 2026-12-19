@@ -36,30 +36,59 @@ export const RODADAS = {
   rabisco: { nome: 'Rabisco', tipos: ['rabisco'] },
   // Onde Fica Isso?: o Onde Fica? com uma foto do lugar no lugar do nome
   fotos: { nome: 'Onde Fica Isso?', tipos: ['foto'] },
+  // Vem pro X1: do líder ao último, cada um chama alguém para um duelo de melhor de 3
+  x1: { nome: 'Vem pro X1', tipos: ['multipla'] },
+  // Code BOOM: cada um esconde um código de 2 dígitos; descubra o dos outros (sem perguntas)
+  codeboom: { nome: 'Code BOOM', tipos: [] },
 };
 
-export const CATEGORIAS = {
+/**
+ * Temas que o diretor escolhe e que aparecem na tela. Cada um junta categorias parecidas
+ * do banco (o arquivo de cada pergunta continua com a categoria original).
+ */
+export const TEMAS = {
   'gerais': 'Conhecimentos gerais',
-  'brasil': 'Brasil',
-  'mundo': 'Mundo',
-  'cultura-pop': 'Cultura pop e TV',
+  'mundo': 'Brasil, mundo e história',
+  'telas': 'Filmes, séries, desenhos e animes',
   'musica': 'Música',
+  'jogos': 'Videogames e jogos de mesa',
   'esportes': 'Esportes',
-  'comida': 'Comida e dia a dia',
-  'ciencia': 'Ciência e natureza',
-  'tecnologia': 'Tecnologia',
+  'comida': 'Comida e bebida',
+  'ciencia': 'Ciência e tecnologia',
+  'natureza': 'Animais e natureza',
   'portugues': 'Língua portuguesa',
-  'curiosidades': 'Curiosidades',
-  'nerd': 'Mundo nerd',
-  'jogos': 'Videogames e jogos',
   'biblia': 'Bíblia',
-  'fitness': 'Fitness',
-  'infantil': 'Desenhos e infância',
-  'historia': 'História',
-  'animais': 'Animais',
-  'folclore': 'Folclore e festas',
-  'corpo': 'Corpo humano',
 };
+
+/** Categoria do banco → tema. */
+export const TEMA_DA_CATEGORIA = {
+  'gerais': 'gerais',
+  'curiosidades': 'gerais',
+  'brasil': 'mundo',
+  'folclore': 'mundo',
+  'mundo': 'mundo',
+  'historia': 'mundo',
+  'cultura-pop': 'telas',
+  'infantil': 'telas',
+  'nerd': 'telas',
+  'anime': 'telas',
+  'musica': 'musica',
+  'jogos': 'jogos',
+  'esportes': 'esportes',
+  'fitness': 'esportes',
+  'comida': 'comida',
+  'ciencia': 'ciencia',
+  'tecnologia': 'ciencia',
+  'corpo': 'ciencia',
+  'animais': 'natureza',
+  'portugues': 'portugues',
+  'biblia': 'biblia',
+};
+
+export const temaDe = (categoria) => TEMA_DA_CATEGORIA[categoria] ?? categoria;
+
+/** Categorias válidas no banco, com o nome do tema que aparece na tela. */
+export const CATEGORIAS = Object.fromEntries(Object.entries(TEMA_DA_CATEGORIA).map(([c, t]) => [c, TEMAS[t]]));
 
 export const DIFICULDADES = ['facil', 'media', 'dificil'];
 

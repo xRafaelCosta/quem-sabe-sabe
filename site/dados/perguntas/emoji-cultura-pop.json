@@ -66,10 +66,13 @@
   "tipo": "emoji",
   "categoria": "cultura-pop",
   "dificuldade": "facil",
-  "emojis": "🐘🎪",
+  "emojis": "🐘👂🎪",
   "dica": "Filme",
   "resposta": "Dumbo",
-  "aceitas": []
+  "aceitas": [
+   "dumbo o elefante voador",
+   "elefante voador"
+  ]
  },
  {
   "id": "em-cultura-pop-007",
@@ -345,7 +348,8 @@
    "et",
    "e.t.",
    "e t",
-   "et o extraterrestre"
+   "et o extraterrestre",
+   "o extraterrestre"
   ]
  },
  {
@@ -353,7 +357,7 @@
   "tipo": "emoji",
   "categoria": "cultura-pop",
   "dificuldade": "media",
-  "emojis": "💍🌋",
+  "emojis": "💍🌋🧙",
   "dica": "Filme",
   "resposta": "O Senhor dos Anéis",
   "aceitas": [
@@ -379,7 +383,7 @@
   "tipo": "emoji",
   "categoria": "cultura-pop",
   "dificuldade": "media",
-  "emojis": "😀😢😡",
+  "emojis": "🧠😀😢😡",
   "dica": "Filme",
   "resposta": "Divertida Mente",
   "aceitas": [
@@ -542,7 +546,7 @@
   "tipo": "emoji",
   "categoria": "cultura-pop",
   "dificuldade": "media",
-  "emojis": "🌴🐒",
+  "emojis": "🌴🦍👨🌿",
   "dica": "Filme",
   "resposta": "Tarzan",
   "aceitas": []
@@ -552,7 +556,7 @@
   "tipo": "emoji",
   "categoria": "cultura-pop",
   "dificuldade": "dificil",
-  "emojis": "🤖🌱",
+  "emojis": "🤖🌱🗑️",
   "dica": "Filme",
   "resposta": "WALL-E",
   "aceitas": [
@@ -566,7 +570,7 @@
   "tipo": "emoji",
   "categoria": "cultura-pop",
   "dificuldade": "dificil",
-  "emojis": "✈️🌴",
+  "emojis": "✈️💥🏝️",
   "dica": "Série",
   "resposta": "Lost",
   "aceitas": [
@@ -578,7 +582,7 @@
   "tipo": "emoji",
   "categoria": "cultura-pop",
   "dificuldade": "dificil",
-  "emojis": "👑🐂",
+  "emojis": "👑🐂🐄",
   "dica": "Novela",
   "resposta": "O Rei do Gado",
   "aceitas": [
@@ -613,7 +617,7 @@
   "tipo": "emoji",
   "categoria": "cultura-pop",
   "dificuldade": "dificil",
-  "emojis": "🦗🔴",
+  "emojis": "🦗🔴🔨",
   "dica": "Personagem",
   "resposta": "Chapolin Colorado",
   "aceitas": [
@@ -639,7 +643,7 @@
   "tipo": "emoji",
   "categoria": "cultura-pop",
   "dificuldade": "dificil",
-  "emojis": "🐉🔮",
+  "emojis": "🐉⭐🟠",
   "dica": "Desenho",
   "resposta": "Dragon Ball",
   "aceitas": [
@@ -664,11 +668,12 @@
   "tipo": "emoji",
   "categoria": "cultura-pop",
   "dificuldade": "dificil",
-  "emojis": "⌚👽",
+  "emojis": "⌚👽👦",
   "dica": "Desenho",
   "resposta": "Ben 10",
   "aceitas": [
-   "ben ten"
+   "ben ten",
+   "ben dez"
   ]
  },
  {
@@ -676,7 +681,7 @@
   "tipo": "emoji",
   "categoria": "cultura-pop",
   "dificuldade": "dificil",
-  "emojis": "🐀🍲",
+  "emojis": "🐀🍲🥖",
   "dica": "Filme",
   "resposta": "Ratatouille",
   "aceitas": []
@@ -990,7 +995,7 @@
   "tipo": "emoji",
   "categoria": "cultura-pop",
   "dificuldade": "media",
-  "emojis": "🦴🦕🏠",
+  "emojis": "🦴🦕🪨🚗",
   "dica": "Desenho",
   "resposta": "Os Flintstones",
   "aceitas": [

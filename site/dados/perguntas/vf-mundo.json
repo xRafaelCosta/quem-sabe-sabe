@@ -3,7 +3,7 @@
   "id": "vf-mundo-001",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "Stonehenge, o círculo de pedras gigantes, fica na Inglaterra.",
   "verdadeiro": true
  },
@@ -11,7 +11,7 @@
   "id": "vf-mundo-002",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Os astecas viviam onde hoje fica o México.",
   "verdadeiro": true
  },
@@ -19,7 +19,7 @@
   "id": "vf-mundo-003",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A cidade de Dubai fica na Arábia Saudita.",
   "verdadeiro": false,
   "explicacao": "Dubai fica nos Emirados Árabes Unidos."
@@ -45,7 +45,7 @@
   "id": "vf-mundo-006",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "A capital da Irlanda é Belfast.",
   "verdadeiro": false,
   "explicacao": "A capital da Irlanda é Dublin."
@@ -63,7 +63,7 @@
   "id": "vf-mundo-008",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A Espanha fica ao norte da França.",
   "verdadeiro": false,
   "explicacao": "A Espanha fica ao sul da França."
@@ -80,7 +80,7 @@
   "id": "vf-mundo-010",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A Cordilheira dos Andes separa a Argentina do Chile.",
   "verdadeiro": true
  },
@@ -97,7 +97,7 @@
   "id": "vf-mundo-012",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Alasca é um país independente.",
   "verdadeiro": false,
   "explicacao": "O Alasca é um estado americano."
@@ -131,7 +131,7 @@
   "id": "vf-mundo-016",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Júlio César foi assassinado em Roma.",
   "verdadeiro": true
  },
@@ -139,7 +139,7 @@
   "id": "vf-mundo-017",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "As Cataratas Vitória ficam na África.",
   "verdadeiro": true,
   "explicacao": "Elas ficam na fronteira entre a Zâmbia e o Zimbábue."
@@ -165,7 +165,7 @@
   "id": "vf-mundo-020",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O Rio Reno atravessa a Alemanha.",
   "verdadeiro": true
  },
@@ -173,7 +173,7 @@
   "id": "vf-mundo-021",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A Islândia fica no Oceano Pacífico.",
   "verdadeiro": false,
   "explicacao": "A Islândia fica no Atlântico Norte."
@@ -198,7 +198,7 @@
   "id": "vf-mundo-024",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O México foi colônia de Portugal.",
   "verdadeiro": false,
   "explicacao": "O México foi colônia da Espanha."
@@ -207,7 +207,7 @@
   "id": "vf-mundo-025",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O idioma oficial da Áustria é o húngaro.",
   "verdadeiro": false,
   "explicacao": "O idioma oficial da Áustria é o alemão."
@@ -216,7 +216,7 @@
   "id": "vf-mundo-026",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "A capital da Bélgica é Antuérpia.",
   "verdadeiro": false,
   "explicacao": "A capital da Bélgica é Bruxelas."
@@ -225,7 +225,7 @@
   "id": "vf-mundo-027",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A Grande Muralha da China foi construída em poucos anos.",
   "verdadeiro": false,
   "explicacao": "Ela foi construída e ampliada ao longo de séculos."
@@ -250,7 +250,7 @@
   "id": "vf-mundo-030",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Veneza fica no sul da Itália.",
   "verdadeiro": false,
   "explicacao": "Veneza fica no norte da Itália."
@@ -328,7 +328,7 @@
   "id": "vf-mundo-039",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "A Torre CN, uma das mais altas do mundo, fica em Toronto.",
   "verdadeiro": true
  },
@@ -336,7 +336,7 @@
   "id": "vf-mundo-040",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O Alasca já pertenceu à Rússia.",
   "verdadeiro": true,
   "explicacao": "Os Estados Unidos o compraram em 1867."
@@ -354,7 +354,7 @@
   "id": "vf-mundo-042",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "O Taj Mahal foi construído como túmulo de uma imperatriz.",
   "verdadeiro": true
  },
@@ -388,7 +388,7 @@
   "id": "vf-mundo-046",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A Islândia tem muitos vulcões e gêiseres.",
   "verdadeiro": true
  },
@@ -404,7 +404,7 @@
   "id": "vf-mundo-048",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "As línguas oficiais do Canadá são o inglês e o espanhol.",
   "verdadeiro": false,
   "explicacao": "As línguas oficiais são o inglês e o francês."
@@ -421,7 +421,7 @@
   "id": "vf-mundo-050",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "O Mar Vermelho fica entre a África e a Ásia.",
   "verdadeiro": true
  },
@@ -438,7 +438,7 @@
   "id": "vf-mundo-052",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A Argentina é banhada pelo Oceano Pacífico.",
   "verdadeiro": false,
   "explicacao": "A Argentina tem litoral no Atlântico."
@@ -447,7 +447,7 @@
   "id": "vf-mundo-053",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "dificil",
+  "dificuldade": "media",
   "afirmacao": "A Sicília é a maior ilha do Mar Mediterrâneo.",
   "verdadeiro": true
  },
@@ -491,7 +491,7 @@
   "id": "vf-mundo-058",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "Veneza é uma cidade com canais no lugar de ruas.",
   "verdadeiro": true
  },
@@ -508,8 +508,262 @@
   "id": "vf-mundo-060",
   "tipo": "vf",
   "categoria": "mundo",
-  "dificuldade": "media",
+  "dificuldade": "facil",
   "afirmacao": "A Holanda também é chamada de Países Baixos.",
   "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-061",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Rússia faz fronteira com a Coreia do Norte.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-062",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Egito é o país mais populoso da África.",
+  "verdadeiro": false,
+  "explicacao": "O país mais populoso da África é a Nigéria."
+ },
+ {
+  "id": "vf-mundo-063",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A África do Sul tem três capitais.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-064",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Suíça faz parte da União Europeia.",
+  "verdadeiro": false,
+  "explicacao": "A Suíça é um país europeu, mas não é membro da União Europeia."
+ },
+ {
+  "id": "vf-mundo-065",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Turquia fica inteira na Ásia.",
+  "verdadeiro": false,
+  "explicacao": "Uma pequena parte do país, a Trácia, fica na Europa."
+ },
+ {
+  "id": "vf-mundo-066",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Canadá tem a maior costa marítima do mundo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-067",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Japão é formado por quatro ilhas principais.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-068",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Monte Everest fica na fronteira entre o Nepal e a China.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-069",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Mar Cáspio está ligado diretamente ao oceano.",
+  "verdadeiro": false,
+  "explicacao": "O Cáspio é fechado: não tem ligação direta com nenhum oceano."
+ },
+ {
+  "id": "vf-mundo-070",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "Istambul está localizada em dois continentes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-071",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O deserto do Atacama fica na Argentina.",
+  "verdadeiro": false,
+  "explicacao": "O Atacama fica no norte do Chile."
+ },
+ {
+  "id": "vf-mundo-072",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A capital da Austrália é Sydney.",
+  "verdadeiro": false,
+  "explicacao": "A capital é Canberra. Sydney é a maior cidade."
+ },
+ {
+  "id": "vf-mundo-073",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Mar Morto é tão salgado que as pessoas boiam com facilidade.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-074",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Reino Unido e a Inglaterra são o mesmo país.",
+  "verdadeiro": false,
+  "explicacao": "O Reino Unido reúne Inglaterra, Escócia, País de Gales e Irlanda do Norte."
+ },
+ {
+  "id": "vf-mundo-075",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Nilo e o Amazonas disputam o título de rio mais longo do mundo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-076",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "Portugal e Espanha ocupam a Península Ibérica.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-077",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Suíça tem quatro idiomas oficiais.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-078",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A capital da Turquia é Istambul.",
+  "verdadeiro": false,
+  "explicacao": "A capital é Ancara. Istambul é a maior cidade do país."
+ },
+ {
+  "id": "vf-mundo-079",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "Luxemburgo é governado por um grão-duque.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-080",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Suécia é uma república.",
+  "verdadeiro": false,
+  "explicacao": "A Suécia é uma monarquia constitucional."
+ },
+ {
+  "id": "vf-mundo-081",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Danúbio atravessa ou margeia mais países do que qualquer outro rio do mundo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-082",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Bélgica tem o francês como único idioma oficial.",
+  "verdadeiro": false,
+  "explicacao": "Também são oficiais o neerlandês e o alemão."
+ },
+ {
+  "id": "vf-mundo-083",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Islândia não tem um exército permanente.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-084",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Noruega faz parte da União Europeia.",
+  "verdadeiro": false,
+  "explicacao": "Os noruegueses rejeitaram a entrada em plebiscitos."
+ },
+ {
+  "id": "vf-mundo-085",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Vaticano é o menor país do mundo em área.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-086",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Rio Reno desemboca no Mar Mediterrâneo.",
+  "verdadeiro": false,
+  "explicacao": "O Reno desemboca no Mar do Norte, na Holanda."
+ },
+ {
+  "id": "vf-mundo-087",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A Rússia tem território na Europa e na Ásia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-088",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Mar Negro fica entre a Europa e a África.",
+  "verdadeiro": false,
+  "explicacao": "O Mar Negro fica entre a Europa e a Ásia."
+ },
+ {
+  "id": "vf-mundo-089",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A Grécia é formada por milhares de ilhas e ilhotas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-090",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A Espanha faz fronteira terrestre com a Itália.",
+  "verdadeiro": false,
+  "explicacao": "Entre as duas fica a França."
  }
 ]
