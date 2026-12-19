@@ -255,3 +255,17 @@ No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game
 - O vídeo `img/acordado.mp4` (trilha de áudio em silêncio) toca em loop, em tela cheia atrás do palco e **sem mudo**:
   vídeo mudo não segura a tela no Chromium/Silk nem no Fire OS. Se a TV recusar som sem toque, toca mudo e tenta
   com som de novo no próximo botão do controle. Junto, o Wake Lock quando o navegador permite. `?diag=1` mostra o estado.
+
+## Registro de partidas (relatório de uso)
+
+- A TV manda para uma planilha Google (Apps Script grátis) cada partida: início, fim, minutos, pacote,
+  rodadas, e por jogador o nome, posição, pontos, aparelho (tipo + navegador, do "user agent") e como jogou.
+- Envia no início, ao fim de cada rodada e no pódio; fechar a TV no meio manda "interrompida" (sendBeacon).
+  O mesmo `id` reescreve a mesma linha. Falha de rede é ignorada: o jogo não espera nem mostra erro.
+- Montagem da planilha e implantação: `ferramentas/registro-partidas.gs` (instruções no topo). O endereço
+  `/exec` vai em `URL_REGISTRO` (`site/js/comum/registro.js`); vazio = registro desligado.
+- A aba **Resumo** traz partidas, pessoas diferentes, horas jogadas, por pessoa e por mês.
+- A coluna "Perguntas que saíram" guarda os ids de cada partida. No lobby, 2 s depois de alguém entrar, a TV
+  consulta `?nomes=ana|beto` (doGet) e junta ao histórico as perguntas que esses nomes já viram em qualquer
+  TV ou celular, para não repetir. Sem resposta em 6 s, segue sem.
+- **Interno:** o registro não aparece nas Novidades nem em nenhum texto para jogadores (pedido do Rafael).

@@ -26,6 +26,8 @@ import {
 } from '../comum/visual.js';
 import { QUADROS, quadroDaTela, coresQuadro, cenarioDoQuadro, LogoQuadro, IconeQuadro } from '../comum/quadros.js';
 import { retratoPartida, empacotar, desempacotar } from '../comum/espelho.js';
+import { registrar, novoIdPartida, perguntasVistasPor } from '../comum/registro.js';
+import { aparelho } from '../comum/aparelho.js';
 
 let partida;
 let roteiro;
@@ -1644,6 +1646,86 @@ function tratarAcao(id, m) {
   }
 }
 
+// ------------------------------------------------------------ registro de partidas
+
+const aparelhos = new Map(); // id do jogador -> "Celular Android · Chrome"
+let reg = null; // partida em registro: {id, inicio, rodada, fechada}
+
+const quando = (ms) => {
+  const d = new Date(ms);
+  const p = (n) => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
+};
+
+function retratoRegistro(situacao, agora) {
+  const rank = partida.ranking();
+  return {
+    id: reg.id,
+    situacao,
+    inicio: quando(reg.inicio),
+    fim: quando(agora),
+    minutos: Math.max(0, Math.round((agora - reg.inicio) / 60000)),
+    pacote: PACOTES[partida.config.pacote]?.nome ?? 'Personalizada',
+    rodadas: partida.config.rodadas.map((r) => RODADAS[r.tipo]?.nome ?? r.tipo).join(', '),
+    rodadasJogadas: Math.min(partida.rodadas.length, Math.max(0, partida.rodadaIdx + (situacao === 'concluída' ? 1 : 0))),
+    rodadasTotal: partida.rodadas.length,
+    perguntas: partida.numeroPergunta,
+    tela: aparelho(),
+    perguntasIds: partida.usadas.slice(0, 400),
+    jogadores: [...partida.jogadores.values()].map((j) => ({
+      id: j.id,
+      nome: j.nome,
+      aparelho: aparelhos.get(j.id) ?? '',
+      jeito: j.pc ? 'computador' : j.longe ? 'longe da TV' : 'na sala',
+      pontos: j.pontos,
+      posicao: rank.indexOf(j) + 1 || '',
+    })),
+  };
+}
+
+/** Início, fim de cada rodada e fim da partida viram linhas na planilha (mesmo id = mesma linha). */
+function acompanharRegistro(agora) {
+  const f = partida.fase;
+  if (f === 'lobby') { reg = null; return; }
+  if (!reg) {
+    reg = { id: novoIdPartida(new Date(agora)), inicio: agora, rodada: -1, fechada: false };
+    registrar(retratoRegistro('em andamento', agora));
+    return;
+  }
+  if (reg.fechada) return;
+  if (f === 'podio') {
+    reg.fechada = true;
+    const todas = partida.rodadaIdx >= partida.rodadas.length - 1;
+    registrar(retratoRegistro(todas ? 'concluída' : 'encerrada antes do fim', agora));
+  } else if (f === 'fimRodada' && reg.rodada !== partida.rodadaIdx) {
+    reg.rodada = partida.rodadaIdx;
+    registrar(retratoRegistro('em andamento', agora));
+  }
+}
+
+/**
+ * Quem entra na sala: a TV pergunta à planilha o que esses nomes já jogaram (em outra TV ou outro
+ * celular) e evita repetir. Espera 2 s para juntar várias entradas numa consulta só.
+ */
+let esperaVistas = null;
+const nomesConsultados = new Set();
+function buscarVistasDosNomes() {
+  clearTimeout(esperaVistas);
+  esperaVistas = setTimeout(async () => {
+    if (partida.fase !== 'lobby' || !historicoTV) return;
+    const nomes = [...partida.jogadores.values()].map((j) => j.nome.toLowerCase()).filter((n) => !nomesConsultados.has(n));
+    if (!nomes.length) return;
+    nomes.forEach((n) => nomesConsultados.add(n));
+    const ids = await perguntasVistasPor(nomes);
+    if (ids.length && historicoTV) juntarVistas(historicoTV, ids);
+  }, 2000);
+}
+
+// TV desligada ou aba fechada no meio do jogo: ainda conta o tempo jogado
+window.addEventListener('pagehide', () => {
+  if (reg && !reg.fechada && partida) registrar(retratoRegistro('interrompida', Date.now()), { saindo: true });
+});
+
 /** Liga a TV. Chamar depois do clique que liberou o som. */
 export async function iniciarTV(raiz) {
   raiz.innerHTML = '<div class="carregando-tela">Carregando perguntas…</div>';
@@ -1669,8 +1751,10 @@ export async function iniciarTV(raiz) {
 
   sala = abrirSala({
     aoAbrir: (c) => { codigo = c; erroRede = null; redesenhar(); },
-    aoOla: (id, nome) => {
+    aoOla: (id, nome, aparelhoDele) => {
       const r = partida.entrar(id, nome);
+      if (r.ok && aparelhoDele) aparelhos.set(id, aparelhoDele);
+      if (r.ok) buscarVistasDosNomes();
       if (r.ok && !r.reconectou) som.efeito('entrou');
       return r.ok ? true : 'A sala está cheia (máximo de 16 jogadores).';
     },
@@ -1710,6 +1794,7 @@ export async function iniciarTV(raiz) {
     if (partida.fase === 'aberturaRodada') preCarregarFotos();
     partida.tique(agora);
     roteiro.verificar();
+    acompanharRegistro(agora);
     if (Boolean(partida.pausa) !== pausado) {
       pausado = Boolean(partida.pausa);
       som.pausarSom(pausado);

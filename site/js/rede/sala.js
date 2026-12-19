@@ -1,6 +1,6 @@
 // Lado da TV: abre a sala no PeerJS e conversa com cada celular por WebRTC.
 // Protocolo (JSON):
-//   celular → TV: {t:'ola', id, nome} na conexão; depois {t:'acao', acao, ...dados}; {t:'ping'}
+//   celular → TV: {t:'ola', id, nome, aparelho} na conexão; depois {t:'acao', acao, ...dados}; {t:'ping'}
 //   TV → celular: {t:'vista', vista}; {t:'pong'}; {t:'recusado', motivo}
 /* global Peer */
 
@@ -15,7 +15,7 @@ function gerarCodigo() {
 }
 
 /**
- * @param {{aoAbrir:(codigo:string)=>void, aoOla:(id:string,nome:string)=>boolean|string,
+ * @param {{aoAbrir:(codigo:string)=>void, aoOla:(id:string,nome:string,aparelho?:string)=>boolean|string,
  *          aoAcao:(id:string,msg:object)=>void, aoSair:(id:string)=>void, aoErro:(texto:string)=>void}} h
  */
 export function abrirSala(h) {
@@ -46,7 +46,7 @@ export function abrirSala(h) {
       if (!msg || typeof msg !== 'object') return;
       if (!id) {
         if (msg.t !== 'ola' || typeof msg.id !== 'string') return;
-        const resposta = h.aoOla(msg.id, msg.nome);
+        const resposta = h.aoOla(msg.id, msg.nome, typeof msg.aparelho === 'string' ? msg.aparelho.slice(0, 80) : '');
         if (resposta !== true) { conn.send({ t: 'recusado', motivo: resposta || 'recusado' }); setTimeout(() => conn.close(), 500); return; }
         id = msg.id;
         const antiga = conexoes.get(id);

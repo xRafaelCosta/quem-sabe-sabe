@@ -2,6 +2,7 @@
 // (tela bloqueada, troca de Wi-Fi, TV recarregada).
 /* global Peer */
 import { PREFIXO_SALA } from './sala.js';
+import { aparelho } from '../comum/aparelho.js';
 
 const PING_MS = 2500;
 const SEM_RESPOSTA_MS = 7000;
@@ -69,7 +70,7 @@ export function conectar(codigo, h) {
     c.on('open', () => {
       tentativa = 0;
       ultimoPong = Date.now();
-      c.send({ t: 'ola', id: h.id, nome: h.nome() });
+      c.send({ t: 'ola', id: h.id, nome: h.nome(), aparelho: aparelho() });
       h.aoStatus('conectado');
     });
     c.on('data', (msg) => {
