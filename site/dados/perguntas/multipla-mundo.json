@@ -3053,5 +3053,668 @@
    "Lago Chade"
   ],
   "correta": 2
+ },
+ {
+  "id": "mc-mundo-219",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual obra da Mesopotâmia tem como herói um rei de Uruk em busca da vida eterna?",
+  "alternativas": [
+   "Código de Hamurabi",
+   "Epopeia de Gilgamesh",
+   "Enuma Elish",
+   "Livro dos Mortos"
+  ],
+  "correta": 1,
+  "curiosidade": "É uma das obras literárias mais antigas que se conhecem."
+ },
+ {
+  "id": "mc-mundo-220",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rei assírio reuniu em Nínive uma das maiores bibliotecas da Antiguidade, em tábuas de argila?",
+  "alternativas": [
+   "Assurbanípal",
+   "Senaqueribe",
+   "Nabucodonosor II",
+   "Hamurabi"
+  ],
+  "correta": 0,
+  "curiosidade": "Parte da coleção está hoje no Museu Britânico."
+ },
+ {
+  "id": "mc-mundo-221",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rei acadiano é considerado o criador do primeiro império da história, por volta de 2300 a.C.?",
+  "alternativas": [
+   "Hamurabi",
+   "Gilgamesh",
+   "Sargão",
+   "Nabucodonosor"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-222",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade era a capital cerimonial do Império Persa, incendiada quando Alexandre invadiu?",
+  "alternativas": [
+   "Persépolis",
+   "Susa",
+   "Babilônia",
+   "Pasárgada"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-223",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual imperador indiano do século 3 a.C. se converteu ao budismo depois de uma guerra sangrenta?",
+  "alternativas": [
+   "Chandragupta",
+   "Ashoka",
+   "Akbar",
+   "Harsha"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-224",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Mohenjo-Daro e Harappa pertenceram a qual civilização antiga?",
+  "alternativas": [
+   "Império Máuria",
+   "Civilização minoica",
+   "Civilização do Rio Amarelo",
+   "Civilização do Vale do Indo"
+  ],
+  "correta": 3,
+  "curiosidade": "Suas cidades já tinham ruas em grade e esgoto."
+ },
+ {
+  "id": "mc-mundo-225",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dinastia chinesa, entre 206 a.C. e 220 d.C., impulsionou o comércio da Rota da Seda?",
+  "alternativas": [
+   "Han",
+   "Qin",
+   "Tang",
+   "Ming"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-226",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual ilha grega floresceu a civilização minoica, com o palácio de Cnossos?",
+  "alternativas": [
+   "Rodes",
+   "Creta",
+   "Chipre",
+   "Santorini"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-227",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual arqueólogo alemão escavou as ruínas de Troia, na Turquia, no século 19?",
+  "alternativas": [
+   "Howard Carter",
+   "Arthur Evans",
+   "Heinrich Schliemann",
+   "Auguste Mariette"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-228",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rei persa dividiu o império em satrapias e criou a Estrada Real, entre Susa e Sardes?",
+  "alternativas": [
+   "Ciro II",
+   "Xerxes I",
+   "Artaxerxes",
+   "Dario I"
+  ],
+  "correta": 3,
+  "curiosidade": "Mensageiros a cavalo cruzavam a estrada em cerca de uma semana."
+ },
+ {
+  "id": "mc-mundo-229",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual povo da Anatólia, com capital em Hattusa, rivalizava com o Egito dos faraós?",
+  "alternativas": [
+   "Assírios",
+   "Hititas",
+   "Fenícios",
+   "Elamitas"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-230",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual reino da Núbia, no atual Sudão, chegou a governar o Egito na 25ª dinastia?",
+  "alternativas": [
+   "Reino de Cuxe",
+   "Reino de Axum",
+   "Império de Gana",
+   "Reino de Punt"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-231",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual das sete maravilhas do mundo antigo era um grandioso túmulo em Halicarnasso, na atual Turquia?",
+  "alternativas": [
+   "Templo de Ártemis",
+   "Farol de Alexandria",
+   "Colosso de Rodes",
+   "Mausoléu de Halicarnasso"
+  ],
+  "correta": 3,
+  "curiosidade": "A palavra mausoléu vem do nome do rei Mausolo."
+ },
+ {
+  "id": "mc-mundo-232",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Como se chamavam as torres em degraus dos templos da Mesopotâmia?",
+  "alternativas": [
+   "Obeliscos",
+   "Pagodes",
+   "Zigurates",
+   "Pilones"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-233",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual pensador chinês do século 6 a.C. ensinou o respeito à família e aos mais velhos?",
+  "alternativas": [
+   "Lao-Tsé",
+   "Sun Tzu",
+   "Confúcio",
+   "Mêncio"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-234",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual livro chinês antigo de estratégia militar é atribuído a Sun Tzu?",
+  "alternativas": [
+   "A Arte da Guerra",
+   "Tao Te Ching",
+   "Os Analectos",
+   "I Ching"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-235",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual rio é chamado de berço da civilização chinesa?",
+  "alternativas": [
+   "Yangtzé",
+   "Mekong",
+   "Amur",
+   "Rio Amarelo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-236",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Em qual ilha ficava o Colosso, uma das sete maravilhas do mundo antigo?",
+  "alternativas": [
+   "Creta",
+   "Rodes",
+   "Chipre",
+   "Delos"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-237",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual sistema numérico dos mesopotâmicos explica por que a hora tem 60 minutos?",
+  "alternativas": [
+   "Sistema decimal",
+   "Sistema sexagesimal",
+   "Sistema binário",
+   "Sistema vigesimal"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-238",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual maravilha do mundo antigo, obra de Fídias, ficava em Olímpia, na Grécia?",
+  "alternativas": [
+   "Jardins Suspensos",
+   "Farol de Alexandria",
+   "Estátua de Zeus",
+   "Templo de Ártemis"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-239",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Em qual país atual ficavam as ruínas da antiga Babilônia?",
+  "alternativas": [
+   "Iraque",
+   "Irã",
+   "Síria",
+   "Egito"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-240",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual povo, vindo do atual Irã, construiu o maior império da Antiguidade até então?",
+  "alternativas": [
+   "Assírios",
+   "Babilônios",
+   "Egípcios",
+   "Persas"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-241",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual língua sagrada da Índia antiga é a língua dos Vedas?",
+  "alternativas": [
+   "Hindi",
+   "Tâmil",
+   "Sânscrito",
+   "Páli"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-242",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o lago africano mais profundo, com cerca de 1.470 metros?",
+  "alternativas": [
+   "Lago Tanganica",
+   "Lago Vitória",
+   "Lago Malawi",
+   "Lago Chade"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-243",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o rio mais caudaloso da África?",
+  "alternativas": [
+   "Nilo",
+   "Níger",
+   "Congo",
+   "Zambeze"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-244",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o maior lago da Europa, na Rússia, perto de São Petersburgo?",
+  "alternativas": [
+   "Lago Onega",
+   "Lago Vänern",
+   "Lago Balaton",
+   "Lago Ladoga"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-245",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual vulcão da Indonésia, em 1815, causou o chamado ano sem verão, em 1816?",
+  "alternativas": [
+   "Krakatoa",
+   "Tambora",
+   "Merapi",
+   "Pinatubo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-246",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a maior cadeia de montanhas do planeta, quase toda submersa no Atlântico?",
+  "alternativas": [
+   "Dorsal do Pacífico Leste",
+   "Dorsal Mesoatlântica",
+   "Dorsal Índica Central",
+   "Cordilheira de Lomonosov"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-247",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual vulcão do estado de Washington, nos Estados Unidos, entrou em erupção violenta em 1980?",
+  "alternativas": [
+   "Monte Santa Helena",
+   "Monte Rainier",
+   "Monte Hood",
+   "Monte Shasta"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-248",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o ponto mais alto da Antártida?",
+  "alternativas": [
+   "Monte Erebus",
+   "Monte Sidley",
+   "Pico Kirkpatrick",
+   "Maciço Vinson"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-249",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual corrente marítima fria banha as costas do Chile e do Peru?",
+  "alternativas": [
+   "Corrente do Labrador",
+   "Corrente de Benguela",
+   "Corrente de Humboldt",
+   "Corrente da Califórnia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-250",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ilha vulcânica surgiu no mar, ao sul da Islândia, em 1963?",
+  "alternativas": [
+   "Heimaey",
+   "Krakatoa",
+   "Surtsey",
+   "Santorini"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-251",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a ilha mais populosa do mundo?",
+  "alternativas": [
+   "Honshu",
+   "Java",
+   "Sumatra",
+   "Grã-Bretanha"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-252",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o único mar do mundo sem nenhuma costa, cercado apenas por correntes oceânicas?",
+  "alternativas": [
+   "Mar dos Sargaços",
+   "Mar de Coral",
+   "Mar de Weddell",
+   "Mar de Barents"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-253",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país ficam Mawsynram e Cherrapunji, entre os lugares mais chuvosos do mundo?",
+  "alternativas": [
+   "Bangladesh",
+   "Indonésia",
+   "Colômbia",
+   "Índia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-254",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a maior ilha da Europa?",
+  "alternativas": [
+   "Grã-Bretanha",
+   "Islândia",
+   "Irlanda",
+   "Sicília"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-255",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é o ponto mais baixo da terra firme do planeta, a uns 430 metros abaixo do nível do mar?",
+  "alternativas": [
+   "Vale da Morte",
+   "Margem do Mar Morto",
+   "Depressão de Qattara",
+   "Lago Assal"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-256",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual falha geológica da Califórnia é famosa por causar terremotos?",
+  "alternativas": [
+   "Falha de Santa Mônica",
+   "Falha de Yellowstone",
+   "Falha de Cascadia",
+   "Falha de San Andreas"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-257",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é o maior dos Grandes Lagos da América do Norte em área?",
+  "alternativas": [
+   "Lago Michigan",
+   "Lago Huron",
+   "Lago Superior",
+   "Lago Erie"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-258",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é o rio mais longo da Austrália?",
+  "alternativas": [
+   "Rio Darling",
+   "Rio Murray",
+   "Rio Swan",
+   "Rio Yarra"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-259",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é o ponto mais alto do Reino Unido, na Escócia?",
+  "alternativas": [
+   "Snowdon",
+   "Scafell Pike",
+   "Ben Nevis",
+   "Cairn Gorm"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-260",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a maior ilha do Japão?",
+  "alternativas": [
+   "Honshu",
+   "Hokkaido",
+   "Kyushu",
+   "Shikoku"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-261",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual deserto do sul da África se estende por Botsuana, Namíbia e África do Sul?",
+  "alternativas": [
+   "Namibe",
+   "Karoo",
+   "Danakil",
+   "Kalahari"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-262",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Em qual país fica o vulcão Eyjafjallajökull, cuja erupção parou voos na Europa em 2010?",
+  "alternativas": [
+   "Noruega",
+   "Islândia",
+   "Itália",
+   "Groenlândia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-263",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a maior ilha do Caribe?",
+  "alternativas": [
+   "Hispaniola",
+   "Jamaica",
+   "Cuba",
+   "Porto Rico"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-264",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o vento sazonal que traz chuvas fortes ao sul da Ásia, no verão?",
+  "alternativas": [
+   "Siroco",
+   "Mistral",
+   "Zonda",
+   "Monção"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-265",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual cordilheira fica entre o Mar Negro e o Mar Cáspio?",
+  "alternativas": [
+   "Cáucaso",
+   "Cárpatos",
+   "Pireneus",
+   "Apeninos"
+  ],
+  "correta": 0
  }
 ]

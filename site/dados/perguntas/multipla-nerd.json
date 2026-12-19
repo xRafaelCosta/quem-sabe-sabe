@@ -2819,5 +2819,1097 @@
    "Laurence Fishburne"
   ],
   "correta": 1
+ },
+ {
+  "id": "mc-nerd-202",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro filme do Universo Marvel a passar de um bilhão de dólares de bilheteria?",
+  "alternativas": [
+   "Homem de Ferro 3",
+   "Capitão América: Guerra Civil",
+   "Os Vingadores",
+   "Pantera Negra"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-203",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator viveu Lex Luthor no Superman de 1978?",
+  "alternativas": [
+   "Kevin Spacey",
+   "Gene Hackman",
+   "Jesse Eisenberg",
+   "Michael Rosenbaum"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-204",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator foi o Superman em Superman: O Retorno, de 2006?",
+  "alternativas": [
+   "Dean Cain",
+   "Tom Welling",
+   "Henry Cavill",
+   "Brandon Routh"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-205",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator foi escalado como Wolverine em X-Men, mas saiu por atraso nas gravações de outro filme?",
+  "alternativas": [
+   "Dougray Scott",
+   "Russell Crowe",
+   "Viggo Mortensen",
+   "Eric Bana"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-206",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator foi o Batman em Batman Eternamente, de 1995?",
+  "alternativas": [
+   "George Clooney",
+   "Michael Keaton",
+   "Ben Affleck",
+   "Val Kilmer"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-207",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual filme Ryan Reynolds viveu o Deadpool pela primeira vez, em 2009?",
+  "alternativas": [
+   "Lanterna Verde",
+   "Quarteto Fantástico",
+   "X-Men Origens: Wolverine",
+   "X-Men: Primeira Classe"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-208",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual Joia do Infinito está guardada dentro do Tesseract?",
+  "alternativas": [
+   "Joia do Espaço",
+   "Joia do Poder",
+   "Joia da Realidade",
+   "Joia do Tempo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-209",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator viveu o Tocha Humana em Quarteto Fantástico, de 2005, antes de ser Capitão América?",
+  "alternativas": [
+   "Ryan Reynolds",
+   "Chris Evans",
+   "Chris Hemsworth",
+   "Jensen Ackles"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-210",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator interpretou o caçador de vampiros Blade, em 1998?",
+  "alternativas": [
+   "Vin Diesel",
+   "Wesley Snipes",
+   "Will Smith",
+   "Samuel L. Jackson"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-211",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual diretor comandou O Esquadrão Suicida, de 2021?",
+  "alternativas": [
+   "David Ayer",
+   "Zack Snyder",
+   "James Gunn",
+   "Taika Waititi"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-212",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpretou o Coringa no Batman de 1989?",
+  "alternativas": [
+   "Jack Nicholson",
+   "Heath Ledger",
+   "Jared Leto",
+   "Cesar Romero"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-213",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual atriz viveu a Mulher-Gato em Batman: O Retorno, de 1992?",
+  "alternativas": [
+   "Halle Berry",
+   "Anne Hathaway",
+   "Eartha Kitt",
+   "Michelle Pfeiffer"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-214",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual vilão Arnold Schwarzenegger interpretou em Batman & Robin?",
+  "alternativas": [
+   "Bane",
+   "Mr. Freeze",
+   "Pinguim",
+   "Duas-Caras"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-215",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual ator viveu o jovem Magneto em X-Men: Primeira Classe?",
+  "alternativas": [
+   "Michael Fassbender",
+   "James McAvoy",
+   "Ian McKellen",
+   "Patrick Stewart"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-216",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual diretor comandou o filme Pantera Negra, de 2018?",
+  "alternativas": [
+   "Taika Waititi",
+   "Jon Favreau",
+   "Ryan Coogler",
+   "Ava DuVernay"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-217",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpretou o Hulk em O Incrível Hulk, de 2008?",
+  "alternativas": [
+   "Mark Ruffalo",
+   "Eric Bana",
+   "Bill Bixby",
+   "Edward Norton"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-218",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpreta o Pinguim em Batman, de 2022?",
+  "alternativas": [
+   "Colin Farrell",
+   "Danny DeVito",
+   "Paul Dano",
+   "Jeffrey Wright"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-219",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual ator, ex-Batman, viveu o vilão Abutre em Homem-Aranha: De Volta ao Lar?",
+  "alternativas": [
+   "Willem Dafoe",
+   "Alfred Molina",
+   "Michael Keaton",
+   "Jamie Foxx"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-220",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Quem dirigiu o primeiro Homem-Aranha dos cinemas, em 2002?",
+  "alternativas": [
+   "Tim Burton",
+   "Bryan Singer",
+   "Joss Whedon",
+   "Sam Raimi"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-221",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual planeta fica a Cidade das Nuvens, governada por Lando Calrissian?",
+  "alternativas": [
+   "Endor",
+   "Dagobah",
+   "Bespin",
+   "Kashyyyk"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-222",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual planeta vulcânico acontece o duelo final entre Obi-Wan e Anakin?",
+  "alternativas": [
+   "Mustafar",
+   "Hoth",
+   "Kamino",
+   "Geonosis"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-223",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual mestre Jedi treinou Obi-Wan Kenobi?",
+  "alternativas": [
+   "Mace Windu",
+   "Plo Koon",
+   "Kit Fisto",
+   "Qui-Gon Jinn"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-224",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual metal raro forma as armaduras dos mandalorianos?",
+  "alternativas": [
+   "Adamantium",
+   "Beskar",
+   "Vibranium",
+   "Mithril"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-225",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da cidade-fortaleza de sete níveis em Gondor?",
+  "alternativas": [
+   "Minas Tirith",
+   "Minas Morgul",
+   "Edoras",
+   "Isengard"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-226",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o título do último filme da trilogia O Hobbit?",
+  "alternativas": [
+   "A Desolação de Smaug",
+   "Uma Jornada Inesperada",
+   "A Batalha dos Cinco Exércitos",
+   "O Retorno do Rei"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-227",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual animal é o patrono de Harry Potter?",
+  "alternativas": [
+   "Lontra",
+   "Cervo",
+   "Fênix",
+   "Lobo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-228",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual objeto de Hogwarts mostra o desejo mais profundo de quem olha para ele?",
+  "alternativas": [
+   "Espelho de Ojesed",
+   "Penseira",
+   "Chapéu Seletor",
+   "Vira-Tempo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-229",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do hipogrifo salvo por Harry e Hermione em O Prisioneiro de Azkaban?",
+  "alternativas": [
+   "Fofo",
+   "Norberto",
+   "Aragog",
+   "Bicuço"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-230",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da filha de Joel, que morre no início de The Last of Us?",
+  "alternativas": [
+   "Ellie",
+   "Sarah",
+   "Tess",
+   "Marlene"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-231",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual planeta é a capital da República Galáctica nos filmes de Star Wars?",
+  "alternativas": [
+   "Alderaan",
+   "Naboo",
+   "Kamino",
+   "Coruscant"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-232",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o verdadeiro nome de Kylo Ren?",
+  "alternativas": [
+   "Ben Solo",
+   "Poe Dameron",
+   "Jacen Solo",
+   "Finn"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-233",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual povo pequeno e peludo ajuda os rebeldes na lua florestal de Endor?",
+  "alternativas": [
+   "Jawas",
+   "Gungans",
+   "Ewoks",
+   "Wookiees"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-234",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual político de Naboo se revela o Sith Darth Sidious?",
+  "alternativas": [
+   "Dooku",
+   "Palpatine",
+   "Valorum",
+   "Tarkin"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-235",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpreta Gandalf nos filmes de O Senhor dos Anéis?",
+  "alternativas": [
+   "Ian McKellen",
+   "Patrick Stewart",
+   "Christopher Lee",
+   "Ian Holm"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-236",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual feitiço é a Maldição Imperdoável que mata, em Harry Potter?",
+  "alternativas": [
+   "Crucio",
+   "Imperio",
+   "Expelliarmus",
+   "Avada Kedavra"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-237",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do banco dos bruxos, em Harry Potter?",
+  "alternativas": [
+   "Borgin & Burkes",
+   "Gringotes",
+   "Três Vassouras",
+   "Floreios e Borrões"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-238",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Em qual plataforma embarca o Expresso de Hogwarts?",
+  "alternativas": [
+   "7½",
+   "13",
+   "9¾",
+   "10"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-239",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual ator deu movimentos e voz a Gollum nos filmes de O Senhor dos Anéis?",
+  "alternativas": [
+   "Andy Serkis",
+   "Elijah Wood",
+   "Sean Astin",
+   "Christopher Lee"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-240",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do pequeno droide laranja e branco de O Despertar da Força?",
+  "alternativas": [
+   "BD-1",
+   "BB-8",
+   "D-O",
+   "R5-D4"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-241",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpreta o paleontólogo Alan Grant em Jurassic Park?",
+  "alternativas": [
+   "Sam Neill",
+   "Wayne Knight",
+   "Richard Attenborough",
+   "Jeff Goldblum"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-242",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Como o T-800 se sacrifica no final de O Exterminador do Futuro 2?",
+  "alternativas": [
+   "Caindo de um prédio",
+   "Sendo esmagado por uma prensa",
+   "Descendo em aço derretido",
+   "Explodindo uma bomba"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-243",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu Mad Max: Estrada da Fúria, de 2015?",
+  "alternativas": [
+   "James Cameron",
+   "George Miller",
+   "Zack Snyder",
+   "Ridley Scott"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-244",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual ator inglês interpreta o técnico Benji Dunn nos filmes de Missão Impossível?",
+  "alternativas": [
+   "Daniel Craig",
+   "Jason Statham",
+   "Rhys Ifans",
+   "Simon Pegg"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-245",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual ator, morto em 2013, vivia o policial infiltrado Brian O'Conner em Velozes e Furiosos?",
+  "alternativas": [
+   "Tyrese Gibson",
+   "Jason Statham",
+   "Paul Walker",
+   "Vin Diesel"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-246",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da ilha onde os dinossauros foram criados, em O Mundo Perdido: Jurassic Park?",
+  "alternativas": [
+   "Isla Pena",
+   "Isla Sorna",
+   "Isla Nublar",
+   "Isla Muerta"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-247",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual atriz interpreta a Imperatriz Furiosa em Mad Max: Estrada da Fúria?",
+  "alternativas": [
+   "Cate Blanchett",
+   "Emily Blunt",
+   "Charlize Theron",
+   "Sigourney Weaver"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-248",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpreta Max em Mad Max: Estrada da Fúria?",
+  "alternativas": [
+   "Tom Hardy",
+   "Mel Gibson",
+   "Chris Hemsworth",
+   "Christian Bale"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-249",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade brasileira se passa a maior parte de Velozes e Furiosos 5?",
+  "alternativas": [
+   "São Paulo",
+   "Rio de Janeiro",
+   "Brasília",
+   "Salvador"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-250",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "O que motiva a vingança de John Wick no primeiro filme?",
+  "alternativas": [
+   "O sequestro da filha",
+   "O assassinato da esposa",
+   "A destruição da casa",
+   "A morte do seu cachorro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-251",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual atriz interpreta Sarah Connor em O Exterminador do Futuro, de 1984?",
+  "alternativas": [
+   "Jamie Lee Curtis",
+   "Sigourney Weaver",
+   "Jodie Foster",
+   "Linda Hamilton"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-252",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator vive o hacker Luther Stickell, parceiro de Ethan Hunt em Missão Impossível?",
+  "alternativas": [
+   "Ving Rhames",
+   "Samuel L. Jackson",
+   "Don Cheadle",
+   "Laurence Fishburne"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-253",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor criou o famoso tema musical de Missão Impossível?",
+  "alternativas": [
+   "Henry Mancini",
+   "John Williams",
+   "Ennio Morricone",
+   "Lalo Schifrin"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-254",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual arranha-céu Tom Cruise escala em Missão Impossível: Protocolo Fantasma?",
+  "alternativas": [
+   "Empire State Building",
+   "Burj Khalifa",
+   "The Shard",
+   "Taipei 101"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-255",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual personagem de Dwayne Johnson, agente do governo, entra na franquia em Velozes e Furiosos 5?",
+  "alternativas": [
+   "Luke Hobbs",
+   "Tej Parker",
+   "Roman Pearce",
+   "Han Lue"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-256",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Que animal Neo recebe a ordem de seguir, numa mensagem no computador, em Matrix?",
+  "alternativas": [
+   "Um coelho branco",
+   "Um corvo",
+   "Uma cobra",
+   "Um gato preto"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-257",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o hacker que Neo é antes de descobrir a verdade em Matrix?",
+  "alternativas": [
+   "Thomas Reeves",
+   "Michael Smith",
+   "Thomas Anderson",
+   "John Anderson"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-258",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da hacker interpretada por Carrie-Anne Moss em Matrix?",
+  "alternativas": [
+   "Switch",
+   "Trinity",
+   "Niobe",
+   "Oráculo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-259",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator interpreta o vilão Hans Gruber em Duro de Matar, de 1988?",
+  "alternativas": [
+   "Gary Oldman",
+   "Jeremy Irons",
+   "Ian McKellen",
+   "Alan Rickman"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-260",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dinossauro cospe veneno e abre uma gola no primeiro Jurassic Park?",
+  "alternativas": [
+   "Pteranodonte",
+   "Compsognato",
+   "Dilofossauro",
+   "Velociraptor"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-261",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do gato de estimação que sobrevive junto com Ripley em Alien, o Oitavo Passageiro?",
+  "alternativas": [
+   "Jonesy",
+   "Salem",
+   "Garfield",
+   "Simba"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-262",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator vive Kane, o tripulante que gera o alienígena que explode do peito em Alien?",
+  "alternativas": [
+   "Ian Holm",
+   "John Hurt",
+   "Tom Skerritt",
+   "Harry Dean Stanton"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-263",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual poeta escreveu o poema Não entre docilmente nessa noite escura, recitado em Interestelar?",
+  "alternativas": [
+   "Walt Whitman",
+   "Robert Frost",
+   "Dylan Thomas",
+   "T. S. Eliot"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-264",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual ano se passa a história do filme Blade Runner, de 1982?",
+  "alternativas": [
+   "2049",
+   "2029",
+   "2035",
+   "2019"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-265",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o teste usado para identificar replicantes em Blade Runner?",
+  "alternativas": [
+   "Voight-Kampff",
+   "Teste de Turing",
+   "Kobayashi Maru",
+   "Teste de Bechdel"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-266",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual atriz mirim interpreta Gertie, a irmã caçula de Elliott, em E.T.?",
+  "alternativas": [
+   "Dakota Fanning",
+   "Drew Barrymore",
+   "Winona Ryder",
+   "Jodie Foster"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-267",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual clássico do rock Marty McFly toca no baile de 1955 em De Volta para o Futuro?",
+  "alternativas": [
+   "Rock Around the Clock",
+   "Great Balls of Fire",
+   "Johnny B. Goode",
+   "Hound Dog"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-268",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos gigawatts Doc Brown diz que o DeLorean precisa para viajar no tempo?",
+  "alternativas": [
+   "1,12",
+   "2,21",
+   "12,1",
+   "1,21"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-269",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator interpreta o violento Capitão Pátria em The Boys?",
+  "alternativas": [
+   "Antony Starr",
+   "Karl Urban",
+   "Jack Quaid",
+   "Jensen Ackles"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-270",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator dá voz a Mark Grayson, o herói de Invencível, na versão original?",
+  "alternativas": [
+   "J. K. Simmons",
+   "Steven Yeun",
+   "Jason Mantzoukas",
+   "Seth Rogen"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-271",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da filha de Cooper em Interestelar?",
+  "alternativas": [
+   "Amelia",
+   "Romilly",
+   "Murph",
+   "Doyle"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-272",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do valentão que persegue George McFly em De Volta para o Futuro?",
+  "alternativas": [
+   "Griff Tannen",
+   "Strickland",
+   "Needles",
+   "Biff Tannen"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-273",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do herói poderoso que é pai de Mark em Invencível?",
+  "alternativas": [
+   "Omni-Man",
+   "Immortal",
+   "Darkwing",
+   "Monster Girl"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-274",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da empresa que gerencia os super-heróis em The Boys?",
+  "alternativas": [
+   "Oscorp",
+   "Vought",
+   "LexCorp",
+   "Umbrella"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-275",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do composto que dá superpoderes aos heróis de The Boys?",
+  "alternativas": [
+   "Composto X",
+   "Soro Z",
+   "Composto V",
+   "Fórmula Alfa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-nerd-276",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual é o bordão de Rick, em Rick e Morty, que significa estou sofrendo muito?",
+  "alternativas": [
+   "Get Schwifty",
+   "Pickle Rick",
+   "Show Me What You Got",
+   "Wubba Lubba Dub Dub"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-nerd-277",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Arcane, série animada da Netflix, é baseada em qual jogo?",
+  "alternativas": [
+   "League of Legends",
+   "Dota 2",
+   "World of Warcraft",
+   "Overwatch"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-nerd-278",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Em qual plataforma de streaming foi lançada a série X-Men '97?",
+  "alternativas": [
+   "Netflix",
+   "Disney+",
+   "Prime Video",
+   "Max"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-nerd-279",
+  "tipo": "multipla",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "pergunta": "Qual era o slogan do cartaz de Alien, o Oitavo Passageiro?",
+  "alternativas": [
+   "No espaço, ninguém vê você chegar",
+   "No espaço, ninguém escapa da escuridão",
+   "No espaço, ninguém pode ouvir você gritar",
+   "No espaço, ninguém está sozinho"
+  ],
+  "correta": 2
  }
 ]

@@ -749,5 +749,625 @@
     "afirmacao": "O Museu do Louvre foi construído desde o início para ser um museu.",
     "verdadeiro": false,
     "explicacao": "Era uma fortaleza medieval e depois virou palácio real."
+  },
+  {
+    "id": "vf-gerais-089",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "A Biblioteca de Alexandria ficava no Egito.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-090",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "A bandeira de Chipre traz o desenho da silhueta da ilha.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-091",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "Em inglês, Wednesday, a quarta-feira, homenageia o deus nórdico Odin.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-092",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "Na Divina Comédia, o poeta romano Virgílio guia Dante pelo Inferno e pelo Purgatório.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-093",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "A moeda oficial do Egito é o dinar.",
+    "verdadeiro": false,
+    "explicacao": "A moeda egípcia é a libra egípcia."
+  },
+  {
+    "id": "vf-gerais-094",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "Na mitologia grega, a jarra de Pandora guardava os males do mundo, e nela ficou só a esperança.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-095",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "Na mitologia grega, o cão Cérbero, guardião do mundo dos mortos, tinha duas cabeças.",
+    "verdadeiro": false,
+    "explicacao": "Cérbero tinha três cabeças."
+  },
+  {
+    "id": "vf-gerais-096",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "O iene é a moeda oficial da China.",
+    "verdadeiro": false,
+    "explicacao": "O iene é a moeda do Japão; a da China é o iuan."
+  },
+  {
+    "id": "vf-gerais-097",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "A cúpula da Basílica de São Pedro, no Vaticano, tem projeto de Michelangelo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-098",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "A nota de um dólar americano traz no verso uma pirâmide com um olho.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-099",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "Na mitologia romana, Netuno é o deus do fogo.",
+    "verdadeiro": false,
+    "explicacao": "Netuno é o deus dos mares; o fogo é de Vulcano."
+  },
+  {
+    "id": "vf-gerais-100",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "O Palácio de Versalhes foi residência de Luís 14, o Rei Sol.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-101",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "Em Moby Dick, o capitão Ahab persegue um tubarão branco.",
+    "verdadeiro": false,
+    "explicacao": "Ele persegue uma baleia branca."
+  },
+  {
+    "id": "vf-gerais-102",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "A bandeira da Suíça tem formato retangular, como a da maioria dos países.",
+    "verdadeiro": false,
+    "explicacao": "A bandeira suíça é quadrada, assim como a do Vaticano."
+  },
+  {
+    "id": "vf-gerais-103",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "As colunas dórica, jônica e coríntia são estilos da arquitetura romana.",
+    "verdadeiro": false,
+    "explicacao": "São as três ordens da arquitetura da Grécia antiga."
+  },
+  {
+    "id": "vf-gerais-104",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "O livro As Mil e Uma Noites tem como narradora a princesa Sherazade.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-105",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "Na mitologia grega, Hades é o deus dos mares.",
+    "verdadeiro": false,
+    "explicacao": "Os mares são de Poseidon; Hades reina sobre o mundo dos mortos."
+  },
+  {
+    "id": "vf-gerais-106",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "Na mitologia egípcia, Osíris era o deus que reinava sobre o mundo dos mortos.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-107",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "A Ilíada conta episódios da Guerra de Troia.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-108",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "Na mitologia nórdica, Thor é filho de Loki.",
+    "verdadeiro": false,
+    "explicacao": "Thor é filho de Odin."
+  },
+  {
+    "id": "vf-gerais-109",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "A bandeira da Albânia traz uma águia de duas cabeças.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-110",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "A Eneida, poema sobre a fundação de Roma, foi escrita por Homero.",
+    "verdadeiro": false,
+    "explicacao": "A Eneida é do poeta romano Virgílio; Homero escreveu a Ilíada e a Odisseia."
+  },
+  {
+    "id": "vf-gerais-111",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "Na mitologia grega, Zeus era o deus da guerra.",
+    "verdadeiro": false,
+    "explicacao": "Zeus era o rei dos deuses; o deus da guerra era Ares."
+  },
+  {
+    "id": "vf-gerais-112",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "Os Girassóis, famosa série de quadros, foi pintada por Claude Monet.",
+    "verdadeiro": false,
+    "explicacao": "Os Girassóis são de Vincent van Gogh."
+  },
+  {
+    "id": "vf-gerais-113",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "A cena da escadaria de O Encouraçado Potemkin se passa na cidade de Moscou.",
+    "verdadeiro": false,
+    "explicacao": "A cena famosa se passa em Odessa."
+  },
+  {
+    "id": "vf-gerais-114",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "A claquete serve para sincronizar imagem e som nas filmagens.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-115",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "Na peça Esperando Godot, Godot chega no final.",
+    "verdadeiro": false,
+    "explicacao": "Godot nunca aparece: é o que os personagens esperam o tempo todo."
+  },
+  {
+    "id": "vf-gerais-116",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "Oscar Niemeyer projetou o Edifício Copan, em São Paulo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-117",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "O signo de Câncer é simbolizado por um escorpião.",
+    "verdadeiro": false,
+    "explicacao": "Câncer é o caranguejo; o escorpião é Escorpião."
+  },
+  {
+    "id": "vf-gerais-118",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "No jogo de damas, cada jogador começa com 12 peças.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-119",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "No Kabuki tradicional, do Japão, todos os papéis são feitos por homens.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-120",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "Um numismata estuda moedas e cédulas.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-121",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "O zodíaco tradicional tem treze signos.",
+    "verdadeiro": false,
+    "explicacao": "O zodíaco tradicional tem doze signos."
+  },
+  {
+    "id": "vf-gerais-122",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "O balé clássico nasceu na Rússia.",
+    "verdadeiro": false,
+    "explicacao": "Ele surgiu nas cortes da Itália e se firmou na França."
+  },
+  {
+    "id": "vf-gerais-123",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "O ator e diretor Charles Chaplin nasceu nos Estados Unidos.",
+    "verdadeiro": false,
+    "explicacao": "Ele nasceu em Londres, na Inglaterra."
+  },
+  {
+    "id": "vf-gerais-124",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "A arquiteta Lina Bo Bardi nasceu na Itália e se naturalizou brasileira.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-125",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "O signo de Leão é considerado um signo de água.",
+    "verdadeiro": false,
+    "explicacao": "Leão é um signo de fogo."
+  },
+  {
+    "id": "vf-gerais-126",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "Entre os reis do baralho francês, o de copas é o que costuma aparecer sem bigode.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-127",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "A Ópera de Sydney foi projetada por um arquiteto dinamarquês, Jørn Utzon.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-128",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "O paisagismo do Parque do Flamengo, no Rio, é de Burle Marx.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-129",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "Asas, um filme mudo, ganhou o primeiro Oscar de melhor filme.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-130",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "A bailarina russa Anna Pavlova ficou famosa por interpretar A Morte do Cisne.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-131",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "O teatro Globe, ligado a Shakespeare, ficava em Paris.",
+    "verdadeiro": false,
+    "explicacao": "O Globe ficava em Londres."
+  },
+  {
+    "id": "vf-gerais-132",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "O cineasta Alfred Hitchcock nasceu nos Estados Unidos.",
+    "verdadeiro": false,
+    "explicacao": "Ele nasceu na Inglaterra e só depois foi trabalhar em Hollywood."
+  },
+  {
+    "id": "vf-gerais-133",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "O MASP, na Avenida Paulista, tem um vão livre de cerca de 74 metros, sem colunas.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-134",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "Oscar Niemeyer nasceu em Brasília.",
+    "verdadeiro": false,
+    "explicacao": "Ele nasceu no Rio de Janeiro, em 1907."
+  },
+  {
+    "id": "vf-gerais-135",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "O fotógrafo Sebastião Salgado nasceu em São Paulo.",
+    "verdadeiro": false,
+    "explicacao": "Ele nasceu em Aimorés, em Minas Gerais."
+  },
+  {
+    "id": "vf-gerais-136",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "O escritor Guimarães Rosa era médico, além de diplomata.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-137",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "O diretor de fotografia é quem dirige os atores no set de filmagem.",
+    "verdadeiro": false,
+    "explicacao": "Ele cuida da luz e da imagem; quem dirige os atores é o diretor."
+  },
+  {
+    "id": "vf-gerais-138",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "Os botes salva-vidas do Titanic não comportavam todos os passageiros e tripulantes a bordo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-139",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "O Concorde cruzava o Atlântico em menos de quatro horas.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-140",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "Um cabo telegráfico submarino já cruzava o Atlântico no século 19.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-141",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "Antes do selo postal, quem costumava pagar o envio da carta era quem a recebia.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-142",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "A Estrada de Ferro Madeira-Mamoré, em Rondônia, ficou conhecida como a Ferrovia do Diabo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-143",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "O presidente Itamar Franco reativou a produção do Fusca no Brasil, em 1993.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-144",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra telefone vem do grego e quer dizer, em geral, som à distância.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-145",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "A Transiberiana atravessa um único fuso horário.",
+    "verdadeiro": false,
+    "explicacao": "Ela cruza cerca de sete fusos horários, de Moscou a Vladivostok."
+  },
+  {
+    "id": "vf-gerais-146",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "O Correio Braziliense, primeiro jornal brasileiro, era impresso no Rio de Janeiro.",
+    "verdadeiro": false,
+    "explicacao": "Era impresso em Londres e vinha de navio para o Brasil."
+  },
+  {
+    "id": "vf-gerais-147",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "O Boeing 747 foi o primeiro avião a jato de passageiros do mundo.",
+    "verdadeiro": false,
+    "explicacao": "O primeiro jato comercial foi o britânico Comet, de 1952."
+  },
+  {
+    "id": "vf-gerais-148",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "Um hectare tem mil metros quadrados.",
+    "verdadeiro": false,
+    "explicacao": "Um hectare tem 10 mil metros quadrados."
+  },
+  {
+    "id": "vf-gerais-149",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "O Shinkansen, o trem-bala japonês, flutua por levitação magnética.",
+    "verdadeiro": false,
+    "explicacao": "Ele roda sobre trilhos; o trem que flutua é o Maglev, outro sistema."
+  },
+  {
+    "id": "vf-gerais-150",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "O dirigível Hindenburg era inflado com gás hélio.",
+    "verdadeiro": false,
+    "explicacao": "Era inflado com hidrogênio, que pega fogo facilmente."
+  },
+  {
+    "id": "vf-gerais-151",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "afirmacao": "A fibra óptica transmite informações por sinais elétricos.",
+    "verdadeiro": false,
+    "explicacao": "Ela transmite pulsos de luz dentro de fios de vidro."
+  },
+  {
+    "id": "vf-gerais-152",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "A bicicleta existe há mais tempo que o automóvel a gasolina.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-153",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "O pombo-correio já foi usado para levar mensagens em guerras.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-154",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "O metro foi criado na França, no fim do século 18.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-155",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "Dirigíveis alemães faziam voos regulares entre a Alemanha e o Brasil nos anos 1930.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-156",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "Os balões de ar quente voaram antes dos aviões.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-gerais-157",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "A televisão chegou ao Brasil antes de chegar aos Estados Unidos.",
+    "verdadeiro": false,
+    "explicacao": "Nos Estados Unidos ela veio nos anos 1930 e 1940; no Brasil, em 1950."
+  },
+  {
+    "id": "vf-gerais-158",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "O Titanic foi construído nos Estados Unidos.",
+    "verdadeiro": false,
+    "explicacao": "Foi construído em Belfast, na Irlanda do Norte."
+  },
+  {
+    "id": "vf-gerais-159",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "Os aviões comerciais costumam voar a cerca de mil metros de altura.",
+    "verdadeiro": false,
+    "explicacao": "Eles voam por volta de 10 mil metros de altitude."
+  },
+  {
+    "id": "vf-gerais-160",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "A motocicleta foi inventada antes da bicicleta.",
+    "verdadeiro": false,
+    "explicacao": "A bicicleta é bem mais antiga que a moto."
+  },
+  {
+    "id": "vf-gerais-161",
+    "tipo": "vf",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "afirmacao": "Nos Estados Unidos, os carros circulam pela mão esquerda da pista.",
+    "verdadeiro": false,
+    "explicacao": "Lá se dirige pela direita, como no Brasil."
   }
 ]

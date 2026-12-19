@@ -865,5 +865,404 @@
   "dificuldade": "media",
   "afirmacao": "Em Gundam, os robôs gigantes pilotados pelos heróis são chamados de mobile suits.",
   "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-104",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Os Cavaleiros do Zodíaco, Saga de Gêmeos vive uma luta entre duas personalidades.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-105",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Sailor Moon estreou no Brasil pela TV Globo.",
+  "verdadeiro": false,
+  "explicacao": "Estreou na Rede Manchete."
+ },
+ {
+  "id": "vf-anime-106",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "O mangá Dragon Ball começou a ser publicado em 1984.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-107",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Dragon Ball GT não foi baseado em mangá de Akira Toriyama.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-108",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Pokémon, ataques do tipo Elétrico são super efetivos contra o tipo Terra.",
+  "verdadeiro": false,
+  "explicacao": "O tipo Terra é imune a ataques Elétricos."
+ },
+ {
+  "id": "vf-anime-109",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "O Rei Cold é filho de Freeza.",
+  "verdadeiro": false,
+  "explicacao": "Cold é o pai de Freeza."
+ },
+ {
+  "id": "vf-anime-110",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "O nome Pokémon vem da expressão Pocket Monsters.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-111",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Dragon Ball, a casa do Mestre Kame é rosa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-112",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Pokémon, o Snorlax é do tipo fogo.",
+  "verdadeiro": false,
+  "explicacao": "Snorlax é do tipo normal."
+ },
+ {
+  "id": "vf-anime-113",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Dragon Ball, Kuririn é um saiyajin.",
+  "verdadeiro": false,
+  "explicacao": "Kuririn é humano."
+ },
+ {
+  "id": "vf-anime-114",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Shiryu, Hyoga, Shun e Ikki são cavaleiros de bronze.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-115",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Spy x Family, o disfarce de Loid Forger é o de psiquiatra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-116",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Spy x Family, o cachorro Bond consegue ver o futuro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-117",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em One Piece, Chopper ganhou seus poderes ao comer uma fruta do diabo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-118",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Naruto, Kakashi tem um Sharingan que recebeu de Obito.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-119",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Naruto, Might Guy é o pai de Rock Lee.",
+  "verdadeiro": false,
+  "explicacao": "Guy é o mestre de Rock Lee, não o pai."
+ },
+ {
+  "id": "vf-anime-120",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "O anime de One Piece estreou em 2005.",
+  "verdadeiro": false,
+  "explicacao": "O anime estreou no Japão em 1999."
+ },
+ {
+  "id": "vf-anime-121",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Demon Slayer, Zenitsu luta melhor quando está acordado e confiante.",
+  "verdadeiro": false,
+  "explicacao": "Ele só mostra todo o seu poder quando está dormindo."
+ },
+ {
+  "id": "vf-anime-122",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Demon Slayer, Tanjiro tem um olfato muito apurado.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-123",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em One Piece, Sanji luta principalmente com chutes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-124",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Spy x Family, Loid, Yor e Anya são parentes de sangue.",
+  "verdadeiro": false,
+  "explicacao": "Eles formam uma família de fachada; não são parentes de sangue."
+ },
+ {
+  "id": "vf-anime-125",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em My Hero Academia, All Might é o diretor da escola U.A.",
+  "verdadeiro": false,
+  "explicacao": "O diretor é Nezu, um animal falante; All Might é professor."
+ },
+ {
+  "id": "vf-anime-126",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Attack on Titan, Mikasa é irmã de sangue de Eren.",
+  "verdadeiro": false,
+  "explicacao": "Mikasa foi acolhida pela família de Eren; não são irmãos de sangue."
+ },
+ {
+  "id": "vf-anime-127",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Slam Dunk, Sakuragi entra para o time de basquete por causa de uma garota.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-128",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Blue Lock foi criado por Takehiko Inoue, o autor de Slam Dunk.",
+  "verdadeiro": false,
+  "explicacao": "Foi criado por Muneyuki Kaneshiro e Yusuke Nomura."
+ },
+ {
+  "id": "vf-anime-129",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Inazuma Eleven é um anime sobre beisebol.",
+  "verdadeiro": false,
+  "explicacao": "O esporte é o futebol."
+ },
+ {
+  "id": "vf-anime-130",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "O mangá Blue Lock foi publicado na revista Weekly Shonen Magazine.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-131",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Slam Dunk, o Shohoku termina como campeão nacional de basquete.",
+  "verdadeiro": false,
+  "explicacao": "O time vence o Sannoh, mas é eliminado na rodada seguinte."
+ },
+ {
+  "id": "vf-anime-132",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Hajime no Ippo é um anime sobre boxe.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-133",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "O anime Sakura Card Captors estreou no Japão em 1998.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-134",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Slam Dunk, Sakuragi começa a história depois de ser rejeitado por 50 garotas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-135",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Haikyu!!, Hinata tem quase dois metros de altura.",
+  "verdadeiro": false,
+  "explicacao": "Hinata é baixinho, com cerca de 1,60 m no começo."
+ },
+ {
+  "id": "vf-anime-136",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Sakura Card Captors foi criado por Naoko Takeuchi, autora de Sailor Moon.",
+  "verdadeiro": false,
+  "explicacao": "A obra é do grupo CLAMP."
+ },
+ {
+  "id": "vf-anime-137",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Blue Lock, o protagonista Isagi joga como goleiro.",
+  "verdadeiro": false,
+  "explicacao": "Isagi é atacante."
+ },
+ {
+  "id": "vf-anime-138",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Super Campeões, Oliver Atom viaja ao Brasil para jogar no São Paulo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-139",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Totoro, do Studio Ghibli, aparece como um brinquedo em Toy Story 3.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-140",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Meu Amigo Totoro e O Túmulo dos Vagalumes estrearam juntos, em sessão dupla, no Japão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-141",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "O nome Studio Ghibli vem do nome de um vento quente do deserto do Saara.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-142",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Death Note foi escrito por Tsugumi Ohba e desenhado por Takeshi Obata.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-143",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Fullmetal Alchemist ganhou duas adaptações em anime, a de 2003 e Fullmetal Alchemist: Brotherhood.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-144",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "Sword Art Online é baseado em light novels de Masashi Kishimoto, criador de Naruto.",
+  "verdadeiro": false,
+  "explicacao": "As light novels de Sword Art Online são de Reki Kawahara."
+ },
+ {
+  "id": "vf-anime-145",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "dificil",
+  "afirmacao": "O Castelo Animado é baseado em um mangá japonês.",
+  "verdadeiro": false,
+  "explicacao": "O filme é baseado em um livro da escritora britânica Diana Wynne Jones."
+ },
+ {
+  "id": "vf-anime-146",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Frieren começou como mangá, antes de virar anime.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-anime-147",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Princesa Mononoke se passa no Japão dos dias de hoje.",
+  "verdadeiro": false,
+  "explicacao": "A história se passa no Japão antigo."
+ },
+ {
+  "id": "vf-anime-148",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "Em Fullmetal Alchemist, os irmãos Elric tentam reviver o pai.",
+  "verdadeiro": false,
+  "explicacao": "Eles tentam reviver a mãe, Trisha."
+ },
+ {
+  "id": "vf-anime-149",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "No começo de Death Note, Light Yagami é um policial experiente.",
+  "verdadeiro": false,
+  "explicacao": "Light é um estudante genial do ensino médio."
+ },
+ {
+  "id": "vf-anime-150",
+  "tipo": "vf",
+  "categoria": "anime",
+  "dificuldade": "media",
+  "afirmacao": "No anime Frieren, a história começa antes da derrota do Rei Demônio.",
+  "verdadeiro": false,
+  "explicacao": "A história começa depois que o grupo do herói já derrotou o Rei Demônio."
  }
 ]

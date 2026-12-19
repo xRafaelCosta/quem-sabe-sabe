@@ -912,5 +912,412 @@
   "afirmacao": "Em Kung Fu Panda, o Mestre Shifu é um panda gigante.",
   "verdadeiro": false,
   "explicacao": "Shifu é um panda-vermelho."
+ },
+ {
+  "id": "vf-infantil-109",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Walt Disney recebeu um Oscar honorário por Branca de Neve, com uma estatueta grande e sete pequenas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-110",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Os Flintstones foram inspirados na série de TV Os Recém-Casados.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-111",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Os irmãos Warner, de Animaniacs, vivem na caixa d'água do estúdio.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-112",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Pato Donald estreou em 1928, ao lado de Mickey Mouse, em Steamboat Willie.",
+  "verdadeiro": false,
+  "explicacao": "Donald estreou em 1934, em um curta chamado A Galinha Sabida."
+ },
+ {
+  "id": "vf-infantil-113",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Pantera Cor-de-Rosa foi criada pelo estúdio Hanna-Barbera.",
+  "verdadeiro": false,
+  "explicacao": "Surgiu nos créditos de um filme de 1963, em animação do estúdio DePatie-Freleng."
+ },
+ {
+  "id": "vf-infantil-114",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Os Smurfs foram criados pelo estúdio Hanna-Barbera.",
+  "verdadeiro": false,
+  "explicacao": "Foram criados pelo belga Peyo; a Hanna-Barbera só produziu a série de TV."
+ },
+ {
+  "id": "vf-infantil-115",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "O Tio Patinhas é de origem escocesa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-116",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Bam-Bam, de Os Flintstones, é filho de Barney e Betty.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-117",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "A Disney comprou a Pixar em 2006.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-118",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Tom e Jerry foram criados pelo estúdio Disney.",
+  "verdadeiro": false,
+  "explicacao": "Foram criados por Hanna e Barbera, na MGM."
+ },
+ {
+  "id": "vf-infantil-119",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "A Pequena Sereia, Ariel, tem três irmãs.",
+  "verdadeiro": false,
+  "explicacao": "Ariel tem seis irmãs."
+ },
+ {
+  "id": "vf-infantil-120",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "No desenho Pinky e Cérebro, o gênio da dupla é o Pinky.",
+  "verdadeiro": false,
+  "explicacao": "O gênio é o Cérebro; Pinky é o ajudante atrapalhado."
+ },
+ {
+  "id": "vf-infantil-121",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Shrek, o dragão que guarda o castelo é uma fêmea.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-122",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Madagascar, o líder dos pinguins se chama Kowalski.",
+  "verdadeiro": false,
+  "explicacao": "O líder é o Skipper; Kowalski é o analista do grupo."
+ },
+ {
+  "id": "vf-infantil-123",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Carros, o número de Relâmpago McQueen é 95.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-124",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Procurando Dory, a história se passa num aquário de Nova York.",
+  "verdadeiro": false,
+  "explicacao": "Passa-se num instituto de vida marinha, na Califórnia."
+ },
+ {
+  "id": "vf-infantil-125",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Como Treinar o Seu Dragão é baseado em livros da autora Cressida Cowell.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-126",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "O caminhão do Pizza Planet só aparece em Toy Story.",
+  "verdadeiro": false,
+  "explicacao": "Ele aparece escondido em vários outros filmes da Pixar."
+ },
+ {
+  "id": "vf-infantil-127",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Rapunzel é um conto dos irmãos Grimm.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-128",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em Divertida Mente, a Tristeza é azul.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-129",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em Procurando Nemo, a Dory fala baleiês.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-130",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em Frozen, a Elsa nasce sem poderes.",
+  "verdadeiro": false,
+  "explicacao": "Elsa nasce com poderes de gelo."
+ },
+ {
+  "id": "vf-infantil-131",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em Ratatouille, o Remy controla o Linguini puxando suas orelhas.",
+  "verdadeiro": false,
+  "explicacao": "Remy controla Linguini puxando os cabelos dele."
+ },
+ {
+  "id": "vf-infantil-132",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "A Peppa Pig é uma série de origem americana.",
+  "verdadeiro": false,
+  "explicacao": "A série é britânica."
+ },
+ {
+  "id": "vf-infantil-133",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Na série Peppa Pig, a família mora numa casa no alto de uma colina.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-134",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Hora de Aventura se passa muito tempo depois de uma guerra devastadora, a Guerra dos Cogumelos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-135",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Gravity Falls se passa no estado americano da Califórnia.",
+  "verdadeiro": false,
+  "explicacao": "A cidade fica no estado do Oregon."
+ },
+ {
+  "id": "vf-infantil-136",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em Bob Esponja, Patrick Estrela mora debaixo de uma pedra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-137",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Maggie é a filha do meio da família Simpson.",
+  "verdadeiro": false,
+  "explicacao": "Maggie é a caçula; a filha do meio é a Lisa."
+ },
+ {
+  "id": "vf-infantil-138",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "George, irmão da Peppa Pig, tem um dinossauro de brinquedo chamado Senhor Dinossauro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-139",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "A série Bluey se passa em Brisbane, na Austrália.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-140",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Rei Gelado, de Hora de Aventura, já foi um humano chamado Simon.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-141",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Os Simpsons estrearam direto como série própria, sem passar antes por curtas.",
+  "verdadeiro": false,
+  "explicacao": "Nasceram como curtas no The Tracey Ullman Show, em 1987."
+ },
+ {
+  "id": "vf-infantil-142",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "A Galinha Pintadinha é uma série produzida pela Disney.",
+  "verdadeiro": false,
+  "explicacao": "Foi criada de forma independente por brasileiros e estourou no YouTube."
+ },
+ {
+  "id": "vf-infantil-143",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Stephen Hillenburg, criador de Bob Esponja, era biólogo marinho.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-144",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "No Sítio do Picapau Amarelo, Pedrinho é irmão da Narizinho.",
+  "verdadeiro": false,
+  "explicacao": "Os dois são primos."
+ },
+ {
+  "id": "vf-infantil-145",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "A trilha de A Bela Adormecida, da Disney, adapta músicas de um balé de Tchaikovsky.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-146",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Pocahontas foi uma personagem inventada pela Disney, sem nenhuma pessoa real por trás.",
+  "verdadeiro": false,
+  "explicacao": "Pocahontas foi uma pessoa real, filha de um chefe powhatan, embora o filme mude a história."
+ },
+ {
+  "id": "vf-infantil-147",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Cinderela da Disney, de 1950, se baseia no conto dos irmãos Grimm.",
+  "verdadeiro": false,
+  "explicacao": "A versão da Disney se baseia no conto de Charles Perrault."
+ },
+ {
+  "id": "vf-infantil-148",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Up: Altas Aventuras foi o primeiro filme da Pixar indicado ao Oscar de melhor filme.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-149",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "Zootopia ganhou o Oscar de melhor animação.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-150",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "afirmacao": "O filme Mulan, da Disney, é baseado em uma lenda japonesa.",
+  "verdadeiro": false,
+  "explicacao": "Mulan é baseada em uma lenda chinesa."
+ },
+ {
+  "id": "vf-infantil-151",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Encanto ganhou o Oscar de melhor animação.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-152",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Os Minions foram criados pelo estúdio Pixar.",
+  "verdadeiro": false,
+  "explicacao": "Os Minions são do estúdio Illumination."
+ },
+ {
+  "id": "vf-infantil-153",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Elemental, da Pixar, se passa numa cidade onde convivem fogo, água, terra e ar.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-infantil-154",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em Divertida Mente 2, Riley tem sete anos.",
+  "verdadeiro": false,
+  "explicacao": "Riley tem 13 anos e está entrando na adolescência."
+ },
+ {
+  "id": "vf-infantil-155",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Em A Princesa e o Sapo, Tiana sonha em abrir um circo.",
+  "verdadeiro": false,
+  "explicacao": "Tiana sonha em abrir seu próprio restaurante."
+ },
+ {
+  "id": "vf-infantil-156",
+  "tipo": "vf",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "afirmacao": "Moana é filha do chefe da ilha de Motunui.",
+  "verdadeiro": true
  }
 ]

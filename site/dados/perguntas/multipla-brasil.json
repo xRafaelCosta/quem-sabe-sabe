@@ -3066,5 +3066,651 @@
    "Manaus"
   ],
   "correta": 2
+ },
+ {
+  "id": "mc-brasil-219",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual bandeirante paulista ficou conhecido pelos indígenas como Anhanguera, o diabo velho?",
+  "alternativas": [
+   "Fernão Dias",
+   "Raposo Tavares",
+   "Domingos Jorge Velho",
+   "Bartolomeu Bueno da Silva"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-220",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual líder da Revolta de Vila Rica, de 1720, contra os impostos do ouro, foi executado?",
+  "alternativas": [
+   "Tiradentes",
+   "Filipe dos Santos",
+   "Bento Gonçalves",
+   "Cipriano Barata"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-221",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual revolução de 1817 proclamou uma república em Pernambuco, que durou poucos meses?",
+  "alternativas": [
+   "Revolução Pernambucana",
+   "Confederação do Equador",
+   "Sabinada",
+   "Revolta dos Alfaiates"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-222",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual frei carmelita, líder da Confederação do Equador, foi fuzilado no Recife, em 1825?",
+  "alternativas": [
+   "Frei Caneca",
+   "Padre Roma",
+   "Padre Feijó",
+   "Frei Vicente do Salvador"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-223",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual lei de 1850 passou a exigir compra para obter terras públicas, dificultando o acesso à terra?",
+  "alternativas": [
+   "Lei Eusébio de Queirós",
+   "Lei do Ventre Livre",
+   "Lei de Terras",
+   "Lei Saraiva"
+  ],
+  "correta": 2,
+  "curiosidade": "Foi aprovada no mesmo ano que acabou o tráfico de escravizados."
+ },
+ {
+  "id": "mc-brasil-224",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual guerra civil de 1893 a 1895 opôs maragatos e pica-paus no Sul do Brasil?",
+  "alternativas": [
+   "Guerra dos Farrapos",
+   "Guerra do Contestado",
+   "Guerra de Canudos",
+   "Revolução Federalista"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-225",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual presidente ficou conhecido como Marechal de Ferro?",
+  "alternativas": [
+   "Deodoro da Fonseca",
+   "Floriano Peixoto",
+   "Hermes da Fonseca",
+   "Eurico Dutra"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-226",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual levante comunista tentou derrubar Vargas em 1935, com revoltas em Natal, Recife e Rio?",
+  "alternativas": [
+   "Revolta Tenentista",
+   "Intentona Comunista",
+   "Coluna Prestes",
+   "Revolta da Armada"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-227",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem foi o primeiro presidente da ditadura militar, empossado em 1964?",
+  "alternativas": [
+   "Castelo Branco",
+   "Costa e Silva",
+   "Médici",
+   "Geisel"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-228",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual emenda de 1984, que previa eleições diretas para presidente, foi derrotada na Câmara?",
+  "alternativas": [
+   "Emenda Calmon",
+   "Pacote de Abril",
+   "Lei de Segurança Nacional",
+   "Emenda Dante de Oliveira"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-229",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual lagoa do Rio Grande do Sul é dividida com o Uruguai?",
+  "alternativas": [
+   "Lagoa dos Patos",
+   "Lagoa Mangueira",
+   "Lagoa Mirim",
+   "Lagoa do Peixe"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-230",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o principal rio do Pantanal, que dá nome a um país vizinho?",
+  "alternativas": [
+   "Rio Cuiabá",
+   "Rio Araguaia",
+   "Rio Paraguai",
+   "Rio Madeira"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-231",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual advogado abolicionista, escravizado na infância, libertou centenas de pessoas na Justiça de São Paulo?",
+  "alternativas": [
+   "José do Patrocínio",
+   "Luiz Gama",
+   "Joaquim Nabuco",
+   "André Rebouças"
+  ],
+  "correta": 1,
+  "curiosidade": "Ele é considerado o patrono da abolição no Brasil."
+ },
+ {
+  "id": "mc-brasil-232",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual política da República Velha alternava presidentes de São Paulo e de Minas Gerais?",
+  "alternativas": [
+   "Política do café com leite",
+   "Política dos Governadores",
+   "Voto de cabresto",
+   "Convênio de Taubaté"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-233",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual era o lema do governo de Juscelino Kubitschek, de 1956 a 1961?",
+  "alternativas": [
+   "Ordem e Progresso",
+   "Brasil, ame-o ou deixe-o",
+   "Pátria educadora",
+   "Cinquenta anos em cinco"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-234",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Quem era o vice de Jânio Quadros e assumiu a presidência depois da renúncia, em 1961?",
+  "alternativas": [
+   "João Goulart",
+   "Juscelino Kubitschek",
+   "Café Filho",
+   "Ranieri Mazzilli"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-235",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual grande reserva subterrânea de água doce se estende sob Brasil, Argentina, Paraguai e Uruguai?",
+  "alternativas": [
+   "Aquífero Alter do Chão",
+   "Aquífero Guarani",
+   "Aquífero Ogallala",
+   "Aquífero Nubiano"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-236",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o maior estado do Sudeste em área?",
+  "alternativas": [
+   "São Paulo",
+   "Rio de Janeiro",
+   "Espírito Santo",
+   "Minas Gerais"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-237",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual bioma de campos e vegetação rasteira predomina no sul do Rio Grande do Sul?",
+  "alternativas": [
+   "Cerrado",
+   "Caatinga",
+   "Pampa",
+   "Pantanal"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-238",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual estado nordestino é apelidado de Terra da Luz?",
+  "alternativas": [
+   "Bahia",
+   "Ceará",
+   "Pernambuco",
+   "Maranhão"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-239",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual diplomata e abolicionista pernambucano escreveu O Abolicionismo, em 1883?",
+  "alternativas": [
+   "José do Patrocínio",
+   "Rui Barbosa",
+   "Joaquim Nabuco",
+   "Barão do Rio Branco"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-240",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Quem foi a primeira mulher eleita presidente do Brasil?",
+  "alternativas": [
+   "Dilma Rousseff",
+   "Marina Silva",
+   "Benedita da Silva",
+   "Luiza Erundina"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-241",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual é a cidade mais populosa da região Norte do Brasil?",
+  "alternativas": [
+   "Belém",
+   "Porto Velho",
+   "Macapá",
+   "Manaus"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-242",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a única capital brasileira situada inteiramente no hemisfério norte?",
+  "alternativas": [
+   "Boa Vista",
+   "Macapá",
+   "Manaus",
+   "Belém"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-243",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual capital brasileira foi fundada por franceses, em 1612?",
+  "alternativas": [
+   "Belém",
+   "São Luís",
+   "Recife",
+   "Salvador"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-244",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade do Rio Grande do Norte repeliu o bando de Lampião, em 1927?",
+  "alternativas": [
+   "Natal",
+   "Caicó",
+   "Currais Novos",
+   "Mossoró"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-245",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade foi a primeira capital de Sergipe, antes de Aracaju?",
+  "alternativas": [
+   "Estância",
+   "Lagarto",
+   "São Cristóvão",
+   "Laranjeiras"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-246",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Segundo o Censo de 2022, qual é a terceira cidade mais populosa do Brasil?",
+  "alternativas": [
+   "Fortaleza",
+   "Salvador",
+   "Belo Horizonte",
+   "Brasília"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-247",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual município paraense é o maior do Brasil em área territorial?",
+  "alternativas": [
+   "Altamira",
+   "Marabá",
+   "Oriximiná",
+   "Tucuruí"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-248",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade catarinense é conhecida como a mais alemã do Brasil?",
+  "alternativas": [
+   "Brusque",
+   "Joinville",
+   "Pomerode",
+   "São Bento do Sul"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-249",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade pernambucana, no Agreste, é chamada de Capital do Jeans?",
+  "alternativas": [
+   "Caruaru",
+   "Toritama",
+   "Garanhuns",
+   "Gravatá"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-250",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade baiana abriga um dos maiores polos petroquímicos do país?",
+  "alternativas": [
+   "Camaçari",
+   "Feira de Santana",
+   "Ilhéus",
+   "Vitória da Conquista"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-251",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade paulista é chamada de Califórnia Brasileira, por sua riqueza do agronegócio?",
+  "alternativas": [
+   "Piracicaba",
+   "Araraquara",
+   "Ribeirão Preto",
+   "Bauru"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-252",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade paraense é chamada de Pérola do Tapajós?",
+  "alternativas": [
+   "Óbidos",
+   "Itaituba",
+   "Parauapebas",
+   "Santarém"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-253",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade gaúcha realiza a Fenadoce, a Festa Nacional do Doce?",
+  "alternativas": [
+   "Rio Grande",
+   "Pelotas",
+   "Bagé",
+   "Santa Maria"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-254",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade mineira ganhou o apelido de Manchester Mineira, por sua industrialização precoce?",
+  "alternativas": [
+   "Juiz de Fora",
+   "Uberaba",
+   "Montes Claros",
+   "Divinópolis"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-255",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade fluminense é chamada de Cidade Imperial, por ter sido residência de verão de Dom Pedro II?",
+  "alternativas": [
+   "Nova Friburgo",
+   "Teresópolis",
+   "Petrópolis",
+   "Paraty"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-256",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade abriga a Zona Franca, criada em 1967 para atrair indústrias à Amazônia?",
+  "alternativas": [
+   "Belém",
+   "Macapá",
+   "Porto Velho",
+   "Manaus"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-257",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual capital brasileira é conhecida como Cidade Morena?",
+  "alternativas": [
+   "Cuiabá",
+   "Campo Grande",
+   "Goiânia",
+   "Palmas"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-258",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual capital brasileira é chamada de Ilha da Magia?",
+  "alternativas": [
+   "Vitória",
+   "São Luís",
+   "Florianópolis",
+   "Natal"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-259",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual porto brasileiro é considerado o maior da América Latina?",
+  "alternativas": [
+   "Paranaguá",
+   "Rio Grande",
+   "Itajaí",
+   "Santos"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-260",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade paranaense, fundada por uma companhia inglesa, é chamada de Pequena Londres?",
+  "alternativas": [
+   "Maringá",
+   "Londrina",
+   "Cascavel",
+   "Ponta Grossa"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-261",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Em que data foi fundada Natal, o que explica o nome da capital potiguar?",
+  "alternativas": [
+   "25 de dezembro",
+   "1º de janeiro",
+   "24 de junho",
+   "15 de agosto"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-262",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade mineira fica o Inhotim, grande museu de arte contemporânea ao ar livre?",
+  "alternativas": [
+   "Mariana",
+   "Sabará",
+   "Brumadinho",
+   "Tiradentes"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-263",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual atriz francesa ajudou a tornar Búzios famosa, nos anos 1960?",
+  "alternativas": [
+   "Brigitte Bardot",
+   "Catherine Deneuve",
+   "Sophie Marceau",
+   "Audrey Hepburn"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-264",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual é a única capital do Nordeste que não fica no litoral?",
+  "alternativas": [
+   "Aracaju",
+   "Teresina",
+   "Maceió",
+   "João Pessoa"
+  ],
+  "correta": 1
  }
 ]

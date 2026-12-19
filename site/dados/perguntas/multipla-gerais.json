@@ -2365,5 +2365,1692 @@
       "Egípcios"
     ],
     "correta": 3
+  },
+  {
+    "id": "mc-gerais-169",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual pintor francês é famoso pelas bailarinas, como em A Aula de Dança?",
+    "alternativas": [
+      "Pierre-Auguste Renoir",
+      "Edgar Degas",
+      "Édouard Manet",
+      "Paul Cézanne"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-170",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual pintor austríaco é autor de O Beijo, famoso pelo fundo dourado?",
+    "alternativas": [
+      "Gustav Klimt",
+      "Egon Schiele",
+      "Oskar Kokoschka",
+      "Paul Klee"
+    ],
+    "correta": 0,
+    "curiosidade": "O quadro foi pintado entre 1907 e 1908."
+  },
+  {
+    "id": "mc-gerais-171",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual é a moeda oficial da Argentina?",
+    "alternativas": [
+      "Real",
+      "Bolívar",
+      "Guarani",
+      "Peso argentino"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-172",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu o romance Crime e Castigo, de 1866?",
+    "alternativas": [
+      "Liev Tolstói",
+      "Anton Tchekhov",
+      "Fiódor Dostoiévski",
+      "Nikolai Gógol"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-173",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu a sátira Cândido ou o Otimismo, de 1759?",
+    "alternativas": [
+      "Jean-Jacques Rousseau",
+      "Montesquieu",
+      "Voltaire",
+      "Denis Diderot"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-174",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu o romance Madame Bovary, de 1857?",
+    "alternativas": [
+      "Honoré de Balzac",
+      "Gustave Flaubert",
+      "Émile Zola",
+      "Stendhal"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-175",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual pintor belga fez O Filho do Homem, com uma maçã cobrindo o rosto do homem?",
+    "alternativas": [
+      "René Magritte",
+      "Salvador Dalí",
+      "Max Ernst",
+      "Marc Chagall"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-176",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Quem escreveu O Velho e o Mar, sobre um pescador e um grande peixe?",
+    "alternativas": [
+      "John Steinbeck",
+      "F. Scott Fitzgerald",
+      "William Faulkner",
+      "Ernest Hemingway"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-177",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual é a moeda oficial da Índia?",
+    "alternativas": [
+      "Taka",
+      "Dirrã",
+      "Riel",
+      "Rúpia"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-178",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Para quem o imperador Shah Jahan mandou construir o Taj Mahal?",
+    "alternativas": [
+      "Sua esposa, Mumtaz Mahal",
+      "Sua mãe, a rainha viúva",
+      "Seu filho herdeiro",
+      "Seu pai, Jahangir"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-179",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Quem escreveu Os Miseráveis, de 1862, com o personagem Jean Valjean?",
+    "alternativas": [
+      "Émile Zola",
+      "Charles Dickens",
+      "Victor Hugo",
+      "Honoré de Balzac"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-180",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual pintor holandês criou A Ronda Noturna, de 1642?",
+    "alternativas": [
+      "Johannes Vermeer",
+      "Rembrandt",
+      "Frans Hals",
+      "Hieronymus Bosch"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-181",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "No candomblé, qual orixá é o senhor do ferro e da guerra?",
+    "alternativas": [
+      "Oxóssi",
+      "Ogum",
+      "Iemanjá",
+      "Oxalá"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-182",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Na tradição iorubá, qual orixá é a senhora das águas doces, do ouro e da beleza?",
+    "alternativas": [
+      "Iemanjá",
+      "Iansã",
+      "Nanã",
+      "Oxum"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-183",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é a moeda oficial do Vietnã?",
+    "alternativas": [
+      "Baht",
+      "Kip",
+      "Dong",
+      "Riel"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-184",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Na mitologia egípcia, qual deus do Sol cruza o céu em uma barca?",
+    "alternativas": [
+      "Rá",
+      "Seth",
+      "Ptah",
+      "Tot"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-185",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Quem escreveu O Retrato de Dorian Gray?",
+    "alternativas": [
+      "Robert Louis Stevenson",
+      "Oscar Wilde",
+      "Charles Dickens",
+      "Thomas Hardy"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-186",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Na mitologia nórdica, qual lobo gigante matará Odin durante o Ragnarök?",
+    "alternativas": [
+      "Fenrir",
+      "Garm",
+      "Sköll",
+      "Hati"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-187",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual pintor holandês criou Composição com Vermelho, Azul e Amarelo, de linhas pretas?",
+    "alternativas": [
+      "Wassily Kandinsky",
+      "Kazimir Malevich",
+      "Piet Mondrian",
+      "Paul Klee"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-188",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Na Odisseia, qual é a ilha onde Ulisses era rei e para a qual tenta voltar?",
+    "alternativas": [
+      "Creta",
+      "Rodes",
+      "Lesbos",
+      "Ítaca"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-189",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Quem escreveu Orgulho e Preconceito, com Elizabeth Bennet como protagonista?",
+    "alternativas": [
+      "Charlotte Brontë",
+      "Jane Austen",
+      "George Eliot",
+      "Virginia Woolf"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-190",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual cidade tem uma famosa estátua da Pequena Sereia, à beira-mar?",
+    "alternativas": [
+      "Copenhague",
+      "Oslo",
+      "Estocolmo",
+      "Helsinque"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-191",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual é a moeda oficial da Coreia do Sul?",
+    "alternativas": [
+      "Iene",
+      "Iuan",
+      "Dong",
+      "Won"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-192",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Na mitologia grega, qual rei foi condenado a empurrar uma pedra morro acima para sempre?",
+    "alternativas": [
+      "Tântalo",
+      "Ixíon",
+      "Sísifo",
+      "Édipo"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-193",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual escritor inglês criou o avarento Ebenezer Scrooge?",
+    "alternativas": [
+      "Charles Dickens",
+      "Thomas Hardy",
+      "Oscar Wilde",
+      "H. G. Wells"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-194",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual escritor português ganhou o Nobel de 1998 e escreveu Ensaio sobre a Cegueira?",
+    "alternativas": [
+      "Fernando Pessoa",
+      "Eça de Queirós",
+      "Lobo Antunes",
+      "José Saramago"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-195",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu As Viagens de Gulliver, de 1726?",
+    "alternativas": [
+      "Daniel Defoe",
+      "Henry Fielding",
+      "Jonathan Swift",
+      "Samuel Richardson"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-196",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual autora escreveu O Morro dos Ventos Uivantes, seu único romance?",
+    "alternativas": [
+      "Charlotte Brontë",
+      "Emily Brontë",
+      "Jane Austen",
+      "George Eliot"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-197",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual deus romano de duas faces, voltado ao passado e ao futuro, dá nome a janeiro?",
+    "alternativas": [
+      "Saturno",
+      "Vulcano",
+      "Jano",
+      "Netuno"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-198",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Na mitologia nórdica, qual é o nome da árvore que liga os nove mundos?",
+    "alternativas": [
+      "Bifröst",
+      "Yggdrasil",
+      "Ginnungagap",
+      "Midgard"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-199",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual escultor renascentista esculpiu o Davi, em mármore, entre 1501 e 1504?",
+    "alternativas": [
+      "Michelangelo",
+      "Donatello",
+      "Bernini",
+      "Rodin"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-200",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Na mitologia grega, qual rei transformava em ouro tudo o que tocava?",
+    "alternativas": [
+      "Creso",
+      "Agamenon",
+      "Édipo",
+      "Midas"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-201",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Na mitologia grega, qual deusa nasceu já adulta e armada da cabeça de Zeus?",
+    "alternativas": [
+      "Hera",
+      "Ártemis",
+      "Atena",
+      "Afrodite"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-202",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é a moeda oficial de Israel?",
+    "alternativas": [
+      "Dinar",
+      "Novo shekel",
+      "Dirrã",
+      "Rial"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-203",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual arquiteto suíço-francês projetou a Villa Savoye e criou o sistema Modulor?",
+    "alternativas": [
+      "Walter Gropius",
+      "Mies van der Rohe",
+      "Alvar Aalto",
+      "Le Corbusier"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-204",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual herói grego da Guerra de Troia tinha o calcanhar como ponto fraco?",
+    "alternativas": [
+      "Aquiles",
+      "Heitor",
+      "Ájax",
+      "Páris"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-205",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual animal aparece na bandeira do País de Gales?",
+    "alternativas": [
+      "Um leão dourado",
+      "Um unicórnio branco",
+      "Uma águia negra",
+      "Um dragão vermelho"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-206",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual é a moeda oficial da Turquia?",
+    "alternativas": [
+      "Dinar",
+      "Dirrã",
+      "Lira turca",
+      "Rial"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-207",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Em qual museu de Madri está exposto o quadro Guernica, de Picasso?",
+    "alternativas": [
+      "Museu do Prado",
+      "Museu Reina Sofia",
+      "Museu Thyssen-Bornemisza",
+      "Museu Sorolla"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-208",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual movimento artístico ganhou nome de um quadro de Monet, Impressão, Nascer do Sol?",
+    "alternativas": [
+      "Impressionismo",
+      "Fauvismo",
+      "Realismo",
+      "Cubismo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-209",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual arquiteta projetou o MASP, o museu de vão livre da Avenida Paulista?",
+    "alternativas": [
+      "Zaha Hadid",
+      "Lina Bo Bardi",
+      "Gae Aulenti",
+      "Carmen Portinho"
+    ],
+    "correta": 1,
+    "curiosidade": "Nascida na Itália, ela se mudou para o Brasil em 1946."
+  },
+  {
+    "id": "mc-gerais-210",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual prédio de Niemeyer em São Paulo tem a fachada em forma de onda?",
+    "alternativas": [
+      "Edifício Martinelli",
+      "Edifício Itália",
+      "Edifício Copan",
+      "Conjunto Nacional"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-211",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Quantas colunas curvas formam a estrutura da Catedral de Brasília, de Niemeyer?",
+    "alternativas": [
+      "Oito",
+      "Doze",
+      "Vinte e quatro",
+      "Dezesseis"
+    ],
+    "correta": 3,
+    "curiosidade": "Elas lembram uma coroa de espinhos voltada para o céu."
+  },
+  {
+    "id": "mc-gerais-212",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual centro cultural de São Paulo, projeto de Lina Bo Bardi, ocupa uma antiga fábrica?",
+    "alternativas": [
+      "Sesc Pompeia",
+      "Sala São Paulo",
+      "Pinacoteca",
+      "Memorial da América Latina"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-213",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Quem criou o desenho de ondas do calçadão de Copacabana, no Rio de Janeiro?",
+    "alternativas": [
+      "Lúcio Costa",
+      "Burle Marx",
+      "Oscar Niemeyer",
+      "Athos Bulcão"
+    ],
+    "correta": 1,
+    "curiosidade": "O desenho de 1970 é inspirado nas ondas do mar."
+  },
+  {
+    "id": "mc-gerais-214",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual dramaturgo grego escreveu a tragédia Édipo Rei?",
+    "alternativas": [
+      "Ésquilo",
+      "Eurípides",
+      "Sófocles",
+      "Aristófanes"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-215",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu a peça Esperando Godot, em que o personagem-título nunca aparece?",
+    "alternativas": [
+      "Eugène Ionesco",
+      "Harold Pinter",
+      "Bertolt Brecht",
+      "Samuel Beckett"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-216",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "No cinema, quem é o responsável pela luz e pela imagem de um filme?",
+    "alternativas": [
+      "Diretor de fotografia",
+      "Montador",
+      "Roteirista",
+      "Produtor executivo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-217",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "O que estuda um numismata?",
+    "alternativas": [
+      "Selos postais",
+      "Moedas e cédulas",
+      "Bandeiras",
+      "Mapas antigos"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-218",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual profissional estuda a origem e a história das palavras?",
+    "alternativas": [
+      "Cartógrafo",
+      "Taxidermista",
+      "Etimólogo",
+      "Lexicógrafo"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-219",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o único rei do baralho francês que costuma ser desenhado sem bigode?",
+    "alternativas": [
+      "Rei de ouros",
+      "Rei de paus",
+      "Rei de espadas",
+      "Rei de copas"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-220",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o único signo do zodíaco simbolizado por um objeto, e não por um ser vivo?",
+    "alternativas": [
+      "Libra",
+      "Virgem",
+      "Aquário",
+      "Gêmeos"
+    ],
+    "correta": 0,
+    "curiosidade": "O símbolo de Libra é uma balança."
+  },
+  {
+    "id": "mc-gerais-221",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "A palavra zodíaco vem do grego e quer dizer, em geral, círculo de quê?",
+    "alternativas": [
+      "Estrelas",
+      "Animais",
+      "Deuses",
+      "Planetas"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-222",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual fotógrafo francês ficou famoso pela ideia do momento decisivo?",
+    "alternativas": [
+      "Robert Capa",
+      "Man Ray",
+      "Henri Cartier-Bresson",
+      "Eugène Atget"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-223",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Quem dirigiu Viagem à Lua, de 1902, um dos primeiros filmes de ficção científica?",
+    "alternativas": [
+      "Louis Lumière",
+      "Charlie Chaplin",
+      "D. W. Griffith",
+      "Georges Méliès"
+    ],
+    "correta": 3,
+    "curiosidade": "Há uma cena em que a cápsula atinge o olho da Lua."
+  },
+  {
+    "id": "mc-gerais-224",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Quem dirigiu O Encouraçado Potemkin, famoso pela cena da escadaria de Odessa?",
+    "alternativas": [
+      "Serguei Eisenstein",
+      "Andrei Tarkovski",
+      "Fritz Lang",
+      "Orson Welles"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-225",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual teatro japonês tem maquiagem marcante e, tradicionalmente, só atores homens?",
+    "alternativas": [
+      "Ikebana",
+      "Kabuki",
+      "Sumô",
+      "Haikai"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-226",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual escritora de O Quinze foi a primeira mulher na Academia Brasileira de Letras?",
+    "alternativas": [
+      "Clarice Lispector",
+      "Cecília Meireles",
+      "Rachel de Queiroz",
+      "Lygia Fagundes Telles"
+    ],
+    "correta": 2,
+    "curiosidade": "Ela entrou na Academia em 1977."
+  },
+  {
+    "id": "mc-gerais-227",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual obra de Carolina Maria de Jesus, de 1960, é o diário de uma moradora de favela?",
+    "alternativas": [
+      "Capitães da Areia",
+      "Vidas Secas",
+      "Becos da Memória",
+      "Quarto de Despejo"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-228",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual escritora goiana publicou seu primeiro livro aos 75 anos, Poemas dos Becos de Goiás?",
+    "alternativas": [
+      "Cora Coralina",
+      "Hilda Hilst",
+      "Adélia Prado",
+      "Cecília Meireles"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-229",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu a trilogia O Tempo e o Vento, saga de famílias do Rio Grande do Sul?",
+    "alternativas": [
+      "Dyonelio Machado",
+      "Érico Veríssimo",
+      "Josué Guimarães",
+      "Monteiro Lobato"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-230",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Quem foi a primeira mulher a ganhar o Oscar de melhor direção, em 2010, por Guerra ao Terror?",
+    "alternativas": [
+      "Sofia Coppola",
+      "Greta Gerwig",
+      "Kathryn Bigelow",
+      "Barbra Streisand"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-231",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Roberto Burle Marx ficou famoso em qual profissão?",
+    "alternativas": [
+      "Escultor",
+      "Engenheiro naval",
+      "Cenógrafo",
+      "Paisagista"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-232",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Em qual cidade fica o Conjunto da Pampulha, de Niemeyer?",
+    "alternativas": [
+      "Belo Horizonte",
+      "Curitiba",
+      "Salvador",
+      "Porto Alegre"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-233",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual teatro de Londres, reconstruído em 1997, é ligado a Shakespeare?",
+    "alternativas": [
+      "Old Vic",
+      "Globe",
+      "Savoy",
+      "Palladium"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-234",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual escritor brasileiro criou a peça Vestido de Noiva, de 1943?",
+    "alternativas": [
+      "Ariano Suassuna",
+      "Plínio Marcos",
+      "Nelson Rodrigues",
+      "Gianfrancesco Guarnieri"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-235",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "No teatro, quando dizem quebre a perna a um ator, o que desejam?",
+    "alternativas": [
+      "Bom descanso",
+      "Muito silêncio",
+      "Aplausos de pé",
+      "Boa sorte"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-236",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual dança tradicional do Havaí tem movimentos suaves de quadris e mãos?",
+    "alternativas": [
+      "Hula",
+      "Haka",
+      "Tango",
+      "Polca"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-237",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Em qual cidade italiana fica o Teatro alla Scala, famoso templo da ópera?",
+    "alternativas": [
+      "Roma",
+      "Milão",
+      "Veneza",
+      "Nápoles"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-238",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Quantas peças cada jogador tem no início de uma partida de damas?",
+    "alternativas": [
+      "Dez",
+      "Quatorze",
+      "Doze",
+      "Dezesseis"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-239",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "No jogo Detetive, qual destes é um dos suspeitos?",
+    "alternativas": [
+      "Capitão Pimenta",
+      "Major Canela",
+      "Almirante Sal",
+      "Coronel Mostarda"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-240",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Em qual jogo de cartas o objetivo é chegar a 21 pontos, sem passar disso?",
+    "alternativas": [
+      "Vinte e um",
+      "Buraco",
+      "Pife",
+      "Cacheta"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-241",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual fotógrafo brasileiro ficou famoso por retratar o garimpo de Serra Pelada?",
+    "alternativas": [
+      "Pierre Verger",
+      "Sebastião Salgado",
+      "Evandro Teixeira",
+      "Mario Cravo Neto"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-242",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual poeta brasileiro escreveu Vou-me embora pra Pasárgada?",
+    "alternativas": [
+      "Cassiano Ricardo",
+      "Vinicius de Moraes",
+      "Manuel Bandeira",
+      "Mário Quintana"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-243",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual poeta gaúcho escreveu A Rua dos Cataventos e Espelho Mágico?",
+    "alternativas": [
+      "Erico Veríssimo",
+      "Mário de Andrade",
+      "Carlos Drummond",
+      "Mário Quintana"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-244",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual profissional trabalha o ouro e a prata para fazer joias?",
+    "alternativas": [
+      "Ourives",
+      "Ferreiro",
+      "Funileiro",
+      "Marceneiro"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-245",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual profissional estuda os fósseis?",
+    "alternativas": [
+      "Arqueólogo",
+      "Paleontólogo",
+      "Geógrafo",
+      "Antropólogo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-246",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual signo do zodíaco é representado por um caranguejo?",
+    "alternativas": [
+      "Escorpião",
+      "Peixes",
+      "Câncer",
+      "Capricórnio"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-247",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual sapatilha permite à bailarina dançar na ponta dos pés?",
+    "alternativas": [
+      "Meia-calça",
+      "Tutu",
+      "Collant",
+      "Sapatilha de ponta"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-248",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Como se chama a saia curta e rígida usada pelas bailarinas de balé clássico?",
+    "alternativas": [
+      "Tutu",
+      "Quimono",
+      "Anágua",
+      "Saiote escocês"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-249",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual padre brasileiro fez transmissões de voz sem fio, em São Paulo, no ano de 1900?",
+    "alternativas": [
+      "Padre Anchieta",
+      "Padre Cícero",
+      "Roberto Landell de Moura",
+      "Padre Antônio Vieira"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-250",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Em que ano foi inaugurado o Canal de Suez, que liga o Mediterrâneo ao Mar Vermelho?",
+    "alternativas": [
+      "1799",
+      "1914",
+      "1889",
+      "1869"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-251",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual navio resgatou os sobreviventes do naufrágio do Titanic?",
+    "alternativas": [
+      "Californian",
+      "Olympic",
+      "Lusitania",
+      "Carpathia"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-252",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual companhia aérea é a mais antiga do mundo ainda operando com o nome original, fundada em 1919?",
+    "alternativas": [
+      "KLM",
+      "Qantas",
+      "Lufthansa",
+      "Air France"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-253",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Quem patenteou, em 1886, o que é considerado o primeiro automóvel movido a gasolina?",
+    "alternativas": [
+      "Henry Ford",
+      "Nikolaus Otto",
+      "Karl Benz",
+      "Ferdinand Porsche"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-254",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Em que ano foi inaugurado o bondinho do Pão de Açúcar, o primeiro teleférico do Brasil?",
+    "alternativas": [
+      "1892",
+      "1912",
+      "1932",
+      "1952"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-255",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "A primeira transmissão de rádio no Brasil, em 1922, fez parte de qual comemoração?",
+    "alternativas": [
+      "Proclamação da República",
+      "Abolição da escravatura",
+      "Centenário da Independência",
+      "Carnaval do Rio"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-256",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual noticiário, com o bordão testemunha ocular da história, marcou o rádio e a TV até o fim dos anos 1960?",
+    "alternativas": [
+      "A Voz do Brasil",
+      "Jornal Hoje",
+      "Repórter Esso",
+      "Globo Repórter"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-257",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o aeroporto mais movimentado do Brasil em número de passageiros?",
+    "alternativas": [
+      "Guarulhos",
+      "Congonhas",
+      "Galeão",
+      "Brasília"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-258",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o jornal mais antigo do Brasil ainda em circulação, fundado em 1825?",
+    "alternativas": [
+      "Jornal do Brasil",
+      "O Estado de S. Paulo",
+      "Diário de Pernambuco",
+      "Folha de S.Paulo"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-259",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Quem criou o orelhão, o telefone público brasileiro em forma de concha, em 1971?",
+    "alternativas": [
+      "Oscar Niemeyer",
+      "Chu Ming Silveira",
+      "Lina Bo Bardi",
+      "Athos Bulcão"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-260",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Nos navios, uma velocidade de um nó equivale a quê por hora?",
+    "alternativas": [
+      "Um quilômetro",
+      "Uma milha terrestre",
+      "Uma légua",
+      "Uma milha náutica"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-261",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Quantos litros tem, aproximadamente, um barril de petróleo?",
+    "alternativas": [
+      "100 litros",
+      "159 litros",
+      "200 litros",
+      "250 litros"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-262",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Quantos gramas tem um quilate, a unidade usada para pesar diamantes?",
+    "alternativas": [
+      "0,2 grama",
+      "1 grama",
+      "0,5 grama",
+      "0,02 grama"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-263",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "O que mede a escala Beaufort, criada para uso dos marinheiros?",
+    "alternativas": [
+      "A altura das ondas",
+      "A força do vento",
+      "A profundidade do mar",
+      "A temperatura da água"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-264",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Quanto durou o primeiro voo dos irmãos Wright, em 1903?",
+    "alternativas": [
+      "12 segundos",
+      "1 minuto",
+      "5 minutos",
+      "30 segundos"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-265",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual aviadora foi a primeira mulher a cruzar sozinha o Atlântico em voo, em 1932?",
+    "alternativas": [
+      "Bessie Coleman",
+      "Jacqueline Cochran",
+      "Anne Lindbergh",
+      "Amelia Earhart"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-266",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual aeroporto é, há mais de duas décadas, o mais movimentado do mundo em passageiros?",
+    "alternativas": [
+      "Atlanta",
+      "Londres Heathrow",
+      "Dubai",
+      "Tóquio Haneda"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-267",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Em qual cidade indiana ainda circulam riquixás puxados por pessoas a pé?",
+    "alternativas": [
+      "Mumbai",
+      "Nova Délhi",
+      "Calcutá",
+      "Chennai"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-268",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Qual cidade tem o metrô mais antigo da América Latina, inaugurado em 1913?",
+    "alternativas": [
+      "Cidade do México",
+      "Buenos Aires",
+      "São Paulo",
+      "Santiago"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-269",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Quem foi a pessoa mais jovem a ganhar um Prêmio Nobel, aos 17 anos?",
+    "alternativas": [
+      "Greta Thunberg",
+      "Marie Curie",
+      "Anne Frank",
+      "Malala Yousafzai"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-270",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "pergunta": "Em qual unidade a altitude de voo dos aviões comerciais costuma ser informada?",
+    "alternativas": [
+      "Metros",
+      "Pés",
+      "Milhas",
+      "Jardas"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-271",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual ferrovia é a mais longa do mundo, com cerca de 9 mil quilômetros?",
+    "alternativas": [
+      "Orient Express",
+      "Transandina",
+      "Transiberiana",
+      "Cabo-Cairo"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-272",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "O lendário Expresso do Oriente ligava Paris a qual cidade turca?",
+    "alternativas": [
+      "Istambul",
+      "Ancara",
+      "Esmirna",
+      "Antália"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-273",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Em que ano começou a operar o Shinkansen, o trem-bala japonês?",
+    "alternativas": [
+      "1954",
+      "1964",
+      "1974",
+      "1984"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-274",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Em qual cidade foi fundada a Varig, primeira companhia aérea brasileira, em 1927?",
+    "alternativas": [
+      "Rio de Janeiro",
+      "São Paulo",
+      "Porto Alegre",
+      "Recife"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-275",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Quantas vezes a velocidade do som voava, aproximadamente, o Concorde?",
+    "alternativas": [
+      "Uma vez e meia",
+      "Três vezes",
+      "Cinco vezes",
+      "Duas vezes"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-276",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual apelido ficou famoso para o Boeing 747?",
+    "alternativas": [
+      "Dreamliner",
+      "Jumbo",
+      "Gigante dos Céus",
+      "Super Constellation"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-277",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual é o maior avião de passageiros do mundo, com dois andares completos?",
+    "alternativas": [
+      "Boeing 747",
+      "Airbus A380",
+      "Boeing 777",
+      "Antonov An-225"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-278",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Quem projetou o Fusca a pedido do governo alemão, nos anos 1930?",
+    "alternativas": [
+      "Karl Benz",
+      "Henry Ford",
+      "Enzo Ferrari",
+      "Ferdinand Porsche"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-279",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual é o modelo de carro mais vendido da história?",
+    "alternativas": [
+      "Toyota Corolla",
+      "Volkswagen Fusca",
+      "Ford Modelo T",
+      "Honda Civic"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-280",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual programa de rádio, no ar desde 1935, vai ao ar de segunda a sexta às 19 horas?",
+    "alternativas": [
+      "Show de Calouros",
+      "Rádio Cidade",
+      "A Voz do Brasil",
+      "Jornal Nacional"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-281",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual animal dá nome a uma unidade de potência muito usada em motores de carro?",
+    "alternativas": [
+      "Touro",
+      "Leão",
+      "Cavalo",
+      "Burro"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-gerais-282",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual destes países tem trânsito pela mão esquerda?",
+    "alternativas": [
+      "Itália",
+      "China",
+      "Canadá",
+      "Japão"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-283",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Em qual cidade brasileira nasceu o sistema de ônibus em pistas exclusivas, o BRT?",
+    "alternativas": [
+      "Curitiba",
+      "Belo Horizonte",
+      "São Paulo",
+      "Porto Alegre"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-284",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Quantos mililitros tem uma garrafa padrão de vinho?",
+    "alternativas": [
+      "750 ml",
+      "500 ml",
+      "700 ml",
+      "1.000 ml"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-gerais-285",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual é a cor do tradicional táxi de Londres?",
+    "alternativas": [
+      "Amarela",
+      "Vermelha",
+      "Azul",
+      "Preta"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-286",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual país é o criador do trem-bala TGV?",
+    "alternativas": [
+      "Itália",
+      "França",
+      "Alemanha",
+      "Espanha"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-gerais-287",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Qual é o tamanho de papel mais usado nos escritórios brasileiros?",
+    "alternativas": [
+      "A3",
+      "Carta",
+      "A5",
+      "A4"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-gerais-288",
+    "tipo": "multipla",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "pergunta": "Em qual unidade a conta de luz mede o consumo de energia elétrica?",
+    "alternativas": [
+      "Quilowatt-hora",
+      "Volt",
+      "Ampère",
+      "Watt"
+    ],
+    "correta": 0
   }
 ]

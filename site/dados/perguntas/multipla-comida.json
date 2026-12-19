@@ -2938,5 +2938,1349 @@
    "Alface"
   ],
   "correta": 0
+ },
+ {
+  "id": "mc-comida-211",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual destes cereais não contém glúten?",
+  "alternativas": [
+   "Trigo",
+   "Centeio",
+   "Cevada",
+   "Arroz"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-212",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "O caruru, prato baiano, é feito principalmente de qual legume?",
+  "alternativas": [
+   "Jiló",
+   "Maxixe",
+   "Chuchu",
+   "Quiabo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-213",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Como funciona o cozimento em banho-maria?",
+  "alternativas": [
+   "Em fogo direto muito alto",
+   "Dentro de óleo fervente",
+   "Em forno de barro",
+   "Panela dentro de outra com água quente"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-214",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual fruta brasileira tem muito mais vitamina C que a laranja?",
+  "alternativas": [
+   "Acerola",
+   "Banana",
+   "Mamão",
+   "Melancia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-215",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "O sobá, prato famoso de Campo Grande (MS), tem origem em qual país?",
+  "alternativas": [
+   "China",
+   "Japão",
+   "Coreia",
+   "Bolívia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-216",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "A uva riesling é originária de qual país?",
+  "alternativas": [
+   "Alemanha",
+   "Itália",
+   "Espanha",
+   "Chile"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-217",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "O baru, árvore do Cerrado, é muito apreciado por qual parte comestível?",
+  "alternativas": [
+   "Amêndoa torrada",
+   "Folha seca",
+   "Raiz doce",
+   "Flor em conserva"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-218",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual povo levou ao Japão a técnica de fritar em massa leve, origem do tempura?",
+  "alternativas": [
+   "Holandeses",
+   "Portugueses",
+   "Chineses",
+   "Coreanos"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-219",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual festividade paraense tem o pato no tucupi como prato tradicional?",
+  "alternativas": [
+   "Círio de Nazaré",
+   "Festival de Parintins",
+   "Carnaval de Belém",
+   "Festa do Divino"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-220",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual prato japonês é um bolinho triangular de arroz envolto em alga?",
+  "alternativas": [
+   "Onigiri",
+   "Temaki",
+   "Nigiri",
+   "Maki"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-221",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual utensílio corta legumes em fatias finíssimas e uniformes?",
+  "alternativas": [
+   "Pilão",
+   "Concha",
+   "Espátula",
+   "Mandolina"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-222",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "A pitaya, ou fruta-do-dragão, é fruto de qual tipo de planta?",
+  "alternativas": [
+   "Cacto",
+   "Palmeira",
+   "Orquídea",
+   "Samambaia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-223",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Os moradores do Porto são chamados tripeiros por causa de qual prato?",
+  "alternativas": [
+   "Francesinha",
+   "Bacalhau",
+   "Tripas",
+   "Caldo verde"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-224",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual queijo espanhol é feito com leite de ovelha da região de La Mancha?",
+  "alternativas": [
+   "Manchego",
+   "Cabrales",
+   "Mahón",
+   "Tetilla"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-225",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Gratinar um prato significa o quê?",
+  "alternativas": [
+   "Cozinhar no vapor",
+   "Dourar a superfície no forno",
+   "Fritar em muito óleo",
+   "Congelar rapidamente"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-226",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "O vinho verde português recebe esse nome por qual motivo?",
+  "alternativas": [
+   "Tem cor esverdeada",
+   "É um vinho jovem, engarrafado cedo",
+   "Leva folhas de hortelã",
+   "É feito de uva ainda verde"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-227",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "O xerez (sherry) é um vinho fortificado de qual país?",
+  "alternativas": [
+   "Portugal",
+   "Itália",
+   "Espanha",
+   "França"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-228",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual é a principal diferença da margarina em relação à manteiga?",
+  "alternativas": [
+   "É feita de leite",
+   "É feita de ovos",
+   "É feita de óleos vegetais",
+   "Não tem gordura"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-229",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual vitamina ajuda o corpo a absorver o cálcio dos alimentos?",
+  "alternativas": [
+   "Vitamina C",
+   "Vitamina D",
+   "Vitamina B12",
+   "Vitamina K"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-230",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama a técnica de esfriar e aquecer o chocolate para ele ficar brilhante e crocante?",
+  "alternativas": [
+   "Caramelização",
+   "Pralinagem",
+   "Temperagem",
+   "Emulsificação"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-231",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "O rooibos, chá sem cafeína, é originário de qual continente?",
+  "alternativas": [
+   "Ásia",
+   "América do Sul",
+   "África",
+   "Oceania"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-232",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "A cerveja weiss, feita com trigo, é típica de qual região alemã?",
+  "alternativas": [
+   "Baviera",
+   "Renânia",
+   "Saxônia",
+   "Berlim"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-233",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "O que se faz com a massa do bagel antes de assá-lo no forno?",
+  "alternativas": [
+   "Fervê-la em água",
+   "Congelá-la",
+   "Fritá-la em óleo",
+   "Defumá-la"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-234",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a panela chinesa de fundo arredondado, usada em refogados rápidos?",
+  "alternativas": [
+   "Tagine",
+   "Caçarola",
+   "Wok",
+   "Frigideira"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-235",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Quantas calorias tem, aproximadamente, 1 grama de gordura?",
+  "alternativas": [
+   "4 calorias",
+   "2 calorias",
+   "9 calorias",
+   "7 calorias"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-236",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "O nome da massa linguine, em italiano, lembra o quê?",
+  "alternativas": [
+   "Pequenas fitas",
+   "Pequenas penas",
+   "Pequenas línguas",
+   "Pequenas luvas"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-237",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual salada árabe leva trigo, salsa e hortelã?",
+  "alternativas": [
+   "Tabule",
+   "Fattoush",
+   "Babaganuche",
+   "Coleslaw"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-238",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual queijo suíço, junto com o emmental, é a base clássica do fondue de queijo?",
+  "alternativas": [
+   "Gruyère",
+   "Cheddar",
+   "Provolone",
+   "Brie"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-239",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "O sururu, molusco muito usado na culinária, é típico de qual estado?",
+  "alternativas": [
+   "Ceará",
+   "Piauí",
+   "Alagoas",
+   "Rio Grande do Norte"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-240",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual fruta seca recheia o doce olho de sogra, junto com o coco?",
+  "alternativas": [
+   "Damasco",
+   "Figo",
+   "Ameixa",
+   "Tâmara"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-241",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país é o berço do smørrebrød, sanduíche aberto sobre pão de centeio?",
+  "alternativas": [
+   "Espanha",
+   "Dinamarca",
+   "Grécia",
+   "Portugal"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-242",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "O que é a ganache, usada em bolos e trufas?",
+  "alternativas": [
+   "Chocolate com creme de leite",
+   "Açúcar com manteiga",
+   "Ovos com leite",
+   "Farinha com cacau"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-243",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual bebida indiana é feita de iogurte batido, às vezes com manga?",
+  "alternativas": [
+   "Chai",
+   "Raita",
+   "Lassi",
+   "Kefir"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-244",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual queijo azul inglês é conhecido como rei dos queijos da Inglaterra?",
+  "alternativas": [
+   "Cheddar",
+   "Gorgonzola",
+   "Roquefort",
+   "Stilton"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-245",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país é o maior produtor de chá do mundo?",
+  "alternativas": [
+   "Índia",
+   "China",
+   "Quênia",
+   "Sri Lanka"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-246",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade mineira é conhecida como a capital nacional da cachaça?",
+  "alternativas": [
+   "Paraty",
+   "Salinas",
+   "Diamantina",
+   "Ouro Preto"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-247",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual farinha crocante, típica do Norte, é feita de mandioca deixada de molho na água?",
+  "alternativas": [
+   "Farinha d'água",
+   "Farinha de rosca",
+   "Farinha láctea",
+   "Farinha de trigo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-248",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual semente é uma boa fonte vegetal de ômega-3?",
+  "alternativas": [
+   "Arroz",
+   "Linhaça",
+   "Pepino",
+   "Batata"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-249",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual prato espanhol é um omelete grosso de batata?",
+  "alternativas": [
+   "Paella",
+   "Tortilha espanhola",
+   "Gazpacho",
+   "Croqueta"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-250",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "O umbu é uma fruta típica de qual bioma brasileiro?",
+  "alternativas": [
+   "Pampa",
+   "Mata Atlântica",
+   "Pantanal",
+   "Caatinga"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-251",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "De qual região francesa é originário o queijo camembert?",
+  "alternativas": [
+   "Provença",
+   "Normandia",
+   "Alsácia",
+   "Bretanha"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-252",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual tipo de gordura, abundante no azeite e no abacate, é considerada benéfica?",
+  "alternativas": [
+   "Trans",
+   "Saturada",
+   "Hidrogenada",
+   "Monoinsaturada"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-253",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "O osso buco, ensopado de jarrete de vitela, é um clássico de qual cidade italiana?",
+  "alternativas": [
+   "Nápoles",
+   "Veneza",
+   "Florença",
+   "Milão"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-254",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "A arepa, pãozinho típico da Venezuela e da Colômbia, é feita de quê?",
+  "alternativas": [
+   "Trigo integral",
+   "Mandioca",
+   "Massa de milho",
+   "Batata"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-255",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "O que é um ovo pochê?",
+  "alternativas": [
+   "Ovo frito dos dois lados",
+   "Ovo mexido com leite",
+   "Ovo cozido com casca",
+   "Ovo cozido sem casca em água quente"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-256",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual doce francês é uma massa de bomba alongada, recheada de creme e coberta de chocolate?",
+  "alternativas": [
+   "Macaron",
+   "Éclair",
+   "Madeleine",
+   "Profiterole"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-257",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual é o açúcar natural das frutas?",
+  "alternativas": [
+   "Lactose",
+   "Frutose",
+   "Maltose",
+   "Sacarose"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-258",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual substância dá o sabor amargo característico à água tônica?",
+  "alternativas": [
+   "Cafeína",
+   "Taurina",
+   "Cânfora",
+   "Quinina"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-259",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual sopa portuguesa leva couve-galega, batata e rodelas de chouriço?",
+  "alternativas": [
+   "Canja",
+   "Caldo verde",
+   "Sopa da pedra",
+   "Açorda"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-260",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "O estilo de cerveja IPA ficou famoso por ser enviado a qual parte do Império Britânico?",
+  "alternativas": [
+   "Índia",
+   "Austrália",
+   "África do Sul",
+   "Canadá"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-261",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "O dal, prato básico da Índia, é feito principalmente de quê?",
+  "alternativas": [
+   "Arroz",
+   "Batata",
+   "Frango",
+   "Lentilhas"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-262",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o canudo de metal usado para tomar chimarrão?",
+  "alternativas": [
+   "Bomba",
+   "Cuia",
+   "Pilão",
+   "Cambona"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-263",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "O kopi luwak, um dos cafés mais raros do mundo, passa pelo trato digestivo de qual animal?",
+  "alternativas": [
+   "Civeta",
+   "Macaco",
+   "Morcego",
+   "Elefante"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-264",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "O índice glicêmico de um alimento mede o quê?",
+  "alternativas": [
+   "O total de calorias",
+   "A rapidez com que eleva o açúcar no sangue",
+   "A quantidade de sal",
+   "O teor de gordura"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-265",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual espumante espanhol é produzido principalmente na Catalunha?",
+  "alternativas": [
+   "Prosecco",
+   "Lambrusco",
+   "Asti",
+   "Cava"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-266",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual estado brasileiro é o maior produtor de açaí?",
+  "alternativas": [
+   "Amazonas",
+   "Pará",
+   "Amapá",
+   "Maranhão"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-267",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ingrediente é a base do babaganuche, pasta árabe?",
+  "alternativas": [
+   "Grão-de-bico",
+   "Abobrinha",
+   "Pepino",
+   "Berinjela"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-268",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "A palavra açúcar vem de qual língua?",
+  "alternativas": [
+   "Latim",
+   "Grego",
+   "Tupi",
+   "Árabe"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-269",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "O refrigerante Jesus, de cor rosada, é típico de qual estado?",
+  "alternativas": [
+   "Maranhão",
+   "Pará",
+   "Ceará",
+   "Piauí"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-270",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual país é mais famoso pelo vinho tinto de uva malbec?",
+  "alternativas": [
+   "Chile",
+   "Uruguai",
+   "Argentina",
+   "Portugal"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-271",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "De qual país vem a poutine, prato de batata frita com queijo e molho?",
+  "alternativas": [
+   "Estados Unidos",
+   "França",
+   "Canadá",
+   "Bélgica"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-272",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "A cuca, bolo coberto de farofa doce, chegou ao Sul do Brasil com qual imigração?",
+  "alternativas": [
+   "Italiana",
+   "Japonesa",
+   "Árabe",
+   "Alemã"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-273",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país tem a injera, pão esponjoso e azedinho, como base das refeições?",
+  "alternativas": [
+   "Marrocos",
+   "Índia",
+   "Etiópia",
+   "México"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-274",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual sanduíche de bife com ovo e presunto é símbolo do Uruguai?",
+  "alternativas": [
+   "Choripán",
+   "Chivito",
+   "Lomito",
+   "Sándwich de miga"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-275",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual vitamina precisa ser suplementada por quem não come nenhum alimento de origem animal?",
+  "alternativas": [
+   "C",
+   "B12",
+   "A",
+   "E"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-276",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual torta francesa de maçã caramelizada é assada e depois virada de cabeça para baixo?",
+  "alternativas": [
+   "Clafoutis",
+   "Tarte Tatin",
+   "Mille-feuille",
+   "Paris-Brest"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-277",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual prato paraguaio de milho e queijo, parecido com um bolo, é popular em Mato Grosso do Sul?",
+  "alternativas": [
+   "Sopa paraguaia",
+   "Chipa",
+   "Vori-vori",
+   "Locro"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-278",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual povo é a origem do quibe?",
+  "alternativas": [
+   "Árabes",
+   "Italianos",
+   "Japoneses",
+   "Alemães"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-279",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "De qual país é o brownie, bolinho de chocolate denso?",
+  "alternativas": [
+   "França",
+   "Inglaterra",
+   "Estados Unidos",
+   "Alemanha"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-280",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "O pão de fermentação natural é feito com o quê, no lugar do fermento comum?",
+  "alternativas": [
+   "Bicarbonato",
+   "Gelatina",
+   "Massa-mãe",
+   "Gordura vegetal"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-281",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama a barra de aço usada para alinhar o fio da faca?",
+  "alternativas": [
+   "Chaira",
+   "Espátula",
+   "Mandolina",
+   "Pilão"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-282",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "A sobremesa pavlova homenageia uma famosa bailarina de qual país?",
+  "alternativas": [
+   "França",
+   "Itália",
+   "Polônia",
+   "Rússia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-283",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual creme de confeitaria é feito de leite, gemas, açúcar e amido?",
+  "alternativas": [
+   "Chantilly",
+   "Creme de confeiteiro",
+   "Ganache",
+   "Merengue"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-284",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o corte de legumes em tiras finas e compridas?",
+  "alternativas": [
+   "Brunoise",
+   "Rodela",
+   "Julienne",
+   "Macedônia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-285",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual ingrediente costuma ficar dentro dos bolinhos japoneses takoyaki?",
+  "alternativas": [
+   "Camarão",
+   "Lula",
+   "Atum",
+   "Polvo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-286",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual bolo alemão leva chocolate, chantilly e cerejas?",
+  "alternativas": [
+   "Sacher",
+   "Strudel",
+   "Pavlova",
+   "Floresta Negra"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-287",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual bebida é feita da fermentação de mel e água?",
+  "alternativas": [
+   "Sidra",
+   "Saquê",
+   "Hidromel",
+   "Licor de ovos"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-288",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o café curto, o expresso, em Lisboa?",
+  "alternativas": [
+   "Galão",
+   "Meia de leite",
+   "Bica",
+   "Abatanado"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-289",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual francês criou, no século XVII, a precursora da panela de pressão?",
+  "alternativas": [
+   "Denis Papin",
+   "Louis Pasteur",
+   "Antoine Lavoisier",
+   "Nicolas Appert"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-290",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual prato japonês é uma panqueca recheada com repolho, famosa em Osaka?",
+  "alternativas": [
+   "Takoyaki",
+   "Yakisoba",
+   "Okonomiyaki",
+   "Gyoza"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-291",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "O boeuf bourguignon, ensopado francês de carne, é cozido com qual bebida?",
+  "alternativas": [
+   "Vinho tinto",
+   "Cerveja",
+   "Champanhe",
+   "Conhaque"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-292",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual uva é a principal do vinho tinto Chianti, da Toscana?",
+  "alternativas": [
+   "Malbec",
+   "Tempranillo",
+   "Nebbiolo",
+   "Sangiovese"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-293",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "De qual cidade italiana é originário o molho pesto?",
+  "alternativas": [
+   "Gênova",
+   "Turim",
+   "Palermo",
+   "Verona"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-294",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país é a origem do tempeh, alimento de soja fermentada?",
+  "alternativas": [
+   "Japão",
+   "Coreia do Sul",
+   "Filipinas",
+   "Indonésia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-295",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual biscoito de polvilho é um clássico das praias do Rio de Janeiro?",
+  "alternativas": [
+   "Maria",
+   "Biscoito Globo",
+   "Cream cracker",
+   "Água e sal"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-296",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "A pimenta-do-reino preta é o fruto da planta colhido em qual ponto?",
+  "alternativas": [
+   "Bem maduro e vermelho",
+   "Seco no pé por dois anos",
+   "Depois de fermentar",
+   "Ainda verde, antes de amadurecer"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-297",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual embutido espanhol é temperado com páprica?",
+  "alternativas": [
+   "Mortadela",
+   "Salame milano",
+   "Linguiça calabresa",
+   "Chorizo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-298",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país é o maior produtor mundial de banana?",
+  "alternativas": [
+   "Equador",
+   "Brasil",
+   "Índia",
+   "Filipinas"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-299",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "O que é o pingo, usado na fabricação do queijo minas artesanal?",
+  "alternativas": [
+   "Fermento natural do soro",
+   "Gota de limão",
+   "Sal grosso",
+   "Coalho animal"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-300",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "O chá preto é mais escuro que o verde porque passa por qual processo?",
+  "alternativas": [
+   "Congelamento",
+   "Oxidação",
+   "Defumação",
+   "Adição de corante"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-301",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "O nome do cappuccino lembra a cor do hábito de qual ordem religiosa?",
+  "alternativas": [
+   "Jesuítas",
+   "Capuchinhos",
+   "Beneditinos",
+   "Carmelitas"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-comida-302",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual estado mexicano fica a cidade de Tequila, berço da bebida?",
+  "alternativas": [
+   "Oaxaca",
+   "Yucatán",
+   "Jalisco",
+   "Veracruz"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-303",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "pergunta": "Qual técnica culinária consiste em queimar o álcool de um prato com chama?",
+  "alternativas": [
+   "Flambar",
+   "Gratinar",
+   "Selar",
+   "Escalfar"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-comida-304",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "A dobradinha é um prato feito com qual parte do boi?",
+  "alternativas": [
+   "Fígado",
+   "Língua",
+   "Bucho",
+   "Coração"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-comida-305",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual peixe amazônico é famoso pela costela assada na brasa?",
+  "alternativas": [
+   "Dourado",
+   "Pintado",
+   "Tucunaré",
+   "Tambaqui"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-comida-306",
+  "tipo": "multipla",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "pergunta": "Qual mineral é adicionado ao sal de cozinha no Brasil por lei, para a saúde da tireoide?",
+  "alternativas": [
+   "Cálcio",
+   "Iodo",
+   "Ferro",
+   "Zinco"
+  ],
+  "correta": 1
  }
 ]

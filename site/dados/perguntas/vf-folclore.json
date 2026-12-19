@@ -804,5 +804,208 @@
   "afirmacao": "A Festa do Peão de Barretos acontece em dezembro.",
   "verdadeiro": false,
   "explicacao": "Acontece em agosto."
+ },
+ {
+  "id": "vf-folclore-096",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "A literatura de cordel chegou ao Brasil trazida pelos portugueses.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-097",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "O maracatu de nação nasceu dos cortejos de coroação de reis do Congo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-098",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "Segundo a lenda, o Saci nasce de um broto de bambu.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-099",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "Na Bahia, o Senhor do Bonfim é associado, no sincretismo, a Oxalá.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-100",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "O Boitatá é um personagem de origem africana.",
+  "verdadeiro": false,
+  "explicacao": "A lenda vem dos povos indígenas tupis; o nome quer dizer cobra de fogo."
+ },
+ {
+  "id": "vf-folclore-101",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "A Festa do Divino é celebrada logo depois do Natal.",
+  "verdadeiro": false,
+  "explicacao": "Acontece no Pentecostes, cerca de cinquenta dias depois da Páscoa."
+ },
+ {
+  "id": "vf-folclore-102",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "O bumba meu boi surgiu no Brasil no século 20.",
+  "verdadeiro": false,
+  "explicacao": "Surgiu ainda no período colonial, por volta do século 18."
+ },
+ {
+  "id": "vf-folclore-103",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "Lampião morreu em 1938, numa emboscada em Sergipe.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-104",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "O carimbó é Patrimônio Cultural do Brasil.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-105",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "No mamulengo, o artista fica escondido atrás de um pano, manipulando os bonecos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-106",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "O tambor de crioula, do Maranhão, é dançado só por homens.",
+  "verdadeiro": false,
+  "explicacao": "É dançado principalmente por mulheres, ao som de tambores."
+ },
+ {
+  "id": "vf-folclore-107",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "A cuíca é um instrumento de sopro.",
+  "verdadeiro": false,
+  "explicacao": "É de percussão: o som sai do atrito de um pano úmido numa vareta presa à pele."
+ },
+ {
+  "id": "vf-folclore-108",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "O Carnaval de Oruro, na Bolívia, é Patrimônio Cultural Imaterial da Humanidade, segundo a Unesco.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-109",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "Luís da Câmara Cascudo, grande estudioso do folclore brasileiro, nasceu em Natal.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-110",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "Depois da abolição, a capoeira chegou a ser proibida por lei no Brasil.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-111",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "A abóbora do Halloween vem de uma tradição irlandesa, que usava nabos esculpidos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-112",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "No Ramadã, os muçulmanos fazem jejum durante o dia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-113",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "Na cantiga Capelinha de Melão, a capelinha é de São João.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-114",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "As Fallas de Valência, na Espanha, acontecem em dezembro.",
+  "verdadeiro": false,
+  "explicacao": "Acontecem em março e terminam com a queima das grandes esculturas."
+ },
+ {
+  "id": "vf-folclore-115",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "O lobisomem é um personagem criado no Brasil.",
+  "verdadeiro": false,
+  "explicacao": "A lenda é antiga na Europa e chegou ao Brasil com os colonizadores."
+ },
+ {
+  "id": "vf-folclore-116",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "O ovo de Páscoa de chocolate surgiu no Brasil.",
+  "verdadeiro": false,
+  "explicacao": "Ele surgiu na Europa, no século 19."
+ },
+ {
+  "id": "vf-folclore-117",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "Santo Antônio é lembrado em 29 de junho, junto com as festas juninas.",
+  "verdadeiro": false,
+  "explicacao": "Santo Antônio é lembrado em 13 de junho; o dia 29 é de São Pedro."
+ },
+ {
+  "id": "vf-folclore-118",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "A palavra réveillon vem do inglês.",
+  "verdadeiro": false,
+  "explicacao": "Vem do francês, de réveiller, que significa acordar."
+ },
+ {
+  "id": "vf-folclore-119",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "O Hanucá é a festa judaica da colheita.",
+  "verdadeiro": false,
+  "explicacao": "O Hanucá lembra a reinauguração do Templo e o milagre do óleo."
  }
 ]

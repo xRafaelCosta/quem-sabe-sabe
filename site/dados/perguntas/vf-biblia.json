@@ -890,5 +890,404 @@
     "afirmacao": "O Evangelho de João é o primeiro livro do Novo Testamento.",
     "verdadeiro": false,
     "explicacao": "O primeiro livro do Novo Testamento é Mateus."
+  },
+  {
+    "id": "vf-biblia-106",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Davi foi ungido rei três vezes ao longo da Bíblia.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-107",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "O livro de Ester não menciona o nome de Deus em nenhum versículo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-108",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Zacarias, pai de João Batista, ficou mudo até o nascimento do filho.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-109",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Moisés viveu cerca de quarenta anos em Midiã antes da sarça ardente.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-110",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "O maná parou de cair quando Israel começou a comer da produção de Canaã.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-111",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "O apóstolo Mateus também era chamado de Levi.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-112",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Depois de suas provações, Jó recebeu o dobro de tudo o que tinha perdido.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-113",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "O profeta Habacuque escreveu que o justo viverá pela sua fé.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-114",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Moisés atravessou o Jordão e entrou na terra prometida com o povo.",
+    "verdadeiro": false,
+    "explicacao": "Moisés morreu no monte Nebo, e foi Josué quem levou o povo a Canaã."
+  },
+  {
+    "id": "vf-biblia-115",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Os apóstolos Pedro e Tiago eram irmãos.",
+    "verdadeiro": false,
+    "explicacao": "Pedro era irmão de André; Tiago era irmão de João."
+  },
+  {
+    "id": "vf-biblia-116",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Esaú era o gêmeo mais novo de Jacó.",
+    "verdadeiro": false,
+    "explicacao": "Esaú nasceu primeiro; Jacó nasceu em seguida, segurando o calcanhar dele."
+  },
+  {
+    "id": "vf-biblia-117",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Jó perdeu apenas os seus bens, e a família ficou intacta.",
+    "verdadeiro": false,
+    "explicacao": "Jó também perdeu seus filhos e adoeceu gravemente."
+  },
+  {
+    "id": "vf-biblia-118",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "O povo de Israel ficou cerca de quarenta anos no Egito.",
+    "verdadeiro": false,
+    "explicacao": "A Bíblia fala em 430 anos no Egito; os quarenta foram no deserto."
+  },
+  {
+    "id": "vf-biblia-119",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Jesus tinha cerca de quarenta anos quando começou seu ministério.",
+    "verdadeiro": false,
+    "explicacao": "Lucas diz que ele tinha cerca de trinta anos."
+  },
+  {
+    "id": "vf-biblia-120",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "A carta aos Gálatas foi escrita pelo apóstolo Pedro.",
+    "verdadeiro": false,
+    "explicacao": "A carta aos Gálatas foi escrita por Paulo."
+  },
+  {
+    "id": "vf-biblia-121",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "dificil",
+    "afirmacao": "Absalão, que se revoltou contra o pai, era filho do rei Saul.",
+    "verdadeiro": false,
+    "explicacao": "Absalão era filho de Davi e se revoltou contra ele."
+  },
+  {
+    "id": "vf-biblia-122",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Pedro, Tiago e João estavam com Jesus na transfiguração.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-123",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "A Última Ceia aconteceu na época da festa da Páscoa.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-124",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "A rainha de Sabá deu ouro, especiarias e pedras preciosas a Salomão.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-125",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Os Dez Mandamentos foram escritos em tábuas de pedra.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-126",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Cafarnaum ficava à beira do mar da Galileia.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-127",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "João Batista era parente de Jesus.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-128",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "A maior parte do livro de Provérbios é atribuída a Salomão.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-129",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Segundo Gênesis, Deus descansou no sétimo dia da criação.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-130",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "O mar da Galileia também é chamado de mar de Tiberíades.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-131",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Na cruz, Jesus disse a um dos malfeitores: Hoje estarás comigo no paraíso.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-132",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Nicodemos ajudou a sepultar o corpo de Jesus.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-133",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Sara riu quando ouviu que teria um filho na velhice.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-134",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Judas devolveu as trinta moedas de prata aos sacerdotes.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-135",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Os discípulos de Emaús reconheceram Jesus ao partir o pão.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-136",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Ló era sobrinho de Abraão.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-137",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Pedro e André eram pescadores quando Jesus os chamou.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-biblia-138",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Saul foi ungido rei de Israel pelo profeta Natã.",
+    "verdadeiro": false,
+    "explicacao": "Quem ungiu Saul foi o profeta Samuel."
+  },
+  {
+    "id": "vf-biblia-139",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Paulo escreveu o Evangelho de Lucas.",
+    "verdadeiro": false,
+    "explicacao": "O Evangelho de Lucas foi escrito por Lucas."
+  },
+  {
+    "id": "vf-biblia-140",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "A cidade de Belém fica na Galileia.",
+    "verdadeiro": false,
+    "explicacao": "Belém fica na Judeia, perto de Jerusalém."
+  },
+  {
+    "id": "vf-biblia-141",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Jesus foi batizado no Jordão pelo apóstolo Pedro.",
+    "verdadeiro": false,
+    "explicacao": "Quem batizou Jesus foi João Batista."
+  },
+  {
+    "id": "vf-biblia-142",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Jesus acalmou uma tempestade no mar Vermelho.",
+    "verdadeiro": false,
+    "explicacao": "A tempestade foi no mar da Galileia."
+  },
+  {
+    "id": "vf-biblia-143",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Na parábola do filho pródigo, o filho mais velho gastou a herança.",
+    "verdadeiro": false,
+    "explicacao": "Quem gastou a herança foi o filho mais novo."
+  },
+  {
+    "id": "vf-biblia-144",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "O livro de Atos termina com Paulo preso em Jerusalém.",
+    "verdadeiro": false,
+    "explicacao": "Atos termina com Paulo em Roma."
+  },
+  {
+    "id": "vf-biblia-145",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "O profeta Daniel serviu na corte do faraó do Egito.",
+    "verdadeiro": false,
+    "explicacao": "Daniel serviu em cortes da Babilônia e da Pérsia."
+  },
+  {
+    "id": "vf-biblia-146",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "A Bíblia diz que o fruto proibido do Éden era uma maçã.",
+    "verdadeiro": false,
+    "explicacao": "O texto só fala do fruto da árvore do conhecimento, sem dizer qual."
+  },
+  {
+    "id": "vf-biblia-147",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "A Bíblia diz que três reis magos visitaram Jesus.",
+    "verdadeiro": false,
+    "explicacao": "O texto fala em magos e em três presentes, sem número nem realeza."
+  },
+  {
+    "id": "vf-biblia-148",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "A Bíblia diz que Jonas foi engolido por uma baleia.",
+    "verdadeiro": false,
+    "explicacao": "O texto diz que foi um grande peixe."
+  },
+  {
+    "id": "vf-biblia-149",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "A arca de Noé foi feita de madeira de pinheiro.",
+    "verdadeiro": false,
+    "explicacao": "Gênesis diz que foi feita de madeira de gofer."
+  },
+  {
+    "id": "vf-biblia-150",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "O Espírito Santo desceu sobre os discípulos no dia da ascensão.",
+    "verdadeiro": false,
+    "explicacao": "Ele desceu em Pentecostes, dias depois da ascensão."
+  },
+  {
+    "id": "vf-biblia-151",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Salomão mandou construir a arca da aliança.",
+    "verdadeiro": false,
+    "explicacao": "A arca foi feita no tempo de Moisés; Salomão a colocou no Templo."
+  },
+  {
+    "id": "vf-biblia-152",
+    "tipo": "vf",
+    "categoria": "biblia",
+    "dificuldade": "media",
+    "afirmacao": "Depois de lutar com o anjo, Jacó saiu sem nenhuma marca.",
+    "verdadeiro": false,
+    "explicacao": "Jacó ficou mancando por causa da luta."
   }
 ]

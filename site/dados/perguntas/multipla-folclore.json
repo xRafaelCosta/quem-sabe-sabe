@@ -2474,5 +2474,524 @@
    "Pandeiro"
   ],
   "correta": 1
+ },
+ {
+  "id": "mc-folclore-175",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual poema de Raul Bopp é inspirado numa lenda amazônica sobre uma cobra?",
+  "alternativas": [
+   "Macunaíma",
+   "Cobra Norato",
+   "Martim Cererê",
+   "Paulicéia Desvairada"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-176",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual instrumento, parente rústico do violino, acompanha o cavalo-marinho e o fandango?",
+  "alternativas": [
+   "Viola de cocho",
+   "Cavaquinho",
+   "Rabeca",
+   "Bandolim"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-177",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual manifestação de Bragança, no Pará, em honra de São Benedito, tem dança de marujos?",
+  "alternativas": [
+   "Boi-bumbá",
+   "Carimbó",
+   "Sairé",
+   "Marujada"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-178",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dança de tambores do Amapá, ligada às festas do Divino e à tradição negra, é patrimônio do Brasil?",
+  "alternativas": [
+   "Marabaixo",
+   "Carimbó",
+   "Lundu",
+   "Siriri"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-179",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual folguedo natalino do Nordeste tem dois cordões de pastoras, o azul e o encarnado?",
+  "alternativas": [
+   "Reisado",
+   "Pastoril",
+   "Cavalo-marinho",
+   "Maracatu"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-180",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual escritor promoveu, em 1917, um inquérito sobre o Saci no jornal O Estado de S. Paulo?",
+  "alternativas": [
+   "Mário de Andrade",
+   "Câmara Cascudo",
+   "Oswald de Andrade",
+   "Monteiro Lobato"
+  ],
+  "correta": 3,
+  "curiosidade": "As respostas viraram o livro O Sacy-Pererê."
+ },
+ {
+  "id": "mc-folclore-181",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual poeta cearense, autor de Cante Lá, que Eu Canto Cá, é um mestre da poesia popular?",
+  "alternativas": [
+   "Zé Limeira",
+   "Ariano Suassuna",
+   "Patativa do Assaré",
+   "Leandro Gomes de Barros"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-182",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual santa é homenageada na procissão fluvial de 2 de fevereiro, em Porto Alegre?",
+  "alternativas": [
+   "Nossa Senhora dos Navegantes",
+   "Nossa Senhora Aparecida",
+   "Nossa Senhora de Nazaré",
+   "Nossa Senhora da Penha"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-183",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rei africano, segundo a tradição, comprou a liberdade de seu povo com ouro, em Ouro Preto?",
+  "alternativas": [
+   "Zumbi",
+   "Ganga Zumba",
+   "Chico Rei",
+   "Dom Obá II"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-184",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Na cantiga Terezinha de Jesus, o terceiro cavalheiro é aquele a quem ela deu o quê?",
+  "alternativas": [
+   "O coração",
+   "O lenço",
+   "O anel",
+   "A mão"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-185",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual amuleto verde, em forma de sapo, é ligado às lendas das guerreiras icamiabas?",
+  "alternativas": [
+   "Tacape de ouro",
+   "Muiraquitã",
+   "Cocar sagrado",
+   "Maracá"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-186",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual instrumento de sopro, feito de chifre de boi, os peões usam para conduzir o gado?",
+  "alternativas": [
+   "Berrante",
+   "Pífano",
+   "Gaita",
+   "Corneta"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-187",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual era o nome da companheira de Lampião no cangaço?",
+  "alternativas": [
+   "Dadá",
+   "Sila",
+   "Maria Quitéria",
+   "Maria Bonita"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-188",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Na cantiga Fui no Itororó, o que o cantor foi beber e não achou?",
+  "alternativas": [
+   "Leite",
+   "Vinho",
+   "Água",
+   "Café"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-189",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Na cantiga Samba Lelê, o que está quebrado?",
+  "alternativas": [
+   "A perna",
+   "A cabeça",
+   "O braço",
+   "O pé"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-190",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Na cantiga Marcha Soldado, de que é feita a cabeça do soldado?",
+  "alternativas": [
+   "Papel",
+   "Barro",
+   "Madeira",
+   "Pano"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-191",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Na cantiga A Barata Diz que Tem, quantas saias de filó ela diz que tem?",
+  "alternativas": [
+   "Três",
+   "Cinco",
+   "Sete",
+   "Dez"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-192",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Na cantiga Cai, Cai, Balão, onde se pede que o balão caia?",
+  "alternativas": [
+   "No telhado",
+   "Na minha mão",
+   "No quintal",
+   "No rio"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-193",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual dupla de santos é lembrada em 27 de setembro, com doces distribuídos às crianças?",
+  "alternativas": [
+   "São Cosme e São Damião",
+   "Santo Antônio e São Jorge",
+   "São Pedro e São Paulo",
+   "São João e São Pedro"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-194",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade goiana realiza a Procissão do Fogaréu, na Semana Santa, com encapuzados e tochas?",
+  "alternativas": [
+   "Cidade de Goiás",
+   "Trindade",
+   "Catalão",
+   "Jataí"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-195",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual líder guarani, morto em 1756, é lembrado no Sul pela frase Esta terra tem dono?",
+  "alternativas": [
+   "Cunhambebe",
+   "Sepé Tiaraju",
+   "Ajuricaba",
+   "Araribóia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-196",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual figura do folclore é uma bola de fogo que voa e indicaria onde há ouro escondido?",
+  "alternativas": [
+   "Boitatá",
+   "Mula sem cabeça",
+   "Mãe-do-ouro",
+   "Caipora"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-197",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade catarinense, na Serra, realiza a Festa Nacional do Pinhão?",
+  "alternativas": [
+   "Blumenau",
+   "Joinville",
+   "Chapecó",
+   "Lages"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-198",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual festa em honra ao deus Sol, dos incas, é encenada todo ano em Cusco, em 24 de junho?",
+  "alternativas": [
+   "Carnaval de Oruro",
+   "Inti Raymi",
+   "Festa da Candelária",
+   "Dia da Pachamama"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-199",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual festa japonesa, em 7 de julho, tem desejos escritos em tiras de papel penduradas em bambus?",
+  "alternativas": [
+   "Tanabata",
+   "Hanami",
+   "Obon",
+   "Setsubun"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-200",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual bruxa do folclore russo vive numa cabana que anda sobre pés de galinha?",
+  "alternativas": [
+   "Rusalka",
+   "Snegurochka",
+   "Vasilisa",
+   "Baba Yaga"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-201",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país acontece a Festa dos Tabuleiros, em que mulheres desfilam com pilhas de pães e flores na cabeça?",
+  "alternativas": [
+   "Espanha",
+   "Itália",
+   "Portugal",
+   "Grécia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-202",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ritual do Alto Xingu homenageia os mortos com troncos de madeira decorados?",
+  "alternativas": [
+   "Toré",
+   "Yakwá",
+   "Kuarup",
+   "Moitará"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-203",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual mestre baiano é o grande nome da Capoeira Angola, com o livro Capoeira Angola, de 1964?",
+  "alternativas": [
+   "Mestre Pastinha",
+   "Mestre Bimba",
+   "Mestre Canjiquinha",
+   "Mestre Waldemar"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-204",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual santo das festas juninas é conhecido como o casamenteiro?",
+  "alternativas": [
+   "São João",
+   "São Pedro",
+   "São José",
+   "Santo Antônio"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-205",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual espírito do folclore irlandês, de grito agudo, anuncia a morte de alguém da família?",
+  "alternativas": [
+   "Leprechaun",
+   "Banshee",
+   "Kelpie",
+   "Selkie"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-206",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual criatura de argila, da lenda judaica de Praga, é trazida à vida por um rabino?",
+  "alternativas": [
+   "Gárgula",
+   "Golem",
+   "Kappa",
+   "Troll"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-207",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "No Sábado de Aleluia, qual boneco de pano é malhado e queimado em muitas cidades?",
+  "alternativas": [
+   "Pilatos",
+   "Herodes",
+   "Judas",
+   "Barrabás"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-208",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "No sincretismo religioso, qual orixá é associada a Santa Bárbara?",
+  "alternativas": [
+   "Iansã",
+   "Oxum",
+   "Iemanjá",
+   "Nanã"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-209",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "No sincretismo religioso do Rio de Janeiro, qual orixá é associado a São Jorge?",
+  "alternativas": [
+   "Xangô",
+   "Oxóssi",
+   "Exu",
+   "Ogum"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-210",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade italiana é famosa pelo carnaval de máscaras elegantes e fantasias de época?",
+  "alternativas": [
+   "Florença",
+   "Roma",
+   "Veneza",
+   "Milão"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-211",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Em qual país fica o lago onde, segundo a lenda, vive o monstro Nessie?",
+  "alternativas": [
+   "Irlanda",
+   "Inglaterra",
+   "Noruega",
+   "Escócia"
+  ],
+  "correta": 3
  }
 ]

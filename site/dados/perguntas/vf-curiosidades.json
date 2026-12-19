@@ -744,5 +744,616 @@
     "dificuldade": "media",
     "afirmacao": "A Amazônia é a maior floresta tropical do mundo.",
     "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-088",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra silhueta vem do nome de um ministro de finanças francês.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-089",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "O lápis comum não tem chumbo, e sim grafite.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-090",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O primeiro semáforo do mundo foi instalado em Londres, em 1868, antes de existirem carros.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-091",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "Jeanne Calment, a pessoa mais velha com idade comprovada, morreu aos 102 anos.",
+    "verdadeiro": false,
+    "explicacao": "Ela viveu 122 anos."
+  },
+  {
+    "id": "vf-curiosidades-092",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O dólar americano é a moeda mais antiga ainda em circulação.",
+    "verdadeiro": false,
+    "explicacao": "A libra esterlina é bem mais antiga, com mais de mil anos de história."
+  },
+  {
+    "id": "vf-curiosidades-093",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "O primeiro Prêmio Nobel foi entregue em 1901.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-094",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "As cores da bandeira da França estão dispostas em faixas horizontais.",
+    "verdadeiro": false,
+    "explicacao": "As faixas são verticais: azul, branco e vermelho."
+  },
+  {
+    "id": "vf-curiosidades-095",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "O relógio de pulso surgiu antes do relógio de bolso.",
+    "verdadeiro": false,
+    "explicacao": "O relógio de bolso é bem mais antigo; o de pulso se popularizou só no século 20."
+  },
+  {
+    "id": "vf-curiosidades-096",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "O Livro Guinness dos Recordes foi criado por uma empresa de cerveja.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-097",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O Velcro foi inventado por um engenheiro da NASA.",
+    "verdadeiro": false,
+    "explicacao": "Foi criado pelo suíço George de Mestral; a NASA apenas o popularizou."
+  },
+  {
+    "id": "vf-curiosidades-098",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "A guilhotina recebeu o nome de um médico francês que defendia seu uso, mas que não a inventou.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-099",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "A lâmina de barbear descartável foi criada por King Camp Gillette.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-100",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O Prêmio Nobel da Paz é entregue em Estocolmo, na Suécia.",
+    "verdadeiro": false,
+    "explicacao": "O da Paz é entregue em Oslo, na Noruega; os demais ficam em Estocolmo."
+  },
+  {
+    "id": "vf-curiosidades-101",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "A aspirina foi criada pela empresa alemã Bayer, no fim do século 19.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-102",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O número zero foi inventado pelos romanos.",
+    "verdadeiro": false,
+    "explicacao": "Os romanos não tinham zero; o número se desenvolveu na Índia."
+  },
+  {
+    "id": "vf-curiosidades-103",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O garfo foi o primeiro talher inventado pelos humanos.",
+    "verdadeiro": false,
+    "explicacao": "Facas e colheres são muito mais antigas; o garfo só se popularizou na Europa séculos depois."
+  },
+  {
+    "id": "vf-curiosidades-104",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "O chocolate em barra foi inventado pelos astecas.",
+    "verdadeiro": false,
+    "explicacao": "Os povos da Mesoamérica bebiam cacau; a barra sólida surgiu na Europa, no século 19."
+  },
+  {
+    "id": "vf-curiosidades-105",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "O Prêmio Nobel de Matemática é entregue todos os anos em Estocolmo.",
+    "verdadeiro": false,
+    "explicacao": "Não existe Nobel de Matemática; os prêmios da área são a Medalha Fields e o Prêmio Abel."
+  },
+  {
+    "id": "vf-curiosidades-106",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "O cinema falado surgiu antes do cinema mudo.",
+    "verdadeiro": false,
+    "explicacao": "Os filmes mudos vieram primeiro; o som só chegou no fim dos anos 1920."
+  },
+  {
+    "id": "vf-curiosidades-107",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "Uma lâmpada de um corpo de bombeiros da Califórnia está acesa, quase sem parar, desde 1901.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-108",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "O Dia do Pi é comemorado em 14 de março, pela data 3/14.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-109",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O Livro Guinness dos Recordes nasceu de uma discussão sobre qual era a ave de caça mais rápida.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-110",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "Robert Wadlow, o homem mais alto da história, passava de três metros.",
+    "verdadeiro": false,
+    "explicacao": "Ele media cerca de 2,72 metros."
+  },
+  {
+    "id": "vf-curiosidades-111",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "O esperanto é uma língua criada de propósito, no fim do século 19, para unir povos.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-112",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O biquíni foi batizado em referência a um atol onde ocorreram testes nucleares.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-113",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "O símbolo # também é chamado de jogo da velha, além de cerquilha.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-114",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "Em português, o símbolo @ se chama cerquilha.",
+    "verdadeiro": false,
+    "explicacao": "A cerquilha é o #. O @ é a arroba."
+  },
+  {
+    "id": "vf-curiosidades-115",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "A placa Dê a preferência tem a forma de um triângulo com um vértice para baixo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-116",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "A minissaia surgiu nos anos 1920.",
+    "verdadeiro": false,
+    "explicacao": "Ela foi popularizada nos anos 1960."
+  },
+  {
+    "id": "vf-curiosidades-117",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "O símbolo de reciclagem é formado por quatro setas.",
+    "verdadeiro": false,
+    "explicacao": "Ele é formado por três setas em formato de triângulo."
+  },
+  {
+    "id": "vf-curiosidades-118",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "Na tabela periódica, o símbolo H representa o hélio.",
+    "verdadeiro": false,
+    "explicacao": "H é o hidrogênio; o hélio é He."
+  },
+  {
+    "id": "vf-curiosidades-119",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "Na Itália, o número azarado é o 17, e não o 13.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-120",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O chapéu panamá é fabricado tradicionalmente no Panamá.",
+    "verdadeiro": false,
+    "explicacao": "Ele vem do Equador."
+  },
+  {
+    "id": "vf-curiosidades-121",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "O Carnaval é sempre em fevereiro.",
+    "verdadeiro": false,
+    "explicacao": "Por depender da Páscoa, o Carnaval às vezes cai em março."
+  },
+  {
+    "id": "vf-curiosidades-122",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "O símbolo da radioatividade é um trevo de três pás.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-123",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "A data da Páscoa muda a cada ano.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-124",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O Dia do Trabalhador, 1º de maio, lembra uma greve ocorrida em Chicago, em 1886.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-125",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "Os quatro anéis da Audi representam quatro empresas que se uniram.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-126",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O símbolo do infinito foi usado pela primeira vez pelo matemático inglês John Wallis.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-127",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "A seta escondida no logotipo da FedEx liga a letra A à letra Z.",
+    "verdadeiro": false,
+    "explicacao": "A seta da FedEx está entre o E e o x; a ligação de A a Z é da Amazon."
+  },
+  {
+    "id": "vf-curiosidades-128",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O símbolo da Nike, o swoosh, custou apenas 35 dólares.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-129",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "O Dia das Mães é comemorado no segundo domingo de maio.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-130",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O logotipo do primeiro computador da Apple mostrava Steve Jobs sob uma árvore.",
+    "verdadeiro": false,
+    "explicacao": "Mostrava Isaac Newton sob uma macieira."
+  },
+  {
+    "id": "vf-curiosidades-131",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O símbolo de igual (=) foi criado na Grécia antiga.",
+    "verdadeiro": false,
+    "explicacao": "Ele foi criado em 1557 pelo galês Robert Recorde."
+  },
+  {
+    "id": "vf-curiosidades-132",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "A caveira com ossos cruzados é o símbolo de material radioativo.",
+    "verdadeiro": false,
+    "explicacao": "Ela indica veneno; a radioatividade tem um símbolo de trevo."
+  },
+  {
+    "id": "vf-curiosidades-133",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O símbolo da paz foi criado para um movimento contra armas nucleares.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-134",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O nome IKEA vem de uma cidade da Suécia.",
+    "verdadeiro": false,
+    "explicacao": "Vem das iniciais do fundador, Ingvar Kamprad, e da fazenda e vila onde ele cresceu."
+  },
+  {
+    "id": "vf-curiosidades-135",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O logotipo da Toblerone esconde a imagem de um urso.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-136",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "No Japão, sorver o macarrão fazendo barulho é considerado aceitável e até elogio ao cozinheiro.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-137",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "Na China, dar um relógio de presente é considerado mau agouro.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-138",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "No Japão, o número quatro costuma ser evitado porque soa como a palavra morte.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-139",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "No mundo árabe, mostrar a sola do pé para alguém é considerado ofensivo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-140",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O Dia de Ação de Graças, nos Estados Unidos, cai sempre na quarta quinta-feira de novembro.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-141",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "As cédulas de dólar são feitas de tecido, e não de papel comum.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-142",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "Nova Orleans é conhecida pelo apelido de Big Easy.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-143",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "No Japão, deixar gorjeta no restaurante é sinal de educação.",
+    "verdadeiro": false,
+    "explicacao": "Lá a gorjeta não é costume e pode até ser vista como ofensa."
+  },
+  {
+    "id": "vf-curiosidades-144",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "Na Tailândia, tocar a cabeça de alguém é um gesto de carinho bem-visto.",
+    "verdadeiro": false,
+    "explicacao": "A cabeça é considerada sagrada; tocá-la é falta de respeito."
+  },
+  {
+    "id": "vf-curiosidades-145",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "Quem está se afogando deve ser salvo sempre se jogando na água, sem nada nas mãos.",
+    "verdadeiro": false,
+    "explicacao": "O mais seguro é chamar socorro e jogar algo que boie, sem se arriscar."
+  },
+  {
+    "id": "vf-curiosidades-146",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "Quem tem uma convulsão deve ter uma colher colocada na boca, para não engolir a língua.",
+    "verdadeiro": false,
+    "explicacao": "Nunca se coloca nada na boca; só se protege a cabeça e se afastam os objetos."
+  },
+  {
+    "id": "vf-curiosidades-147",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "O Natal ortodoxo russo é comemorado em 25 de dezembro.",
+    "verdadeiro": false,
+    "explicacao": "Na Rússia ortodoxa, o Natal é comemorado em 7 de janeiro."
+  },
+  {
+    "id": "vf-curiosidades-148",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "afirmacao": "Quem sofreu uma queda e pode ter lesão na coluna deve ser puxado pelos braços, para ficar confortável.",
+    "verdadeiro": false,
+    "explicacao": "Não se deve mexer na pessoa; ela deve ficar imóvel até a chegada do socorro."
+  },
+  {
+    "id": "vf-curiosidades-149",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "Para os hindus da Índia, a vaca é um animal sagrado.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-150",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "Ligar vários aparelhos em um benjamim pode sobrecarregar a tomada e causar incêndio.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-151",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "A frase In God We Trust aparece nas cédulas de dólar.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-152",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "O idioma árabe é escrito da direita para a esquerda.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-153",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "O euro passou a circular em notas e moedas em 2002.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-curiosidades-154",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "Em uma queimadura, passar manteiga ou pasta de dente ajuda a curar.",
+    "verdadeiro": false,
+    "explicacao": "O certo é resfriar com água corrente; manteiga e pasta de dente pioram."
+  },
+  {
+    "id": "vf-curiosidades-155",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "Quem é picado por cobra deve fazer um torniquete e chupar o veneno.",
+    "verdadeiro": false,
+    "explicacao": "O correto é manter a pessoa calma e levá-la ao hospital; torniquete e sucção pioram."
+  },
+  {
+    "id": "vf-curiosidades-156",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "Ao ver alguém levando choque elétrico, o primeiro passo é puxá-lo com as mãos.",
+    "verdadeiro": false,
+    "explicacao": "Primeiro se desliga a energia; senão, quem socorre também leva o choque."
+  },
+  {
+    "id": "vf-curiosidades-157",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "Na China, a cor do luto tradicional é o vermelho.",
+    "verdadeiro": false,
+    "explicacao": "O vermelho é cor de festa e sorte; o luto tradicional usa o branco."
+  },
+  {
+    "id": "vf-curiosidades-158",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "O sári é a roupa tradicional feminina do Japão.",
+    "verdadeiro": false,
+    "explicacao": "O sári é indiano; a roupa tradicional japonesa é o quimono."
+  },
+  {
+    "id": "vf-curiosidades-159",
+    "tipo": "vf",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "afirmacao": "Hoje, a maioria dos japoneses usa quimono no dia a dia.",
+    "verdadeiro": false,
+    "explicacao": "O quimono ficou para festas e cerimônias; no dia a dia usam roupas ocidentais."
   }
 ]

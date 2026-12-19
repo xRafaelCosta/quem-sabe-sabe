@@ -1003,5 +1003,243 @@
   "afirmacao": "O Rio Congo atravessa o deserto do Saara.",
   "verdadeiro": false,
   "explicacao": "Corre pela floresta equatorial, na África Central."
+ },
+ {
+  "id": "vf-mundo-119",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "Os soldados de terracota de Xi'an foram descobertos em 1974, por camponeses que cavavam um poço.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-120",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Império Persa chegou a ocupar territórios na Europa, na Ásia e na África.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-121",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "Sidarta Gautama, o Buda, nasceu numa região do atual Nepal.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-122",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Código de Hamurabi previa penas diferentes conforme a classe social do acusado.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-123",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A dinastia Han unificou a China antes da dinastia Qin.",
+  "verdadeiro": false,
+  "explicacao": "A Qin unificou o país em 221 a.C.; a Han veio depois, em 206 a.C."
+ },
+ {
+  "id": "vf-mundo-124",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Império Hitita foi derrotado por Alexandre, o Grande.",
+  "verdadeiro": false,
+  "explicacao": "O Império Hitita acabou muitos séculos antes de Alexandre."
+ },
+ {
+  "id": "vf-mundo-125",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "Os sumérios viviam no norte da Mesopotâmia, perto das montanhas.",
+  "verdadeiro": false,
+  "explicacao": "A Suméria ficava no sul, perto do Golfo Pérsico."
+ },
+ {
+  "id": "vf-mundo-126",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Império Assírio tinha a Babilônia como sua capital.",
+  "verdadeiro": false,
+  "explicacao": "As capitais assírias foram Assur, Calá e Nínive; a Babilônia era dos babilônios."
+ },
+ {
+  "id": "vf-mundo-127",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "Durante séculos, os chineses guardaram o segredo de como fazer seda.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-128",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A civilização minoica, de Creta, é anterior à Grécia Clássica.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-129",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O imperador Qin Shi Huang unificou a escrita e as medidas na China.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-130",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "Confúcio foi um imperador da China antiga.",
+  "verdadeiro": false,
+  "explicacao": "Foi um filósofo e professor, que nunca chegou ao trono."
+ },
+ {
+  "id": "vf-mundo-131",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "Os chineses antigos escreviam em tábuas de argila, como os sumérios.",
+  "verdadeiro": false,
+  "explicacao": "Usavam ossos, bronze, tiras de bambu e seda."
+ },
+ {
+  "id": "vf-mundo-132",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O budismo nasceu na China.",
+  "verdadeiro": false,
+  "explicacao": "Nasceu na Índia e só depois chegou à China."
+ },
+ {
+  "id": "vf-mundo-133",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Oceano Pacífico é maior que todas as terras do planeta somadas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-134",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Saara já foi uma região verde, com lagos e vegetação, há milhares de anos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-135",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Islândia fica sobre a Dorsal Mesoatlântica, onde duas placas tectônicas se afastam.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-136",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Japão tem mais de cem vulcões ativos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-137",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Kilimanjaro, a montanha mais alta da África, é um vulcão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-138",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Rio Nilo corre do sul para o norte.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-139",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Estreito de Magalhães liga o Atlântico ao Pacífico, no extremo sul da América do Sul.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-140",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A temperatura mais baixa já registrada na Terra foi na Sibéria.",
+  "verdadeiro": false,
+  "explicacao": "O recorde, cerca de 89 graus negativos, foi na Estação Vostok, na Antártida."
+ },
+ {
+  "id": "vf-mundo-141",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Groenlândia é maior que a Austrália.",
+  "verdadeiro": false,
+  "explicacao": "A Austrália tem mais de três vezes a área da Groenlândia."
+ },
+ {
+  "id": "vf-mundo-142",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Linha do Equador atravessa a Tanzânia.",
+  "verdadeiro": false,
+  "explicacao": "Ela passa pelo Quênia e por Uganda; a Tanzânia fica ao sul."
+ },
+ {
+  "id": "vf-mundo-143",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Mar Morto fica entre Israel e o Egito.",
+  "verdadeiro": false,
+  "explicacao": "Fica entre Israel, a Cisjordânia e a Jordânia."
+ },
+ {
+  "id": "vf-mundo-144",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Vesúvio fica na ilha da Sicília.",
+  "verdadeiro": false,
+  "explicacao": "Ele fica perto de Nápoles; o vulcão da Sicília é o Etna."
+ },
+ {
+  "id": "vf-mundo-145",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Mar Báltico fica no sul da Europa.",
+  "verdadeiro": false,
+  "explicacao": "O Báltico fica no norte da Europa, banhando países como Suécia e Polônia."
+ },
+ {
+  "id": "vf-mundo-146",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Trópico de Capricórnio fica no hemisfério norte.",
+  "verdadeiro": false,
+  "explicacao": "Fica no hemisfério sul; no norte fica o Trópico de Câncer."
  }
 ]

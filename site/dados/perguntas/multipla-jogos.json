@@ -2640,5 +2640,974 @@
   ],
   "correta": 2,
   "curiosidade": "O jogo ajudou a popularizar os tiros em primeira pessoa."
+ },
+ {
+  "id": "mc-jogos-186",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o campeonato mundial de League of Legends?",
+  "alternativas": [
+   "The International",
+   "Worlds",
+   "Major",
+   "Masters"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-jogos-187",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual jogo de tabuleiro usa peças de terreno para formar uma cidade medieval francesa?",
+  "alternativas": [
+   "Catan",
+   "Dominion",
+   "Azul",
+   "Carcassonne"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-jogos-188",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual empresa lançou o Neo Geo, console caríssimo que trazia jogos de fliperama para casa?",
+  "alternativas": [
+   "SNK",
+   "Capcom",
+   "Taito",
+   "Konami"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-jogos-189",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual jogo de celular consiste em cuidar de um bichinho marrom sorridente?",
+  "alternativas": [
+   "Pou",
+   "Talking Tom",
+   "Tamagotchi",
+   "Pocket Pets"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-jogos-190",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual tipo de Pokémon é imune a ataques do tipo Elétrico?",
+  "alternativas": [
+   "Terra",
+   "Pedra",
+   "Aço",
+   "Voador"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-jogos-191",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual jogo do GameCube tem o Luigi usando um aspirador para caçar fantasmas?",
+  "alternativas": [
+   "Super Mario Sunshine",
+   "Pikmin",
+   "Paper Mario",
+   "Luigi's Mansion"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-jogos-192",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual professor de Pallet entrega o primeiro Pokémon nos jogos Red e Blue?",
+  "alternativas": [
+   "Professor Elm",
+   "Professor Carvalho (Oak)",
+   "Professor Birch",
+   "Professor Rowan"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-jogos-193",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual é a moeda virtual do Fortnite?",
+  "alternativas": [
+   "V-Bucks",
+   "Robux",
+   "Gemas",
+   "Platinas"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-jogos-194",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual é a moeda virtual do Roblox?",
+  "alternativas": [
+   "V-Bucks",
+   "Gemas",
+   "Robux",
+   "Moedas Blox"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-jogos-195",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual jogo de tabuleiro 8x8 usa peças de dois lados que viram ao serem cercadas?",
+  "alternativas": [
+   "Gamão",
+   "Go",
+   "Othello",
+   "Damas chinesas"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-jogos-196",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem de Mortal Kombat lança um arpão e grita \"Vem cá!\"?",
+  "alternativas": [
+   "Sub-Zero",
+   "Raiden",
+   "Johnny Cage",
+   "Scorpion"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-jogos-197",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual era a profissão de Merle Robbins, o criador do UNO, em 1971?",
+  "alternativas": [
+   "Professor",
+   "Barbeiro",
+   "Carteiro",
+   "Padeiro"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-jogos-198",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Em Mario Kart, qual item persegue e atinge quem está em primeiro lugar?",
+  "alternativas": [
+   "Casco Verde",
+   "Banana",
+   "Casco Azul",
+   "Bob-omb"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-jogos-199",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Quem é o protagonista de GTA San Andreas?",
+  "alternativas": [
+   "Tommy Vercetti",
+   "CJ (Carl Johnson)",
+   "Niko Bellic",
+   "Claude"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-jogos-200",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual lutador de Street Fighter é um monge indiano que estica braços e pernas?",
+  "alternativas": [
+   "Zangief",
+   "E. Honda",
+   "Blanka",
+   "Dhalsim"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-jogos-201",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual console da Atari, de 1993, era anunciado como o primeiro de 64 bits?",
+  "alternativas": [
+   "Lynx",
+   "Atari 7800",
+   "Jaguar",
+   "Atari 5200"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-jogos-202",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem de Mortal Kombat é o imperador do Outworld?",
+  "alternativas": [
+   "Goro",
+   "Shang Tsung",
+   "Kano",
+   "Shao Kahn"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-jogos-203",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual console da Sony vendeu mais unidades na história, mais de 150 milhões?",
+  "alternativas": [
+   "PlayStation 4",
+   "PlayStation",
+   "PlayStation 2",
+   "PSP"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-jogos-204",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o jogo mais vendido do Nintendo Switch?",
+  "alternativas": [
+   "Animal Crossing: New Horizons",
+   "Mario Kart 8 Deluxe",
+   "Super Smash Bros. Ultimate",
+   "Zelda: Breath of the Wild"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-jogos-205",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual jogo de tabuleiro cooperativo propõe aos jogadores curar doenças que se espalham pelo mundo?",
+  "alternativas": [
+   "Catan",
+   "Risco",
+   "Detetive",
+   "Pandemic"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-jogos-206",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual console da Nintendo, de 2012, vendeu bem menos que o Wii?",
+  "alternativas": [
+   "GameCube",
+   "Wii U",
+   "Nintendo 3DS",
+   "Virtual Boy"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-jogos-207",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual jogo de celular consiste em cortar frutas deslizando o dedo na tela?",
+  "alternativas": [
+   "Cut the Rope",
+   "Plants vs. Zombies",
+   "Fruit Ninja",
+   "Angry Birds"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-jogos-208",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual Pokémon é o número 1 da Pokédex?",
+  "alternativas": [
+   "Bulbasaur",
+   "Charmander",
+   "Pikachu",
+   "Caterpie"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-jogos-209",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Como se chama, no Brasil, o jogo de dados em que se buscam combinações como full hand e quadra?",
+  "alternativas": [
+   "Yahtzee",
+   "Bozó",
+   "Dado Mestre",
+   "General"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-jogos-210",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual designer americano criou o jogo de tabuleiro Ticket to Ride, de ligar cidades com trens?",
+  "alternativas": [
+   "Klaus Teuber",
+   "Reiner Knizia",
+   "Alan R. Moon",
+   "Uwe Rosenberg"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-jogos-211",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual Pokémon consegue se transformar em qualquer outro que vê pela frente?",
+  "alternativas": [
+   "Ditto",
+   "Zorua",
+   "Smeargle",
+   "Eevee"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-jogos-212",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Em que ano foi lançado Animal Crossing: New Horizons, febre durante a quarentena?",
+  "alternativas": [
+   "2018",
+   "2019",
+   "2021",
+   "2020"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-jogos-213",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade fictícia é destruída por um vírus em Resident Evil 2?",
+  "alternativas": [
+   "Raccoon City",
+   "Silent Hill",
+   "Midgar",
+   "Los Santos"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-jogos-214",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual empresa produz os jogos da série GTA?",
+  "alternativas": [
+   "Rockstar Games",
+   "Ubisoft",
+   "Activision",
+   "Bethesda"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-jogos-215",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o Pokémon inicial do tipo planta da região de Johto, na segunda geração?",
+  "alternativas": [
+   "Chikorita",
+   "Treecko",
+   "Turtwig",
+   "Bulbasaur"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-jogos-216",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Quantos pontos vale a dama na contagem tradicional de material do xadrez?",
+  "alternativas": [
+   "7",
+   "9",
+   "8",
+   "10"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-jogos-217",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Quantas peças cada jogador tem no início de uma partida de xadrez?",
+  "alternativas": [
+   "16",
+   "12",
+   "18",
+   "20"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-jogos-218",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual empresa criou a série de luta Tekken, nos fliperamas de 1994?",
+  "alternativas": [
+   "Capcom",
+   "SNK",
+   "Sega",
+   "Namco"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-jogos-219",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade americana inspirou os nomes das ruas do tabuleiro do Monopoly?",
+  "alternativas": [
+   "Nova York",
+   "Chicago",
+   "Las Vegas",
+   "Atlantic City"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-jogos-220",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual série da Nintendo reúne Mario e amigos em tabuleiros com minijogos?",
+  "alternativas": [
+   "Mario Kart",
+   "Mario Party",
+   "Super Smash Bros.",
+   "Paper Mario"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-jogos-221",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Em Super Mario Bros. 3, qual item dá ao Mario rabo de guaxinim e permite voar?",
+  "alternativas": [
+   "Flor de Fogo",
+   "Super Estrela",
+   "Super Folha",
+   "Cogumelo Gigante"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-jogos-222",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem de Final Fantasy VII vende flores nas ruas de Midgar?",
+  "alternativas": [
+   "Tifa",
+   "Aerith",
+   "Yuffie",
+   "Rinoa"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-jogos-223",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual jogo de Zelda, de 2017, ajudou a lançar o Nintendo Switch?",
+  "alternativas": [
+   "Ocarina of Time",
+   "Breath of the Wild",
+   "Twilight Princess",
+   "Skyward Sword"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-jogos-224",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual console da Microsoft, lançado em 2020, tem as versões X e S?",
+  "alternativas": [
+   "Xbox One X",
+   "Xbox Elite",
+   "Xbox 720",
+   "Xbox Series"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-jogos-225",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual jogo de celular tem um grafiteiro fugindo do guarda pelos trilhos do trem?",
+  "alternativas": [
+   "Temple Run",
+   "Subway Surfers",
+   "Jetpack Joyride",
+   "Crossy Road"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-jogos-226",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual jogo de celular da Supercell mistura cartas e torres de defesa?",
+  "alternativas": [
+   "Brawl Stars",
+   "Clash Royale",
+   "Hay Day",
+   "Boom Beach"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-jogos-227",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual era o nome do clone do Nintendinho lançado no Brasil pela Gradiente?",
+  "alternativas": [
+   "Phantom System",
+   "Polyvox",
+   "Supergame",
+   "Atari Brasil"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-jogos-228",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem rosa do Sonic usa um martelo gigante?",
+  "alternativas": [
+   "Cream",
+   "Amy Rose",
+   "Rouge",
+   "Blaze"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-jogos-229",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual empresa criou o Fortnite?",
+  "alternativas": [
+   "Valve",
+   "Activision",
+   "Epic Games",
+   "Riot Games"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-jogos-230",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual chefe de quatro braços enfrenta o jogador no primeiro Mortal Kombat?",
+  "alternativas": [
+   "Kintaro",
+   "Shao Kahn",
+   "Goro",
+   "Motaro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-jogos-231",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Quantas linhas por lado tem o tabuleiro tradicional do jogo Go?",
+  "alternativas": [
+   "19",
+   "15",
+   "13",
+   "21"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-jogos-232",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual modo do FIFA permite montar um time colecionando cartas de jogadores?",
+  "alternativas": [
+   "Ultimate Team",
+   "Carreira",
+   "Pro Clubs",
+   "Volta"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-jogos-233",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual fantasma rosa persegue o Pac-Man?",
+  "alternativas": [
+   "Inky",
+   "Blinky",
+   "Clyde",
+   "Pinky"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-jogos-234",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "No dominó, como se diz que o jogador vence ao colocar sua última peça?",
+  "alternativas": [
+   "Bater",
+   "Fechar",
+   "Encaixar",
+   "Passar"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-jogos-235",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual nome a série FIFA passou a ter a partir de 2023, após o fim do acordo com a FIFA?",
+  "alternativas": [
+   "EA Soccer",
+   "Ultimate Football",
+   "EA Sports FC",
+   "Pro Evolution"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-jogos-236",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "No truco, qual pedido aumenta a aposta da rodada para três pontos?",
+  "alternativas": [
+   "Retruco",
+   "Vale quatro",
+   "Truco",
+   "Pé"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-jogos-237",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual jogo vinha junto com o Game Boy na versão de lançamento no Ocidente, em 1989?",
+  "alternativas": [
+   "Super Mario Land",
+   "Tetris",
+   "Pac-Man",
+   "Kirby's Dream Land"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-jogos-238",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o cristal verde que flutua sobre a cabeça dos personagens de The Sims?",
+  "alternativas": [
+   "Plumbob",
+   "Simoleon",
+   "Sim-Gema",
+   "Cristal Vital"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-jogos-239",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a espada lendária que Link empunha contra o mal?",
+  "alternativas": [
+   "Excalibur",
+   "Master Sword",
+   "Lâmina de Hyrule",
+   "Espada Sagrada"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-jogos-240",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual Pokémon tem o número 25 na Pokédex?",
+  "alternativas": [
+   "Raichu",
+   "Pikachu",
+   "Pichu",
+   "Eevee"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-jogos-241",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual motor gráfico famoso é desenvolvido pela Epic Games, a criadora do Fortnite?",
+  "alternativas": [
+   "Unreal Engine",
+   "Unity",
+   "Frostbite",
+   "Source"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-jogos-242",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a primeira fase do Sonic the Hedgehog original, de 1991?",
+  "alternativas": [
+   "Marble Zone",
+   "Emerald Hill Zone",
+   "Chemical Plant Zone",
+   "Green Hill Zone"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-jogos-243",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual jogo de tiro do Nintendo 64, com James Bond, fez sucesso nas partidas em tela dividida?",
+  "alternativas": [
+   "Perfect Dark",
+   "Turok",
+   "GoldenEye 007",
+   "Quake 64"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-jogos-244",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual lutador russo de Street Fighter é um brutamontes que usa golpes de luta livre?",
+  "alternativas": [
+   "Zangief",
+   "Guile",
+   "Balrog",
+   "Dhalsim"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-jogos-245",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual jogo da Nintendo tem lulas que disparam tinta e disputam territórios?",
+  "alternativas": [
+   "Kirby Air Ride",
+   "ARMS",
+   "Pikmin",
+   "Splatoon"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-jogos-246",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o número mínimo de blocos de obsidiana para montar um portal do Nether, no Minecraft?",
+  "alternativas": [
+   "10",
+   "8",
+   "12",
+   "14"
+  ],
+  "correta": 0,
+  "curiosidade": "Os quatro cantos do portal podem ficar vazios."
+ },
+ {
+  "id": "mc-jogos-247",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade fictícia é o cenário principal de GTA V?",
+  "alternativas": [
+   "Vice City",
+   "Liberty City",
+   "Los Santos",
+   "San Fierro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-jogos-248",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Como os jogadores chamavam a falha de superaquecimento do Xbox 360?",
+  "alternativas": [
+   "Tela azul da morte",
+   "Luz verde da morte",
+   "Anéis vermelhos da morte",
+   "Disco fantasma"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-jogos-249",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Em Zelda: Majora's Mask, o que ameaça cair sobre o mundo em apenas três dias?",
+  "alternativas": [
+   "Um meteoro",
+   "A Lua",
+   "Uma nuvem negra",
+   "O castelo de Hyrule"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-jogos-250",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome original, no Reino Unido, do jogo de tabuleiro que no Brasil se chama Detetive?",
+  "alternativas": [
+   "Mystery",
+   "Sherlock",
+   "Suspect",
+   "Cluedo"
+  ],
+  "correta": 3,
+  "curiosidade": "Nos Estados Unidos ele se chama Clue."
+ },
+ {
+  "id": "mc-jogos-251",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Qual brasileiro, conhecido como coldzera, foi eleito o melhor jogador de CS do mundo em 2016 pela HLTV?",
+  "alternativas": [
+   "FalleN",
+   "fer",
+   "TACO",
+   "coldzera"
+  ],
+  "correta": 3,
+  "curiosidade": "Ele foi campeão de dois Majors naquele ano, pela SK Gaming."
+ },
+ {
+  "id": "mc-jogos-252",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Qual empresa criou o League of Legends?",
+  "alternativas": [
+   "Valve",
+   "Blizzard",
+   "Riot Games",
+   "Epic Games"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-jogos-253",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama a abertura de xadrez que começa com 1.e4 c5?",
+  "alternativas": [
+   "Defesa Francesa",
+   "Caro-Kann",
+   "Defesa Siciliana",
+   "Ruy Lopez"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-jogos-254",
+  "tipo": "multipla",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "pergunta": "Quem é o grande vilão de Final Fantasy VII?",
+  "alternativas": [
+   "Kefka",
+   "Ultimecia",
+   "Seymour",
+   "Sephiroth"
+  ],
+  "correta": 3
  }
 ]

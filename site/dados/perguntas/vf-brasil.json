@@ -999,5 +999,243 @@
   "dificuldade": "media",
   "afirmacao": "O Distrito Federal é a menor unidade da federação em área.",
   "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-118",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Guerra dos Farrapos, no Rio Grande do Sul, durou dez anos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-119",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Constituição de 1937, do Estado Novo, ficou conhecida como Polaca.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-120",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "João Cândido, o Almirante Negro, liderou a Revolta da Chibata, em 1910.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-121",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Linha do Equador atravessa quatro estados brasileiros.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-122",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Mata Atlântica ainda conserva mais da metade da vegetação original.",
+  "verdadeiro": false,
+  "explicacao": "Restam só cerca de um décimo da mata que existia."
+ },
+ {
+  "id": "vf-brasil-123",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Portugal reconheceu a Independência do Brasil logo em 1822.",
+  "verdadeiro": false,
+  "explicacao": "O reconhecimento veio em 1825, pelo Tratado do Rio de Janeiro."
+ },
+ {
+  "id": "vf-brasil-124",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O AI-5 deu início à ditadura militar, em 1968.",
+  "verdadeiro": false,
+  "explicacao": "A ditadura começou com o golpe de 1964; o AI-5 a endureceu em 1968."
+ },
+ {
+  "id": "vf-brasil-125",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Revolução Constitucionalista de 1932 derrubou Getúlio Vargas.",
+  "verdadeiro": false,
+  "explicacao": "Os paulistas foram derrotados, mas Vargas convocou uma Constituinte."
+ },
+ {
+  "id": "vf-brasil-126",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "A Guiana Francesa, vizinha do Amapá, é um território da França.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-127",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O estado do Amazonas é maior em área do que a França.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-128",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Rio São Francisco passa por cinco estados brasileiros.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-129",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Juscelino Kubitschek foi presidente durante a ditadura militar.",
+  "verdadeiro": false,
+  "explicacao": "Governou de 1956 a 1961, antes do golpe de 1964."
+ },
+ {
+  "id": "vf-brasil-130",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Rio de Janeiro é o segundo estado mais populoso do Brasil.",
+  "verdadeiro": false,
+  "explicacao": "O segundo é Minas Gerais; o Rio de Janeiro vem em terceiro."
+ },
+ {
+  "id": "vf-brasil-131",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Rio Tietê é afluente do Rio Amazonas.",
+  "verdadeiro": false,
+  "explicacao": "Ele deságua no Rio Paraná, depois de cruzar o interior paulista."
+ },
+ {
+  "id": "vf-brasil-132",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Rio de Janeiro foi fundado em 1565 por Estácio de Sá.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-133",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Goiânia foi planejada e fundada na década de 1930.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-134",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Blumenau foi fundada por imigrantes alemães, em 1850.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-135",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Olinda foi declarada Patrimônio Mundial pela Unesco em 1982.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-136",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Cuiabá é considerada o centro geodésico da América do Sul.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-137",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Joinville é a cidade mais populosa de Santa Catarina.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-138",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Cidade de Goiás, antiga capital do estado, é Patrimônio Mundial da Unesco desde 2001.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-139",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Belém fica às margens do Rio Negro.",
+  "verdadeiro": false,
+  "explicacao": "Belém fica na Baía do Guajará, no Pará; o Rio Negro banha Manaus."
+ },
+ {
+  "id": "vf-brasil-140",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "A capital do Maranhão é Imperatriz.",
+  "verdadeiro": false,
+  "explicacao": "A capital é São Luís; Imperatriz é uma das maiores cidades do estado."
+ },
+ {
+  "id": "vf-brasil-141",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Curitiba fica no litoral do Paraná.",
+  "verdadeiro": false,
+  "explicacao": "Curitiba fica no planalto, a cerca de cem quilômetros do mar."
+ },
+ {
+  "id": "vf-brasil-142",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Petrópolis foi fundada por Dom João VI.",
+  "verdadeiro": false,
+  "explicacao": "A cidade foi criada em 1843, por decreto de Dom Pedro II."
+ },
+ {
+  "id": "vf-brasil-143",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Aracaju foi fundada no século 16, junto com as primeiras vilas do Nordeste.",
+  "verdadeiro": false,
+  "explicacao": "Aracaju foi fundada em 1855, como capital planejada de Sergipe."
+ },
+ {
+  "id": "vf-brasil-144",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Porto Alegre é a cidade mais populosa da região Sul.",
+  "verdadeiro": false,
+  "explicacao": "É Curitiba, com cerca de 1,8 milhão de habitantes."
+ },
+ {
+  "id": "vf-brasil-145",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Brasília fica a cerca de 200 metros de altitude, perto do litoral.",
+  "verdadeiro": false,
+  "explicacao": "Brasília fica no Planalto Central, a mais de mil metros de altitude."
  }
 ]

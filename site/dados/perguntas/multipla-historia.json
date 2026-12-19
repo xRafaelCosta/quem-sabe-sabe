@@ -2471,5 +2471,522 @@
    "Plano Marshall"
   ],
   "correta": 2
+ },
+ {
+  "id": "mc-historia-175",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual historiador ateniense narrou a Guerra do Peloponeso, que opôs Atenas e Esparta?",
+  "alternativas": [
+   "Tucídides",
+   "Heródoto",
+   "Xenofonte",
+   "Plutarco"
+  ],
+  "correta": 0,
+  "curiosidade": "Ele próprio foi general no começo do conflito."
+ },
+ {
+  "id": "mc-historia-176",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual general ateniense comandou a vitória sobre os persas na Batalha de Maratona, em 490 a.C.?",
+  "alternativas": [
+   "Temístocles",
+   "Milcíades",
+   "Péricles",
+   "Leônidas"
+  ],
+  "correta": 1,
+  "curiosidade": "Segundo a lenda, um mensageiro correu até Atenas com a notícia."
+ },
+ {
+  "id": "mc-historia-177",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual reformador criou as bases da democracia ateniense, por volta de 508 a.C.?",
+  "alternativas": [
+   "Sólon",
+   "Drácon",
+   "Pisístrato",
+   "Clístenes"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-178",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual general romano derrotou Aníbal na Batalha de Zama, em 202 a.C.?",
+  "alternativas": [
+   "Fábio Máximo",
+   "Pompeu",
+   "Cipião Africano",
+   "Caio Mário"
+  ],
+  "correta": 2,
+  "curiosidade": "O título Africano veio dessa vitória sobre Cartago."
+ },
+ {
+  "id": "mc-historia-179",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Quais irmãos tribunos tentaram uma reforma agrária na Roma do século 2 a.C. e acabaram mortos?",
+  "alternativas": [
+   "Os irmãos Cipião",
+   "Os irmãos Catão",
+   "Os irmãos Fábio",
+   "Os irmãos Graco"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-180",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual batalha naval, em 31 a.C., deu a Otávio o controle de Roma, contra Marco Antônio e Cleópatra?",
+  "alternativas": [
+   "Áccio",
+   "Salamina",
+   "Lepanto",
+   "Milas"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-181",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade era a capital religiosa do Egito no Novo Império, com os templos de Karnak e Luxor?",
+  "alternativas": [
+   "Mênfis",
+   "Alexandria",
+   "Tebas",
+   "Heliópolis"
+  ],
+  "correta": 2,
+  "curiosidade": "Hoje, as ruínas ficam ao lado da cidade de Luxor."
+ },
+ {
+  "id": "mc-historia-182",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual imperador romano dividiu o governo entre quatro líderes, a chamada tetrarquia, no fim do século 3?",
+  "alternativas": [
+   "Septímio Severo",
+   "Diocleciano",
+   "Trajano",
+   "Constantino"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-183",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual rei persa teve a frota derrotada pelos gregos na Batalha de Salamina, em 480 a.C.?",
+  "alternativas": [
+   "Xerxes",
+   "Dario I",
+   "Ciro, o Grande",
+   "Artaxerxes"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-184",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual batalha opôs Ramsés II aos hititas e levou ao primeiro tratado de paz conhecido?",
+  "alternativas": [
+   "Megido",
+   "Pelúsio",
+   "Kadesh",
+   "Carquemis"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-185",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual rei da Macedônia foi pai de Alexandre, o Grande?",
+  "alternativas": [
+   "Dario III",
+   "Ptolomeu",
+   "Seleuco",
+   "Filipe II"
+  ],
+  "correta": 3,
+  "curiosidade": "Ele unificou as cidades gregas sob o domínio macedônio."
+ },
+ {
+  "id": "mc-historia-186",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual governante liderou Atenas na sua Era de Ouro, no século 5 a.C.?",
+  "alternativas": [
+   "Sólon",
+   "Péricles",
+   "Temístocles",
+   "Alcibíades"
+  ],
+  "correta": 1,
+  "curiosidade": "Foi no tempo dele que o Partenon foi construído."
+ },
+ {
+  "id": "mc-historia-187",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual filósofo grego fundou a Academia em Atenas, onde Aristóteles estudou?",
+  "alternativas": [
+   "Platão",
+   "Sócrates",
+   "Epicuro",
+   "Pitágoras"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-188",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o longo período de paz e prosperidade do Império Romano iniciado por Augusto?",
+  "alternativas": [
+   "Pax Aeterna",
+   "Era Dourada",
+   "Pax Romana",
+   "Concórdia Imperial"
+  ],
+  "correta": 2,
+  "curiosidade": "Durou cerca de dois séculos."
+ },
+ {
+  "id": "mc-historia-189",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Em qual vale, na margem oeste do Nilo, foram sepultados faraós como Tutmés III e Ramsés II?",
+  "alternativas": [
+   "Vale das Rainhas",
+   "Vale de Gizé",
+   "Vale do Sinai",
+   "Vale dos Reis"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-190",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual gladiador liderou uma grande revolta de escravizados contra Roma, entre 73 e 71 a.C.?",
+  "alternativas": [
+   "Vercingetórix",
+   "Espártaco",
+   "Viriato",
+   "Arminio"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-191",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual grego é chamado de pai da História, por narrar o conflito entre gregos e persas?",
+  "alternativas": [
+   "Xenofonte",
+   "Homero",
+   "Heródoto",
+   "Plutarco"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-192",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual imperador romano, segundo a tradição, quis nomear seu cavalo Incitatus como cônsul?",
+  "alternativas": [
+   "Nero",
+   "Domiciano",
+   "Cômodo",
+   "Calígula"
+  ],
+  "correta": 3,
+  "curiosidade": "A história pode ser exagero dos inimigos dele."
+ },
+ {
+  "id": "mc-historia-193",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade cristã foi saqueada pelos próprios cruzados, na Quarta Cruzada, em 1204?",
+  "alternativas": [
+   "Jerusalém",
+   "Constantinopla",
+   "Antioquia",
+   "Alexandria"
+  ],
+  "correta": 1,
+  "curiosidade": "Veneza financiou a expedição e a desviou para Constantinopla."
+ },
+ {
+  "id": "mc-historia-194",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual batalha de 732, na França, freou o avanço muçulmano sobre a Europa?",
+  "alternativas": [
+   "Batalha de Crécy",
+   "Batalha de Agincourt",
+   "Batalha de Lepanto",
+   "Batalha de Poitiers"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-195",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o último reino muçulmano da Península Ibérica, conquistado em 1492?",
+  "alternativas": [
+   "Córdoba",
+   "Sevilha",
+   "Granada",
+   "Toledo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-196",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual califado teve Bagdá por capital e viveu a Era de Ouro do Islã?",
+  "alternativas": [
+   "Califado Abássida",
+   "Califado Omíada",
+   "Califado Fatímida",
+   "Império Otomano"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-197",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual matemático persa do século 9 deu origem à palavra algoritmo?",
+  "alternativas": [
+   "Avicena",
+   "Averróis",
+   "Al-Khwarizmi",
+   "Omar Khayyam"
+  ],
+  "correta": 2,
+  "curiosidade": "O título de uma obra dele, al-jabr, deu origem à palavra álgebra."
+ },
+ {
+  "id": "mc-historia-198",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual mansa do Mali, no século 14, ficou famoso pela riqueza ao peregrinar a Meca?",
+  "alternativas": [
+   "Sundiata Keita",
+   "Askia Mohammed",
+   "Sonni Ali",
+   "Mansa Musa"
+  ],
+  "correta": 3,
+  "curiosidade": "Diz-se que ele gastou tanto ouro no Cairo que o preço do metal caiu."
+ },
+ {
+  "id": "mc-historia-199",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual massacre de huguenotes, em 1572, ficou conhecido pelo nome de um apóstolo?",
+  "alternativas": [
+   "Massacre de Vassy",
+   "Noite de São Bartolomeu",
+   "Vésperas Sicilianas",
+   "Conspiração da Pólvora"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-200",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual mês do calendário revolucionário francês deu nome ao golpe que derrubou Robespierre?",
+  "alternativas": [
+   "Termidor",
+   "Vindimário",
+   "Germinal",
+   "Frutidor"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-201",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual golpe de 1799 levou Napoleão ao poder na França?",
+  "alternativas": [
+   "14 de Julho",
+   "10 de Agosto",
+   "18 de Frutidor",
+   "18 de Brumário"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-202",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual general, braço direito de Bolívar, venceu a Batalha de Ayacucho, em 1824?",
+  "alternativas": [
+   "José de San Martín",
+   "Bernardo O'Higgins",
+   "Antonio José de Sucre",
+   "Francisco de Miranda"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-203",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filósofo inglês escreveu O Leviatã, defendendo um governo de poder absoluto?",
+  "alternativas": [
+   "John Locke",
+   "Thomas Hobbes",
+   "Francis Bacon",
+   "Adam Smith"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-204",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual sultão muçulmano retomou Jerusalém dos cruzados, em 1187?",
+  "alternativas": [
+   "Saladino",
+   "Solimão, o Magnífico",
+   "Maomé II",
+   "Harun al-Rashid"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-205",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual arma incendiária dos bizantinos queimava até sobre a água?",
+  "alternativas": [
+   "Fogo de Santelmo",
+   "Pólvora negra",
+   "Fogo grego",
+   "Fogo de Prometeu"
+  ],
+  "correta": 2,
+  "curiosidade": "A receita era segredo de Estado e nunca chegou até nós."
+ },
+ {
+  "id": "mc-historia-206",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Quem foi o primeiro rei de Portugal?",
+  "alternativas": [
+   "Dom Dinis",
+   "Dom Afonso Henriques",
+   "Dom João I",
+   "Dom Sancho I"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-207",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual obra de Maquiavel ensina um governante a conquistar e manter o poder?",
+  "alternativas": [
+   "O Príncipe",
+   "A Utopia",
+   "O Leviatã",
+   "O Decameron"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-208",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual pensador iluminista escreveu O Espírito das Leis e defendeu a divisão dos poderes?",
+  "alternativas": [
+   "Voltaire",
+   "Rousseau",
+   "Diderot",
+   "Montesquieu"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-209",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Como ficou conhecido o código de leis civis criado por Napoleão, em 1804?",
+  "alternativas": [
+   "Código Napoleônico",
+   "Código de Hamurabi",
+   "Código de Justiniano",
+   "Lei das Doze Tábuas"
+  ],
+  "correta": 0,
+  "curiosidade": "Ele inspirou o direito civil de vários países."
+ },
+ {
+  "id": "mc-historia-210",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Na Idade Média, como se chamava o camponês preso à terra do senhor feudal?",
+  "alternativas": [
+   "Vassalo",
+   "Escravo",
+   "Burguês",
+   "Servo"
+  ],
+  "correta": 3
  }
 ]

@@ -976,5 +976,362 @@
     "dificuldade": "media",
     "afirmacao": "Procrastinar significa adiar o que deveria ser feito.",
     "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-116",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Dar um branco significa esquecer algo de repente.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-117",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Pagar na mesma moeda significa retribuir da mesma forma.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-118",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Cecília Meireles foi uma poeta portuguesa.",
+    "verdadeiro": false,
+    "explicacao": "Cecília Meireles era brasileira, nascida no Rio de Janeiro."
+  },
+  {
+    "id": "vf-portugues-119",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Falar pelos cotovelos significa falar muito pouco.",
+    "verdadeiro": false,
+    "explicacao": "Significa falar demais."
+  },
+  {
+    "id": "vf-portugues-120",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Deve-se separar o sujeito do verbo com vírgula.",
+    "verdadeiro": false,
+    "explicacao": "Em regra, não se separa o sujeito do verbo com vírgula."
+  },
+  {
+    "id": "vf-portugues-121",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "O poeta Vinicius de Moraes nasceu em São Paulo.",
+    "verdadeiro": false,
+    "explicacao": "Vinicius de Moraes nasceu no Rio de Janeiro."
+  },
+  {
+    "id": "vf-portugues-122",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A grafia correta é co-herdeiro, com hífen.",
+    "verdadeiro": false,
+    "explicacao": "O correto é coerdeiro, sem hífen e sem o h."
+  },
+  {
+    "id": "vf-portugues-123",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Mau e mal têm o mesmo significado.",
+    "verdadeiro": false,
+    "explicacao": "Mau é o oposto de bom; mal é o oposto de bem."
+  },
+  {
+    "id": "vf-portugues-124",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Chover no molhado significa fazer algo novo e surpreendente.",
+    "verdadeiro": false,
+    "explicacao": "Significa repetir o que já é óbvio ou já foi dito."
+  },
+  {
+    "id": "vf-portugues-125",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Não se usa crase antes de palavra masculina, como em andar a cavalo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-126",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra europeia não leva acento depois do Acordo de 2009.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-127",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "O gentílico de quem nasce em Salvador é salvadorense.",
+    "verdadeiro": false,
+    "explicacao": "O gentílico é soteropolitano; salvadorense é de El Salvador."
+  },
+  {
+    "id": "vf-portugues-128",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "O plural de qualquer é qualqueres.",
+    "verdadeiro": false,
+    "explicacao": "O plural de qualquer é quaisquer."
+  },
+  {
+    "id": "vf-portugues-129",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Guimarães Rosa nasceu no Rio Grande do Sul.",
+    "verdadeiro": false,
+    "explicacao": "Ele nasceu em Cordisburgo, em Minas Gerais."
+  },
+  {
+    "id": "vf-portugues-130",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra jabuticaba tem origem tupi.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-131",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "O gentílico de quem nasce em Goiânia é goianês.",
+    "verdadeiro": false,
+    "explicacao": "O gentílico é goianiense."
+  },
+  {
+    "id": "vf-portugues-132",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "O gentílico de quem nasce em Florianópolis é florianopolitano.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-133",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Em ele é forte como um touro, há uma metáfora.",
+    "verdadeiro": false,
+    "explicacao": "Com a palavra como, a figura é uma comparação."
+  },
+  {
+    "id": "vf-portugues-134",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra paraquedas se escreve sem hífen.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-135",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Uma saia justa é uma situação de grande alegria.",
+    "verdadeiro": false,
+    "explicacao": "Saia justa é uma situação embaraçosa."
+  },
+  {
+    "id": "vf-portugues-136",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Assonância é a repetição de sons de vogais.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-137",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Dar a mão à palmatória significa insistir no erro.",
+    "verdadeiro": false,
+    "explicacao": "Significa reconhecer o erro."
+  },
+  {
+    "id": "vf-portugues-138",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Ex-marido se escreve com hífen.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-139",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Mini-saia, com hífen, é a grafia correta.",
+    "verdadeiro": false,
+    "explicacao": "O correto é minissaia, junto e com dois s."
+  },
+  {
+    "id": "vf-portugues-140",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "A palavra capivara tem origem tupi.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-141",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Frota é coletivo de navios.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-142",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Mal-educado se escreve com hífen.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-143",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Luís de Camões perdeu a visão de um olho.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-144",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra linguiça ainda se escreve com trema: lingüiça.",
+    "verdadeiro": false,
+    "explicacao": "O trema foi abolido; escreve-se linguiça."
+  },
+  {
+    "id": "vf-portugues-145",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Jogar verde para colher maduro é fazer perguntas indiretas para descobrir algo.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-146",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Em Choveu ontem, o sujeito da oração é ontem.",
+    "verdadeiro": false,
+    "explicacao": "A oração não tem sujeito: chover é verbo impessoal."
+  },
+  {
+    "id": "vf-portugues-147",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A poeta Cora Coralina nasceu em Goiás.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-148",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "A palavra azeite vem do latim.",
+    "verdadeiro": false,
+    "explicacao": "Azeite vem do árabe."
+  },
+  {
+    "id": "vf-portugues-149",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Manada é coletivo de elefantes.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-150",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Sair pela culatra significa dar muito certo.",
+    "verdadeiro": false,
+    "explicacao": "Significa dar errado, com efeito contrário ao esperado."
+  },
+  {
+    "id": "vf-portugues-151",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Emília, do Sítio do Picapau Amarelo, é uma boneca de pano.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-152",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Adjetivo é a palavra que indica ação.",
+    "verdadeiro": false,
+    "explicacao": "Adjetivo caracteriza o substantivo; quem indica ação é o verbo."
+  },
+  {
+    "id": "vf-portugues-153",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Em chegamos às duas horas, o acento grave marca a crase.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-154",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Ficar com a pulga atrás da orelha significa desconfiar.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-155",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Meio-dia se escreve com hífen.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-156",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "afirmacao": "Zeugma é a omissão de um termo já citado, como em eu gosto de café; ela, de chá.",
+    "verdadeiro": true
+  },
+  {
+    "id": "vf-portugues-157",
+    "tipo": "vf",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "afirmacao": "Pôr as barbas de molho significa relaxar e descansar.",
+    "verdadeiro": false,
+    "explicacao": "Significa ficar de sobreaviso, tomar precauções."
   }
 ]

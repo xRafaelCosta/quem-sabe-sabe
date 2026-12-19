@@ -978,5 +978,497 @@
   "afirmacao": "A pizza foi inventada nos Estados Unidos.",
   "verdadeiro": false,
   "explicacao": "A pizza nasceu em Nápoles, na Itália."
+ },
+ {
+  "id": "vf-comida-116",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O macarrão instantâneo foi inventado no Japão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-117",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "A pimenta-malagueta é mais ardida que a habanero.",
+  "verdadeiro": false,
+  "explicacao": "A habanero é bem mais ardida que a malagueta."
+ },
+ {
+  "id": "vf-comida-118",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O arroz parboilizado é feito de uma espécie de arroz diferente do arroz branco.",
+  "verdadeiro": false,
+  "explicacao": "É a mesma espécie; o grão passa por vapor e pressão ainda com a casca."
+ },
+ {
+  "id": "vf-comida-119",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O sorvete industrial leva ar incorporado durante o batimento.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-120",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O trigo é originário das Américas.",
+  "verdadeiro": false,
+  "explicacao": "O trigo vem do Oriente Médio, da região da antiga Mesopotâmia."
+ },
+ {
+  "id": "vf-comida-121",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "A castanha-do-pará nasce dentro de um fruto lenhoso chamado ouriço.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-122",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O maracujá é originário da Ásia.",
+  "verdadeiro": false,
+  "explicacao": "O maracujá é nativo da América tropical."
+ },
+ {
+  "id": "vf-comida-123",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O queijo brie é típico da Suíça.",
+  "verdadeiro": false,
+  "explicacao": "O brie é um queijo francês."
+ },
+ {
+  "id": "vf-comida-124",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O leite contém um açúcar natural chamado lactose.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-125",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O milho é originário da América.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-126",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A erva-mate é cultivada no Sul do Brasil.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-127",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O mamão papaia e o mamão formosa são espécies diferentes de fruta.",
+  "verdadeiro": false,
+  "explicacao": "São duas variedades da mesma espécie de mamão."
+ },
+ {
+  "id": "vf-comida-128",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O espaguete à bolonhesa é o prato tradicional da cidade italiana de Bolonha.",
+  "verdadeiro": false,
+  "explicacao": "Em Bolonha, o ragù tradicional acompanha a tagliatelle; o espaguete à bolonhesa é uma adaptação."
+ },
+ {
+  "id": "vf-comida-129",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O baião de dois leva arroz e feijão-de-corda.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-130",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O pirarucu pode ultrapassar dois metros de comprimento.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-131",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O ovo de casca marrom é mais nutritivo que o de casca branca.",
+  "verdadeiro": false,
+  "explicacao": "A cor da casca depende da galinha, e não muda o valor nutritivo."
+ },
+ {
+  "id": "vf-comida-132",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "A canela mais vendida nos mercados costuma ser a cássia, e não a canela-do-ceilão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-133",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A mortadela tem origem na cidade italiana de Bolonha.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-134",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O sal marinho e o sal refinado de cozinha são feitos principalmente de cloreto de sódio.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-135",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O sal de cozinha é extraído de plantas.",
+  "verdadeiro": false,
+  "explicacao": "O sal vem do mar e de minas, e não de plantas."
+ },
+ {
+  "id": "vf-comida-136",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "Os buracos do queijo emmental são formados por gás liberado por bactérias.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-137",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O nome científico do cacau, Theobroma, significa alimento dos deuses.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-138",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O gengibre é uma semente.",
+  "verdadeiro": false,
+  "explicacao": "O gengibre é um rizoma, um caule que cresce debaixo da terra."
+ },
+ {
+  "id": "vf-comida-139",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O mezcal é feito de várias espécies de agave, e não só do agave-azul da tequila.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-140",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A água de coco é rica em potássio.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-141",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O queijo cottage é maturado por vários meses.",
+  "verdadeiro": false,
+  "explicacao": "O cottage é um queijo fresco, que não passa por maturação."
+ },
+ {
+  "id": "vf-comida-142",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O leite de soja contém lactose.",
+  "verdadeiro": false,
+  "explicacao": "A soja não tem lactose; esse açúcar existe só no leite de origem animal."
+ },
+ {
+  "id": "vf-comida-143",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "A gema do ovo cozido demais ganha um anel esverdeado por reação entre ferro e enxofre.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-144",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A pizza margherita tradicional leva presunto.",
+  "verdadeiro": false,
+  "explicacao": "A margherita leva tomate, muçarela e manjericão, sem presunto."
+ },
+ {
+  "id": "vf-comida-145",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "A abóbora e o chuchu pertencem à mesma família botânica do pepino.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-146",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "Colocar sal na água faz ela ferver muito mais rápido.",
+  "verdadeiro": false,
+  "explicacao": "O sal eleva só um pouquinho a temperatura de fervura, e não acelera a fervura."
+ },
+ {
+  "id": "vf-comida-147",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O chocolate é feito das folhas do cacaueiro.",
+  "verdadeiro": false,
+  "explicacao": "O chocolate é feito das sementes do cacau."
+ },
+ {
+  "id": "vf-comida-148",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O tomate e a batata são parentes botânicos, da família das solanáceas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-149",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "Abacate duro amadurece mais rápido quando fica perto de bananas maduras.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-150",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A cana-de-açúcar é uma planta nativa do Brasil.",
+  "verdadeiro": false,
+  "explicacao": "A cana veio da Ásia e foi trazida pelos portugueses."
+ },
+ {
+  "id": "vf-comida-151",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O leite sem lactose é feito de soja.",
+  "verdadeiro": false,
+  "explicacao": "O leite sem lactose é leite de vaca com a lactose quebrada por uma enzima."
+ },
+ {
+  "id": "vf-comida-152",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O ofício dos pizzaiolos napolitanos é Patrimônio Cultural Imaterial da Unesco.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-153",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O curry em pó é feito moendo uma única especiaria.",
+  "verdadeiro": false,
+  "explicacao": "O curry é uma mistura de várias especiarias, como cúrcuma, coentro e cominho."
+ },
+ {
+  "id": "vf-comida-154",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O abacaxi continua amadurecendo e ficando mais doce depois de colhido.",
+  "verdadeiro": false,
+  "explicacao": "Depois de colhido, o abacaxi não fica mais doce; só amolece e perde acidez."
+ },
+ {
+  "id": "vf-comida-155",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "Os biscoitos da sorte foram inventados na China.",
+  "verdadeiro": false,
+  "explicacao": "Eles se popularizaram nos Estados Unidos, e não fazem parte da culinária tradicional chinesa."
+ },
+ {
+  "id": "vf-comida-156",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "A cachaça e o rum são a mesma bebida com nomes diferentes.",
+  "verdadeiro": false,
+  "explicacao": "A cachaça vem do caldo da cana; o rum costuma vir do melaço."
+ },
+ {
+  "id": "vf-comida-157",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O tacacá é tradicionalmente servido em cuias.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-158",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A pamonha pode ser doce ou salgada.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-159",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "O café coado em filtro de papel foi inventado no Brasil.",
+  "verdadeiro": false,
+  "explicacao": "O filtro de papel foi criado na Alemanha, por Melitta Bentz, no início do século XX."
+ },
+ {
+  "id": "vf-comida-160",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A mandioca é uma planta originária da Ásia.",
+  "verdadeiro": false,
+  "explicacao": "A mandioca é nativa da América do Sul."
+ },
+ {
+  "id": "vf-comida-161",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "Na pimenta, a maior parte da capsaicina fica nas membranas internas, e não nas sementes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-162",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O pirarucu é um peixe de água salgada.",
+  "verdadeiro": false,
+  "explicacao": "O pirarucu vive em rios e lagos da Amazônia."
+ },
+ {
+  "id": "vf-comida-163",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "A jabuticaba nasce diretamente no tronco da árvore.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-164",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O café chegou ao Brasil pelo Pará.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-165",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "Qualquer espumante francês pode ser chamado de champanhe.",
+  "verdadeiro": false,
+  "explicacao": "Só o espumante da região de Champagne, na França, pode usar esse nome."
+ },
+ {
+  "id": "vf-comida-166",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "A paella valenciana original leva frutos do mar e chouriço.",
+  "verdadeiro": false,
+  "explicacao": "A receita original leva frango, coelho e feijões; a versão com frutos do mar veio depois."
+ },
+ {
+  "id": "vf-comida-167",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "A berinjela é, botanicamente, uma baga.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-168",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "A vitamina C ajuda o corpo a absorver o ferro de origem vegetal.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-169",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "dificil",
+  "afirmacao": "A vodka é feita apenas de batata.",
+  "verdadeiro": false,
+  "explicacao": "A vodka também pode ser feita de cereais, como trigo e centeio."
+ },
+ {
+  "id": "vf-comida-170",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O sushi é sempre feito com peixe cru.",
+  "verdadeiro": false,
+  "explicacao": "Há sushis com peixe cozido, legumes, ovos e outros recheios."
+ },
+ {
+  "id": "vf-comida-171",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O pão de queijo tradicional é feito sem glúten.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-172",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "O polvilho, base do pão de queijo, é extraído da mandioca.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-comida-173",
+  "tipo": "vf",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "afirmacao": "Marinar a carne em vinagre ou limão ajuda a deixá-la mais macia.",
+  "verdadeiro": true
  }
 ]

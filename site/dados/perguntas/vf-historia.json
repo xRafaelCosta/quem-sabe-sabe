@@ -806,5 +806,191 @@
   "afirmacao": "O apartheid foi um regime de segregação racial na Nigéria.",
   "verdadeiro": false,
   "explicacao": "Foi na África do Sul."
+ },
+ {
+  "id": "vf-historia-096",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Ramsés II governou o Egito por mais de sessenta anos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-097",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Diocleciano foi um dos poucos imperadores romanos que deixaram o cargo por vontade própria.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-098",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Esparta, as mulheres podiam possuir terras e tinham mais liberdade do que em Atenas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-099",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "A Biblioteca de Alexandria foi destruída de uma só vez, no incêndio de Júlio César.",
+  "verdadeiro": false,
+  "explicacao": "Ela declinou aos poucos, ao longo de séculos; o fogo de César atingiu só parte."
+ },
+ {
+  "id": "vf-historia-100",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "O Coliseu foi inaugurado no governo do imperador Nero.",
+  "verdadeiro": false,
+  "explicacao": "Foi inaugurado por Tito, no ano 80; Nero morreu em 68."
+ },
+ {
+  "id": "vf-historia-101",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Sócrates escreveu vários livros, como A República.",
+  "verdadeiro": false,
+  "explicacao": "Sócrates nada escreveu; A República é de Platão, seu discípulo."
+ },
+ {
+  "id": "vf-historia-102",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Os Jogos Olímpicos da Antiguidade eram realizados de quatro em quatro anos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-103",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Os gregos antigos chamavam de bárbaros os povos que não falavam grego.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-104",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "A cúpula do Panteão de Roma é, até hoje, a maior do mundo feita de concreto sem armação de ferro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-105",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Alexandre, o Grande, conquistou o Império Romano.",
+  "verdadeiro": false,
+  "explicacao": "Ele morreu em 323 a.C., quando Roma ainda era uma cidade em crescimento."
+ },
+ {
+  "id": "vf-historia-106",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Os antigos romanos usavam os algarismos arábicos que usamos hoje.",
+  "verdadeiro": false,
+  "explicacao": "Usavam numerais romanos: I, V, X, L, C, D e M."
+ },
+ {
+  "id": "vf-historia-107",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Os vikings chegaram a atacar Paris, ainda no século 9.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-108",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "A Peste Negra chegou à Europa, no século 14, por navios vindos do Mar Negro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-109",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Pedro, o Grande, criou na Rússia um imposto sobre a barba.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-110",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Os otomanos usaram canhões gigantes para derrubar as muralhas de Constantinopla.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-111",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "A Festa do Chá de Boston, em 1773, foi um protesto contra impostos britânicos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-112",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "A Reconquista da Península Ibérica durou vários séculos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-113",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "A Bíblia de Gutenberg foi impressa na Itália.",
+  "verdadeiro": false,
+  "explicacao": "Foi impressa em Mainz, na Alemanha, por volta de 1455."
+ },
+ {
+  "id": "vf-historia-114",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Simón Bolívar nasceu na Colômbia.",
+  "verdadeiro": false,
+  "explicacao": "Ele nasceu em Caracas, na Venezuela."
+ },
+ {
+  "id": "vf-historia-115",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "O Iluminismo defendia o poder absoluto dos reis, por direito divino.",
+  "verdadeiro": false,
+  "explicacao": "Os iluministas criticavam o absolutismo e defendiam a razão e as liberdades."
+ },
+ {
+  "id": "vf-historia-116",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Lutero traduziu a Bíblia para o inglês.",
+  "verdadeiro": false,
+  "explicacao": "Lutero a traduziu para o alemão."
+ },
+ {
+  "id": "vf-historia-117",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "A Revolução Francesa aconteceu antes da independência dos Estados Unidos.",
+  "verdadeiro": false,
+  "explicacao": "A independência dos EUA foi em 1776 e a Revolução Francesa, em 1789."
  }
 ]

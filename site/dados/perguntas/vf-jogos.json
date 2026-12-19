@@ -891,5 +891,361 @@
   "dificuldade": "dificil",
   "afirmacao": "A série Silent Hill foi criada pela Konami.",
   "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-106",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Nintendo Switch usa discos Blu-ray.",
+  "verdadeiro": false,
+  "explicacao": "O Switch usa pequenos cartuchos."
+ },
+ {
+  "id": "vf-jogos-107",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "A Triforce, de Zelda, representa poder, sabedoria e coragem.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-108",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Fortnite já fez shows musicais dentro do próprio jogo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-109",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "No Minecraft, os Creepers fogem de gatos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-110",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "No UNO, a carta Inverter faz todos comprarem duas cartas.",
+  "verdadeiro": false,
+  "explicacao": "A carta Inverter só muda o sentido do jogo."
+ },
+ {
+  "id": "vf-jogos-111",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "No Banco Imobiliário, vence quem gastar todo o dinheiro primeiro.",
+  "verdadeiro": false,
+  "explicacao": "Vence quem sobrar com dinheiro, quando os outros falirem."
+ },
+ {
+  "id": "vf-jogos-112",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro Mortal Kombat usava imagens digitalizadas de atores reais.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-113",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "No xadrez, o peão pode avançar duas casas no primeiro movimento.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-114",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O PlayStation 2 também tocava DVDs.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-115",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Xbox original tinha um disco rígido interno.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-116",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Bowser é o grande vilão da série Sonic.",
+  "verdadeiro": false,
+  "explicacao": "O vilão do Sonic é o Doutor Robotnik; Bowser é do Mario."
+ },
+ {
+  "id": "vf-jogos-117",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "Em Mortal Kombat, Sub-Zero e Scorpion são grandes rivais.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-118",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O PSP, da Sony, foi lançado antes do Nintendo DS.",
+  "verdadeiro": false,
+  "explicacao": "O DS chegou primeiro, no fim de 2004."
+ },
+ {
+  "id": "vf-jogos-119",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Wii U foi lançado antes do Wii.",
+  "verdadeiro": false,
+  "explicacao": "O Wii U veio depois, em 2012."
+ },
+ {
+  "id": "vf-jogos-120",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Tetris original foi feito para o Game Boy.",
+  "verdadeiro": false,
+  "explicacao": "O Tetris nasceu em um computador soviético, em 1984."
+ },
+ {
+  "id": "vf-jogos-121",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "No xadrez, o roque não pode ser feito se o rei estiver em xeque.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-122",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "Em Final Fantasy VII, Sephiroth é o grande vilão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-123",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O GameCube usava o mesmo tipo de disco do PlayStation 2.",
+  "verdadeiro": false,
+  "explicacao": "O GameCube usava mini-discos, menores que os do PS2."
+ },
+ {
+  "id": "vf-jogos-124",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "Na série animada, o primeiro Pokémon de Ash foi um Charmander.",
+  "verdadeiro": false,
+  "explicacao": "O primeiro Pokémon de Ash foi o Pikachu."
+ },
+ {
+  "id": "vf-jogos-125",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "No UNO, a carta Pular faz o próximo jogador perder a vez.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-126",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "A série The Sims foi lançada pela Sega.",
+  "verdadeiro": false,
+  "explicacao": "The Sims é da Maxis, com a Electronic Arts."
+ },
+ {
+  "id": "vf-jogos-127",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Pikachu evolui para Raichu.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-128",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Xbox 360 foi lançado antes do PlayStation 3.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-129",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O nome verdadeiro do Tails, amigo do Sonic, é Miles Prower.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-130",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "No xadrez, o jogador das peças pretas faz o primeiro lance.",
+  "verdadeiro": false,
+  "explicacao": "Quem joga primeiro é o das peças brancas."
+ },
+ {
+  "id": "vf-jogos-131",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Super Mario Bros. foi lançado primeiro para o Super Nintendo.",
+  "verdadeiro": false,
+  "explicacao": "Ele saiu em 1985, para o Nintendinho."
+ },
+ {
+  "id": "vf-jogos-132",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "No xadrez, o roque ainda é permitido se o rei já tiver se movido.",
+  "verdadeiro": false,
+  "explicacao": "Se o rei já se moveu, não pode mais fazer roque."
+ },
+ {
+  "id": "vf-jogos-133",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O League of Legends foi criado pela Blizzard.",
+  "verdadeiro": false,
+  "explicacao": "O League of Legends é da Riot Games."
+ },
+ {
+  "id": "vf-jogos-134",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Eevee pode evoluir para várias formas diferentes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-135",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O PlayStation 5 foi lançado em 2015.",
+  "verdadeiro": false,
+  "explicacao": "O PlayStation 5 chegou em 2020."
+ },
+ {
+  "id": "vf-jogos-136",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "No Minecraft, o modo hardcore apaga o mundo quando o jogador morre.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-137",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "Antes dos videogames, a Nintendo fabricava cartas de baralho.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-138",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Minecraft foi criado pela Epic Games.",
+  "verdadeiro": false,
+  "explicacao": "O Minecraft foi criado por Markus Persson, o Notch, e pela Mojang."
+ },
+ {
+  "id": "vf-jogos-139",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Street Fighter foi criado pela Sega.",
+  "verdadeiro": false,
+  "explicacao": "Street Fighter é da Capcom."
+ },
+ {
+  "id": "vf-jogos-140",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Brawl Stars foi criado pela Garena.",
+  "verdadeiro": false,
+  "explicacao": "O Brawl Stars é da finlandesa Supercell."
+ },
+ {
+  "id": "vf-jogos-141",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Xbox 360 usava discos Blu-ray.",
+  "verdadeiro": false,
+  "explicacao": "O Xbox 360 usava DVDs; o Blu-ray ficou com o PlayStation 3."
+ },
+ {
+  "id": "vf-jogos-142",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "Pokémon Red e Green saíram no Japão antes de Red e Blue chegarem ao Ocidente.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-143",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "dificil",
+  "afirmacao": "O Mega Drive foi lançado depois do Super Nintendo.",
+  "verdadeiro": false,
+  "explicacao": "O Mega Drive saiu em 1988, antes do Super Nintendo."
+ },
+ {
+  "id": "vf-jogos-144",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "A Pokédex já tem mais de mil Pokémon.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-145",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Nintendo Switch foi lançado em 2017.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-146",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "Em Street Fighter, Ryu e Ken treinaram com o mesmo mestre.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-jogos-147",
+  "tipo": "vf",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "afirmacao": "O Roblox permite que os próprios jogadores criem jogos.",
+  "verdadeiro": true
  }
 ]

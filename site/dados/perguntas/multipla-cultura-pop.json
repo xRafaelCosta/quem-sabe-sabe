@@ -3472,5 +3472,1391 @@
    "Uma chave"
   ],
   "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-249",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu Os Imperdoáveis, filme que levou o Oscar de melhor filme de 1993?",
+  "alternativas": [
+   "Sergio Leone",
+   "John Ford",
+   "Clint Eastwood",
+   "Sam Peckinpah"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-250",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme rendeu a Marlon Brando um Oscar que ele recusou, enviando uma representante à cerimônia?",
+  "alternativas": [
+   "Sindicato de Ladrões",
+   "Apocalypse Now",
+   "Último Tango em Paris",
+   "O Poderoso Chefão"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-251",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual atriz é recordista, com quatro Oscars de melhor atriz?",
+  "alternativas": [
+   "Meryl Streep",
+   "Katharine Hepburn",
+   "Ingrid Bergman",
+   "Jane Fonda"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-252",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de Billy Wilder termina com a frase \"Ninguém é perfeito\"?",
+  "alternativas": [
+   "Quanto Mais Quente Melhor",
+   "O Apartamento",
+   "Crepúsculo dos Deuses",
+   "Pacto de Sangue"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-253",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme mudo de guerra aérea ganhou o primeiro Oscar de melhor filme da história?",
+  "alternativas": [
+   "Aurora",
+   "Asas",
+   "O Cantor de Jazz",
+   "O Circo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-254",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de Hitchcock foi o único dele a ganhar o Oscar de melhor filme?",
+  "alternativas": [
+   "Psicose",
+   "Janela Indiscreta",
+   "Rebecca, a Mulher Inesquecível",
+   "Um Corpo que Cai"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-255",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de 1991 ganhou os cinco Oscars principais, incluindo os de ator e atriz?",
+  "alternativas": [
+   "O Silêncio dos Inocentes",
+   "Thelma & Louise",
+   "JFK",
+   "Bugsy"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-256",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual escritor americano criou o livro que deu origem a Bonequinha de Luxo?",
+  "alternativas": [
+   "Tennessee Williams",
+   "F. Scott Fitzgerald",
+   "Harper Lee",
+   "Truman Capote"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-257",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual diretor comandou A Noviça Rebelde, vencedor do Oscar de melhor filme de 1966?",
+  "alternativas": [
+   "George Cukor",
+   "Vincente Minnelli",
+   "William Wyler",
+   "Robert Wise"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-258",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi a primeira telenovela diária da TV brasileira, exibida pela Excelsior em 1963?",
+  "alternativas": [
+   "O Direito de Nascer",
+   "Beto Rockfeller",
+   "2-5499 Ocupado",
+   "Antônio Maria"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-259",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual novela da TV Tupi, de 1968, é marco por trazer linguagem coloquial e um anti-herói?",
+  "alternativas": [
+   "Beto Rockfeller",
+   "Selva de Pedra",
+   "Irmãos Coragem",
+   "O Bem-Amado"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-260",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual filme de Chaplin o Vagabundo cozinha e come o próprio sapato?",
+  "alternativas": [
+   "Luzes da Cidade",
+   "Em Busca do Ouro",
+   "Tempos Modernos",
+   "O Garoto"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-261",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual diretor francês fez Acossado, marco da Nouvelle Vague, em 1960?",
+  "alternativas": [
+   "François Truffaut",
+   "Claude Chabrol",
+   "Éric Rohmer",
+   "Jean-Luc Godard"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-262",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de Glauber Rocha, de 1967, se passa no país fictício de Eldorado?",
+  "alternativas": [
+   "Barravento",
+   "O Dragão da Maldade",
+   "Terra em Transe",
+   "Idade da Terra"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-263",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual é a última palavra dita pelo protagonista de Cidadão Kane?",
+  "alternativas": [
+   "Rosebud",
+   "Xanadu",
+   "Mamãe",
+   "Trenó"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-264",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem viveu a Viúva Porcina na novela Roque Santeiro, de 1985?",
+  "alternativas": [
+   "Susana Vieira",
+   "Regina Duarte",
+   "Betty Faria",
+   "Glória Pires"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-265",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem interpretou o coronel Sinhozinho Malta em Roque Santeiro?",
+  "alternativas": [
+   "José Mayer",
+   "Lima Duarte",
+   "Francisco Cuoco",
+   "Tarcísio Meira"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-266",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Em qual novela de 1993 Glória Pires viveu as gêmeas Ruth e Raquel?",
+  "alternativas": [
+   "Anjo Mau",
+   "Fina Estampa",
+   "Mulheres de Areia",
+   "O Rei do Gado"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-267",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual diretora foi a primeira mulher a ganhar o Oscar de melhor direção, por Guerra ao Terror?",
+  "alternativas": [
+   "Jane Campion",
+   "Sofia Coppola",
+   "Greta Gerwig",
+   "Kathryn Bigelow"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-268",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual filme com Michelle Yeoh levou sete Oscars na cerimônia de 2023?",
+  "alternativas": [
+   "Tudo em Todo Lugar ao Mesmo Tempo",
+   "Vingadores: Ultimato",
+   "Os Fabelmans",
+   "Avatar: O Caminho da Água"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-269",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual atriz é a maior recordista de indicações ao Oscar?",
+  "alternativas": [
+   "Meryl Streep",
+   "Katharine Hepburn",
+   "Bette Davis",
+   "Judi Dench"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-270",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator e diretor ganhou o Oscar de melhor direção por Coração Valente?",
+  "alternativas": [
+   "Kevin Costner",
+   "Mel Gibson",
+   "Ron Howard",
+   "Oliver Stone"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-271",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual atriz brasileira ganhou o Globo de Ouro de melhor atriz em drama por Ainda Estou Aqui?",
+  "alternativas": [
+   "Fernanda Montenegro",
+   "Sônia Braga",
+   "Fernanda Torres",
+   "Marjorie Estiano"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-272",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual clássico de Fritz Lang, de 1927, mostra uma cidade futurista e um robô?",
+  "alternativas": [
+   "Nosferatu",
+   "M, o Vampiro de Düsseldorf",
+   "O Gabinete do Dr. Caligari",
+   "Metrópolis"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-273",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpretou Rick Blaine, dono do bar em Casablanca?",
+  "alternativas": [
+   "Cary Grant",
+   "James Stewart",
+   "Clark Gable",
+   "Humphrey Bogart"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-274",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpretou Norman Bates em Psicose, de 1960?",
+  "alternativas": [
+   "Anthony Perkins",
+   "Anthony Quinn",
+   "Jack Lemmon",
+   "Peter Lorre"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-275",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual música de Kate Bush toca nos momentos decisivos da quarta temporada de Stranger Things?",
+  "alternativas": [
+   "Wuthering Heights",
+   "Cloudbusting",
+   "Running Up That Hill",
+   "Babooshka"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-276",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual doce o jogador precisa recortar sem quebrar no segundo jogo de Round 6?",
+  "alternativas": [
+   "Dalgona",
+   "Mochi",
+   "Algodão-doce",
+   "Pirulito de caramelo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-277",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual lugar os assaltantes invadem na primeira parte de La Casa de Papel?",
+  "alternativas": [
+   "Banco da Espanha",
+   "Casa da Moeda da Espanha",
+   "Museu do Prado",
+   "Aeroporto de Madri"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-278",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual casa de Game of Thrones tem o lema \"Ouça-me rugir\"?",
+  "alternativas": [
+   "Baratheon",
+   "Greyjoy",
+   "Tully",
+   "Lannister"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-279",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do restaurante de frango que serve de fachada para Gus Fring em Breaking Bad?",
+  "alternativas": [
+   "Los Pollos Hermanos",
+   "El Pollo Rico",
+   "Casa del Pollo",
+   "Pollo Loco"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-280",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cineasta dirigiu os primeiros episódios da série Wandinha, da Netflix?",
+  "alternativas": [
+   "Guillermo del Toro",
+   "Wes Anderson",
+   "Tim Burton",
+   "Sam Raimi"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-281",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi a primeira série brasileira original da Netflix, lançada em 2016?",
+  "alternativas": [
+   "O Mecanismo",
+   "3%",
+   "Samantha!",
+   "Coisa Mais Linda"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-282",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual loja de sorvetes trabalham Steve e Robin em Stranger Things?",
+  "alternativas": [
+   "Cone Ahoy",
+   "Starcourt Scoops",
+   "Sundae Harbor",
+   "Scoops Ahoy"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-283",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do capitão da delegacia em Brooklyn Nine-Nine?",
+  "alternativas": [
+   "Jake Peralta",
+   "Raymond Holt",
+   "Terry Jeffords",
+   "Charles Boyle"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-284",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem narra, já adulto, a infância em Todo Mundo Odeia o Cris?",
+  "alternativas": [
+   "Chris Rock",
+   "Eddie Murphy",
+   "Kevin Hart",
+   "Will Smith"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-285",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual atriz lendária dá voz à misteriosa Lady Whistledown em Bridgerton?",
+  "alternativas": [
+   "Maggie Smith",
+   "Judi Dench",
+   "Julie Andrews",
+   "Helen Mirren"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-286",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do macaquinho de estimação de Ross em Friends?",
+  "alternativas": [
+   "George",
+   "Rico",
+   "Cornelius",
+   "Marcel"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-287",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual vegetal Dwight Schrute cultiva em sua fazenda em The Office?",
+  "alternativas": [
+   "Cenoura",
+   "Beterraba",
+   "Repolho",
+   "Batata"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-288",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual atriz interpreta Wandinha na série da Netflix?",
+  "alternativas": [
+   "Jenna Ortega",
+   "Millie Bobby Brown",
+   "Sadie Sink",
+   "Emma Myers"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-289",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual fungo transforma pessoas em infectados em The Last of Us?",
+  "alternativas": [
+   "Candida",
+   "Penicillium",
+   "Aspergillus",
+   "Cordyceps"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-290",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual é o grande vilão da quarta temporada de Stranger Things?",
+  "alternativas": [
+   "Demogorgon",
+   "Devorador de Mentes",
+   "Vecna",
+   "Eleven"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-291",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem derrota o Rei da Noite na batalha de Winterfell, em Game of Thrones?",
+  "alternativas": [
+   "Arya Stark",
+   "Jon Snow",
+   "Bran Stark",
+   "Daenerys"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-292",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual é o codinome de Walter White no mundo das drogas, em Breaking Bad?",
+  "alternativas": [
+   "Einstein",
+   "Heisenberg",
+   "Oppenheimer",
+   "Schrödinger"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-293",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual é o codinome do jovem hacker da gangue de La Casa de Papel?",
+  "alternativas": [
+   "Denver",
+   "Oslo",
+   "Helsinque",
+   "Rio"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-294",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade fica a filial da Dunder Mifflin de The Office americana?",
+  "alternativas": [
+   "Pittsburgh",
+   "Albany",
+   "Scranton",
+   "Buffalo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-295",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quantas vezes Sheldon bate à porta de Penny, dizendo o nome dela, em The Big Bang Theory?",
+  "alternativas": [
+   "Duas",
+   "Três",
+   "Quatro",
+   "Cinco"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-296",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual atriz interpreta a enxadrista Beth Harmon em O Gambito da Rainha?",
+  "alternativas": [
+   "Anya Taylor-Joy",
+   "Florence Pugh",
+   "Zendaya",
+   "Emma Mackey"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-297",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpreta Thomas Shelby em Peaky Blinders?",
+  "alternativas": [
+   "Tom Hardy",
+   "Benedict Cumberbatch",
+   "Paddy Considine",
+   "Cillian Murphy"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-298",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "De qual cidade americana Will vai morar com os tios ricos em Um Maluco no Pedaço?",
+  "alternativas": [
+   "Chicago",
+   "Detroit",
+   "Filadélfia",
+   "Nova York"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-299",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator interpreta o capitão Matias em Tropa de Elite, de 2007?",
+  "alternativas": [
+   "Caio Junqueira",
+   "Milhem Cortaz",
+   "André Ramiro",
+   "Wagner Moura"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-300",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual atriz interpreta Eunice Paiva já idosa em Ainda Estou Aqui?",
+  "alternativas": [
+   "Fernanda Montenegro",
+   "Regina Duarte",
+   "Glória Pires",
+   "Marieta Severo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-301",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu Pânico, o filme de terror de 1996 com o assassino de máscara branca?",
+  "alternativas": [
+   "Tobe Hooper",
+   "Sam Raimi",
+   "Wes Craven",
+   "John Carpenter"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-302",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de terror de 1973 foi o primeiro do gênero indicado ao Oscar de melhor filme?",
+  "alternativas": [
+   "O Exorcista",
+   "A Profecia",
+   "Carrie, a Estranha",
+   "O Massacre da Serra Elétrica"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-303",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o menino que Dora ajuda a encontrar o pai em Central do Brasil?",
+  "alternativas": [
+   "Mateus",
+   "Pedro",
+   "Tiago",
+   "Josué"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-304",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro filme do Zé do Caixão, de José Mojica Marins, lançado em 1964?",
+  "alternativas": [
+   "Delírios de um Anormal",
+   "O Estranho Mundo de Zé do Caixão",
+   "À Meia-Noite Levarei Sua Alma",
+   "Esta Noite Encarnarei no Teu Cadáver"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-305",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem dirigiu Invocação do Mal, filme de terror de 2013 sobre os investigadores Warren?",
+  "alternativas": [
+   "Mike Flanagan",
+   "Jordan Peele",
+   "James Wan",
+   "Ari Aster"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-306",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem dirigiu O Sexto Sentido, famoso pela reviravolta do final?",
+  "alternativas": [
+   "Tim Burton",
+   "M. Night Shyamalan",
+   "David Fincher",
+   "Christopher Nolan"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-307",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu o filme de terror Corra!, de 2017, vencedor do Oscar de roteiro original?",
+  "alternativas": [
+   "Mike Flanagan",
+   "Jordan Peele",
+   "James Wan",
+   "Ari Aster"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-308",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme brasileiro ganhou o Prêmio do Júri no Festival de Cannes, em 2019?",
+  "alternativas": [
+   "Pacarrete",
+   "Bacurau",
+   "Marighella",
+   "Aquarius"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-309",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem apresentou a primeira edição do Jornal Nacional, em 1969, ao lado de Hilton Gomes?",
+  "alternativas": [
+   "Berto Filho",
+   "Carlos Nascimento",
+   "Sérgio Chapelin",
+   "Cid Moreira"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-310",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do barco do caçador de tubarões Quint, no filme Tubarão?",
+  "alternativas": [
+   "Pequod",
+   "Nautilus",
+   "Orca",
+   "Calypso"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-311",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator interpreta Rubens Paiva em Ainda Estou Aqui?",
+  "alternativas": [
+   "Selton Mello",
+   "Rodrigo Santoro",
+   "Wagner Moura",
+   "Lázaro Ramos"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-312",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual diretor nascido na Argentina fez os filmes brasileiros Pixote e Carandiru?",
+  "alternativas": [
+   "Hector Babenco",
+   "José Padilha",
+   "Walter Salles",
+   "Fernando Meirelles"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-313",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual vilão de luva com lâminas assombra os sonhos dos jovens em A Hora do Pesadelo?",
+  "alternativas": [
+   "Leatherface",
+   "Jason Voorhees",
+   "Freddy Krueger",
+   "Michael Myers"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-314",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual jornalista foi parceiro de Fátima Bernardes na bancada do Jornal Nacional?",
+  "alternativas": [
+   "Chico Pinheiro",
+   "William Bonner",
+   "Evaristo Costa",
+   "Pedro Bial"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-315",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator interpretava o egocêntrico Caco Antibes no seriado Sai de Baixo?",
+  "alternativas": [
+   "Tom Cavalcante",
+   "Ney Latorraca",
+   "Luis Gustavo",
+   "Miguel Falabella"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-316",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu Halloween – A Noite do Terror, de 1978?",
+  "alternativas": [
+   "Tobe Hooper",
+   "John Carpenter",
+   "Sean S. Cunningham",
+   "Wes Craven"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-317",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual apresentador estreou o programa Domingo Legal, no SBT, em 1993?",
+  "alternativas": [
+   "Celso Portiolli",
+   "Fausto Silva",
+   "Ratinho",
+   "Gugu Liberato"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-318",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de 2004, dirigido por Walter Salles, retrata a juventude de Che Guevara?",
+  "alternativas": [
+   "Abril Despedaçado",
+   "Água Negra",
+   "Terra Estrangeira",
+   "Diários de Motocicleta"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-319",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Em qual comédia brasileira de 2006 um casal troca de corpo?",
+  "alternativas": [
+   "Se Eu Fosse Você",
+   "Os Normais",
+   "De Pernas pro Ar",
+   "Divã"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-320",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual humorista apresenta o talk show The Noite, no SBT?",
+  "alternativas": [
+   "Fábio Porchat",
+   "Danilo Gentili",
+   "Rafinha Bastos",
+   "Marcelo Tas"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-321",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual atriz vive a empregada doméstica Val no filme Que Horas Ela Volta?",
+  "alternativas": [
+   "Regina Casé",
+   "Taís Araújo",
+   "Camila Pitanga",
+   "Fernanda Montenegro"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-322",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Quem apresentou as primeiras temporadas do MasterChef Brasil, na Band?",
+  "alternativas": [
+   "Adriane Galisteu",
+   "Fátima Bernardes",
+   "Angélica",
+   "Ana Paula Padrão"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-323",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator ganhou o Oscar de coadjuvante por viver Lewis Strauss em Oppenheimer?",
+  "alternativas": [
+   "Robert De Niro",
+   "Ryan Gosling",
+   "Robert Downey Jr.",
+   "Mark Ruffalo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-324",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor ganhou o Oscar de melhor trilha original por Oppenheimer?",
+  "alternativas": [
+   "Hans Zimmer",
+   "Michael Giacchino",
+   "Justin Hurwitz",
+   "Ludwig Göransson"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-325",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator interpreta o vilão Feyd-Rautha em Duna: Parte Dois?",
+  "alternativas": [
+   "Austin Butler",
+   "Timothée Chalamet",
+   "Josh Brolin",
+   "Stellan Skarsgård"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-326",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual atriz vive Jo March em Adoráveis Mulheres, de Greta Gerwig, de 2019?",
+  "alternativas": [
+   "Florence Pugh",
+   "Saoirse Ronan",
+   "Emma Watson",
+   "Eliza Scanlon"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-327",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual atriz vive Nossa Senhora, a Compadecida, em O Auto da Compadecida, de 2000?",
+  "alternativas": [
+   "Marieta Severo",
+   "Regina Casé",
+   "Fernanda Montenegro",
+   "Denise Fraga"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-328",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual filme Jack Nicholson grita: Você não aguenta a verdade!?",
+  "alternativas": [
+   "O Advogado do Diabo",
+   "Os Intocáveis",
+   "Chinatown",
+   "Questão de Honra"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-329",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator vive o marido que troca de corpo com a esposa de Glória Pires em Se Eu Fosse Você?",
+  "alternativas": [
+   "Tony Ramos",
+   "Reynaldo Gianecchini",
+   "Marcos Palmeira",
+   "Lázaro Ramos"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-330",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual atriz interpreta Elphaba, a bruxa verde, no filme Wicked, de 2024?",
+  "alternativas": [
+   "Ariana Grande",
+   "Cynthia Erivo",
+   "Michelle Yeoh",
+   "Idina Menzel"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-331",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator interpreta Rooster, filho de Goose, em Top Gun: Maverick?",
+  "alternativas": [
+   "Glen Powell",
+   "Jon Hamm",
+   "Miles Teller",
+   "Lewis Pullman"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-332",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator vive Lucius, o herói de Gladiador II, de 2024?",
+  "alternativas": [
+   "Pedro Pascal",
+   "Austin Butler",
+   "Denzel Washington",
+   "Paul Mescal"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-333",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme levou o Oscar de melhor filme de 2025, em uma cerimônia que teve Ainda Estou Aqui entre os indicados?",
+  "alternativas": [
+   "Anora",
+   "O Brutalista",
+   "Emilia Pérez",
+   "Conclave"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-334",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme foi anunciado por engano como vencedor do Oscar de melhor filme de 2017, antes de Moonlight ser corrigido?",
+  "alternativas": [
+   "Estrelas Além do Tempo",
+   "La La Land",
+   "A Chegada",
+   "Manchester à Beira-Mar"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-335",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "pergunta": "Qual filme de Alfonso Cuarón, de 2018, em preto e branco, se passa na Cidade do México dos anos 1970?",
+  "alternativas": [
+   "Gravidade",
+   "Filhos da Esperança",
+   "Roma",
+   "Birdman"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-336",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual diretora comandou o filme Barbie, de 2023?",
+  "alternativas": [
+   "Sofia Coppola",
+   "Nancy Meyers",
+   "Patty Jenkins",
+   "Greta Gerwig"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-337",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual música do filme Barbie, de Billie Eilish, ganhou o Oscar de melhor canção original?",
+  "alternativas": [
+   "What Was I Made For?",
+   "I'm Just Ken",
+   "Dance the Night",
+   "Speak Now"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-338",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Que apelido ganhou o fenômeno de Barbie e Oppenheimer estreando no mesmo dia, em 2023?",
+  "alternativas": [
+   "Oppenbarbie",
+   "Barbenheimer",
+   "Barbheimer",
+   "Ken-Heimer"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-339",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "De qual filme é a frase Hasta la vista, baby?",
+  "alternativas": [
+   "Duro de Matar",
+   "Comando para Matar",
+   "O Exterminador do Futuro 2",
+   "RoboCop"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-340",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "De qual filme é a frase Houston, temos um problema?",
+  "alternativas": [
+   "Gravidade",
+   "Perdido em Marte",
+   "Interestelar",
+   "Apollo 13"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-341",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual filme musical de 2008 usa canções do grupo ABBA e tem Meryl Streep no elenco?",
+  "alternativas": [
+   "Mamma Mia!",
+   "Grease",
+   "Chicago",
+   "Nine"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-342",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual música de Adele ganhou o Oscar de melhor canção original por um filme de 007?",
+  "alternativas": [
+   "Hello",
+   "Skyfall",
+   "Rolling in the Deep",
+   "Someone Like You"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-343",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual ator vive o Chicó em O Auto da Compadecida?",
+  "alternativas": [
+   "Wagner Moura",
+   "Lázaro Ramos",
+   "Selton Mello",
+   "Rodrigo Santoro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-cultura-pop-344",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual atriz estrela a comédia De Pernas pro Ar, sobre uma executiva que abre um sex shop?",
+  "alternativas": [
+   "Fernanda Paes Leme",
+   "Tatá Werneck",
+   "Cláudia Raia",
+   "Ingrid Guimarães"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-cultura-pop-345",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual atriz vive Elle Woods no filme Legalmente Loira?",
+  "alternativas": [
+   "Reese Witherspoon",
+   "Kate Hudson",
+   "Anne Hathaway",
+   "Cameron Diaz"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-cultura-pop-346",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Qual música toca na dança final de Dirty Dancing?",
+  "alternativas": [
+   "Hungry Eyes",
+   "(I've Had) The Time of My Life",
+   "She's Like the Wind",
+   "Be My Baby"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-cultura-pop-347",
+  "tipo": "multipla",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a bola de vôlei que vira amiga de Tom Hanks em Náufrago?",
+  "alternativas": [
+   "Spalding",
+   "Rocky",
+   "Wilson",
+   "Penny"
+  ],
+  "correta": 2
  }
 ]

@@ -980,5 +980,684 @@
   "afirmacao": "A clave de fá é usada para escrever notas agudas, como as do violino.",
   "verdadeiro": false,
   "explicacao": "A clave de sol é a das notas agudas. A clave de fá escreve as graves."
+ },
+ {
+  "id": "vf-musica-116",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O samba-enredo é o samba cantado por uma escola durante o desfile.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-117",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O forró nasceu no Sul do Brasil.",
+  "verdadeiro": false,
+  "explicacao": "O forró é um gênero nordestino."
+ },
+ {
+  "id": "vf-musica-118",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O sertanejo universitário surgiu nos anos 1950.",
+  "verdadeiro": false,
+  "explicacao": "Ele ganhou força nos anos 2000."
+ },
+ {
+  "id": "vf-musica-119",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "A pauta musical tem cinco linhas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-120",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O sustenido baixa a nota em meio tom.",
+  "verdadeiro": false,
+  "explicacao": "O sustenido sobe meio tom; quem baixa é o bemol."
+ },
+ {
+  "id": "vf-musica-121",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O violão tradicional tem seis cordas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-122",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O clarinete é um instrumento de palheta.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-123",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "A bossa nova mistura samba com jazz.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-124",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "A Jovem Guarda surgiu nos anos 1980.",
+  "verdadeiro": false,
+  "explicacao": "A Jovem Guarda surgiu nos anos 1960."
+ },
+ {
+  "id": "vf-musica-125",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O pandeiro e o tamborim são instrumentos de percussão.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-126",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O baião foi popularizado por Dominguinhos.",
+  "verdadeiro": false,
+  "explicacao": "Quem popularizou o baião foi Luiz Gonzaga."
+ },
+ {
+  "id": "vf-musica-127",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O acordeão é um instrumento de percussão.",
+  "verdadeiro": false,
+  "explicacao": "O acordeão é um instrumento de fole e palhetas."
+ },
+ {
+  "id": "vf-musica-128",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Chitãozinho e Xororó formam uma dupla de primos.",
+  "verdadeiro": false,
+  "explicacao": "Chitãozinho e Xororó são irmãos."
+ },
+ {
+  "id": "vf-musica-129",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Marília Mendonça nasceu no Rio Grande do Sul.",
+  "verdadeiro": false,
+  "explicacao": "Ela nasceu em Goianésia, em Goiás."
+ },
+ {
+  "id": "vf-musica-130",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O frevo é um ritmo típico do Rio Grande do Sul.",
+  "verdadeiro": false,
+  "explicacao": "O frevo é de Pernambuco."
+ },
+ {
+  "id": "vf-musica-131",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O primeiro Rock in Rio aconteceu em 1985.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-132",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Beethoven compôs apenas uma sinfonia.",
+  "verdadeiro": false,
+  "explicacao": "Beethoven compôs nove sinfonias."
+ },
+ {
+  "id": "vf-musica-133",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O Quebra-Nozes é um balé de Tchaikovsky.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-134",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Os Mutantes fizeram parte do movimento tropicalista.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-135",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Beth Carvalho era conhecida como a Madrinha do Forró.",
+  "verdadeiro": false,
+  "explicacao": "Beth Carvalho era a Madrinha do Samba."
+ },
+ {
+  "id": "vf-musica-136",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "A viola caipira é muito ligada à música sertaneja de raiz.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-137",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Roberto Frejat assumiu os vocais do Barão Vermelho depois da saída de Cazuza.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-138",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Chiquinha Gonzaga foi a primeira mulher a reger uma orquestra no Brasil.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-139",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "A harpa de concerto tem pedais para alterar a afinação das cordas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-140",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O cavaquinho tem seis cordas.",
+  "verdadeiro": false,
+  "explicacao": "O cavaquinho tem quatro cordas."
+ },
+ {
+  "id": "vf-musica-141",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O berimbau tem uma única corda de arame.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-142",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "As platinelas do pandeiro são feitas de madeira.",
+  "verdadeiro": false,
+  "explicacao": "As platinelas do pandeiro são pequenos discos de metal."
+ },
+ {
+  "id": "vf-musica-143",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "A sinfonia clássica costuma ter quatro movimentos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-144",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Chopin passou a vida inteira na Polônia.",
+  "verdadeiro": false,
+  "explicacao": "Chopin viveu muitos anos na França, em Paris."
+ },
+ {
+  "id": "vf-musica-145",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Bach foi um compositor do período romântico.",
+  "verdadeiro": false,
+  "explicacao": "Bach foi um compositor do período barroco."
+ },
+ {
+  "id": "vf-musica-146",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O andamento adagio é mais rápido que o presto.",
+  "verdadeiro": false,
+  "explicacao": "Adagio é lento; presto é muito rápido."
+ },
+ {
+  "id": "vf-musica-147",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Um tom é a menor distância entre duas notas no piano.",
+  "verdadeiro": false,
+  "explicacao": "A menor distância é o semitom; um tom tem dois semitons."
+ },
+ {
+  "id": "vf-musica-148",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O afoxé é um ritmo ligado ao candomblé.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-149",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O sanfoneiro Dominguinhos foi incentivado por Luiz Gonzaga no início da carreira.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-150",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O paraibano Sivuca ficou famoso tocando sanfona.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-151",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Os Titãs surgiram em Brasília.",
+  "verdadeiro": false,
+  "explicacao": "Os Titãs surgiram em São Paulo."
+ },
+ {
+  "id": "vf-musica-152",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Raul Seixas compôs várias músicas em parceria com Paulo Coelho.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-153",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Heitor Villa-Lobos nasceu em São Paulo.",
+  "verdadeiro": false,
+  "explicacao": "Villa-Lobos nasceu no Rio de Janeiro."
+ },
+ {
+  "id": "vf-musica-154",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "A flauta transversal é um instrumento de palheta.",
+  "verdadeiro": false,
+  "explicacao": "A flauta transversal não tem palheta; o som sai ao soprar no orifício."
+ },
+ {
+  "id": "vf-musica-155",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Lamartine Babo compôs hinos de vários clubes de futebol do Rio de Janeiro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-156",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O Queen se apresentou no primeiro Rock in Rio, em 1985.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-157",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Brian May, do Queen, construiu a própria guitarra, a Red Special, com o pai.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-158",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O funk carioca recebeu forte influência do miami bass, ritmo dos Estados Unidos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-159",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O BTS foi o primeiro grupo sul-coreano a liderar a Billboard Hot 100, com Dynamite.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-160",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Beyoncé é a artista com mais prêmios Grammy da história.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-161",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Elton John regravou Candle in the Wind, em 1997, em homenagem à princesa Diana.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-162",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Bernie Taupin é o parceiro letrista de Elton John.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-163",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Sérgio Mendes gravou Mas Que Nada com o grupo Brasil '66.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-164",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Ary Barroso, autor de Aquarela do Brasil, também foi locutor de futebol no rádio.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-165",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Vinicius de Moraes foi diplomata de carreira, além de poeta e compositor.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-166",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Michael Jackson era o irmão mais velho dos Jackson 5.",
+  "verdadeiro": false,
+  "explicacao": "Michael era o caçula do grupo; Jackie era o mais velho."
+ },
+ {
+  "id": "vf-musica-167",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Madonna nasceu em Nova York.",
+  "verdadeiro": false,
+  "explicacao": "Madonna nasceu em Bay City, no estado de Michigan."
+ },
+ {
+  "id": "vf-musica-168",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Kurt Cobain nasceu em Seattle.",
+  "verdadeiro": false,
+  "explicacao": "Cobain nasceu em Aberdeen, no estado de Washington."
+ },
+ {
+  "id": "vf-musica-169",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Freddie Mercury escreveu We Will Rock You.",
+  "verdadeiro": false,
+  "explicacao": "A música é de Brian May, guitarrista do Queen."
+ },
+ {
+  "id": "vf-musica-170",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "O Eurovision só aceita países da União Europeia.",
+  "verdadeiro": false,
+  "explicacao": "Participam também países de fora da UE, como Reino Unido, Ucrânia e Austrália."
+ },
+ {
+  "id": "vf-musica-171",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Beyoncé nasceu em Los Angeles.",
+  "verdadeiro": false,
+  "explicacao": "Beyoncé nasceu em Houston, no Texas."
+ },
+ {
+  "id": "vf-musica-172",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Whitney Houston compôs I Will Always Love You.",
+  "verdadeiro": false,
+  "explicacao": "A canção é de Dolly Parton; Whitney a levou ao sucesso mundial, em 1992."
+ },
+ {
+  "id": "vf-musica-173",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Freddie Mercury nasceu em Londres.",
+  "verdadeiro": false,
+  "explicacao": "Freddie nasceu em Zanzibar, hoje parte da Tanzânia."
+ },
+ {
+  "id": "vf-musica-174",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "afirmacao": "Michael Jackson nasceu em Los Angeles.",
+  "verdadeiro": false,
+  "explicacao": "Michael nasceu em Gary, no estado de Indiana."
+ },
+ {
+  "id": "vf-musica-175",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Os irmãos Liam e Noel Gallagher fizeram parte do Oasis.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-176",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Janet Jackson é irmã mais nova de Michael Jackson.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-177",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Gasolina, de Daddy Yankee, ajudou a popularizar o reggaeton no mundo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-178",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "A salsa tem forte influência da música cubana.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-179",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Let It Go, de Frozen, ganhou o Oscar de melhor canção original.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-180",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O CD chegou ao mercado nos anos 1980.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-181",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O nome ABBA vem das iniciais dos quatro integrantes do grupo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-182",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Bruno Mars nasceu no Havaí.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-183",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O Queen tinha quatro integrantes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-184",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Lady Gaga se chama Stefani Germanotta de nascimento.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-185",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "A banda Coldplay é do Reino Unido.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-musica-186",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O funk carioca nasceu em Salvador.",
+  "verdadeiro": false,
+  "explicacao": "O funk carioca surgiu no Rio de Janeiro."
+ },
+ {
+  "id": "vf-musica-187",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O grupo É o Tchan! é de Recife.",
+  "verdadeiro": false,
+  "explicacao": "O É o Tchan! surgiu em Salvador, na Bahia."
+ },
+ {
+  "id": "vf-musica-188",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O K-pop surgiu nos anos 1960.",
+  "verdadeiro": false,
+  "explicacao": "O K-pop se consolidou nos anos 1990."
+ },
+ {
+  "id": "vf-musica-189",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Um LP de vinil gira a 78 rotações por minuto.",
+  "verdadeiro": false,
+  "explicacao": "O LP gira a 33 rotações e um terço por minuto."
+ },
+ {
+  "id": "vf-musica-190",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O reggaeton nasceu na Argentina.",
+  "verdadeiro": false,
+  "explicacao": "O reggaeton se desenvolveu em Porto Rico e no Panamá."
+ },
+ {
+  "id": "vf-musica-191",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Os Beatles tinham cinco integrantes na formação clássica.",
+  "verdadeiro": false,
+  "explicacao": "Eram quatro: John, Paul, George e Ringo."
+ },
+ {
+  "id": "vf-musica-192",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "O festival Coachella acontece em Nova York.",
+  "verdadeiro": false,
+  "explicacao": "O Coachella acontece no deserto da Califórnia."
+ },
+ {
+  "id": "vf-musica-193",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Anitta nasceu em São Paulo.",
+  "verdadeiro": false,
+  "explicacao": "Anitta nasceu no Rio de Janeiro."
+ },
+ {
+  "id": "vf-musica-194",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Daniela Mercury nasceu em Recife.",
+  "verdadeiro": false,
+  "explicacao": "Daniela Mercury nasceu em Salvador."
+ },
+ {
+  "id": "vf-musica-195",
+  "tipo": "vf",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "afirmacao": "Shakira nasceu em Bogotá.",
+  "verdadeiro": false,
+  "explicacao": "Shakira nasceu em Barranquilla."
  }
 ]

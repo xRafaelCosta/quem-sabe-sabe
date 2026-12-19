@@ -1064,5 +1064,514 @@
   "dificuldade": "media",
   "afirmacao": "Fernanda Torres e Luiz Fernando Guimarães protagonizaram o seriado Os Normais.",
   "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-127",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Alfred Hitchcock ganhou o Oscar de melhor diretor por Psicose.",
+  "verdadeiro": false,
+  "explicacao": "Hitchcock foi indicado cinco vezes ao Oscar de direção, mas nunca ganhou."
+ },
+ {
+  "id": "vf-cultura-pop-128",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O Poderoso Chefão Parte II foi a primeira continuação a ganhar o Oscar de melhor filme.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-129",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Charles Chaplin ganhou o Oscar de melhor ator por O Grande Ditador.",
+  "verdadeiro": false,
+  "explicacao": "Foi indicado, mas perdeu; seus Oscars foram honorários e o de trilha de Luzes da Ribalta."
+ },
+ {
+  "id": "vf-cultura-pop-130",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "A novela Roque Santeiro foi proibida pela censura em 1975, antes de estrear.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-131",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Nenhum dos 11 Oscars de Titanic foi de atuação.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-132",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Vale Tudo, de 1988, descobre-se que Maria de Fátima matou Odete Roitman.",
+  "verdadeiro": false,
+  "explicacao": "A assassina revelada na versão de 1988 foi Leila."
+ },
+ {
+  "id": "vf-cultura-pop-133",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Walt Disney é a pessoa que mais ganhou Oscars na história.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-134",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Cidadão Kane ganhou o Oscar de melhor filme.",
+  "verdadeiro": false,
+  "explicacao": "Perdeu para Como Era Verde o Meu Vale; levou só o Oscar de roteiro original."
+ },
+ {
+  "id": "vf-cultura-pop-135",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "E o Vento Levou foi filmado em preto e branco.",
+  "verdadeiro": false,
+  "explicacao": "O filme de 1939 foi rodado em Technicolor."
+ },
+ {
+  "id": "vf-cultura-pop-136",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Audrey Hepburn ganhou o Oscar de melhor atriz por A Princesa e o Plebeu.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-137",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Tarcísio Meira foi casado com Regina Duarte.",
+  "verdadeiro": false,
+  "explicacao": "Tarcísio Meira foi casado com Glória Menezes."
+ },
+ {
+  "id": "vf-cultura-pop-138",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "A novela Terra Nostra retratava a imigração italiana no Brasil.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-139",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Kramer vs. Kramer ganhou o Oscar de melhor filme, com Dustin Hoffman e Meryl Streep premiados.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-140",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Meryl Streep ganhou o Oscar de melhor atriz por O Diabo Veste Prada.",
+  "verdadeiro": false,
+  "explicacao": "Foi indicada, mas o prêmio foi para Helen Mirren."
+ },
+ {
+  "id": "vf-cultura-pop-141",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Tom Hanks ganhou dois Oscars de melhor ator em anos seguidos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-142",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O ator Pedro Pascal nasceu no Chile.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-143",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "La Casa de Papel estreou na TV espanhola, no canal Antena 3, antes de ir para a Netflix.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-144",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Game of Thrones, Jon Snow é filho de Ned Stark.",
+  "verdadeiro": false,
+  "explicacao": "Jon é filho de Lyanna Stark e Rhaegar Targaryen; Ned é seu tio."
+ },
+ {
+  "id": "vf-cultura-pop-145",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Ricky Gervais criou a versão britânica de The Office.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-146",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O ator Steve Carell deixou The Office antes do fim da série.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-147",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "A primeira versão de A Grande Família estreou na Globo nos anos 1980.",
+  "verdadeiro": false,
+  "explicacao": "A primeira versão estreou em 1972; a mais recente começou em 2001."
+ },
+ {
+  "id": "vf-cultura-pop-148",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Bridgerton se passa na Londres dos anos 1920.",
+  "verdadeiro": false,
+  "explicacao": "A história se passa no início do século XIX, na época da Regência."
+ },
+ {
+  "id": "vf-cultura-pop-149",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O Gambito da Rainha é baseado em um livro de Stephen King.",
+  "verdadeiro": false,
+  "explicacao": "Baseia-se no romance de Walter Tevis."
+ },
+ {
+  "id": "vf-cultura-pop-150",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Em Friends, Phoebe tem uma irmã gêmea chamada Ursula.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-151",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Em Round 6, os guardas usam macacões cor-de-rosa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-152",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Em Friends, o sobrenome de Chandler é Tribbiani.",
+  "verdadeiro": false,
+  "explicacao": "Tribbiani é o sobrenome de Joey; o de Chandler é Bing."
+ },
+ {
+  "id": "vf-cultura-pop-153",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "A série Game of Thrones foi exibida pela Netflix.",
+  "verdadeiro": false,
+  "explicacao": "Foi exibida pela HBO."
+ },
+ {
+  "id": "vf-cultura-pop-154",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "A série Peaky Blinders se passa em Birmingham, na Inglaterra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-155",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Em Stranger Things, Eleven é filha de Joyce Byers.",
+  "verdadeiro": false,
+  "explicacao": "Joyce é mãe de Will e Jonathan; Eleven foi criada num laboratório."
+ },
+ {
+  "id": "vf-cultura-pop-156",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "A série The Last of Us, da HBO, é baseada em um jogo de videogame.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-157",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "O Sexto Sentido foi estrelado por Tom Cruise.",
+  "verdadeiro": false,
+  "explicacao": "O protagonista adulto é vivido por Bruce Willis."
+ },
+ {
+  "id": "vf-cultura-pop-158",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Central do Brasil foi indicado a cinco Oscars.",
+  "verdadeiro": false,
+  "explicacao": "Foram duas indicações: melhor atriz e melhor filme estrangeiro."
+ },
+ {
+  "id": "vf-cultura-pop-159",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O tubarão mecânico de Tubarão foi apelidado de Bruce em homenagem ao ator Roy Scheider.",
+  "verdadeiro": false,
+  "explicacao": "O apelido homenageia Bruce Ramer, advogado de Spielberg."
+ },
+ {
+  "id": "vf-cultura-pop-160",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Fernanda Torres é filha de Fernanda Montenegro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-161",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Gugu Liberato apresentou programas no SBT e também na Record.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-162",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "A Bruxa de Blair custou dezenas de milhões de dólares para ser produzido.",
+  "verdadeiro": false,
+  "explicacao": "Teve orçamento minúsculo e rendeu centenas de milhões de dólares."
+ },
+ {
+  "id": "vf-cultura-pop-163",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Corra!, de Jordan Peele, ganhou o Oscar de melhor roteiro original.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-164",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Carandiru, de Hector Babenco, é baseado em livro do médico Drauzio Varella.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-165",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Tropa de Elite 2, de 2010, superou Dona Flor e Seus Dois Maridos como maior bilheteria do cinema brasileiro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-166",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O Silêncio dos Inocentes ganhou os cinco principais Oscars: filme, direção, ator, atriz e roteiro adaptado.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-167",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "O Show do Milhão foi baseado em um formato de programa criado no Reino Unido.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-168",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "O filme O Iluminado foi dirigido por Alfred Hitchcock.",
+  "verdadeiro": false,
+  "explicacao": "Foi dirigido por Stanley Kubrick."
+ },
+ {
+  "id": "vf-cultura-pop-169",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Na cena do chuveiro de Psicose, a calda de chocolate foi usada no lugar do sangue.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-170",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O filme Pixote, de Hector Babenco, é baseado em um romance de Jorge Amado.",
+  "verdadeiro": false,
+  "explicacao": "Baseia-se em Infância dos Mortos, de José Louzeiro."
+ },
+ {
+  "id": "vf-cultura-pop-171",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "A Praça é Nossa é um programa humorístico exibido pela Record.",
+  "verdadeiro": false,
+  "explicacao": "O programa é exibido pelo SBT."
+ },
+ {
+  "id": "vf-cultura-pop-172",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Christopher Nolan ganhou seu primeiro Oscar de melhor diretor por Oppenheimer.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-173",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "A trilha de Coringa, de 2019, ganhou o Oscar e foi composta por uma mulher, Hildur Guðnadóttir.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-174",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Fernanda Torres ganhou o Oscar de melhor atriz por Ainda Estou Aqui.",
+  "verdadeiro": false,
+  "explicacao": "Ela ganhou o Globo de Ouro, mas o Oscar de melhor atriz foi para Mikey Madison, por Anora."
+ },
+ {
+  "id": "vf-cultura-pop-175",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Oppenheimer é baseado em um romance de ficção.",
+  "verdadeiro": false,
+  "explicacao": "O filme é baseado em uma biografia, Prometeu Americano, de Kai Bird e Martin Sherwin."
+ },
+ {
+  "id": "vf-cultura-pop-176",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Na trilha de Interestelar, Hans Zimmer usou um órgão de igreja.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-177",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Gladiador II, de 2024, foi dirigido por Ridley Scott, o mesmo diretor do primeiro filme.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-178",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "O filme Duna, de 2021, ganhou seis Oscars.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-179",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "afirmacao": "Top Gun: Maverick ganhou o Oscar de melhor filme.",
+  "verdadeiro": false,
+  "explicacao": "Foi indicado a melhor filme, mas levou apenas o Oscar de melhor som."
+ },
+ {
+  "id": "vf-cultura-pop-180",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Top Gun: Maverick estreou nos cinemas na década de 2010.",
+  "verdadeiro": false,
+  "explicacao": "Estreou em 2022, mais de 30 anos depois do primeiro Top Gun."
+ },
+ {
+  "id": "vf-cultura-pop-181",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Duna: Parte Dois estreou nos cinemas em 2022.",
+  "verdadeiro": false,
+  "explicacao": "Estreou em 2024. O primeiro Duna é de 2021."
+ },
+ {
+  "id": "vf-cultura-pop-182",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "No filme Barbie, de 2023, o Ken é interpretado por Ryan Reynolds.",
+  "verdadeiro": false,
+  "explicacao": "O Ken é interpretado por Ryan Gosling."
+ },
+ {
+  "id": "vf-cultura-pop-183",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Minha Mãe É uma Peça nasceu como uma peça de teatro de Paulo Gustavo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-184",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Se Eu Fosse Você 2 estreou nos cinemas em 2006.",
+  "verdadeiro": false,
+  "explicacao": "O primeiro filme é de 2006. A continuação estreou em 2009."
+ },
+ {
+  "id": "vf-cultura-pop-185",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Bradley Cooper dirigiu e atuou em Nasce uma Estrela, de 2018.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-cultura-pop-186",
+  "tipo": "vf",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "afirmacao": "Wicked, de 2024, foi dirigido por Greta Gerwig.",
+  "verdadeiro": false,
+  "explicacao": "O diretor de Wicked é Jon M. Chu. Greta Gerwig dirigiu Barbie."
  }
 ]

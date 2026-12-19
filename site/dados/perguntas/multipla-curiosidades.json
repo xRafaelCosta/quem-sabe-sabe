@@ -2339,5 +2339,1632 @@
     ],
     "correta": 3,
     "curiosidade": "Ela precisa ter só um banho de, no mínimo, seis gramas de ouro."
+  },
+  {
+    "id": "mc-curiosidades-168",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual escritor escocês criou Peter Pan, o menino que não queria crescer?",
+    "alternativas": [
+      "Lewis Carroll",
+      "J. M. Barrie",
+      "Roald Dahl",
+      "A. A. Milne"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-169",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual quadro foi vendido por cerca de 450 milhões de dólares em um leilão, em 2017?",
+    "alternativas": [
+      "Os Girassóis",
+      "O Grito",
+      "Salvator Mundi",
+      "Garoto com Cachimbo"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-170",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual é o museu mais visitado do mundo?",
+    "alternativas": [
+      "Louvre",
+      "Museu Britânico",
+      "Museu do Prado",
+      "Metropolitan"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-171",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é a estátua mais alta do mundo, com 182 metros, inaugurada em 2018?",
+    "alternativas": [
+      "Buda do Templo da Primavera",
+      "Cristo Redentor, no Brasil",
+      "Estátua da Liberdade, nos EUA",
+      "Estátua da Unidade, na Índia"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-172",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual deus grego do vinho e das festas equivale ao romano Baco?",
+    "alternativas": [
+      "Apolo",
+      "Hermes",
+      "Hefesto",
+      "Dionísio"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-173",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual era a altura de Robert Wadlow, o homem mais alto da história, segundo o Guinness?",
+    "alternativas": [
+      "2,72 m",
+      "2,54 m",
+      "2,89 m",
+      "3,05 m"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-174",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Os primeiros saltos altos foram usados por cavaleiros de qual povo?",
+    "alternativas": [
+      "Romanos",
+      "Egípcios",
+      "Persas",
+      "Vikings"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-175",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Em 1964, o estudante Randy Gardner ficou quantos dias sem dormir, em um recorde famoso?",
+    "alternativas": [
+      "Cinco dias",
+      "Onze dias",
+      "Oito dias",
+      "Quinze dias"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-176",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "De qual país veio o Cullinan, o maior diamante bruto já encontrado?",
+    "alternativas": [
+      "África do Sul",
+      "Brasil",
+      "Índia",
+      "Rússia"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-177",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual deus grego é o senhor do Sol, da música e da profecia?",
+    "alternativas": [
+      "Hermes",
+      "Apolo",
+      "Ares",
+      "Hefesto"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-178",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Em qual país surgiram os primeiros óculos, no fim do século 13?",
+    "alternativas": [
+      "Alemanha",
+      "Holanda",
+      "Itália",
+      "Inglaterra"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-179",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "A super cola foi descoberta, por acaso, em uma pesquisa para fazer o quê?",
+    "alternativas": [
+      "Lentes de óculos",
+      "Selantes para barcos",
+      "Embalagens de alimentos",
+      "Miras transparentes de armas"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-180",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é a moeda oficial do Marrocos?",
+    "alternativas": [
+      "Dirrã",
+      "Dinar",
+      "Rial",
+      "Libra"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-181",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual escritor americano criou Tom Sawyer e Huckleberry Finn?",
+    "alternativas": [
+      "Edgar Allan Poe",
+      "Mark Twain",
+      "Herman Melville",
+      "Jack London"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-182",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "O estetoscópio foi inventado, em 1816, por um médico de qual país?",
+    "alternativas": [
+      "Alemanha",
+      "Inglaterra",
+      "França",
+      "Itália"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-183",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "A expressão cair a ficha vem de qual aparelho?",
+    "alternativas": [
+      "Máquina de costura",
+      "Caixa registradora",
+      "Radiola",
+      "Telefone público"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-184",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual foi a idade de Jeanne Calment, a pessoa mais velha com idade comprovada?",
+    "alternativas": [
+      "115 anos",
+      "118 anos",
+      "126 anos",
+      "122 anos"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-185",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "A marca Nike leva o nome da deusa grega de qual coisa?",
+    "alternativas": [
+      "Sabedoria",
+      "Beleza",
+      "Vitória",
+      "Sorte"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-186",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual gigante de um olho só foi enganado por Ulisses na Odisseia?",
+    "alternativas": [
+      "Argos",
+      "Polifemo",
+      "Briareu",
+      "Anteu"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-187",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual escritor inglês criou Robinson Crusoé, em 1719?",
+    "alternativas": [
+      "Daniel Defoe",
+      "Jonathan Swift",
+      "Henry Fielding",
+      "Charles Dickens"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-188",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "O curativo Band-Aid foi criado por um funcionário para ajudar quem?",
+    "alternativas": [
+      "Os filhos, que ralavam os joelhos",
+      "Soldados feridos na guerra",
+      "A esposa, que se cortava na cozinha",
+      "Os colegas de fábrica"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-189",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é a maior pirâmide do mundo em volume?",
+    "alternativas": [
+      "Pirâmide de Cholula, no México",
+      "Grande Pirâmide de Gizé",
+      "Pirâmide do Sol, em Teotihuacán",
+      "Pirâmide de Kukulcán"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-190",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual monstro vivia no Labirinto de Creta, até ser morto por Teseu?",
+    "alternativas": [
+      "Quimera",
+      "Hidra",
+      "Cérbero",
+      "Minotauro"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-191",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "O fósforo de atrito foi inventado, por acaso, em 1826 por qual profissional?",
+    "alternativas": [
+      "Um padeiro",
+      "Um farmacêutico",
+      "Um ferreiro",
+      "Um relojoeiro"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-192",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual país, além do Vaticano, tem bandeira nacional quadrada?",
+    "alternativas": [
+      "Mônaco",
+      "Malta",
+      "Luxemburgo",
+      "Suíça"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-193",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Quem inventou o corretivo líquido, nos anos 1950?",
+    "alternativas": [
+      "Uma professora",
+      "Uma contadora",
+      "Uma secretária",
+      "Uma bibliotecária"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-194",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "A expressão presente de grego vem de qual episódio da mitologia?",
+    "alternativas": [
+      "O Cavalo de Troia",
+      "A caixa de Pandora",
+      "O fogo de Prometeu",
+      "A ira de Aquiles"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-195",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Quais irmãos alemães reuniram contos como Branca de Neve e Chapeuzinho Vermelho?",
+    "alternativas": [
+      "Irmãos Lumière",
+      "Irmãos Grimm",
+      "Irmãos Wright",
+      "Irmãos Montgolfier"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-196",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "O Frisbee surgiu de forminhas de qual alimento, vendidas em Connecticut?",
+    "alternativas": [
+      "Tortas",
+      "Pizzas",
+      "Pães",
+      "Biscoitos"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-197",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual deus grego é o mensageiro dos deuses, de sandálias aladas?",
+    "alternativas": [
+      "Apolo",
+      "Ares",
+      "Dionísio",
+      "Hermes"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-198",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "O cotonete nasceu quando um inventor viu a esposa fazendo o quê?",
+    "alternativas": [
+      "Costurar um botão com linha",
+      "Enrolar algodão em um palito",
+      "Passar maquiagem com pincel",
+      "Limpar a pia com uma escova"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-199",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual é a moeda oficial da Suécia?",
+    "alternativas": [
+      "Euro",
+      "Marco",
+      "Coroa sueca",
+      "Libra"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-200",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "A expressão jogar a toalha vem de qual esporte?",
+    "alternativas": [
+      "Tênis",
+      "Natação",
+      "Boxe",
+      "Judô"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-201",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "A expressão elefante branco vem do costume de qual antigo reino da Ásia?",
+    "alternativas": [
+      "Sião, atual Tailândia",
+      "Pérsia",
+      "Império Mongol",
+      "Japão dos xoguns"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-202",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual cavalo alado da mitologia grega nasceu do sangue da Medusa?",
+    "alternativas": [
+      "Sleipnir",
+      "Pégaso",
+      "Bucéfalo",
+      "Unicórnio"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-203",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual moeda tem o maior valor por unidade do mundo?",
+    "alternativas": [
+      "Libra esterlina",
+      "Franco suíço",
+      "Dólar americano",
+      "Dinar do Kuwait"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-204",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual escritor italiano criou o boneco de madeira Pinóquio?",
+    "alternativas": [
+      "Italo Calvino",
+      "Umberto Eco",
+      "Carlo Collodi",
+      "Giovanni Boccaccio"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-205",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual deusa grega da caça e da Lua era irmã gêmea de Apolo?",
+    "alternativas": [
+      "Hera",
+      "Deméter",
+      "Héstia",
+      "Ártemis"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-206",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Em 1911, qual quadro foi roubado do Louvre por um italiano que trabalhava no museu?",
+    "alternativas": [
+      "A Jangada da Medusa",
+      "Mona Lisa",
+      "A Liberdade Guiando o Povo",
+      "As Bodas de Caná"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-207",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual cientista aparece sob uma macieira no primeiro logotipo da Apple, de 1976?",
+    "alternativas": [
+      "Albert Einstein",
+      "Galileu Galilei",
+      "Isaac Newton",
+      "Charles Darwin"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-208",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Quanto a Nike pagou por seu famoso logotipo, o swoosh, a uma estudante, em 1971?",
+    "alternativas": [
+      "35 mil dólares",
+      "350 dólares",
+      "3,5 mil dólares",
+      "35 dólares"
+    ],
+    "correta": 3,
+    "curiosidade": "A estudante se chamava Carolyn Davidson."
+  },
+  {
+    "id": "mc-curiosidades-209",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Os quatro anéis do logotipo da Audi representam o quê?",
+    "alternativas": [
+      "Quatro empresas que se uniram",
+      "Quatro modelos clássicos",
+      "Quatro fundadores",
+      "Quatro continentes"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-210",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "O nome IKEA vem das iniciais do fundador e de quê?",
+    "alternativas": [
+      "Do nome de sua esposa",
+      "Da fazenda e da vila onde ele cresceu",
+      "De uma floresta sueca",
+      "De uma cidade alemã"
+    ],
+    "correta": 1,
+    "curiosidade": "Ingvar Kamprad, da fazenda Elmtaryd, em Agunnaryd."
+  },
+  {
+    "id": "mc-curiosidades-211",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "As Havaianas, lançadas em 1962, foram inspiradas em qual sandália japonesa?",
+    "alternativas": [
+      "Geta",
+      "Tabi",
+      "Zori",
+      "Waraji"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-212",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Como se chama o boneco branco, feito de pneus, mascote da Michelin?",
+    "alternativas": [
+      "Marshmallow",
+      "Michelinho",
+      "Pneumático",
+      "Bibendum"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-213",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Quem criou o símbolo de igual (=), em 1557, por achar que nada era mais igual que duas retas paralelas?",
+    "alternativas": [
+      "Robert Recorde",
+      "Isaac Newton",
+      "René Descartes",
+      "Leonhard Euler"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-214",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual matemático inglês usou o símbolo do infinito pela primeira vez, em 1655?",
+    "alternativas": [
+      "Isaac Newton",
+      "John Wallis",
+      "Blaise Pascal",
+      "Pierre de Fermat"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-215",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Antes de virar símbolo dos e-mails, a arroba era uma unidade de peso de quantos quilos, no Brasil?",
+    "alternativas": [
+      "Cerca de 5 quilos",
+      "Cerca de 25 quilos",
+      "Cerca de 15 quilos",
+      "Cerca de 50 quilos"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-216",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "O símbolo da paz, criado em 1958, nasceu para qual movimento?",
+    "alternativas": [
+      "Contra a pesca de baleias",
+      "Pelo voto feminino",
+      "Pelos direitos dos animais",
+      "Contra as armas nucleares"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-217",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "No Brasil, qual cor tem o fundo das placas de sinalização turística?",
+    "alternativas": [
+      "Marrom",
+      "Verde",
+      "Azul",
+      "Laranja"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-218",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "No Brasil, qual cor tem a placa dos veículos de aluguel, como táxis?",
+    "alternativas": [
+      "Azul",
+      "Vermelha",
+      "Verde",
+      "Preta"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-219",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual gás é liberado quando se mistura bicarbonato de sódio com vinagre?",
+    "alternativas": [
+      "Oxigênio",
+      "Hidrogênio",
+      "Gás carbônico",
+      "Nitrogênio"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-220",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual peça de roupa nasceu como casaco para soldados nas trincheiras da Primeira Guerra?",
+    "alternativas": [
+      "Blazer",
+      "Jaqueta bomber",
+      "Poncho",
+      "Trench coat"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-221",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual estilista britânica popularizou a minissaia nos anos 1960?",
+    "alternativas": [
+      "Mary Quant",
+      "Vivienne Westwood",
+      "Coco Chanel",
+      "Stella McCartney"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-222",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "O biquíni leva o nome de um atol do Pacífico que foi palco de quê?",
+    "alternativas": [
+      "Um naufrágio",
+      "Testes nucleares",
+      "Um filme famoso",
+      "Um concurso de beleza"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-223",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "O famoso chapéu panamá é originário de qual país?",
+    "alternativas": [
+      "Panamá",
+      "Cuba",
+      "Equador",
+      "México"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-224",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "O Dia do Trabalhador, 1º de maio, lembra uma greve ocorrida em qual cidade?",
+    "alternativas": [
+      "Londres",
+      "Paris",
+      "Nova York",
+      "Chicago"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-225",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Antes de se chamar agosto, o mês tinha qual nome latino, por ser o sexto do antigo calendário?",
+    "alternativas": [
+      "Sextilis",
+      "Setembris",
+      "Quintilis",
+      "Aprilis"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-226",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Entre quais letras do logotipo da FedEx fica escondida uma seta?",
+    "alternativas": [
+      "Entre o F e o e",
+      "Entre o E e o x",
+      "Entre o d e o E",
+      "Entre o e e o d"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-227",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual animal está escondido nas montanhas do logotipo da Toblerone, ligado à cidade de Berna?",
+    "alternativas": [
+      "Lobo",
+      "Águia",
+      "Urso",
+      "Cabra-montesa"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-228",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual é o desenho do logotipo da Shell?",
+    "alternativas": [
+      "Um sol",
+      "Uma estrela",
+      "Uma gota",
+      "Uma concha"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-229",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual estilista francesa popularizou o pretinho básico nos anos 1920?",
+    "alternativas": [
+      "Coco Chanel",
+      "Christian Dior",
+      "Yves Saint Laurent",
+      "Elsa Schiaparelli"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-230",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual país é o berço do kilt, a saia xadrez masculina?",
+    "alternativas": [
+      "Irlanda",
+      "Escócia",
+      "País de Gales",
+      "Inglaterra"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-231",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "O tênis All Star, da Converse, foi criado para qual esporte?",
+    "alternativas": [
+      "Futebol",
+      "Corrida",
+      "Basquete",
+      "Tênis"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-232",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual gás, mais leve que o ar, enche os balões de festa que fazem a voz ficar fina?",
+    "alternativas": [
+      "Oxigênio",
+      "Hidrogênio",
+      "Nitrogênio",
+      "Hélio"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-233",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual ácido dá o gosto azedo ao limão?",
+    "alternativas": [
+      "Ácido cítrico",
+      "Ácido acético",
+      "Ácido lático",
+      "Ácido sulfúrico"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-234",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual é o nome do açúcar comum, o de mesa, na química?",
+    "alternativas": [
+      "Glicose",
+      "Sacarose",
+      "Frutose",
+      "Lactose"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-235",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual é o formato da placa de trânsito Pare?",
+    "alternativas": [
+      "Círculo",
+      "Triângulo",
+      "Octógono",
+      "Losango"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-236",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual é a cor da faixa que separa pistas de sentidos opostos nas ruas brasileiras?",
+    "alternativas": [
+      "Branca",
+      "Vermelha",
+      "Azul",
+      "Amarela"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-237",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual animal é o símbolo da marca de roupas Lacoste?",
+    "alternativas": [
+      "Crocodilo",
+      "Leão",
+      "Cavalo",
+      "Águia"
+    ],
+    "correta": 0,
+    "curiosidade": "Seu fundador, René Lacoste, tinha esse apelido nas quadras de tênis."
+  },
+  {
+    "id": "mc-curiosidades-238",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "A seta do logotipo da Amazon liga quais letras?",
+    "alternativas": [
+      "A e M",
+      "A e Z",
+      "N e O",
+      "Z e A"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-239",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Em que dia se comemora o Dia dos Povos Indígenas no Brasil?",
+    "alternativas": [
+      "12 de outubro",
+      "22 de abril",
+      "19 de abril",
+      "20 de novembro"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-240",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Em que dia se comemora o Dia da Árvore no Brasil?",
+    "alternativas": [
+      "5 de junho",
+      "22 de abril",
+      "7 de setembro",
+      "21 de setembro"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-241",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Em que dia se comemora o Dia do Professor no Brasil?",
+    "alternativas": [
+      "15 de outubro",
+      "12 de outubro",
+      "11 de agosto",
+      "1º de maio"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-242",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual mês do ano tem o nome do imperador romano Augusto?",
+    "alternativas": [
+      "Julho",
+      "Agosto",
+      "Setembro",
+      "Maio"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-243",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Como se chama, em português, o símbolo $ usado para as moedas?",
+    "alternativas": [
+      "Arroba",
+      "Cerquilha",
+      "Cifrão",
+      "Asterisco"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-244",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual é a cor da luz do semáforo que manda reduzir a velocidade e ter atenção?",
+    "alternativas": [
+      "Verde",
+      "Vermelha",
+      "Branca",
+      "Amarela"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-245",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual presidente criou o 13º salário, em 1962?",
+    "alternativas": [
+      "Getúlio Vargas",
+      "Juscelino Kubitschek",
+      "Jânio Quadros",
+      "João Goulart"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-246",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual foi o primeiro cartão de crédito de uso geral, criado em 1950?",
+    "alternativas": [
+      "Visa",
+      "Mastercard",
+      "Diners Club",
+      "American Express"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-247",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Quem aparece na frente de todas as cédulas do real, no lugar de uma pessoa famosa?",
+    "alternativas": [
+      "Dom Pedro II",
+      "Santos Dumont",
+      "A efígie da República",
+      "A Princesa Isabel"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-248",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual animal aparece na cédula de 50 reais?",
+    "alternativas": [
+      "Onça-pintada",
+      "Garoupa",
+      "Lobo-guará",
+      "Mico-leão-dourado"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-249",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Em caso de sangramento no nariz, para onde se deve inclinar a cabeça?",
+    "alternativas": [
+      "Para a frente",
+      "Para trás",
+      "Para o lado",
+      "Para cima"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-250",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o ritmo recomendado das compressões na massagem cardíaca, por minuto?",
+    "alternativas": [
+      "40 a 60",
+      "60 a 80",
+      "100 a 120",
+      "140 a 160"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-251",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Em qual posição deve ficar uma pessoa inconsciente que respira normalmente?",
+    "alternativas": [
+      "Sentada",
+      "De barriga para cima",
+      "Em pé, apoiada",
+      "De lado, em posição lateral"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-252",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual cor identifica o fio terra nas instalações elétricas residenciais do Brasil?",
+    "alternativas": [
+      "Verde, ou verde e amarelo",
+      "Azul-claro",
+      "Vermelha",
+      "Preta"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-253",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Em um jantar formal, como se indica que a refeição terminou, usando os talheres?",
+    "alternativas": [
+      "Cruzados em X",
+      "Juntos no prato, lado a lado",
+      "Apoiados na mesa",
+      "Sobre o guardanapo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-254",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Na etiqueta, como se deve comer o pão do couvert?",
+    "alternativas": [
+      "Mordendo o pão inteiro",
+      "Partindo pedaços com as mãos",
+      "Cortando com a faca",
+      "Espetando com o garfo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-255",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "No Japão, qual expressão se diz antes de começar a comer?",
+    "alternativas": [
+      "Sayonara",
+      "Itadakimasu",
+      "Arigatô",
+      "Konnichiwa"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-256",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "No Japão, espetar os hashis em pé no arroz lembra o quê?",
+    "alternativas": [
+      "Um pedido de bis",
+      "Um convite para dançar",
+      "Um ritual funerário",
+      "Um sinal de fome"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-257",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o nome da festa de Ano-Novo da Escócia, celebrada com fogos e cantoria?",
+    "alternativas": [
+      "Samhain",
+      "Hogmanay",
+      "Beltane",
+      "Burns Night"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-258",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Em qual cidade acontece o Carnaval de Notting Hill, com raízes caribenhas?",
+    "alternativas": [
+      "Nova York",
+      "Miami",
+      "Toronto",
+      "Londres"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-259",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Como se chama a festa que marca o fim do Ramadã?",
+    "alternativas": [
+      "Id al-Adha",
+      "Hégira",
+      "Id al-Fitr",
+      "Mawlid"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-260",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Como se chama o pontinho decorativo na testa usado por muitas mulheres indianas?",
+    "alternativas": [
+      "Henna",
+      "Dupatta",
+      "Bindi",
+      "Sári"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-261",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual capital do Nordeste é chamada de Atenas Brasileira?",
+    "alternativas": [
+      "Recife",
+      "São Luís",
+      "Salvador",
+      "Teresina"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-262",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual capital brasileira é conhecida como a Cidade das Mangueiras?",
+    "alternativas": [
+      "Manaus",
+      "Porto Velho",
+      "Macapá",
+      "Belém"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-263",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Em qual país acontece o Festival Internacional de Gelo e Neve de Harbin, famoso por esculturas de gelo?",
+    "alternativas": [
+      "Japão",
+      "Canadá",
+      "China",
+      "Rússia"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-264",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Como se chama o Ano-Novo judaico?",
+    "alternativas": [
+      "Rosh Hashaná",
+      "Hanucá",
+      "Purim",
+      "Yom Kipur"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-265",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Qual capital brasileira é conhecida como a Cidade Verde?",
+    "alternativas": [
+      "Teresina",
+      "Rio Branco",
+      "Porto Velho",
+      "Boa Vista"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-266",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "dificil",
+    "pergunta": "Quem era o ministro da Fazenda quando foi criado o Plano Real?",
+    "alternativas": [
+      "Fernando Henrique Cardoso",
+      "Delfim Netto",
+      "Dilson Funaro",
+      "Mário Henrique Simonsen"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-267",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Em que ano foi lançado o Pix, o pagamento instantâneo do Banco Central?",
+    "alternativas": [
+      "2016",
+      "2020",
+      "2018",
+      "2022"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-268",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual índice do IBGE é a medida oficial da inflação no Brasil?",
+    "alternativas": [
+      "PIB",
+      "Selic",
+      "Ibovespa",
+      "IPCA"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-269",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Na bolsa de valores, qual animal simboliza o mercado em alta?",
+    "alternativas": [
+      "Urso",
+      "Leão",
+      "Lobo",
+      "Touro"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-270",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Quem aparece na nota de um dólar americano?",
+    "alternativas": [
+      "Abraham Lincoln",
+      "Benjamin Franklin",
+      "Thomas Jefferson",
+      "George Washington"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-271",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual é o número do SAMU, serviço de atendimento móvel de urgência?",
+    "alternativas": [
+      "190",
+      "191",
+      "192",
+      "193"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-272",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual manobra é usada para desengasgar uma pessoa adulta?",
+    "alternativas": [
+      "Epley",
+      "Heimlich",
+      "Valsalva",
+      "Kegel"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-273",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "O que fazer quando o óleo da panela pega fogo?",
+    "alternativas": [
+      "Abafar com a tampa",
+      "Jogar água",
+      "Soprar a chama",
+      "Mexer com a colher"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-274",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Para que serve o terceiro pino, redondo, dos plugues e tomadas?",
+    "alternativas": [
+      "Para o aterramento",
+      "Para economizar energia",
+      "Para aumentar a voltagem",
+      "Para fixar o plugue"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-275",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "O que se deve fazer primeiro em uma queimadura leve?",
+    "alternativas": [
+      "Passar pasta de dente",
+      "Passar manteiga",
+      "Estourar as bolhas",
+      "Resfriar em água corrente"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-276",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Em um jantar formal, de que lado do prato ficam as facas?",
+    "alternativas": [
+      "Esquerdo",
+      "Em cima",
+      "Atrás",
+      "Direito"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-curiosidades-277",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "O que os japoneses fazem no hanami, na primavera?",
+    "alternativas": [
+      "Observam as cerejeiras em flor",
+      "Soltam lanternas",
+      "Dançam com leques",
+      "Pescam na neve"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-278",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Em qual país nasceu a tradição de comer doze uvas à meia-noite do Ano-Novo?",
+    "alternativas": [
+      "Espanha",
+      "Itália",
+      "Grécia",
+      "França"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-curiosidades-279",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Como também é chamado o Ano-Novo chinês?",
+    "alternativas": [
+      "Festival da Lua",
+      "Festival da Primavera",
+      "Festival do Dragão",
+      "Festival dos Mortos"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-280",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Como se chama a arte japonesa de arranjar flores?",
+    "alternativas": [
+      "Origami",
+      "Haicai",
+      "Ikebana",
+      "Sumi-e"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-curiosidades-281",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual bebida é oferecida aos visitantes como sinal de hospitalidade no Marrocos?",
+    "alternativas": [
+      "Suco de laranja",
+      "Chá de menta",
+      "Leite de camelo",
+      "Água de coco"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-282",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Qual país é famoso pelo sigilo de suas contas bancárias numeradas?",
+    "alternativas": [
+      "Dinamarca",
+      "Suíça",
+      "Canadá",
+      "Japão"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-curiosidades-283",
+    "tipo": "multipla",
+    "categoria": "curiosidades",
+    "dificuldade": "media",
+    "pergunta": "Como se chama a taxa de 10% cobrada em restaurantes, que costuma ir para os garçons?",
+    "alternativas": [
+      "Couvert",
+      "Consumação mínima",
+      "Taxa de serviço",
+      "Cover artístico"
+    ],
+    "correta": 2
   }
 ]

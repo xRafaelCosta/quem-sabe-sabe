@@ -4,6 +4,34 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-19',
+    titulo: 'Atualização: quase 2.000 perguntas novas',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Quase 2.000 perguntas novas, todas com a voz do apresentador',
+          'Conhecimentos gerais, Música, Comida, Bíblia, Videogames, Língua portuguesa, Animais e Filmes, séries, desenhos e animes ganharam perguntas em todos os níveis',
+          'Brasil, mundo e história: mais perguntas sobre Idade Média, Grandes Navegações, geografia do mundo, cidades brasileiras e folclore',
+        ],
+      },
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Partidas mais desafiadoras: em quase todos os temas, cada partida mistura cerca de 25% de perguntas fáceis, 40% médias e 35% difíceis',
+          'Menos perguntas repetidas de uma partida para outra',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Correções em algumas perguntas e alternativas',
+          'A tela da TV fica acordada por mais tempo durante o jogo',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-18',
     titulo: 'Atualização de dezembro',
     secoes: [

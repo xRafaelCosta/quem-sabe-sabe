@@ -2941,5 +2941,1825 @@
    "Altamont"
   ],
   "correta": 0
+ },
+ {
+  "id": "mc-musica-211",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Quem compôs Águas de Março, uma das canções mais famosas da MPB?",
+  "alternativas": [
+   "Tom Jobim",
+   "Chico Buarque",
+   "Vinicius de Moraes",
+   "Toquinho"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-212",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual canção de Chico Buarque dividiu o 1º lugar com Disparada no festival da Record, em 1966?",
+  "alternativas": [
+   "Carolina",
+   "Pedro Pedreiro",
+   "Olê, Olá",
+   "A Banda"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-213",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cantora venceu o 1º Festival de MPB da TV Excelsior, em 1965, com Arrastão?",
+  "alternativas": [
+   "Nara Leão",
+   "Maria Bethânia",
+   "Elis Regina",
+   "Gal Costa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-214",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual canção de Geraldo Vandré, de 1968, virou hino contra a ditadura?",
+  "alternativas": [
+   "Disparada",
+   "Pra Não Dizer que Não Falei das Flores",
+   "Apesar de Você",
+   "Alegria, Alegria"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-215",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual canção de Tom Jobim e Chico Buarque venceu o Festival Internacional da Canção, em 1968?",
+  "alternativas": [
+   "Carolina",
+   "Sabiá",
+   "Retrato em Branco e Preto",
+   "Gente Humilde"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-216",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantor baiano compôs Sampa, homenagem à cidade de São Paulo?",
+  "alternativas": [
+   "Caetano Veloso",
+   "Gilberto Gil",
+   "Jorge Ben Jor",
+   "Chico Buarque"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-217",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantor e compositor mineiro é autor de Travessia e Maria, Maria?",
+  "alternativas": [
+   "Lô Borges",
+   "Fagner",
+   "Djavan",
+   "Milton Nascimento"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-218",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Quem escreveu a letra de Chega de Saudade, música de Tom Jobim?",
+  "alternativas": [
+   "Newton Mendonça",
+   "Carlos Lyra",
+   "Vinicius de Moraes",
+   "Ronaldo Bôscoli"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-219",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual saxofonista americano gravou com João Gilberto o álbum Getz/Gilberto, de 1964?",
+  "alternativas": [
+   "John Coltrane",
+   "Charlie Parker",
+   "Stan Getz",
+   "Dexter Gordon"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-220",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem foi o parceiro de Tom Jobim em Desafinado e Samba de Uma Nota Só?",
+  "alternativas": [
+   "Carlos Lyra",
+   "Newton Mendonça",
+   "Roberto Menescal",
+   "Baden Powell"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-221",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Quem compôs Carinhoso, um dos choros mais gravados do Brasil?",
+  "alternativas": [
+   "Pixinguinha",
+   "Jacob do Bandolim",
+   "Ernesto Nazareth",
+   "Waldir Azevedo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-222",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual instrumento Pixinguinha tocava no início da carreira?",
+  "alternativas": [
+   "Violão",
+   "Trombone",
+   "Piano",
+   "Flauta"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-223",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem compôs o choro Noites Cariocas, um clássico do bandolim?",
+  "alternativas": [
+   "Waldir Azevedo",
+   "Pixinguinha",
+   "Zequinha de Abreu",
+   "Jacob do Bandolim"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-224",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual escola de samba do Rio é a maior campeã do carnaval carioca?",
+  "alternativas": [
+   "Mangueira",
+   "Salgueiro",
+   "Portela",
+   "Beija-Flor"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-225",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual escola de samba carioca tem as cores verde e rosa?",
+  "alternativas": [
+   "Império Serrano",
+   "Mangueira",
+   "Unidos da Tijuca",
+   "Vila Isabel"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-226",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem compôs As Rosas Não Falam e O Mundo É um Moinho?",
+  "alternativas": [
+   "Cartola",
+   "Nelson Cavaquinho",
+   "Noel Rosa",
+   "Paulinho da Viola"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-227",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual sambista gravou o sucesso Deixa a Vida Me Levar?",
+  "alternativas": [
+   "Zeca Pagodinho",
+   "Martinho da Vila",
+   "Arlindo Cruz",
+   "Jorge Aragão"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-228",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Dona Ivone Lara foi a primeira mulher a assinar um samba-enredo em qual escola?",
+  "alternativas": [
+   "Portela",
+   "Mangueira",
+   "Salgueiro",
+   "Império Serrano"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-229",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual sambista de Vila Isabel compôs Casa de Bamba e Canta Canta, Minha Gente?",
+  "alternativas": [
+   "Paulinho da Viola",
+   "Zeca Pagodinho",
+   "Martinho da Vila",
+   "Nelson Cavaquinho"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-230",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual instrumento de samba é feito de um tubo com ranhuras raspadas por uma vareta?",
+  "alternativas": [
+   "Tamborim",
+   "Reco-reco",
+   "Cuíca",
+   "Pandeiro"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-231",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dupla sertaneja, formada por irmãos goianos, cantou Pense em Mim?",
+  "alternativas": [
+   "Zezé Di Camargo e Luciano",
+   "Leandro e Leonardo",
+   "Chitãozinho e Xororó",
+   "João Paulo e Daniel"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-232",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantor deu voz a O Menino da Porteira, sucesso de 1973?",
+  "alternativas": [
+   "Sérgio Reis",
+   "Almir Sater",
+   "Rolando Boldrin",
+   "Inezita Barroso"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-233",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantora, morta em 2021, era chamada de Rainha da Sofrência?",
+  "alternativas": [
+   "Maiara",
+   "Naiara Azevedo",
+   "Simone",
+   "Marília Mendonça"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-234",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dupla caipira gravou o clássico Chico Mulato?",
+  "alternativas": [
+   "Vieira e Vieirinha",
+   "Cascatinha e Inhana",
+   "Tonico e Tinoco",
+   "Pedro Bento e Zé da Estrada"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-235",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "De qual estado é a cantora de forró Elba Ramalho?",
+  "alternativas": [
+   "Pernambuco",
+   "Ceará",
+   "Paraíba",
+   "Bahia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-236",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual parceiro de Luiz Gonzaga compôs Vozes da Seca e Xote das Meninas?",
+  "alternativas": [
+   "Humberto Teixeira",
+   "Zé Dantas",
+   "Dominguinhos",
+   "Gonzaguinha"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-237",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual banda de Renato Russo gravou Tempo Perdido e Eduardo e Mônica?",
+  "alternativas": [
+   "Legião Urbana",
+   "Capital Inicial",
+   "Plebe Rude",
+   "Barão Vermelho"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-238",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual banda gaúcha lançou Infinita Highway e Alívio Imediato?",
+  "alternativas": [
+   "Nenhum de Nós",
+   "Os Cascavelletes",
+   "Cidadão Quem",
+   "Engenheiros do Hawaii"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-239",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual banda gaúcha gravou o sucesso Camila, Camila?",
+  "alternativas": [
+   "Engenheiros do Hawaii",
+   "Replicantes",
+   "Papas da Língua",
+   "Nenhum de Nós"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-240",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem é o vocalista do Ultraje a Rigor, de Inútil e Nós Vamos Invadir Sua Praia?",
+  "alternativas": [
+   "Evandro Mesquita",
+   "Supla",
+   "Roger Moreira",
+   "Edgard Scandurra"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-241",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantor lançou, em 1985, o sucesso Exagerado?",
+  "alternativas": [
+   "Renato Russo",
+   "Cazuza",
+   "Lobão",
+   "Léo Jaime"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-242",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual banda paulista, com Paulo Ricardo, lançou Rádio Pirata ao Vivo, em 1986?",
+  "alternativas": [
+   "RPM",
+   "Ultraje a Rigor",
+   "Kid Abelha",
+   "Titãs"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-243",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual integrante da Legião Urbana tem o mesmo sobrenome do compositor Villa-Lobos?",
+  "alternativas": [
+   "Dado Villa-Lobos",
+   "Marcelo Bonfá",
+   "Renato Rocha",
+   "Eduardo Dussek"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-244",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual banda de Brasília mistura rock e forró em Mulher de Fases?",
+  "alternativas": [
+   "Plebe Rude",
+   "Little Quail",
+   "Maskavo",
+   "Raimundos"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-245",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual banda brasiliense gravou Até Quando Esperar?",
+  "alternativas": [
+   "Capital Inicial",
+   "Legião Urbana",
+   "Plebe Rude",
+   "Aborto Elétrico"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-246",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o instrumento de madeira de som mais agudo da orquestra?",
+  "alternativas": [
+   "Flauta transversal",
+   "Flautim",
+   "Oboé",
+   "Clarinete"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-247",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual instrumento Mozart chamou de rei dos instrumentos?",
+  "alternativas": [
+   "Piano",
+   "Órgão",
+   "Violino",
+   "Cravo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-248",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual instrumento é símbolo da Escócia?",
+  "alternativas": [
+   "Gaita de foles",
+   "Harpa",
+   "Acordeão",
+   "Bandolim"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-249",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "O ukulele havaiano descende de qual instrumento trazido por portugueses?",
+  "alternativas": [
+   "Bandolim",
+   "Viola caipira",
+   "Banjo",
+   "Cavaquinho"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-250",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual figura musical vale dois tempos em um compasso 4/4?",
+  "alternativas": [
+   "Semínima",
+   "Semibreve",
+   "Mínima",
+   "Colcheia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-251",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual sinal na partitura aumenta a nota em meio tom?",
+  "alternativas": [
+   "Bemol",
+   "Bequadro",
+   "Sustenido",
+   "Fermata"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-252",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Quantos tempos dura uma semibreve em um compasso 4/4?",
+  "alternativas": [
+   "Dois",
+   "Quatro",
+   "Um",
+   "Oito"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-253",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Na partitura, o que significa a indicação ritardando?",
+  "alternativas": [
+   "Diminuir gradualmente a velocidade",
+   "Aumentar gradualmente o volume",
+   "Repetir o trecho",
+   "Tocar sem pausas"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-254",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "O que significa crescendo na partitura?",
+  "alternativas": [
+   "Diminuir a velocidade",
+   "Tocar mais agudo",
+   "Repetir o trecho",
+   "Aumentar gradualmente a intensidade"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-255",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Quais são as notas do acorde de Lá menor?",
+  "alternativas": [
+   "Lá, Dó sustenido e Mi",
+   "Lá, Ré e Mi",
+   "Lá, Dó e Fá",
+   "Lá, Dó e Mi"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-256",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Quantas notas tem a escala pentatônica?",
+  "alternativas": [
+   "Quatro",
+   "Seis",
+   "Cinco",
+   "Sete"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-257",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual clave é usada tradicionalmente na música escrita para a viola de orquestra?",
+  "alternativas": [
+   "Clave de sol",
+   "Clave de dó",
+   "Clave de fá",
+   "Clave neutra"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-258",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Na partitura, o que indica o termo staccato?",
+  "alternativas": [
+   "Notas curtas e destacadas",
+   "Notas ligadas e suaves",
+   "Andamento muito lento",
+   "Volume muito baixo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-259",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o intervalo entre as notas Dó e Sol?",
+  "alternativas": [
+   "Quinta justa",
+   "Terça maior",
+   "Quarta justa",
+   "Sexta maior"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-260",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual figura musical vale metade de uma semínima?",
+  "alternativas": [
+   "Mínima",
+   "Semicolcheia",
+   "Fusa",
+   "Colcheia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-261",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual sinal liga duas notas iguais e soma as suas durações?",
+  "alternativas": [
+   "Fermata",
+   "Staccato",
+   "Ligadura",
+   "Bequadro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-262",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Quem compôs Eine kleine Nachtmusik?",
+  "alternativas": [
+   "Haydn",
+   "Mozart",
+   "Beethoven",
+   "Schubert"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-263",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual compositor brasileiro escreveu O Trenzinho do Caipira?",
+  "alternativas": [
+   "Carlos Gomes",
+   "Villa-Lobos",
+   "Camargo Guarnieri",
+   "Alberto Nepomuceno"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-264",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual teatro italiano estreou O Guarani, de Carlos Gomes, em 1870?",
+  "alternativas": [
+   "La Scala, de Milão",
+   "San Carlo, de Nápoles",
+   "La Fenice, de Veneza",
+   "Teatro Regio, de Turim"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-265",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor francês escreveu as Gymnopédies para piano?",
+  "alternativas": [
+   "Claude Debussy",
+   "Maurice Ravel",
+   "Gabriel Fauré",
+   "Erik Satie"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-266",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor austríaco escreveu a Sinfonia Inacabada?",
+  "alternativas": [
+   "Mozart",
+   "Brahms",
+   "Schubert",
+   "Mendelssohn"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-267",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem compôs O Voo do Besouro, peça de ritmo veloz para orquestra?",
+  "alternativas": [
+   "Tchaikovsky",
+   "Borodin",
+   "Rimsky-Korsakov",
+   "Rachmaninoff"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-268",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual violinista italiano virou lenda por virtuosismo, com fama de pacto com o diabo?",
+  "alternativas": [
+   "Vivaldi",
+   "Paganini",
+   "Corelli",
+   "Tartini"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-269",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual compositor americano escreveu Rhapsody in Blue?",
+  "alternativas": [
+   "George Gershwin",
+   "Leonard Bernstein",
+   "Aaron Copland",
+   "Cole Porter"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-270",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Quem compôs a Marcha Nupcial de O Sonho de uma Noite de Verão, tocada em casamentos?",
+  "alternativas": [
+   "Chopin",
+   "Schumann",
+   "Brahms",
+   "Mendelssohn"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-271",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor francês escreveu a Sinfonia Fantástica?",
+  "alternativas": [
+   "Camille Saint-Saëns",
+   "Georges Bizet",
+   "Claude Debussy",
+   "Hector Berlioz"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-272",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor barroco escreveu a Paixão segundo São Mateus?",
+  "alternativas": [
+   "Handel",
+   "Vivaldi",
+   "Bach",
+   "Monteverdi"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-273",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantora baiana gravou Baby e Festa do Interior?",
+  "alternativas": [
+   "Maria Bethânia",
+   "Gal Costa",
+   "Rita Lee",
+   "Marisa Monte"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-274",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantora mineira, da Portela, ficou famosa com Conto de Areia?",
+  "alternativas": [
+   "Clara Nunes",
+   "Beth Carvalho",
+   "Alcione",
+   "Elza Soares"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-275",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual compositor é o autor do célebre Canon em Ré maior?",
+  "alternativas": [
+   "Pachelbel",
+   "Bach",
+   "Vivaldi",
+   "Handel"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-276",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem compôs o choro Tico-Tico no Fubá?",
+  "alternativas": [
+   "Ernesto Nazareth",
+   "Waldir Azevedo",
+   "Pixinguinha",
+   "Zequinha de Abreu"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-277",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual álbum de Michael Jackson, de 1979, antecedeu Thriller?",
+  "alternativas": [
+   "Off the Wall",
+   "HIStory",
+   "Bad",
+   "Dangerous"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-278",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual música Michael Jackson mostrou o moonwalk pela primeira vez na TV, em 1983?",
+  "alternativas": [
+   "Smooth Criminal",
+   "Billie Jean",
+   "Beat It",
+   "Thriller"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-279",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Onde os Beatles fizeram seu último show público, em 1969?",
+  "alternativas": [
+   "No Shea Stadium, em Nova York",
+   "No Royal Albert Hall",
+   "No telhado da Apple, em Londres",
+   "No Cavern Club, em Liverpool"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-280",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dupla gravou o Rap da Felicidade, com o verso \"eu só quero é ser feliz\"?",
+  "alternativas": [
+   "Pepê e Neném",
+   "Claudinho e Buchecha",
+   "Tati e Marcinho",
+   "Cidinho e Doca"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-281",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual grupo, nascido no bloco Cacique de Ramos, renovou o samba com banjo e tantã nos anos 1970?",
+  "alternativas": [
+   "Fundo de Quintal",
+   "Exaltasamba",
+   "Raça Negra",
+   "Grupo Revelação"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-282",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem fundou a Timbalada, grupo de percussão de Salvador, em 1991?",
+  "alternativas": [
+   "Netinho",
+   "Carlinhos Brown",
+   "Bell Marques",
+   "Gilberto Gil"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-283",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cantora gospel lançou o sucesso Lugar Secreto, em 2018?",
+  "alternativas": [
+   "Aline Barros",
+   "Damares",
+   "Gabriela Rocha",
+   "Bruna Karla"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-284",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cantor gospel lançou o álbum e a canção Galileu?",
+  "alternativas": [
+   "Anderson Freire",
+   "Leonardo Gonçalves",
+   "Thalles Roberto",
+   "Fernandinho"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-285",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cantor de tango argentino morreu em um acidente aéreo em Medellín, em 1935?",
+  "alternativas": [
+   "Carlos Gardel",
+   "Julio Sosa",
+   "Carlos Di Sarli",
+   "Aníbal Troilo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-286",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual bandoneonista argentino criou o tango nuevo, que mistura tango, jazz e música erudita?",
+  "alternativas": [
+   "Aníbal Troilo",
+   "Astor Piazzolla",
+   "Osvaldo Pugliese",
+   "Carlos Gardel"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-287",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dupla espanhola gravou Macarena, sucesso mundial de 1996?",
+  "alternativas": [
+   "Los Lobos",
+   "Los Bravos",
+   "Los del Río",
+   "Gipsy Kings"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-288",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor fez a trilha de Psicose, com violinos estridentes na cena do chuveiro?",
+  "alternativas": [
+   "John Williams",
+   "Henry Mancini",
+   "Max Steiner",
+   "Bernard Herrmann"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-289",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor grego fez a trilha de Carruagens de Fogo, premiada com o Oscar?",
+  "alternativas": [
+   "Vangelis",
+   "Mikis Theodorakis",
+   "Yanni",
+   "Hans Zimmer"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-290",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual grupo cantou Dancin' Days, tema da novela de 1978?",
+  "alternativas": [
+   "Os Mutantes",
+   "As Frenéticas",
+   "Rádio Táxi",
+   "Secos & Molhados"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-291",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país venceu o Eurovision de 2006 com a banda de monstros Lordi?",
+  "alternativas": [
+   "Noruega",
+   "Islândia",
+   "Finlândia",
+   "Suécia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-292",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem compôs a música do Hino da Independência, \"Já podeis da pátria filhos\"?",
+  "alternativas": [
+   "Carlos Gomes",
+   "José Maurício Nunes Garcia",
+   "Francisco Manuel da Silva",
+   "Dom Pedro I"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-293",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual tambor grave é a base da batida do maracatu pernambucano?",
+  "alternativas": [
+   "Alfaia",
+   "Zabumba",
+   "Surdo",
+   "Pandeirão"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-294",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual dupla de rock de Detroit lançou Seven Nation Army?",
+  "alternativas": [
+   "The Strokes",
+   "The White Stripes",
+   "The Black Keys",
+   "Kings of Leon"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-295",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade nasceu Madonna?",
+  "alternativas": [
+   "Detroit",
+   "Chicago",
+   "Bay City, em Michigan",
+   "Nova York"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-296",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual integrante do Queen compôs Another One Bites the Dust?",
+  "alternativas": [
+   "Freddie Mercury",
+   "Brian May",
+   "Roger Taylor",
+   "John Deacon"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-297",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual Beatle compôs Here Comes the Sun e Something?",
+  "alternativas": [
+   "George Harrison",
+   "John Lennon",
+   "Paul McCartney",
+   "Ringo Starr"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-298",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país venceu o Eurovision de 2014 com Conchita Wurst?",
+  "alternativas": [
+   "Suécia",
+   "Áustria",
+   "Alemanha",
+   "Dinamarca"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-299",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual banda lançou o álbum MTV Unplugged in New York, após a morte do vocalista?",
+  "alternativas": [
+   "Soundgarden",
+   "Pearl Jam",
+   "Nirvana",
+   "Stone Temple Pilots"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-300",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome oficial do fã-clube do BTS?",
+  "alternativas": [
+   "Blink",
+   "Carat",
+   "Once",
+   "ARMY"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-301",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade americana a gravadora Fania fez da salsa um fenômeno, nos anos 1970?",
+  "alternativas": [
+   "Nova York",
+   "Miami",
+   "Houston",
+   "Los Angeles"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-302",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual banda sueca gravou It Must Have Been Love, tema de Uma Linda Mulher?",
+  "alternativas": [
+   "ABBA",
+   "Roxette",
+   "Ace of Base",
+   "Europe"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-303",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu o curta-metragem Bad, de Michael Jackson, em 1987?",
+  "alternativas": [
+   "Steven Spielberg",
+   "Tim Burton",
+   "Martin Scorsese",
+   "Francis Ford Coppola"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-304",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cantor gospel é autor do sucesso Raridade?",
+  "alternativas": [
+   "Thalles Roberto",
+   "Eli Soares",
+   "Kleber Lucas",
+   "Anderson Freire"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-305",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Quem foi o empresário que levou os Beatles ao sucesso, até sua morte em 1967?",
+  "alternativas": [
+   "Brian Epstein",
+   "Allan Williams",
+   "George Martin",
+   "Colonel Parker"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-306",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "pergunta": "Qual DJ sueco é o autor de Levels e Wake Me Up?",
+  "alternativas": [
+   "Martin Garrix",
+   "Avicii",
+   "Calvin Harris",
+   "David Guetta"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-307",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual álbum dos Beatles, de 1967, tem uma capa cheia de personalidades?",
+  "alternativas": [
+   "Revolver",
+   "Rubber Soul",
+   "Sgt. Pepper's Lonely Hearts Club Band",
+   "Let It Be"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-308",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantor gravou Under Pressure com o Queen?",
+  "alternativas": [
+   "Elton John",
+   "Rod Stewart",
+   "Mick Jagger",
+   "David Bowie"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-309",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Quem era o baterista do Queen?",
+  "alternativas": [
+   "Roger Taylor",
+   "Nick Mason",
+   "Brian May",
+   "John Deacon"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-310",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Em qual estádio de Londres o Queen brilhou no Live Aid, em 1985?",
+  "alternativas": [
+   "Emirates",
+   "Wembley",
+   "Stamford Bridge",
+   "Twickenham"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-311",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantora lançou Hips Don't Lie, em 2006?",
+  "alternativas": [
+   "Rihanna",
+   "Jennifer Lopez",
+   "Shakira",
+   "Beyoncé"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-312",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantora gravou Umbrella, em 2007, com Jay-Z?",
+  "alternativas": [
+   "Nelly Furtado",
+   "Ciara",
+   "Beyoncé",
+   "Rihanna"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-313",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantora fez a Eras Tour, uma das turnês mais lucrativas da história?",
+  "alternativas": [
+   "Taylor Swift",
+   "Dua Lipa",
+   "Beyoncé",
+   "Adele"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-314",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantor porto-riquenho lançou Gasolina, símbolo do reggaeton?",
+  "alternativas": [
+   "Luis Fonsi",
+   "Daddy Yankee",
+   "Don Omar",
+   "J Balvin"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-315",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantor porto-riquenho lançou o álbum Un Verano Sin Ti, em 2022?",
+  "alternativas": [
+   "Daddy Yankee",
+   "J Balvin",
+   "Bad Bunny",
+   "Maluma"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-316",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual grupo feminino de K-pop lançou DDU-DU DDU-DU?",
+  "alternativas": [
+   "Twice",
+   "Girls' Generation",
+   "Red Velvet",
+   "BLACKPINK"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-317",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "De qual país é o merengue, ritmo dançante do Caribe?",
+  "alternativas": [
+   "República Dominicana",
+   "Cuba",
+   "Porto Rico",
+   "Colômbia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-318",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "De qual país é o Buena Vista Social Club, famoso pelos boleros e sons tradicionais?",
+  "alternativas": [
+   "México",
+   "Cuba",
+   "Porto Rico",
+   "Espanha"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-319",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantora gravou I Will Always Love You no filme O Guarda-Costas?",
+  "alternativas": [
+   "Céline Dion",
+   "Diana Ross",
+   "Whitney Houston",
+   "Mariah Carey"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-320",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual banda gravou Eye of the Tiger, tema de Rocky III?",
+  "alternativas": [
+   "Journey",
+   "Bon Jovi",
+   "Foreigner",
+   "Survivor"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-321",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual rapper venceu o Oscar de melhor canção por Lose Yourself?",
+  "alternativas": [
+   "Eminem",
+   "Snoop Dogg",
+   "Jay-Z",
+   "50 Cent"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-322",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade europeia o Rock in Rio chegou em 2004?",
+  "alternativas": [
+   "Paris",
+   "Lisboa",
+   "Londres",
+   "Madri"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-323",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual festival de música acontece todo ano no deserto da Califórnia?",
+  "alternativas": [
+   "Lollapalooza",
+   "Glastonbury",
+   "Coachella",
+   "Tomorrowland"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-324",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual é o formato da estatueta entregue aos vencedores do Grammy?",
+  "alternativas": [
+   "Microfone",
+   "Estrela",
+   "Disco de ouro",
+   "Gramofone"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-325",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual grupo baiano lançou Segura o Tchan nos anos 1990?",
+  "alternativas": [
+   "É o Tchan",
+   "Banda Eva",
+   "Asa de Águia",
+   "Companhia do Pagode"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-326",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantora baiana lançou O Canto da Cidade, em 1992?",
+  "alternativas": [
+   "Claudia Leitte",
+   "Daniela Mercury",
+   "Margareth Menezes",
+   "Ivete Sangalo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-327",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual banda baiana tem Bell Marques como vocalista?",
+  "alternativas": [
+   "Cheiro de Amor",
+   "Asa de Águia",
+   "Chiclete com Banana",
+   "Banda Eva"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-328",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual dupla lançou Fico Assim Sem Você, sucesso do funk melody?",
+  "alternativas": [
+   "Bruno e Marrone",
+   "Sandy e Junior",
+   "Kleiton e Kledir",
+   "Claudinho e Buchecha"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-329",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantora lançou Show das Poderosas, em 2013?",
+  "alternativas": [
+   "Anitta",
+   "Gaby Amarantos",
+   "Ludmilla",
+   "Preta Gil"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-330",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantora gospel gravou Ressuscita-me?",
+  "alternativas": [
+   "Ana Paula Valadão",
+   "Aline Barros",
+   "Eyshila",
+   "Cassiane"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-331",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantora fundou o ministério Diante do Trono, em Belo Horizonte?",
+  "alternativas": [
+   "Cassiane",
+   "Bruna Karla",
+   "Ana Paula Valadão",
+   "Aline Barros"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-332",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual grupo de pagode teve Alexandre Pires como vocalista nos anos 1990?",
+  "alternativas": [
+   "Raça Negra",
+   "Soweto",
+   "Exaltasamba",
+   "Só Pra Contrariar"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-333",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantor foi vocalista do Exaltasamba antes da carreira solo?",
+  "alternativas": [
+   "Thiaguinho",
+   "Péricles",
+   "Belo",
+   "Alexandre Pires"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-334",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantor foi vocalista do grupo de pagode Soweto antes da carreira solo?",
+  "alternativas": [
+   "Netinho",
+   "Belo",
+   "Alexandre Pires",
+   "Thiaguinho"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-335",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantora gravou My Heart Will Go On, tema de Titanic?",
+  "alternativas": [
+   "Whitney Houston",
+   "Celia Cruz",
+   "Céline Dion",
+   "Mariah Carey"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-336",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Em qual país acontece o festival de música eletrônica Tomorrowland?",
+  "alternativas": [
+   "Espanha",
+   "Alemanha",
+   "Holanda",
+   "Bélgica"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-musica-337",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual cantora é a autora de Toxic e ...Baby One More Time?",
+  "alternativas": [
+   "Britney Spears",
+   "Christina Aguilera",
+   "Mariah Carey",
+   "Avril Lavigne"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-musica-338",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade americana fica Graceland, a mansão de Elvis Presley?",
+  "alternativas": [
+   "Nashville",
+   "Memphis",
+   "Nova Orleans",
+   "Tupelo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-musica-339",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual Spice Girl era conhecida como Posh Spice?",
+  "alternativas": [
+   "Geri Halliwell",
+   "Emma Bunton",
+   "Victoria Beckham",
+   "Melanie Brown"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-musica-340",
+  "tipo": "multipla",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "pergunta": "Qual era o nome do chimpanzé de estimação de Michael Jackson?",
+  "alternativas": [
+   "Max",
+   "Coco",
+   "Bobo",
+   "Bubbles"
+  ],
+  "correta": 3
  }
 ]

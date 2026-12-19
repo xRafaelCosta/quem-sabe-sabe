@@ -915,5 +915,420 @@
   "dificuldade": "media",
   "afirmacao": "Samuel L. Jackson interpreta Nick Fury nos filmes da Marvel.",
   "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-109",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "O slogan do Superman de 1978 prometia que você acreditaria que um homem pode voar.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-110",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "Ben Affleck foi o Demolidor no cinema antes de ser o Batman.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-111",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "No Homem-Aranha de 2002, as teias saem naturalmente dos pulsos de Peter Parker.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-112",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "Sam Raimi dirigiu o primeiro X-Men, de 2000.",
+  "verdadeiro": false,
+  "explicacao": "X-Men, de 2000, foi dirigido por Bryan Singer."
+ },
+ {
+  "id": "vf-nerd-113",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "Mark Ruffalo foi o primeiro ator a viver o Hulk no cinema.",
+  "verdadeiro": false,
+  "explicacao": "Eric Bana (2003) e Edward Norton (2008) vieram antes."
+ },
+ {
+  "id": "vf-nerd-114",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "James Gunn dirigiu o filme Aquaman, de 2018.",
+  "verdadeiro": false,
+  "explicacao": "Aquaman foi dirigido por James Wan."
+ },
+ {
+  "id": "vf-nerd-115",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "Nicolas Cage foi escalado como Superman num filme de Tim Burton que nunca saiu do papel.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-116",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "O Batman de 1989 foi dirigido por Tim Burton.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-117",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "Em Batman Begins, o Coringa é o vilão principal.",
+  "verdadeiro": false,
+  "explicacao": "Os vilões são Ra's al Ghul e o Espantalho."
+ },
+ {
+  "id": "vf-nerd-118",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "Michael Keaton voltou a ser o Batman no filme The Flash, de 2023.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-119",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "A Marvel foi comprada pela Warner em 2009.",
+  "verdadeiro": false,
+  "explicacao": "A compradora foi a Disney."
+ },
+ {
+  "id": "vf-nerd-120",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "O Wolverine é canadense nos quadrinhos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-121",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "O Homem-Aranha de Tom Holland estreou em De Volta ao Lar.",
+  "verdadeiro": false,
+  "explicacao": "Estreou em Capitão América: Guerra Civil, em 2016."
+ },
+ {
+  "id": "vf-nerd-122",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Star Wars: The Clone Wars, Ahsoka Tano é aprendiz de Anakin Skywalker.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-123",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "Em O Senhor dos Anéis, Boromir é filho de Denethor, regente de Gondor.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-124",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "Nos livros e filmes de Harry Potter, o Expresso de Hogwarts parte da estação King's Cross.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-125",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "Em O Senhor dos Anéis, Aragorn é filho do rei Théoden.",
+  "verdadeiro": false,
+  "explicacao": "Aragorn é herdeiro de Isildur; Théoden é o rei de Rohan."
+ },
+ {
+  "id": "vf-nerd-126",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "O patrono de Hermione Granger é um gato.",
+  "verdadeiro": false,
+  "explicacao": "O patrono de Hermione é uma lontra; o gato é o de McGonagall."
+ },
+ {
+  "id": "vf-nerd-127",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "George Lucas vendeu a Lucasfilm para a Disney em 2005.",
+  "verdadeiro": false,
+  "explicacao": "A venda aconteceu em 2012."
+ },
+ {
+  "id": "vf-nerd-128",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "A história de O Hobbit se passa antes de O Senhor dos Anéis.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-129",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "Em The Last of Us, Ellie é imune ao fungo que infecta as pessoas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-130",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "O Mandaloriano é uma série do Disney+.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-131",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "No primeiro livro de Harry Potter, o vilão é o professor Snape.",
+  "verdadeiro": false,
+  "explicacao": "O vilão é o professor Quirrell, que carrega Voldemort na nuca."
+ },
+ {
+  "id": "vf-nerd-132",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "Os Episódios I, II e III de Star Wars foram lançados antes de Uma Nova Esperança.",
+  "verdadeiro": false,
+  "explicacao": "Eles estrearam entre 1999 e 2005, muito depois do filme de 1977."
+ },
+ {
+  "id": "vf-nerd-133",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "Em O Senhor dos Anéis, o Um Anel é destruído por Aragorn na Montanha da Perdição.",
+  "verdadeiro": false,
+  "explicacao": "Frodo leva o Anel; ele cai na lava quando Gollum o toma e despenca."
+ },
+ {
+  "id": "vf-nerd-134",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "O vilão de O Exterminador do Futuro 2 é o T-800.",
+  "verdadeiro": false,
+  "explicacao": "O T-800 é o protetor; o vilão é o T-1000."
+ },
+ {
+  "id": "vf-nerd-135",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "Mad Max: Estrada da Fúria foi filmado principalmente no deserto australiano.",
+  "verdadeiro": false,
+  "explicacao": "As filmagens aconteceram principalmente no deserto da Namíbia."
+ },
+ {
+  "id": "vf-nerd-136",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "Missão Impossível começou como uma série de TV nos anos 1960.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-137",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "Mad Max é um personagem criado na Austrália.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-138",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Jurassic Park, a maior parte dos dinossauros foi feita com computação gráfica.",
+  "verdadeiro": false,
+  "explicacao": "A maioria foi feita com robôs animatrônicos; o CGI apareceu em poucas cenas."
+ },
+ {
+  "id": "vf-nerd-139",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "O rugido do T-Rex de Jurassic Park mistura sons de vários animais, como elefante e jacaré.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-140",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "Will Smith recusou o papel de Neo em Matrix.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-141",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "Em Missão Impossível, de 1996, Jim Phelps é um aliado leal até o fim.",
+  "verdadeiro": false,
+  "explicacao": "Jim Phelps é o traidor da história."
+ },
+ {
+  "id": "vf-nerd-142",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "O código verde que cai na tela de Matrix foi criado a partir de receitas de sushi.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-143",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "John McClane, de Duro de Matar, é um policial de Nova York.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-144",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "O Exterminador do Futuro, de 1984, foi dirigido por Ridley Scott.",
+  "verdadeiro": false,
+  "explicacao": "Foi dirigido por James Cameron."
+ },
+ {
+  "id": "vf-nerd-145",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "Steven Spielberg lançou Jurassic Park e A Lista de Schindler no mesmo ano.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-146",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "O visual do alienígena de Alien, o Oitavo Passageiro, foi criado pelo artista suíço H. R. Giger.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-147",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "Em De Volta para o Futuro, a máquina do tempo seria uma geladeira na primeira versão do roteiro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-148",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "Para filmar Interestelar, Christopher Nolan mandou plantar um grande milharal de verdade.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-149",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "Rick e Morty nasceu de uma paródia de Doc e Marty, de De Volta para o Futuro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-150",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "A série animada Arcane ganhou o Emmy de melhor programa de animação.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-151",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "afirmacao": "E.T. ganhou o Oscar de melhor filme.",
+  "verdadeiro": false,
+  "explicacao": "Foi indicado, mas o Oscar de melhor filme foi para Gandhi."
+ },
+ {
+  "id": "vf-nerd-152",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "Robert Kirkman, criador dos quadrinhos de Invencível, também criou The Walking Dead.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-nerd-153",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "Blade Runner foi um grande sucesso de bilheteria quando estreou, em 1982.",
+  "verdadeiro": false,
+  "explicacao": "Foi um fracasso nas bilheterias e só virou cult com o tempo."
+ },
+ {
+  "id": "vf-nerd-154",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "The Boys é uma série da Netflix.",
+  "verdadeiro": false,
+  "explicacao": "The Boys é uma série do Prime Video."
+ },
+ {
+  "id": "vf-nerd-155",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "Em Interestelar, o tempo passa mais rápido perto do buraco negro.",
+  "verdadeiro": false,
+  "explicacao": "Perto do buraco negro o tempo passa mais devagar. Uma hora no planeta de Miller equivale a sete anos na Terra."
+ },
+ {
+  "id": "vf-nerd-156",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "Em Os Caça-Fantasmas, de 1984, a história se passa em Chicago.",
+  "verdadeiro": false,
+  "explicacao": "A história se passa em Nova York."
+ },
+ {
+  "id": "vf-nerd-157",
+  "tipo": "vf",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "afirmacao": "Em De Volta para o Futuro Parte II, Marty viaja para o ano de 2045.",
+  "verdadeiro": false,
+  "explicacao": "Marty viaja para 2015."
  }
 ]

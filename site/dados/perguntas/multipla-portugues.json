@@ -2938,5 +2938,971 @@
       "João Grilo e Chicó"
     ],
     "correta": 3
+  },
+  {
+    "id": "mc-portugues-211",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Chamar Pelé de Rei do Futebol é um exemplo de qual figura de linguagem?",
+    "alternativas": [
+      "Antonomásia",
+      "Catacrese",
+      "Metonímia",
+      "Eufemismo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-212",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu o livro de poemas A Rosa do Povo?",
+    "alternativas": [
+      "Manuel Bandeira",
+      "Carlos Drummond de Andrade",
+      "Vinicius de Moraes",
+      "Cecília Meireles"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-213",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Em qual destas frases a crase foi usada corretamente?",
+    "alternativas": [
+      "Estou disposto à ajudar.",
+      "Falei à ele sobre isso.",
+      "Fomos àquele restaurante.",
+      "Começou à chover forte."
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-214",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Em O Guarani, de José de Alencar, quem é o indígena apaixonado por Ceci?",
+    "alternativas": [
+      "Poti",
+      "Arapuã",
+      "Iracema",
+      "Peri"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-215",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual destas palavras vem do árabe?",
+    "alternativas": [
+      "Alface",
+      "Tomate",
+      "Batata",
+      "Milho"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-216",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa fazer algo a toque de caixa?",
+    "alternativas": [
+      "Com muito barulho",
+      "Às pressas",
+      "Com muito cuidado",
+      "De graça"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-217",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Em ledo engano, o que significa a palavra ledo?",
+    "alternativas": [
+      "Antigo",
+      "Total",
+      "Alegre",
+      "Triste"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-218",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Árduo é sinônimo de...",
+    "alternativas": [
+      "Rápido",
+      "Barato",
+      "Pequeno",
+      "Difícil e trabalhoso"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-219",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual frase segue a norma culta?",
+    "alternativas": [
+      "Assistimos ao jogo pela TV.",
+      "Assistimos o jogo pela TV.",
+      "Assistimos no jogo pela TV.",
+      "Assistimos do jogo pela TV."
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-220",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o coletivo de jurados?",
+    "alternativas": [
+      "Coro",
+      "Júri",
+      "Elenco",
+      "Bando"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-221",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "O que significa dar uma de João sem braço?",
+    "alternativas": [
+      "Pedir ajuda aos outros",
+      "Trabalhar muito",
+      "Fingir que não é com você",
+      "Ficar sem dinheiro"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-222",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual destas palavras perdeu o acento circunflexo com o Acordo de 2009?",
+    "alternativas": [
+      "Vovô",
+      "Têm",
+      "Bebê",
+      "Enjoo"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-223",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "De qual origem vem a palavra caçula?",
+    "alternativas": [
+      "Quimbundo, língua africana",
+      "Tupi",
+      "Árabe",
+      "Italiano"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-224",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Concomitante é sinônimo de...",
+    "alternativas": [
+      "Posterior",
+      "Simultâneo",
+      "Contrário",
+      "Anterior"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-225",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o feminino de czar?",
+    "alternativas": [
+      "Czara",
+      "Czaresa",
+      "Czarina",
+      "Czarisa"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-226",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual poeta barroco ficou conhecido como Boca do Inferno?",
+    "alternativas": [
+      "Padre Antônio Vieira",
+      "Tomás Antônio Gonzaga",
+      "Cláudio Manuel da Costa",
+      "Gregório de Matos"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-227",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Complete: o ___ da mesa é de dois metros.",
+    "alternativas": [
+      "comprimento",
+      "cumprimento",
+      "compriemento",
+      "cumprimente"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-228",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é a grafia correta, segundo o Acordo de 2009?",
+    "alternativas": [
+      "Infra-estrutura",
+      "Infraestrutura",
+      "Infrastrutura",
+      "Inframestrutura"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-229",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Complete: há risco ___ de chuva forte hoje.",
+    "alternativas": [
+      "eminente",
+      "emitente",
+      "iminente",
+      "imanente"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-230",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Quem é eloquente?",
+    "alternativas": [
+      "Quem fala baixinho",
+      "Quem não fala",
+      "Quem fala errado",
+      "Quem fala com facilidade e força"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-231",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual frase está de acordo com a norma culta?",
+    "alternativas": [
+      "Vendem-se casas nesta rua.",
+      "Vende-se casas nesta rua.",
+      "Vende-se as casas nesta rua.",
+      "Venda-se casas nesta rua."
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-232",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Algo ínfimo é algo...",
+    "alternativas": [
+      "Muito antigo",
+      "Muito pequeno",
+      "Muito caro",
+      "Muito raro"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-233",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "A palavra oxalá, vinda do árabe, originalmente quer dizer...",
+    "alternativas": [
+      "Graças a Deus",
+      "Que seja feliz",
+      "Se Deus quiser",
+      "Por favor"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-234",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Complete: o Congresso pode ___ o mandato de um deputado.",
+    "alternativas": [
+      "caçar",
+      "cassarem",
+      "casar",
+      "cassar"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-235",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o feminino de profeta?",
+    "alternativas": [
+      "Profetisa",
+      "Profetriz",
+      "Profetesa",
+      "Profeta"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-236",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa a expressão ao deus-dará?",
+    "alternativas": [
+      "Com muita fé",
+      "Ao acaso, sem rumo",
+      "Com muita pressa",
+      "Sem pagar nada"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-237",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Quem escreveu Meu Pé de Laranja Lima?",
+    "alternativas": [
+      "Monteiro Lobato",
+      "Ziraldo",
+      "José Mauro de Vasconcelos",
+      "Ruth Rocha"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-238",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o plural de qualquer?",
+    "alternativas": [
+      "Qualquers",
+      "Qualqueres",
+      "Quaisqueres",
+      "Quaisquer"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-239",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o plural de sem-teto?",
+    "alternativas": [
+      "Sem-teto",
+      "Sem-tetos",
+      "Sem-tetas",
+      "Sem-tectos"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-240",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Um dia fatídico é um dia...",
+    "alternativas": [
+      "Muito comprido",
+      "Marcado pelo destino, em geral ruim",
+      "Cheio de festas",
+      "Sem nada de especial"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-241",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "A palavra ostracismo vem do grego ostrakon, que era um...",
+    "alternativas": [
+      "Tribunal",
+      "Navio",
+      "Pedaço de cerâmica",
+      "Tipo de prisão"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-242",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu Casa-Grande & Senzala?",
+    "alternativas": [
+      "Sérgio Buarque de Holanda",
+      "Darcy Ribeiro",
+      "Câmara Cascudo",
+      "Gilberto Freyre"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-243",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Quem é sagaz?",
+    "alternativas": [
+      "Quem é esperto e perspicaz",
+      "Quem é distraído",
+      "Quem é medroso",
+      "Quem é agressivo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-244",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa a palavra insólito?",
+    "alternativas": [
+      "Muito sólido",
+      "Fora do comum",
+      "Sem solução",
+      "Muito antigo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-245",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o gentílico de quem nasce em Porto Alegre?",
+    "alternativas": [
+      "Portoalegrino",
+      "Gaúcho-porto",
+      "Porto-alegrense",
+      "Portense"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-246",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Complete: ele agiu com ___ para não chamar atenção.",
+    "alternativas": [
+      "descrição",
+      "discreção",
+      "descrissão",
+      "discrição"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-247",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o gentílico de quem nasce em Belém, no Pará?",
+    "alternativas": [
+      "Belenense",
+      "Belemita",
+      "Belemense",
+      "Beleense"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-248",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Complete: a polícia tinha um ___ de busca.",
+    "alternativas": [
+      "mandato",
+      "mandado",
+      "mandatário",
+      "mandarim"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-249",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "De qual língua vem a palavra garagem?",
+    "alternativas": [
+      "Inglês",
+      "Italiano",
+      "Francês",
+      "Alemão"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-250",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa meter o bedelho?",
+    "alternativas": [
+      "Fazer uma bagunça",
+      "Falar baixo",
+      "Ficar de fora",
+      "Se intrometer onde não foi chamado"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-251",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa a expressão a ficha caiu?",
+    "alternativas": [
+      "Entendi de repente",
+      "Perdi dinheiro",
+      "Fiquei sem tempo",
+      "Desisti de tudo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-252",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Uma opinião discrepante é uma opinião...",
+    "alternativas": [
+      "Parecida",
+      "Diferente, em desacordo",
+      "Confusa",
+      "Exagerada"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-253",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual figura aparece em silêncio ensurdecedor?",
+    "alternativas": [
+      "Pleonasmo",
+      "Hipérbole",
+      "Oxímoro",
+      "Elipse"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-254",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual frase usa corretamente o verbo fazer indicando tempo?",
+    "alternativas": [
+      "Fazem dois anos que moro aqui.",
+      "Fazem-se dois anos que moro aqui.",
+      "Fazia dois anos que moro aqui.",
+      "Faz dois anos que moro aqui."
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-255",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o feminino de sultão?",
+    "alternativas": [
+      "Sultana",
+      "Sultoa",
+      "Sultanesa",
+      "Sultanisa"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-256",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Complete: ___ você vai nas férias?",
+    "alternativas": [
+      "Onde",
+      "Aonde",
+      "Donde",
+      "Em onde"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-257",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual palavra indica um espetáculo musical?",
+    "alternativas": [
+      "Conserto",
+      "Consserto",
+      "Concerto",
+      "Concerço"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-258",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Quem escreveu Sagarana, livro de contos de 1946?",
+    "alternativas": [
+      "Graciliano Ramos",
+      "Jorge Amado",
+      "Monteiro Lobato",
+      "Guimarães Rosa"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-259",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o plural de pé de moleque?",
+    "alternativas": [
+      "Pés de moleque",
+      "Pé de moleques",
+      "Pés de moleques",
+      "Pés dos moleques"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-260",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Quem cospe no prato em que comeu é quem...",
+    "alternativas": [
+      "É mal-educado à mesa",
+      "É ingrato",
+      "Tem fome",
+      "É generoso"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-261",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é a grafia correta do remédio contra inflamação?",
+    "alternativas": [
+      "Antiinflamatório",
+      "Antinflamatório",
+      "Anti-inflamatório",
+      "Antiflamatório"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-262",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual palavra se usa para o movimento de veículos nas ruas?",
+    "alternativas": [
+      "Tráfigo",
+      "Trágefo",
+      "Tranfego",
+      "Tráfego"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-263",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual destas palavras ainda leva acento diferencial depois do Acordo?",
+    "alternativas": [
+      "Pôde",
+      "Pára",
+      "Pêlo",
+      "Pólo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-264",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o coletivo de aviões?",
+    "alternativas": [
+      "Alcateia",
+      "Esquadrilha",
+      "Manada",
+      "Cardume"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-265",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "O que é uma panaceia?",
+    "alternativas": [
+      "Doença sem cura",
+      "Planta medicinal rara",
+      "Remédio para todos os males",
+      "Médico muito famoso"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-266",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa enfiar o pé na jaca?",
+    "alternativas": [
+      "Fugir correndo",
+      "Passar vergonha em público",
+      "Trabalhar de graça",
+      "Exagerar ou cometer um excesso"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-267",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o coletivo de bananas?",
+    "alternativas": [
+      "Penca",
+      "Cacho",
+      "Molho",
+      "Maço"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-268",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual destas palavras tem a mesma pronúncia de cela, de prisão?",
+    "alternativas": [
+      "Cena",
+      "Sela",
+      "Zela",
+      "Cera"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-269",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "No xadrez, o rei ameaçado está em...",
+    "alternativas": [
+      "Cheque",
+      "Choque",
+      "Xeque",
+      "Xaque"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-270",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o antônimo de prolixo?",
+    "alternativas": [
+      "Eloquente",
+      "Confuso",
+      "Demorado",
+      "Conciso"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-271",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o feminino de abade?",
+    "alternativas": [
+      "Abadessa",
+      "Abada",
+      "Abadeira",
+      "Abadina"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-272",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual figura de linguagem aparece em rápido como um raio?",
+    "alternativas": [
+      "Metáfora",
+      "Comparação",
+      "Ironia",
+      "Eufemismo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-273",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Algo inexorável é algo...",
+    "alternativas": [
+      "Que não merece perdão",
+      "Que não tem fim definido",
+      "Que não se pode evitar ou deter",
+      "Que não pode ser dito"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-274",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o plural de guarda-noturno?",
+    "alternativas": [
+      "Guarda-noturnos",
+      "Guardas-noturno",
+      "Guarda-noturnas",
+      "Guardas-noturnos"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-275",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "O que significa Caatinga, nome de origem tupi?",
+    "alternativas": [
+      "Mata branca",
+      "Mata fechada",
+      "Terra seca",
+      "Chão de pedra"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "mc-portugues-276",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "Qual é o gentílico de quem nasce em Manaus?",
+    "alternativas": [
+      "Manausense",
+      "Manauara",
+      "Manauense",
+      "Manaense"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "mc-portugues-277",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Repetir a conjunção e várias vezes, como em e corre, e pula, e grita, é...",
+    "alternativas": [
+      "Assíndeto",
+      "Zeugma",
+      "Polissíndeto",
+      "Anáfora"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "mc-portugues-278",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "media",
+    "pergunta": "O que significa dar a mão à palmatória?",
+    "alternativas": [
+      "Castigar alguém",
+      "Pedir um favor",
+      "Cumprimentar com educação",
+      "Reconhecer o próprio erro"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "mc-portugues-279",
+    "tipo": "multipla",
+    "categoria": "portugues",
+    "dificuldade": "dificil",
+    "pergunta": "Depois do Acordo de 2009, em qual destas palavras o trema ainda é usado?",
+    "alternativas": [
+      "Müller",
+      "Frequência",
+      "Cinquenta",
+      "Tranquilo"
+    ],
+    "correta": 0
   }
 ]

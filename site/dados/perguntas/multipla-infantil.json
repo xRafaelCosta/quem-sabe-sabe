@@ -2819,5 +2819,1083 @@
    "Spider-Gwen"
   ],
   "correta": 0
+ },
+ {
+  "id": "mc-infantil-200",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual animador criou o Papa-Léguas e o Coiote para a Warner?",
+  "alternativas": [
+   "Tex Avery",
+   "Walter Lantz",
+   "Chuck Jones",
+   "Friz Freleng"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-201",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu A Wild Hare, de 1940, curta que apresenta o Pernalonga em sua forma definitiva?",
+  "alternativas": [
+   "Chuck Jones",
+   "Tex Avery",
+   "Friz Freleng",
+   "Bob Clampett"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-202",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual letrista escreveu as canções de A Pequena Sereia e A Bela e a Fera, mas morreu antes da estreia do segundo?",
+  "alternativas": [
+   "Tim Rice",
+   "Stephen Schwartz",
+   "Elton John",
+   "Howard Ashman"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-203",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o vilão huno de Mulan?",
+  "alternativas": [
+   "Shan Yu",
+   "Chi-Fu",
+   "Yao",
+   "Shang"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-204",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o cavalo do pai de Bela em A Bela e a Fera?",
+  "alternativas": [
+   "Maximus",
+   "Philippe",
+   "Khan",
+   "Pégaso"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-205",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual desenho de 1964, da Hanna-Barbera, mostra um garoto aventureiro com seu cão Bandit?",
+  "alternativas": [
+   "Space Ghost",
+   "Frankenstein Jr.",
+   "Os Herculóides",
+   "Jonny Quest"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-206",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quais irmãos compuseram as canções de Mary Poppins?",
+  "alternativas": [
+   "Irmãos Sherman",
+   "Irmãos Gershwin",
+   "Irmãos Marx",
+   "Irmãos Warner"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-207",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem deu voz ao Mickey Mouse nos primeiros anos, a partir de 1928?",
+  "alternativas": [
+   "Clarence Nash",
+   "Pinto Colvig",
+   "Walt Disney",
+   "Jimmy MacDonald"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-208",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano Os Simpsons estrearam como série própria na TV americana?",
+  "alternativas": [
+   "1989",
+   "1987",
+   "1991",
+   "1993"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-209",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem deu voz ao Gênio na versão original de Aladdin, de 1992?",
+  "alternativas": [
+   "Eddie Murphy",
+   "Jim Carrey",
+   "Billy Crystal",
+   "Robin Williams"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-210",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem dos Looney Tunes é conhecido como o rato mais veloz do México?",
+  "alternativas": [
+   "Gaguinho",
+   "Ligeirinho",
+   "Papa-Léguas",
+   "Marvin, o Marciano"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-211",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual filme de 1988 mistura atores e desenhos, com um coelho acusado de assassinato?",
+  "alternativas": [
+   "Space Jam",
+   "Mary Poppins",
+   "Uma Cilada para Roger Rabbit",
+   "Meu Amigo Dragão"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-212",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual astro do basquete contracena com o Pernalonga em Space Jam, de 1996?",
+  "alternativas": [
+   "Magic Johnson",
+   "Larry Bird",
+   "Kobe Bryant",
+   "Michael Jordan"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-213",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual canção de Aladdin ganhou o Oscar de melhor canção original?",
+  "alternativas": [
+   "Príncipe Ali",
+   "Noites da Arábia",
+   "Um Mundo Ideal",
+   "Amigo Fiel"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-214",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o pai inventor de Bela em A Bela e a Fera?",
+  "alternativas": [
+   "Maurice",
+   "Gaston",
+   "Horloge",
+   "Lumière"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-215",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o verdadeiro nome do herói He-Man, na série dos anos 80?",
+  "alternativas": [
+   "Príncipe Eric",
+   "Príncipe Adam",
+   "Rei Randor",
+   "Duncan"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-216",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Quem guia os jovens heróis em Caverna do Dragão?",
+  "alternativas": [
+   "Vingador",
+   "Mestre dos Magos",
+   "Presto",
+   "Merlin"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-217",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o plano de toda noite de Pinky e Cérebro?",
+  "alternativas": [
+   "Dominar o mundo",
+   "Fugir do laboratório",
+   "Construir uma máquina do tempo",
+   "Roubar queijo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-218",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a irmã dos irmãos Yakko e Wakko em Animaniacs?",
+  "alternativas": [
+   "Babs",
+   "Lilica",
+   "Dot",
+   "Daisy"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-219",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o grito de guerra de Fred Flintstone na dublagem brasileira?",
+  "alternativas": [
+   "Pedra livre!",
+   "Upa, upa!",
+   "Eureka!",
+   "Yabadabadu!"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-220",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da sobrinha do dentista que ganha Nemo de presente?",
+  "alternativas": [
+   "Daisy",
+   "Darla",
+   "Dolly",
+   "Debbie"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-221",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da estilista de super-heróis em Os Incríveis?",
+  "alternativas": [
+   "Madame Capa",
+   "Dona Estilo",
+   "Moda Lisa",
+   "Edna Moda"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-222",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual explorador é o vilão de Up: Altas Aventuras?",
+  "alternativas": [
+   "Charles Muntz",
+   "Carl Fredricksen",
+   "Russell Bell",
+   "Alpha"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-223",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual modelo de carro é o Doc Hudson, de Carros?",
+  "alternativas": [
+   "Ford Modelo T",
+   "Chevrolet Bel Air",
+   "Hudson Hornet",
+   "Studebaker"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-224",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da cidadezinha da Rota 66 onde Relâmpago McQueen fica preso, em Carros?",
+  "alternativas": [
+   "Piston Valley",
+   "Radiator Springs",
+   "Motorville",
+   "Route Falls"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-225",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual objeto pula e amassa a letra I na vinheta dos filmes da Pixar?",
+  "alternativas": [
+   "Uma bola",
+   "Um robô",
+   "Um martelo",
+   "Uma luminária"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-226",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual destes animais é um dos Cinco Furiosos de Kung Fu Panda?",
+  "alternativas": [
+   "Louva-a-Deus",
+   "Escorpião",
+   "Libélula",
+   "Besouro"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-227",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro longa de animação da DreamWorks, lançado em 1998?",
+  "alternativas": [
+   "O Príncipe do Egito",
+   "Shrek",
+   "FormiguinhaZ",
+   "A Fuga das Galinhas"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-228",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou o desenho Bob Esponja?",
+  "alternativas": [
+   "Matt Groening",
+   "Stephen Hillenburg",
+   "Seth MacFarlane",
+   "Craig McCracken"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-229",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem dirigiu o primeiro Toy Story, de 1995?",
+  "alternativas": [
+   "John Lasseter",
+   "Pete Docter",
+   "Andrew Stanton",
+   "Brad Bird"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-230",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual energia move a cidade de Monstropólis no começo de Monstros S.A.?",
+  "alternativas": [
+   "Risadas das crianças",
+   "Gritos das crianças",
+   "Eletricidade solar",
+   "Choro dos monstros"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-231",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual emoção verde aparece em Divertida Mente?",
+  "alternativas": [
+   "Medo",
+   "Raiva",
+   "Nojinho",
+   "Inveja"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-232",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do ajudante atrapalhado que Remy controla pelos cabelos em Ratatouille?",
+  "alternativas": [
+   "Linguini",
+   "Skinner",
+   "Colette",
+   "Emile"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-233",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual lêmure se acha o rei da ilha em Madagascar?",
+  "alternativas": [
+   "Maurice",
+   "Mort",
+   "Skipper",
+   "Rei Julien"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-234",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do dragão amigo de Soluço em Como Treinar o Seu Dragão?",
+  "alternativas": [
+   "Chamas",
+   "Banguela",
+   "Asa Negra",
+   "Noturno"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-235",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do tigre-dentes-de-sabre de A Era do Gelo?",
+  "alternativas": [
+   "Diego",
+   "Soto",
+   "Manfred",
+   "Sid"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-236",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do cachorro que acompanha Miguel em Coco?",
+  "alternativas": [
+   "Pepita",
+   "Héctor",
+   "Dante",
+   "Ernesto"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-237",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do polvo de sete tentáculos que ajuda Dory?",
+  "alternativas": [
+   "Bailey",
+   "Destiny",
+   "Nigel",
+   "Hank"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-238",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Em qual país se passa o filme Valente, da Pixar?",
+  "alternativas": [
+   "Irlanda",
+   "Escócia",
+   "Inglaterra",
+   "Noruega"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-239",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual setor da usina nuclear Homer Simpson trabalha?",
+  "alternativas": [
+   "Setor 5-A",
+   "Setor 3-B",
+   "Setor 9-D",
+   "Setor 7-G"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-240",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "De qual estado americano é a esquilo Sandy Bochechas, amiga de Bob Esponja?",
+  "alternativas": [
+   "Flórida",
+   "Califórnia",
+   "Nova York",
+   "Texas"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-241",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano a Mônica apareceu pela primeira vez, nas tirinhas de jornal de Mauricio de Sousa?",
+  "alternativas": [
+   "1963",
+   "1970",
+   "1960",
+   "1959"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-242",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do cachorro da família Simpson?",
+  "alternativas": [
+   "Totó",
+   "Ajudante de Papai Noel",
+   "Rex",
+   "Bola de Neve"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-243",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é a profissão da Sra. Puff, que tenta ensinar Bob Esponja?",
+  "alternativas": [
+   "Professora de culinária",
+   "Salva-vidas",
+   "Instrutora de navegação",
+   "Bibliotecária"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-244",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quem criou o desenho Gravity Falls?",
+  "alternativas": [
+   "Alex Hirsch",
+   "Stephen Hillenburg",
+   "Matt Groening",
+   "Pendleton Ward"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-245",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual personagem governa o Reino Doce em Hora de Aventura?",
+  "alternativas": [
+   "Rainha Chiclete",
+   "Princesa Jujuba",
+   "Princesa Pirulito",
+   "Princesa Marshmallow"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-246",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da mãe da Bluey, na série animada australiana?",
+  "alternativas": [
+   "Muffin",
+   "Coco",
+   "Trixie",
+   "Chilli"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-247",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o menino líder da Patrulha Canina?",
+  "alternativas": [
+   "Marcos",
+   "Bento",
+   "Kevin",
+   "Ryder"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-248",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade paulista nasceu Mauricio de Sousa, criador da Turma da Mônica?",
+  "alternativas": [
+   "Sorocaba",
+   "Campinas",
+   "Santa Isabel",
+   "Mogi das Cruzes"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-249",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da melhor amiga ovelha da Peppa Pig?",
+  "alternativas": [
+   "Rebeca Coelha",
+   "Zoe Zebra",
+   "Suzy Ovelha",
+   "Pedro Pônei"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-250",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual ator vivia o Dr. Victor no Castelo Rá-Tim-Bum?",
+  "alternativas": [
+   "Sérgio Mamberti",
+   "Paulo Autran",
+   "Raul Cortez",
+   "Antônio Fagundes"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-251",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Quem é o patrão avarento de Bob Esponja, dono do Siri Cascudo?",
+  "alternativas": [
+   "Plâncton",
+   "Sr. Sirigueijo",
+   "Gary",
+   "Lula Molusco"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-252",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da esposa-computador do vilão Plâncton, em Bob Esponja?",
+  "alternativas": [
+   "Karen",
+   "Pérola",
+   "Marlene",
+   "Sandy"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-253",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o sobrenome do Moe, dono do bar dos Simpsons?",
+  "alternativas": [
+   "Wiggum",
+   "Szyslak",
+   "Flanders",
+   "Van Houten"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-254",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual terra se passa Hora de Aventura?",
+  "alternativas": [
+   "Terra de Eee",
+   "Terra de Uuu",
+   "Terra de Ooo",
+   "Terra de Aaa"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-255",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o formato do vilão Bill Cipher, de Gravity Falls?",
+  "alternativas": [
+   "Triângulo",
+   "Quadrado",
+   "Círculo",
+   "Pentágono"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-256",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do pai da Bluey?",
+  "alternativas": [
+   "Lucky",
+   "Bandit",
+   "Mackenzie",
+   "Bob"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-257",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual filhote dálmata é o bombeiro da Patrulha Canina?",
+  "alternativas": [
+   "Zuma",
+   "Chase",
+   "Marshall",
+   "Rubble"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-258",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quais são os nomes das três hienas vilãs de O Rei Leão?",
+  "alternativas": [
+   "Zira, Nuka e Vitani",
+   "Shenzi, Banzai e Ed",
+   "Kovu, Kiara e Zazu",
+   "Scar, Sarabi e Nala"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-259",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do papagaio de Jafar, o vilão de Aladdin?",
+  "alternativas": [
+   "Abu",
+   "Rajá",
+   "Iago",
+   "Flit"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-260",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual animal é Flash, o atendente lentíssimo do departamento de trânsito em Zootopia?",
+  "alternativas": [
+   "Tartaruga",
+   "Tamanduá",
+   "Coala",
+   "Preguiça"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-261",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da madrasta de Cinderela?",
+  "alternativas": [
+   "Lady Tremaine",
+   "Mãe Gothel",
+   "Rainha de Copas",
+   "Madame Mim"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-262",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do príncipe que desperta a princesa Aurora em A Bela Adormecida?",
+  "alternativas": [
+   "Eric",
+   "Felipe",
+   "Naveen",
+   "Flynn"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-263",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do capitão inglês por quem Pocahontas se apaixona?",
+  "alternativas": [
+   "John Rolfe",
+   "Kocoum",
+   "John Smith",
+   "Thomas"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-264",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome da gata elegante e mãe de três gatinhos em Os Aristogatas?",
+  "alternativas": [
+   "Marquesa",
+   "Condessa",
+   "Baronesa",
+   "Duquesa"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-265",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do imperador do mal, inimigo de Buzz Lightyear, em Toy Story 2?",
+  "alternativas": [
+   "Zurg",
+   "Sid",
+   "Lotso",
+   "Al"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-266",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Quais são os três Minions protagonistas do filme Minions, de 2015?",
+  "alternativas": [
+   "Kevin, Dave e Mel",
+   "Kevin, Stuart e Bob",
+   "Stuart, Jerry e Phil",
+   "Bob, Carl e Tim"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-267",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual compositor ganhou o Oscar de melhor trilha original por Up: Altas Aventuras?",
+  "alternativas": [
+   "Randy Newman",
+   "Thomas Newman",
+   "Michael Giacchino",
+   "Alan Menken"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-268",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do tigre vilão de O Livro da Selva?",
+  "alternativas": [
+   "Bagheera",
+   "Baloo",
+   "Kaa",
+   "Shere Khan"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-269",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual das novas emoções de Riley é a principal vilã de Divertida Mente 2?",
+  "alternativas": [
+   "Ansiedade",
+   "Inveja",
+   "Tédio",
+   "Nostalgia"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-270",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual instrumento toca o protagonista Joe Gardner, de Soul, da Pixar?",
+  "alternativas": [
+   "Saxofone",
+   "Piano",
+   "Trompete",
+   "Bateria"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-271",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Em qual país se passa Luca, da Pixar?",
+  "alternativas": [
+   "Grécia",
+   "Espanha",
+   "Itália",
+   "França"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-272",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual ator dá voz ao Bowser na versão original de Super Mario Bros. O Filme?",
+  "alternativas": [
+   "Chris Pratt",
+   "Seth Rogen",
+   "Will Arnett",
+   "Jack Black"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-infantil-273",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome da vilã que mantém Rapunzel presa na torre, em Enrolados?",
+  "alternativas": [
+   "Mãe Gothel",
+   "Úrsula",
+   "Malévola",
+   "Rainha Má"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-infantil-274",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade americana se passa A Princesa e o Sapo?",
+  "alternativas": [
+   "Chicago",
+   "Nova Orleans",
+   "Nova York",
+   "Memphis"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-infantil-275",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do crocodilo que persegue o Capitão Gancho em Peter Pan?",
+  "alternativas": [
+   "Nilo",
+   "Dente",
+   "Tic-Tac",
+   "Cronos"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-infantil-276",
+  "tipo": "multipla",
+  "categoria": "infantil",
+  "dificuldade": "media",
+  "pergunta": "Qual prato a Dama e o Vagabundo dividem na cena mais famosa do filme?",
+  "alternativas": [
+   "Pizza",
+   "Lasanha",
+   "Sopa de legumes",
+   "Espaguete com almôndegas"
+  ],
+  "correta": 3
  }
 ]
