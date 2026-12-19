@@ -1,6 +1,7 @@
 // Porta de entrada: com ?s=CODIGO vira controle de celular; sem, mostra a tela
 // inicial (a TV aperta "Abrir o jogo nesta TV").
-import { iniciarAudio, destravarSom, testarSom, estadoSom, nomeDaVozSistema, infoVozes, infoGravada, carregarManifesto } from './tv/som.js';
+import { iniciarAudio, destravarSom } from './tv/som.js';
+import { mostrarNovidades, avisarSeNova } from './comum/novidades.js';
 
 const raiz = document.getElementById('app');
 const codigo = (new URLSearchParams(location.search).get('s') || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4);
@@ -11,7 +12,7 @@ function falha(e) {
 }
 
 function abrirCelular(c) {
-  import('./celular/app.js').then((m) => m.iniciarCelular(raiz, c || null)).catch(falha);
+  import('./celular/app.js').then((m) => { m.iniciarCelular(raiz, c || null); avisarSeNova(); }).catch(falha);
 }
 
 let travaTela = null;
@@ -35,7 +36,10 @@ function videoAcordar() {
   if (!videoAcordado) {
     const v = document.createElement('video');
     v.src = 'img/acordado.mp4';
-    v.muted = true;
+    // a trilha de áudio do vídeo é silêncio puro; ele toca SEM mudo de propósito: o Chromium/Silk
+    // e o Fire OS só seguram a tela acordada por mídia com som (vídeo mudo é tratado como enfeite)
+    v.muted = false;
+    v.volume = 1;
     v.loop = true;
     v.playsInline = true;
     v.setAttribute('playsinline', '');
@@ -48,7 +52,15 @@ function videoAcordar() {
     document.body.appendChild(v);
     videoAcordado = v;
   }
-  if (videoAcordado.paused) videoAcordado.play().catch(() => {});
+  if (videoAcordado.paused || videoAcordado.muted) {
+    videoAcordado.muted = false;
+    videoAcordado.play().catch(() => {
+      // sem um toque recente a TV pode recusar som: toca mudo por ora e tenta com som no próximo botão
+      videoAcordado.muted = true;
+      videoAcordado.play().catch(() => {});
+    });
+  }
+  try { if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'playing'; } catch { /* sem suporte */ }
 }
 
 /** As duas defesas juntas; roda ao abrir, a cada 10 s e a cada tecla do controle. */
@@ -71,7 +83,7 @@ function diagnostico() {
   }
   const trava = !('wakeLock' in navigator) ? 'sem suporte' : travaTela && !travaTela.released ? 'ativa' : `solta${erroTrava ? ` (${erroTrava})` : ''}`;
   const v = videoAcordado;
-  const video = !v ? 'sem vídeo' : v.paused ? 'parado' : `tocando ${Math.round(v.currentTime)} s`;
+  const video = !v ? 'sem vídeo' : v.paused ? 'parado' : `tocando ${Math.round(v.currentTime)} s${v.muted ? ' (mudo)' : ' (com som)'}`;
   caixaDiag.textContent = `Trava de tela: ${trava} · Vídeo: ${video}`;
 }
 
@@ -123,34 +135,15 @@ function mostrarInicio() {
     <p class="inicio-sub">O jogo de perguntas da sala de casa</p>
     <button id="btn-tv" class="botao grande" autofocus>Abrir o jogo nesta TV</button>
     <button id="btn-cel" class="botao fino">Vou jogar pelo celular ou computador</button>
-    <button id="btn-som" class="botao fino">Testar o som</button>
-    <p id="res-som" class="dica">Na TV, aperte o botão do meio do controle.</p>
+    <button id="btn-novidades" class="botao fino">✨ Novidades</button>
+    <p class="dica">Na TV, aperte o botão do meio do controle.</p>
   </div>`;
   const btn = document.getElementById('btn-tv');
   btn.addEventListener('click', abrirTV);
-  carregarManifesto(); // para o "Testar o som" já saber se há voz gravada
-  document.getElementById('btn-som').addEventListener('click', () => {
-    testarSom();
-    const res = document.getElementById('res-som');
-    // a lista de vozes e o começo da fala chegam um instante depois: confere de novo
-    const mostrar = (final) => {
-      const v = infoVozes();
-      const g = infoGravada();
-      const nome = nomeDaVozSistema();
-      const efeitos = estadoSom() === 'ok' ? 'Música e efeitos: ligados' : 'Música e efeitos: travados (aperte de novo)';
-      const lista = !v.api ? 'este navegador não tem leitor de voz'
-        : `vozes no aparelho: ${v.total}${v.linguas.length ? ` (${v.linguas.join(', ')})` : ''}`;
-      const narracao = !final ? 'testando a narração…'
-        : g.total ? (g.tocou ? `Narração gravada: funcionando (${g.total} áudios)` : 'Narração gravada: não tocou (aperte de novo)')
-          : v.falou ? `Narração: funcionando${nome ? ` (${nome})` : ''}`
-            : 'Narração: o aparelho não falou (o apresentador fala pelo balão)';
-      res.textContent = `${efeitos} · ${narracao} · ${lista}`;
-    };
-    mostrar(false);
-    setTimeout(() => mostrar(true), 8000);
-  });
   document.getElementById('btn-cel').addEventListener('click', () => abrirCelular(null));
+  document.getElementById('btn-novidades').addEventListener('click', () => mostrarNovidades({ todas: true }));
   btn.focus();
+  avisarSeNova({ aoFechar: () => btn.focus() });
 }
 
 if (codigo) abrirCelular(codigo);

@@ -247,8 +247,7 @@ function Lobby() {
         ou entre em <b>${urlCurta}</b> e digite <b class="codigo">${codigo ?? '····'}</b></p>
       <p class="lobby-longe">Tem gente longe? No celular, toque em <b>Convidar quem está longe</b>: eles jogam vendo tudo no celular.</p>
       ${som.estadoSom() === 'travado'
-        ? html`<p class="lobby-voz travado">🔇 A TV segurou o som: aperte OK no controle</p>`
-        : html`<p class="lobby-voz">${som.nomeDaVozSistema() ? `Voz do apresentador: ${som.nomeDaVozSistema()}` : 'Sem voz em português neste aparelho: o Zé fala pelo balão'}</p>`}
+        ? html`<p class="lobby-voz travado">🔇 A TV segurou o som: aperte OK no controle</p>` : ''}
     </div>
     <div class="lobby-dir">
       <h2>Jogadores <small>${jogadores.length} de ${MAX_JOGADORES}</small></h2>

@@ -240,3 +240,18 @@ No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game
 - Execução no modelo coordenador + agentes: banco de perguntas por categoria em paralelo,
   código, áudio; imagens em sequência no Nano Banana.
 - Regras do jogo com testes automáticos, como nos outros jogos.
+
+## Novidades (notas de atualização)
+
+- `site/js/comum/novidades.js` guarda as notas, a mais nova no topo (`id` = data da publicação).
+- Quem abre o jogo (TV ou celular) vê o aviso "O jogo foi atualizado!" uma vez por versão; a marca fica no
+  `localStorage` (`qss-novidades-vistas`). O botão **✨ Novidades** da tela inicial mostra o histórico inteiro.
+- **Toda publicação para os jogadores ganha uma entrada nova**, em linguagem de jogador, dividida em
+  Novidades, Melhorias e Ajustes.
+- O botão "Testar o som" saiu da tela inicial (a voz gravada já foi confirmada no Fire Stick).
+
+## Tela acordada (Fire TV)
+
+- O vídeo `img/acordado.mp4` (trilha de áudio em silêncio) toca em loop, em tela cheia atrás do palco e **sem mudo**:
+  vídeo mudo não segura a tela no Chromium/Silk nem no Fire OS. Se a TV recusar som sem toque, toca mudo e tenta
+  com som de novo no próximo botão do controle. Junto, o Wake Lock quando o navegador permite. `?diag=1` mostra o estado.

@@ -774,3 +774,17 @@ body.modo-celular { min-height: 100dvh; font-size: 17px; }
 .palpite-duelo button { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px; border-radius: 14px; border: 3px solid transparent; background: rgba(255,255,255,.14); color: #fff; font-weight: 800; font-size: 18px; }
 .palpite-duelo button.marcado { border-color: var(--ouro, #ffd23f); }
 .escudo-cel { position: fixed; top: 8px; left: 50%; transform: translateX(-50%); font-size: 13px; font-weight: 800; background: rgba(6,214,160,.9); color: #053; border-radius: 999px; padding: 2px 10px; z-index: 20; }
+
+/* Novidades: aviso de atualização (uma vez por versão) e histórico na tela inicial */
+.novidades-fundo { position: fixed; inset: 0; z-index: 9000; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(10, 4, 28, .78); backdrop-filter: blur(4px); animation: novidades-entra .25s ease-out; }
+.novidades-caixa { width: min(760px, 100%); max-height: 92vh; display: flex; flex-direction: column; gap: 14px; padding: clamp(18px, 3vw, 34px); border-radius: 24px; background: linear-gradient(160deg, #2b1066, #1b0a3c); box-shadow: 0 20px 60px rgba(0,0,0,.6), 0 0 0 3px rgba(255, 214, 0, .55); color: #fff; text-align: left; }
+.novidades-caixa h2 { margin: 0; text-align: center; font-size: clamp(24px, 3.2vw, 42px); color: #ffd600; }
+.novidades-lista { overflow-y: auto; padding-right: 6px; font-size: clamp(15px, 1.7vw, 22px); line-height: 1.35; }
+.nota-versao h3 { margin: 0 0 6px; font-size: 1em; opacity: .7; font-weight: 700; }
+.nota-versao + .nota-versao { margin-top: 18px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.18); }
+.nota-versao h4 { margin: 12px 0 4px; font-size: 1.1em; }
+.nota-versao ul { margin: 0; padding-left: 1.2em; }
+.nota-versao li { margin: 4px 0; }
+.novidades-ok { align-self: center; font-size: clamp(18px, 2.2vw, 30px); padding: .5em 1.6em; }
+.novidades-ok:focus { outline: 4px solid #ffd600; outline-offset: 3px; }
+@keyframes novidades-entra { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: none; } }

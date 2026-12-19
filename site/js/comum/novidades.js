@@ -1,0 +1,101 @@
+// Notas de atualização ("Novidades"): a mais nova primeiro.
+// A cada versão publicada, acrescentar uma entrada NO TOPO com um `id` novo (a data, por exemplo):
+// quem abrir o jogo vê o aviso uma vez; o botão "Novidades" da tela inicial mostra todas.
+
+export const NOVIDADES = [
+  {
+    id: '2026-12-18',
+    titulo: 'Atualização de dezembro',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          '10 mini-games surpresa durante as perguntas: Sumindo, Relâmpago, Às Cegas, Todos ou Ninguém (em equipes), Derruba, Escudo, Duelo Surpresa (quem está de fora dá palpite), Coringa (você escolhe o tema), Frase de Ouro e Emoji Relâmpago',
+          'Novas rodadas: Vem pro X1 (o vencedor escolhe quem enfrentar), Code BOOM e duelo nas Três Pistas',
+          'Novo tema: Animes',
+          'Mais de 3.000 perguntas novas, todas com a voz do apresentador',
+          'Fotos dos lugares revisadas no Onde Fica Isso?',
+        ],
+      },
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Placar mais equilibrado: cada pergunta vale no máximo 750 pontos (só a última rodada dobra), então ninguém dispara na frente do nada',
+          'Partidas mais desafiadoras, com mais perguntas médias e difíceis em todos os temas',
+          'Temas reorganizados em 11, com nomes mais claros',
+          'Menos perguntas repetidas entre temas',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Campainha: quem aperta e erra fica de castigo e não aperta na próxima',
+          'Aposta: acertar devolve o valor apostado',
+          'Correções no celular durante os mini-games',
+        ],
+      },
+    ],
+  },
+];
+
+const CHAVE = 'qss-novidades-vistas';
+
+function lerVista() {
+  try { return localStorage.getItem(CHAVE); } catch { return null; }
+}
+
+function marcarVista() {
+  try { localStorage.setItem(CHAVE, NOVIDADES[0].id); } catch { /* sem armazenamento */ }
+}
+
+const escapar = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+function htmlNota(n) {
+  return `<article class="nota-versao">
+    <h3>${escapar(n.titulo)}</h3>
+    ${n.secoes.map((s) => `<section><h4>${escapar(s.titulo)}</h4><ul>${s.itens.map((i) => `<li>${escapar(i)}</li>`).join('')}</ul></section>`).join('')}
+  </article>`;
+}
+
+/**
+ * Abre a janela de novidades por cima de tudo.
+ * @param {{todas?: boolean, aoFechar?: () => void}} [op] todas: mostra o histórico inteiro (botão da tela inicial)
+ */
+export function mostrarNovidades({ todas = false, aoFechar } = {}) {
+  if (document.querySelector('.novidades-fundo')) return;
+  const notas = todas ? NOVIDADES : NOVIDADES.slice(0, 1);
+  const voltarFoco = document.activeElement;
+  const fundo = document.createElement('div');
+  fundo.className = 'novidades-fundo';
+  fundo.innerHTML = `<div class="novidades-caixa" role="dialog" aria-modal="true" aria-labelledby="novidades-titulo">
+    <h2 id="novidades-titulo">${todas ? 'Novidades' : '🎉 O jogo foi atualizado!'}</h2>
+    <div class="novidades-lista">${notas.map(htmlNota).join('')}</div>
+    <button class="botao novidades-ok">Bora jogar!</button>
+  </div>`;
+  const fechar = () => {
+    marcarVista();
+    fundo.remove();
+    window.removeEventListener('keydown', tecla, true);
+    voltarFoco?.focus?.();
+    aoFechar?.();
+  };
+  // controle da TV: Voltar/Esc fecha; setas rolam a lista; o OK aperta o botão (que fica com o foco)
+  const lista = () => fundo.querySelector('.novidades-lista');
+  function tecla(e) {
+    if (['Escape', 'Backspace', 'GoBack', 'BrowserBack'].includes(e.key)) { e.preventDefault(); e.stopPropagation(); fechar(); }
+    else if (e.key === 'ArrowDown') { e.preventDefault(); lista().scrollBy({ top: 120 }); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); lista().scrollBy({ top: -120 }); }
+  }
+  window.addEventListener('keydown', tecla, true);
+  fundo.addEventListener('click', (e) => { if (e.target === fundo) fechar(); });
+  fundo.querySelector('.novidades-ok').addEventListener('click', fechar);
+  document.body.appendChild(fundo);
+  fundo.querySelector('.novidades-ok').focus();
+}
+
+/** Mostra o aviso só se esta versão ainda não foi vista neste aparelho. */
+export function avisarSeNova(op) {
+  if (!NOVIDADES.length || lerVista() === NOVIDADES[0].id) return false;
+  mostrarNovidades(op);
+  return true;
+}
