@@ -984,5 +984,353 @@
   "afirmacao": "Suplementos podem substituir as refeições do dia a dia.",
   "verdadeiro": false,
   "explicacao": "Eles só complementam a alimentação; não substituem comida de verdade."
+ },
+ {
+  "id": "vf-fitness-117",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "O tendão de Aquiles é o tendão mais grosso do corpo humano.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-118",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "Ronnie Coleman e Lee Haney dividem o recorde de oito títulos do Mister Olympia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-119",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "O corpo produz lactato o tempo todo, inclusive em repouso.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-120",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "A palavra calistenia vem do grego e junta as ideias de beleza e força.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-121",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "Na corrida, existe uma fase em que os dois pés ficam fora do chão, o que a diferencia da caminhada.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-122",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "O IMC foi criado por um médico brasileiro.",
+  "verdadeiro": false,
+  "explicacao": "Foi criado pelo belga Adolphe Quetelet, no século 19."
+ },
+ {
+  "id": "vf-fitness-123",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "Mobilidade e flexibilidade significam exatamente a mesma coisa.",
+  "verdadeiro": false,
+  "explicacao": "Flexibilidade é o quanto o músculo alonga; mobilidade é a amplitude que a articulação alcança com controle."
+ },
+ {
+  "id": "vf-fitness-124",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "Alongar depois do treino elimina por completo a dor muscular tardia.",
+  "verdadeiro": false,
+  "explicacao": "O alongamento não evita a dor muscular tardia."
+ },
+ {
+  "id": "vf-fitness-125",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "Os 150 minutos semanais recomendados pela OMS são de atividade aeróbica intensa.",
+  "verdadeiro": false,
+  "explicacao": "Os 150 minutos são de atividade moderada; se for intensa, a meta cai para 75."
+ },
+ {
+  "id": "vf-fitness-126",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "A Maratona de Boston é tradicionalmente disputada em dezembro.",
+  "verdadeiro": false,
+  "explicacao": "Ela é disputada em abril."
+ },
+ {
+  "id": "vf-fitness-127",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "O treino de resistência muscular costuma usar mais repetições com carga menor.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-128",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "O alongamento precisa causar dor intensa para funcionar.",
+  "verdadeiro": false,
+  "explicacao": "O alongamento deve dar só uma leve tensão, sem dor."
+ },
+ {
+  "id": "vf-fitness-129",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "Prender a respiração durante todo o exercício é a forma correta de treinar.",
+  "verdadeiro": false,
+  "explicacao": "A respiração deve acompanhar o movimento."
+ },
+ {
+  "id": "vf-fitness-130",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "Beber água durante uma corrida longa ajuda a evitar a desidratação.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-131",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "A flexão de braço trabalha apenas o bíceps.",
+  "verdadeiro": false,
+  "explicacao": "Ela trabalha peitoral, ombros e tríceps."
+ },
+ {
+  "id": "vf-fitness-132",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "A planilha de treino deve ser ajustada com o tempo para a pessoa continuar evoluindo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-133",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "Quem treina de manhã queima mais gordura do que quem treina à noite.",
+  "verdadeiro": false,
+  "explicacao": "O que pesa é o gasto total de energia, não o horário."
+ },
+ {
+  "id": "vf-fitness-134",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "Correr com regularidade fortalece o coração.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-135",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "A balança é a única forma de medir o progresso de um treino.",
+  "verdadeiro": false,
+  "explicacao": "Medidas, fotos, força e disposição também mostram a evolução."
+ },
+ {
+  "id": "vf-fitness-136",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "O rolo de espuma pode ajudar a aliviar a tensão muscular.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-137",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "O sono profundo se concentra mais nas primeiras horas da noite.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-138",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "A mioglobina armazena oxigênio dentro das fibras musculares.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-139",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "A cafeína pode atrapalhar o sono se for consumida perto da hora de dormir.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-140",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "Durante o sono REM, os músculos do corpo ficam quase paralisados.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-141",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "A creatina pode aumentar um pouco o peso por reter água dentro do músculo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-142",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "Dormir pouco melhora a sensibilidade à insulina.",
+  "verdadeiro": false,
+  "explicacao": "Dormir pouco costuma piorar o controle do açúcar no sangue."
+ },
+ {
+  "id": "vf-fitness-143",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "A creatina é proibida pela Agência Mundial Antidoping.",
+  "verdadeiro": false,
+  "explicacao": "Ela é permitida e vendida como suplemento."
+ },
+ {
+  "id": "vf-fitness-144",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "Treinar em jejum garante mais perda de gordura no total.",
+  "verdadeiro": false,
+  "explicacao": "No balanço geral, pesa mais o déficit de calorias do dia inteiro."
+ },
+ {
+  "id": "vf-fitness-145",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "Suar com roupa de plástico faz perder gordura.",
+  "verdadeiro": false,
+  "explicacao": "Perde-se água, que volta ao beber líquidos."
+ },
+ {
+  "id": "vf-fitness-146",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "afirmacao": "O suor tem só água, sem sais minerais.",
+  "verdadeiro": false,
+  "explicacao": "O suor leva também sódio e outros minerais."
+ },
+ {
+  "id": "vf-fitness-147",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "O treino funcional trabalha movimentos como agachar, empurrar e puxar.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-148",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "A ioga pode ajudar a reduzir o estresse.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-149",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "O pilates coordena a respiração com o movimento.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-150",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "Beber água ajuda o corpo a controlar a temperatura durante o exercício.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-151",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "Ovos, carnes, leite e leguminosas são fontes de proteína.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-152",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "O pilates pode ser feito no solo, com colchonete, ou em aparelhos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-fitness-153",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "O treino funcional é exclusivo para atletas profissionais.",
+  "verdadeiro": false,
+  "explicacao": "Qualquer pessoa pode fazer, adaptando os exercícios ao seu nível."
+ },
+ {
+  "id": "vf-fitness-154",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "A ioga é só alongamento, sem nenhum trabalho de força.",
+  "verdadeiro": false,
+  "explicacao": "Muitas posturas pedem força, equilíbrio e resistência."
+ },
+ {
+  "id": "vf-fitness-155",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "A hidratação só importa para quem treina no calor.",
+  "verdadeiro": false,
+  "explicacao": "Importa em qualquer clima, porque o corpo perde água o tempo todo."
+ },
+ {
+  "id": "vf-fitness-156",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "A gordura é um nutriente de que o corpo não precisa.",
+  "verdadeiro": false,
+  "explicacao": "Ela fornece energia e ajuda a absorver algumas vitaminas."
+ },
+ {
+  "id": "vf-fitness-157",
+  "tipo": "vf",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "afirmacao": "O pilates não trabalha o equilíbrio.",
+  "verdadeiro": false,
+  "explicacao": "Muitos exercícios exigem equilíbrio e controle do centro do corpo."
  }
 ]

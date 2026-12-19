@@ -3716,5 +3716,327 @@
    "Apeninos"
   ],
   "correta": 0
+ },
+ {
+  "id": "mc-mundo-266",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual capital europeia fica a sede da OPEP, organização dos países exportadores de petróleo?",
+  "alternativas": [
+   "Viena",
+   "Genebra",
+   "Londres",
+   "Bruxelas"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-267",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Quais são os quatro países fundadores do Mercosul, em 1991?",
+  "alternativas": [
+   "Brasil, Argentina, Chile e Uruguai",
+   "Brasil, Argentina, Paraguai e Bolívia",
+   "Brasil, Argentina, Uruguai e Venezuela",
+   "Brasil, Argentina, Paraguai e Uruguai"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-268",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade fica a sede da Unesco, agência da ONU para educação, ciência e cultura?",
+  "alternativas": [
+   "Genebra",
+   "Roma",
+   "Paris",
+   "Nova York"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-269",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cidade suíça abriga a sede da Organização Mundial da Saúde?",
+  "alternativas": [
+   "Zurique",
+   "Genebra",
+   "Berna",
+   "Basileia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-270",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade dos Países Baixos fica o Tribunal Penal Internacional?",
+  "alternativas": [
+   "Amsterdã",
+   "Haia",
+   "Roterdã",
+   "Utrecht"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-271",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país ficam os mosteiros construídos no alto de pilares de rocha, em Meteora?",
+  "alternativas": [
+   "Grécia",
+   "Turquia",
+   "Bulgária",
+   "Itália"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-272",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país ficam as ruínas de Palmira, cidade antiga com colunas romanas no deserto?",
+  "alternativas": [
+   "Jordânia",
+   "Iraque",
+   "Líbano",
+   "Síria"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-273",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país fica a abadia de Mont-Saint-Michel, numa ilha rochosa cercada pelas marés?",
+  "alternativas": [
+   "Inglaterra",
+   "Irlanda",
+   "França",
+   "Espanha"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-274",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país do Sudeste Asiático tem o português como uma de suas línguas oficiais?",
+  "alternativas": [
+   "Camboja",
+   "Vietnã",
+   "Timor-Leste",
+   "Filipinas"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-275",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país africano é chamado de Pérola da África?",
+  "alternativas": [
+   "Ruanda",
+   "Uganda",
+   "Quênia",
+   "Tanzânia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-276",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o idioma oficial do Irã?",
+  "alternativas": [
+   "Persa",
+   "Árabe",
+   "Turco",
+   "Curdo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-277",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o idioma mais falado na Suíça?",
+  "alternativas": [
+   "Francês",
+   "Italiano",
+   "Romanche",
+   "Alemão"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-278",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país ficam os terraços brancos de travertino de Pamukkale?",
+  "alternativas": [
+   "Grécia",
+   "Itália",
+   "Irã",
+   "Turquia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-279",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual bloco de economias emergentes reúne Brasil, Rússia, Índia, China e África do Sul?",
+  "alternativas": [
+   "G7",
+   "OPEP",
+   "BRICS",
+   "União Europeia"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-280",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital da Hungria?",
+  "alternativas": [
+   "Praga",
+   "Budapeste",
+   "Bucareste",
+   "Belgrado"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-281",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "O nome de qual país sul-americano significa Pequena Veneza?",
+  "alternativas": [
+   "Venezuela",
+   "Colômbia",
+   "Equador",
+   "Guiana"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-282",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade fica a sede da OTAN?",
+  "alternativas": [
+   "Bruxelas",
+   "Paris",
+   "Londres",
+   "Washington"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-283",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual país da América Latina tem o francês como língua oficial?",
+  "alternativas": [
+   "Cuba",
+   "Jamaica",
+   "Costa Rica",
+   "Haiti"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-mundo-284",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual país asiático é conhecido como Terra do Sorriso?",
+  "alternativas": [
+   "Vietnã",
+   "Mianmar",
+   "Tailândia",
+   "Camboja"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-mundo-285",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual país europeu é dividido em cantões?",
+  "alternativas": [
+   "Áustria",
+   "Suíça",
+   "Bélgica",
+   "Noruega"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-286",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual continente tem o maior número de países?",
+  "alternativas": [
+   "Ásia",
+   "África",
+   "Europa",
+   "América"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-mundo-287",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual mar fica entre a Grécia e a Turquia?",
+  "alternativas": [
+   "Mar Egeu",
+   "Mar Adriático",
+   "Mar Negro",
+   "Mar Báltico"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-mundo-288",
+  "tipo": "multipla",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "pergunta": "Qual é a capital da Coreia do Sul?",
+  "alternativas": [
+   "Busan",
+   "Pyongyang",
+   "Incheon",
+   "Seul"
+  ],
+  "correta": 3
  }
 ]

@@ -2887,5 +2887,957 @@
    "Maratona de Boston"
   ],
   "correta": 1
+ },
+ {
+  "id": "mc-fitness-205",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual músculo do braço fica sob o bíceps e ajuda a flexionar o cotovelo?",
+  "alternativas": [
+   "Deltoide",
+   "Redondo maior",
+   "Braquial",
+   "Coracobraquial"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-206",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual cabeça do quadríceps também ajuda a flexionar o quadril?",
+  "alternativas": [
+   "Vasto lateral",
+   "Vasto medial",
+   "Vasto intermédio",
+   "Reto femoral"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-207",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o músculo mais profundo do abdômen, que funciona como uma faixa natural?",
+  "alternativas": [
+   "Transverso do abdômen",
+   "Reto abdominal",
+   "Oblíquo externo",
+   "Oblíquo interno"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-208",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos músculos formam o manguito rotador do ombro?",
+  "alternativas": [
+   "Dois",
+   "Quatro",
+   "Três",
+   "Cinco"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-209",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o levantamento terra com os pés bem afastados e as pontas para fora?",
+  "alternativas": [
+   "Romeno",
+   "Stiff",
+   "Sumô",
+   "Hack"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-210",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é a principal função do glúteo médio?",
+  "alternativas": [
+   "Esticar o joelho",
+   "Flexionar o quadril",
+   "Aproximar as pernas",
+   "Afastar a perna do corpo"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-211",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual músculo forma a parte mais superficial da panturrilha, a barriga da perna?",
+  "alternativas": [
+   "Gastrocnêmio",
+   "Sóleo",
+   "Tibial anterior",
+   "Fibular"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-212",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "No rest-pause, o que se faz ao chegar à falha?",
+  "alternativas": [
+   "Reduz a carga pela metade",
+   "Pausa curta e segue com a mesma carga",
+   "Troca de exercício",
+   "Encerra o treino"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-213",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Em que ano a maratona feminina estreou nos Jogos Olímpicos?",
+  "alternativas": [
+   "1976",
+   "1980",
+   "1984",
+   "1988"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-214",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país fica Iten, vila famosa por treinar corredores de elite?",
+  "alternativas": [
+   "Etiópia",
+   "Uganda",
+   "Tanzânia",
+   "Quênia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-215",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual região do corpo costuma doer a síndrome da banda iliotibial, comum em corredores?",
+  "alternativas": [
+   "Lateral do joelho",
+   "Sola do pé",
+   "Parte de trás da coxa",
+   "Frente do tornozelo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-216",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Sentado com as solas dos pés juntas, na posição de borboleta, qual grupo muscular é alongado?",
+  "alternativas": [
+   "Isquiotibiais",
+   "Adutores",
+   "Glúteos",
+   "Quadríceps"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-217",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome do banco usado no teste de flexibilidade de sentar e alcançar?",
+  "alternativas": [
+   "Banco de Cooper",
+   "Banco de Borg",
+   "Banco de Wells",
+   "Banco de Sargent"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-218",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "No treino aeróbico, o que caracteriza a zona 2 de frequência cardíaca?",
+  "alternativas": [
+   "Esforço máximo de poucos segundos",
+   "Esforço de tiro em ritmo de prova",
+   "Repouso total",
+   "Esforço leve em que dá para conversar"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-219",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "O que é o limiar anaeróbico, na corrida?",
+  "alternativas": [
+   "Quando o lactato acumula mais do que sai",
+   "O fim do aquecimento",
+   "O máximo de oxigênio que o corpo usa",
+   "A frequência cardíaca de repouso"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-220",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual músculo fica sob o peitoral maior?",
+  "alternativas": [
+   "Serrátil anterior",
+   "Peitoral menor",
+   "Subescapular",
+   "Coracobraquial"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-221",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual destes músculos faz parte dos isquiotibiais?",
+  "alternativas": [
+   "Reto femoral",
+   "Sartório",
+   "Bíceps femoral",
+   "Grácil"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-222",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Quantas cabeças musculares tem o tríceps?",
+  "alternativas": [
+   "Duas",
+   "Quatro",
+   "Cinco",
+   "Três"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-223",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "No treino PPL, o que significam as três letras, em inglês?",
+  "alternativas": [
+   "Empurrar, puxar e pernas",
+   "Peito, perna e lombar",
+   "Ombros, costas e abdômen",
+   "Cardio, força e flexibilidade"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-224",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual é a distância mínima de uma ultramaratona?",
+  "alternativas": [
+   "Exatamente 21 km",
+   "Mais que 42,195 km",
+   "Mais que 10 km",
+   "Exatamente 50 milhas"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-225",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "A fascite plantar atinge qual parte do corpo?",
+  "alternativas": [
+   "Joelho",
+   "Panturrilha",
+   "Sola do pé",
+   "Ombro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-226",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual exercício de mobilidade alterna arredondar e arquear a coluna, de quatro apoios?",
+  "alternativas": [
+   "Cachorro-pássaro",
+   "Prancha",
+   "Ponte",
+   "Gato-vaca"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-227",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Na corrida de rua, o que significa a sigla DNF?",
+  "alternativas": [
+   "Não terminou a prova",
+   "Largou na frente",
+   "Chegou em primeiro",
+   "Foi desclassificado por doping"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-228",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Quem corre 10 km em 50 minutos tem qual pace médio?",
+  "alternativas": [
+   "4 minutos por quilômetro",
+   "5 minutos por quilômetro",
+   "6 minutos por quilômetro",
+   "4 minutos e 30 por quilômetro"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-229",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Em qual exercício se usa o banco Scott?",
+  "alternativas": [
+   "Tríceps testa",
+   "Elevação lateral",
+   "Rosca direta",
+   "Remada curvada"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-230",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Em pé, segurar o pé atrás e puxar o calcanhar até o glúteo alonga qual músculo?",
+  "alternativas": [
+   "Peitoral",
+   "Dorsal",
+   "Tibial anterior",
+   "Quadríceps"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-231",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Quanto tempo costuma durar um aquecimento antes do treino?",
+  "alternativas": [
+   "De 5 a 10 minutos",
+   "De 30 a 40 minutos",
+   "Menos de 1 minuto",
+   "De 1 a 2 horas"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-232",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual exercício usa um banco atrás do corpo para trabalhar o tríceps com o peso do corpo?",
+  "alternativas": [
+   "Prancha lateral",
+   "Mergulho no banco",
+   "Remada baixa",
+   "Abdominal infra"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-233",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Para que os atletas passam pó de magnésio nas mãos?",
+  "alternativas": [
+   "Aquecer os músculos",
+   "Evitar bolhas nos pés",
+   "Melhorar a pegada",
+   "Repor minerais"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-234",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Quantas quilocalorias tem um grama de proteína?",
+  "alternativas": [
+   "Dois",
+   "Sete",
+   "Nove",
+   "Quatro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-235",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Na pegada supinada, como ficam as palmas das mãos?",
+  "alternativas": [
+   "Voltadas para cima",
+   "Voltadas para baixo",
+   "Voltadas uma para a outra",
+   "Voltadas para fora"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-236",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Sentado, puxando um cabo até a barriga com os pés apoiados, qual exercício trabalha as costas?",
+  "alternativas": [
+   "Puxada alta",
+   "Remada baixa",
+   "Crucifixo inverso",
+   "Desenvolvimento"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-237",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual faixa de repetições costuma ser associada à resistência muscular?",
+  "alternativas": [
+   "De 1 a 3",
+   "De 4 a 6",
+   "15 ou mais",
+   "De 6 a 8"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-238",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Para que serve o treino regenerativo de corrida?",
+  "alternativas": [
+   "Bater o recorde pessoal",
+   "Treinar a velocidade máxima",
+   "Medir o VO2 máx",
+   "Ajudar na recuperação, em ritmo leve"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-239",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual faixa de proteína por quilo de peso ao dia costuma ser indicada a quem treina força?",
+  "alternativas": [
+   "De 0,1 a 0,3 g por quilo",
+   "De 1,6 a 2,2 g por quilo",
+   "De 3 a 4 g por quilo",
+   "Mais de 5 g por quilo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-240",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o principal eletrólito perdido no suor?",
+  "alternativas": [
+   "Potássio",
+   "Cálcio",
+   "Ferro",
+   "Sódio"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-241",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome em sânscrito da postura da criança, de descanso, na ioga?",
+  "alternativas": [
+   "Balasana",
+   "Tadasana",
+   "Savasana",
+   "Vrksasana"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-242",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual país Joseph Pilates abriu seu estúdio depois de deixar a Alemanha, nos anos 1920?",
+  "alternativas": [
+   "Inglaterra",
+   "Brasil",
+   "Estados Unidos",
+   "Argentina"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-243",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual aparelho de pilates tem formato de cadeira, com pedal e molas?",
+  "alternativas": [
+   "Reformer",
+   "Barrel",
+   "Cadillac",
+   "Chair (Wunda Chair)"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-244",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o exercício de caminhar segurando um peso pesado em cada mão?",
+  "alternativas": [
+   "Passada lateral",
+   "Caminhada do fazendeiro",
+   "Marcha atlética",
+   "Afundo andando"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-245",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual exercício leva a pessoa do chão até ficar em pé, com um peso erguido acima da cabeça?",
+  "alternativas": [
+   "Burpee",
+   "Levantamento terra",
+   "Levantamento turco",
+   "Elevação lateral"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-246",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "O que é a periodização do treino?",
+  "alternativas": [
+   "Variar carga e volume ao longo do tempo",
+   "Treinar sempre no mesmo horário",
+   "Repetir o mesmo treino todo dia",
+   "Medir o descanso entre as séries"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-247",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual técnica de recuperação alterna banhos de água quente e fria?",
+  "alternativas": [
+   "Crioterapia",
+   "Banho de contraste",
+   "Bandagem elástica",
+   "Massagem com bola"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-248",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual equipamento é uma meia esfera inflável com base plana, usada para treinar equilíbrio?",
+  "alternativas": [
+   "Step",
+   "Slackline",
+   "Kettlebell",
+   "Bosu"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-249",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "No cardio, o que significa a sigla LISS?",
+  "alternativas": [
+   "Esforço leve e constante, por muito tempo",
+   "Esforço máximo em tiros curtos",
+   "Treino só de força, sem pausas",
+   "Corrida em subida, sempre"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-250",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama o relógio biológico que regula o sono e a vigília em ciclos de cerca de 24 horas?",
+  "alternativas": [
+   "Ritmo cardíaco",
+   "Ritmo sináptico",
+   "Ritmo circadiano",
+   "Ritmo metabólico"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-251",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Como se chama a respiração do pilates que expande as costelas para os lados?",
+  "alternativas": [
+   "Respiração abdominal",
+   "Respiração clavicular",
+   "Apneia",
+   "Respiração lateral"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-252",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual tipo de fibra muscular é mais usado em arrancadas e saltos explosivos?",
+  "alternativas": [
+   "Fibras de contração lenta",
+   "Fibras de contração rápida",
+   "Fibras do músculo cardíaco",
+   "Fibras nervosas"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-253",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual aminoácido essencial é o mais ligado ao estímulo da síntese de proteína muscular?",
+  "alternativas": [
+   "Glicina",
+   "Alanina",
+   "Leucina",
+   "Glutamina"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-254",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Qual proteína do leite tem absorção mais lenta e costuma ser usada antes de dormir?",
+  "alternativas": [
+   "Caseína",
+   "Whey",
+   "Albumina",
+   "Colágeno"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-255",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "dificil",
+  "pergunta": "Na academia, quem é o spotter?",
+  "alternativas": [
+   "O instrutor que monta a ficha",
+   "Quem ajuda na segurança da série",
+   "O aluno que mais treina",
+   "O aparelho que conta repetições"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-256",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual é a dose diária comum de creatina na manutenção, em quem usa o suplemento?",
+  "alternativas": [
+   "De 30 a 50 gramas",
+   "De 0,1 a 0,5 grama",
+   "De 100 gramas",
+   "De 3 a 5 gramas"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-257",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual sinal simples ajuda a perceber desidratação leve?",
+  "alternativas": [
+   "Urina mais escura",
+   "Urina quase transparente",
+   "Mãos geladas",
+   "Cabelo oleoso"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-258",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual macronutriente costuma dar mais saciedade?",
+  "alternativas": [
+   "Açúcar",
+   "Álcool",
+   "Proteína",
+   "Sal"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-259",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "O que significa Namastê na ioga?",
+  "alternativas": [
+   "Respire fundo e relaxe",
+   "Hoje o dia é novo",
+   "Silêncio e foco",
+   "Eu me curvo a você, em respeito"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-260",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "O que é o treino funcional?",
+  "alternativas": [
+   "Treino só com máquinas guiadas",
+   "Exercícios que imitam o dia a dia",
+   "Treino feito somente deitado",
+   "Esteira com muita carga"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-261",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "No fisiculturismo, o que é a fase de cutting?",
+  "alternativas": [
+   "Ganhar o máximo de peso",
+   "Parar de treinar por um mês",
+   "Reduzir gordura, preservando músculo",
+   "Treinar só as pernas"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-262",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "O que é o overtraining?",
+  "alternativas": [
+   "Treino demais, sem recuperação",
+   "Treino com pouca carga",
+   "Treino feito só de manhã",
+   "Treino com muitos aparelhos"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-263",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual é a principal reserva de energia do corpo, em quantidade?",
+  "alternativas": [
+   "Glicogênio",
+   "Gordura",
+   "Creatina",
+   "Água"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-264",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual mineral, abundante no leite, é essencial para ossos e contração muscular?",
+  "alternativas": [
+   "Ferro",
+   "Zinco",
+   "Iodo",
+   "Cálcio"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-265",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Depois de um treino longo, qual combinação ajuda a repor energia e recuperar o músculo?",
+  "alternativas": [
+   "Carboidrato com proteína",
+   "Só gordura",
+   "Só fibra",
+   "Só água gelada"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-266",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Para a maioria das pessoas, qual bebida basta em treinos de até uma hora?",
+  "alternativas": [
+   "Isotônico",
+   "Refrigerante",
+   "Água",
+   "Suco adoçado"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-267",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual exercício leva os joelhos ao peito, alternando, em posição de prancha alta?",
+  "alternativas": [
+   "Prancha lateral",
+   "Polichinelo",
+   "Ponte",
+   "Escalador (mountain climber)"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-fitness-268",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual destes alimentos é um carboidrato complexo, de absorção mais lenta?",
+  "alternativas": [
+   "Açúcar refinado",
+   "Aveia",
+   "Bala de goma",
+   "Refrigerante"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-269",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual destes é um exercício pliométrico, baseado em saltos?",
+  "alternativas": [
+   "Rosca direta",
+   "Remada curvada",
+   "Salto na caixa (box jump)",
+   "Elevação lateral"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-fitness-270",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "O que é um dia de descanso ativo?",
+  "alternativas": [
+   "Atividade leve, como caminhar",
+   "Treino máximo de força",
+   "Dia inteiro sem se mexer",
+   "Treino dobrado de cardio"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-fitness-271",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual destes alimentos vegetais é boa fonte de proteína?",
+  "alternativas": [
+   "Alface",
+   "Lentilha",
+   "Pepino",
+   "Melancia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-fitness-272",
+  "tipo": "multipla",
+  "categoria": "fitness",
+  "dificuldade": "media",
+  "pergunta": "Qual exercício de core estende um braço e a perna oposta, apoiado em quatro apoios?",
+  "alternativas": [
+   "Prancha lateral",
+   "Ponte",
+   "Afundo",
+   "Bird dog"
+  ],
+  "correta": 3
  }
 ]

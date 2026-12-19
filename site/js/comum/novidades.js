@@ -4,6 +4,26 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-20',
+    titulo: 'Mais 400 perguntas novas',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Brasil, mundo e história: guerras mundiais, Guerra Fria, corrida espacial, países e mitologias do mundo',
+          'Esportes: futebol e Copas, Fórmula 1, Olimpíadas, lutas, esportes radicais, regras de esportes pouco conhecidos, musculação, corrida e nutrição esportiva',
+          'Todas as perguntas novas já têm a voz do apresentador',
+        ],
+      },
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Brasil, mundo e história e Esportes agora também misturam cerca de 25% de perguntas fáceis, 40% médias e 35% difíceis',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-19-2',
     titulo: 'Aposta com novos valores',
     secoes: [

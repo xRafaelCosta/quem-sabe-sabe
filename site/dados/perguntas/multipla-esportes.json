@@ -3582,5 +3582,1181 @@
    "Garry Kasparov"
   ],
   "correta": 0
+ },
+ {
+  "id": "mc-esportes-257",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual é o nome oficial do estádio do Maracanã?",
+  "alternativas": [
+   "Governador Magalhães Pinto",
+   "Jornalista Mário Filho",
+   "Cícero Pompeu de Toledo",
+   "Plácido Aderaldo Castelo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-258",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual goleiro brasileiro defendeu dois pênaltis na semifinal da Copa de 1998, contra a Holanda?",
+  "alternativas": [
+   "Dida",
+   "Gilmar",
+   "Taffarel",
+   "Zetti"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-259",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Quem marcou de pênalti o gol do título alemão na final da Copa de 1990?",
+  "alternativas": [
+   "Lothar Matthäus",
+   "Rudi Völler",
+   "Jürgen Klinsmann",
+   "Andreas Brehme"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-260",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Por qual equipe Emerson Fittipaldi foi campeão de Fórmula 1 em 1972?",
+  "alternativas": [
+   "Lotus",
+   "McLaren",
+   "Ferrari",
+   "Brabham"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-261",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Por qual equipe Nelson Piquet foi campeão de Fórmula 1 em 1981 e 1983?",
+  "alternativas": [
+   "Williams",
+   "Brabham",
+   "Lotus",
+   "McLaren"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-262",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade o GP do Brasil de Fórmula 1 foi disputado em Jacarepaguá, nos anos 1980?",
+  "alternativas": [
+   "Brasília",
+   "Porto Alegre",
+   "Rio de Janeiro",
+   "Curitiba"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-263",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual circuito belga de Fórmula 1 é famoso pela curva Eau Rouge?",
+  "alternativas": [
+   "Zolder",
+   "Nivelles",
+   "Zandvoort",
+   "Spa-Francorchamps"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-264",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual medalha o vôlei masculino do Brasil ganhou nos Jogos de Los Angeles, em 1984?",
+  "alternativas": [
+   "Prata",
+   "Ouro",
+   "Bronze",
+   "Nenhuma"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-265",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual era a posição de Fofão, lenda do vôlei feminino do Brasil?",
+  "alternativas": [
+   "Líbero",
+   "Levantadora",
+   "Central",
+   "Oposta"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-266",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual brasileiro foi campeão da NBA com o San Antonio Spurs em 2014?",
+  "alternativas": [
+   "Leandrinho",
+   "Nenê",
+   "Tiago Splitter",
+   "Anderson Varejão"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-267",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual astro do Boston Celtics ganhou três prêmios de MVP seguidos, de 1984 a 1986?",
+  "alternativas": [
+   "Magic Johnson",
+   "Kareem Abdul-Jabbar",
+   "Julius Erving",
+   "Larry Bird"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-268",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual edição dos Jogos Pan-Americanos o Brasil bateu os EUA na final do basquete masculino, em Indianápolis?",
+  "alternativas": [
+   "1987",
+   "1983",
+   "1991",
+   "1979"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-269",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Quantas vezes Roger Federer venceu o torneio de Wimbledon?",
+  "alternativas": [
+   "Sete",
+   "Oito",
+   "Cinco",
+   "Dez"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-270",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade Gustavo Kuerten ganhou o Masters Cup de 2000, que o levou ao número 1?",
+  "alternativas": [
+   "Madri",
+   "Paris",
+   "Lisboa",
+   "Xangai"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-271",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Quem marcou o gol da vitória do Internacional sobre o Barcelona na final do Mundial de 2006?",
+  "alternativas": [
+   "Fernandão",
+   "Alex",
+   "Rafael Sóbis",
+   "Adriano Gabiru"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-272",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual clube ganhou a primeira Copa do Brasil, em 1989?",
+  "alternativas": [
+   "Grêmio",
+   "Flamengo",
+   "Cruzeiro",
+   "Corinthians"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-273",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual clube foi campeão da Libertadores em 2006 e em 2010?",
+  "alternativas": [
+   "São Paulo",
+   "Internacional",
+   "Grêmio",
+   "Santos"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-274",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual clube tem mais títulos da Copa do Brasil, seis, até 2024?",
+  "alternativas": [
+   "Grêmio",
+   "Flamengo",
+   "Cruzeiro",
+   "Corinthians"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-275",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual seleção o Uruguai derrotou na final da primeira Copa do Mundo, em 1930?",
+  "alternativas": [
+   "Brasil",
+   "Iugoslávia",
+   "Chile",
+   "Argentina"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-276",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual seleção foi bicampeã mundial em 1934 e 1938?",
+  "alternativas": [
+   "Itália",
+   "Uruguai",
+   "Alemanha",
+   "Hungria"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-277",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual seleção, o Time de Ouro, perdeu a final da Copa de 1954 para a Alemanha Ocidental?",
+  "alternativas": [
+   "Áustria",
+   "Hungria",
+   "Iugoslávia",
+   "Tchecoslováquia"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-278",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quem marcou o gol do título da Espanha na final da Copa de 2010?",
+  "alternativas": [
+   "Xavi",
+   "David Villa",
+   "Andrés Iniesta",
+   "Fernando Torres"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-279",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual seleção foi a vice-campeã da Copa do Mundo de 2018?",
+  "alternativas": [
+   "Bélgica",
+   "Inglaterra",
+   "França",
+   "Croácia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-280",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual seleção venceu a Copa do Mundo de 1978, disputada em casa?",
+  "alternativas": [
+   "Argentina",
+   "Holanda",
+   "Brasil",
+   "Itália"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-281",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual piloto da Mercedes foi campeão de Fórmula 1 em 2016, vencendo o companheiro Lewis Hamilton?",
+  "alternativas": [
+   "Valtteri Bottas",
+   "Nico Rosberg",
+   "Sebastian Vettel",
+   "Daniel Ricciardo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-282",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Na Fórmula 1, o DRS serve para quê?",
+  "alternativas": [
+   "Fazer o pit stop mais rápido",
+   "Resfriar os freios",
+   "Abrir a asa traseira para ultrapassar",
+   "Trocar os pneus sem parar"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-283",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quantos pontos tem o set decisivo, o tie-break, no vôlei de quadra?",
+  "alternativas": [
+   "21",
+   "20",
+   "25",
+   "15"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-284",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quantos segundos tem o relógio de posse de bola no basquete da NBA?",
+  "alternativas": [
+   "24",
+   "30",
+   "20",
+   "35"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-285",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual tenista é conhecido pelo apelido de Nole?",
+  "alternativas": [
+   "Andy Murray",
+   "Novak Djokovic",
+   "Rafael Nadal",
+   "Roger Federer"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-286",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual Grand Slam de tênis abre a temporada, em janeiro?",
+  "alternativas": [
+   "Roland Garros",
+   "Wimbledon",
+   "Aberto da Austrália",
+   "US Open"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-287",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual tenista venceu Federer na épica final de Wimbledon de 2008?",
+  "alternativas": [
+   "Novak Djokovic",
+   "Andy Murray",
+   "Andy Roddick",
+   "Rafael Nadal"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-288",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual clube foi campeão brasileiro de 2017?",
+  "alternativas": [
+   "Corinthians",
+   "Palmeiras",
+   "Grêmio",
+   "Santos"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-289",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual atacante brasileiro era chamado de Imperador?",
+  "alternativas": [
+   "Romário",
+   "Adriano",
+   "Ronaldo",
+   "Luís Fabiano"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-290",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual atacante brasileiro tem o apelido de Animal?",
+  "alternativas": [
+   "Romário",
+   "Edílson",
+   "Edmundo",
+   "Viola"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-291",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual é o nome do estádio do Palmeiras, inaugurado em 2014?",
+  "alternativas": [
+   "Neo Química Arena",
+   "Arena Pacaembu",
+   "Arena Barueri",
+   "Allianz Parque"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-292",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual clube joga no estádio de São Januário?",
+  "alternativas": [
+   "Vasco",
+   "Botafogo",
+   "Fluminense",
+   "Flamengo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-293",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quantas vezes o Palmeiras ganhou a Libertadores, até 2024?",
+  "alternativas": [
+   "Duas",
+   "Três",
+   "Quatro",
+   "Cinco"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-294",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual clube ganhou a Libertadores de 1992 e 1993, com Telê Santana?",
+  "alternativas": [
+   "Flamengo",
+   "Grêmio",
+   "São Paulo",
+   "Cruzeiro"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-295",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual país sediou a Copa do Mundo de 1990?",
+  "alternativas": [
+   "Espanha",
+   "Estados Unidos",
+   "França",
+   "Itália"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-296",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual estádio é a casa do Barcelona?",
+  "alternativas": [
+   "Camp Nou",
+   "Mestalla",
+   "Anoeta",
+   "San Siro"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-297",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quantos títulos mundiais de Fórmula 1 tem Lewis Hamilton, até 2024?",
+  "alternativas": [
+   "Cinco",
+   "Sete",
+   "Seis",
+   "Oito"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-298",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual time ganhou a NBA em 2016, o primeiro título de sua história, com LeBron James?",
+  "alternativas": [
+   "Miami Heat",
+   "Golden State Warriors",
+   "Cleveland Cavaliers",
+   "Chicago Bulls"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-299",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual judoca brasileira ganhou o ouro acima de 78 kg em Paris 2024, o primeiro do Brasil naqueles Jogos?",
+  "alternativas": [
+   "Rafaela Silva",
+   "Beatriz Souza",
+   "Mayra Aguiar",
+   "Sarah Menezes"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-300",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual velejadora, filha de Torben Grael, ganhou o ouro olímpico em 2016 e em 2020, na classe 49er FX?",
+  "alternativas": [
+   "Kahena Kunze",
+   "Fernanda Oliveira",
+   "Isabel Swan",
+   "Martine Grael"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-301",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual judoca brasileiro ganhou o ouro olímpico em Barcelona 1992?",
+  "alternativas": [
+   "Rogério Sampaio",
+   "Aurélio Miguel",
+   "Henrique Guimarães",
+   "Douglas Vieira"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-302",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual skatista brasileiro ganhou a prata no street em Tóquio 2020?",
+  "alternativas": [
+   "Pedro Barros",
+   "Felipe Gustavo",
+   "Kelvin Hoefler",
+   "Luan Oliveira"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-303",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos títulos mundiais de surfe Gabriel Medina tinha até 2024?",
+  "alternativas": [
+   "Dois",
+   "Quatro",
+   "Cinco",
+   "Três"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-304",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual surfista, apelidado de Mineirinho, foi campeão mundial em 2015?",
+  "alternativas": [
+   "Gabriel Medina",
+   "Adriano de Souza",
+   "Filipe Toledo",
+   "Ítalo Ferreira"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-305",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual ilha havaiana fica a onda de Pipeline, palco clássico do surfe?",
+  "alternativas": [
+   "Maui",
+   "Kauai",
+   "Oahu",
+   "Molokai"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-306",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual classe de barco Robert Scheidt ganhou seus dois ouros olímpicos?",
+  "alternativas": [
+   "Laser",
+   "Star",
+   "Finn",
+   "470"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-307",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual estilo da natação o atleta larga já dentro da água?",
+  "alternativas": [
+   "Peito",
+   "Costas",
+   "Borboleta",
+   "Crawl"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-308",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos passos o jogador de handebol pode dar com a bola na mão, sem quicar nem passar?",
+  "alternativas": [
+   "Dois",
+   "Quatro",
+   "Cinco",
+   "Três"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-309",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "No futebol americano, quantas tentativas (downs) o ataque tem para avançar dez jardas?",
+  "alternativas": [
+   "Quatro",
+   "Três",
+   "Cinco",
+   "Seis"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-310",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "No golfe, como se chama terminar um buraco duas tacadas abaixo do par?",
+  "alternativas": [
+   "Albatroz",
+   "Bogey",
+   "Eagle",
+   "Birdie"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-311",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual torneio de golfe, disputado em Augusta, dá ao campeão uma jaqueta verde?",
+  "alternativas": [
+   "Aberto dos Estados Unidos",
+   "Aberto Britânico",
+   "PGA Championship",
+   "Masters"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-312",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Quantas barreiras tem a prova dos 110 metros com barreiras?",
+  "alternativas": [
+   "Oito",
+   "Dez",
+   "Doze",
+   "Seis"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-313",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Quanto pesa a bola do arremesso de peso masculino nos Jogos Olímpicos?",
+  "alternativas": [
+   "5 kg",
+   "6 kg",
+   "7,26 kg",
+   "8 kg"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-314",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual atleta sueco quebrou várias vezes o recorde mundial do salto com vara?",
+  "alternativas": [
+   "Mondo Duplantis",
+   "Sergey Bubka",
+   "Renaud Lavillenie",
+   "Thiago Braz"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-315",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Quantas medalhas de ouro olímpicas Usain Bolt tem, após a revisão do revezamento de 2008?",
+  "alternativas": [
+   "Nove",
+   "Oito",
+   "Sete",
+   "Seis"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-316",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país tem mais medalhas de ouro na história dos Jogos Olímpicos de Inverno?",
+  "alternativas": [
+   "Estados Unidos",
+   "Alemanha",
+   "Canadá",
+   "Noruega"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-317",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual brasileira ganhou títulos da WNBA pelo Houston Comets nos anos 1990?",
+  "alternativas": [
+   "Janeth Arcain",
+   "Hortência",
+   "Magic Paula",
+   "Alessandra Oliveira"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-318",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Qual prova do atletismo tem obstáculos e um fosso com água?",
+  "alternativas": [
+   "110 m com barreiras",
+   "Salto triplo",
+   "3.000 m com obstáculos",
+   "Revezamento 4x400 m"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-319",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "pergunta": "Quantos jogadores de cada time ficam em campo ao mesmo tempo no futebol americano?",
+  "alternativas": [
+   "Nove",
+   "Treze",
+   "Quinze",
+   "Onze"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-320",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual brasileira ganhou o ouro na maratona aquática dos Jogos de Tóquio?",
+  "alternativas": [
+   "Poliana Okimoto",
+   "Ana Marcela Cunha",
+   "Etiene Medeiros",
+   "Maria Lenk"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-321",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quantos rounds tem uma luta de título no UFC?",
+  "alternativas": [
+   "Três",
+   "Quatro",
+   "Cinco",
+   "Seis"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-322",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quantos rounds tem, no máximo, uma luta de título mundial no boxe profissional atual?",
+  "alternativas": [
+   "Doze",
+   "Dez",
+   "Quinze",
+   "Oito"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-323",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "No jiu-jítsu, qual faixa vem logo antes da preta na graduação de adultos?",
+  "alternativas": [
+   "Roxa",
+   "Marrom",
+   "Azul",
+   "Vermelha"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-324",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "De qual país é o ex-campeão do UFC Khabib Nurmagomedov?",
+  "alternativas": [
+   "Cazaquistão",
+   "Geórgia",
+   "Ucrânia",
+   "Rússia"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-325",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual lutador irlandês foi campeão do UFC em duas categorias ao mesmo tempo?",
+  "alternativas": [
+   "Conor McGregor",
+   "Michael Bisping",
+   "Dustin Poirier",
+   "Max Holloway"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-326",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Em qual país fica a Nazaré, famosa pelas ondas gigantes do surfe?",
+  "alternativas": [
+   "Espanha",
+   "França",
+   "Portugal",
+   "Marrocos"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-327",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Como se chama a manobra básica do skate em que a prancha salta junto com o skatista?",
+  "alternativas": [
+   "Kickflip",
+   "Heelflip",
+   "Grind",
+   "Ollie"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-328",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quantas pás tem o remo usado no caiaque?",
+  "alternativas": [
+   "Uma",
+   "Duas",
+   "Três",
+   "Quatro"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-329",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quantos strikes eliminam o batedor no beisebol?",
+  "alternativas": [
+   "Dois",
+   "Quatro",
+   "Três",
+   "Cinco"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-330",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quantas jardas tem o campo de futebol americano entre as duas linhas de gol?",
+  "alternativas": [
+   "Cem",
+   "Oitenta",
+   "Noventa",
+   "Cento e vinte"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-331",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual país é o berço do críquete?",
+  "alternativas": [
+   "Índia",
+   "Inglaterra",
+   "Austrália",
+   "África do Sul"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-332",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o arremessador no críquete?",
+  "alternativas": [
+   "Batsman",
+   "Pitcher",
+   "Wicketkeeper",
+   "Bowler"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-333",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o grau mais alto do sumô, o de campeão supremo?",
+  "alternativas": [
+   "Yokozuna",
+   "Shogun",
+   "Sensei",
+   "Ronin"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-334",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Qual arte marcial japonesa é praticada com espadas de bambu?",
+  "alternativas": [
+   "Judô",
+   "Aikidô",
+   "Kendô",
+   "Karatê"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-335",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "No curling, para que serve varrer o gelo à frente da pedra?",
+  "alternativas": [
+   "Derreter o gelo para ela parar",
+   "Marcar pontos extras",
+   "Tirar a pedra do adversário",
+   "Ajudar a pedra a deslizar mais"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-esportes-336",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "O lema olímpico \"Citius, Altius, Fortius\" quer dizer mais rápido, mais alto e...?",
+  "alternativas": [
+   "Mais longe",
+   "Mais forte",
+   "Mais leve",
+   "Mais bravo"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-337",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "No rúgbi, em qual direção a bola pode ser passada com as mãos?",
+  "alternativas": [
+   "Só para a frente",
+   "Para qualquer direção",
+   "Nunca para a frente",
+   "Só para trás"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-esportes-338",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Quantos innings tem um jogo de beisebol profissional?",
+  "alternativas": [
+   "Nove",
+   "Sete",
+   "Oito",
+   "Dez"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-esportes-339",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "O que é um ace no tênis?",
+  "alternativas": [
+   "Saque que bate na rede",
+   "Saque que o rival não consegue tocar",
+   "Duas faltas seguidas no saque",
+   "Ponto ganho após longa troca"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-esportes-340",
+  "tipo": "multipla",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o jogador que lança a bola no futebol americano?",
+  "alternativas": [
+   "Linebacker",
+   "Running back",
+   "Kicker",
+   "Quarterback"
+  ],
+  "correta": 3
  }
 ]

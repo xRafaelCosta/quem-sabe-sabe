@@ -992,5 +992,102 @@
   "afirmacao": "A Revolução Francesa aconteceu antes da independência dos Estados Unidos.",
   "verdadeiro": false,
   "explicacao": "A independência dos EUA foi em 1776 e a Revolução Francesa, em 1789."
+ },
+ {
+  "id": "vf-historia-118",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Na missão Apollo 11, só dois dos três astronautas pisaram na Lua.",
+  "verdadeiro": true,
+  "explicacao": "Michael Collins ficou em órbita, pilotando o módulo de comando."
+ },
+ {
+  "id": "vf-historia-119",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Ao fim da Segunda Guerra, a Coreia foi dividida no paralelo 17.",
+  "verdadeiro": false,
+  "explicacao": "A divisão foi no paralelo 38; o paralelo 17 dividiu o Vietnã."
+ },
+ {
+  "id": "vf-historia-120",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Winston Churchill ganhou o Prêmio Nobel de Literatura.",
+  "verdadeiro": true,
+  "explicacao": "Recebeu o prêmio em 1953, por seus livros de história e discursos."
+ },
+ {
+  "id": "vf-historia-121",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "A bomba atômica lançada em Hiroshima se chamava Fat Man.",
+  "verdadeiro": false,
+  "explicacao": "Fat Man foi a de Nagasaki; a de Hiroshima se chamava Little Boy."
+ },
+ {
+  "id": "vf-historia-122",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "A Alemanha nazista e a União Soviética invadiram a Polônia em 1939, cada uma por um lado.",
+  "verdadeiro": true,
+  "explicacao": "Os alemães entraram em 1º de setembro e os soviéticos, em 17 de setembro."
+ },
+ {
+  "id": "vf-historia-123",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "A União Soviética testou sua primeira bomba atômica só nos anos 1960.",
+  "verdadeiro": false,
+  "explicacao": "O teste foi em 1949, quatro anos depois de Hiroshima."
+ },
+ {
+  "id": "vf-historia-124",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "afirmacao": "Mahatma Gandhi foi assassinado por um soldado britânico, em 1948.",
+  "verdadeiro": false,
+  "explicacao": "Foi morto por um nacionalista hindu, Nathuram Godse."
+ },
+ {
+  "id": "vf-historia-125",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Estados Unidos e União Soviética disputaram a corrida espacial durante a Guerra Fria.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-historia-126",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "A Revolução Russa de 1917 aconteceu no reinado do czar Pedro, o Grande.",
+  "verdadeiro": false,
+  "explicacao": "Era o reinado de Nicolau II, que foi derrubado em 1917."
+ },
+ {
+  "id": "vf-historia-127",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Adolf Hitler nasceu na Alemanha.",
+  "verdadeiro": false,
+  "explicacao": "Nasceu na Áustria, na cidade de Braunau am Inn."
+ },
+ {
+  "id": "vf-historia-128",
+  "tipo": "vf",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "afirmacao": "Anne Frank escreveu seu famoso diário enquanto se escondia em Amsterdã.",
+  "verdadeiro": true
  }
 ]

@@ -2988,5 +2988,271 @@
    "Servo"
   ],
   "correta": 3
+ },
+ {
+  "id": "mc-historia-211",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual operação alemã, em junho de 1941, invadiu a União Soviética?",
+  "alternativas": [
+   "Operação Leão-Marinho",
+   "Operação Barbarossa",
+   "Operação Tempestade",
+   "Operação Cidadela"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-212",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Quais três líderes se reuniram em Yalta, na Crimeia, em fevereiro de 1945?",
+  "alternativas": [
+   "Roosevelt, Churchill e Stalin",
+   "Truman, Churchill e Stalin",
+   "Roosevelt, De Gaulle e Stalin",
+   "Roosevelt, Churchill e Chiang Kai-shek"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-213",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual doutrina americana de 1947 prometeu ajuda a países ameaçados pelo comunismo?",
+  "alternativas": [
+   "Doutrina Monroe",
+   "Doutrina Eisenhower",
+   "Doutrina Brejnev",
+   "Doutrina Truman"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-214",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual aliança militar de 1955 reuniu a União Soviética e países do Leste Europeu?",
+  "alternativas": [
+   "Comecon",
+   "Cominform",
+   "Pacto de Varsóvia",
+   "Pacto de Bagdá"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-215",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual presidente egípcio nacionalizou o Canal de Suez, em 1956?",
+  "alternativas": [
+   "Anwar Sadat",
+   "Hosni Mubarak",
+   "Gamal Abdel Nasser",
+   "Yasser Arafat"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-216",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país africano conquistou a independência da França, em 1962, após uma longa guerra?",
+  "alternativas": [
+   "Marrocos",
+   "Argélia",
+   "Senegal",
+   "Costa do Marfim"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-217",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual batalha naval de 1942 afundou quatro porta-aviões japoneses e virou a guerra no Pacífico?",
+  "alternativas": [
+   "Midway",
+   "Iwo Jima",
+   "Okinawa",
+   "Mar de Coral"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-218",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Quem fez a primeira caminhada espacial da história, em 1965?",
+  "alternativas": [
+   "Yuri Gagarin",
+   "Neil Armstrong",
+   "Edward White",
+   "Alexei Leonov"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-219",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "A invasão de qual país neutro levou o Reino Unido a entrar na Primeira Guerra, em 1914?",
+  "alternativas": [
+   "Holanda",
+   "Suíça",
+   "Dinamarca",
+   "Bélgica"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-220",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual líder foi o primeiro-ministro do Congo Belga, ex-colônia da Bélgica, independente em 1960?",
+  "alternativas": [
+   "Mobutu Sese Seko",
+   "Julius Nyerere",
+   "Patrice Lumumba",
+   "Kwame Nkrumah"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-221",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "dificil",
+  "pergunta": "Qual revolução de 1974 derrubou a ditadura em Portugal e levou à independência das colônias africanas?",
+  "alternativas": [
+   "Revolução Gloriosa",
+   "Revolução dos Cravos",
+   "Revolução de Veludo",
+   "Revolução Liberal do Porto"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-222",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Em qual cidade alemã foram julgados os líderes nazistas, depois da Segunda Guerra?",
+  "alternativas": [
+   "Nuremberg",
+   "Munique",
+   "Berlim",
+   "Frankfurt"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-223",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual cidade, colônia britânica, voltou ao controle da China em 1997?",
+  "alternativas": [
+   "Hong Kong",
+   "Macau",
+   "Xangai",
+   "Singapura"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-224",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual líder comandou a Revolução Cubana, vitoriosa em 1959?",
+  "alternativas": [
+   "Che Guevara",
+   "Salvador Allende",
+   "Fulgencio Batista",
+   "Fidel Castro"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-historia-225",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual líder comandou os bolcheviques na Revolução Russa de 1917?",
+  "alternativas": [
+   "Stalin",
+   "Trotski",
+   "Lênin",
+   "Nicolau II"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-historia-226",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual líder proclamou a República Popular da China, em 1949?",
+  "alternativas": [
+   "Chiang Kai-shek",
+   "Mao Tsé-tung",
+   "Deng Xiaoping",
+   "Sun Yat-sen"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-227",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual batalha aérea de 1940 impediu a Alemanha nazista de invadir o Reino Unido?",
+  "alternativas": [
+   "Batalha de Dunquerque",
+   "Batalha da Inglaterra",
+   "Batalha do Atlântico",
+   "Batalha de Berlim"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-historia-228",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Que tipo de guerra marcou a Frente Ocidental na Primeira Guerra Mundial?",
+  "alternativas": [
+   "Guerra de trincheiras",
+   "Guerra relâmpago",
+   "Guerra naval",
+   "Guerra de guerrilhas"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-historia-229",
+  "tipo": "multipla",
+  "categoria": "historia",
+  "dificuldade": "media",
+  "pergunta": "Qual líder fundou o Fascismo na Itália e governou o país de 1922 a 1943?",
+  "alternativas": [
+   "Giuseppe Garibaldi",
+   "Francisco Franco",
+   "António Salazar",
+   "Benito Mussolini"
+  ],
+  "correta": 3
  }
 ]

@@ -2993,5 +2993,257 @@
    "Escócia"
   ],
   "correta": 3
+ },
+ {
+  "id": "mc-folclore-212",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "O que significa Ragnarök, na mitologia nórdica?",
+  "alternativas": [
+   "A criação do mundo",
+   "O fim do mundo e dos deuses",
+   "O salão dos guerreiros",
+   "A festa de inverno dos deuses"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-213",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual deus nórdico perdeu uma das mãos ao prender o lobo Fenrir?",
+  "alternativas": [
+   "Tyr",
+   "Thor",
+   "Odin",
+   "Balder"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-214",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual deus nórdico vigia a ponte Bifrost e tocará a trombeta que anuncia o Ragnarök?",
+  "alternativas": [
+   "Balder",
+   "Loki",
+   "Tyr",
+   "Heimdall"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-215",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual deusa egípcia, com cabeça de gata, protegia o lar e as mulheres?",
+  "alternativas": [
+   "Ísis",
+   "Hátor",
+   "Bastet",
+   "Sekhmet"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-216",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual deus egípcio, de cabeça de íbis, era o patrono da escrita e da sabedoria?",
+  "alternativas": [
+   "Anúbis",
+   "Hórus",
+   "Tote",
+   "Sobek"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-217",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual deusa do Sol é considerada, no Japão, ancestral da família imperial?",
+  "alternativas": [
+   "Izanami",
+   "Amaterasu",
+   "Inari",
+   "Benzaiten"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-218",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual criatura do folclore japonês parece uma tartaruga em pé, vive nos rios e tem um prato d'água na cabeça?",
+  "alternativas": [
+   "Kappa",
+   "Tengu",
+   "Oni",
+   "Tanuki"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-219",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade alemã se passa a lenda do flautista que levou embora os ratos?",
+  "alternativas": [
+   "Bremen",
+   "Colônia",
+   "Heidelberg",
+   "Hamelin"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-220",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Na mitologia tupi, Jaci é a divindade de qual astro?",
+  "alternativas": [
+   "O Sol",
+   "O Trovão",
+   "A Terra",
+   "A Lua"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-221",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "pergunta": "Qual músico da mitologia grega desceu ao Hades para resgatar a esposa Eurídice?",
+  "alternativas": [
+   "Apolo",
+   "Hermes",
+   "Orfeu",
+   "Dionísio"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-222",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Como se chamam as guerreiras nórdicas que levam os heróis mortos em batalha para o Valhalla?",
+  "alternativas": [
+   "Amazonas",
+   "Valquírias",
+   "Ninfas",
+   "Sereias"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-223",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Na tradição tupi-guarani, de qual fenômeno Tupã é o espírito?",
+  "alternativas": [
+   "Do trovão",
+   "Da chuva",
+   "Do vento",
+   "Do fogo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-224",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual duende do folclore irlandês guarda um pote de ouro no fim do arco-íris?",
+  "alternativas": [
+   "Leprechaun",
+   "Banshee",
+   "Troll",
+   "Gnomo"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-folclore-225",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual jovem da mitologia grega se apaixonou pelo próprio reflexo na água?",
+  "alternativas": [
+   "Édipo",
+   "Adônis",
+   "Ícaro",
+   "Narciso"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-folclore-226",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Como se chama o símbolo egípcio da vida, uma cruz com uma alça no topo?",
+  "alternativas": [
+   "Escaravelho",
+   "Olho de Hórus",
+   "Ankh",
+   "Coluna Djed"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-folclore-227",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual criatura do folclore escandinavo é um gigante rude, que vive nas montanhas e sob pontes?",
+  "alternativas": [
+   "Elfo",
+   "Troll",
+   "Gnomo",
+   "Ogro"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-228",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Qual criatura mitológica é metade homem e metade cavalo?",
+  "alternativas": [
+   "Sátiro",
+   "Centauro",
+   "Minotauro",
+   "Quimera"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-folclore-229",
+  "tipo": "multipla",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "pergunta": "Em qual monte viviam os deuses, segundo os gregos antigos?",
+  "alternativas": [
+   "Monte Olimpo",
+   "Monte Parnaso",
+   "Monte Vesúvio",
+   "Monte Sinai"
+  ],
+  "correta": 0
  }
 ]

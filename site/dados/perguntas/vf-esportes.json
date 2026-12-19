@@ -1197,5 +1197,438 @@
   "dificuldade": "media",
   "afirmacao": "Rayssa Leal ganhou a medalha de bronze no skate street em Paris 2024.",
   "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-142",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "A final da Copa de 1994, entre Brasil e Itália, foi a primeira final de Copa decidida nos pênaltis.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-143",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "A Alemanha Ocidental venceu a Copa de 1974 batendo o Brasil na final.",
+  "verdadeiro": false,
+  "explicacao": "Ela venceu a Holanda na final; o Brasil ficou em quarto lugar."
+ },
+ {
+  "id": "vf-esportes-144",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O Brasil terminou a Copa de 1974 em quarto lugar.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-145",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "Nelson Piquet foi campeão mundial de Fórmula 1 pela Ferrari.",
+  "verdadeiro": false,
+  "explicacao": "Ele foi campeão pela Brabham, em 1981 e 1983, e pela Williams, em 1987."
+ },
+ {
+  "id": "vf-esportes-146",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "Ayrton Senna venceu o GP do Brasil de Fórmula 1 em 1991 e em 1993.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-147",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O São Paulo ganhou a Libertadores de 2005 derrotando o Grêmio na final.",
+  "verdadeiro": false,
+  "explicacao": "Na final de 2005, o São Paulo derrotou o Atlético Paranaense."
+ },
+ {
+  "id": "vf-esportes-148",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O Corinthians ganhou a Libertadores pela primeira vez em 2012.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-149",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "Michael Jordan encerrou a carreira na NBA jogando pelo Los Angeles Lakers.",
+  "verdadeiro": false,
+  "explicacao": "Ele encerrou a carreira no Washington Wizards."
+ },
+ {
+  "id": "vf-esportes-150",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "Kobe Bryant usou apenas a camisa 24 durante toda a carreira nos Lakers.",
+  "verdadeiro": false,
+  "explicacao": "Ele usou a camisa 8 e depois a 24."
+ },
+ {
+  "id": "vf-esportes-151",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "Gustavo Kuerten ganhou seu primeiro Roland Garros em 1997, derrotando Sergi Bruguera na final.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-152",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O Maracanã já recebeu duas finais de Copa do Mundo: a de 1950 e a de 2014.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-153",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O Flamengo ganhou a Libertadores pela primeira vez em 2019.",
+  "verdadeiro": false,
+  "explicacao": "O primeiro título veio em 1981, com Zico."
+ },
+ {
+  "id": "vf-esportes-154",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "A primeira Copa do Mundo, em 1930, teve treze seleções participantes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-155",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O Brasil foi eliminado pela Holanda nas quartas de final da Copa de 2010.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-156",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Rafael Nadal nunca venceu o torneio de Wimbledon.",
+  "verdadeiro": false,
+  "explicacao": "Nadal ganhou Wimbledon em 2008 e em 2010."
+ },
+ {
+  "id": "vf-esportes-157",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "No vôlei de quadra, um set normal termina com 25 pontos e vantagem mínima de dois.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-158",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "No basquete, cada lance livre convertido vale dois pontos.",
+  "verdadeiro": false,
+  "explicacao": "Cada lance livre vale um ponto."
+ },
+ {
+  "id": "vf-esportes-159",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Roland Garros é o único Grand Slam de tênis disputado em quadra de saibro.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-160",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Na Fórmula 1, a bandeira azul avisa o piloto de que um carro mais rápido vai ultrapassá-lo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-161",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Lewis Hamilton ganhou seus títulos de Fórmula 1 pela Red Bull.",
+  "verdadeiro": false,
+  "explicacao": "Ele ganhou títulos pela McLaren e pela Mercedes."
+ },
+ {
+  "id": "vf-esportes-162",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O Vitória, de Salvador, joga de azul, vermelho e branco.",
+  "verdadeiro": false,
+  "explicacao": "O Vitória é rubro-negro; azul, vermelho e branco são as cores do Bahia."
+ },
+ {
+  "id": "vf-esportes-163",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O Ceará e o Fortaleza fazem o clássico chamado Clássico-Rei.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-164",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Uma partida de handebol dura 90 minutos.",
+  "verdadeiro": false,
+  "explicacao": "São dois tempos de 30 minutos, 60 no total."
+ },
+ {
+  "id": "vf-esportes-165",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O estádio Beira-Rio, casa do Internacional, fica em Curitiba.",
+  "verdadeiro": false,
+  "explicacao": "O Beira-Rio fica em Porto Alegre."
+ },
+ {
+  "id": "vf-esportes-166",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "A abertura da Copa do Mundo de 2014 foi disputada no Maracanã.",
+  "verdadeiro": false,
+  "explicacao": "Foi na Arena Corinthians, em São Paulo."
+ },
+ {
+  "id": "vf-esportes-167",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "Neymar jogou no Barcelona e no Paris Saint-Germain.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-168",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O decatlo começa com a prova dos 1.500 metros.",
+  "verdadeiro": false,
+  "explicacao": "Ele abre com os 100 metros rasos e termina com os 1.500 metros."
+ },
+ {
+  "id": "vf-esportes-169",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O primeiro Super Bowl foi disputado em 1967.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-170",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "Uma partida de críquete em nível de Test pode durar até cinco dias.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-171",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O rúgbi nasceu na França.",
+  "verdadeiro": false,
+  "explicacao": "Nasceu na Inglaterra, na escola da cidade de Rugby."
+ },
+ {
+  "id": "vf-esportes-172",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "No curling, cada pedra de granito pesa quase 20 quilos.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-173",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "Os Jogos Paralímpicos de Inverno estrearam em 1976, na Suécia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-174",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O estilo borboleta da natação nasceu como uma variação do nado peito.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-175",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "No boxe, o nocaute técnico só acontece quando o lutador cai no chão.",
+  "verdadeiro": false,
+  "explicacao": "O árbitro ou o médico podem parar a luta mesmo sem queda, se o lutador não puder continuar."
+ },
+ {
+  "id": "vf-esportes-176",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O taekwondo olímpico usa coletes com sensores eletrônicos para registrar os golpes.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-177",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O vôlei de praia estreou nos Jogos Olímpicos em Atenas 2004.",
+  "verdadeiro": false,
+  "explicacao": "Estreou em Atlanta 1996."
+ },
+ {
+  "id": "vf-esportes-178",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "A natação só entrou nos Jogos Olímpicos em 1920.",
+  "verdadeiro": false,
+  "explicacao": "Ela já estava na primeira edição moderna, em Atenas 1896."
+ },
+ {
+  "id": "vf-esportes-179",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O tênis de mesa estreou nos Jogos Olímpicos em Tóquio 1964.",
+  "verdadeiro": false,
+  "explicacao": "Estreou em Seul 1988."
+ },
+ {
+  "id": "vf-esportes-180",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "afirmacao": "O badminton estreou como esporte olímpico oficial em Barcelona 1992.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-181",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "A esgrima olímpica tem três armas: espada, florete e sabre.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-182",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "A maratona aquática é disputada em águas abertas, como mar ou lago.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-183",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "As bolas de futebol americano e de rúgbi são ovais.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-184",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "No jiu-jítsu, uma luta pode terminar por finalização, com chave ou estrangulamento.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-185",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "No futebol americano, depois do touchdown o time pode tentar um ponto extra.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-186",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O críquete é muito popular na Índia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-esportes-187",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O golfe nasceu nos Estados Unidos.",
+  "verdadeiro": false,
+  "explicacao": "Nasceu na Escócia."
+ },
+ {
+  "id": "vf-esportes-188",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "No beisebol, o jogador que arremessa a bola é chamado de catcher.",
+  "verdadeiro": false,
+  "explicacao": "Ele é o pitcher; o catcher é o receptor, que fica atrás do batedor."
+ },
+ {
+  "id": "vf-esportes-189",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O sumô é disputado em um ringue quadrado, de lona.",
+  "verdadeiro": false,
+  "explicacao": "É disputado em um círculo de argila, o dohyo."
+ },
+ {
+  "id": "vf-esportes-190",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "O curling é disputado sobre grama.",
+  "verdadeiro": false,
+  "explicacao": "É disputado sobre o gelo."
+ },
+ {
+  "id": "vf-esportes-191",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "No nado borboleta, o atleta nada de costas.",
+  "verdadeiro": false,
+  "explicacao": "Ele nada de peito para baixo; o estilo de costas é outro."
+ },
+ {
+  "id": "vf-esportes-192",
+  "tipo": "vf",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "afirmacao": "No boxe profissional, cada round dura dez minutos.",
+  "verdadeiro": false,
+  "explicacao": "Cada round dura três minutos."
  }
 ]

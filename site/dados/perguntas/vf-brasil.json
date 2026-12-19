@@ -1237,5 +1237,123 @@
   "afirmacao": "Brasília fica a cerca de 200 metros de altitude, perto do litoral.",
   "verdadeiro": false,
   "explicacao": "Brasília fica no Planalto Central, a mais de mil metros de altitude."
+ },
+ {
+  "id": "vf-brasil-146",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Depois da independência, o Brasil foi a única monarquia da América do Sul.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-147",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O salário mínimo começou a valer no Brasil em 1940, no governo de Getúlio Vargas.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-148",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Juscelino Kubitschek era médico antes de entrar na política.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-149",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "Júlio Prestes tomou posse como presidente da República, em 1930.",
+  "verdadeiro": false,
+  "explicacao": "Venceu a eleição, mas a Revolução de 1930 impediu a posse; Getúlio Vargas assumiu."
+ },
+ {
+  "id": "vf-brasil-150",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Brasil entrou na Primeira Guerra Mundial do lado da Alemanha.",
+  "verdadeiro": false,
+  "explicacao": "Em 1917, o Brasil declarou guerra à Alemanha, ao lado dos Aliados."
+ },
+ {
+  "id": "vf-brasil-151",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Hino da Independência foi composto por Dom Pedro II.",
+  "verdadeiro": false,
+  "explicacao": "A música é de Dom Pedro I, o imperador da Independência."
+ },
+ {
+  "id": "vf-brasil-152",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "O Rio Amazonas é o rio de maior volume de água do mundo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-153",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "afirmacao": "A Revolta da Vacina, de 1904, foi contra a vacina da febre amarela.",
+  "verdadeiro": false,
+  "explicacao": "A vacina obrigatória era contra a varíola."
+ },
+ {
+  "id": "vf-brasil-154",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "A vassoura foi o símbolo da campanha de Jânio Quadros à presidência.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-155",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Tancredo Neves tomou posse como presidente da República, em 1985.",
+  "verdadeiro": false,
+  "explicacao": "Adoeceu na véspera da posse e morreu; José Sarney assumiu."
+ },
+ {
+  "id": "vf-brasil-156",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Plano Piloto de Brasília lembra um avião, visto do alto.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-157",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Brasil é o único país da América do Sul que tem o português como língua oficial.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-brasil-158",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "Getúlio Vargas nasceu no Rio de Janeiro.",
+  "verdadeiro": false,
+  "explicacao": "Nasceu em São Borja, no Rio Grande do Sul."
+ },
+ {
+  "id": "vf-brasil-159",
+  "tipo": "vf",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "afirmacao": "O Pantanal é Patrimônio Natural da Humanidade, segundo a Unesco.",
+  "verdadeiro": true
  }
 ]

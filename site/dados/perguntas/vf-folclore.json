@@ -1007,5 +1007,100 @@
   "afirmacao": "O Hanucá é a festa judaica da colheita.",
   "verdadeiro": false,
   "explicacao": "O Hanucá lembra a reinauguração do Templo e o milagre do óleo."
+ },
+ {
+  "id": "vf-folclore-120",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "Na mitologia nórdica, Odin sacrificou um dos olhos em troca de sabedoria.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-121",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "Os antigos egípcios acreditavam que o coração do morto era pesado numa balança, contra uma pena.",
+  "verdadeiro": true,
+  "explicacao": "A pena era a de Maat, deusa da verdade e da justiça."
+ },
+ {
+  "id": "vf-folclore-122",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "Na mitologia nórdica, Thor andava num carro puxado por dois cavalos brancos.",
+  "verdadeiro": false,
+  "explicacao": "O carro de Thor era puxado por dois bodes."
+ },
+ {
+  "id": "vf-folclore-123",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "O martelo Mjölnir, de Thor, foi forjado por elfos.",
+  "verdadeiro": false,
+  "explicacao": "Foi feito por anões, grandes ferreiros da mitologia nórdica."
+ },
+ {
+  "id": "vf-folclore-124",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "Odin tinha dois corvos, Huginn e Muninn, que lhe contavam o que viam pelo mundo.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-125",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "dificil",
+  "afirmacao": "Os vikings acreditavam que os guerreiros mortos em batalha iam para o reino de Hel.",
+  "verdadeiro": false,
+  "explicacao": "Iam para o Valhalla, de Odin, ou para o campo de Freya; Hel recebia os que morriam de doença ou velhice."
+ },
+ {
+  "id": "vf-folclore-126",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "Na mitologia grega, Poseidon é o deus dos mares.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-folclore-127",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "Os centauros da mitologia grega eram metade homem e metade touro.",
+  "verdadeiro": false,
+  "explicacao": "Eram metade homem e metade cavalo; a criatura com cabeça de touro é o Minotauro."
+ },
+ {
+  "id": "vf-folclore-128",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "A Grande Esfinge de Gizé tem cabeça de leão.",
+  "verdadeiro": false,
+  "explicacao": "Tem corpo de leão e cabeça humana."
+ },
+ {
+  "id": "vf-folclore-129",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "Na lenda grega, as asas de Ícaro derreteram por causa do frio.",
+  "verdadeiro": false,
+  "explicacao": "A cera das asas derreteu com o calor do Sol, quando ele voou alto demais."
+ },
+ {
+  "id": "vf-folclore-130",
+  "tipo": "vf",
+  "categoria": "folclore",
+  "dificuldade": "media",
+  "afirmacao": "Hércules é o nome romano do herói grego Héracles.",
+  "verdadeiro": true
  }
 ]

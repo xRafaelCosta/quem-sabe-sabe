@@ -1241,5 +1241,136 @@
   "afirmacao": "O Trópico de Capricórnio fica no hemisfério norte.",
   "verdadeiro": false,
   "explicacao": "Fica no hemisfério sul; no norte fica o Trópico de Câncer."
+ },
+ {
+  "id": "vf-mundo-147",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "Kiribati é o único país do mundo que fica nos quatro hemisférios.",
+  "verdadeiro": true,
+  "explicacao": "O país é cortado pela Linha do Equador e pelo meridiano de 180 graus."
+ },
+ {
+  "id": "vf-mundo-148",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A bandeira do Paraguai tem um desenho diferente em cada lado.",
+  "verdadeiro": true,
+  "explicacao": "De um lado fica o brasão nacional e, do outro, o selo do Tesouro."
+ },
+ {
+  "id": "vf-mundo-149",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Antártida é regida por um tratado internacional, de 1959, que a reserva à paz e à pesquisa.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-150",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Reino Unido tem uma constituição escrita num único documento, como a dos Estados Unidos.",
+  "verdadeiro": false,
+  "explicacao": "A constituição britânica é formada por várias leis e tradições, sem um texto único."
+ },
+ {
+  "id": "vf-mundo-151",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O euro é a moeda oficial de todos os países da União Europeia.",
+  "verdadeiro": false,
+  "explicacao": "Alguns membros, como Polônia, Suécia e Dinamarca, mantêm moeda própria."
+ },
+ {
+  "id": "vf-mundo-152",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A Turquia é membro da OTAN.",
+  "verdadeiro": true,
+  "explicacao": "Faz parte da aliança desde 1952."
+ },
+ {
+  "id": "vf-mundo-153",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "O Japão é membro da OTAN.",
+  "verdadeiro": false,
+  "explicacao": "O Japão é apenas parceiro da aliança, não membro."
+ },
+ {
+  "id": "vf-mundo-154",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "afirmacao": "A sede do Mercosul fica em Buenos Aires.",
+  "verdadeiro": false,
+  "explicacao": "A sede do Mercosul fica em Montevidéu, no Uruguai."
+ },
+ {
+  "id": "vf-mundo-155",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "Os Países Baixos são uma monarquia.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-156",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "Mônaco é um principado, governado por um príncipe.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-157",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O português é língua oficial de Angola e de Moçambique.",
+  "verdadeiro": true
+ },
+ {
+  "id": "vf-mundo-158",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A Coreia do Sul faz fronteira por terra com a China.",
+  "verdadeiro": false,
+  "explicacao": "Por terra, só faz fronteira com a Coreia do Norte."
+ },
+ {
+  "id": "vf-mundo-159",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O Japão é governado por uma rainha.",
+  "verdadeiro": false,
+  "explicacao": "O chefe de Estado do Japão é o imperador."
+ },
+ {
+  "id": "vf-mundo-160",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "O idioma oficial do Egito é o persa.",
+  "verdadeiro": false,
+  "explicacao": "O idioma oficial é o árabe; o persa é falado no Irã."
+ },
+ {
+  "id": "vf-mundo-161",
+  "tipo": "vf",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "afirmacao": "A moeda oficial da China é o iene.",
+  "verdadeiro": false,
+  "explicacao": "A moeda chinesa é o yuan, também chamado de renminbi."
  }
 ]

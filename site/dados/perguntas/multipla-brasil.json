@@ -3712,5 +3712,327 @@
    "João Pessoa"
   ],
   "correta": 1
+ },
+ {
+  "id": "mc-brasil-265",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual marcha de revoltosos tenentistas percorreu o interior do Brasil entre 1925 e 1927?",
+  "alternativas": [
+   "Coluna Prestes",
+   "Marcha dos Cem Mil",
+   "Coluna Rondon",
+   "Marcha da Família"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-266",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual guerra camponesa, entre 1912 e 1916, aconteceu na divisa do Paraná com Santa Catarina?",
+  "alternativas": [
+   "Guerra dos Mascates",
+   "Cabanagem",
+   "Balaiada",
+   "Guerra do Contestado"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-267",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual presidente foi deposto pela Revolução de 1930?",
+  "alternativas": [
+   "Artur Bernardes",
+   "Epitácio Pessoa",
+   "Washington Luís",
+   "Campos Sales"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-268",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual lema marcou a campanha dos anos 1940 pela exploração estatal do petróleo brasileiro?",
+  "alternativas": [
+   "Pra frente, Brasil",
+   "O petróleo é nosso",
+   "Brasil, ame-o ou deixe-o",
+   "Ordem e Progresso"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-269",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual foi o primeiro presidente do Brasil reeleito, em 1998?",
+  "alternativas": [
+   "Getúlio Vargas",
+   "Fernando Henrique Cardoso",
+   "Luiz Inácio Lula da Silva",
+   "Dilma Rousseff"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-270",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país vizinho tem a maior fronteira terrestre com o Brasil?",
+  "alternativas": [
+   "Bolívia",
+   "Argentina",
+   "Peru",
+   "Venezuela"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-271",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual palácio carioca Getúlio Vargas se matou, em 1954?",
+  "alternativas": [
+   "Palácio Tiradentes",
+   "Palácio Guanabara",
+   "Palácio da Alvorada",
+   "Palácio do Catete"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-272",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Em 1975, o estado do Rio de Janeiro se fundiu com qual estado?",
+  "alternativas": [
+   "Espírito Santo",
+   "Minas Gerais",
+   "Guanabara",
+   "São Paulo"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-273",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual brasileira foi a primeira mulher eleita deputada federal, em 1933?",
+  "alternativas": [
+   "Bertha Lutz",
+   "Chiquinha Gonzaga",
+   "Carlota Pereira de Queirós",
+   "Nísia Floresta"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-274",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual governador gaúcho liderou a Campanha da Legalidade, em 1961, pela posse de João Goulart?",
+  "alternativas": [
+   "Carlos Lacerda",
+   "Leonel Brizola",
+   "Tancredo Neves",
+   "Ulysses Guimarães"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-275",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual país foi o primeiro a reconhecer a independência do Brasil, em 1824?",
+  "alternativas": [
+   "Estados Unidos",
+   "Portugal",
+   "Inglaterra",
+   "Argentina"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-276",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Qual presidente brasileiro morreu durante o mandato, em 1909?",
+  "alternativas": [
+   "Nilo Peçanha",
+   "Rodrigues Alves",
+   "Hermes da Fonseca",
+   "Afonso Pena"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-277",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "pergunta": "Em qual cidade mineira nasceu o presidente Juscelino Kubitschek?",
+  "alternativas": [
+   "Ouro Preto",
+   "Belo Horizonte",
+   "Uberaba",
+   "Diamantina"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-278",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual empresa brasileira, criada em 1969, fabrica aviões em São José dos Campos?",
+  "alternativas": [
+   "Petrobras",
+   "Vale",
+   "Embraer",
+   "Gol"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-279",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual rodovia, aberta em 1951, liga São Paulo ao Rio de Janeiro?",
+  "alternativas": [
+   "Régis Bittencourt",
+   "Via Dutra",
+   "Fernão Dias",
+   "Via Anchieta"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-280",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual presidente ficou conhecido como Presidente Bossa Nova?",
+  "alternativas": [
+   "Juscelino Kubitschek",
+   "Jânio Quadros",
+   "Getúlio Vargas",
+   "Eurico Dutra"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-281",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual presidente era chamado de Pai dos Pobres?",
+  "alternativas": [
+   "Getúlio Vargas",
+   "Juscelino Kubitschek",
+   "João Goulart",
+   "Jânio Quadros"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-282",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual ministra da Economia anunciou o Plano Collor, em 1990?",
+  "alternativas": [
+   "Dilma Rousseff",
+   "Marina Silva",
+   "Rita Camata",
+   "Zélia Cardoso de Mello"
+  ],
+  "correta": 3
+ },
+ {
+  "id": "mc-brasil-283",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual presidente era conhecido pelo apelido de Jango?",
+  "alternativas": [
+   "Jânio Quadros",
+   "Café Filho",
+   "João Goulart",
+   "Castelo Branco"
+  ],
+  "correta": 2
+ },
+ {
+  "id": "mc-brasil-284",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual destes estados tem a maior área territorial?",
+  "alternativas": [
+   "Paraná",
+   "Rio Grande do Sul",
+   "Santa Catarina",
+   "Ceará"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-285",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o maior estado do Centro-Oeste em área?",
+  "alternativas": [
+   "Goiás",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Distrito Federal"
+  ],
+  "correta": 1
+ },
+ {
+  "id": "mc-brasil-286",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o estado mais populoso do Nordeste?",
+  "alternativas": [
+   "Bahia",
+   "Pernambuco",
+   "Ceará",
+   "Maranhão"
+  ],
+  "correta": 0
+ },
+ {
+  "id": "mc-brasil-287",
+  "tipo": "multipla",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "pergunta": "Qual é o segundo maior bioma do Brasil em área, depois da Amazônia?",
+  "alternativas": [
+   "Mata Atlântica",
+   "Caatinga",
+   "Pampa",
+   "Cerrado"
+  ],
+  "correta": 3
  }
 ]
