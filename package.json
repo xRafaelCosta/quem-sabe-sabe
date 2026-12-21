@@ -6,7 +6,7 @@
   "scripts": {
     "test": "node --test \"testes/*.test.js\"",
     "validar": "node ferramentas/validar-banco.mjs && node ferramentas/indexar-banco.mjs",
-    "servir": "python -m http.server 8765 --directory site",
+    "servir": "node ferramentas/servir.mjs 8765",
     "css": "tailwindcss -c tailwind.config.cjs -i estilos/entrada.css -o site/css/estilo.css",
     "css:min": "tailwindcss -c tailwind.config.cjs -i estilos/entrada.css -o site/css/estilo.css --minify",
     "css:vigiar": "tailwindcss -c tailwind.config.cjs -i estilos/entrada.css -o site/css/estilo.css --watch"

@@ -205,7 +205,7 @@ function Topo({ q }) {
         ${!partida.desempate ? html`<span class="topo-rodada">Rodada ${partida.rodadaIdx + 1} de ${partida.rodadas.length}</span>` : ''}
         <${LogoQuadro} q=${q} mini />
         ${numeroPergunta ? html`<span class="topo-rodada">${numeroPergunta}</span>` : ''}
-        ${r.dobro && partida.rodadas.length > 1 && !partida.desempate ? html`<span class="selo-dobro">vale dobro</span>` : ''}` : ''}
+        ${r.dobro && partida.rodadas.length > 1 && !partida.desempate ? html`<span class="selo-dobro tw-inline-block tw-bg-ouro tw-text-[#3a2400] tw-font-black tw-uppercase tw-rounded-[10px] tw-px-[.6em] tw-py-[.1em] tw-text-[length:.8em]">vale dobro</span>` : ''}` : ''}
     </div>
     <div class="topo-sala">${codigo ? html`Entre na sala <b>${codigo}</b>` : 'Abrindo sala…'}</div>
   </header>`;

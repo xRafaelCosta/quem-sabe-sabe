@@ -131,26 +131,9 @@ button:focus-visible {
 
 /* ---------- tela inicial ---------- */
 
-.inicio {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 22px;
-  text-align: center;
-  padding: 24px;
-}
-
 .inicio .logo.grande {
   font-size: clamp(48px, 9vw, 120px);
   margin-bottom: 8px;
-}
-
-.inicio-sub {
-  margin: 0;
-  font-size: clamp(18px, 2.2vw, 30px);
-  opacity: .85;
 }
 
 .inicio .botao.grande {
@@ -200,26 +183,6 @@ button:focus-visible {
 .chip.ouro {
   background: var(--ouro);
   color: #3a2400;
-}
-
-.selo-dobro {
-  display: inline-block;
-  background: var(--ouro);
-  color: #3a2400;
-  font-weight: 900;
-  text-transform: uppercase;
-  border-radius: 10px;
-  padding: .1em .6em;
-  font-size: .8em;
-}
-
-.selo {
-  display: inline-block;
-  background: var(--ouro);
-  color: #3a2400;
-  font-weight: 800;
-  border-radius: 999px;
-  padding: .2em .8em;
 }
 
 /* =================================================================== TV */
@@ -12064,12 +12027,24 @@ body.digitando .reacoes-cel {
   text-transform: uppercase;
 }
 
+.tw-m-0 {
+  margin: 0px;
+}
+
+.tw-inline-block {
+  display: inline-block;
+}
+
 .tw-flex {
   display: flex;
 }
 
 .tw-min-h-screen {
   min-height: 100vh;
+}
+
+.tw-flex-col {
+  flex-direction: column;
 }
 
 .tw-items-center {
@@ -12080,8 +12055,49 @@ body.digitando .reacoes-cel {
   justify-content: center;
 }
 
+.tw-gap-\[22px\] {
+  gap: 22px;
+}
+
+.tw-rounded-\[10px\] {
+  border-radius: 10px;
+}
+
+.tw-rounded-full {
+  border-radius: 9999px;
+}
+
+.tw-bg-ouro {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 210 63 / var(--tw-bg-opacity, 1));
+}
+
 .tw-p-5 {
   padding: 1.25rem;
+}
+
+.tw-p-6 {
+  padding: 1.5rem;
+}
+
+.tw-px-\[\.6em\] {
+  padding-left: .6em;
+  padding-right: .6em;
+}
+
+.tw-px-\[\.8em\] {
+  padding-left: .8em;
+  padding-right: .8em;
+}
+
+.tw-py-\[\.1em\] {
+  padding-top: .1em;
+  padding-bottom: .1em;
+}
+
+.tw-py-\[\.2em\] {
+  padding-top: .2em;
+  padding-bottom: .2em;
 }
 
 .tw-text-center {
@@ -12090,6 +12106,31 @@ body.digitando .reacoes-cel {
 
 .tw-text-\[28px\] {
   font-size: 28px;
+}
+
+.tw-text-\[length\:\.8em\] {
+  font-size: .8em;
+}
+
+.tw-text-\[length\:clamp\(18px\,2\.2vw\,30px\)\] {
+  font-size: clamp(18px, 2.2vw, 30px);
+}
+
+.tw-font-black {
+  font-weight: 900;
+}
+
+.tw-font-extrabold {
+  font-weight: 800;
+}
+
+.tw-uppercase {
+  text-transform: uppercase;
+}
+
+.tw-text-\[\#3a2400\] {
+  --tw-text-opacity: 1;
+  color: rgb(58 36 0 / var(--tw-text-opacity, 1));
 }
 
 .tw-opacity-\[\.85\] {

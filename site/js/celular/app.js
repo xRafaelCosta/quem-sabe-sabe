@@ -1530,13 +1530,13 @@ function Resultado({ v }) {
     <div class="res-titulo">${titulo}</div>
     ${r.pontos > 0 && !v.secreto ? html`<div class="res-pontos">+${pontos(r.pontos)}</div>` : ''}
     ${r.pontos < 0 && !v.secreto ? html`<div class="res-pontos perda">−${pontos(-r.pontos)}</div>` : ''}
-    ${r.aposta ? html`<div class="selo">Aposta: ${pontos(r.aposta)}</div>` : ''}
-    ${r.maisPerto ? html`<div class="selo">Mais perto de todos!</div>` : ''}
-    ${r.sequencia >= 2 && r.acertou && !r.apostador && !['pensou', 'maioria', 'provavel', 'rabisco'].includes(tipo) && !r.aposta && !r.campainhaRodada && !v.ultimo ? html`<div class="selo">🔥 ${r.sequencia} seguidas</div>` : ''}
-    ${r.provavel?.souMaisVotado ? html`<div class="selo">😅 A turma escolheu você!</div>` : ''}
-    ${r.campeaoUltimo ? html`<div class="selo">🏆 Bônus de quem ficou de pé: +${pontos(r.bonus)}</div>` : ''}
-    ${r.eliminado ? html`<div class="selo perda">Você caiu da rodada</div>` : ''}
-    ${v.ultimo?.vivo && !r.campeaoUltimo ? html`<div class="selo">${r.acertou ? 'Continua de pé!' : 'Todos erraram: ninguém caiu!'}</div>` : ''}
+    ${r.aposta ? html`<div class="selo tw-inline-block tw-bg-ouro tw-text-[#3a2400] tw-font-extrabold tw-rounded-full tw-px-[.8em] tw-py-[.2em]">Aposta: ${pontos(r.aposta)}</div>` : ''}
+    ${r.maisPerto ? html`<div class="selo tw-inline-block tw-bg-ouro tw-text-[#3a2400] tw-font-extrabold tw-rounded-full tw-px-[.8em] tw-py-[.2em]">Mais perto de todos!</div>` : ''}
+    ${r.sequencia >= 2 && r.acertou && !r.apostador && !['pensou', 'maioria', 'provavel', 'rabisco'].includes(tipo) && !r.aposta && !r.campainhaRodada && !v.ultimo ? html`<div class="selo tw-inline-block tw-bg-ouro tw-text-[#3a2400] tw-font-extrabold tw-rounded-full tw-px-[.8em] tw-py-[.2em]">🔥 ${r.sequencia} seguidas</div>` : ''}
+    ${r.provavel?.souMaisVotado ? html`<div class="selo tw-inline-block tw-bg-ouro tw-text-[#3a2400] tw-font-extrabold tw-rounded-full tw-px-[.8em] tw-py-[.2em]">😅 A turma escolheu você!</div>` : ''}
+    ${r.campeaoUltimo ? html`<div class="selo tw-inline-block tw-bg-ouro tw-text-[#3a2400] tw-font-extrabold tw-rounded-full tw-px-[.8em] tw-py-[.2em]">🏆 Bônus de quem ficou de pé: +${pontos(r.bonus)}</div>` : ''}
+    ${r.eliminado ? html`<div class="selo perda tw-inline-block tw-bg-ouro tw-text-[#3a2400] tw-font-extrabold tw-rounded-full tw-px-[.8em] tw-py-[.2em]">Você caiu da rodada</div>` : ''}
+    ${v.ultimo?.vivo && !r.campeaoUltimo ? html`<div class="selo tw-inline-block tw-bg-ouro tw-text-[#3a2400] tw-font-extrabold tw-rounded-full tw-px-[.8em] tw-py-[.2em]">${r.acertou ? 'Continua de pé!' : 'Todos erraram: ninguém caiu!'}</div>` : ''}
     <div class="res-certo">${linha}</div>
     ${v.longe && v.pergunta?.texto && !r.bomba ? html`<p class="res-pergunta">${v.pergunta.texto}</p>` : ''}
     ${v.longe && r.extra ? html`<p class="res-extra">${r.extra}</p>` : ''}
@@ -1653,7 +1653,7 @@ function Jogo({ v }) {
       corpo = html`<div class="cel-rodada">
         <small>Rodada ${v.rodada.idx + 1} de ${v.rodada.total}</small>
         <${LogoQuadro} q=${v.rodada.tipo} />
-        ${v.rodada.dobro && v.rodada.total > 1 ? html`<div class="selo-dobro">Vale dobro!</div>` : ''}
+        ${v.rodada.dobro && v.rodada.total > 1 ? html`<div class="selo-dobro tw-inline-block tw-bg-ouro tw-text-[#3a2400] tw-font-black tw-uppercase tw-rounded-[10px] tw-px-[.6em] tw-py-[.1em] tw-text-[length:.8em]">Vale dobro!</div>` : ''}
         <p>${comoJogar(v.rodada.tipo, v.longe)}</p>
       </div>`;
       break;
