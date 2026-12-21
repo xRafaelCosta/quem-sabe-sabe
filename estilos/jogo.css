@@ -726,22 +726,22 @@ body.modo-celular { min-height: 100dvh; font-size: 17px; }
 
 /* Novidades: aviso de atualização (uma vez por versão) e histórico na tela inicial */
 .novidades-fundo { position: fixed; inset: 0; z-index: 9000; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(10, 4, 28, .78); backdrop-filter: blur(4px); animation: novidades-entra .25s ease-out; }
-.novidades-caixa { width: min(760px, 100%); max-height: 92vh; display: flex; flex-direction: column; gap: 14px; padding: clamp(18px, 3vw, 34px); border-radius: 24px; background: linear-gradient(160deg, #2b1066, #1b0a3c); box-shadow: 0 20px 60px rgba(0,0,0,.6), 0 0 0 3px rgba(255, 214, 0, .55); color: #fff; text-align: left; }
-.novidades-caixa h2 { margin: 0; text-align: center; font-size: clamp(24px, 3.2vw, 42px); color: #ffd600; }
-.novidades-lista { overflow-y: auto; padding-right: 10px; font-size: clamp(15px, 1.7vw, 22px); line-height: 1.35; scrollbar-width: thin; scrollbar-color: #ffd600 rgba(255,255,255,.12); }
+.novidades-caixa { width: min(540px, 100%); max-height: min(80vh, 580px); display: flex; flex-direction: column; gap: clamp(8px, 1.6vh, 12px); padding: clamp(14px, 2.4vh, 22px) clamp(16px, 2.4vh, 24px); border-radius: 20px; background: linear-gradient(160deg, #2b1066, #1b0a3c); box-shadow: 0 20px 60px rgba(0,0,0,.6), 0 0 0 3px rgba(255, 214, 0, .55); color: #fff; text-align: left; }
+.novidades-caixa h2 { margin: 0; text-align: center; font-size: clamp(20px, min(2.4vw, 4vh), 30px); color: #ffd600; }
+.novidades-lista { overflow-y: auto; padding-right: 10px; font-size: clamp(13px, min(1.4vw, 2.4vh), 17px); line-height: 1.3; scrollbar-width: thin; scrollbar-color: #ffd600 rgba(255,255,255,.12); }
 .novidades-lista::-webkit-scrollbar { width: 10px; }
 .novidades-lista::-webkit-scrollbar-track { background: rgba(255,255,255,.12); border-radius: 10px; }
 .novidades-lista::-webkit-scrollbar-thumb { background: #ffd600; border-radius: 10px; }
 .nota-nova h3 { opacity: 1; color: #ffd600; }
 .nota-divisa { margin: 22px 0 0; padding-top: 12px; border-top: 2px dashed rgba(255, 214, 0, .5); text-align: center; font-weight: 700; color: #ffd600; opacity: .85; }
 .nota-divisa + .nota-versao { border-top: 0; margin-top: 10px; padding-top: 0; }
-.novidades-dica { margin: -6px 0 0; text-align: center; font-size: clamp(13px, 1.4vw, 18px); opacity: .7; }
+.novidades-dica { margin: -6px 0 0; text-align: center; font-size: clamp(11px, min(1.1vw, 1.8vh), 14px); opacity: .7; }
 .nota-versao h3 { margin: 0 0 6px; font-size: 1em; opacity: .7; font-weight: 700; }
 .nota-versao + .nota-versao { margin-top: 18px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.18); }
 .nota-versao h4 { margin: 12px 0 4px; font-size: 1.1em; }
 .nota-versao ul { margin: 0; padding-left: 1.2em; }
 .nota-versao li { margin: 4px 0; }
-.novidades-ok { align-self: center; font-size: clamp(18px, 2.2vw, 30px); padding: .5em 1.6em; }
+.novidades-ok { align-self: center; font-size: clamp(15px, min(1.6vw, 2.8vh), 20px); padding: .45em 1.5em; }
 .novidades-ok:focus { outline: 4px solid #ffd600; outline-offset: 3px; }
 @keyframes novidades-entra { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: none; } }
 /* dancinha no celular de quem joga longe da TV */
