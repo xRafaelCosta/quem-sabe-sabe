@@ -4,6 +4,19 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-21c',
+    titulo: 'Ajustes no celular e no computador',
+    secoes: [
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'No celular de quem dirige o jogo, a barra de baixo não esconde mais as alternativas e os botões de voto, e tudo cabe melhor em celulares de tela pequena',
+          'Jogando pelo computador, o painel de respostas ficou do tamanho certo: os personagens e os textos não ficam mais enormes',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-21b',
     titulo: 'Ajuste no Jogo do Impostor',
     secoes: [
