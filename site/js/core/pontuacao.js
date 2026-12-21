@@ -56,6 +56,17 @@ export const PONTOS = {
   // Code BOOM: cada um que descobrir um código; quem sobrar com o código inteiro
   boomDestruir: 250,
   boomSobrevivente: 750,
+  // Genius (rodada): cada volta sobrevivida rende pouco; o último de pé (ou os que empatam no fim) leva o bônus
+  geniusVolta: 50,
+  geniusUltimo: 750,
+  // Jogo do Impostor: o impostor que não foi pego leva o grande prêmio; quem votar nele leva o seu (pegou, perdeu: sem chute)
+  impostorVenceu: 1000,
+  impostorAcerto: 500,
+  // Quem Escreveu?: quem adivinha o autor de uma resposta; o autor, por cada um que chutou outra pessoa
+  quemEscreveuAcerto: 250,
+  quemEscreveuEnganou: 150,
+  // Mini-games relâmpago entre as rodadas: quem ganhar (empate: todos os empatados)
+  miniRelampago: 250,
 };
 
 /** Em qual terço do tempo (0, 1 ou 2) a resposta chegou. */

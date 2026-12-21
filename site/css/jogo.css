@@ -797,3 +797,136 @@ body.modo-celular { min-height: 100dvh; font-size: 17px; }
 .novidades-ok { align-self: center; font-size: clamp(18px, 2.2vw, 30px); padding: .5em 1.6em; }
 .novidades-ok:focus { outline: 4px solid #ffd600; outline-offset: 3px; }
 @keyframes novidades-entra { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: none; } }
+/* dancinha no celular de quem joga longe da TV */
+.danca-cel { position: relative; display: flex; justify-content: center; margin: 4px auto 0; width: max-content; }
+.danca-cel .avatar.figura img { transform-origin: 50% 90%; }
+.danca-cel.rebola .avatar.figura img { animation: rebola .55s ease-in-out infinite; }
+.danca-cel.vira .avatar.figura img { animation: vira .6s ease-in-out infinite; }
+.danca-cel.parado .avatar.figura img { animation: danca-respira 2.4s ease-in-out infinite; }
+@keyframes danca-respira { 0%, 100% { transform: none; } 50% { transform: translateY(-4px) scale(1.02); } }
+.danca-cel .notas b { font-size: 9vw; }
+
+/* ------------------------------------------------------------ mini-games relâmpago (celular) */
+.rel-cel { flex: 1; display: flex; flex-direction: column; gap: 10px; }
+.rel-cel-topo { text-align: center; display: flex; flex-direction: column; }
+.rel-cel-topo b { font-size: 24px; }
+.rel-cel-topo small { font-size: 15px; opacity: .85; color: var(--qa, var(--ouro)); font-weight: 800; }
+.rel-cel .aviso-cel { min-height: 40vh; }
+.rel-cel .aviso-cel .olho { font-size: 72px; }
+.rel-cel-dedo { flex: 1; display: flex; flex-direction: column; gap: 10px; align-items: stretch; }
+.rel-cel-tempo { text-align: center; font-size: 56px; font-weight: 900; color: var(--qa, var(--ouro)); }
+.rel-cel-botao, .rel-cel-segura, .rel-cel-sinal { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; touch-action: none; }
+.rel-cel-botao { flex: 1; min-height: 52vh; border: 0; border-radius: 28px; background: var(--rosa); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  box-shadow: 0 8px 0 rgba(0, 0, 0, .35); font-family: inherit; }
+.rel-cel-botao:active { transform: translateY(5px); box-shadow: 0 3px 0 rgba(0, 0, 0, .35); }
+.rel-cel-botao span { font-size: 96px; font-weight: 900; line-height: 1; }
+.rel-cel-botao small { font-size: 18px; font-weight: 700; opacity: .9; }
+.rel-cel-sinal { flex: 1; min-height: 60vh; border: 0; border-radius: 28px; color: #fff; font-family: inherit; font-weight: 900; font-size: 44px; box-shadow: 0 8px 0 rgba(0, 0, 0, .35); text-shadow: 0 4px 0 rgba(0, 0, 0, .35); }
+.rel-cel-sinal.vermelho { background: #d1202f; }
+.rel-cel-sinal.verde { background: #1fbf55; font-size: 72px; }
+.rel-cel-segura { flex: 1; min-height: 60vh; border: 0; border-radius: 28px; background: var(--azul, #1d8cff); color: #fff; font-family: inherit; font-weight: 900; font-size: 30px; padding: 20px; box-shadow: 0 8px 0 rgba(0, 0, 0, .35); }
+.rel-cel-segura.segurando { background: var(--vermelho, #e63946); transform: translateY(5px); box-shadow: 0 3px 0 rgba(0, 0, 0, .35); }
+.rel-cel-bolinhas { position: relative; width: 100%; aspect-ratio: 1.6; background: rgba(0, 0, 0, .35); border-radius: 22px; }
+.rel-cel-bolinhas i { position: absolute; width: 8%; aspect-ratio: 1; margin: -4% 0 0 -4%; border-radius: 50%; box-shadow: inset -2px -3px 0 rgba(0, 0, 0, .2); }
+.rel-cel-chute { display: flex; flex-direction: column; gap: 14px; align-items: stretch; text-align: center; font-size: 24px; padding-top: 6vh; }
+.rel-cel-chute input { font-size: 56px; text-align: center; border-radius: 18px; border: 4px solid rgba(255, 255, 255, .4); background: rgba(0, 0, 0, .35); color: #fff; padding: 10px; font-weight: 900; font-family: inherit; }
+.rel-cel-tinta { display: flex; flex-direction: column; gap: 12px; text-align: center; font-size: 20px; }
+.rel-cel-palavra { font-size: 15vw; font-weight: 900; letter-spacing: 2px; padding: 4vh 0; text-shadow: 0 3px 0 rgba(0, 0, 0, .55); -webkit-text-stroke: 2px rgba(0, 0, 0, .45); }
+.rel-cel-cores { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.rel-cel-cores button { border: 0; border-radius: 20px; min-height: 16vh; font-size: 24px; font-weight: 900; color: #fff; text-shadow: 0 3px 0 rgba(0, 0, 0, .6); box-shadow: 0 6px 0 rgba(0, 0, 0, .35); font-family: inherit; }
+.rel-cel-cores button:active { transform: translateY(4px); box-shadow: 0 2px 0 rgba(0, 0, 0, .35); }
+.rel-cel-genius { display: flex; flex-direction: column; gap: 14px; text-align: center; font-size: 20px; }
+.rel-cel-pads { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.rel-cel-pads button { border: 0; border-radius: 26px; min-height: 26vh; background: var(--cor); opacity: .4; box-shadow: 0 6px 0 rgba(0, 0, 0, .35); touch-action: none; }
+.rel-cel-pads button:not(:disabled) { opacity: .85; }
+.rel-cel-pads button.aceso { opacity: 1; transform: scale(1.04); box-shadow: 0 0 40px var(--cor), 0 6px 0 rgba(0, 0, 0, .35); }
+.rel-cel-fim { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; font-size: 26px; }
+.rel-cel-fim .olho { font-size: 80px; }
+.rel-cel-fim.ganhei > b { color: var(--verde); }
+.rel-cel-fim p { margin: 0; font-size: 20px; }
+.rel-cel-fim ol { list-style: none; margin: 4px 0 0; padding: 0; width: 100%; display: flex; flex-direction: column; gap: 5px; }
+.rel-cel-fim li { display: flex; align-items: center; gap: 10px; background: rgba(0, 0, 0, .3); border-radius: 14px; padding: 4px 12px; font-size: 18px; text-align: left; }
+.rel-cel-fim li .pc-nome { flex: 1; font-weight: 800; }
+.rel-cel-fim li.eu { outline: 3px solid var(--qa, var(--ouro)); }
+.rel-cel-fim li.ganhou { background: rgba(34, 197, 94, .45); }
+.rel-cel-fim li.fora { opacity: .6; }
+.alterna-mini { align-self: center; margin: 4px 0; opacity: .75; }
+.alterna-mini.sel { opacity: 1; box-shadow: 0 0 0 3px var(--verde, #22c55e); }
+
+/* Jogo do Impostor (celular) */
+.imp-cartao { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; padding: 14px 16px 18px; border-radius: 22px; background: rgba(255, 255, 255, .96); color: #2b0f54; box-shadow: 0 6px 0 rgba(0, 0, 0, .28); cursor: pointer; user-select: none; }
+.imp-cartao small { font-size: 16px; font-weight: 800; opacity: .75; }
+.imp-cartao b { font-family: var(--fonte-forte, inherit); font-size: 40px; line-height: 1.1; word-break: break-word; }
+.imp-cartao span { font-size: 16px; font-weight: 700; opacity: .85; }
+.imp-cartao em { font-size: 13px; opacity: .55; font-style: normal; }
+.imp-cartao.impostor { background: #e63946; color: #fff; box-shadow: 0 6px 0 #7a0c18; }
+.imp-cartao.impostor small, .imp-cartao.impostor span { opacity: 1; }
+.imp-cartao.oculto { background: #3a2a63; color: #fff; padding: 22px; box-shadow: none; }
+.imp-cartao.oculto b { font-size: 22px; }
+.imp-form input { text-align: center; }
+.imp-votar { display: flex; flex-direction: column; gap: 10px; text-align: center; font-size: 22px; }
+.imp-voto-bt { display: flex; align-items: center; gap: 14px; padding: 8px 16px; border-radius: 18px; border: 0; background: rgba(255, 255, 255, .16); color: #fff; font: inherit; font-size: 22px; font-weight: 800; text-align: left; }
+.imp-voto-bt:active { background: var(--qa, var(--ouro)); color: #2b0f54; }
+.imp-cel-palavras { display: flex; flex-direction: column; gap: 5px; margin-top: 8px; font-size: 18px; }
+.imp-cel-cab, .imp-cel-linha { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 6px; align-items: center; }
+.imp-cel-cab { font-size: 14px; opacity: .75; text-align: center; font-weight: 800; }
+.imp-cel-linha { background: rgba(0, 0, 0, .3); border-radius: 14px; padding: 4px 8px; }
+.imp-cel-linha.eu { outline: 3px solid var(--qa, var(--ouro)); }
+.imp-cel-quem { display: flex; align-items: center; gap: 6px; font-weight: 800; min-width: 0; }
+.imp-cel-quem > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.imp-cel-pal { text-align: center; font-weight: 800; word-break: break-word; }
+.imp-cel-pal.vazia { opacity: .4; }
+.imp-cel-contagem { display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center; margin-top: 10px; font-size: 17px; opacity: .9; }
+.imp-cel-contagem .eu { font-weight: 900; }
+.aviso-impostor { text-align: center; font-size: 15px; margin: 6px 0; border-radius: 14px; }
+
+/* Quem Escreveu? (celular) */
+.qe-cel-pergunta { text-align: center; font-size: 22px; font-weight: 800; line-height: 1.2; margin: 8px 0; padding: 10px 14px; border-radius: 16px; background: rgba(255, 255, 255, .14); }
+.qe-cel-resposta { text-align: center; margin: 8px 0; padding: 10px 14px 14px; border-radius: 20px; background: rgba(255, 255, 255, .96); color: #0a2a43; box-shadow: 0 5px 0 rgba(0, 0, 0, .28); }
+.qe-cel-resposta small { display: block; font-size: 14px; font-weight: 800; opacity: .6; }
+.qe-cel-resposta q { display: block; font-family: var(--fonte-forte, inherit); font-size: 28px; line-height: 1.15; word-break: break-word; }
+
+/* ---------- Cassino ---------- */
+/* TV: o tema, o pote que cresce e a mesa com quem está em cada decisão */
+.tela-cassino { height: 100%; display: flex; flex-direction: column; gap: 14px; }
+.cas-corpo { flex: 1; display: flex; align-items: center; justify-content: center; gap: 70px; min-height: 0; padding-left: 380px; }
+.cas-esq { display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center; max-width: 900px; }
+.tela-cassino .apostas-titulo { font-size: 84px; }
+.tela-cassino .apostas-tema { font-size: 46px; border-color: var(--qa, var(--ouro)); }
+.cas-enunciado { font-size: 50px; font-weight: 800; line-height: 1.15; background: rgba(0,0,0,.4); border: 4px solid rgba(255,255,255,.25); border-radius: 26px; padding: 18px 34px; animation: surgir .4s ease-out; }
+.cas-pote { display: flex; flex-direction: column; align-items: center; gap: 10px; animation: pulsar .5s ease-out; }
+.cas-pilha { position: relative; width: 210px; height: 190px; }
+.cas-ficha { position: absolute; left: 0; width: 210px; height: 46px; border-radius: 50%; bottom: calc(var(--i) * 15px); border: 5px dashed rgba(255,255,255,.85);
+  box-shadow: 0 6px 0 rgba(0,0,0,.35); animation: surgir .35s ease-out backwards; animation-delay: calc(var(--i) * .04s); }
+.cas-ficha.c0 { background: #dc2626; } .cas-ficha.c1 { background: #1d4ed8; } .cas-ficha.c2 { background: #16a34a; } .cas-ficha.c3 { background: #111827; }
+.cas-pote-txt { display: flex; flex-direction: column; align-items: center; line-height: 1; }
+.cas-pote-txt small { font-size: 28px; text-transform: uppercase; letter-spacing: .12em; opacity: .85; }
+.cas-pote-txt b { font-family: var(--fonte-forte); font-size: 110px; color: var(--qa, var(--ouro)); text-shadow: 0 6px 0 rgba(0,0,0,.4); }
+.cas-j .cas-posto { font-size: 19px; font-weight: 900; color: var(--qa, var(--ouro)); white-space: nowrap; }
+.cas-j .cas-estado { font-size: 20px; font-weight: 900; border-radius: 999px; padding: 0 10px; background: rgba(0,0,0,.45); white-space: nowrap; }
+.cas-j .cas-estado.correu { background: var(--vermelho); }
+.cas-j .cas-estado.fora { opacity: .8; }
+.cas-j .cas-estado.pronto, .cas-j .cas-estado.dentro, .cas-j .cas-estado.mesa { background: var(--verde); color: #05260f; }
+.cas-j.cas-fora, .cas-j.cas-correu, .cas-j.cas-espera { opacity: .6; }
+.cas-j.cas-fora .avatar, .cas-j.cas-correu .avatar { filter: grayscale(.7); }
+.cas-j.cas-pronto .avatar, .cas-j.cas-dentro .avatar { border-color: var(--ouro); }
+.cas-j.cas-abre .avatar { border-color: var(--qa, var(--ouro)); box-shadow: 0 0 22px 4px rgba(255,210,63,.6); }
+.cas-j.cas-ganhou .avatar { border-color: var(--verde); box-shadow: 0 0 26px 6px rgba(34,197,94,.75); }
+.cas-botao { position: absolute; top: -10px; left: -6px; width: 34px; height: 34px; border-radius: 50%; background: #fff; color: #111; font-style: normal; font-weight: 900; font-size: 22px; display: grid; place-items: center; box-shadow: 0 3px 0 rgba(0,0,0,.4); z-index: 2; }
+.cas-j .faixa-pts.zero { background: rgba(0,0,0,.55); }
+.tela-cassino .faixa-pts { background: var(--verde); color: #05260f; }
+.tela-cassino .faixa-pts.perda { background: var(--vermelho) !important; color: #fff; }
+
+/* celular: tudo numa coluna, botões grandes com cara de ficha */
+.cassino-cel { flex: 1; display: flex; flex-direction: column; gap: 12px; }
+.cas-cel-topo { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 14px; opacity: .95; }
+.cas-cel-pote { font-size: 20px; color: var(--ouro); }
+.cas-cel-saldo { font-weight: 700; }
+.cas-cel-enunciado { background: rgba(0,0,0,.35); border-radius: 14px; padding: 12px 14px; font-size: 20px; font-weight: 700; text-align: center; }
+.cas-botoes { flex: 1; }
+.resp.aposta.cassino { border-radius: 50%; aspect-ratio: 1; min-height: 0; align-self: center; justify-self: center; width: 88%; border: 6px dashed rgba(255,255,255,.8); box-shadow: 0 6px 0 rgba(0,0,0,.35); }
+.cas-cel-aviso, .cas-cel-prontos { text-align: center; opacity: .85; font-size: 14px; }
+.cas-espera, .cas-fora { text-align: center; }
+.cas-fora b { font-size: 22px; }
+/* palavras longas na tabela do impostor: letra menor em vez de quebrar a palavra no meio */
+.imp-cel-linha > :not(.imp-cel-quem) { font-size: 15px; overflow-wrap: normal; word-break: normal; hyphens: auto; text-align: center; }

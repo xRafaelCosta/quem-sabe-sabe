@@ -69,7 +69,7 @@ cenário ou apresentador real**: tudo é original.
 | **Raciocínio** | Desafios variados, com **lógica e estimativa aparecendo o dobro**: **ordenar** 4 itens tocando na sequência; **memória** (a TV mostra algo por alguns segundos, some, vem a pergunta); **conta** digitando o número exato (gerada na hora: contas de várias operações, porcentagem, quadrados e **charadas de número**, como "pensei num número..."); **estimativa** (mais perto ganha mais); **lógica e sequência** (sequências, intruso, dedução, charadas, pegadinhas). |
 | **Verdadeiro ou Falso** | Relâmpago: afirmações em sequência, **5 s** cada, todos respondem; acertos seguidos **multiplicam** os pontos. |
 | **Pensou Igual** | A TV mostra um tema ("algo que se leva à praia") e cada um digita uma palavra. Respostas parecidas se juntam; quanto mais gente escreveu igual a você, mais pontos. |
-| **Aposta** | Antes de cada pergunta (múltipla escolha), **sem saber o tema**, o jogador aposta **250, 500, 750 ou 1000** (quem não escolhe aposta 250): acertou, ganha o que apostou; errou, perde a aposta (nunca abaixo de zero). Valores fixos para a aposta não explodir o placar. |
+| **Aposta** | Antes de cada pergunta (múltipla escolha), já sabendo o tema, o jogador aposta **250, 500, 750 ou 1000** (quem não escolhe aposta 250): acertou, ganha o que apostou; errou, perde a aposta (nunca abaixo de zero). Valores fixos para a aposta não explodir o placar. |
 | **Na Berlinda** | Um jogador por vez responde sozinho; os outros apostam se ele vai acertar ou errar. Quem adivinhar ganha 500; ele ganha 500 se acertar. Cada um vai à berlinda o mesmo número de vezes. |
 | **Balão-Bomba** | O balão passa de mão em mão. Quem está com ele recebe uma pergunta de **número exato** e chuta até acertar; a cada chute o jogo diz **mais** ou **menos**. Acertou em cheio: +250 e o balão vai para o próximo, com pergunta nova. O balão estoura numa hora **secreta** (35 a 90 s): quem estiver com ele perde 500 (nunca abaixo de zero). Cada rodada tem 1 a 6 balões; o próximo balão começa com quem vem depois de quem estourou. Se o diretor pular, ninguém perde. Na TV, o personagem de quem está com o balão aparece grande segurando o barbante; o balão cresce com o tempo, fica vermelho e apavorado, e o personagem treme; no estouro, explosão com pedaços de borracha e a tela chacoalha. |
 | **Mão na Campainha** | Múltipla escolha em que o celular vira uma **campainha**. Só **quem apertar primeiro** responde (8 s); depois do primeiro aperto a campainha **trava para todos**. Quem aperta e erra (ou deixa o tempo acabar) fica **de castigo**: não pode apertar na próxima pergunta da campainha. Acertou, +500; errou ou demorou, −250 (nunca abaixo de zero). Certo ou errado, a pergunta acaba ali. Ninguém apertou em 15 s, passa sem pontos. |
@@ -85,6 +85,9 @@ cenário ou apresentador real**: tudo é original.
 | **Onde Fica Isso?** | Uma **foto** (rua, paisagem, monumento ou comida típica, do Brasil ou do mundo) e **quatro lugares** para escolher, como na múltipla escolha (25 s; acertou pela velocidade, como a múltipla). As erradas vêm de outras fotos do mesmo mapa (Brasil com Brasil, mundo com mundo): uma das mais próximas do lugar certo e duas sorteadas, sem repetir cidade; a posição da certa é sorteada. A foto aparece primeiro; os lugares, só depois que o Zé chama. Na revelação aparece o nome do lugar e o Zé diz onde fica. Quem joga de longe vê a foto no celular. |
 | **Vem pro X1** | Duelos de dois, um de cada vez. Do **líder ao último** (placar do começo da rodada), quem ainda não duelou **escolhe no celular** quem chama, entre os que também não duelaram (12 s; demorou, o jogo sorteia). Quem já duelou não escolhe nem é chamado de novo. Só a dupla responde, em múltipla escolha: o **primeiro acerto marca o ponto** e encerra a pergunta. **Melhor de 3**: quem fizer 2 leva o X1 e **+500** (dobra na última rodada). Até 5 perguntas por duelo: se acabarem, vence quem estiver na frente; empatado, ninguém leva. Número **ímpar**: quem sobrar não fica de fora e faz a **repescagem**, escolhendo qual dos perdedores quer enfrentar (sem perdedores, qualquer um que já duelou). Funciona com 2 ou mais; nas partidas prontas só entra com 4 ou mais. |
 | **Code BOOM** | Sem perguntas: cada um **esconde no celular um código de 2 números** (0 a 9, pode repetir; 30 s, quem não escolhe ganha um sorteado). Em cada **turno**, cada jogador de pé vira **alvo** uma vez e todos os outros chutam **ao mesmo tempo** o código inteiro dele (20 s). Antes de chutar, a TV e o celular mostram **todos os chutes já feitos contra aquele alvo** (de todo mundo) e o quadro de possibilidades de cada posição. Na revelação, cada número fica **verde** (certo naquela posição) ou **vermelho** (errado). Quem acertar os dois **destrói** o alvo e leva **+250** (se vários acertam juntos, todos levam). Destruído não é mais alvo, mas **continua chutando** e pontuando. Acaba quando sobra um ou no limite de turnos (configurável, 3 a 10; padrão 6): quem sobrou com o código inteiro leva **+750**. Tudo dobra na última rodada. Os códigos dos outros nunca vão para o celular (nem para o espelho do computador) antes de cair. Precisa de 2 jogadores ou mais; fica fora da partida Rápida. |
+| **Genius** | Sem perguntas: a TV acende uma sequência de 4 cores (3 na 1ª volta, mais uma a cada volta) e **todos repetem ao mesmo tempo** no celular. Errou ou não respondeu, sai (continua assistindo). Cada volta sobrevivida vale **+50**; o último de pé leva **+750**, e se os que restam errarem na mesma volta **empatam e todos levam o bônus**. Limite de voltas configurável (5 a 25; padrão 12). Precisa de 2 jogadores ou mais. Detalhes na seção "Genius (rodada)" no fim. |
+| **Jogo do Impostor** | Todos recebem no celular a mesma palavra secreta; um impostor sorteado (só ele sabe) recebe apenas o tema. Duas voltas: cada um escreve **uma** palavra ligada à secreta (nunca ela nem algo que a contenha); as palavras aparecem na TV com o nome de quem escreveu. Depois todos votam em quem é o impostor. Impostor **não descoberto** leva **+1000**; quem votou nele leva **+500**; descoberto não ganha nada ("pegou, perdeu"). Precisa de **4 jogadores ou mais**. Detalhes na seção "Jogo do Impostor (rodada)" no fim. |
+| **Quem Escreveu?** | A TV faz uma pergunta pessoal e todos respondem escondido no celular (texto curto). As respostas aparecem **uma a uma**, embaralhadas e sem nome, e todos escolhem no celular quem escreveu (não vale votar em si; o autor não vota na dele). Acertou o autor: **+250**. O autor leva **+150** por cada pessoa que chutou outra. Precisa de **3 jogadores ou mais**. Detalhes na seção "Quem Escreveu? (rodada)" no fim. |
 | **Rabisco** | Cada um desenha uma vez (a rodada tem uma vez por pessoa). Quem desenha vê a palavra no celular e desenha com o dedo (cores, espessuras, desfazer, limpar; pode trocar a palavra uma vez). Os outros chutam no celular quantas vezes quiserem (70 s); o chute errado passa na TV. Na metade do tempo aparece a primeira letra. Acertar vale 500, 250 ou 100, conforme o terço do tempo; quem desenhou ganha +250 por acerto. Quem joga longe da TV vê o desenho no celular. Precisa de 2 jogadores ou mais. |
 
 **Partidas prontas** (Rápida, Normal, Festa, Longa) fixam só o número de rodadas; os quadros
@@ -269,3 +272,156 @@ No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game
   consulta `?nomes=ana|beto` (doGet) e junta ao histórico as perguntas que esses nomes já viram em qualquer
   TV ou celular, para não repetir. Sem resposta em 6 s, segue sem.
 - **Interno:** o registro não aparece nas Novidades nem em nenhum texto para jogadores (pedido do Rafael).
+
+## Celular: pergunta escrita, voz e dança (20/12/2026)
+
+- **Pergunta e alternativas no celular para todos**, perto ou longe da TV: o cartão com o tema
+  e o enunciado aparece já na leitura, e os botões de resposta trazem o texto da alternativa.
+  Exceções que continuam valendo: Às Cegas (texto escondido na hora certa) e Sumindo.
+- **Voz do Zé no celular de quem está longe**: a TV manda junto da vista qual fala está
+  tocando (`tv.voz = {chave, texto, k}`); o celular toca o mesmo mp3 (ou a voz do sistema, se a
+  fala não tiver áudio gravado). O primeiro toque na tela destrava o áudio; botão 🔊/🔇 no topo.
+  No modo computador não toca (a TV-espelho já fala).
+- **Dançar longe da TV**: o botão aparece também para quem está longe, e o próprio
+  personagem dança no celular (além de dançar na TV).
+
+## Mini-games relâmpago entre as rodadas (20/12/2026)
+
+Jogos de uns 20 s que acontecem **na troca** de uma rodada para a seguinte (fase `relampago`,
+entre `fimRodada` e `aberturaRodada`). Código: `core/relampago.js` (sorteio, dados, validação,
+vencedores), fase na `Partida` (`iniciarRelampago`, `abrirRelampago`, `responderRelampago`,
+`fecharRelampago`), `TelaRelampago` na TV e `RelampagoCel` no celular.
+
+- **Quando**: nunca antes da primeira rodada nem depois da última; só em cerca de metade das
+  trocas, no máximo um por troca, sem repetir o mesmo na partida enquanto houver outros. Não
+  acontece com menos de 2 jogadores conectados. O sorteio é feito ao montar as rodadas
+  (`rodada.relampagoDepois`) e liga/desliga junto com os demais mini-games (`config.miniGames`;
+  só `false` desliga).
+- **Valor**: **250** (`PONTOS.miniRelampago`) para quem ganhar; empate: todos os empatados levam;
+  sem vencedor, ninguém leva. Não dobra na última rodada (nem existe depois dela).
+- **Fluxo**: vinheta "Mini-game Relâmpago" → o Zé avisa e explica → o jogo → resultado (lista com
+  tempos/contagens, vencedores com +250) → vinheta da rodada seguinte. O diretor pode "Pular".
+- **Medição no celular**: tempos de reação e contagens são medidos no aparelho e mandados prontos
+  (ação `relampago`); a TV só confere limites razoáveis (toques ≤ 140; reação ≥ 90 ms e nunca
+  maior que o tempo que a TV deixou o jogo aberto; ms de "segura" ≤ 15 s; etc.) e recusa o resto.
+  Acerto da Cor da Tinta e acertos do Genius são conferidos pela TV, não pelo celular.
+
+| Mini-game | Como funciona | Quem ganha |
+|---|---|---|
+| **Dedo Nervoso** | 10 s tocando o botão do celular (contador local). | Mais toques. |
+| **Sinal Verde** | A TV e o celular ficam vermelhos; o verde acende (2 a 5,5 s, segredo da TV) e o celular mede o tempo desde que acendeu. Tocar antes queima a vez. | Menor tempo. |
+| **Segura 5 Segundos** | Segura o dedo e solta quando achar que passaram 5 s, sem relógio. | Mais perto de 5,00 s. |
+| **Quantas Bolinhas?** | 12 a 40 bolinhas por 2 s na TV (e no celular de quem está longe); depois cada um digita o chute. | Palpite mais perto. |
+| **Cor da Tinta** | A TV escreve o nome de uma cor pintado de outra; 4 botões de cor no celular (longe: a palavra pintada também aparece lá). | Acertou a tinta e foi o mais rápido. |
+| **Genius Relâmpago** | Sequência de 7 cores acende na TV (longe: no celular); cada um repete nos 4 botões, e a primeira cor errada encerra. | Mais cores certas seguidas. |
+
+Quem joga longe da TV vê no celular tudo o que a TV mostra (bolinhas, sequência, palavra pintada,
+resultado e placar). O `retratoPartida` (espelho do computador) não leva o momento do verde nem
+a quantidade de bolinhas antes do resultado.
+
+## Genius (rodada) (20/12/2026)
+
+Tipo de rodada `genius`, escolhível na configuração e sorteado nas partidas prontas como os demais
+(mínimo 2 jogadores). Sem perguntas: a quantidade configurada é o **máximo de voltas** (5 a 25,
+padrão 12; "até N voltas").
+
+- **Regra**: todos ao mesmo tempo. A TV acende uma sequência de 4 cores (com uma nota para cada
+  uma, as mesmas `genius0..3` do mini-game) e todos a repetem nos 4 botões do celular. A volta 1
+  tem 3 cores; cada volta seguinte acrescenta uma (a anterior se mantém) e o passo acelera de 700
+  para, no mínimo, 380 ms. Repetiu tudo, segue; errou ou não respondeu a tempo, sai da rodada
+  (continua assistindo). Tempo para repetir: 4 s + 1,1 s por cor (× fator do tempo escolhido), com
+  folga de 2,5 s para a rede.
+- **Fim**: sobrou um só, ou ninguém passou na volta (os que estavam de pé **empatam como
+  vencedores**), ou chegou ao máximo de voltas (os que restam empatam). Sozinho na sala (os outros
+  caíram da conexão) não há "último de pé": só os pontos de volta.
+- **Pontos** (`PONTOS`): cada volta sobrevivida **+50** (`geniusVolta`); o último de pé, ou cada um
+  dos empatados, **+750** (`geniusUltimo`, o mesmo do sobrevivente do Code BOOM). Errar não tira
+  ponto. Na última rodada da partida tudo dobra; no placar secreto o celular não mostra pontos.
+- **Fases** (`Partida`): `geniusJogando` (etapas `espera` → `mostrando` → `repetindo`; o Zé fala e
+  a TV chama `abrirGenius`, o relógio troca para `repetindo`) → `geniusResultado` (quem passou e
+  quem caiu; se `fim`, o Zé fecha a rodada → `fimRodada`; senão vem a próxima volta).
+  O diretor pode "Pular" (abre, passa a apresentação ou fecha a volta).
+- **Celular**: manda a ação `genius` com os toques (`{toques:[0..3]}`); quem toca confere cada toque
+  na hora (recebe a sequência só ao repetir) e envia ao errar, ao completar ou quando o tempo
+  acaba; a TV confere de novo (`avaliarVoltaGenius`). Quem está **longe** vê a sequência acender no
+  celular (também depois de cair); perto da TV só olha a TV. A vista usa os mesmos nomes de campo do
+  mini-game (`etapa`, `sequencia`, `passoMs`, `decorridoMs`, `restanteMs`) e o mesmo componente de
+  pads (`GeniusCel`).
+- **Código comum** com o Genius Relâmpago em `core/genius.js` (cores, notas, `corAcesaGenius`,
+  conferência dos toques); `relampago.js` reexporta as constantes.
+
+
+## Jogo do Impostor (rodada) (20/12/2026)
+
+- **Tipo** `impostor`, 1 a 3 jogos por rodada (padrão 2). Só com **4+ jogadores**: nos sorteios das
+  partidas prontas só entra com 4+; na configuração personalizada aparece desabilitado ("precisa de
+  4 jogadores") e, se a sala tiver menos gente ao iniciar, a rodada sai (ou a TV a pula se for a única,
+  ou se restarem menos de 3 conectados). Não existe na partida Rápida (`DEMORADAS`). Vale dobro se for a última.
+- **Palavras**: `dados/impostor.js` (`BANCO_IMPOSTOR` por tema → 290 pares tema/palavra, família, sem
+  repetir palavra). O sorteio (`escolherParesImpostor` em `core/selecao.js`) não repete palavra na
+  partida, evita as já vistas (histórico `im-<palavra>`) e varia os temas.
+- **Fases**: `impostorEscrevendo` (volta 1) → `impostorMostrando` → `impostorEscrevendo` (volta 2, a da
+  volta 1 continua na tela) → `impostorMostrando` → `impostorVotando` → `impostorResultado` → próximo jogo
+  (outro impostor, enquanto houver quem ainda não foi) ou `fimRodada`. Cada escrita/votação tem uma etapa
+  `espera` (a TV explica, a fala termina) e depois abre o relógio (`abrirImpostor`): 25 s por palavra, 35 s de voto.
+- **Palavra proibida**: `validarPalavraImpostor` ignora acento, maiúscula e espaço e recusa a secreta ou
+  qualquer coisa que a contenha. A do impostor **não é conferida** (recusar entregaria a palavra).
+- **Votação**: um voto por pessoa, nunca em si mesmo (o impostor também vota). Descoberto = o impostor é
+  o **único** mais votado; empate no topo ou ninguém votar = não descoberto.
+- **Pontos** (`core/pontuacao.js`): `impostorVenceu` 1000 (impostor escapou), `impostorAcerto` 500 (quem
+  votou no impostor, mesmo que ele escape). Só entram em `revelarImpostor()`, chamado pela TV no momento da
+  revelação (ou ao avançar), para o placar não entregar o papel antes da hora.
+- **Sigilo**: `vistaCelular` dá a palavra só a quem não é impostor e o tema só ao impostor; nenhum campo
+  revela o impostor antes da revelação. `retratoPartida` (espelho do PC) tira impostor, palavra, tema,
+  votos e resultado individual até `revelado`.
+- **Código**: `core/impostor.js` (regras puras), `core/partida.js` (`iniciarImpostor`, `responderImpostor`,
+  `fecharVotacaoImpostor`, `revelarImpostor`…), `tv/roteiro.js`, `TelaImpostor` em `tv/app.js`,
+  `ImpostorCel` em `celular/app.js`; falas `impostor*` em `tv/falas.js`. Testes: `testes/impostor.test.js`.
+
+## Quem Escreveu? (rodada) (20/12/2026)
+
+- **Tipo** `quemescreveu`, 1 a 4 perguntas por rodada (padrão 2). Só com **3+ jogadores**: fora do sorteio das
+  partidas prontas e da Rápida (`DEMORADAS`); na personalizada o seletor avisa e, com pouca gente, a rodada sai
+  (como o Impostor). Núcleo puro em `core/quemescreveu.js`; estado em `partida.qe`.
+- **Perguntas**: `dados/quemescreveu.js` (`PERGUNTAS_QE`, 136 perguntas pessoais, família). `escolherPerguntasQE`
+  (`core/selecao.js`) não repete na partida e prefere as fora do histórico das vistas (ids `qe-` + texto normalizado).
+- **Fases**: `qeEscrevendo` (40 s, todos ao mesmo tempo) → `qeVotando` (uma resposta por vez, 15 s) →
+  `qeRevelando` → próxima resposta... → próxima pergunta ou `fimRodada`. `qeVazio` quando saem menos de 2 respostas
+  (nada a adivinhar). Cada etapa tem `espera` (a TV fala) e só depois `abrirQE` abre o relógio.
+- **Votação resposta por resposta** (escolha): a TV mostra só a resposta da vez, grande, e o celular lista os
+  jogadores. É mais claro que uma tela com várias associações e deixa a revelação divertida. Para não alongar,
+  no máximo **6 respostas** por pergunta (`QE_MAX_RESPOSTAS`, sorteadas se a sala for maior).
+- **Regras**: resposta vazia é recusada; até 60 caracteres. Quem não respondeu não tem resposta na mesa, mas vota.
+  O autor não vota na dele (`erro: 'autor'`); ninguém vota em si. Quem não votou não conta nem como acerto nem como
+  enganado. Os candidatos são todos da sala menos o próprio votante.
+- **Pontos** (`PONTOS.quemEscreveuAcerto` 250, `quemEscreveuEnganou` 150; o dobro na última rodada). Só entram
+  na revelação (`revelarQE`), para os pontos não entregarem o autor.
+- **Sigilo**: a vista do celular só leva a própria resposta durante a escrita; na votação, o texto da vez (sem autor;
+  só o autor recebe `souAutor`); o autor, os acertos e os enganados só depois de `revelado`. A TV mostra só
+  quantos votaram (quem faltasse seria o autor). O espelho do PC esconde respostas, autores futuros e votos.
+- **Falas** `quemescreveu*` (21 trechos com voz) e jingle `jingle-quemescreveu`. Testes: `testes/quemescreveu.test.js`.
+
+## Cassino (rodada) (20/12/2026)
+
+Rodada `cassino` (2+ jogadores; fora da partida Rápida; sem "dobro" na última, os valores já são apostas). Cada
+pergunta de múltipla escolha do banco é uma **mão**; quem abre **reveza** em ordem (`quemAbreCassino`, em
+`core/cassino.js`) e todos abrem o mesmo número de vezes quando a quantidade é múltipla da mesa. Quantidade
+padrão = nº de jogadores (3 a 6), ajustada ao grupo nas partidas prontas (`ajustarAoGrupo`). Valores sempre 50, 100, 250 ou 500.
+
+- **Fases** (cada uma com `etapa` `espera` → `aberta` → `resultado`; a TV abre o relógio com `abrirCassino`, tempo
+  de `tempoApostaMs`): `cassinoMinima` (só o tema; quem abre escolhe a aposta mínima) → `cassinoIr` (os outros vão e
+  põem o mesmo valor, ou ficam de fora sem perder) → `cassinoAposta` (enunciado **sem alternativas**; cada um que foi
+  aposta; a **maior aposta é a mesa**, empate no máximo = todos dentro) → `cassinoPaga` (quem apostou menos paga a
+  mesa ou corre; correr perde o que pôs no tema) → `lendo/respondendo/revelando` normais, só para quem ficou.
+- **Fim sem pergunta**: só um jogador vai → quem abriu recupera (`ninguemFoi`); todos correm → quem apostou mais leva
+  o pote sozinho (`sozinho`). Em ambos a revelação não mostra pergunta.
+- **Pote**: soma do que cada um pôs (`posto`). Quem acertou divide em partes de 10 (`dividirPote`; a sobra vai para o
+  mais rápido); quem errou ou não respondeu perde o que pôs; ninguém acertou → o pote some. Líquido de cada um = parte − posto
+  (quem não foi: 0). Os pontos só mudam na resolução da mão.
+- **Saldo**: regra da Aposta (`resultadoAposta`): o ganho vale inteiro e a perda nunca passa dos pontos que a pessoa
+  tem (`liquidoCassino`), então ninguém fica negativo. Os 4 valores sempre aparecem e entram cheios no pote; quem está
+  sem pontos (a 1ª rodada começa em 0) aposta de graça e ainda pode ganhar. Tempo esgotado: abertura 50, não ir, aposta 50, correr.
+- **Sigilo**: decisões do passo aberto ficam em `cassino.pendentes` (a vista só diz *que* decidiu; o espelho manda `true`);
+  antes da pergunta abrir, o espelho do PC não leva alternativas nem a resposta certa.
+- **Falas** `cassino*` (34 trechos com voz) e `jingle-cassino`. Sem mini-game marcado nas perguntas do Cassino.
+  Testes: `testes/cassino.test.js`.

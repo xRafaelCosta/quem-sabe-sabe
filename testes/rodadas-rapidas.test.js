@@ -32,7 +32,7 @@ function banco() {
 function partidaCom(rodadas, nomes = ['a', 'b', 'c']) {
   const p = new Partida({ banco: banco(), rng: criarRng(11), historico: new Set() });
   nomes.forEach((n) => p.entrar(n, n.toUpperCase()));
-  p.configurar('a', { rodadas, tempo: 'normal', categorias: ['gerais'] });
+  p.configurar('a', { rodadas, tempo: 'normal', categorias: ['gerais'], miniGames: false });
   assert.ok(p.iniciar('a').ok);
   p.avancar(); // abertura -> 1ª pergunta
   return p;
@@ -328,7 +328,7 @@ function partidaX1(nomes = ['a', 'b', 'c', 'd', 'e'], dobro = false) {
   const rodadas = dobro ? [{ tipo: 'x1', perguntas: 1 }] : [{ tipo: 'x1', perguntas: 1 }, { tipo: 'multipla', perguntas: 2 }];
   const p = new Partida({ banco: banco(), rng: criarRng(11), historico: new Set() });
   nomes.forEach((n) => p.entrar(n, n.toUpperCase()));
-  p.configurar('a', { rodadas, tempo: 'normal', categorias: ['gerais'] });
+  p.configurar('a', { rodadas, tempo: 'normal', categorias: ['gerais'], miniGames: false });
   assert.ok(p.iniciar('a').ok);
   const pts = { d: 900, b: 700, a: 500, c: 300, e: 100 };
   for (const n of nomes) p.jogador(n).pontos = pts[n] ?? 0;

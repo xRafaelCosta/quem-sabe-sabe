@@ -130,6 +130,8 @@ function arpejo(notas, t, passo, opcoes) {
 const EFEITOS = {
   entrou: (t) => arpejo(['C5', 'G5'], t, 0.07, { tipo: 'triangle', vol: 0.3 }),
   resposta: (t) => nota(hz(midi('A5')), t, 0.08, { tipo: 'triangle', vol: 0.18 }),
+  // Cassino: fichas batendo na mesa
+  ficha: (t) => { [0, 0.07, 0.15].forEach((x) => nota(2600 + x * 3000, t + x, 0.05, { tipo: 'square', vol: 0.09 })); chiado(t, 0.04, { vol: 0.06 }); },
   tic: (t) => { nota(1800, t, 0.04, { tipo: 'square', vol: 0.12 }); chiado(t, 0.03, { vol: 0.08 }); },
   pista: (t) => arpejo(['E5', 'A5', 'C#6'], t, 0.06, { tipo: 'triangle', vol: 0.25 }),
   tempo: (t) => { nota(330, t, 0.35, { tipo: 'sawtooth', vol: 0.15 }); nota(220, t + 0.12, 0.5, { tipo: 'sawtooth', vol: 0.15 }); },
@@ -198,6 +200,19 @@ const EFEITOS = {
     arpejo(['E5', 'G#5', 'B5', 'E6'], t + 0.14, 0.05, { tipo: 'square', vol: 0.14 });
     bumbo(t + 0.14, canalEfeitos, 0.7);
   },
+  'jingle-relampago': (t) => {
+    nota(2400, t, 0.14, { tipo: 'sawtooth', vol: 0.1, deslize: 200 });
+    chiado(t, 0.25, { vol: 0.18, freq: 3200 });
+    arpejo(['G5', 'B5', 'D6', 'G6'], t + 0.12, 0.05, { tipo: 'square', vol: 0.14 });
+    bumbo(t + 0.12, canalEfeitos, 0.7);
+  },
+  // Genius: uma nota para cada cor
+  genius0: (t) => nota(hz(midi('C5')), t, 0.3, { tipo: 'square', vol: 0.15 }),
+  genius1: (t) => nota(hz(midi('E5')), t, 0.3, { tipo: 'square', vol: 0.15 }),
+  genius2: (t) => nota(hz(midi('G5')), t, 0.3, { tipo: 'square', vol: 0.15 }),
+  genius3: (t) => nota(hz(midi('C6')), t, 0.3, { tipo: 'square', vol: 0.15 }),
+  // Sinal Verde: acendeu!
+  verde: (t) => { arpejo(['E6', 'B6'], t, 0.06, { tipo: 'square', vol: 0.18 }); chiado(t, 0.08, { vol: 0.1, freq: 5000 }); },
   'jingle-desempate': (t) => {
     [0, 0.34, 0.68].forEach((x, i) => {
       bumbo(t + x, canalEfeitos, 0.9);
@@ -265,6 +280,27 @@ const EFEITOS = {
     arpejo(['B5', 'G5', 'E5'], t + 0.3, 0.05, { tipo: 'square', vol: 0.1 });
     bumbo(t + 0.62, canalEfeitos, 1);
     chiado(t + 0.62, 0.45, { vol: 0.16, freq: 900 });
+  },
+  'jingle-genius': (t) => {
+    [0, 1, 2, 3].forEach((c, i) => EFEITOS[`genius${c}`](t + i * 0.16));
+    [3, 1, 2, 0].forEach((c, i) => EFEITOS[`genius${c}`](t + 0.8 + i * 0.12));
+    bumbo(t + 1.3, canalEfeitos, 0.8);
+  },
+  'jingle-impostor': (t) => {
+    arpejo(['A3', 'C4', 'E4', 'A4'], t, 0.14, { tipo: 'triangle', vol: 0.24 });
+    nota(hz(midi('F4')), t + 0.62, 0.5, { tipo: 'square', vol: 0.1, deslize: hz(midi('E4')) });
+    bumbo(t + 1.05, canalEfeitos, 0.8);
+  },
+  'jingle-cassino': (t) => {
+    [0, 0.06, 0.12, 0.18, 0.24].forEach((x) => nota(3200 + x * 4000, t + x, 0.04, { tipo: 'square', vol: 0.07 }));
+    arpejo(['C5', 'E5', 'G5', 'C6'], t + 0.32, 0.08, { tipo: 'triangle', vol: 0.2 });
+    nota(hz(midi('C3')), t + 0.32, 0.7, { tipo: 'triangle', vol: 0.4 });
+    nota(hz(midi('E6')), t + 0.75, 0.5, { tipo: 'sine', vol: 0.16 });
+  },
+  'jingle-quemescreveu': (t) => {
+    arpejo(['D4', 'F4', 'A4', 'C5'], t, 0.1, { tipo: 'triangle', vol: 0.22 });
+    nota(hz(midi('E5')), t + 0.5, 0.2, { tipo: 'square', vol: 0.1 });
+    nota(hz(midi('A5')), t + 0.72, 0.4, { tipo: 'sine', vol: 0.2, deslize: hz(midi('D6')) });
   },
   'jingle-x1': (t) => {
     [0, 0.18, 0.36].forEach((x) => bumbo(t + x, canalEfeitos, 0.9));

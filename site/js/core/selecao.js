@@ -3,7 +3,12 @@ import { RODADAS, DIFICULDADES, temaDe } from './conteudo.js';
 import { embaralhar, sortear } from './aleatorio.js';
 import { gerarMemoria, gerarConta, gerarBomba } from './gerados.js';
 import { distanciaKm } from './mapa.js';
-import { LIMITES_CONFIG, POR_PESSOA } from './config.js';
+import { LIMITES_CONFIG, POR_PESSOA, SEM_DOBRO } from './config.js';
+import { sortearRelampagos } from './relampago.js';
+import { PARES_IMPOSTOR } from '../../dados/impostor.js';
+import { idDoPar } from './impostor.js';
+import { PERGUNTAS_QE } from '../../dados/quemescreveu.js';
+import { idDaPerguntaQE } from './quemescreveu.js';
 
 // Raciocínio: lógica e estimativa ("quem chega mais perto") aparecem o dobro das outras
 const CICLO_RACIOCINIO = ['logica', 'estimativa', 'conta', 'logica', 'ordenar', 'estimativa', 'memoria'];
@@ -66,7 +71,7 @@ function gerar(tipo, rng) {
  * A Aposta tem a mistura dela, e o Emojinário quase não tem charada difícil (cansa).
  */
 export function pesosDificuldade(tipoRodada, progresso = 0) {
-  if (tipoRodada === 'aposta') return { facil: 0.25, media: 0.4, dificil: 0.35 };
+  if (tipoRodada === 'aposta' || tipoRodada === 'cassino') return { facil: 0.25, media: 0.4, dificil: 0.35 };
   if (tipoRodada === 'emoji') return { facil: 0.45, media: 0.4, dificil: 0.15 };
   // em média 25% fáceis, 40% médias e 35% difíceis (começa um pouco mais leve)
   const f = Math.min(Math.max(progresso, 0), 1);
@@ -166,6 +171,47 @@ function escolherAntesDepois(n, pares, categorias, historico, usadasAgora, rng) 
 }
 
 /**
+ * Jogo do Impostor: sorteia `n` pares tema → palavra sem repetir palavra na partida (nem a
+ * mesma palavra com outro tema), preferindo os que ainda não saíram (histórico das vistas) e,
+ * dentro disso, temas diferentes. As ids vão para `usadasAgora` com o prefixo "im-".
+ */
+export function escolherParesImpostor(n, historico, usadasAgora, rng) {
+  const todos = PARES_IMPOSTOR.map(([tema, palavra]) => ({ tema, palavra, id: idDoPar(palavra) }));
+  const temas = new Set();
+  const escolhidos = [];
+  while (escolhidos.length < n) {
+    const livres = todos.filter((p) => !usadasAgora.has(p.id));
+    if (!livres.length) break;
+    const novos = livres.filter((p) => !historico.has(p.id));
+    const base = novos.length ? novos : livres;
+    const variados = base.filter((p) => !temas.has(p.tema));
+    const par = sortear(variados.length ? variados : base, rng);
+    usadasAgora.add(par.id);
+    temas.add(par.tema);
+    escolhidos.push(par);
+  }
+  return escolhidos;
+}
+
+/**
+ * Quem Escreveu?: sorteia `n` perguntas pessoais sem repetir na partida, preferindo as que ainda
+ * não saíram (histórico das vistas). As ids vão para `usadasAgora` com o prefixo "qe-".
+ */
+export function escolherPerguntasQE(n, historico, usadasAgora, rng) {
+  const todas = PERGUNTAS_QE.map((texto) => ({ texto, id: idDaPerguntaQE(texto) }));
+  const escolhidas = [];
+  while (escolhidas.length < n) {
+    const livres = todas.filter((q) => !usadasAgora.has(q.id));
+    if (!livres.length) break;
+    const novas = livres.filter((q) => !historico.has(q.id));
+    const q = sortear(novas.length ? novas : livres, rng);
+    usadasAgora.add(q.id);
+    escolhidas.push(q);
+  }
+  return escolhidas;
+}
+
+/**
  * Na Berlinda e nas Três Pistas a configuração diz quantas vezes cada um joga: a rodada tem
  * um múltiplo do número de jogadores, para ninguém jogar (ou começar o duelo) mais que os outros.
  * Nas Três Pistas são pelo menos 4 duelos (dois jogadores com "1 por pessoa" fariam só 2).
@@ -219,6 +265,22 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
     if (r.tipo === 'codeboom') {
       return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: idx === config.rodadas.length - 1, turnos: r.perguntas, perguntas: [{ id: `boom-${idx + 1}`, tipo: 'boom' }] };
     }
+    // Genius: sem perguntas; a quantidade configurada é o máximo de voltas
+    if (r.tipo === 'genius') {
+      return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: idx === config.rodadas.length - 1, voltas: r.perguntas, perguntas: [{ id: `genius-${idx + 1}`, tipo: 'genius' }] };
+    }
+    // Jogo do Impostor: sem perguntas; cada "jogo" é um par tema → palavra do banco de palavras
+    if (r.tipo === 'impostor') {
+      const jogos = escolherParesImpostor(n, historico, usadasAgora, rng)
+        .map((par, k) => ({ id: `impostor-${idx + 1}-${k + 1}`, tipo: 'impostor', tema: par.tema, palavra: par.palavra, idPar: par.id }));
+      return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: idx === config.rodadas.length - 1, jogos: jogos.length, perguntas: jogos };
+    }
+    // Quem Escreveu?: sem alternativas; cada "pergunta" é um texto pessoal do banco de perguntas
+    if (r.tipo === 'quemescreveu') {
+      const qs = escolherPerguntasQE(n, historico, usadasAgora, rng)
+        .map((q, k) => ({ id: `qe-${idx + 1}-${k + 1}`, tipo: 'quemescreveu', texto: q.texto, idQE: q.id }));
+      return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: idx === config.rodadas.length - 1, perguntas: qs };
+    }
     if (r.tipo === 'antesdepois') {
       const pares = escolherAntesDepois(n, paresAntesDepois(banco), categorias, historico, usadasAgora, rng);
       return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: idx === config.rodadas.length - 1, perguntas: pares };
@@ -245,11 +307,13 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
     }
     // Último de Pé: fica mais difícil a cada pergunta
     if (r.tipo === 'ultimo') perguntas.sort((a, b) => (ORDEM_DIFICULDADE[a.dificuldade] ?? 1) - (ORDEM_DIFICULDADE[b.dificuldade] ?? 1));
-    // a última vale o dobro; na Aposta quem decide o valor é o jogador
-    const dobro = idx === config.rodadas.length - 1 && r.tipo !== 'aposta';
+    // a última vale o dobro; na Aposta e no Cassino quem decide o valor é o jogador
+    const dobro = idx === config.rodadas.length - 1 && !SEM_DOBRO.has(r.tipo);
     return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro, perguntas };
   }).filter((r) => r.perguntas.length);
   sortearMiniGames(rodadas, rng, config.miniGames, nJogadores);
+  // mini-games relâmpago entre as rodadas (ligam e desligam junto com os demais)
+  sortearRelampagos(rodadas, rng, config.miniGames, nJogadores);
   return { rodadas, usadas: [...usadasAgora].filter((id) => !reservadasBomba.has(id)) };
 }
 

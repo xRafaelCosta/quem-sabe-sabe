@@ -1,0 +1,76 @@
+# Plano: jogos novos (decidido em 20/12/2026)
+
+Tudo será publicado **junto**, numa versão só (com a nota de Novidades). Ordem de construção:
+1. Mini-games relâmpago entre as rodadas
+2. Genius (rodada)
+3. Jogo do Impostor (rodada)
+4. Quem Escreveu? (rodada)
+5. Cassino (rodada)
+
+Já pronto e esperando a mesma publicação: Aposta mostra o tema; faixa dos mini-games no fluxo;
+pergunta e alternativas no celular de todos; voz do Zé no celular de quem está longe; dançar
+longe da TV (ver ESPECIFICACAO.md, "Celular: pergunta escrita, voz e dança").
+
+Regras gerais de todos: celular de quem está longe mostra tudo o que a TV mostra; falas novas do
+Zé entram em `falas.js` e ganham voz (`gerar-voz-edge.py`); testes em `testes/`; nada de mexer
+nas regras das rodadas que já existem.
+
+## 1. Mini-games relâmpago entre as rodadas
+
+Uns 20 segundos, entre uma rodada e a seguinte (nunca antes da primeira nem depois da última),
+de vez em quando (não em toda troca). Vale **250** para quem ganhar (empate: todos os empatados
+levam). Desliga junto com os mini-games na configuração. Aprovados:
+
+- **Dedo Nervoso**: quem tocar mais vezes na tela do celular em 10 segundos.
+- **Sinal Verde**: a TV fica vermelha; quando ficar verde, toque. Mais rápido ganha; quem tocar
+  antes do verde queima a vez.
+- **Segura 5 Segundos**: segure o dedo e solte quando achar que passaram 5 s, sem relógio. Mais
+  perto ganha.
+- **Quantas Bolinhas?**: a TV mostra bolinhas por 2 s e some; chute o número. Mais perto ganha.
+- **Cor da Tinta**: a TV escreve o nome de uma cor pintado de outra; toque na cor da TINTA.
+  Mais rápido acertando ganha.
+- **Genius Relâmpago**: a TV acende uma sequência de cores; repita no celular. Sequência mais
+  longa ganha.
+
+Reprovados: Jokenpô contra o Zé, Cara ou Coroa.
+
+## 2. Genius (rodada)
+
+Todos ao mesmo tempo: a TV mostra a sequência de cores, todos repetem no celular. Errou, sai;
+a sequência cresce uma cor por volta. Cada volta sobrevivida rende um pouco; o último de pé
+ganha um bônus maior (se todos errarem na mesma volta, empatam).
+
+## 3. Jogo do Impostor (rodada)
+
+Mínimo de 4 jogadores. Todos recebem no celular a mesma **palavra secreta**; um **impostor**
+sorteado (anunciado só no celular dele) recebe apenas o **tema** que contextualiza a palavra.
+
+1. Primeira volta: cada um escreve uma palavra (não pode ser a palavra secreta).
+2. As palavras aparecem na TV para todos analisarem.
+3. Segunda volta de palavras.
+4. Todos votam em quem é o impostor.
+
+Pontos: impostor não descoberto (não é o mais votado) ganha **1000**; quem votou certo ganha
+**500**. **Pegou, perdeu**: descoberto, o impostor não ganha nada (sem chance de chutar a
+palavra). Precisa de um banco de palavras com tema.
+
+## 4. Quem Escreveu? (rodada)
+
+A TV faz uma pergunta pessoal ("o que você faria com 1 milhão?"). Todos respondem escondido; as
+respostas aparecem embaralhadas e a turma tenta adivinhar quem escreveu cada uma. Vale
+escrever imitando outra pessoa. Pontos por adivinhar o autor e por enganar quem chutou outro.
+Precisa de um banco de perguntas pessoais.
+
+## 5. Cassino (rodada)
+
+Valores de aposta nas duas fases: **50, 100, 250 ou 500**. Quem abre reveza a cada pergunta.
+
+1. **Fase do tema** (só o tema aparece): quem abre escolhe a aposta mínima; os demais decidem
+   **ir** (põem o mesmo valor no pote) ou **não ir** (ficam fora desta pergunta, sem perder).
+2. **Fase da pergunta** (a pergunta aparece, sem as alternativas): quem foi escolhe quanto
+   apostar; a **maior aposta** vira o valor da mesa, e os demais decidem **pagar** (completam até
+   esse valor) ou **correr** (perdem o que puseram na fase do tema).
+3. Se todos correrem e só sobrar quem apostou mais, ele **ganha o pote sozinho** (sem pergunta).
+4. Quem ficou responde; quem acertar **divide o pote**; quem errar perde o que pôs.
+
+Regra adotada: se ninguém acertar, o pote some.

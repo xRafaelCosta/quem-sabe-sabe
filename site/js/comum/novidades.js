@@ -4,6 +4,38 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-21',
+    titulo: 'Quatro jogos novos e mini-games entre as rodadas',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Jogo do Impostor: todos recebem a mesma palavra secreta, menos o impostor, que só sabe o tema. Escrevam pistas, desconfiem e votem! (4 jogadores ou mais)',
+          'Quem Escreveu?: todos respondem uma pergunta pessoal escondido, e a turma tenta adivinhar quem escreveu cada resposta. Vale imitar o jeito de outra pessoa! (3 jogadores ou mais)',
+          'Cassino: aposte vendo só o tema, aposte de novo vendo a pergunta, pague ou corra. Quem acertar divide o pote!',
+          'Genius: repita a sequência de cores no celular. Errou, sai; o último de pé leva o bônus',
+          'Mini-games relâmpago entre as rodadas: Dedo Nervoso, Sinal Verde, Segura 5 Segundos, Quantas Bolinhas?, Cor da Tinta e Genius Relâmpago',
+          'Quem joga longe da TV agora ouve o apresentador no celular e também pode dançar',
+        ],
+      },
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'A pergunta e as alternativas aparecem escritas no celular de todo mundo',
+          'Na Aposta, o tema aparece antes de você escolher quanto arriscar',
+          'Botão para ligar ou desligar os mini-games na escolha da partida',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'A faixa dos mini-games não fica mais em cima da pergunta',
+          'Textos da Aposta corrigidos: acertou, ganha o que apostou; errou, perde a aposta',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-20-2',
     titulo: 'Ciência e tecnologia: quase 400 perguntas novas',
     secoes: [

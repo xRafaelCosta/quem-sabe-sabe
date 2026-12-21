@@ -1,6 +1,10 @@
 // Configuração da partida: pacotes prontos e o "Personalizar" do diretor.
 import { RODADAS, TEMAS, temaDe } from './conteudo.js';
 import { PONTOS as PONTOS_PAVIO } from './pontuacao.js';
+import { GENIUS_VOLTAS_PADRAO } from './genius.js';
+import { IMPOSTOR_MIN_JOGADORES, IMPOSTOR_JOGOS_PADRAO } from './impostor.js';
+import { QE_MIN_JOGADORES, QE_PERGUNTAS_PADRAO } from './quemescreveu.js';
+import { CASSINO_MIN_JOGADORES, CASSINO_PERGUNTAS_PADRAO, perguntasPadraoCassino } from './cassino.js';
 
 /** Segundos para responder, por tipo de pergunta (pistas = segundos de cada vez no duelo). */
 export const TEMPOS = {
@@ -36,10 +40,13 @@ export const CHANCES_EMOJI = 3;
 
 /** Rodadas de votar na sala: com menos gente que isto não tem graça (cara ou coroa). */
 // Vem pro X1 funciona com 2, mas só entra nas partidas prontas com 4 ou mais (mais duelos)
-export const MIN_JOGADORES = { fuja: 3, provavel: 3, lorota: 3, rabisco: 2, x1: 4, codeboom: 2 };
+export const MIN_JOGADORES = { fuja: 3, provavel: 3, lorota: 3, rabisco: 2, x1: 4, codeboom: 2, genius: 2, impostor: IMPOSTOR_MIN_JOGADORES, quemescreveu: QE_MIN_JOGADORES, cassino: CASSINO_MIN_JOGADORES };
 
 /** Rodadas compridas (cada pergunta passa de um minuto): ficam fora da partida Rápida. */
-export const DEMORADAS = new Set(['lorota', 'rabisco', 'codeboom']);
+export const DEMORADAS = new Set(['lorota', 'rabisco', 'codeboom', 'impostor', 'quemescreveu', 'cassino']);
+
+/** Rodadas que não dobram na última posição (o valor já é apostado): não fecham a partida. */
+export const SEM_DOBRO = new Set(['aposta', 'cassino']);
 
 /** Mão na Campainha: segundos para alguém apertar e, depois, para quem apertou responder. */
 export const TEMPO_CAMPAINHA = 15;
@@ -82,13 +89,18 @@ export const LIMITES_CONFIG = {
 export const POR_PESSOA = new Set(['berlinda', 'pistas', 'rabisco']);
 
 /** Quantidade padrão ao escolher o tipo de rodada (Berlinda e Três Pistas: vezes por pessoa). */
-export function qtdPadrao(tipo) {
+export function qtdPadrao(tipo, nJogadores) {
   if (tipo === 'vf' || tipo === 'antesdepois') return 10;
   if (tipo === 'ultimo') return 8;
   if (tipo === 'bomba') return 3;
   if (tipo === 'lorota') return 4;
   if (tipo === 'fotos') return 6;
   if (tipo === 'codeboom') return 6;
+  if (tipo === 'genius') return GENIUS_VOLTAS_PADRAO;
+  if (tipo === 'impostor') return IMPOSTOR_JOGOS_PADRAO;
+  if (tipo === 'quemescreveu') return QE_PERGUNTAS_PADRAO;
+  // Cassino: uma pergunta por jogador (cada um abre uma vez), de 3 a 6
+  if (tipo === 'cassino') return nJogadores == null ? CASSINO_PERGUNTAS_PADRAO : perguntasPadraoCassino(nJogadores);
   if (POR_PESSOA.has(tipo) || tipo === 'x1') return 1;
   return 5;
 }
@@ -99,6 +111,10 @@ export function limitesQtd(tipo) {
   if (tipo === 'ultimo') return { min: L.ultimoMin, max: L.perguntasMax };
   if (tipo === 'x1') return { min: 1, max: 1 };
   if (tipo === 'codeboom') return { min: 3, max: 10 };
+  if (tipo === 'genius') return { min: 5, max: 25 };
+  if (tipo === 'impostor') return { min: 1, max: 3 };
+  if (tipo === 'quemescreveu') return { min: 1, max: 4 };
+  if (tipo === 'cassino') return { min: 2, max: 8 };
   if (POR_PESSOA.has(tipo)) return { min: L.voltasMin, max: L.voltasMax };
   if (tipo === 'bomba') return { min: L.baloesMin, max: L.baloesMax };
   return { min: L.perguntasMin, max: L.perguntasMax };
@@ -116,6 +132,10 @@ export function rotuloQtd(r) {
   if (r.tipo === 'fotos') return `${n} fotos`;
   if (r.tipo === 'x1') return 'um duelo por dupla';
   if (r.tipo === 'codeboom') return `até ${n} turnos`;
+  if (r.tipo === 'genius') return `até ${n} voltas`;
+  if (r.tipo === 'impostor') return n === 1 ? '1 jogo' : `${n} jogos`;
+  if (r.tipo === 'quemescreveu') return n === 1 ? '1 pergunta' : `${n} perguntas`;
+  if (r.tipo === 'cassino') return `${n} mãos`;
   return `${n} perguntas`;
 }
 
@@ -144,14 +164,30 @@ export function sortearRodadas(pacote, rng = Math.random, nJogadores = Infinity)
     [tipos[i], tipos[k]] = [tipos[k], tipos[i]];
   }
   const escolhidos = tipos.slice(0, Math.min(p.qtdRodadas, tipos.length));
-  // a última rodada vale dobro, e a Aposta não dobra: ela não fecha a partida
+  // a última rodada vale dobro, e a Aposta e o Cassino não dobram: elas não fecham a partida
   const ultimo = escolhidos.length - 1;
-  if (ultimo > 0 && escolhidos[ultimo] === 'aposta') [escolhidos[0], escolhidos[ultimo]] = [escolhidos[ultimo], escolhidos[0]];
+  if (ultimo > 0 && SEM_DOBRO.has(escolhidos[ultimo])) {
+    const troca = escolhidos.findIndex((t) => !SEM_DOBRO.has(t));
+    if (troca >= 0) [escolhidos[troca], escolhidos[ultimo]] = [escolhidos[ultimo], escolhidos[troca]];
+  }
   return escolhidos.map((tipo) => {
     const { min, max } = limitesQtd(tipo);
-    const n = Math.round(qtdPadrao(tipo) * p.ritmo);
+    const n = Math.round(qtdPadrao(tipo, nJogadores) * p.ritmo);
     return { tipo, perguntas: Math.min(Math.max(n, min), max) };
   });
+}
+
+/**
+ * Personalizada com pouca gente: o Jogo do Impostor precisa de 4 jogadores e o Quem Escreveu? de 3;
+ * sem eles a rodada sai (a não ser que fosse a única rodada da partida: aí o diretor vê o aviso
+ * e a TV pula a rodada).
+ */
+const COM_MINIMO_NA_PERSONALIZADA = ['impostor', 'quemescreveu', 'cassino'];
+function semImpostorSeFaltaGente(config, nJogadores) {
+  const falta = (r) => COM_MINIMO_NA_PERSONALIZADA.includes(r.tipo) && nJogadores < MIN_JOGADORES[r.tipo];
+  if (!config.rodadas.some(falta)) return config;
+  const rodadas = config.rodadas.filter((r) => !falta(r));
+  return rodadas.length && rodadas.length < config.rodadas.length ? { ...config, rodadas } : config;
 }
 
 /**
@@ -159,7 +195,18 @@ export function sortearRodadas(pacote, rng = Math.random, nJogadores = Infinity)
  * estão na partida. A personalizada fica como o diretor montou.
  */
 export function ajustarAoGrupo(config, nJogadores, rng = Math.random) {
-  if (!PACOTES[config.pacote]) return config;
+  if (!PACOTES[config.pacote]) return semImpostorSeFaltaGente(config, nJogadores);
+  return ajustarPronta(cassinoDoGrupo(config, nJogadores), nJogadores, rng);
+}
+
+/** Partida pronta: o Cassino ganha uma pergunta por jogador (cada um abre uma vez), de 3 a 6. */
+function cassinoDoGrupo(config, nJogadores) {
+  if (!config.rodadas.some((r) => r.tipo === 'cassino')) return config;
+  const n = qtdPadrao('cassino', nJogadores);
+  return { ...config, rodadas: config.rodadas.map((r) => (r.tipo === 'cassino' ? { ...r, perguntas: n } : r)) };
+}
+
+function ajustarPronta(config, nJogadores, rng) {
   // partida de rodadas fixas: a de votar só sai (as outras já são do mesmo assunto)
   if (PACOTES[config.pacote].rodadas) {
     const rodadas = config.rodadas.filter((r) => (MIN_JOGADORES[r.tipo] ?? 1) <= nJogadores);
@@ -172,9 +219,12 @@ export function ajustarAoGrupo(config, nJogadores, rng = Math.random) {
     .filter((r) => !usados.has(r.tipo) && usados.add(r.tipo));
   const rodadas = config.rodadas.map((r) => ((MIN_JOGADORES[r.tipo] ?? 1) > nJogadores ? sobra.shift() ?? null : r))
     .filter(Boolean);
-  // a última vale dobro e a Aposta não dobra: ela não fecha a partida
+  // a última vale dobro e a Aposta e o Cassino não dobram: elas não fecham a partida
   const u = rodadas.length - 1;
-  if (u > 0 && rodadas[u].tipo === 'aposta') [rodadas[0], rodadas[u]] = [rodadas[u], rodadas[0]];
+  if (u > 0 && SEM_DOBRO.has(rodadas[u].tipo)) {
+    const troca = rodadas.findIndex((r) => !SEM_DOBRO.has(r.tipo));
+    if (troca >= 0) [rodadas[troca], rodadas[u]] = [rodadas[u], rodadas[troca]];
+  }
   return { ...config, rodadas };
 }
 
@@ -213,7 +263,11 @@ export function normalizarConfig(entrada) {
     ? [...new Set(entrada.categorias.map(temaDe).filter((c) => c in TEMAS))]
     : base.categorias;
   if (!categorias.length) categorias = base.categorias;
-  return { pacote: entrada.pacote in PACOTES ? entrada.pacote : 'personalizado', rodadas, tempo, categorias };
+  // mini-games ligados é o padrão; só `miniGames: false` (explícito) desliga todos, os relâmpago também
+  return {
+    pacote: entrada.pacote in PACOTES ? entrada.pacote : 'personalizado', rodadas, tempo, categorias,
+    ...(entrada.miniGames === false ? { miniGames: false } : {}),
+  };
 }
 
 /** Segundos do tipo × fator do tempo escolhido, em ms. */

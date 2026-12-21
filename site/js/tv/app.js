@@ -14,6 +14,8 @@ import { formatarNumero, textoValor } from '../core/leitura.js';
 import { PERSONAGENS } from '../core/personagens.js';
 import { mascaraPalavra, dicaLetras } from '../core/leitura.js';
 import { possibilidades } from '../core/codeboom.js';
+import { INFO_RELAMPAGO, corTinta } from '../core/relampago.js';
+import { COR_GENIUS, corAcesaGenius } from '../core/genius.js';
 import { MapaTV } from './mapa-tv.js';
 import { QuadroDesenho } from './quadro-desenho.js';
 import { abrirSala } from '../rede/sala.js';
@@ -93,7 +95,8 @@ function Cenario({ q }) {
 const CENOGRAFIA_DE = {
   campainha: 'multipla', antesdepois: 'raciocinio', ultimo: 'desempate', ladrao: 'aposta',
   emoji: 'pistas', fuja: 'pensou', ditado: 'multipla', provavel: 'berlinda',
-  lorota: 'pistas', ondefica: 'raciocinio', rabisco: 'pensou', fotos: 'raciocinio', x1: 'desempate', codeboom: 'raciocinio',
+  lorota: 'pistas', ondefica: 'raciocinio', rabisco: 'pensou', fotos: 'raciocinio', x1: 'desempate', codeboom: 'raciocinio', genius: 'raciocinio', impostor: 'pistas', quemescreveu: 'pistas', cassino: 'aposta',
+  relampago: 'vf',
 };
 
 /** Elementos de cenário de cada quadro, atrás do conteúdo e longe do centro. */
@@ -174,9 +177,12 @@ function plano() {
   const c = roteiro.cena;
   switch (partida.fase) {
     case 'aberturaRodada': return 'abertura';
-    case 'apostando': case 'lendo': return 'leitura';
-    case 'respondendo': case 'roubando': case 'desafiando': case 'coringa': case 'escolhendoCodigo': case 'chutandoBoom': return 'resposta';
-    case 'revelandoBoom': case 'boomFinal': return 'revela';
+    case 'apostando': case 'lendo': case 'cassinoMinima': case 'cassinoIr': case 'cassinoAposta': case 'cassinoPaga': return 'leitura';
+    case 'respondendo': case 'roubando': case 'desafiando': case 'coringa': case 'escolhendoCodigo': case 'chutandoBoom': case 'relampago': case 'geniusJogando': case 'impostorEscrevendo': case 'impostorVotando': case 'qeEscrevendo': case 'qeVotando': return 'resposta';
+    case 'impostorMostrando': case 'qeVazio': return 'leitura';
+    case 'qeRevelando': return partida.qe?.revelado ? 'revela' : 'suspense';
+    case 'impostorResultado': return partida.impostor?.revelado ? 'revela' : 'suspense';
+    case 'revelandoBoom': case 'boomFinal': case 'geniusResultado': return 'revela';
     case 'revelando': return c.detalhe ? 'revela' : 'suspense';
     case 'ranking': case 'fimRodada': return 'placar';
     case 'podio': return c.podioPasso >= 3 ? 'campeao' : 'podio';
@@ -190,7 +196,7 @@ function Topo({ q }) {
   const r = partida.rodada;
   const mostrarRodada = r && !['lobby', 'podio'].includes(partida.fase);
   // "Pergunta 2 de 5" fica aqui em cima: a linha de baixo é do placar ao vivo
-  const naPergunta = ['apostando', 'lendo', 'respondendo', 'revelando'].includes(partida.fase) && !partida.desempate && r;
+  const naPergunta = ['apostando', 'lendo', 'respondendo', 'revelando', 'cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(partida.fase) && !partida.desempate && r;
   const numeroPergunta = naPergunta ? `${partida.bomba ? 'Balão' : 'Pergunta'} ${partida.perguntaIdx + 1} de ${r.perguntas.length}` : null;
   return html`<header class="topo">
     <${Logo} classe="pequeno" />
@@ -264,7 +270,7 @@ function Lobby() {
       </div>
       <div class="painel-config">
         <h3>${pacote ? `Partida ${pacote.nome} · cerca de ${pacote.minutos} min` : 'Partida personalizada'}</h3>
-        <div class="chips">${cfg.rodadas.map((r, i) => html`<span class="chip chip-quadro" style=${coresQuadro(r.tipo)}>${i + 1}. ${RODADAS[r.tipo].nome} · ${r.tipo === 'berlinda' ? rotuloQtd(r) : r.perguntas}</span>`)}</div>
+        <div class="chips">${cfg.rodadas.map((r, i) => html`<span class="chip chip-quadro" style=${coresQuadro(r.tipo)}>${i + 1}. ${RODADAS[r.tipo].nome} · ${r.tipo === 'berlinda' || r.tipo === 'impostor' || r.tipo === 'quemescreveu' || r.tipo === 'cassino' ? rotuloQtd(r) : r.perguntas}</span>`)}</div>
         <p>${diretor
           ? html`👑 <b>${diretor.nome}</b> é quem dirige: escolhe o jogo e aperta <b>Começar</b> no celular.`
           : 'Quem entrar primeiro dirige o jogo pelo celular.'}</p>
@@ -291,7 +297,7 @@ function AberturaRodada() {
 // ------------------------------------------------------------ pergunta
 
 function Cronometro() {
-  if (!['respondendo', 'apostando', 'roubando', 'desafiando', 'coringa', 'escolhendoCodigo', 'chutandoBoom'].includes(partida.fase) || partida.prazo == null) return html`<div class="cronometro parado"></div>`;
+  if (!['respondendo', 'apostando', 'roubando', 'desafiando', 'coringa', 'escolhendoCodigo', 'chutandoBoom', 'cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(partida.fase) || partida.prazo == null) return html`<div class="cronometro parado"></div>`;
   const agora = partida.pausa ? partida.pausa.inicio : Date.now();
   const resta = Math.max(0, partida.prazo - agora);
   const seg = Math.ceil(resta / 1000);
@@ -646,6 +652,306 @@ function TelaCoringa() {
       <div class="roubo-alvos coringa-temas">${c.temas.map((t, k) => html`<div class=${`roubo-alvo ${c.escolhido ? (c.escolhido === t ? 'vitima' : 'salvo') : ''}`} key=${t} style=${defasagem(k)}><span class="roubo-nome">${TEMAS_TV[t] ?? t}</span></div>`)}</div>
     </div>
     <p class="roubo-dica">${c.escolhido ? (c.automatico ? 'Demorou? O Zé escolheu.' : 'A próxima pergunta é desse tema!') : 'Quem está em último ganha o poder de escolher o tema da próxima pergunta.'}</p>
+  </div>`;
+}
+
+/** Os quatro pads do Genius (mini-game e rodada): `aceso` é a cor que está acesa agora (0 a 3, ou -1). */
+function PadsGenius({ aceso = -1 }) {
+  return html`<div class="rel-genius">${COR_GENIUS.map((c, i) => html`<i key=${i} class=${i === aceso ? 'aceso' : ''} style=${`--cor:${c}`}></i>`)}</div>`;
+}
+
+/** A sequência inteira em quadradinhos coloridos (a conferência no fim). */
+function SequenciaGenius({ sequencia }) {
+  return html`<div class="rel-genius-seq">${sequencia.map((c, i) => html`<i key=${i} style=${`background:${COR_GENIUS[c]}`}></i>`)}</div>`;
+}
+
+/** Mini-game relâmpago entre as rodadas: a TV mostra o desafio e, no fim, quem ganhou. */
+function TelaRelampago() {
+  const [, setT] = useState(0);
+  useEffect(() => {
+    const id = setInterval(() => setT((n) => n + 1), 100);
+    return () => clearInterval(id);
+  }, []);
+  const r = partida.relampago;
+  if (!r) return null; // o contador de 100 ms pode redesenhar um instante depois do fim
+  const d = r.dados;
+  const info = INFO_RELAMPAGO[r.tipo];
+  const agora = partida.pausa ? partida.pausa.inicio : Date.now();
+  const resta = r.etapa === 'jogando' && r.t0 != null && r.tipo !== 'sinal' ? Math.max(0, r.t0 + d.jogarMs - agora) : null;
+  const segundos = resta == null ? null : Math.ceil(resta / 1000);
+  const fim = r.etapa === 'resultado';
+  let palco = null;
+  if (r.etapa === 'explicando') {
+    palco = html`<div class="rel-explica"><div class="rel-icone">${info.icone}</div><p>${info.como}</p></div>`;
+  } else if (fim) {
+    palco = html`<div class="rel-resultado">
+      ${r.tipo === 'bolinhas' ? html`<div class="rel-certo">Eram <b>${d.n}</b> bolinhas!</div>` : ''}
+      ${r.tipo === 'tinta' ? html`<div class="rel-certo">A tinta era <b style=${`color:${corTinta(d.tinta).css}`}>${corTinta(d.tinta).nome.toLowerCase()}</b>!</div>` : ''}
+      ${r.tipo === 'genius' ? html`<${SequenciaGenius} sequencia=${d.sequencia} />` : ''}
+      <div class="rel-ordem">${r.ordem.map((o, i) => {
+        const j = partida.jogador(o.id);
+        const ganhou = r.ganhadores.includes(o.id);
+        return html`<div class=${`rel-linha ${ganhou ? 'ganhou' : ''} ${o.fora ? 'fora' : ''}`} key=${o.id} style=${`animation-delay:${i * 0.12}s`}>
+          <${Avatar} id=${j.personagem} tamanho="76px" figura humor=${ganhou ? 'acertou' : o.fora ? 'errou' : null} />
+          <span class="rel-nome">${j.nome}</span>
+          <span class="rel-rotulo">${o.rotulo}</span>
+          ${ganhou ? html`<b class="rel-mais">+${r.pontos}</b>` : ''}
+        </div>`;
+      })}</div>
+      ${r.ganhadores.length ? '' : html`<p class="roubo-dica">Ninguém pontuou nesta.</p>`}
+    </div>`;
+  } else if (r.tipo === 'dedo') {
+    palco = html`<div class="rel-grande"><div class="rel-numero">${segundos ?? 10}</div><p>Toque, toque, toque na tela do celular!</p></div>`;
+  } else if (r.tipo === 'sinal') {
+    palco = html`<div class="rel-grande"><div class=${`rel-semaforo ${r.verde ? 'verde' : 'vermelho'}`}><span>${r.verde ? 'TOQUE!' : 'Espere…'}</span></div></div>`;
+  } else if (r.tipo === 'segura') {
+    palco = html`<div class="rel-grande"><div class="rel-segura">⏱️</div><p>Segure o dedo e solte quando passarem <b>5 segundos</b>.<br />Sem relógio!</p></div>`;
+  } else if (r.tipo === 'bolinhas') {
+    palco = r.etapa === 'mostrando'
+      ? html`<div class="rel-bolinhas">${d.pontos.map((p, i) => html`<i key=${i} style=${`left:${p.x}%;top:${p.y}%;background:${p.cor}`}></i>`)}</div>`
+      : html`<div class="rel-grande"><div class="rel-numero">?</div><p>Quantas bolinhas eram? Chute no celular!${segundos != null ? ` (${segundos} s)` : ''}</p></div>`;
+  } else if (r.tipo === 'tinta') {
+    const cp = corTinta(d.palavra);
+    const ct = corTinta(d.tinta);
+    palco = html`<div class="rel-grande"><div class="rel-palavra" style=${`color:${ct.css}`}>${cp.nome}</div>
+      <div class="rel-opcoes">${d.opcoes.map((o) => html`<span key=${o} style=${`background:${corTinta(o).css}`}>${corTinta(o).nome}</span>`)}</div>
+      <p>Toque na cor da <b>tinta</b>!</p></div>`;
+  } else if (r.tipo === 'genius') {
+    const aceso = r.etapa === 'mostrando' ? corAcesaGenius(agora - r.mostrarDesde, d.passoMs, d.sequencia) : -1;
+    palco = html`<div class="rel-grande"><${PadsGenius} aceso=${aceso} />
+      <p>${r.etapa === 'mostrando' ? 'Memorize a sequência!' : `Repitam no celular! (${segundos ?? 0} s)`}</p></div>`;
+  }
+  return html`<div class=${`tela-relampago t-${r.tipo} e-${r.etapa}`}>
+    <h1 class="titulo"><span class="rel-ico">${info.icone}</span> ${info.nome}</h1>
+    <div class="rel-valor">Vale +${r.pontos} para quem ganhar!</div>
+    <div class="rel-palco">${palco}</div>
+    ${fim ? '' : html`<div class="rel-prontos">${r.ids.map((id, k) => {
+      const j = partida.jogador(id);
+      const pronto = Boolean(r.resultados[id]);
+      return html`<div class=${`rel-jog ${pronto ? 'pronto' : ''}`} key=${id} style=${defasagem(k)}>
+        <${Avatar} id=${j.personagem} tamanho="64px" figura humor=${pronto ? 'acertou' : null} />
+        <span>${j.nome}</span>${pronto ? html`<i class="rel-ok">✓</i>` : ''}
+      </div>`;
+    })}</div>`}
+  </div>`;
+}
+
+/**
+ * Genius (rodada): a TV acende a sequência, todos repetem no celular ao mesmo tempo; no fim de
+ * cada volta, quem passou segue e quem errou sai. Usa o mesmo visual do mini-game relâmpago.
+ */
+function TelaGenius() {
+  const [, setT] = useState(0);
+  useEffect(() => {
+    const id = setInterval(() => setT((n) => n + 1), 100);
+    return () => clearInterval(id);
+  }, []);
+  const g = partida.genius;
+  if (!g) return null;
+  const r = partida.resultado?.genius;
+  const fim = partida.fase === 'geniusResultado' && r;
+  const agora = partida.pausa ? partida.pausa.inicio : Date.now();
+  const aceso = g.etapa === 'mostrando' && g.mostrarDesde != null ? corAcesaGenius(agora - g.mostrarDesde, g.passoMs, g.sequencia) : -1;
+  const segundos = g.etapa === 'repetindo' && g.t0 != null ? Math.max(0, Math.ceil((g.t0 + g.jogarMs - agora) / 1000)) : null;
+  const secreto = partida.placarSecreto;
+  let palco = null;
+  if (fim) {
+    const dentro = [...r.passaram.map((id) => ({ id, passou: true })), ...r.erraram.map((e) => ({ id: e.id, passou: false, acertos: e.acertos }))];
+    const ganhou = (id) => r.fim && r.vencedores.includes(id) && g.ids.length > 1;
+    palco = html`<div class="rel-resultado">
+      <${SequenciaGenius} sequencia=${r.sequencia} />
+      <div class=${`rel-ordem ${dentro.length > 6 ? 'duas' : ''}`}>${dentro.map((o, i) => {
+        const j = partida.jogador(o.id);
+        const pts = partida.resultado.porJogador[o.id]?.pontos ?? 0;
+        return html`<div class=${`rel-linha ${o.passou ? 'ganhou' : 'fora'}`} key=${o.id} style=${`animation-delay:${i * 0.1}s`}>
+          <${Avatar} id=${j.personagem} tamanho=${dentro.length > 6 ? '50px' : '76px'} figura humor=${o.passou ? 'acertou' : 'errou'} />
+          <span class="rel-nome">${j.nome}</span>
+          <span class="rel-rotulo">${ganhou(o.id) ? '🏆 último de pé' : o.passou ? 'passou' : `caiu (${o.acertos} de ${r.tamanho})`}</span>
+          ${pts && !secreto ? html`<b class="rel-mais">+${pontos(pts)}</b>` : ''}
+        </div>`;
+      })}</div>
+      ${r.fim && r.vencedores.length > 1 ? html`<p class="roubo-dica">Empate! Todos os que caíram juntos levam o bônus.</p>` : ''}
+    </div>`;
+  } else if (g.etapa === 'espera') {
+    palco = html`<div class="rel-grande"><${PadsGenius} /><p>${g.volta === 1 ? 'Preparem-se!' : 'Mais uma cor na sequência!'}</p></div>`;
+  } else {
+    palco = html`<div class="rel-grande"><${PadsGenius} aceso=${aceso} />
+      <p>${g.etapa === 'mostrando' ? 'Memorizem a sequência!' : `Repitam no celular! (${segundos ?? 0} s)`}</p></div>`;
+  }
+  return html`<div class=${`tela-genius e-${fim ? 'resultado' : g.etapa}`}>
+    <h1 class="titulo"><span class="rel-ico">🧠</span> Volta ${g.volta} <small>· ${g.sequencia.length} cores</small></h1>
+    <div class="rel-valor">+${PONTOS.geniusVolta} por volta · último de pé +${PONTOS.geniusUltimo}</div>
+    <div class="rel-palco">${palco}</div>
+    <div class="rel-prontos">${g.ids.map((id, k) => {
+      const j = partida.jogador(id);
+      const vivo = g.vivos.includes(id);
+      const pronto = vivo && g.etapa === 'repetindo' && Boolean(g.toques[id]);
+      return html`<div class=${`rel-jog ${pronto ? 'pronto' : ''} ${vivo ? '' : 'caiu'}`} key=${id} style=${defasagem(k)}>
+        <${Avatar} id=${j.personagem} tamanho="64px" figura humor=${pronto ? 'acertou' : vivo ? null : 'errou'} />
+        <span>${j.nome}</span>${pronto ? html`<i class="rel-ok">✓</i>` : ''}
+      </div>`;
+    })}</div>
+  </div>`;
+}
+
+/**
+ * Jogo do Impostor: as palavras de cada volta ficam na tela para todos analisarem; depois do voto
+ * vem a revelação. A TV nunca mostra quem é o impostor nem a palavra antes de `revelado`.
+ */
+function TelaImpostor() {
+  const [, setT] = useState(0);
+  useEffect(() => {
+    const id = setInterval(() => setT((n) => n + 1), 200);
+    return () => clearInterval(id);
+  }, []);
+  const I = partida.impostor;
+  if (!I) return null;
+  const agora = partida.pausa ? partida.pausa.inicio : Date.now();
+  const fase = partida.fase;
+  const resta = partida.prazo != null ? Math.max(0, Math.ceil((partida.prazo - agora) / 1000)) : null;
+  const sala = I.ids.filter((id) => partida.jogador(id));
+  const secreto = partida.placarSecreto;
+  const fechada = (k) => k < I.volta || (k === I.volta && ['impostorMostrando', 'impostorVotando', 'impostorResultado'].includes(fase));
+  const subtitulo = fase === 'impostorVotando' ? 'hora de votar' : fase === 'impostorResultado' ? 'a revelação' : `volta ${I.volta} de 2`;
+  const dicas = {
+    impostorEscrevendo: I.etapa === 'espera'
+      ? 'Olhem o celular! Todo mundo tem a palavra secreta… menos um impostor.'
+      : I.volta === 1 ? 'Escreva UMA palavra ligada à palavra secreta. Sem entregar demais!' : 'Mais uma palavra! As da volta 1 estão aí para ajudar.',
+    impostorMostrando: 'Analisem as palavras: quem está disfarçando?',
+    impostorVotando: I.etapa === 'espera' ? 'Hora de votar! Quem é o impostor?' : 'Quem é o impostor? Votem no celular!',
+  };
+  let palco;
+  if (fase === 'impostorResultado') {
+    const r = partida.resultado.impostor;
+    const revelado = I.revelado;
+    const max = Math.max(1, ...Object.values(r.contagem));
+    const ordem = sala.slice().sort((a, b) => (r.contagem[b] ?? 0) - (r.contagem[a] ?? 0));
+    const quem = revelado ? partida.jogador(r.impostor) : null;
+    palco = html`<div class=${`imp-resultado ${revelado ? 'revelado' : ''}`}>
+      ${revelado ? html`<div class=${`imp-veredito ${r.descoberto ? 'pegou' : 'escapou'}`}>
+        <div class="imp-quem"><${Avatar} id=${quem.personagem} tamanho="90px" figura humor=${r.descoberto ? 'errou' : 'acertou'} />
+          <div><small>O impostor era</small><b>${quem.nome}</b></div></div>
+        <div class="imp-palavra-final"><small>A palavra secreta era</small><b>${r.palavra}</b><em>${r.tema}</em></div>
+        <p class="imp-frase">${r.descoberto ? `Pegaram o impostor! Pegou, perdeu: ele não ganha nada. Quem votou certo leva +${PONTOS.impostorAcerto * r.mult}.`
+          : `O impostor escapou e leva +${PONTOS.impostorVenceu * r.mult}!${r.acertaram.length ? ` Quem votou nele leva +${PONTOS.impostorAcerto * r.mult}.` : ''}`}</p>
+      </div>` : html`<div class="imp-suspense"><span>🕵️</span><b>Quem será o impostor?</b></div>`}
+      <div class=${`imp-votos ${sala.length > 6 ? 'duas' : ''}`}>${ordem.map((id, k) => {
+        const j = partida.jogador(id);
+        const n = r.contagem[id] ?? 0;
+        const eleitores = sala.filter((x) => r.votos[x] === id);
+        const pts = revelado ? partida.resultado.porJogador[id]?.pontos ?? 0 : 0;
+        return html`<div class=${`imp-voto ${revelado && id === r.impostor ? 'impostor' : ''}`} key=${id} style=${`animation-delay:${k * 0.08}s`}>
+          <${Avatar} id=${j.personagem} tamanho=${sala.length > 6 || revelado ? '52px' : '72px'} figura humor=${revelado && id === r.impostor ? (r.descoberto ? 'errou' : 'acertou') : null} />
+          <span class="imp-nome">${j.nome}${revelado && id === r.impostor ? ' 🕵️' : ''}</span>
+          <span class="imp-barra"><i style=${`width:${(n / max) * 100}%`}></i><b>${n}</b></span>
+          <span class="imp-eleitores">${eleitores.map((e) => html`<${Avatar} id=${partida.jogador(e).personagem} tamanho="34px" figura />`)}</span>
+          ${pts && !secreto ? html`<b class="rel-mais">+${pontos(pts)}</b>` : ''}
+        </div>`;
+      })}</div>
+    </div>`;
+  } else {
+    const votando = fase === 'impostorVotando';
+    palco = html`<div class="imp-palco">
+      <div class="imp-tabela">
+        <div class="imp-cab"><span></span><span>Volta 1</span><span>Volta 2</span></div>
+        ${sala.map((id, k) => {
+          const j = partida.jogador(id);
+          const celula = (n) => {
+            if (fechada(n)) return html`<span class=${`imp-pal ${I.palavras[n - 1][id] ? '' : 'vazia'}`}>${I.palavras[n - 1][id] ?? '—'}</span>`;
+            if (n === I.volta && I.etapa === 'escrevendo') return html`<span class=${`imp-pal espera ${id in I.palavras[n - 1] ? 'pronta' : ''}`}>${id in I.palavras[n - 1] ? '✔' : '…'}</span>`;
+            return html`<span class="imp-pal oculta"></span>`;
+          };
+          const votou = votando && id in I.votos;
+          return html`<div class=${`imp-linha ${votou ? 'votou' : ''}`} key=${id} style=${defasagem(k)}>
+            <span class="imp-quem-linha"><${Avatar} id=${j.personagem} tamanho=${sala.length > 8 ? '46px' : '62px'} figura humor=${votou ? 'acertou' : null} />
+              <span class="imp-nome">${j.nome}</span>${votou ? html`<i class="rel-ok">✓</i>` : ''}</span>
+            ${celula(1)}${celula(2)}
+          </div>`;
+        })}
+      </div>
+    </div>`;
+  }
+  return html`<div class=${`tela-impostor e-${I.etapa} f-${fase}`}>
+    <h1 class="titulo"><span class="rel-ico">🕵️</span> Jogo ${I.jogo} de ${I.totalJogos} <small>· ${subtitulo}</small></h1>
+    ${dicas[fase] ? html`<div class="imp-dica">${dicas[fase]}${resta != null && ['escrevendo', 'votando'].includes(I.etapa) ? html`<b class=${`imp-tempo ${resta <= 5 ? 'urgente' : ''}`}>${resta}</b>` : ''}</div>` : ''}
+    ${palco}
+  </div>`;
+}
+
+/**
+ * Quem Escreveu?: a pergunta, as respostas uma a uma (sem autor) e a revelação de quem escreveu e
+ * de quem foi enganado. A TV nunca mostra o autor antes de `revelado`; durante a votação só conta
+ * quantos já votaram (quem falta votar seria o autor).
+ */
+function TelaQE() {
+  const [, setT] = useState(0);
+  useEffect(() => {
+    const id = setInterval(() => setT((n) => n + 1), 200);
+    return () => clearInterval(id);
+  }, []);
+  const Q = partida.qe;
+  if (!Q) return null;
+  const agora = partida.pausa ? partida.pausa.inicio : Date.now();
+  const fase = partida.fase;
+  const resta = partida.prazo != null ? Math.max(0, Math.ceil((partida.prazo - agora) / 1000)) : null;
+  const sala = Q.ids.filter((id) => partida.jogador(id));
+  const secreto = partida.placarSecreto;
+  const item = Q.itens[Q.item];
+  const subtitulo = fase === 'qeEscrevendo' ? 'respondam no celular' : fase === 'qeRevelando' ? 'a revelação' : fase === 'qeVazio' ? 'poucas respostas' : `resposta ${Q.item + 1} de ${Q.itens.length}`;
+  const dicas = {
+    qeEscrevendo: Q.etapa === 'espera' ? 'Olhem a pergunta! Vocês vão responder no celular.' : 'Respondam no celular. Vale imitar o jeito de outro jogador!',
+    qeVotando: Q.etapa === 'espera' ? 'Quem escreveu esta resposta?' : 'Quem escreveu? Votem no celular!',
+  };
+  const quantos = fase === 'qeEscrevendo' ? Object.keys(Q.respostas).length : Object.keys(Q.votos).length;
+  const totalVotantes = Math.max(0, sala.length - 1);
+  let palco;
+  if (fase === 'qeEscrevendo') {
+    palco = html`<div class="qe-palco"><div class="qe-prontos">${sala.map((id, k) => {
+      const j = partida.jogador(id);
+      const pronto = id in Q.respostas;
+      return html`<div class=${`qe-pessoa ${pronto ? 'pronta' : ''}`} key=${id} style=${defasagem(k)}>
+        <${Avatar} id=${j.personagem} tamanho=${sala.length > 8 ? '58px' : '84px'} figura humor=${pronto ? 'acertou' : null} />
+        <span class="qe-nome">${j.nome}</span><i class="rel-ok">${pronto ? '✓' : '…'}</i></div>`;
+    })}</div></div>`;
+  } else if (fase === 'qeVazio') {
+    palco = html`<div class="qe-palco"><div class="qe-vazio"><span>🤷</span><b>Poucas respostas para adivinhar!</b></div></div>`;
+  } else {
+    const r = partida.resultado?.qe;
+    const revelado = fase === 'qeRevelando' && Q.revelado && r;
+    const autor = revelado ? partida.jogador(r.autor) : null;
+    const nomeDe = (id) => partida.jogador(id)?.nome ?? '';
+    palco = html`<div class=${`qe-palco ${revelado ? 'revelado' : ''}`}>
+      <div class="qe-resposta"><small>Resposta ${Q.item + 1} de ${Q.itens.length}</small><q>${item?.texto ?? ''}</q></div>
+      ${fase === 'qeVotando' ? html`<div class="qe-votos-dots">${Array.from({ length: totalVotantes }, (_, k) => html`<i key=${k} class=${k < quantos ? 'cheio' : ''}></i>`)}
+        <span>${quantos} de ${totalVotantes} já votaram</span></div>` : ''}
+      ${fase === 'qeRevelando' && !revelado ? html`<div class="imp-suspense"><span>💬</span><b>Quem escreveu?</b></div>` : ''}
+      ${revelado ? html`<div class="qe-veredito">
+        <div class="qe-autor"><${Avatar} id=${autor.personagem} tamanho="96px" figura humor=${r.enganados.length ? 'acertou' : 'errou'} />
+          <div><small>Quem escreveu foi</small><b>${autor.nome}</b></div>
+          ${r.pontosAutor && !secreto ? html`<b class="rel-mais">+${pontos(r.pontosAutor)}</b>` : ''}</div>
+        <p class="qe-frase">${!r.acertaram.length && !r.enganados.length ? 'Ninguém votou nessa.'
+          : r.enganados.length === 0 ? 'Todo mundo acertou!' : r.acertaram.length === 0 ? `Enganou todo mundo! +${PONTOS.quemEscreveuEnganou * r.mult} por cada um.`
+            : `Quem acertou leva +${PONTOS.quemEscreveuAcerto * r.mult}; o autor leva +${PONTOS.quemEscreveuEnganou * r.mult} por cada enganado.`}</p>
+        <div class=${`qe-chutes ${sala.length > 6 ? 'duas' : ''}`}>${sala.filter((id) => id !== r.autor).map((id, k) => {
+          const j = partida.jogador(id);
+          const alvo = r.votos[id];
+          const certo = alvo === r.autor;
+          const pts = partida.resultado.porJogador[id]?.pontos ?? 0;
+          return html`<div class=${`qe-chute ${alvo ? (certo ? 'certo' : 'errado') : 'sem'}`} key=${id} style=${`animation-delay:${k * 0.08}s`}>
+            <${Avatar} id=${j.personagem} tamanho="52px" figura humor=${alvo ? (certo ? 'acertou' : 'errou') : null} />
+            <span class="qe-nome">${j.nome}</span>
+            <span class="qe-alvo">${alvo ? html`${certo ? '✔' : '✘'} ${nomeDe(alvo)}` : 'não votou'}</span>
+            ${pts && !secreto ? html`<b class="rel-mais">+${pontos(pts)}</b>` : ''}
+          </div>`;
+        })}</div>
+      </div>` : ''}
+    </div>`;
+  }
+  return html`<div class=${`tela-qe e-${Q.etapa} f-${fase}`}>
+    <h1 class="titulo"><span class="rel-ico">💬</span> Pergunta ${Q.jogo} de ${Q.totalJogos} <small>· ${subtitulo}</small></h1>
+    <div class="qe-pergunta">${Q.texto}</div>
+    ${dicas[fase] ? html`<div class="imp-dica">${dicas[fase]}${resta != null && ['escrevendo', 'votando'].includes(Q.etapa) ? html`<b class=${`imp-tempo ${resta <= 5 ? 'urgente' : ''}`}>${resta}</b>` : ''}</div>` : ''}
+    ${palco}
   </div>`;
 }
 
@@ -1082,8 +1388,8 @@ function PensouIgual({ q, revelado }) {
 /** Aposta e Berlinda: antes da pergunta, o tema e o relógio das apostas. */
 function TelaApostas() {
   const q = partida.pergunta;
-  // na Aposta o tema fica escondido: aposta às cegas
-  const tema = partida.modo === 'berlinda' ? CATEGORIAS[q.categoria] : null;
+  // o tema aparece antes de apostar: ajuda a decidir quanto arriscar
+  const tema = CATEGORIAS[q.categoria] ?? null;
   const b = partida.modo === 'berlinda' && partida.sorteado ? partida.jogador(partida.sorteado) : null;
   const ids = partida.apostadores();
   const tam = ids.length <= 4 ? 150 : ids.length <= 8 ? 118 : ids.length <= 12 ? 90 : 72;
@@ -1101,7 +1407,7 @@ function TelaApostas() {
       ${tema ? html`<div class="apostas-tema">Tema: <b>${tema}</b></div>` : ''}
       <p class="apostas-regra">${b
         ? html`Vai acertar ou vai errar? <b>Aposte no celular!</b>`
-        : html`Acertou: ganha o <b>dobro</b> da aposta · Errou: <b>perde</b> o que apostou`}</p>
+        : html`Acertou: <b>ganha</b> o que apostou · Errou: <b>perde</b> o que apostou`}</p>
     </div>
     <div class="faixa" style=${`--tam:${tam}px`}>
       ${ids.map((id, k) => {
@@ -1114,6 +1420,88 @@ function TelaApostas() {
         </div>`;
       })}
       <div class="faixa-cont">${partida.apostas.size}/${ids.length}</div>
+    </div>
+  </div>`;
+}
+
+/** O pote do Cassino: uma pilha de fichas que cresce com o valor. */
+function PoteCassino({ pote }) {
+  const fichas = Math.min(10, 1 + Math.floor(pote / 150));
+  return html`<div class="cas-pote" key=${pote}>
+    <div class="cas-pilha">${Array.from({ length: fichas }, (_, i) => html`<i class=${`cas-ficha c${i % 4}`} style=${`--i:${i}`}></i>`)}</div>
+    <div class="cas-pote-txt"><small>Pote</small><b>${pontos(pote)}</b></div>
+  </div>`;
+}
+
+/** Cassino: o que cada um decidiu no passo (a decisão só aparece depois que o passo fecha). */
+function estadoCassino(id) {
+  const C = partida.cassino;
+  const fase = partida.fase;
+  const aberta = C.etapa === 'aberta';
+  const decide = partida.quemDecideCassino().includes(id);
+  if (fase === 'revelando') return null;
+  if (aberta) return decide ? (id in C.pendentes ? { t: 'pronto', r: '✔' } : { t: 'pensa', r: '…' }) : { t: 'espera', r: C.recusaram.includes(id) ? 'fora' : '' };
+  if (C.correram.includes(id)) return { t: 'correu', r: 'correu' };
+  if (C.recusaram.includes(id)) return { t: 'fora', r: 'fora' };
+  if (fase === 'cassinoPaga') return C.ficaram.includes(id) ? { t: 'dentro', r: C.apostas[id] === C.mesa ? `mesa ${pontos(C.mesa)}` : `pagou ${pontos(C.mesa)}` } : { t: 'fora', r: '' };
+  if (fase === 'cassinoAposta') return { t: id === C.ficaram[0] || C.ficaram.includes(id) ? 'mesa' : 'dentro', r: C.apostas[id] != null ? `apostou ${pontos(C.apostas[id])}` : '' };
+  if (fase === 'cassinoIr') return id === C.abre ? { t: 'abre', r: `abriu ${pontos(C.minima ?? 0)}` } : C.foram.includes(id) ? { t: 'dentro', r: `foi ${pontos(C.minima ?? 0)}` } : { t: 'espera', r: '' };
+  if (fase === 'cassinoMinima') return id === C.abre ? { t: 'abre', r: 'abre a mesa' } : null;
+  return null;
+}
+
+/** Cassino: o tema, o pote e quem está em cada decisão; no fim, quanto cada um ganhou ou perdeu. */
+function TelaCassino() {
+  const C = partida.cassino;
+  const q = partida.pergunta;
+  const fase = partida.fase;
+  const tema = CATEGORIAS[q.categoria] ?? null;
+  const rc = fase === 'revelando' ? partida.resultado?.cassino : null;
+  const revelado = Boolean(rc) && roteiro.cena.detalhe;
+  const ids = C.ids;
+  const tam = ids.length <= 4 ? 130 : ids.length <= 8 ? 104 : ids.length <= 12 ? 82 : 66;
+  const abre = partida.jogador(C.abre);
+  const titulo = rc
+    ? (rc.semPergunta ? (rc.motivo === 'sozinho' ? 'Todos correram!' : 'Ninguém foi!') : '')
+    : { cassinoMinima: 'Aposta mínima', cassinoIr: 'Quem vai?', cassinoAposta: 'Quanto você aposta?', cassinoPaga: 'Paga ou corre?' }[fase];
+  const regra = {
+    cassinoMinima: html`<b>${abre?.nome}</b> abre a mesa e escolhe a aposta mínima`,
+    cassinoIr: html`Ir põe <b>${pontos(C.minima)}</b> no pote · Não ir não custa nada`,
+    cassinoAposta: html`A maior aposta vira a <b>mesa</b> · quem apostar menos paga ou corre`,
+    cassinoPaga: html`A mesa é <b>${pontos(C.mesa)}</b> · pagar completa a aposta · correr perde o que já pôs`,
+  }[fase];
+  const nDecidem = partida.quemDecideCassino().length;
+  const feitos = Object.keys(C.pendentes).length;
+  return html`<div class=${`tela-cassino fase-${fase} ${revelado ? 'revelado' : ''}`}>
+    <div class="pergunta-cabecalho"><span class="chip ouro">Mão ${C.n} de ${C.total}</span><${PlacarAoVivo} /></div>
+    <${Cronometro} />
+    <div class="cas-corpo">
+      <div class="cas-esq">
+        ${titulo ? html`<h1 class="apostas-titulo">${titulo}</h1>` : ''}
+        ${tema ? html`<div class="apostas-tema">Tema: <b>${tema}</b></div>` : ''}
+        ${fase === 'cassinoAposta' || fase === 'cassinoPaga' ? html`<div class="cas-enunciado">${q.pergunta}</div>` : ''}
+        ${regra ? html`<p class="apostas-regra">${regra}</p>` : ''}
+        ${rc && !rc.semPergunta ? html`<p class="apostas-regra">${rc.nenhumAcertou ? html`<b>Ninguém acertou:</b> o pote some!` : html`Quem acertou <b>divide o pote</b> · quem errou perde o que pôs`}</p>` : ''}
+        ${rc && rc.semPergunta ? html`<p class="apostas-regra">${rc.motivo === 'sozinho' ? html`Quem apostou mais leva o pote <b>sem responder</b>` : html`Quem abriu <b>recupera</b> a aposta`}</p>` : ''}
+      </div>
+      <${PoteCassino} pote=${rc ? rc.pote : partida.poteCassino()} />
+    </div>
+    <div class="faixa" style=${`--tam:${tam}px`}>
+      ${ids.map((id, k) => {
+        const j = partida.jogador(id);
+        const e = estadoCassino(id);
+        const r = rc ? partida.resultado.porJogador[id] : null;
+        const posto = C.posto[id] ?? 0;
+        return html`<div class=${`faixa-j cas-j ${e ? `cas-${e.t}` : ''} ${rc && r.acertou ? 'cas-ganhou' : ''} ${j.conectado ? '' : 'fora'}`} key=${id} style=${defasagem(k)}>
+          <${Avatar} id=${j.personagem} tamanho=${`${tam}px`} figura humor=${revelado ? (r.pontos > 0 ? 'acertou' : r.pontos < 0 ? 'errou' : null) : null} />
+          ${id === C.abre && !rc ? html`<i class="cas-botao" title="abre a mesa">D</i>` : ''}
+          <span class="faixa-nome">${j.nome}</span>
+          ${posto ? html`<span class="cas-posto">🪙 ${pontos(posto)}</span>` : ''}
+          ${e && e.r ? html`<span class=${`cas-estado ${e.t}`}>${e.r}</span>` : ''}
+          ${revelado ? html`<b class=${`faixa-pts ${r.pontos < 0 ? 'perda' : r.pontos === 0 ? 'zero' : ''}`}>${comSinal(r.pontos)}</b>` : ''}
+        </div>`;
+      })}
+      ${partida.fase !== 'revelando' && C.etapa === 'aberta' ? html`<div class="faixa-cont">${feitos}/${nDecidem}</div>` : ''}
     </div>
   </div>`;
 }
@@ -1302,6 +1690,33 @@ function TelaBomba() {
   </div>`;
 }
 
+/** Cassino, com a pergunta aberta: quem ficou na mesa e, na revelação, quanto cada um ganhou ou perdeu. */
+function PainelCassino() {
+  const C = partida.cassino;
+  const rc = partida.fase === 'revelando' ? partida.resultado?.cassino : null;
+  const revelado = Boolean(rc) && roteiro.cena.detalhe;
+  const ids = C.ids;
+  const tam = ids.length <= 4 ? 110 : ids.length <= 8 ? 90 : ids.length <= 12 ? 72 : 58;
+  const respondem = partida.participantes();
+  return html`<div class="faixa" style=${`--tam:${tam}px`}>
+    ${ids.map((id, k) => {
+      const j = partida.jogador(id);
+      const ficou = C.ficaram.includes(id);
+      const r = rc ? partida.resultado.porJogador[id] : null;
+      const respondeu = partida.respostas.has(id);
+      return html`<div class=${`faixa-j cas-j ${ficou ? (respondeu ? 'respondeu' : 'esperando') : 'cas-fora'} ${j.conectado ? '' : 'fora'}`} key=${id} style=${defasagem(k)}>
+        <${Avatar} id=${j.personagem} tamanho=${`${tam}px`} figura humor=${revelado ? (r.pontos > 0 ? 'acertou' : r.pontos < 0 ? 'errou' : null) : null} />
+        ${ficou && respondeu && !revelado ? html`<i class="faixa-ok">✔</i>` : ''}
+        <span class="faixa-nome">${j.nome}</span>
+        ${!ficou ? html`<span class=${`cas-estado ${C.correram.includes(id) ? 'correu' : 'fora'}`}>${C.correram.includes(id) ? 'correu' : 'fora'}</span>` : ''}
+        ${revelado && ficou ? html`<${RespostaJogador} q=${partida.pergunta} r=${r} id=${id} />` : ''}
+        ${revelado ? html`<b class=${`faixa-pts ${r.pontos < 0 ? 'perda' : r.pontos === 0 ? 'zero' : ''}`}>${comSinal(r.pontos)}</b>` : ''}
+      </div>`;
+    })}
+    ${partida.fase === 'respondendo' ? html`<div class="faixa-cont">${partida.respostas.size}/${respondem.length}</div>` : ''}
+  </div>`;
+}
+
 function TelaPergunta() {
   const q = partida.pergunta;
   preCarregarFotos();
@@ -1340,12 +1755,14 @@ function TelaPergunta() {
     <div class="pergunta-cabecalho">
       ${partida.desempate ? html`<span class="chip ouro">Desempate</span><${Duelo} />` : ''}
       ${CATEGORIAS[q.categoria] && !semCategoria ? html`<span class="chip">${CATEGORIAS[q.categoria]}</span>` : ''}
+      ${partida.cassino && partida.modo === 'cassino' ? html`<span class="chip ouro">🪙 Pote ${pontos(partida.poteCassino())}</span>` : ''}
       ${partida.desempate ? '' : html`<${PlacarAoVivo} />`}
     </div>
     <${FaixaMini} q=${q} revelado=${revelado} />
     <${Cronometro} />
     <div class="pergunta-corpo">${corpo}${extra ? html`<div class="curiosidade">💡 ${extra}</div>` : ''}<${AvisoCampainha} /></div>
-    ${partida.modo === 'berlinda' && partida.sorteado ? html`<${PainelBerlinda} />`
+    ${partida.cassino && partida.modo === 'cassino' ? html`<${PainelCassino} />`
+      : partida.modo === 'berlinda' && partida.sorteado ? html`<${PainelBerlinda} />`
       : partida.duelo ? html`<${PainelDuelo} />` : partida.x1?.duelo ? html`<${PainelX1} />` : html`<${Faixa} />`}
   </div>`;
 }
@@ -1451,11 +1868,20 @@ function Tela() {
     case 'lobby': return html`<${Lobby} />`;
     case 'aberturaRodada': return html`<${AberturaRodada} key=${`abertura-${partida.rodadaIdx}`} />`;
     case 'apostando': return html`<${TelaApostas} key=${`a-${partida.numeroPergunta}`} />`;
+    case 'cassinoMinima': case 'cassinoIr': case 'cassinoAposta': case 'cassinoPaga':
+      return html`<${TelaCassino} key=${`cas-${partida.numeroPergunta}`} />`;
     case 'lendo': case 'respondendo': case 'revelando':
       if (partida.bomba) return html`<${TelaBomba} key=${`b-${partida.numeroPergunta}`} />`;
+      if (partida.cassino && partida.resultado?.cassino?.semPergunta && partida.fase === 'revelando') return html`<${TelaCassino} key=${`cas-${partida.numeroPergunta}`} />`;
       return html`<${TelaPergunta} key=${`p-${partida.numeroPergunta}`} />`;
     case 'roubando': return html`<${TelaRoubo} key=${`roubo-${partida.numeroPergunta}`} />`;
     case 'coringa': return html`<${TelaCoringa} key=${`coringa-${partida.numeroPergunta}`} />`;
+    case 'relampago': return partida.relampago ? html`<${TelaRelampago} key=${`rel-${partida.rodadaIdx}`} />` : null;
+    case 'geniusJogando': case 'geniusResultado': return html`<${TelaGenius} key=${`genius-${partida.rodadaIdx}`} />`;
+    case 'impostorEscrevendo': case 'impostorMostrando': case 'impostorVotando': case 'impostorResultado':
+      return html`<${TelaImpostor} key=${`impostor-${partida.rodadaIdx}`} />`;
+    case 'qeEscrevendo': case 'qeVotando': case 'qeRevelando': case 'qeVazio':
+      return html`<${TelaQE} key=${`qe-${partida.rodadaIdx}`} />`;
     case 'desafiando': return html`<${TelaDesafio} key=${`x1-${partida.x1?.usados.length}`} />`;
     case 'escolhendoCodigo': case 'chutandoBoom': case 'revelandoBoom': case 'boomFinal':
       return html`<${TelaBoom} key=${`boom-${partida.fase === 'escolhendoCodigo' ? 'cod' : partida.fase === 'boomFinal' ? 'fim' : `${partida.boom?.turno}-${partida.boom?.alvo}`}`} />`;
@@ -1631,9 +2057,14 @@ function tratarAcao(id, m) {
     case 'roubar': partida.roubar(id, m.alvo); break;
     case 'desafiar': partida.desafiar(id, m.alvo); break;
     case 'codigoBoom': partida.definirCodigo(id, m.codigo); break;
+    case 'genius': partida.responderGenius(id, m.toques); break;
+    case 'impostor': partida.responderImpostor(id, m.valor); break;
+    case 'quemescreveu': partida.responderQE(id, m.valor); break;
+    case 'cassino': partida.decidirCassino(id, m.valor); break;
     case 'chutarBoom': partida.chutar(id, m.codigo); break;
     case 'palpitar': partida.palpitar(id, m.alvo); break;
     case 'escolherTema': partida.escolherTema(id, m.alvo); break;
+    case 'relampago': partida.responderRelampago(id, m.dados, agora); break;
     // jogador no computador: passa a receber o espelho da tela da TV
     // o celular manda as perguntas que já viu em outras partidas (outra TV, outro navegador)
     case 'vistas': if (historicoTV) juntarVistas(historicoTV, (m.ids ?? []).slice(-2000)); break;
@@ -1801,8 +2232,11 @@ export async function iniciarTV(raiz) {
     }
     // o celular só mostra acerto e colocação quando a TV revela (não estraga o suspense)
     // a fala do Zé vai junto: quem joga longe lê no celular o que ele diz na TV
-    const tv = { revelado: Boolean(roteiro.cena.detalhe), podioRevelado: roteiro.cena.podioPasso >= 3, memoria: roteiro.cena.memoria, bolha: roteiro.cena.bolha ?? null };
-    const estado = `${tv.revelado}|${tv.podioRevelado}|${tv.memoria}|${tv.bolha}`;
+    // e a fala que está tocando (chave do mp3): quem joga longe ouve o Zé no celular
+    const vz = roteiro.cena.voz;
+    const tv = { revelado: Boolean(roteiro.cena.detalhe), podioRevelado: roteiro.cena.podioPasso >= 3, memoria: roteiro.cena.memoria, bolha: roteiro.cena.bolha ?? null,
+      voz: vz ? { chave: vz.chave, texto: vz.texto, k: vz.k } : null };
+    const estado = `${tv.revelado}|${tv.podioRevelado}|${tv.memoria}|${tv.bolha}|${vz?.k ?? ''}`;
     if (partida.versao !== versaoEnviada || estado !== palcoEnviado) {
       versaoEnviada = partida.versao;
       palcoEnviado = estado;

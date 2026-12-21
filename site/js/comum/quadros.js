@@ -39,7 +39,7 @@ export const QUADROS = {
   },
   aposta: {
     nome: 'Aposta', linhas: ['Aposta'], icone: 'ficha',
-    slogan: 'Acertou, ganha o dobro. Errou, perde o que apostou.',
+    slogan: 'Acertou, ganha o que apostou. Errou, perde o que apostou.',
     cores: ['#0c3b20', '#22c55e', '#facc15'], musica: 'misterio', cenario: 'podio',
   },
   berlinda: {
@@ -122,6 +122,31 @@ export const QUADROS = {
     slogan: 'Esconda seu código e descubra o dos outros. Descobriu? BOOM!',
     cores: ['#0d1b2a', '#06d6a0', '#ef476f'], musica: 'misterio', cenario: 'raciocinio',
   },
+  genius: {
+    nome: 'Genius', linhas: ['Genius'], icone: 'genius',
+    slogan: 'Memorize as cores, repita a sequência. Errou, saiu!',
+    cores: ['#14123a', '#7c5cff', '#ffd23f'], musica: 'pensando', cenario: 'raciocinio',
+  },
+  impostor: {
+    nome: 'Jogo do Impostor', linhas: ['Jogo do', 'Impostor'], icone: 'espiao',
+    slogan: 'Todo mundo sabe a palavra... menos um. Descubra o impostor!',
+    cores: ['#1d0a2f', '#e63946', '#ffd23f'], musica: 'misterio', cenario: 'pistas',
+  },
+  quemescreveu: {
+    nome: 'Quem Escreveu?', linhas: ['Quem', 'Escreveu?'], icone: 'balaoescrita',
+    slogan: 'Todos respondem escondido. Quem escreveu cada resposta?',
+    cores: ['#0a2a43', '#2ec4b6', '#ffbf3f'], musica: 'misterio', cenario: 'pistas',
+  },
+  cassino: {
+    nome: 'Cassino', linhas: ['Cassino'], icone: 'ficha',
+    slogan: 'Aposte no tema, aposte na pergunta. Acertou, divide o pote!',
+    cores: ['#06301a', '#22c55e', '#facc15'], musica: 'misterio', cenario: 'podio',
+  },
+  relampago: {
+    nome: 'Mini-game Relâmpago', linhas: ['Mini-game', 'Relâmpago'], icone: 'raio',
+    slogan: 'Uns 20 segundinhos e 250 pontos para quem ganhar!',
+    cores: ['#3a1a00', '#ff9500', '#fff23a'], musica: 'relampago', cenario: 'vf',
+  },
   desempate: {
     nome: 'Desempate', linhas: ['Desempate'], icone: 'espadas',
     slogan: 'Empate no topo. Só um sai daqui campeão.',
@@ -138,11 +163,14 @@ export function quadroDaTela(partida) {
   if (partida.fase === 'lobby') return 'lobby';
   if (partida.fase === 'podio') return 'podio';
   if (partida.desempate) return 'desempate';
+  if (partida.fase === 'relampago') return 'relampago';
   return partida.rodada?.tipo ?? 'lobby';
 }
 
 /** Quadro que entra depois do fim da rodada atual (próxima rodada, desempate ou pódio). */
 export function quadroDepoisDoFimRodada(partida) {
+  // mini-game relâmpago na troca (o motor decide o mesmo ao avançar)
+  if (partida.fase === 'fimRodada' && partida.relampagoDaTroca()) return 'relampago';
   if (partida.rodadaIdx < partida.rodadas.length - 1) return partida.rodadas[partida.rodadaIdx + 1].tipo;
   return partida.empatadosNoTopo().length ? 'desempate' : 'podio';
 }
@@ -215,6 +243,14 @@ const ICONES = {
     <path d="M12 64 L36 88 L12 88 Z" fill="#fff" opacity=".85" /><path d="M58 18 L82 42" stroke="#fff" stroke-width="6" opacity=".7" /></svg>`,
   cadeado: html`<svg viewBox="0 0 100 100"><path d="M30 44 V30 A20 20 0 0 1 70 30 V44" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" />
     <rect x="16" y="42" width="68" height="52" rx="9" /><circle cx="50" cy="63" r="7" fill="#fff" /><rect x="47" y="64" width="6" height="16" rx="3" fill="#fff" /></svg>`,
+  genius: html`<svg viewBox="0 0 100 100"><rect x="6" y="6" width="42" height="42" rx="12" fill="#ef476f" /><rect x="52" y="6" width="42" height="42" rx="12" fill="#ffd23f" />
+    <rect x="6" y="52" width="42" height="42" rx="12" fill="#06d6a0" /><rect x="52" y="52" width="42" height="42" rx="12" fill="#1fb6ff" /></svg>`,
+  espiao: html`<svg viewBox="0 0 100 100"><path d="M26 56 C24 30 34 14 50 14 C66 14 76 30 74 56 Z" /><rect x="26" y="44" width="48" height="8" fill="#fff" opacity=".4" />
+    <ellipse cx="50" cy="58" rx="44" ry="9" /><path d="M20 70 H80 C80 88 66 98 50 98 C34 98 20 88 20 70 Z" opacity=".85" />
+    <rect x="28" y="73" width="44" height="12" rx="6" fill="#fff" /><circle cx="39" cy="79" r="4" /><circle cx="61" cy="79" r="4" /></svg>`,
+  balaoescrita: html`<svg viewBox="0 0 100 100"><path d="M10 12 H90 A6 6 0 0 1 96 18 V66 A6 6 0 0 1 90 72 H46 L24 92 V72 H10 A6 6 0 0 1 4 66 V18 A6 6 0 0 1 10 12 Z" />
+    <path d="M20 32 H80 M20 46 H64" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".85" />
+    <text x="76" y="62" text-anchor="middle" font-size="26" font-weight="900" fill="#fff">?</text></svg>`,
   trofeu: html`<svg viewBox="0 0 100 100"><path d="M27 8 H73 V30 C73 48 63 58 50 60 C37 58 27 48 27 30 Z" />
     <path d="M28 15 H12 C12 33 20 40 31 43 M72 15 H88 C88 33 80 40 69 43" fill="none" stroke="currentColor" stroke-width="7" />
     <rect x="44" y="59" width="12" height="17" /><rect x="31" y="75" width="38" height="10" rx="3" /><rect x="24" y="87" width="52" height="10" rx="3" /></svg>`,

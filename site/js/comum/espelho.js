@@ -36,6 +36,14 @@ export function retratoPartida(p) {
   for (const [k, v] of Object.entries(p)) if (!FORA.has(k)) o[k] = v;
   // das rodadas, só o que a tela mostra (nome, tipo, dobro e quantas perguntas)
   o.rodadas = p.rodadas.map((r) => ({ tipo: r.tipo, nome: r.nome, dobro: r.dobro, perguntas: r.perguntas.map(() => 0) }));
+  // mini-game relâmpago: o momento do verde e a contagem das bolinhas só saem no fim
+  if (p.relampago) {
+    const rl = p.relampago;
+    const dados = { ...rl.dados };
+    if (rl.etapa !== 'resultado') delete dados.n;
+    if (rl.etapa !== 'mostrando' && rl.etapa !== 'resultado') delete dados.pontos;
+    o.relampago = { ...rl, dados, segredo: {} };
+  }
   // Code BOOM: os códigos e os chutes da vez são segredo (só vão os que já caíram, ou no fim)
   if (p.boom) {
     const b = p.boom;
@@ -45,6 +53,58 @@ export function retratoPartida(p) {
       codigos: Object.fromEntries(Object.entries(b.codigos).map(([id, c]) => [id, aberto(id) ? c : true])),
       atuais: Object.fromEntries(Object.keys(b.atuais).map((id) => [id, true])),
     };
+  }
+  // Jogo do Impostor: quem é o impostor, a palavra, o tema e o voto de cada um são segredo até a
+  // revelação (o computador não pode saber mais do que a TV deixa ver)
+  if (p.impostor) {
+    const { impostor, tema, palavra, usados, recusadas, votos, ...publico } = p.impostor; // eslint-disable-line no-unused-vars
+    const aberto = p.impostor.revelado;
+    o.impostor = {
+      ...publico,
+      usados: [],
+      recusadas: [],
+      votos: Object.fromEntries(Object.keys(votos).map((id) => [id, true])),
+      ...(aberto ? { impostor, tema, palavra } : {}),
+    };
+    if (p.resultado?.impostor && !aberto) {
+      const r = p.resultado.impostor;
+      o.resultado = {
+        porJogador: {},
+        impostor: { jogo: r.jogo, totalJogos: r.totalJogos, fim: r.fim, mult: r.mult, contagem: r.contagem, votos: { ...r.votos } },
+      };
+    }
+  }
+  // Quem Escreveu?: as respostas de cada um e o autor da resposta da vez são segredo até a revelação
+  // (o texto de cada resposta só vai para o computador quando a votação chega nela)
+  if (p.qe) {
+    const { respostas, autores, votos, recusadas, itens, ...publico } = p.qe; // eslint-disable-line no-unused-vars
+    const aberto = p.qe.revelado;
+    const mostrar = ['qeVotando', 'qeRevelando'].includes(p.fase);
+    o.qe = {
+      ...publico,
+      recusadas: [],
+      respostas: Object.fromEntries(Object.keys(respostas).map((id) => [id, true])),
+      votos: Object.fromEntries(Object.keys(votos).map((id) => [id, true])),
+      itens: mostrar ? itens.map((it, k) => (k <= p.qe.item ? { texto: it.texto } : { texto: '' })) : [],
+      autores: aberto ? autores.slice(0, p.qe.item + 1) : autores.slice(0, p.qe.item).map(() => null),
+    };
+    if (p.resultado?.qe && !aberto) {
+      const r = p.resultado.qe;
+      o.resultado = {
+        porJogador: {},
+        qe: { jogo: r.jogo, totalJogos: r.totalJogos, item: r.item, totalItens: r.totalItens, ultimoItem: r.ultimoItem, fim: r.fim, mult: r.mult, texto: r.texto },
+      };
+    }
+  }
+  // Cassino: a decisão de cada um no passo aberto é segredo (só vai quem já decidiu) e, antes de a
+  // pergunta ser aberta, as alternativas e a resposta certa também (a TV só mostra tema e enunciado)
+  if (p.cassino) {
+    const { pendentes, ...publico } = p.cassino;
+    o.cassino = { ...publico, pendentes: Object.fromEntries(Object.keys(pendentes).map((id) => [id, true])) };
+    if (['cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(p.fase) && p.pergunta) {
+      const { alternativas, correta, explicacao, curiosidade, ...resto } = p.pergunta; // eslint-disable-line no-unused-vars
+      o.pergunta = { ...resto, alternativas: [] };
+    }
   }
   return empacotar(o);
 }

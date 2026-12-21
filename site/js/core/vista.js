@@ -4,6 +4,9 @@ import { possibilidades } from './codeboom.js';
 import { textoResposta, textoValor, formatarNumero, textoAnos, mascaraPalavra, dicaLetras } from './leitura.js';
 import { CATEGORIAS, TEMAS } from './conteudo.js';
 import { CHANCES_EMOJI } from './config.js';
+import { corTinta } from './relampago.js';
+import { PASSO_GENIUS_MS } from './genius.js';
+import { VALORES_CASSINO, FASES_CASSINO } from './cassino.js';
 
 /** O texto que a TV mostra como pergunta (quem joga de longe lê no celular). */
 function textoNaTela(q) {
@@ -119,7 +122,7 @@ export function vistaCelular(p, id, agora = 0) {
   const j = p.jogador(id);
   if (!j) return { fase: 'fora', v: p.versao };
   const rank = p.ranking();
-  // placar secreto (última rodada): nada de pontos nem posição; a Aposta ainda precisa do saldo
+  // placar secreto (última rodada): nada de pontos nem posição; a Aposta e o Cassino ainda precisam do saldo
   const secreto = p.placarSecreto;
   const v = {
     v: p.versao,
@@ -130,7 +133,7 @@ export function vistaCelular(p, id, agora = 0) {
     eu: {
       nome: j.nome,
       personagem: j.personagem,
-      pontos: secreto && p.modo !== 'aposta' ? null : j.pontos,
+      pontos: secreto && p.modo !== 'aposta' && p.modo !== 'cassino' ? null : j.pontos,
       posicao: secreto ? null : rank.findIndex((x) => x.id === id) + 1,
       total: rank.length,
       ativo: j.ativo,
@@ -230,6 +233,14 @@ export function vistaCelular(p, id, agora = 0) {
   }
   // Code BOOM: meu código (só eu vejo), o alvo da vez e tudo que já foi chutado contra ele
   if (p.boom && p.modo === 'codeboom') v.boom = vistaBoom(p, id, agora);
+  // Genius (rodada): a volta, a sequência (só para quem precisa) e quem ainda está de pé
+  if (p.genius && p.modo === 'genius') v.genius = vistaGenius(p, id, agora);
+  // Jogo do Impostor: a palavra (ou, só para o impostor, o tema) e as palavras já escritas
+  if (p.impostor && p.modo === 'impostor') v.impostor = vistaImpostor(p, id, agora);
+  // Quem Escreveu?: a pergunta, a minha resposta, a resposta da vez (sem autor) e o meu voto
+  if (p.qe && p.modo === 'quemescreveu') v.qe = vistaQE(p, id, agora);
+  // Cassino: o pote, o tema (e a pergunta, sem alternativas, na segunda fase) e a decisão de cada um
+  if (p.cassino && p.modo === 'cassino' && p.pergunta) v.cassino = vistaCassino(p, id, agora);
   // Vem pro X1: quem desafia, quem foi chamado e o placar do duelo
   const x = p.x1;
   if (x && p.modo === 'x1') {
@@ -259,10 +270,14 @@ export function vistaCelular(p, id, agora = 0) {
       restanteMs: p.prazo != null ? Math.max(0, p.prazo - agora) : null,
     };
   }
+  // mini-game relâmpago entre as rodadas
+  if (p.fase === 'relampago' && p.relampago) v.relampago = vistaRelampago(p, id, agora);
   // Escudo: quem tem (aparece no celular de quem tem)
   v.escudo = Boolean(p.jogador(id)?.escudo);
   const fasePergunta = ['apostando', 'lendo', 'respondendo', 'revelando'].includes(p.fase);
-  if (p.pergunta && fasePergunta) v.pergunta = controles(p, id, agora);
+  // Cassino: a mão que acabou sem pergunta (todos correram) não mostra a pergunta nem as alternativas
+  const semPerguntaCassino = p.fase === 'revelando' && Boolean(p.resultado?.cassino?.semPergunta);
+  if (p.pergunta && fasePergunta && !semPerguntaCassino) v.pergunta = controles(p, id, agora);
   // quem já respondeu (o que a TV mostra com o ✔ embaixo de cada personagem)
   if (p.pergunta && p.fase === 'respondendo' && !p.bomba && !p.duelo && !p.campainha) {
     const q = p.pergunta;
@@ -284,8 +299,8 @@ export function vistaCelular(p, id, agora = 0) {
       opcoes: p.fase === 'apostando' && p.modo === 'aposta' ? p.opcoesDe(id) : null,
       sorteado: s ? { nome: s.nome, personagem: s.personagem } : null,
       souSorteado: p.sorteado === id,
-      // na Aposta o tema fica escondido (aposta às cegas); na Berlinda aparece
-      categoria: p.modo === 'berlinda' ? CATEGORIAS[p.pergunta.categoria] ?? null : null,
+      // o tema aparece antes de apostar (Aposta e Berlinda)
+      categoria: CATEGORIAS[p.pergunta.categoria] ?? null,
     };
   }
   if (p.fase === 'revelando' && p.resultado) {
@@ -331,13 +346,29 @@ export function vistaCelular(p, id, agora = 0) {
         : null,
     };
     // o que cada um respondeu (na TV aparece embaixo de cada personagem)
-    if (!rb && !p.resultado.rabisco && !p.resultado.lorota && !p.resultado.provavel && !p.duelo && !b) {
+    if (!rb && !p.resultado.rabisco && !p.resultado.lorota && !p.resultado.provavel && !p.duelo && !b && !p.resultado.cassino) {
       v.resultado.todos = Object.entries(p.resultado.porJogador).map(([x, r]) => {
         const jx = p.jogador(x);
         if (!jx) return null;
         const valor = !r.respondeu ? null : q.tipo === 'local' ? textoValor(q, { km: r.km }) : pensou ? String(r.valor ?? '') : textoValor(q, r.valor);
         return { nome: jx.nome, personagem: jx.personagem, eu: x === id, valor, acertou: Boolean(r.acertou), pontos: secreto ? null : r.pontos ?? 0 };
       }).filter(Boolean);
+    }
+    // Cassino: o pote, quem levou e o que cada um ganhou ou perdeu (verde e vermelho)
+    if (p.resultado.cassino) {
+      const rc = p.resultado.cassino;
+      const pessoaC = (i) => ({ nome: p.jogador(i)?.nome ?? '', personagem: p.jogador(i)?.personagem, eu: i === id });
+      if (rc.semPergunta) v.resultado.certo = '';
+      v.resultado.cassino = {
+        semPergunta: rc.semPergunta, motivo: rc.motivo, pote: rc.pote, mesa: rc.mesa, minima: rc.minima, abre: pessoaC(rc.abre),
+        nenhumAcertou: rc.nenhumAcertou, ganhei: rc.ganhadores.includes(id), ganhadores: rc.ganhadores.map(pessoaC),
+        posto: meu.posto ?? 0, parte: meu.parte ?? 0, liquido: meu.pontos ?? 0,
+        correu: Boolean(meu.correu), fora: Boolean(meu.fora), jogou: Boolean(meu.jogou),
+        todos: Object.entries(p.resultado.porJogador).map(([x, r]) => ({
+          ...pessoaC(x), liquido: r.pontos, posto: r.posto, parte: r.parte,
+          estado: r.acertou ? 'ganhou' : r.correu ? 'correu' : r.jogou ? 'perdeu' : r.fora || !r.posto ? 'fora' : 'recuperou',
+        })),
+      };
     }
     // Fuja da Maioria: quantos foram em cada opção e se deu empate
     if (p.resultado.fuja) {
@@ -389,13 +420,285 @@ export function vistaCelular(p, id, agora = 0) {
     }
   }
   // placar para quem está longe (o celular só mostra depois que a TV revela)
-  if ((!secreto && ['revelando', 'roubando', 'ranking', 'fimRodada'].includes(p.fase)) || p.fase === 'podio') {
+  if ((!secreto && ['revelando', 'roubando', 'ranking', 'fimRodada', 'relampago', 'geniusResultado'].includes(p.fase)) || p.fase === 'podio' || (p.fase === 'impostorResultado' && !secreto && p.impostor?.revelado) || (p.fase === 'qeRevelando' && !secreto && p.qe?.revelado)) {
     v.placar = rank.map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos, eu: x.id === id }));
   }
   if (p.fase === 'podio') v.podio = rank.slice(0, 3).map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos }));
   return v;
 }
 
+
+/**
+ * Mini-game relâmpago visto por um jogador. Quem joga longe da TV recebe também o que a TV
+ * mostra (bolinhas, sequência, palavra pintada); o resultado só aparece no fim.
+ */
+function vistaRelampago(p, id, agora) {
+  const r = p.relampago;
+  const d = r.dados;
+  const pessoa = (x) => ({ nome: p.jogador(x)?.nome ?? '', personagem: p.jogador(x)?.personagem });
+  const longe = Boolean(p.jogador(id)?.longe);
+  const v = {
+    tipo: r.tipo,
+    nome: r.nome,
+    etapa: r.etapa,
+    participo: r.ids.includes(id),
+    respondi: Boolean(r.resultados[id]),
+    valor: r.pontos,
+    // quanto falta do tempo mostrado (o celular conta no próprio relógio a partir daqui)
+    restanteMs: r.etapa === 'jogando' && r.t0 != null && r.tipo !== 'sinal' ? Math.max(0, r.t0 + d.jogarMs - agora) : null,
+    decorridoMs: r.etapa === 'mostrando' && r.mostrarDesde != null ? Math.max(0, agora - r.mostrarDesde) : 0,
+    verde: Boolean(r.verde),
+    prontos: r.ids.filter((x) => r.resultados[x]).length,
+    total: r.ids.length,
+  };
+  if (r.tipo === 'bolinhas' && r.etapa === 'mostrando' && longe) v.bolinhas = d.pontos;
+  if (r.tipo === 'tinta') {
+    v.opcoes = d.opcoes.map((o) => ({ id: o, nome: corTinta(o).nome, css: corTinta(o).css }));
+    if (longe && r.etapa === 'jogando') v.palavra = { texto: corTinta(d.palavra).nome, css: corTinta(d.tinta).css };
+  }
+  if (r.tipo === 'genius') {
+    v.passoMs = d.passoMs ?? PASSO_GENIUS_MS;
+    // o celular confere cada toque na hora; quem joga longe vê a sequência acender aqui
+    if (r.etapa === 'jogando' || (r.etapa === 'mostrando' && longe)) v.sequencia = d.sequencia.slice();
+  }
+  if (r.etapa === 'resultado') {
+    v.ganhei = r.ganhadores.includes(id);
+    v.ordem = r.ordem.map((o) => ({ ...pessoa(o.id), rotulo: o.rotulo, fora: o.fora, eu: o.id === id, ganhou: r.ganhadores.includes(o.id) }));
+    if (r.tipo === 'bolinhas') v.certo = `${d.n} bolinhas`;
+    if (r.tipo === 'tinta') v.certo = `A tinta era ${corTinta(d.tinta).nome.toLowerCase()}`;
+    if (r.tipo === 'genius') v.sequencia = d.sequencia.slice();
+  }
+  return v;
+}
+
+/**
+ * Genius (rodada) visto por um jogador. Os campos de tempo têm o mesmo nome do mini-game
+ * relâmpago (etapa, sequencia, passoMs, decorridoMs, restanteMs), para o celular reaproveitar
+ * os mesmos pads. Quem joga longe vê a sequência acender no celular; quem está de pé ganha a
+ * sequência na hora de repetir (o celular confere cada toque); nunca vai nada antes da volta.
+ */
+export function vistaGenius(p, id, agora) {
+  const g = p.genius;
+  const longe = Boolean(p.jogador(id)?.longe);
+  const pessoa = (i) => ({ nome: p.jogador(i)?.nome ?? '', personagem: p.jogador(i)?.personagem, eu: i === id });
+  const secreto = p.placarSecreto;
+  const vivo = g.vivos.includes(id);
+  const v = {
+    volta: g.volta,
+    maxVoltas: g.maxVoltas,
+    tamanho: g.sequencia.length,
+    etapa: g.etapa,
+    passoMs: g.passoMs,
+    participo: g.ids.includes(id),
+    vivo,
+    assistindo: g.ids.includes(id) && !vivo,
+    caiNaVolta: g.saiu[id] ?? null,
+    respondi: Boolean(g.toques[id]),
+    prontos: g.vivos.filter((x) => g.toques[x]).length,
+    total: g.vivos.length,
+    decorridoMs: g.etapa === 'mostrando' && g.mostrarDesde != null ? Math.max(0, agora - g.mostrarDesde) : 0,
+    restanteMs: g.etapa === 'repetindo' && g.t0 != null ? Math.max(0, g.t0 + g.jogarMs - agora) : null,
+    jogadores: g.ids.map((i) => ({ ...pessoa(i), vivo: g.vivos.includes(i), pronto: Boolean(g.toques[i]), caiNaVolta: g.saiu[i] ?? null })),
+  };
+  if (g.etapa === 'mostrando' && longe) v.sequencia = g.sequencia.slice();
+  if (g.etapa === 'repetindo' && vivo) v.sequencia = g.sequencia.slice();
+  const r = p.resultado?.genius;
+  if (g.etapa === 'resultado' && r) {
+    const meu = p.resultado.porJogador[id];
+    v.sequencia = r.sequencia.slice();
+    v.resultado = {
+      fim: r.fim,
+      passei: r.passaram.includes(id),
+      errei: r.erraram.some((e) => e.id === id),
+      venci: r.vencedores.includes(id) && g.ids.length > 1,
+      pontos: secreto ? null : meu?.pontos ?? 0,
+      porVolta: r.porVolta,
+      bonus: r.bonus,
+      passaram: r.passaram.map((i) => pessoa(i)),
+      erraram: r.erraram.map((e) => ({ ...pessoa(e.id), acertos: e.acertos })),
+      vencedores: r.vencedores.map((i) => pessoa(i)),
+    };
+  }
+  return v;
+}
+
+/**
+ * Jogo do Impostor visto por um jogador. O segredo é de cada um: quem não é o impostor recebe a
+ * palavra (e nada sobre quem é o impostor); o impostor recebe só o tema. Quem era o impostor, a
+ * palavra e os pontos só vão para todos depois de `revelarImpostor` (a revelação na TV).
+ */
+export function vistaImpostor(p, id, agora) {
+  const I = p.impostor;
+  const pessoa = (i) => ({ nome: p.jogador(i)?.nome ?? '', personagem: p.jogador(i)?.personagem, eu: i === id });
+  const participo = I.ids.includes(id);
+  const souImpostor = participo && I.impostor === id;
+  const mapa = I.palavras[I.volta - 1] ?? {};
+  const minha = mapa[id] ?? null;
+  const fechada = (k) => k < I.volta || (k === I.volta && ['impostorMostrando', 'impostorVotando', 'impostorResultado'].includes(p.fase));
+  const candidatos = participo ? p.candidatosImpostor(id) : [];
+  const meuAlvo = I.votos[id] ?? null;
+  const sala = I.ids.filter((i) => p.jogador(i)?.conectado);
+  const votando = I.etapa === 'votando';
+  const v = {
+    jogo: I.jogo,
+    totalJogos: I.totalJogos,
+    volta: I.volta,
+    etapa: I.etapa,
+    participo,
+    souImpostor,
+    palavra: participo && !souImpostor ? I.palavra : null,
+    tema: souImpostor ? I.tema : null,
+    minhaPalavra: minha,
+    recusada: !minha && I.recusadas.has(id),
+    restanteMs: ['escrevendo', 'votando'].includes(I.etapa) && p.prazo != null ? Math.max(0, p.prazo - agora) : null,
+    prontos: sala.filter((i) => (votando ? i in I.votos : i in mapa)).length,
+    total: sala.length,
+    // as palavras de cada volta já encerrada (o que a TV mostra), na ordem da sala
+    voltas: [1, 2].filter(fechada).map((k) => I.ids.map((i) => ({ ...pessoa(i), texto: I.palavras[k - 1][i] ?? null }))),
+    candidatos: votando && participo ? candidatos.map((i) => ({ nome: p.jogador(i)?.nome ?? '', personagem: p.jogador(i)?.personagem })) : null,
+    meuVoto: meuAlvo ? candidatos.indexOf(meuAlvo) : null,
+    votei: id in I.votos,
+  };
+  const r = p.resultado?.impostor;
+  if (p.fase === 'impostorResultado' && r) {
+    // antes da revelação só vai a contagem de votos (que a TV também mostra); nada sobre quem era
+    v.resultado = {
+      revelado: I.revelado,
+      fim: r.fim,
+      votos: I.ids.map((i) => ({ ...pessoa(i), n: r.contagem[i] ?? 0 })),
+    };
+    if (I.revelado) {
+      const meu = p.resultado.porJogador[id];
+      Object.assign(v.resultado, {
+        impostor: pessoa(r.impostor),
+        souImpostor,
+        palavra: r.palavra,
+        tema: r.tema,
+        descoberto: r.descoberto,
+        acertei: Boolean(meu?.acertou),
+        pontos: p.placarSecreto ? null : meu?.pontos ?? 0,
+        acertaram: r.acertaram.map(pessoa),
+        pontosImpostor: r.pontosImpostor,
+      });
+    }
+  }
+  return v;
+}
+
+/**
+ * Quem Escreveu? visto por um jogador. Durante a escrita só a própria resposta vai; na votação, o
+ * texto da resposta da vez (nunca o autor) e, só para o autor, o aviso de que é dele. Quem escreveu
+ * e quem foi enganado só vão para todos depois de `revelarQE` (a revelação na TV).
+ */
+export function vistaQE(p, id, agora) {
+  const Q = p.qe;
+  const pessoa = (i) => ({ nome: p.jogador(i)?.nome ?? '', personagem: p.jogador(i)?.personagem, eu: i === id });
+  const participo = Q.ids.includes(id);
+  const escrevendo = p.fase === 'qeEscrevendo';
+  const votando = p.fase === 'qeVotando';
+  const sala = Q.ids.filter((i) => p.jogador(i)?.conectado);
+  const comItem = ['qeVotando', 'qeRevelando'].includes(p.fase) && Q.itens[Q.item];
+  const souAutor = Boolean(comItem) && participo && Q.autores[Q.item] === id;
+  const candidatos = participo ? p.candidatosQE(id) : [];
+  const meuAlvo = Q.votos[id] ?? null;
+  const v = {
+    jogo: Q.jogo,
+    totalJogos: Q.totalJogos,
+    etapa: Q.etapa,
+    participo,
+    texto: Q.texto,
+    minhaResposta: escrevendo ? Q.respostas[id] ?? null : null,
+    recusada: escrevendo && !(id in Q.respostas) && Q.recusadas.has(id),
+    restanteMs: ['escrevendo', 'votando'].includes(Q.etapa) && p.prazo != null ? Math.max(0, p.prazo - agora) : null,
+    prontos: escrevendo ? sala.filter((i) => i in Q.respostas).length : sala.filter((i) => i in Q.votos).length,
+    total: escrevendo ? sala.length : p.votantesQE().length,
+    item: comItem ? { n: Q.item + 1, de: Q.itens.length, texto: Q.itens[Q.item].texto } : null,
+    souAutor,
+    candidatos: votando && Q.etapa === 'votando' && participo && !souAutor ? candidatos.map((i) => ({ nome: p.jogador(i)?.nome ?? '', personagem: p.jogador(i)?.personagem })) : null,
+    votei: id in Q.votos,
+    meuVoto: meuAlvo ? candidatos.indexOf(meuAlvo) : null,
+  };
+  const r = p.resultado?.qe;
+  if (p.fase === 'qeRevelando' && r) {
+    v.resultado = { revelado: Q.revelado, fim: r.fim, ultimoItem: r.ultimoItem };
+    if (Q.revelado) {
+      const meu = p.resultado.porJogador[id];
+      Object.assign(v.resultado, {
+        autor: pessoa(r.autor),
+        souAutor: r.autor === id,
+        acertei: Boolean(meu?.acertou),
+        fuiEnganado: Boolean(meu?.enganado),
+        votei: Boolean(meu?.respondeu),
+        enganei: r.autor === id ? r.enganados.length : 0,
+        pontos: p.placarSecreto ? null : meu?.pontos ?? 0,
+        acertaram: r.acertaram.map(pessoa),
+        enganados: r.enganados.map(pessoa),
+      });
+    }
+  }
+  return v;
+}
+
+/**
+ * Cassino visto por um jogador: o pote, o tema (e, da fase da pergunta em diante, o enunciado sem as
+ * alternativas), quem decidiu o quê (só depois do passo fechar) e o que eu posso decidir agora.
+ * A decisão dos outros no passo aberto nunca vai: só quem já decidiu.
+ */
+export function vistaCassino(p, id, agora) {
+  const C = p.cassino;
+  const q = p.pergunta;
+  const pessoa = (i) => ({ nome: p.jogador(i)?.nome ?? '', personagem: p.jogador(i)?.personagem, eu: i === id });
+  const noPasso = FASES_CASSINO.includes(p.fase);
+  const decidem = noPasso ? p.quemDecideCassino() : [];
+  const aberta = noPasso && C.etapa === 'aberta';
+  const possoDecidir = aberta && decidem.includes(id) && !(id in C.pendentes);
+  const dinheiro = p.fase === 'cassinoMinima' || p.fase === 'cassinoAposta';
+  const estadoDe = (i) => {
+    if (C.correram.includes(i)) return 'correu';
+    if (C.recusaram.includes(i)) return 'fora';
+    if (C.ficaram.includes(i)) return i === C.abre ? 'abre' : 'dentro';
+    if (C.foram.includes(i)) return i === C.abre ? 'abre' : 'foi';
+    return 'esperando';
+  };
+  return {
+    n: C.n,
+    total: C.total,
+    passo: C.passo,
+    etapa: C.etapa,
+    abre: pessoa(C.abre),
+    souAbre: C.abre === id,
+    tema: CATEGORIAS[q.categoria] ?? null,
+    // o enunciado só aparece na fase da pergunta (as alternativas só para quem ficou, depois)
+    enunciado: ['cassinoAposta', 'cassinoPaga'].includes(p.fase) ? textoNaTela(q) : null,
+    minima: C.minima,
+    mesa: C.mesa,
+    pote: p.poteCassino(),
+    saldo: p.jogador(id)?.pontos ?? 0,
+    meuPosto: C.posto[id] ?? 0,
+    livre: p.livreCassino(id),
+    possoDecidir,
+    decidi: id in C.pendentes,
+    minhaDecisao: C.pendentes[id] ?? null,
+    opcoes: possoDecidir && dinheiro ? VALORES_CASSINO.slice() : null,
+    minhaAposta: C.apostas[id] ?? null,
+    foi: C.foram.includes(id),
+    ficou: C.ficaram.includes(id),
+    correu: C.correram.includes(id),
+    participo: C.ids.includes(id),
+    decideAgora: decidem.includes(id),
+    prontos: decidem.filter((x) => x in C.pendentes).length,
+    totalDecidem: decidem.length,
+    restanteMs: aberta && p.prazo != null ? Math.max(0, p.prazo - agora) : null,
+    jogadores: C.ids.map((i) => ({
+      ...pessoa(i),
+      estado: estadoDe(i),
+      posto: C.posto[i] ?? 0,
+      aposta: C.apostas[i] ?? null,
+      pensando: aberta && decidem.includes(i) && !(i in C.pendentes),
+      decidiu: aberta && i in C.pendentes,
+    })),
+  };
+}
 
 /** Code BOOM visto por um jogador (o código dos outros nunca vai para o celular antes de cair). */
 export function vistaBoom(p, id, agora) {

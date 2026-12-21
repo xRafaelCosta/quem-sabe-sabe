@@ -26,13 +26,13 @@ function banco() {
 function partidaCom(rodadas, nomes = ['a', 'b', 'c']) {
   const p = new Partida({ banco: banco(), rng: criarRng(7), historico: new Set() });
   nomes.forEach((n) => p.entrar(n, n.toUpperCase()));
-  p.configurar('a', { rodadas, tempo: 'normal', categorias: ['gerais'] });
+  p.configurar('a', { rodadas, tempo: 'normal', categorias: ['gerais'], miniGames: false });
   assert.ok(p.iniciar('a').ok);
   p.avancar(); // abertura -> 1ª pergunta
   return p;
 }
 
-test('regras: opções de aposta, ganho em dobro e perda sem passar de zero', () => {
+test('regras: opções de aposta, ganho do valor apostado e perda sem passar de zero', () => {
   assert.deepEqual(opcoesAposta(), [250, 500, 750, 1000], 'valores fixos, tenha quanto tiver');
   assert.equal(resultadoAposta(500, true, 200), 500);
   assert.equal(resultadoAposta(500, false, 200), -200);
@@ -70,7 +70,7 @@ test('Pensou Igual: pontos pelo número de pessoas que escreveram igual', () => 
   assert.equal(v.resultado.certo, 'Protetor solar');
 });
 
-test('Aposta: aposta antes da pergunta; acertou ganha o dobro, errou perde', () => {
+test('Aposta: aposta antes da pergunta; acertou ganha o que apostou, errou perde', () => {
   const p = partidaCom([{ tipo: 'multipla', perguntas: 2 }, { tipo: 'aposta', perguntas: 2 }]);
   assert.equal(p.rodadas[1].dobro, false, 'Aposta não vale dobro mesmo sendo a última');
   // 1ª rodada: a acerta tudo, os outros erram
@@ -89,7 +89,7 @@ test('Aposta: aposta antes da pergunta; acertou ganha o dobro, errou perde', () 
   assert.equal(p.abrirApostas(5000), true);
   const v = vistaCelular(p, 'a', 5000);
   assert.deepEqual(v.aposta.opcoes, [250, 500, 750, 1000]);
-  assert.equal(v.aposta.categoria, null, 'na Aposta o tema fica escondido');
+  assert.ok(v.aposta.categoria, 'na Aposta o tema aparece antes de apostar');
   assert.equal(p.apostar('a', 12345).ok, false, 'só vale um valor oferecido');
   assert.ok(p.apostar('a', v.aposta.opcoes[3]).ok);
   assert.ok(p.apostar('b', 500).ok);

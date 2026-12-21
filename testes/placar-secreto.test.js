@@ -17,7 +17,7 @@ function banco() {
 function partidaCom(rodadas, nomes = ['a', 'b', 'c']) {
   const p = new Partida({ banco: banco(), rng: criarRng(7), historico: new Set() });
   nomes.forEach((n) => p.entrar(n, n.toUpperCase()));
-  p.configurar('a', { rodadas, tempo: 'normal', categorias: ['gerais'] });
+  p.configurar('a', { rodadas, tempo: 'normal', categorias: ['gerais'], miniGames: false });
   assert.ok(p.iniciar('a').ok);
   p.avancar(); // abertura -> 1ª pergunta
   return p;

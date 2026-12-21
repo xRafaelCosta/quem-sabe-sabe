@@ -634,7 +634,8 @@
 .emoji-tipo b { color: var(--q2, #ffbe0b); }
 .emoji-dica .letras { font-size: 64px; letter-spacing: .14em; font-family: ui-monospace, Consolas, monospace; }
 /* mini-game "Quem acertar primeiro leva" */
-.faixa-mini { position: absolute; top: 150px; left: 50%; transform: translateX(-50%); z-index: 5; padding: 10px 34px; border-radius: 999px;
+/* fica no fluxo da tela (entre o cabeçalho e a pergunta): nunca por cima do enunciado */
+.faixa-mini { position: relative; align-self: center; flex: none; max-width: 94%; overflow: hidden; text-overflow: ellipsis; z-index: 5; padding: 10px 34px; border-radius: 999px;
   background: linear-gradient(90deg, #ff006e, #ffbe0b); color: #fff; font-weight: 900; font-size: 34px; letter-spacing: .02em;
   box-shadow: 0 0 0 4px rgba(255,255,255,.6), 0 0 40px rgba(255,0,110,.6); animation: carimbo-ok .4s cubic-bezier(.2, 1.4, .4, 1); white-space: nowrap; }
 .faixa-mini b { color: #2a1600; background: #fff; border-radius: 999px; padding: 0 14px; margin-left: 8px; }
@@ -692,3 +693,154 @@
 .coringa-temas .roubo-alvo { min-width: 260px; padding: 26px 20px; background: rgba(0,0,0,.4); border-radius: 22px; }
 .coringa-temas .roubo-nome { font-size: 34px; }
 .aviso-campainha .castigo { display: block; font-size: .7em; opacity: .9; margin-top: 4px; }
+
+/* ------------------------------------------------------------ mini-games relâmpago entre as rodadas */
+.tela-relampago, .tela-genius { height: 100%; display: flex; flex-direction: column; align-items: center; padding-top: 6px; }
+.tela-relampago .titulo, .tela-genius .titulo { font-size: 66px; margin-bottom: 4px; }
+.tela-genius .titulo small { font-size: .5em; opacity: .85; }
+.rel-ico { display: inline-block; animation: flutua 1s ease-in-out infinite alternate; }
+.rel-valor { font-size: 34px; font-weight: 900; color: var(--qa); background: rgba(0, 0, 0, .35); border-radius: 999px; padding: 4px 28px; margin-bottom: 8px; }
+.rel-palco { flex: 1; width: 100%; display: flex; align-items: center; justify-content: center; min-height: 0; }
+.rel-explica { display: flex; flex-direction: column; align-items: center; gap: 12px; max-width: 1100px; text-align: center; animation: surgir .4s ease-out; }
+.rel-explica .rel-icone { font-size: 190px; line-height: 1; filter: drop-shadow(0 8px 0 rgba(0, 0, 0, .35)); }
+.rel-explica p, .rel-grande p { font-size: 44px; font-weight: 800; margin: 0; text-shadow: 0 4px 0 rgba(0, 0, 0, .4); }
+.rel-grande { display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; max-width: 1200px; }
+.rel-numero { font-family: var(--fonte-forte); font-size: 330px; line-height: 1; color: var(--qa); text-shadow: 0 10px 0 rgba(0, 0, 0, .4); }
+.e-jogando .rel-numero { animation: pulsa .5s ease-in-out infinite alternate; }
+@keyframes pulsa { from { transform: scale(1); } to { transform: scale(1.06); } }
+.rel-semaforo { width: 400px; height: 400px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: var(--fonte-forte); font-size: 78px; color: #fff;
+  border: 14px solid rgba(0, 0, 0, .55); box-shadow: 0 12px 0 rgba(0, 0, 0, .4); transition: background .05s; text-shadow: 0 5px 0 rgba(0, 0, 0, .4); }
+.rel-semaforo.vermelho { background: radial-gradient(circle at 35% 30%, #ff7a7a, #e11d2e 60%, #8a0b16); }
+.rel-semaforo.verde { background: radial-gradient(circle at 35% 30%, #9dffb0, #22c55e 60%, #0b6b2c); animation: pulsa .25s ease-in-out infinite alternate; }
+.rel-segura { font-size: 240px; line-height: 1; animation: balanca 1.2s ease-in-out infinite alternate; }
+@keyframes balanca { from { transform: rotate(-8deg); } to { transform: rotate(8deg); } }
+.rel-bolinhas { position: relative; width: 1000px; height: 560px; background: rgba(0, 0, 0, .35); border-radius: 36px; box-shadow: inset 0 0 0 6px rgba(255, 255, 255, .25); }
+.rel-bolinhas i { position: absolute; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; box-shadow: inset -6px -8px 0 rgba(0, 0, 0, .2), 0 4px 0 rgba(0, 0, 0, .35); animation: surgir .25s ease-out; }
+.rel-palavra { font-family: var(--fonte-forte); font-size: 250px; line-height: 1; letter-spacing: 6px; text-shadow: 0 0 0 #000, 0 8px 0 rgba(0, 0, 0, .55), 0 0 28px rgba(0, 0, 0, .6); -webkit-text-stroke: 4px rgba(0, 0, 0, .5); }
+.rel-opcoes { display: flex; gap: 22px; }
+.rel-opcoes span { font-size: 34px; font-weight: 900; border-radius: 18px; padding: 8px 26px; color: #fff; text-shadow: 0 3px 0 rgba(0, 0, 0, .6); box-shadow: 0 6px 0 rgba(0, 0, 0, .4); }
+.rel-genius { display: grid; grid-template-columns: repeat(2, 230px); grid-template-rows: repeat(2, 200px); gap: 18px; }
+.rel-genius i { display: block; border-radius: 32px; background: var(--cor); opacity: .28; box-shadow: 0 8px 0 rgba(0, 0, 0, .4); transition: opacity .06s, transform .06s; }
+.rel-genius i.aceso { opacity: 1; transform: scale(1.06); box-shadow: 0 0 60px var(--cor), 0 8px 0 rgba(0, 0, 0, .4); }
+.e-jogando .rel-genius i, .e-repetindo .rel-genius i { opacity: .7; }
+.rel-genius-seq { display: flex; gap: 10px; margin-bottom: 10px; }
+.rel-genius-seq i { width: 46px; height: 46px; border-radius: 12px; box-shadow: 0 4px 0 rgba(0, 0, 0, .4); }
+.rel-prontos { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; padding-bottom: 6px; max-width: 1300px; margin-left: 380px; }
+.rel-jog { position: relative; display: flex; flex-direction: column; align-items: center; font-size: 20px; font-weight: 800; opacity: .75; animation: bob 2.6s ease-in-out infinite; animation-delay: var(--atraso, 0s); }
+.rel-jog.pronto { opacity: 1; }
+.rel-jog.caiu { opacity: .4; filter: grayscale(.8); }
+.rel-ordem.duas { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; }
+.rel-ordem.duas .rel-nome { font-size: 26px; }
+.rel-ordem.duas .rel-rotulo { font-size: 22px; }
+.rel-ordem.duas .rel-mais { font-size: 26px; }
+.rel-ok { position: absolute; top: -6px; right: -6px; width: 30px; height: 30px; border-radius: 50%; background: var(--verde); color: #fff; font-style: normal; font-size: 22px; line-height: 30px; text-align: center; animation: surgir .25s ease-out; }
+.rel-resultado { display: flex; flex-direction: column; align-items: center; gap: 8px; width: 1100px; }
+.rel-certo { font-size: 46px; font-weight: 900; text-shadow: 0 4px 0 rgba(0, 0, 0, .4); }
+.rel-certo b { color: var(--qa); font-size: 62px; }
+.rel-ordem { display: flex; flex-direction: column; gap: 6px; width: 100%; max-height: 640px; overflow: hidden; }
+.rel-linha { display: flex; align-items: center; gap: 18px; background: rgba(0, 0, 0, .38); border-radius: 22px; padding: 4px 22px; animation: surgir .35s ease-out backwards; }
+.rel-linha.ganhou { background: linear-gradient(90deg, rgba(34, 197, 94, .55), rgba(0, 0, 0, .38)); box-shadow: 0 0 0 4px var(--verde); }
+.rel-linha.fora { opacity: .55; }
+.rel-nome { flex: 1; font-size: 34px; font-weight: 800; }
+.rel-rotulo { font-size: 30px; font-weight: 700; opacity: .9; }
+.rel-mais { background: var(--verde); border-radius: 999px; padding: 2px 18px; font-size: 38px; font-weight: 900; }
+
+/* Jogo do Impostor (TV) */
+.palco[data-quadro="impostor"] .cen-tinta { background: linear-gradient(rgba(48, 8, 40, .55), rgba(20, 4, 22, .9)); }
+.tela-impostor { height: 100%; display: flex; flex-direction: column; align-items: center; padding-top: 6px; }
+.tela-impostor .titulo { font-size: 66px; margin-bottom: 4px; }
+.tela-impostor .titulo small { font-size: .5em; opacity: .85; }
+.imp-dica { display: flex; align-items: center; gap: 22px; font-size: 38px; font-weight: 800; text-align: center; margin: 4px 0 12px; max-width: 1500px; }
+.imp-tempo { display: inline-block; min-width: 76px; padding: 0 14px; border-radius: 999px; background: var(--ouro); color: #2b0f54; font-size: 46px; font-weight: 900; line-height: 68px; }
+.imp-tempo.urgente { background: var(--vermelho); color: #fff; animation: bob 0.6s ease-in-out infinite; }
+.imp-palco { flex: 1; width: 100%; display: flex; justify-content: center; min-height: 0; }
+.imp-tabela { display: flex; flex-direction: column; gap: 8px; width: min(1400px, 100%); max-height: 720px; }
+.imp-cab, .imp-linha { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 18px; align-items: center; }
+.imp-cab { font-size: 28px; font-weight: 900; opacity: .75; text-align: center; padding: 0 22px; }
+.imp-linha { position: relative; background: rgba(0, 0, 0, .38); border-radius: 22px; padding: 4px 22px; animation: bob 2.6s ease-in-out infinite; animation-delay: var(--atraso, 0s); }
+.imp-linha.votou { box-shadow: 0 0 0 4px var(--verde); }
+.imp-quem-linha { position: relative; display: flex; align-items: center; gap: 16px; min-width: 0; }
+.imp-nome { font-size: 34px; font-weight: 800; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.imp-pal { text-align: center; font-size: 46px; font-weight: 900; font-family: var(--fonte-forte, inherit); background: rgba(255, 255, 255, .95); color: #2b0f54; border-radius: 16px; padding: 2px 12px; min-height: 64px; line-height: 64px; animation: carimbo-ok .4s cubic-bezier(.2, 1.4, .4, 1); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.imp-pal.vazia { opacity: .4; }
+.imp-pal.espera { background: rgba(255, 255, 255, .14); color: #fff; animation: none; }
+.imp-pal.espera.pronta { background: var(--verde); }
+.imp-pal.oculta { background: rgba(255, 255, 255, .06); animation: none; }
+.imp-resultado { width: min(1500px, 100%); display: flex; flex-direction: column; gap: 8px; align-items: center; }
+.imp-resultado > * { flex-shrink: 0; }
+.imp-resultado.revelado .imp-quem b { font-size: 70px; }
+.imp-resultado.revelado .imp-quem small { font-size: 26px; }
+.imp-resultado.revelado .imp-palavra-final { font-size: 26px; padding: 0 30px 4px; }
+.imp-resultado.revelado .imp-palavra-final b { font-size: 50px; }
+.imp-resultado.revelado .imp-frase { font-size: 26px; }
+.imp-resultado.revelado .imp-voto .imp-nome { font-size: 26px; }
+.imp-resultado.revelado .imp-barra { height: 36px; }
+.imp-resultado.revelado .imp-barra b { line-height: 36px; font-size: 26px; }
+.imp-suspense { display: flex; flex-direction: column; align-items: center; font-size: 60px; font-weight: 900; animation: bob 1.4s ease-in-out infinite; }
+.imp-suspense span { font-size: 120px; }
+.imp-veredito { display: flex; flex-direction: column; align-items: center; gap: 6px; animation: carimbo-ok .5s cubic-bezier(.2, 1.4, .4, 1); }
+.imp-quem { display: flex; align-items: center; gap: 24px; }
+.imp-quem small { display: block; font-size: 32px; font-weight: 700; opacity: .85; }
+.imp-quem b { font-family: var(--fonte-forte, inherit); font-size: 96px; line-height: 1; color: var(--ouro); }
+.imp-palavra-final { display: flex; align-items: baseline; gap: 18px; font-size: 34px; background: rgba(255, 255, 255, .96); color: #2b0f54; border-radius: 26px; padding: 4px 36px 8px; box-shadow: 0 8px 0 rgba(0, 0, 0, .28); }
+.imp-palavra-final b { font-family: var(--fonte-forte, inherit); font-size: 68px; }
+.imp-palavra-final em { font-size: 28px; opacity: .7; font-style: normal; }
+.imp-frase { margin: 0; font-size: 32px; font-weight: 800; text-align: center; }
+.imp-veredito.pegou .imp-frase { color: var(--verde); }
+.imp-veredito.escapou .imp-frase { color: #ff9aa2; }
+.imp-votos { display: flex; flex-direction: column; gap: 6px; width: 100%; }
+.imp-votos.duas { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; }
+.imp-voto { display: grid; grid-template-columns: auto 240px 1fr auto auto; align-items: center; gap: 14px; background: rgba(0, 0, 0, .38); border-radius: 20px; padding: 2px 18px; animation: surgir .35s ease-out backwards; }
+.imp-voto.impostor { background: linear-gradient(90deg, rgba(230, 57, 70, .7), rgba(0, 0, 0, .38)); box-shadow: 0 0 0 4px var(--ouro); }
+.imp-voto .imp-nome { font-size: 30px; }
+.imp-barra { position: relative; height: 44px; border-radius: 999px; background: rgba(255, 255, 255, .14); overflow: hidden; }
+.imp-barra i { position: absolute; inset: 0 auto 0 0; border-radius: 999px; background: linear-gradient(90deg, var(--q2), var(--qa)); animation: barra-cresce .8s ease-out backwards; }
+.imp-barra b { position: relative; display: block; padding: 0 20px; line-height: 44px; font-size: 30px; text-shadow: 0 2px 4px rgba(0, 0, 0, .5); }
+.imp-eleitores { display: flex; gap: 2px; }
+
+/* Quem Escreveu? (TV) */
+.palco[data-quadro="quemescreveu"] .cen-tinta { background: linear-gradient(rgba(6, 34, 56, .55), rgba(4, 18, 32, .9)); }
+.tela-qe { height: 100%; display: flex; flex-direction: column; align-items: center; padding-top: 6px; }
+.tela-qe .titulo { font-size: 62px; margin-bottom: 4px; }
+.tela-qe .titulo small { font-size: .5em; opacity: .85; }
+.qe-pergunta { max-width: 1500px; text-align: center; font-family: var(--fonte-forte, inherit); font-size: 62px; line-height: 1.1; margin: 0 0 10px; padding: 12px 40px; border-radius: 28px; background: rgba(255, 255, 255, .13); }
+.qe-palco { flex: 1; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; min-height: 0; }
+.qe-prontos { display: flex; flex-wrap: wrap; gap: 18px 26px; justify-content: center; max-width: 1500px; }
+.qe-pessoa { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 10px 22px; border-radius: 22px; background: rgba(0, 0, 0, .38); animation: bob 2.6s ease-in-out infinite; animation-delay: var(--atraso, 0s); }
+.qe-pessoa.pronta { box-shadow: 0 0 0 4px var(--verde); }
+.qe-nome { font-size: 30px; font-weight: 800; max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qe-pessoa .rel-ok { font-size: 34px; font-style: normal; font-weight: 900; }
+.qe-resposta { max-width: 1500px; text-align: center; padding: 18px 54px 24px; border-radius: 30px; background: #fff; color: #0a2a43; box-shadow: 0 10px 0 rgba(0, 0, 0, .3); animation: carimbo-ok .45s cubic-bezier(.2, 1.4, .4, 1) both; }
+.qe-resposta small { display: block; font-size: 26px; font-weight: 800; opacity: .6; }
+.qe-resposta q { display: block; font-family: var(--fonte-forte, inherit); font-size: 74px; line-height: 1.1; quotes: "“" "”"; word-break: break-word; }
+.qe-votos-dots { display: flex; align-items: center; gap: 10px; font-size: 32px; font-weight: 800; }
+.qe-votos-dots i { width: 28px; height: 28px; border-radius: 50%; background: rgba(255, 255, 255, .22); }
+.qe-votos-dots i.cheio { background: var(--verde); }
+.qe-votos-dots span { margin-left: 12px; }
+.qe-palco.revelado .qe-resposta { padding: 8px 40px 12px; }
+.qe-palco.revelado .qe-resposta q { font-size: 48px; }
+.qe-palco.revelado .qe-resposta small { font-size: 22px; }
+.qe-veredito { display: flex; flex-direction: column; align-items: center; gap: 8px; width: min(1500px, 100%); animation: carimbo-ok .5s cubic-bezier(.2, 1.4, .4, 1) both; }
+.qe-autor { display: flex; align-items: center; gap: 24px; }
+.qe-autor small { display: block; font-size: 30px; font-weight: 700; opacity: .85; }
+.qe-autor b { font-family: var(--fonte-forte, inherit); font-size: 78px; line-height: 1; color: var(--ouro); }
+.qe-autor .rel-mais { font-size: 44px; }
+.qe-frase { margin: 0; font-size: 30px; font-weight: 800; text-align: center; }
+.qe-chutes { display: flex; flex-direction: column; gap: 6px; width: 100%; }
+.qe-chutes.duas { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; }
+.qe-chute { display: grid; grid-template-columns: auto 230px 1fr auto; align-items: center; gap: 14px; padding: 2px 18px; border-radius: 18px; background: rgba(0, 0, 0, .38); animation: carimbo-ok .4s cubic-bezier(.2, 1.4, .4, 1) both; }
+.qe-chute.certo { box-shadow: 0 0 0 4px var(--verde); }
+.qe-chute.errado { box-shadow: 0 0 0 4px var(--vermelho); }
+.qe-chute .qe-nome { font-size: 28px; }
+.qe-alvo { font-size: 28px; font-weight: 800; }
+.qe-chute.certo .qe-alvo { color: var(--verde); }
+.qe-chute.errado .qe-alvo { color: #ff9aa2; }
+.qe-chute.sem { opacity: .55; }
+.qe-vazio { display: flex; flex-direction: column; align-items: center; font-size: 56px; font-weight: 900; text-align: center; }
+.qe-vazio span { font-size: 120px; }
+.qe-palco > * { flex-shrink: 0; }
+.tela-qe.f-qeRevelando .titulo { font-size: 48px; }
+.tela-qe.f-qeRevelando .qe-pergunta { font-size: 40px; padding: 6px 30px; margin-bottom: 4px; }
+.qe-veredito { width: min(1200px, 100%); }
+.qe-chutes { width: min(1150px, 100%); }
+.qe-chute { grid-template-columns: auto 190px 1fr auto; }

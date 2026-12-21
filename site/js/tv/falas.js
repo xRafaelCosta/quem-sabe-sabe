@@ -79,7 +79,7 @@ export const FALAS = {
     'Pensou Igual! Aqui não tem resposta certa: quanto mais gente escrever o mesmo que você, mais ponto. Pense como a maioria!',
   ],
   aposta: [
-    'Rodada da Aposta! Antes de cada pergunta, sem saber o tema, você escolhe quanto arrisca. Acertou, ganha o que apostou. Errou, perde!',
+    'Rodada da Aposta! Antes de cada pergunta eu conto o tema, e você escolhe quanto arrisca. Acertou, ganha o que apostou. Errou, perde!',
     'Aposta na área! Quem confia no que sabe arrisca alto. Acertou, leva o que apostou. Errou, a aposta fica comigo!',
   ],
   berlinda: [
@@ -87,7 +87,7 @@ export const FALAS = {
     'Na Berlinda! Uma pessoa responde e o resto aposta. Quem adivinhar o resultado leva ponto, e quem está na berlinda só ganha se acertar!',
   ],
   facaApostas: [
-    'Façam suas apostas! Sem saber o tema, quanto vocês querem arriscar?',
+    'Façam suas apostas! Olhem o tema: quanto vocês querem arriscar?',
     'Hora de apostar! Quanto você confia no que sabe?',
   ],
   apostemBerlinda: [
@@ -356,6 +356,202 @@ export const FALAS = {
   boomNinguemSobrou: [
     'Fim do Code BOOM! Todo mundo foi pelos ares!',
   ],
+  genius: [
+    'Genius! Eu acendo uma sequência de cores e todo mundo repete no celular, ao mesmo tempo. A cada volta entra uma cor nova. Errou, está fora! Cada volta que você sobrevive vale cinquenta pontos, e o último de pé leva setecentos e cinquenta!',
+    'Hora do Genius! Memorizem a sequência e repitam no celular. Uma cor nova a cada volta, e quem errar sai! Sobreviveu a uma volta, cinquenta pontos. O último de pé leva setecentos e cinquenta!',
+  ],
+  geniusInicio: [
+    'Olho nas cores! Primeira sequência!',
+    'Atenção na tela! Lá vai a primeira sequência!',
+  ],
+  geniusVolta: [
+    'Mais uma cor! Atenção!',
+    'A sequência cresceu! Olho nas cores!',
+    'Próxima volta! Segurem a memória!',
+  ],
+  geniusUltima: [
+    'Última volta! Quem chegar até aqui está de parabéns!',
+  ],
+  geniusCaiu: [
+    'Alguém errou e está fora!',
+    'Ih, tem gente que se perdeu nas cores!',
+    'Errou, saiu! Os outros seguem!',
+  ],
+  geniusTodos: [
+    'Ninguém errou! Vamos de novo, com mais uma cor!',
+    'Todo mundo passou! A coisa vai esquentar!',
+  ],
+  geniusVenceu: [
+    'Sobrou um! O último de pé leva setecentos e cinquenta pontos!',
+    'Temos o último de pé! Setecentos e cinquenta pontos de bônus!',
+  ],
+  geniusEmpate: [
+    'Todo mundo que sobrou errou junto! É empate, e todos levam o bônus de setecentos e cinquenta!',
+    'Empate nas cores! Cada um dos últimos de pé leva setecentos e cinquenta pontos!',
+  ],
+  geniusSozinho: [
+    'Fim do Genius! Foi uma boa sequência!',
+  ],
+  impostor: [
+    'Jogo do Impostor! No celular, todo mundo recebe a mesma palavra secreta, menos um: o impostor, que só descobre o tema. Cada um escreve uma palavra que combine, duas vezes, e depois todos votam. Se o impostor escapar, leva mil pontos. Pegou, perdeu! E quem votar nele leva quinhentos.',
+    'Hora do Impostor! Tem um enganador entre vocês. Todos têm a palavra secreta, menos ele, que só sabe o tema. Escrevam palavras que combinem, sem entregar demais, e depois votem em quem é o impostor!',
+  ],
+  impostorInicio: [
+    'Olhem o celular, sem mostrar para ninguém! Se aparecer uma palavra, é a sua. Se aparecer só o tema, o impostor é você!',
+    'Segredo no celular! Escondam a tela. Quem receber só o tema é o impostor, e ninguém pode saber!',
+  ],
+  impostorOutro: [
+    'Novo jogo, novo segredo! Olhem o celular, e escondam a tela!',
+    'Mais um impostor sorteado! Confiram o celular, sem dar bandeira!',
+  ],
+  impostorVolta2: [
+    'Segunda volta! Mais uma palavra, agora com as dicas da primeira volta na mesa.',
+    'Mais uma palavrinha! Cuidado para não entregar o jogo.',
+  ],
+  impostorPalavras1: [
+    'Olhem as palavras! Será que alguém está disfarçando?',
+    'Primeira volta na tela! Algumas palavras estão estranhas, não estão?',
+  ],
+  impostorPalavras2: [
+    'Todas as palavras na mesa! Hora de analisar e desconfiar de todo mundo.',
+    'Duas voltas de palavras! Quem estava fingindo que sabia?',
+  ],
+  impostorVotem: [
+    'Chegou a hora! Quem é o impostor? Votem no celular!',
+    'Voto secreto! Quem vocês acham que é o impostor?',
+  ],
+  impostorApuracao: [
+    'Vamos ver o que a turma decidiu...',
+    'Votos na urna! Vamos contar...',
+  ],
+  impostorPego: [
+    'Pegaram o impostor! Pegou, perdeu: ele não leva nada. Quem votou certo leva quinhentos!',
+    'Impostor desmascarado! Quem votou nele leva quinhentos pontos!',
+  ],
+  impostorEscapou: [
+    'O impostor escapou! São mil pontos para ele, e quem votou certo ainda leva quinhentos!',
+    'Enganou todo mundo! O impostor leva mil pontos!',
+  ],
+  impostorEnganou: [
+    'Enganou todo mundo! Ninguém votou no impostor, e ele leva mil pontos!',
+    'Que disfarce! A turma votou em outros, e o impostor leva mil pontos!',
+  ],
+  impostorEmpate: [
+    'Empate na votação! Sem um mais votado, o impostor escapa e leva mil pontos!',
+    'A turma ficou dividida e o impostor escapou! Mil pontos para ele!',
+  ],
+  impostorSemVoto: [
+    'Ninguém votou e o impostor escapou! Mil pontos para ele!',
+  ],
+  quemescreveu: [
+    'Quem Escreveu? Eu faço uma pergunta pessoal e todo mundo responde escondido no celular. Depois as respostas aparecem sem nome, e a turma tenta adivinhar quem escreveu cada uma. Acertou o autor, leva duzentos e cinquenta! E vale imitar o jeito dos outros!',
+    'Hora do Quem Escreveu! Respondam a pergunta no celular, sem ninguém ver. As respostas vão aparecer sem nome, e vocês chutam quem escreveu. Quem enganar a turma também leva pontos!',
+  ],
+  quemescreveuInicio: [
+    'Olhem a pergunta na tela e respondam no celular! Pode ser sincero, ou imitar outra pessoa para enganar a turma!',
+    'Pergunta pessoal na tela! Respondam no celular, bem escondido. Vale escrever como outra pessoa escreveria!',
+  ],
+  quemescreveuOutra: [
+    'Outra pergunta pessoal! Respondam no celular.',
+    'Vamos de pergunta nova! Escondam a resposta.',
+  ],
+  quemescreveuVotem: [
+    'Chegou a hora de adivinhar! Quem escreveu esta resposta? Votem no celular!',
+    'Respostas na mesa! Olhem a primeira e chutem quem escreveu, no celular!',
+  ],
+  quemescreveuProxima: [
+    'Próxima resposta! Quem escreveu?',
+    'Mais uma! Quem será o autor?',
+    'Olha essa! De quem é?',
+  ],
+  quemescreveuApuracao: [
+    'Vamos ver quem acertou...',
+    'Será que alguém descobriu?',
+  ],
+  quemescreveuTodos: [
+    'Todo mundo acertou! Esse autor é um livro aberto!',
+    'Foi fácil! A turma toda descobriu quem escreveu.',
+  ],
+  quemescreveuNinguem: [
+    'Ninguém acertou! Que disfarce! O autor enganou a turma toda!',
+    'Foi um mistério total! Todo mundo chutou errado, e o autor leva os pontos!',
+  ],
+  quemescreveuMisto: [
+    'Uns acertaram, outros caíram! O autor leva pontos pelos enganados!',
+    'A turma ficou dividida! Quem acertou leva pontos, e quem enganou também!',
+  ],
+  quemescreveuSemVoto: [
+    'Ninguém votou nessa! Fica para a próxima.',
+  ],
+  quemescreveuVazio: [
+    'Quase ninguém respondeu! Sem respostas suficientes, não dá para adivinhar. Vamos em frente!',
+  ],
+  cassino: [
+    'Cassino! A cada pergunta, um de vocês abre a mesa. Primeiro só o tema: quem abre escolhe a aposta mínima, e os outros vão ou ficam de fora. Depois vem a pergunta, sem as alternativas: a maior aposta vira a mesa, e quem apostou menos paga ou corre. Quem acertar divide o pote!',
+    'Bem-vindos ao Cassino! Eu mostro o tema, vocês apostam. Depois mostro a pergunta, sem as respostas, e vocês apostam de novo. Quem correr perde o que pôs, e quem acertar divide o pote!',
+  ],
+  cassinoMinima: [
+    'Mão nova! Olhem o tema. Quem abre a mesa escolhe a aposta mínima!',
+    'Valendo! Só o tema na tela. Quem abre, escolha a aposta mínima!',
+    'Mesa aberta! Quem abre escolhe quanto custa entrar. Olhem o tema!',
+  ],
+  cassinoIr: [
+    'E vocês? Vão ou não vão? Quem for, põe o mesmo valor no pote. Quem não for, fica de fora sem perder nada!',
+    'Quem topa? Vai ou fica de fora, no celular!',
+  ],
+  cassinoTodosForam: [
+    'Todo mundo topou! Olha o tamanho desse pote!',
+    'Ninguém correu da raia! Todos na mesa!',
+  ],
+  cassinoNinguemFoi: [
+    'Ninguém quis ir! Quem abriu recupera a aposta, e vamos para a próxima mão.',
+    'Mesa vazia! Ninguém topou, e quem abriu não perde nada.',
+  ],
+  cassinoAposta: [
+    'Chegou a pergunta! Mas as alternativas eu não mostro. Quanto você aposta?',
+    'Hora da pergunta! Sem as respostas, só o enunciado. Aposte no celular!',
+    'Agora é de verdade! Leiam a pergunta e apostem, sem ver as alternativas!',
+  ],
+  cassinoMesa: [
+    'Esta é a mesa! Quem apostou menos, decide: paga para completar ou corre!',
+    'A maior aposta mandou! Quem ficou abaixo paga ou corre. E quem correr perde o que pôs no tema!',
+  ],
+  cassinoMesaIgual: [
+    'Todo mundo apostou igual! Ninguém precisa pagar, e a pergunta já vem!',
+    'Apostas iguais! Sem ninguém para pagar ou correr, vamos às respostas!',
+  ],
+  cassinoPaga: [
+    'Pagar ou correr? Decidam no celular!',
+    'Paga para ver ou corre? Quem correr perde o que pôs no tema!',
+  ],
+  cassinoCorreram: [
+    'Teve gente que correu! Perdeu o que pôs no tema, e o pote engordou!',
+    'Alguém amarelou! Quem correu deixa o pote para os outros.',
+  ],
+  cassinoTodosPagaram: [
+    'Todo mundo pagou para ver! Que coragem!',
+    'Ninguém correu! Agora vai!',
+  ],
+  cassinoSozinho: [
+    'Todo mundo correu! Quem apostou mais leva o pote sozinho, sem nem precisar responder!',
+    'Blefe perfeito! Os outros correram e o pote é todo de quem apostou mais!',
+  ],
+  cassinoAlternativas: [
+    'Quem ficou, olhe as alternativas e responda!',
+    'Agora sim, as alternativas! Quem está na mesa, responda no celular!',
+  ],
+  cassinoGanhou: [
+    'Quem acertou divide o pote! Quem errou perde o que pôs.',
+    'Pote dividido entre quem acertou! Quem errou fica a ver navios.',
+  ],
+  cassinoUmGanhou: [
+    'Só um acertou e leva o pote inteiro!',
+    'Sozinho na mesa! Quem acertou fica com o pote todo!',
+  ],
+  cassinoPoteSumiu: [
+    'Ninguém acertou! O pote some, e todo mundo perde o que pôs!',
+    'Que azar! Ninguém acertou, e a casa fica com o pote!',
+  ],
   x1: [
     'Vem pro X1! Do líder até o último, cada um chama alguém pra um duelo. Melhor de três: quem acertar primeiro marca o ponto. Fez dois, leva quinhentos pontos!',
     'Hora do X1! Escolha seu adversário. Quem acertar primeiro marca, e quem marcar dois leva quinhentos pontos!',
@@ -527,6 +723,49 @@ export const FALAS = {
   // Emojinário: a dica do meio do tempo são as primeiras letras
   emojiLetras: ['Dica: olhem as primeiras letras!', 'Ajudinha: aí estão as primeiras letras!'],
   pausa: ['Intervalo! Já voltamos.'],
+  // Mini-games relâmpago entre as rodadas
+  relampagoAviso: [
+    'Mini-game relâmpago! Duzentos e cinquenta pontos para quem ganhar!',
+    'Alerta, relâmpago! Rapidinho e valendo duzentos e cinquenta!',
+    'Opa, um relâmpago! Quem ganhar leva duzentos e cinquenta!',
+  ],
+  relampagoDedo: [
+    'Dedo Nervoso! Toque na tela do celular o máximo que puder em dez segundos. Quem tocar mais, ganha! Preparar... já!',
+    'É o Dedo Nervoso! Dez segundos de toque, toque, toque! Mais toques vence! Preparar... já!',
+  ],
+  relampagoSinal: [
+    'Sinal Verde! A tela fica vermelha. Quando ficar verde, toque! Quem tocar antes queima a largada. Olho na tela!',
+    'Sinal Verde! Esperem o verde e toquem o mais rápido que der. Tocou no vermelho, está fora!',
+  ],
+  relampagoSegura: [
+    'Segura Cinco Segundos! Segurem o dedo na tela e soltem quando acharem que passaram cinco segundos. Sem relógio! Quem chegar mais perto, ganha!',
+    'Segura Cinco Segundos! Dedo na tela, conta de cabeça, e solta aos cinco. Valendo!',
+  ],
+  relampagoBolinhas: [
+    'Quantas Bolinhas! Eu mostro bolinhas por dois segundos, elas somem, e vocês chutam quantas eram. Olho vivo!',
+    'Quantas Bolinhas! Bolinhas na tela por dois segundinhos. Depois, é só chutar o número!',
+  ],
+  relampagoTinta: [
+    'Cor da Tinta! Vai aparecer o nome de uma cor pintado de outra. Toquem na cor da tinta, não na que a palavra diz!',
+    'Cor da Tinta! Cuidado com a palavra, que ela mente! Toquem na cor em que está pintada. Preparar!',
+  ],
+  relampagoGenius: [
+    'Genius Relâmpago! Eu acendo uma sequência de cores e vocês repetem no celular. Quem for mais longe, ganha!',
+    'Genius Relâmpago! Memorizem as cores na ordem e repitam tudinho no celular!',
+  ],
+  relampagoGanhou: [
+    'Temos vencedor! Duzentos e cinquenta pontos na conta!',
+    'Foi rápido, mas valeu! Mais duzentos e cinquenta pontos no placar!',
+    'Mandou bem! Duzentos e cinquenta pontinhos para quem venceu!',
+  ],
+  relampagoEmpate: [
+    'Empate! Todo mundo que empatou leva duzentos e cinquenta!',
+    'Deu empate! Então tem vencedor de sobra e todos levam duzentos e cinquenta!',
+  ],
+  relampagoNinguem: [
+    'Ninguém pontuou! Os duzentos e cinquenta ficam para a próxima.',
+    'Essa não deu para ninguém! Sem vencedor no relâmpago.',
+  ],
   // dicas do Balão-Bomba: frases fixas para terem voz gravada (o Fire TV não tem voz do sistema)
   dicaMais: ['Mais!'],
   dicaMenos: ['Menos!'],

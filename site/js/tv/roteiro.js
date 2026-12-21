@@ -9,6 +9,7 @@ import * as som from './som.js';
 import { fala, comentarioResultado, falaDicaEmoji } from './falas.js';
 import { temAudio, chaveAudio, textoLeitura, textoPista, textoRevelacao, textoRevelacaoPensou, formatarNumero } from '../core/leitura.js';
 import { PONTOS } from '../core/pontuacao.js';
+import { passoGenius } from '../core/genius.js';
 import { FATORES_TEMPO, TEMPO_CEGAS } from '../core/config.js';
 import { CATEGORIAS } from '../core/conteudo.js';
 import { ESCALA_LOCAL } from '../core/mapa.js';
@@ -20,6 +21,11 @@ const VINHETA = {
   corte: { entra: 430, fica: 60 },
 };
 const SAIDA_VINHETA = 700;
+/** A fala que explica cada mini-game relâmpago entre as rodadas. */
+const FALA_RELAMPAGO = {
+  dedo: 'relampagoDedo', sinal: 'relampagoSinal', segura: 'relampagoSegura',
+  bolinhas: 'relampagoBolinhas', tinta: 'relampagoTinta', genius: 'relampagoGenius',
+};
 /** V ou F e Antes ou Depois: perguntas relâmpago que emendam uma na outra. */
 const relampago = (q) => q?.tipo === 'vf' || q?.tipo === 'antesdepois';
 
@@ -365,6 +371,110 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     },
   };
 
+  // ------------------------------------------------------------ Cassino
+
+  /** Espera o relógio do passo do Cassino (tique nos 5 últimos segundos, som a cada decisão) até fechar. */
+  async function esperarPassoCassino(t) {
+    let n = 0;
+    let tic = null;
+    while (partida.cassino?.etapa === 'aberta') {
+      const feitos = Object.keys(partida.cassino.pendentes).length;
+      if (feitos !== n) {
+        n = feitos;
+        som.efeito('resposta');
+      }
+      const resta = partida.prazo ? Math.ceil((partida.prazo - Date.now()) / 1000) : null;
+      if (!partida.pausa && resta != null && resta >= 1 && resta <= 5 && resta !== tic) {
+        tic = resta;
+        som.efeito('tic');
+      }
+      await esperar(t, PASSO);
+    }
+  }
+
+  const CASSINO = {
+    /** Os quatro passos antes da pergunta: fala, abre o relógio, espera, comenta o que decidiram. */
+    async passo(t) {
+      const C = partida.cassino;
+      const fase = partida.fase;
+      descobrir();
+      som.musica(musicaDoQuadro());
+      som.efeito(fase === 'cassinoMinima' ? 'whoosh' : 'ficha');
+      mudarCena({ bolha: null, detalhe: false, humor: fase === 'cassinoPaga' ? 'suspense' : 'piscando' });
+      if (C.etapa === 'espera') {
+        const tema = CATEGORIAS[partida.pergunta.categoria] ?? null;
+        if (fase === 'cassinoMinima') {
+          await falar(t, fala('cassinoMinima'));
+          if (tema) await falar(t, dito(`O tema é: ${tema}.`));
+        } else if (fase === 'cassinoIr') {
+          await falar(t, fala('cassinoIr'));
+        } else if (fase === 'cassinoAposta') {
+          await falar(t, fala('cassinoAposta'));
+          const texto = textoLeitura(partida.pergunta);
+          await falar(t, trecho(partida.pergunta, '', texto), { semVozMs: Math.min(7000, Math.max(2500, texto.length * 40)) });
+        } else {
+          await falar(t, fala('cassinoPaga'));
+        }
+        partida.abrirCassino(Date.now());
+      }
+      await esperarPassoCassino(t);
+      // no passo do tema escolhido pelo opener o motor já passa direto para "quem vai?"
+      if (partida.fase !== fase) return;
+      som.musica(null);
+      som.efeito('revela');
+      mudarCena({ detalhe: true, humor: 'feliz' });
+      await esperar(t, 700);
+      if (fase === 'cassinoIr') {
+        if (C.foram.length < 2) { mudarCena({ humor: 'decepcionado' }); await falar(t, fala('cassinoNinguemFoi')); }
+        else if (!C.recusaram.length) await falar(t, fala('cassinoTodosForam'));
+      } else if (fase === 'cassinoAposta') {
+        await falar(t, fala(C.decidem.length ? 'cassinoMesa' : 'cassinoMesaIgual'));
+      } else if (fase === 'cassinoPaga') {
+        mudarCena({ humor: C.correram.length ? 'zoando' : 'comemorando' });
+        await falar(t, fala(C.correram.length ? 'cassinoCorreram' : 'cassinoTodosPagaram'));
+      }
+      await esperar(t, 1800);
+      partida.avancar();
+    },
+
+    /** Quem ficou vê as alternativas: a pergunta já foi lida, é só abrir as respostas. */
+    async lendo(t) {
+      descobrir();
+      som.musica(null);
+      som.efeito('whoosh');
+      mudarCena({ bolha: null, detalhe: false, humor: 'piscando' });
+      await esperar(t, 500);
+      await falar(t, fala('cassinoAlternativas'));
+      partida.abrirRespostas(Date.now());
+    },
+
+    async revelando(t) {
+      const r = partida.resultado;
+      const rc = r.cassino;
+      const q = partida.pergunta;
+      descobrir();
+      som.musica(null);
+      mudarCena({ detalhe: false, humor: 'suspense' });
+      som.efeito(rc.semPergunta ? 'revela' : 'tempo');
+      await esperar(t, 700);
+      const acertos = rc.ganhadores.length;
+      mudarCena({ detalhe: true, flash: cena.flash + 1, humor: rc.semPergunta ? (rc.motivo === 'sozinho' ? 'comemorando' : 'feliz') : humorDoResultado(acertos, rc.ficaram.length) });
+      if (rc.semPergunta) {
+        som.efeito(rc.motivo === 'sozinho' ? 'vitoria' : 'revela');
+        await falar(t, fala(rc.motivo === 'sozinho' ? 'cassinoSozinho' : 'cassinoNinguemFoi'));
+      } else {
+        som.efeito(acertos ? 'acerto' : 'erro');
+        await falar(t, trecho(q, 'r', textoRevelacao(q)), { semVozMs: 1200 });
+        await falar(t, fala(!acertos ? 'cassinoPoteSumiu' : acertos === 1 ? 'cassinoUmGanhou' : 'cassinoGanhou'));
+      }
+      const fogo = atualizarFogo(r);
+      if (atualizarLider() || fogo.acendeu) await falar(t, fala(fogo.acendeu ? 'fogo' : 'liderMudou')).catch(() => {});
+      await esperar(t, 3200); // dá tempo de ver quem ganhou e quem perdeu
+      await cobrir(t, 'corte', quadroDaTela(partida));
+      partida.avancar();
+    },
+  };
+
   const ROTEIROS = {
     async lobby(t) {
       seqAntes.clear();
@@ -408,7 +518,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       som.efeito('whoosh');
       mudarCena({ bolha: null, detalhe: false, humor: modo === 'berlinda' ? 'suspense' : 'piscando' });
       partida.abrirApostas(Date.now());
-      const tema = modo === 'berlinda' ? CATEGORIAS[q.categoria] : null; // na Aposta o tema fica escondido
+      const tema = CATEGORIAS[q.categoria] ?? null; // o tema ajuda a decidir quanto apostar
       // a fala corre junto com o relógio das apostas
       (async () => {
         if (partida.perguntaIdx === 0 || modo === 'berlinda') {
@@ -421,6 +531,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
 
     async lendo(t) {
       if (partida.bomba) return BOMBA.lendo(t);
+      if (partida.cassino && partida.modo === 'cassino') return CASSINO.lendo(t);
       const q = partida.pergunta;
       mudarCena({ bolha: null, detalhe: false, memoria: 'antes', destaque: null, humor: partida.desempate ? 'suspense' : 'feliz' });
       if (partida.desempate) {
@@ -588,6 +699,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
 
     async revelando(t) {
       if (partida.bomba && partida.resultado?.bomba) return BOMBA.revelando(t);
+      if (partida.resultado?.cassino) return CASSINO.revelando(t);
       const q = partida.pergunta;
       const r = partida.resultado;
       const rapida = relampago(q);
@@ -840,6 +952,212 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       partida.avancar();
     },
 
+    // Genius: a TV acende a sequência, todos repetem no celular ao mesmo tempo (o motor cuida do relógio)
+    async geniusJogando(t) {
+      descobrir();
+      const g = partida.genius;
+      som.musica(null);
+      mudarCena({ detalhe: false, humor: 'piscando', flash: cena.flash + 1 });
+      if (g.etapa === 'espera') {
+        som.efeito('zap');
+        if (g.volta === 1) await falar(t, fala('geniusInicio'));
+        else await falar(t, fala(g.volta >= g.maxVoltas ? 'geniusUltima' : 'geniusVolta'));
+        await esperar(t, 500);
+        partida.abrirGenius(Date.now());
+      }
+      let passoSom = -1;
+      let repetindo = false;
+      let ticGenius = null;
+      for (;;) {
+        const x = partida.genius;
+        if (x.etapa === 'mostrando' && x.mostrarDesde != null) {
+          const passo = passoGenius(Date.now() - x.mostrarDesde, x.passoMs);
+          if (passo !== passoSom && passo >= 0 && passo < x.sequencia.length) {
+            passoSom = passo;
+            som.efeito(`genius${x.sequencia[passo]}`);
+          }
+        }
+        if (x.etapa === 'repetindo' && !repetindo) {
+          repetindo = true;
+          som.efeito('sino');
+          som.musica('pensando');
+          mudarCena({ humor: 'suspense' });
+        }
+        const resta = x.etapa === 'repetindo' && x.t0 != null ? Math.ceil((x.t0 + x.jogarMs - Date.now()) / 1000) : null;
+        if (!partida.pausa && resta != null && resta >= 1 && resta <= 3 && resta !== ticGenius) {
+          ticGenius = resta;
+          som.efeito('tic');
+        }
+        await esperar(t, PASSO);
+      }
+    },
+
+    // Genius: quem passou segue, quem errou sai; na última volta, o último de pé leva o bônus
+    async geniusResultado(t) {
+      descobrir();
+      som.musica(null);
+      som.efeito('rufar');
+      await esperar(t, 1100);
+      const r = partida.resultado.genius;
+      const venceu = r.fim && r.vencedores.length > 0 && partida.genius.ids.length > 1;
+      mudarCena({ detalhe: true, humor: r.fim ? 'comemorando' : r.erraram.length ? 'zoando' : 'feliz', flash: cena.flash + 1 });
+      som.efeito(r.fim ? 'vitoria' : r.erraram.length ? 'estouro' : 'revela');
+      await esperar(t, 700);
+      if (r.fim) {
+        await falar(t, fala(venceu && r.vencedores.length > 1 ? 'geniusEmpate' : venceu ? 'geniusVenceu' : 'geniusSozinho'));
+        await esperar(t, 2200);
+        await cobrir(t, 'corte', quadroDaTela(partida));
+      } else {
+        await falar(t, fala(r.erraram.length ? 'geniusCaiu' : 'geniusTodos'));
+        await esperar(t, 1500);
+      }
+      partida.avancar();
+    },
+
+    // Jogo do Impostor: cada um escreve uma palavra (o motor cuida do relógio); o Zé nunca diz quem é o impostor
+    async impostorEscrevendo(t) {
+      descobrir();
+      const I = partida.impostor;
+      som.musica(null);
+      mudarCena({ detalhe: false, humor: 'suspense', flash: cena.flash + 1 });
+      if (I.etapa === 'espera') {
+        som.efeito('zap');
+        if (I.volta === 1) {
+          await falar(t, fala(I.jogo === 1 ? 'impostorInicio' : 'impostorOutro'));
+          await esperar(t, 3500); // tempo de ler a palavra (ou o tema) no celular
+        } else {
+          await falar(t, fala('impostorVolta2'));
+          await esperar(t, 500);
+        }
+        partida.abrirImpostor(Date.now());
+      }
+      som.musica(musicaDoQuadro());
+      await contagem(t, () => Object.keys(partida.impostor.palavras[partida.impostor.volta - 1]).length);
+    },
+
+    // as palavras da volta ficam na tela para todos analisarem
+    async impostorMostrando(t) {
+      descobrir();
+      const I = partida.impostor;
+      som.musica(null);
+      som.efeito('revela');
+      mudarCena({ detalhe: false, humor: 'piscando' });
+      await esperar(t, 800);
+      await falar(t, fala(I.volta === 1 ? 'impostorPalavras1' : 'impostorPalavras2'));
+      const n = I.ids.length;
+      await esperar(t, I.volta === 1 ? Math.min(20000, 6000 + n * 1100) : Math.min(28000, 9000 + n * 1500));
+      partida.avancar();
+    },
+
+    async impostorVotando(t) {
+      descobrir();
+      const I = partida.impostor;
+      som.musica(null);
+      mudarCena({ detalhe: false, humor: 'suspense', flash: cena.flash + 1 });
+      if (I.etapa === 'espera') {
+        som.efeito('zap');
+        await falar(t, fala('impostorVotem'));
+        partida.abrirImpostor(Date.now());
+      }
+      som.musica(musicaDoQuadro());
+      await contagem(t, () => Object.keys(partida.impostor.votos).length);
+    },
+
+    // a revelação: primeiro a contagem dos votos, depois (e só depois) o impostor, a palavra e os pontos
+    async impostorResultado(t) {
+      descobrir();
+      som.musica(null);
+      som.efeito('rufar');
+      mudarCena({ detalhe: false, humor: 'suspense' });
+      await esperar(t, 1200);
+      await falar(t, fala('impostorApuracao'));
+      await esperar(t, 1600);
+      som.efeito('rufar');
+      await esperar(t, 1800);
+      const r = partida.resultado.impostor;
+      partida.revelarImpostor();
+      mudarCena({ detalhe: true, humor: r.descoberto ? 'comemorando' : 'zoando', flash: cena.flash + 1 });
+      som.efeito(r.descoberto ? 'vitoria' : 'estouro');
+      await esperar(t, 1000);
+      const grupo = r.descoberto ? 'impostorPego' : r.topo.length > 1 ? 'impostorEmpate' : r.topo.length ? (r.acertaram.length ? 'impostorEscapou' : 'impostorEnganou') : 'impostorSemVoto';
+      await falar(t, fala(grupo));
+      await esperar(t, 4500);
+      if (r.fim) await cobrir(t, 'corte', quadroDaTela(partida));
+      partida.avancar();
+    },
+
+    // Cassino: quatro passos antes da pergunta (o motor cuida do relógio de cada um)
+    cassinoMinima: (t) => CASSINO.passo(t),
+    cassinoIr: (t) => CASSINO.passo(t),
+    cassinoAposta: (t) => CASSINO.passo(t),
+    cassinoPaga: (t) => CASSINO.passo(t),
+
+    // Quem Escreveu?: todos respondem a pergunta pessoal (o motor cuida do relógio)
+    async qeEscrevendo(t) {
+      descobrir();
+      const Q = partida.qe;
+      som.musica(null);
+      mudarCena({ detalhe: false, humor: 'piscando', flash: cena.flash + 1 });
+      if (Q.etapa === 'espera') {
+        som.efeito('zap');
+        await falar(t, fala(Q.jogo === 1 ? 'quemescreveuInicio' : 'quemescreveuOutra'));
+        await esperar(t, 1500); // tempo de ler a pergunta
+        partida.abrirQE(Date.now());
+      }
+      som.musica(musicaDoQuadro());
+      await contagem(t, () => Object.keys(partida.qe.respostas).length);
+    },
+
+    // cada resposta aparece sem autor e todos votam (o celular de cada um escolhe um jogador)
+    async qeVotando(t) {
+      descobrir();
+      const Q = partida.qe;
+      som.musica(null);
+      mudarCena({ detalhe: false, humor: 'suspense', flash: cena.flash + 1 });
+      if (Q.etapa === 'espera') {
+        som.efeito('revela');
+        await falar(t, fala(Q.item === 0 ? 'quemescreveuVotem' : 'quemescreveuProxima'));
+        await esperar(t, 700);
+        partida.abrirQE(Date.now());
+      }
+      som.musica(musicaDoQuadro());
+      await contagem(t, () => Object.keys(partida.qe.votos).length);
+    },
+
+    // primeiro o suspense; depois (e só depois) o autor, os acertos, os enganados e os pontos
+    async qeRevelando(t) {
+      descobrir();
+      som.musica(null);
+      som.efeito('rufar');
+      mudarCena({ detalhe: false, humor: 'suspense' });
+      await esperar(t, 1100);
+      await falar(t, fala('quemescreveuApuracao'));
+      await esperar(t, 1000);
+      const r = partida.resultado.qe;
+      partida.revelarQE();
+      const nVotos = r.acertaram.length + r.enganados.length;
+      mudarCena({ detalhe: true, humor: r.enganados.length ? 'zoando' : 'comemorando', flash: cena.flash + 1 });
+      som.efeito(r.enganados.length ? 'estouro' : 'vitoria');
+      await esperar(t, 900);
+      const grupo = !nVotos ? 'quemescreveuSemVoto' : !r.enganados.length ? 'quemescreveuTodos' : !r.acertaram.length ? 'quemescreveuNinguem' : 'quemescreveuMisto';
+      await falar(t, fala(grupo));
+      await esperar(t, 3600);
+      if (r.fim) await cobrir(t, 'corte', quadroDaTela(partida));
+      partida.avancar();
+    },
+
+    async qeVazio(t) {
+      descobrir();
+      som.musica(null);
+      som.efeito('estouro');
+      mudarCena({ detalhe: false, humor: 'decepcionado' });
+      await esperar(t, 600);
+      await falar(t, fala('quemescreveuVazio'));
+      await esperar(t, 1800);
+      if (partida.qe.jogo >= partida.qe.totalJogos) await cobrir(t, 'corte', quadroDaTela(partida));
+      partida.avancar();
+    },
+
     // Vem pro X1: quem desafia escolhe o adversário (ou o Zé escolhe, na repescagem)
     async desafiando(t) {
       descobrir();
@@ -906,6 +1224,52 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       ultimoLider = cena.lider;
       await falar(t, fala(partida.rodadaIdx >= partida.rodadas.length - 1 ? 'fimUltimaRodada' : 'fimRodada'));
       await esperar(t, 4300);
+      await cobrir(t, 'quadro', quadroDepoisDoFimRodada(partida));
+      partida.avancar();
+    },
+
+    // Mini-game relâmpago entre as rodadas: explica, joga (o motor cuida do relógio) e dá o resultado
+    async relampago(t) {
+      descobrir();
+      som.musica(null);
+      som.efeito('zap');
+      mudarCena({ detalhe: false, humor: 'piscando', flash: cena.flash + 1 });
+      const r = partida.relampago;
+      if (r.etapa === 'explicando') {
+        await falar(t, fala('relampagoAviso'));
+        await falar(t, fala(FALA_RELAMPAGO[r.tipo]));
+        await esperar(t, 400);
+      }
+      partida.abrirRelampago(Date.now());
+      som.musica('relampago');
+      mudarCena({ humor: 'suspense' });
+      // sinais da TV durante o jogo: o verde acende com som, e a sequência do Genius toca nota a nota
+      let verde = false;
+      let passoGenius = -1;
+      let ticRel = null;
+      while (partida.relampago.etapa !== 'resultado') {
+        const x = partida.relampago;
+        if (x.tipo === 'sinal' && x.verde && !verde) { verde = true; som.efeito('verde'); }
+        if (x.tipo === 'genius' && x.etapa === 'mostrando' && x.mostrarDesde != null) {
+          const passo = passoGenius(Date.now() - x.mostrarDesde, x.dados.passoMs);
+          if (passo !== passoGenius && passo >= 0 && passo < x.dados.sequencia.length) {
+            passoGenius = passo;
+            som.efeito(`genius${x.dados.sequencia[passo]}`);
+          }
+        }
+        const resta = x.etapa === 'jogando' && x.tipo !== 'sinal' && x.t0 != null ? Math.ceil((x.t0 + x.dados.jogarMs - Date.now()) / 1000) : null;
+        if (!partida.pausa && resta != null && resta >= 1 && resta <= 3 && x.tipo !== 'segura' && x.tipo !== 'genius') {
+          if (resta !== ticRel) { ticRel = resta; som.efeito('tic'); }
+        }
+        await esperar(t, PASSO);
+      }
+      som.musica(null);
+      som.efeito('revela');
+      const fim = partida.relampago;
+      mudarCena({ detalhe: true, humor: fim.ganhadores.length ? 'comemorando' : 'decepcionado', flash: cena.flash + 1 });
+      await esperar(t, 1200);
+      await falar(t, fala(fim.ganhadores.length > 1 ? 'relampagoEmpate' : fim.ganhadores.length ? 'relampagoGanhou' : 'relampagoNinguem'));
+      await esperar(t, 3200);
       await cobrir(t, 'quadro', quadroDepoisDoFimRodada(partida));
       partida.avancar();
     },

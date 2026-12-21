@@ -40,6 +40,14 @@ export const RODADAS = {
   x1: { nome: 'Vem pro X1', tipos: ['multipla'] },
   // Code BOOM: cada um esconde um código de 2 dígitos; descubra o dos outros (sem perguntas)
   codeboom: { nome: 'Code BOOM', tipos: [] },
+  // Genius: todos repetem ao mesmo tempo a sequência de cores que a TV acende (sem perguntas)
+  genius: { nome: 'Genius', tipos: [] },
+  // Jogo do Impostor: todos têm a mesma palavra secreta, menos um (que só sabe o tema); sem perguntas
+  impostor: { nome: 'Jogo do Impostor', tipos: [] },
+  // Quem Escreveu?: todos respondem uma pergunta pessoal escondido; a turma adivinha quem escreveu cada resposta
+  quemescreveu: { nome: 'Quem Escreveu?', tipos: [] },
+  // Cassino: pote com duas rodadas de apostas (o tema, depois a pergunta sem as alternativas); usa a múltipla escolha
+  cassino: { nome: 'Cassino', tipos: ['multipla'] },
 };
 
 /**
