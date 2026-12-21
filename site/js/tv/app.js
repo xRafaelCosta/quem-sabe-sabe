@@ -2159,7 +2159,7 @@ window.addEventListener('pagehide', () => {
 
 /** Liga a TV. Chamar depois do clique que liberou o som. */
 export async function iniciarTV(raiz) {
-  raiz.innerHTML = '<div class="carregando-tela">Carregando perguntas…</div>';
+  raiz.innerHTML = '<div class="tw-min-h-screen tw-flex tw-items-center tw-justify-center tw-text-[28px] tw-opacity-[.85] tw-text-center tw-p-5">Carregando perguntas…</div>';
   const [banco] = await Promise.all([carregarBanco(), som.carregarManifesto()]);
   window.speechSynthesis?.addEventListener?.('voiceschanged', () => redesenhar());
   window.addEventListener('som-mudou', () => redesenhar());

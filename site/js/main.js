@@ -8,7 +8,7 @@ const codigo = (new URLSearchParams(location.search).get('s') || '').toUpperCase
 
 function falha(e) {
   console.error(e);
-  raiz.innerHTML = '<div class="carregando-tela">Não deu para abrir o jogo. Recarregue a página.</div>';
+  raiz.innerHTML = '<div class="tw-min-h-screen tw-flex tw-items-center tw-justify-center tw-text-[28px] tw-opacity-[.85] tw-text-center tw-p-5">Não deu para abrir o jogo. Recarregue a página.</div>';
 }
 
 function abrirCelular(c) {

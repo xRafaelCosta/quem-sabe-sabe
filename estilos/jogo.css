@@ -16,7 +16,6 @@ body { background: radial-gradient(ellipse at 50% 0%, #5a23a8 0%, #2a0f5e 45%, #
 button { font: inherit; cursor: pointer; color: inherit; }
 button:focus-visible { outline: 4px solid var(--ouro); outline-offset: 3px; }
 
-.carregando-tela { min-height: 100vh; display: flex; align-items: center; justify-content: center; font-size: 28px; opacity: .85; text-align: center; padding: 20px; }
 
 /* ---------- logo ---------- */
 .logo { display: inline-flex; flex-direction: column; align-items: center; line-height: .92; font-family: var(--fonte-forte); font-weight: 900; text-transform: uppercase; transform: rotate(-3deg); letter-spacing: .01em; }
