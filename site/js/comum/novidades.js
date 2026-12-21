@@ -4,6 +4,18 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-21d',
+    titulo: 'Visual mais bonito e organizado',
+    secoes: [
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Melhoria de aparência: tela inicial, sala de espera na TV, celular e modo computador ficaram mais bonitos, organizados e fáceis de ler',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-21c',
     titulo: 'Ajustes no celular e no computador',
     secoes: [
