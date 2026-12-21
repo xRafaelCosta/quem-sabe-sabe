@@ -1374,8 +1374,8 @@ body.modo-celular {
 .cel-topo {
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 10px 14px;
+  gap: 8px;
+  padding: 6px 12px;
   background: rgba(0,0,0,.35);
   position: sticky;
   top: 0;
@@ -1427,14 +1427,15 @@ body.modo-celular {
 }
 
 .escolher h2, .config h2 {
-  margin: 4px 0 10px;
-  font-size: 20px;
+  margin: 2px 0 8px;
+  font-size: 18px;
 }
 
 .op-personagem {
+  min-width: 0;
   background: none;
   border: 0;
-  padding: 4px;
+  padding: 3px 2px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1443,9 +1444,11 @@ body.modo-celular {
 }
 
 .op-personagem span {
+  max-width: 100%;
   font-size: 11px;
   line-height: 1.15;
   text-align: center;
+  overflow-wrap: anywhere;
 }
 
 .op-personagem.meu {
@@ -1475,11 +1478,11 @@ body.modo-celular {
 
 .config {
   background: rgba(0,0,0,.25);
-  border-radius: 18px;
-  padding: 14px;
+  border-radius: 16px;
+  padding: 10px 12px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 8px;
 }
 
 .config h3 {
@@ -1490,18 +1493,22 @@ body.modo-celular {
 
 .pacotes {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8px;
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+  gap: 6px;
 }
 
 .pacote {
   background: rgba(255,255,255,.12);
   border: 2px solid transparent;
-  border-radius: 14px;
-  padding: 10px;
+  border-radius: 12px;
+  padding: 6px 8px;
+  font-size: 15px;
+  line-height: 1.2;
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
+  text-align: center;
 }
 
 .pacote small {
@@ -11651,10 +11658,6 @@ body.digitando .reacoes-cel {
   gap: 10px;
 }
 
-.\[gap\:10px_6px\] {
-  gap: 10px 6px;
-}
-
 .\[gap\:110px\] {
   gap: 110px;
 }
@@ -11739,6 +11742,10 @@ body.digitando .reacoes-cel {
   gap: 8px 22px;
 }
 
+.\[gap\:8px_4px\] {
+  gap: 8px 4px;
+}
+
 .\[gap\:min\(2vw\2c 8\.8px\)\] {
   gap: min(2vw, 8.8px);
 }
@@ -11769,6 +11776,10 @@ body.digitando .reacoes-cel {
 
 .\[grid-template-columns\:repeat\(4\2c _1fr\)\] {
   grid-template-columns: repeat(4, 1fr);
+}
+
+.\[grid-template-columns\:repeat\(auto-fill\2c minmax\(64px\2c 1fr\)\)\] {
+  grid-template-columns: repeat(auto-fill,minmax(64px,1fr));
 }
 
 .\[grid-template-rows\:1fr_1fr\] {

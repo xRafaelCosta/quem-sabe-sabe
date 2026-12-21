@@ -248,7 +248,7 @@ body.modo-celular { min-height: 100dvh; font-size: 17px; }
 .sala-info b { color: var(--ouro); letter-spacing: .15em; }
 
 .cel-jogo { display: flex; flex-direction: column; min-height: 100dvh; }
-.cel-topo { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: rgba(0,0,0,.35); position: sticky; top: 0; z-index: 3; }
+.cel-topo { display: flex; align-items: center; gap: 8px; padding: 6px 12px; background: rgba(0,0,0,.35); position: sticky; top: 0; z-index: 3; }
 .cel-topo .avatar { border-width: 2px; }
 .cel-corpo { flex: 1; padding: 14px; display: flex; flex-direction: column; gap: 14px; }
 
@@ -257,17 +257,17 @@ body.modo-celular { min-height: 100dvh; font-size: 17px; }
 .aviso-cel { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; font-size: 22px; font-weight: 700; padding: 20px; min-height: 50vh; }
 .olho { font-size: 70px; }
 
-.escolher h2, .config h2 { margin: 4px 0 10px; font-size: 20px; }
-.op-personagem { background: none; border: 0; padding: 4px; display: flex; flex-direction: column; align-items: center; gap: 4px; border-radius: 14px; }
-.op-personagem span { font-size: 11px; line-height: 1.15; text-align: center; }
+.escolher h2, .config h2 { margin: 2px 0 8px; font-size: 18px; }
+.op-personagem { min-width: 0; background: none; border: 0; padding: 3px 2px; display: flex; flex-direction: column; align-items: center; gap: 4px; border-radius: 14px; }
+.op-personagem span { max-width: 100%; font-size: 11px; line-height: 1.15; text-align: center; overflow-wrap: anywhere; }
 .op-personagem.meu { background: rgba(255,210,63,.3); }
 .op-personagem:disabled { opacity: .25; }
 .meu-perfil { display: flex; align-items: center; gap: 16px; background: rgba(0,0,0,.25); border-radius: 18px; padding: 12px; }
 .meu-perfil .perfil-info { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; font-size: 20px; }
-.config { background: rgba(0,0,0,.25); border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 12px; }
+.config { background: rgba(0,0,0,.25); border-radius: 16px; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; }
 .config h3 { margin: 6px 0 0; font-size: 16px; opacity: .85; }
-.pacotes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.pacote { background: rgba(255,255,255,.12); border: 2px solid transparent; border-radius: 14px; padding: 10px; display: flex; flex-direction: column; align-items: center; }
+.pacotes { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 6px; }
+.pacote { background: rgba(255,255,255,.12); border: 2px solid transparent; border-radius: 12px; padding: 6px 8px; font-size: 15px; line-height: 1.2; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
 .pacote small { opacity: .75; }
 .pacote.sel, .segmentos .sel, .tema.sel { background: var(--ouro); color: #3a2400; }
 .lista-rodadas { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }

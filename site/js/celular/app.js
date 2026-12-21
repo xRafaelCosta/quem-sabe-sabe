@@ -103,13 +103,13 @@ function EscolherPersonagem({ v }) {
   const livres = new Set(v.livres ?? []);
   return html`<div class="escolher">
     <h2>Escolha seu personagem</h2>
-    <div class="tw-grid [grid-template-columns:repeat(4,_1fr)] [gap:10px_6px]">
+    <div class="tw-grid [grid-template-columns:repeat(auto-fill,minmax(64px,1fr))] [gap:8px_4px]">
       ${PERSONAGENS.map((p) => {
         const meu = v.eu.personagem === p.id;
         const pode = livres.has(p.id) || meu;
         return html`<button class=${`op-personagem ${meu ? 'meu' : ''}`} disabled=${!pode}
             onClick=${() => { vibrar(); acao('personagem', { personagem: p.id }); }}>
-          <${Avatar} id=${p.id} tamanho="17vw" />
+          <${Avatar} id=${p.id} tamanho="min(15vw, 60px)" />
           <span>${p.nome}</span>
         </button>`;
       })}
@@ -1769,7 +1769,7 @@ function Jogo({ v }) {
   const mostraPos = v.eu?.posicao && v.eu.total > 1 && !suspense && !['lobby', 'podio'].includes(v.fase);
   return html`<div class="cel-jogo" style=${coresQuadro(quadroDoCelular(v))}>
     <header class="cel-topo">
-      <${Avatar} id=${v.eu?.personagem} tamanho="11vw" />
+      <${Avatar} id=${v.eu?.personagem} tamanho="min(10vw, 40px)" />
       <span class="[flex:1] tw-font-extrabold [font-size:18px] tw-overflow-hidden tw-text-ellipsis tw-whitespace-nowrap">${v.eu?.nome}${v.souDiretor ? ' 👑' : ''}</span>
       <b class="[color:var(--ouro)] [font-size:20px]">${v.secreto ? html`<span title="Placar secreto até o pódio">🔒</span>` : pontos(ptsTopo)}${mostraPos ? html`<small class="[margin-left:8px] [padding:1px_8px] [border-radius:999px] [background:rgba(255,255,255,.15)] [color:#fff] [font-size:15px]">${ordinal(v.eu.posicao)}</small>` : ''}</b>
       ${v.fase !== 'lobby' && !v.pc ? html`<button class="cel-onde" title=${v.longe ? 'Estou longe da TV' : 'Estou vendo a TV'}
