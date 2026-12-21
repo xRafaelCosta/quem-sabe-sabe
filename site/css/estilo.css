@@ -4223,10 +4223,11 @@ body.modo-celular {
 
   .pc-lobby .lobby-cel {
     display: grid;
-    grid-template-columns: minmax(300px, 400px) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
     grid-auto-rows: min-content;
-    gap: 14px 28px;
+    gap: 14px 40px;
     align-items: start;
+    padding: 0 clamp(8px, 2vw, 40px);
   }
 
   .pc-lobby .lobby-cel > * {
@@ -4241,13 +4242,32 @@ body.modo-celular {
   .pc-lobby .lobby-cel > .comecar {
     grid-column: 1 / -1;
     justify-self: center;
-    width: min(460px, 100%);
+    width: min(560px, 100%);
+    align-self: end;
+  }
+
+  .pc-lobby .lobby-cel > .config {
+    align-self: stretch;
   }
 
   .pc-lobby .lista-rodadas {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(430px, 1fr));
     gap: 8px 12px;
+  }
+}
+
+/* telas grandes: o lobby do computador cresce junto, para nao sobrar tela vazia */
+
+@media (min-width: 1400px) and (min-height: 820px) {
+  .pc-lobby .lobby-cel {
+    zoom: 1.15;
+  }
+}
+
+@media (min-width: 1800px) and (min-height: 980px) {
+  .pc-lobby .lobby-cel {
+    zoom: 1.3;
   }
 }
 
