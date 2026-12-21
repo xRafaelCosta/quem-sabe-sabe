@@ -153,7 +153,7 @@ function Configurar({ cfg, n = 99 }) {
       : '🎲 As rodadas são sorteadas. Toque de novo na partida para sortear outras.'}</p>` : ''}
     <ol class="lista-rodadas">${cfg.rodadas.map((r, i) => html`<li class=${aberto ? 'editando' : ''}>
       ${aberto ? html`<select value=${r.tipo} onChange=${(e) => mudarRodada(i, { tipo: e.target.value, perguntas: qtdPadrao(e.target.value, n) })}>
-          ${Object.entries(RODADAS).map(([k, d]) => html`<option value=${k} disabled=${(k === 'impostor' || k === 'quemescreveu' || k === 'cassino') && n < MIN_JOGADORES[k] && r.tipo !== k}>${d.nome}${(k === 'impostor' || k === 'quemescreveu' || k === 'cassino') && n < MIN_JOGADORES[k] ? ` (precisa de ${MIN_JOGADORES[k]} jogadores)` : ''}</option>`)}
+          ${Object.entries(RODADAS).map(([k, d]) => html`<option value=${k} disabled=${(k === 'impostor' || k === 'quemescreveu' || k === 'cassino') && n < MIN_JOGADORES[k] && r.tipo !== k}>${d.nome}${(k === 'impostor' || k === 'quemescreveu' || k === 'cassino') && n < MIN_JOGADORES[k] ? ` · ${MIN_JOGADORES[k]}+` : ''}</option>`)}
         </select>
         <${Passo} valor=${r.perguntas} min=${limitesQtd(r.tipo).min} max=${limitesQtd(r.tipo).max}
           aoMudar=${(n) => mudarRodada(i, { ...r, perguntas: n })} />
@@ -194,7 +194,7 @@ function Lobby({ v }) {
     setTrocar(false);
     if (v.eu.personagem) precarregar([srcPersonagem(v.eu.personagem, 'acertou'), srcPersonagem(v.eu.personagem, 'errou')]);
   }, [v.eu.personagem]);
-  return html`<div class="tw-flex tw-flex-col [gap:16px]">
+  return html`<div class="lobby-cel tw-flex tw-flex-col [gap:16px]">
     ${escolher ? html`<${EscolherPersonagem} v=${v} />` : html`<div class="meu-perfil">
       <${Avatar} id=${v.eu.personagem} tamanho="24vw" />
       <div class="perfil-info"><b>${personagem(v.eu.personagem)?.nome}</b><button class="botao fino" onClick=${() => setTrocar(true)}>Trocar</button></div>
