@@ -1596,34 +1596,104 @@ body.modo-celular {
   color: #3a2400;
 }
 
+/* lista de rodadas: cada rodada é um cartão com número em bolinha; ao personalizar, uma grade fixa
+   (número | caixa de seleção | − n +) com o requisito e as setas na linha de baixo */
+
 .lista-rodadas {
-  margin: 0;
-  padding-left: 22px;
+  counter-reset: rod;
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
 .lista-rodadas li {
-  padding-left: 4px;
+  counter-increment: rod;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 14px;
+  background: rgba(255,255,255,.07);
 }
 
-.lista-rodadas li > span:first-child {
+.lista-rodadas li::before {
+  content: counter(rod);
+  flex: none;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--ouro);
+  color: #3a2400;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.lista-rodadas li:not(.editando) > span:first-of-type {
+  flex: 1;
+  min-width: 0;
   font-weight: 700;
-  margin-right: 8px;
 }
 
-.lista-rodadas select {
-  font-size: 15px;
-  padding: 6px 30px 6px 10px;
-  max-width: 46%;
+.lista-rodadas li > small {
+  opacity: .75;
+  white-space: nowrap;
+}
+
+.lista-rodadas li.editando {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr) auto;
+  grid-template-areas: "n sel passo" "n lab mov";
+  gap: 6px 10px;
+  align-items: center;
+}
+
+.lista-rodadas li.editando::before {
+  grid-area: n;
+  align-self: start;
+  margin-top: 4px;
+}
+
+.lista-rodadas li.editando select {
+  grid-area: sel;
+  width: 100%;
+  min-width: 0;
+  font-size: 14px;
+  padding: 7px 26px 7px 10px;
+  background-position: right 9px center;
+}
+
+.lista-rodadas li.editando .passo {
+  grid-area: passo;
+  justify-self: end;
+}
+
+.lista-rodadas li.editando > small {
+  grid-area: lab;
+  white-space: normal;
+  font-size: 12.5px;
+  line-height: 1.25;
+}
+
+.lista-rodadas li.editando .mover {
+  grid-area: mov;
+  justify-self: end;
+}
+
+.passo b {
+  min-width: 26px;
+  text-align: center;
 }
 
 .passo {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  margin: 0 6px;
+  gap: 4px;
+  margin: 0;
 }
 
 .passo button, .mover button {
@@ -4762,7 +4832,7 @@ body.modo-celular {
 
 .alterna-mini {
   align-self: center;
-  margin: 4px 0;
+  margin: 6px 0 8px;
   opacity: .75;
 }
 

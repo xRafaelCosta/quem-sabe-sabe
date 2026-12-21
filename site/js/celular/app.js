@@ -151,7 +151,7 @@ function Configurar({ cfg, n = 99 }) {
     ${cfg.pacote !== 'personalizado' && !aberto ? html`<p class="[margin:0] [font-size:15px] [opacity:.8] tw-text-center">${PACOTES[cfg.pacote]?.rodadas
       ? '📷 Fotos de lugares do Brasil e do mundo: escolha entre quatro lugares onde a foto foi tirada.'
       : '🎲 As rodadas são sorteadas. Toque de novo na partida para sortear outras.'}</p>` : ''}
-    <ol class="lista-rodadas">${cfg.rodadas.map((r, i) => html`<li>
+    <ol class="lista-rodadas">${cfg.rodadas.map((r, i) => html`<li class=${aberto ? 'editando' : ''}>
       ${aberto ? html`<select value=${r.tipo} onChange=${(e) => mudarRodada(i, { tipo: e.target.value, perguntas: qtdPadrao(e.target.value, n) })}>
           ${Object.entries(RODADAS).map(([k, d]) => html`<option value=${k} disabled=${(k === 'impostor' || k === 'quemescreveu' || k === 'cassino') && n < MIN_JOGADORES[k] && r.tipo !== k}>${d.nome}${(k === 'impostor' || k === 'quemescreveu' || k === 'cassino') && n < MIN_JOGADORES[k] ? ` (precisa de ${MIN_JOGADORES[k]} jogadores)` : ''}</option>`)}
         </select>
