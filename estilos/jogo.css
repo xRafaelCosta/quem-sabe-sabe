@@ -16,6 +16,27 @@ body { background: radial-gradient(ellipse at 50% 0%, #5a23a8 0%, #2a0f5e 45%, #
 button { font: inherit; cursor: pointer; color: inherit; }
 button:focus-visible { outline: 4px solid var(--ouro); outline-offset: 3px; }
 
+/* ---------- rolagens e caixas de seleção no tema do jogo ---------- */
+:root { accent-color: var(--ouro); }
+* { scrollbar-width: thin; scrollbar-color: var(--ouro) rgba(255,255,255,.12); }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: rgba(255,255,255,.1); border-radius: 10px; }
+::-webkit-scrollbar-thumb { background: var(--ouro); border-radius: 10px; border: 2px solid rgba(27,10,60,.9); }
+::-webkit-scrollbar-thumb:hover { background: #ffe27a; }
+::-webkit-scrollbar-corner { background: transparent; }
+select {
+  color-scheme: dark;
+  -webkit-appearance: none; appearance: none; font: inherit; font-weight: 700; color: #fff; cursor: pointer;
+  padding: 7px 32px 7px 12px; border-radius: 12px; border: 2px solid rgba(255, 214, 0, .55);
+  background: #2b1066 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1.5 1.5 7 7l5.5-5.5' fill='none' stroke='%23ffd23f' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 11px center / 13px;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, .35);
+}
+select:hover { border-color: var(--ouro); }
+select:focus-visible { outline: 3px solid var(--ouro); outline-offset: 2px; }
+select:disabled { opacity: .5; cursor: default; }
+option { background: #1b0a3c; color: #fff; font-weight: 600; }
+option:checked { background: #4b1d8f; color: var(--ouro); }
+
 
 /* ---------- logo ---------- */
 .logo { display: inline-flex; flex-direction: column; align-items: center; line-height: .92; font-family: var(--fonte-forte); font-weight: 900; text-transform: uppercase; transform: rotate(-3deg); letter-spacing: .01em; }
@@ -273,7 +294,7 @@ body.modo-celular { min-height: 100dvh; font-size: 17px; }
 .lista-rodadas { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }
 .lista-rodadas li { padding-left: 4px; }
 .lista-rodadas li > span:first-child { font-weight: 700; margin-right: 8px; }
-.lista-rodadas select { font: inherit; font-size: 15px; padding: 6px; border-radius: 10px; max-width: 46%; }
+.lista-rodadas select { font-size: 15px; padding: 6px 30px 6px 10px; max-width: 46%; }
 .passo { display: inline-flex; align-items: center; gap: 6px; margin: 0 6px; }
 .passo button, .mover button { width: 34px; height: 34px; border: 0; border-radius: 10px; background: rgba(255,255,255,.15); font-weight: 900; }
 .passo button:disabled, .mover button:disabled { opacity: .3; }
