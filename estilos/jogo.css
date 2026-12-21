@@ -115,16 +115,25 @@ body.modo-tv { overflow: hidden; }
 /* lobby */
 .lobby { display: grid; grid-template-columns: 620px 1fr; gap: 56px; height: 100%; }
 .lobby-instrucao { text-align: center; font-size: 30px; line-height: 1.4; margin: 0; }
-.lobby-instrucao .codigo { color: var(--ouro); font-size: 46px; letter-spacing: .14em; }
-.lobby-dir { display: flex; flex-direction: column; gap: 22px; min-height: 0; padding-top: 18px; padding-right: 380px; /* canto do Zé */ }
-.lobby-dir h2 { margin: 0; font-size: 44px; }
-.lobby-dir h2 small { font-size: 28px; opacity: .7; font-weight: 400; margin-left: 12px; }
+.lobby-esq { display: flex; flex-direction: column; align-items: center; gap: 22px; }
+.lobby-instrucao .codigo { display: inline-block; margin-top: 8px; padding: .02em .45em .02em .6em; border-radius: 16px; background: rgba(0,0,0,.45); border: 3px solid var(--ouro); color: var(--ouro); font-size: 58px; letter-spacing: .16em; line-height: 1.25; }
+.lobby-dir { display: flex; flex-direction: column; gap: 22px; min-height: 0; padding-top: 18px; padding-right: 380px; /* canto do Zé */ padding-bottom: 6px; }
+.lobby-dir h2 { align-self: flex-start; margin: 0; padding: 4px 28px 8px; font-size: 44px; border-radius: 999px; background: rgba(10,4,28,.55); backdrop-filter: blur(4px); }
+.lobby-dir h2 small { font-size: 28px; opacity: .75; font-weight: 400; margin-left: 12px; }
+/* os jogadores ficam no centro do palco, centralizados e maiores quando são poucos */
+.lobby-jogadores { flex: 1; min-height: 0; display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 22px 34px; }
+.lobby-jogadores .cartao-jogador { max-width: 230px; }
+.lobby-jogadores.cheio { gap: 12px 24px; }
+.lobby-jogadores.cheio .cartao-jogador .nome { font-size: 24px; }
+.lobby-jogadores.lotado { gap: 6px 18px; }
+.lobby-jogadores.lotado .cartao-jogador { gap: 4px; }
+.lobby-jogadores.lotado .cartao-jogador .nome { font-size: 22px; }
 .cartao-jogador { position: relative; display: flex; flex-direction: column; align-items: center; gap: 8px; animation: surgir .35s ease-out; }
 .cartao-jogador .nome { font-size: 28px; font-weight: 700; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .cartao-jogador.fora { opacity: .4; }
 .coroa { position: absolute; top: -18px; right: 50px; font-style: normal; font-size: 40px; }
-.vazio { grid-column: 1 / -1; opacity: .7; font-size: 32px; }
-.painel-config { background: rgba(0,0,0,.3); border-radius: 24px; padding: 22px 28px; }
+.vazio { grid-column: 1 / -1; width: 100%; text-align: center; opacity: .8; font-size: 38px; text-shadow: 0 3px 10px rgba(0,0,0,.6); }
+.painel-config { background: rgba(10,4,28,.62); backdrop-filter: blur(6px); border: 2px solid rgba(255,214,0,.3); border-radius: 24px; padding: 22px 28px; box-shadow: 0 12px 30px rgba(0,0,0,.4); }
 .painel-config h3 { margin: 0 0 12px; color: var(--ouro); font-size: 32px; }
 .painel-config p { margin: 14px 0 0; font-size: 26px; }
 

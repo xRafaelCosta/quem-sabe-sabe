@@ -246,9 +246,9 @@ function Lobby() {
   const cfg = partida.config;
   const pacote = PACOTES[cfg.pacote];
   // sala cheia: os personagens encolhem para caber as quatro fileiras
-  const tam = jogadores.length <= 8 ? 128 : jogadores.length <= 12 ? 100 : 76;
+  const tam = jogadores.length <= 4 ? 168 : jogadores.length <= 8 ? 132 : jogadores.length <= 12 ? 100 : 76;
   return html`<div class="lobby">
-    <div class="tw-flex tw-flex-col tw-items-center [gap:30px]">
+    <div class="lobby-esq">
       <${Logo} classe="grande" />
       <${QR} grande />
       <p class="lobby-instrucao">Aponte a câmera do celular para o código<br />
@@ -259,7 +259,7 @@ function Lobby() {
     </div>
     <div class="lobby-dir">
       <h2>Jogadores <small>${jogadores.length} de ${MAX_JOGADORES}</small></h2>
-      <div class="tw-grid [grid-template-columns:repeat(4,_1fr)] [gap:12px_18px] [align-content:start] [flex:1]">
+      <div class=${`lobby-jogadores ${jogadores.length > 12 ? 'lotado' : jogadores.length > 8 ? 'cheio' : ''}`}>
         ${jogadores.map((j, k) => html`<div class=${`cartao-jogador ${movimento(j.personagem)} ${j.conectado ? '' : 'fora'}`} key=${j.id} style=${defasagem(k)} data-jogador=${j.id}>
           <i class="foco-chegada"></i>
           <${Avatar} id=${j.personagem} tamanho=${`${tam}px`} figura />
