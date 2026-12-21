@@ -511,7 +511,7 @@ function TintaCel({ m, mandar }) {
   };
   if (enviado) return html`<div class="aviso-cel olhe"><div class="olho">🎨</div><b>Enviado!</b>Aguarde os outros…</div>`;
   return html`<div class="tw-flex tw-flex-col [gap:12px] tw-text-center [font-size:20px]">
-    ${m.palavra ? html`<div class="[font-size:15vw] tw-font-black [letter-spacing:2px] [padding:4vh_0] [text-shadow:0_3px_0_rgba(0,_0,_0,_.55)] [-webkit-text-stroke:2px_rgba(0,_0,_0,_.45)]" style=${`color:${m.palavra.css}`}>${m.palavra.texto}</div>` : html`<p class="[margin:0] tw-text-center [font-size:18px] [opacity:.85]">Olhe a TV: qual é a cor da tinta?</p>`}
+    ${m.palavra ? html`<div class="[font-size:min(15vw,66px)] tw-font-black [letter-spacing:2px] [padding:4vh_0] [text-shadow:0_3px_0_rgba(0,_0,_0,_.55)] [-webkit-text-stroke:2px_rgba(0,_0,_0,_.45)]" style=${`color:${m.palavra.css}`}>${m.palavra.texto}</div>` : html`<p class="[margin:0] tw-text-center [font-size:18px] [opacity:.85]">Olhe a TV: qual é a cor da tinta?</p>`}
     <b>Toque na cor da tinta:</b>
     <div class="rel-cel-cores">${m.opcoes.map((o, i) => html`<button key=${o.id} style=${`background:${o.css}`} onClick=${() => tocar(i)}>${o.nome}</button>`)}</div>
   </div>`;
@@ -1078,14 +1078,14 @@ function RabiscoCel({ v }) {
   useEffect(() => { setTxt(''); ref.current?.focus(); }, [p.n, p.meusChutes?.length]);
   if (p.souDesenhista) {
     return html`<${Prancheta} key=${`${p.n}-${p.palavra}`} palavra=${p.palavra} aoAcao=${(dados) => acao('rabisco', { dados })} />
-      <div class="tw-flex tw-flex-col tw-items-center [gap:2vw] [margin-top:2vw]">
+      <div class="tw-flex tw-flex-col tw-items-center [gap:min(2vw,8.8px)] [margin-top:min(2vw,8.8px)]">
         ${p.podeTrocar ? html`<button class="botao fino" onClick=${() => { if (acao('trocarPalavra')) vibrar(20); }}>🔄 Trocar a palavra (1 vez)</button>` : ''}
         <small>${p.acertaram ? `${p.acertaram} já ${p.acertaram === 1 ? 'acertou' : 'acertaram'}!` : 'Não escreva letras: só desenho!'}</small>
       </div>`;
   }
-  const quem = p.desenhista ? html`<div class="tw-flex tw-items-center tw-justify-center [gap:3vw] [font-size:4.6vw] [margin-bottom:2vw]"><${Avatar} id=${p.desenhista.personagem} tamanho="12vw" /><span><b>${p.desenhista.nome}</b> está desenhando</span></div>` : '';
+  const quem = p.desenhista ? html`<div class="tw-flex tw-items-center tw-justify-center [gap:min(3vw,13.2px)] [font-size:min(4.6vw,20.2px)] [margin-bottom:min(2vw,8.8px)]"><${Avatar} id=${p.desenhista.personagem} tamanho="12vw" /><span><b>${p.desenhista.nome}</b> está desenhando</span></div>` : '';
   const desenho = p.tracos ? html`<div class="rabisco-cel-quadro"><${QuadroDesenho} key=${p.n} tracos=${p.tracos} geracao=${p.geracao} /></div>` : '';
-  const mascara = html`<div class="tw-text-center [font-family:var(--fonte-forte)] [font-size:6.5vw] [letter-spacing:.08em] [white-space:pre-wrap] [margin:2vw_0]">${p.mascara}</div>`;
+  const mascara = html`<div class="tw-text-center [font-family:var(--fonte-forte)] [font-size:min(6.5vw,28.6px)] [letter-spacing:.08em] [white-space:pre-wrap] [margin:min(2vw,8.8px)_0]">${p.mascara}</div>`;
   if (p.acertei) {
     return html`${quem}${desenho}<div class="enviado"><div class="check">✔</div><b>Acertou!</b><small>Quanto mais cedo, mais pontos.</small></div>`;
   }

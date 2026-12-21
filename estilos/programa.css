@@ -572,19 +572,19 @@
 .faixa-resp.desenhou { background: #52b788; border-color: #fff; }
 
 /* celular */
-.lorota-cel, .local-cel { text-align: center; font-size: 6vw; font-weight: 700; margin: 2vw 0 3vw; }
-.lorota-cel b, .local-cel b { display: block; font-family: var(--fonte-forte); font-size: 9vw; color: var(--ouro); line-height: 1.1; }
-.local-cel b { font-size: 7vw; }
-.lorota-form textarea { width: 100%; box-sizing: border-box; font: 700 5vw var(--fonte); padding: 3vw; border-radius: 4vw; border: 0; resize: none; }
-.aviso-erro { color: #fff; background: var(--vermelho); border-radius: 999px; padding: 1.5vw 4vw; font-weight: 800; }
-.lorota-votar { display: flex; flex-direction: column; gap: 2.5vw; }
-.lorota-votar > small { text-align: center; font-size: 4.5vw; }
-.resp.lorota-op-cel { display: flex; align-items: center; gap: 3vw; min-height: 16vw; padding: 2.5vw 4vw; text-align: left; font-size: 4.6vw; line-height: 1.2; background: var(--cor); }
-.resp.lorota-op-cel b { flex: none; font-size: 6vw; }
-.resp.lorota-op-cel small { margin-left: auto; font-size: 3.4vw; opacity: .9; }
+.lorota-cel, .local-cel { text-align: center; font-size: min(6vw, 26.4px); font-weight: 700; margin: min(2vw, 8.8px) 0 min(3vw, 13.2px); }
+.lorota-cel b, .local-cel b { display: block; font-family: var(--fonte-forte); font-size: min(9vw, 39.6px); color: var(--ouro); line-height: 1.1; }
+.local-cel b { font-size: min(7vw, 30.8px); }
+.lorota-form textarea { width: 100%; box-sizing: border-box; font: 700 min(5vw, 22px) var(--fonte); padding: min(3vw, 13.2px); border-radius: min(4vw, 17.6px); border: 0; resize: none; }
+.aviso-erro { color: #fff; background: var(--vermelho); border-radius: 999px; padding: min(1.5vw, 6.6px) min(4vw, 17.6px); font-weight: 800; }
+.lorota-votar { display: flex; flex-direction: column; gap: min(2.5vw, 11px); }
+.lorota-votar > small { text-align: center; font-size: min(4.5vw, 19.8px); }
+.resp.lorota-op-cel { display: flex; align-items: center; gap: min(3vw, 13.2px); min-height: min(16vw, 70.4px); padding: min(2.5vw, 11px) min(4vw, 17.6px); text-align: left; font-size: min(4.6vw, 20.2px); line-height: 1.2; background: var(--cor); }
+.resp.lorota-op-cel b { flex: none; font-size: min(6vw, 26.4px); }
+.resp.lorota-op-cel small { margin-left: auto; font-size: min(3.4vw, 15px); opacity: .9; }
 .resp.lorota-op-cel.minha { opacity: .45; }
-.rabisco-cel-quadro { width: 100%; aspect-ratio: 4 / 3; margin-bottom: 2vw; }
-.rabisco-cel-quadro .rabisco-tv-canvas { border-radius: 4vw; }
+.rabisco-cel-quadro { width: 100%; aspect-ratio: 4 / 3; margin-bottom: min(2vw, 8.8px); }
+.rabisco-cel-quadro .rabisco-tv-canvas { border-radius: min(4vw, 17.6px); }
 
 /* ------------------------------------------------ Onde Fica Isso? */
 .palco[data-quadro="fotos"] .cen-tinta { background: linear-gradient(rgba(11, 61, 46, .55), rgba(3, 24, 18, .9)); }
@@ -603,12 +603,12 @@
 .com-foto .alternativas { grid-template-columns: 1fr; grid-auto-rows: 1fr; gap: 14px; }
 .com-foto .alternativas .alt { min-height: 0; padding: 8px 22px; font-size: 34px; line-height: 1.1; }
 /* celular: a foto acima dos botões (tocar aumenta) e o crédito em letra miúda */
-.foto-cel { position: relative; margin: 0 0 2vw; display: flex; justify-content: center; }
+.foto-cel { position: relative; margin: 0 0 min(2vw, 8.8px); display: flex; justify-content: center; }
 .foto-cel img { display: block; max-width: 100%; max-height: 52vh; border-radius: 3vw; object-fit: contain; }
 .foto-cel.pequena img { max-height: 24vh; }
 .foto-cel figcaption { position: absolute; left: 50%; bottom: 1.2vw; transform: translateX(-50%); max-width: 92%; padding: .4vw 2vw; border-radius: 2vw;
-  background: rgba(0,0,0,.6); font-size: 2.6vw; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.foto-cel.erro { padding: 6vw; border-radius: 3vw; background: rgba(0,0,0,.3); font-weight: 700; }
+  background: rgba(0,0,0,.6); font-size: min(2.6vw, 11.4px); line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.foto-cel.erro { padding: min(6vw, 26.4px); border-radius: min(3vw, 13.2px); background: rgba(0,0,0,.3); font-weight: 700; }
 .emoji-tipo { align-self: center; font-size: 50px; font-weight: 700; opacity: .95; }
 .emoji-tipo b { color: var(--q2, #ffbe0b); }
 .emoji-dica .letras { font-size: 64px; letter-spacing: .14em; font-family: ui-monospace, Consolas, monospace; }

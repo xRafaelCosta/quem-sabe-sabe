@@ -1649,7 +1649,7 @@ body.modo-celular {
   border-radius: 24px;
   background: var(--cor);
   color: #fff;
-  font-size: 20vw;
+  font-size: min(20vw, 88px);
   font-weight: 900;
   min-height: 28vh;
   box-shadow: 0 8px 0 rgba(0,0,0,.35);
@@ -1663,12 +1663,12 @@ body.modo-celular {
 
 .resp.verdadeiro {
   background: var(--verde);
-  font-size: 10vw;
+  font-size: min(10vw, 44px);
 }
 
 .resp.falso {
   background: var(--vermelho);
-  font-size: 10vw;
+  font-size: min(10vw, 44px);
 }
 
 .digitar {
@@ -2201,7 +2201,7 @@ body.modo-celular {
 }
 
 .resp.aposta {
-  font-size: 9vw;
+  font-size: min(9vw, 39.6px);
   min-height: 22vh;
   display: flex;
   flex-direction: column;
@@ -2211,7 +2211,7 @@ body.modo-celular {
 }
 
 .resp.aposta small {
-  font-size: 4.5vw;
+  font-size: min(4.5vw, 19.8px);
   opacity: .9;
 }
 
@@ -3493,7 +3493,7 @@ body.modo-celular {
 }
 
 .resp.ad {
-  font-size: 7vw;
+  font-size: min(7vw, 30.8px);
   line-height: 1.15;
   padding: 12px;
   min-height: 0;
@@ -3521,7 +3521,7 @@ body.modo-celular {
   background: radial-gradient(circle at 38% 30%, #ffd08a, #ff9f1c 40%, #c25e00);
   box-shadow: 0 14px 0 #7a3a00, 0 20px 40px rgba(0,0,0,.45), inset 0 -10px 0 rgba(0,0,0,.18);
   font-family: var(--fonte-forte);
-  font-size: 11vw;
+  font-size: min(11vw, 48.4px);
   text-shadow: 0 4px 0 rgba(0,0,0,.3);
   animation: campainha-chama 1.1s ease-in-out infinite;
 }
@@ -4412,7 +4412,7 @@ body.modo-celular {
 }
 
 .danca-cel .notas b {
-  font-size: 9vw;
+  font-size: min(9vw, 39.6px);
 }
 
 /* ------------------------------------------------------------ mini-games relâmpago (celular) */
@@ -8230,29 +8230,29 @@ body.modo-celular {
 
 .lorota-cel, .local-cel {
   text-align: center;
-  font-size: 6vw;
+  font-size: min(6vw, 26.4px);
   font-weight: 700;
-  margin: 2vw 0 3vw;
+  margin: min(2vw, 8.8px) 0 min(3vw, 13.2px);
 }
 
 .lorota-cel b, .local-cel b {
   display: block;
   font-family: var(--fonte-forte);
-  font-size: 9vw;
+  font-size: min(9vw, 39.6px);
   color: var(--ouro);
   line-height: 1.1;
 }
 
 .local-cel b {
-  font-size: 7vw;
+  font-size: min(7vw, 30.8px);
 }
 
 .lorota-form textarea {
   width: 100%;
   box-sizing: border-box;
-  font: 700 5vw var(--fonte);
-  padding: 3vw;
-  border-radius: 4vw;
+  font: 700 min(5vw, 22px) var(--fonte);
+  padding: min(3vw, 13.2px);
+  border-radius: min(4vw, 17.6px);
   border: 0;
   resize: none;
 }
@@ -8261,41 +8261,41 @@ body.modo-celular {
   color: #fff;
   background: var(--vermelho);
   border-radius: 999px;
-  padding: 1.5vw 4vw;
+  padding: min(1.5vw, 6.6px) min(4vw, 17.6px);
   font-weight: 800;
 }
 
 .lorota-votar {
   display: flex;
   flex-direction: column;
-  gap: 2.5vw;
+  gap: min(2.5vw, 11px);
 }
 
 .lorota-votar > small {
   text-align: center;
-  font-size: 4.5vw;
+  font-size: min(4.5vw, 19.8px);
 }
 
 .resp.lorota-op-cel {
   display: flex;
   align-items: center;
-  gap: 3vw;
-  min-height: 16vw;
-  padding: 2.5vw 4vw;
+  gap: min(3vw, 13.2px);
+  min-height: min(16vw, 70.4px);
+  padding: min(2.5vw, 11px) min(4vw, 17.6px);
   text-align: left;
-  font-size: 4.6vw;
+  font-size: min(4.6vw, 20.2px);
   line-height: 1.2;
   background: var(--cor);
 }
 
 .resp.lorota-op-cel b {
   flex: none;
-  font-size: 6vw;
+  font-size: min(6vw, 26.4px);
 }
 
 .resp.lorota-op-cel small {
   margin-left: auto;
-  font-size: 3.4vw;
+  font-size: min(3.4vw, 15px);
   opacity: .9;
 }
 
@@ -8306,11 +8306,11 @@ body.modo-celular {
 .rabisco-cel-quadro {
   width: 100%;
   aspect-ratio: 4 / 3;
-  margin-bottom: 2vw;
+  margin-bottom: min(2vw, 8.8px);
 }
 
 .rabisco-cel-quadro .rabisco-tv-canvas {
-  border-radius: 4vw;
+  border-radius: min(4vw, 17.6px);
 }
 
 /* ------------------------------------------------ Onde Fica Isso? */
@@ -8416,7 +8416,7 @@ body.modo-celular {
 
 .foto-cel {
   position: relative;
-  margin: 0 0 2vw;
+  margin: 0 0 min(2vw, 8.8px);
   display: flex;
   justify-content: center;
 }
@@ -8443,7 +8443,7 @@ body.modo-celular {
   padding: .4vw 2vw;
   border-radius: 2vw;
   background: rgba(0,0,0,.6);
-  font-size: 2.6vw;
+  font-size: min(2.6vw, 11.4px);
   line-height: 1.2;
   white-space: nowrap;
   overflow: hidden;
@@ -8451,8 +8451,8 @@ body.modo-celular {
 }
 
 .foto-cel.erro {
-  padding: 6vw;
-  border-radius: 3vw;
+  padding: min(6vw, 26.4px);
+  border-radius: min(3vw, 13.2px);
   background: rgba(0,0,0,.3);
   font-weight: 700;
 }
@@ -11014,16 +11014,31 @@ body.modo-celular {
   bottom: 0;
   z-index: 4;
   margin-top: auto;
+  background: #0e0420;
+  background: color-mix(in srgb, var(--q1, #1b0a3c) 30%, #07020f);
+  box-shadow: 0 -10px 14px -6px rgba(0, 0, 0, .55);
 }
 
 .cel-rodape .barra-diretor {
   position: static;
+  padding: 4px 8px calc(6px + env(safe-area-inset-bottom, 0px));
+  background: none;
+}
+
+.cel-rodape .barra-diretor .botao {
+  padding: 8px 6px;
 }
 
 .reacoes-cel {
-  background: rgba(10, 4, 30, .82);
+  background: none;
   border-top: 2px solid rgba(255,255,255,.12);
-  padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 0px));
+  padding: 5px 6px 5px;
+}
+
+/* quem não é o diretor não tem a barra de baixo: a margem do aparelho (notch) fica nas reações */
+
+.cel-rodape > .reacoes-cel:last-child {
+  padding-bottom: calc(5px + env(safe-area-inset-bottom, 0px));
 }
 
 .emotes-cel {
@@ -11113,6 +11128,49 @@ body.digitando .reacoes-cel {
 .botao-dancar:active {
   transform: translateY(3px);
   box-shadow: 0 3px 0 rgba(0,0,0,.3);
+}
+
+/* celulares baixos (com a barra de baixo do diretor sobra pouca tela): botões e margens mais enxutos,
+   para a pergunta e as 4 alternativas caberem sem rolar */
+
+@media (max-width: 700px) and (max-height: 720px) {
+  .cel-corpo {
+    padding: 10px 12px;
+    gap: 10px;
+  }
+
+  .cel-pergunta {
+    padding: 10px 14px;
+    gap: 6px;
+  }
+
+  .botoes-resposta.com-texto {
+    gap: 8px;
+  }
+
+  .botoes-resposta.com-texto .resp {
+    padding: 8px 12px;
+    border-radius: 16px;
+  }
+
+  .botoes-resposta.com-texto .resp b {
+    width: 38px;
+    height: 38px;
+    font-size: 22px;
+  }
+
+  .votar-cel {
+    gap: 8px;
+  }
+
+  .votar-cel .alvos-roubo {
+    gap: 8px;
+  }
+
+  .votar-cel .alvo {
+    padding: 7px 8px;
+    gap: 4px;
+  }
 }
 
 .tw-pointer-events-none {
@@ -11505,10 +11563,6 @@ body.digitando .reacoes-cel {
   font-size: 15px;
 }
 
-.\[font-size\:15vw\] {
-  font-size: 15vw;
-}
-
 .\[font-size\:16px\] {
   font-size: 16px;
 }
@@ -11565,10 +11619,6 @@ body.digitando .reacoes-cel {
   font-size: 38px;
 }
 
-.\[font-size\:4\.6vw\] {
-  font-size: 4.6vw;
-}
-
 .\[font-size\:40px\] {
   font-size: 40px;
 }
@@ -11577,8 +11627,16 @@ body.digitando .reacoes-cel {
   font-size: 56px;
 }
 
-.\[font-size\:6\.5vw\] {
-  font-size: 6.5vw;
+.\[font-size\:min\(15vw\2c 66px\)\] {
+  font-size: min(15vw, 66px);
+}
+
+.\[font-size\:min\(4\.6vw\2c 20\.2px\)\] {
+  font-size: min(4.6vw, 20.2px);
+}
+
+.\[font-size\:min\(6\.5vw\2c 28\.6px\)\] {
+  font-size: min(6.5vw, 28.6px);
 }
 
 .\[font-style\:normal\] {
@@ -11649,20 +11707,12 @@ body.digitando .reacoes-cel {
   gap: 2px;
 }
 
-.\[gap\:2vw\] {
-  gap: 2vw;
-}
-
 .\[gap\:30px\] {
   gap: 30px;
 }
 
 .\[gap\:30px_40px\] {
   gap: 30px 40px;
-}
-
-.\[gap\:3vw\] {
-  gap: 3vw;
 }
 
 .\[gap\:40px\] {
@@ -11687,6 +11737,14 @@ body.digitando .reacoes-cel {
 
 .\[gap\:8px_22px\] {
   gap: 8px 22px;
+}
+
+.\[gap\:min\(2vw\2c 8\.8px\)\] {
+  gap: min(2vw, 8.8px);
+}
+
+.\[gap\:min\(3vw\2c 13\.2px\)\] {
+  gap: min(3vw, 13.2px);
 }
 
 .\[grid-template-columns\:1fr_1fr\] {
@@ -11789,12 +11847,12 @@ body.digitando .reacoes-cel {
   line-height: 1;
 }
 
-.\[margin-bottom\:2vw\] {
-  margin-bottom: 2vw;
-}
-
 .\[margin-bottom\:8px\] {
   margin-bottom: 8px;
+}
+
+.\[margin-bottom\:min\(2vw\2c 8\.8px\)\] {
+  margin-bottom: min(2vw, 8.8px);
 }
 
 .\[margin-left\:-260px\] {
@@ -11813,16 +11871,16 @@ body.digitando .reacoes-cel {
   margin-top: 18px;
 }
 
-.\[margin-top\:2vw\] {
-  margin-top: 2vw;
-}
-
 .\[margin-top\:8px\] {
   margin-top: 8px;
 }
 
 .\[margin-top\:auto\] {
   margin-top: auto;
+}
+
+.\[margin-top\:min\(2vw\2c 8\.8px\)\] {
+  margin-top: min(2vw, 8.8px);
 }
 
 .\[margin\:-8px_0_0\] {
@@ -11841,10 +11899,6 @@ body.digitando .reacoes-cel {
   margin: 10px 4px 8px;
 }
 
-.\[margin\:2vw_0\] {
-  margin: 2vw 0;
-}
-
 .\[margin\:4px_0_12px\] {
   margin: 4px 0 12px;
 }
@@ -11855,6 +11909,10 @@ body.digitando .reacoes-cel {
 
 .\[margin\:8px_0\] {
   margin: 8px 0;
+}
+
+.\[margin\:min\(2vw\2c 8\.8px\)_0\] {
+  margin: min(2vw, 8.8px) 0;
 }
 
 .\[max-height\:720px\] {

@@ -158,9 +158,12 @@
 .leve .faixa-j.esperando.aflito .avatar { animation: aflito .3s linear infinite !important; }
 
 /* ------------------------------------------------ celular: emotes, frases e Dançar */
-.cel-rodape { position: sticky; bottom: 0; z-index: 4; margin-top: auto; }
-.cel-rodape .barra-diretor { position: static; }
-.reacoes-cel { background: rgba(10, 4, 30, .82); border-top: 2px solid rgba(255,255,255,.12); padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 0px)); }
+.cel-rodape { position: sticky; bottom: 0; z-index: 4; margin-top: auto; background: #0e0420; background: color-mix(in srgb, var(--q1, #1b0a3c) 30%, #07020f); box-shadow: 0 -10px 14px -6px rgba(0, 0, 0, .55); }
+.cel-rodape .barra-diretor { position: static; padding: 4px 8px calc(6px + env(safe-area-inset-bottom, 0px)); background: none; }
+.cel-rodape .barra-diretor .botao { padding: 8px 6px; }
+.reacoes-cel { background: none; border-top: 2px solid rgba(255,255,255,.12); padding: 5px 6px 5px; }
+/* quem não é o diretor não tem a barra de baixo: a margem do aparelho (notch) fica nas reações */
+.cel-rodape > .reacoes-cel:last-child { padding-bottom: calc(5px + env(safe-area-inset-bottom, 0px)); }
 .emotes-cel { display: grid; grid-template-columns: repeat(9, 1fr); gap: 3px; }
 .emotes-cel button { min-height: 44px; padding: 0; border: 0; border-radius: 12px; background: rgba(255,255,255,.08); font-size: 25px; line-height: 1; touch-action: manipulation; transition: transform .1s, opacity .2s; }
 .emotes-cel button:active:not(:disabled) { transform: scale(1.3); }
@@ -175,3 +178,15 @@ body.digitando .reacoes-cel { display: none; }
 @keyframes danca-toque { 40% { transform: scale(.95) rotate(-2deg); } }
 .botao-dancar small { font: 700 14px var(--fonte); opacity: .9; }
 .botao-dancar:active { transform: translateY(3px); box-shadow: 0 3px 0 rgba(0,0,0,.3); }
+/* celulares baixos (com a barra de baixo do diretor sobra pouca tela): botões e margens mais enxutos,
+   para a pergunta e as 4 alternativas caberem sem rolar */
+@media (max-width: 700px) and (max-height: 720px) {
+  .cel-corpo { padding: 10px 12px; gap: 10px; }
+  .cel-pergunta { padding: 10px 14px; gap: 6px; }
+  .botoes-resposta.com-texto { gap: 8px; }
+  .botoes-resposta.com-texto .resp { padding: 8px 12px; border-radius: 16px; }
+  .botoes-resposta.com-texto .resp b { width: 38px; height: 38px; font-size: 22px; }
+  .votar-cel { gap: 8px; }
+  .votar-cel .alvos-roubo { gap: 8px; }
+  .votar-cel .alvo { padding: 7px 8px; gap: 4px; }
+}

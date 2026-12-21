@@ -65,7 +65,14 @@ export function precarregar(srcs) {
  * Personagem num disco colorido. `figura`: a arte sai do disco por cima (fica maior e
  * "pula" para fora), usada no palco; sem figura, recorte redondo simples.
  */
-export function Avatar({ id, tamanho = '96px', classe = '', figura = false, humor = null }) {
+// medidas em "vw" são do celular: em tela grande (computador, tablet) ficam no máximo como em um celular grande
+function limitarVw(t) {
+  const m = /^(\d*\.?\d+)vw$/.exec(t);
+  return m ? `min(${t}, ${Math.round(parseFloat(m[1]) * 44) / 10}px)` : t;
+}
+
+export function Avatar({ id, tamanho: tamanhoBruto = '96px', classe = '', figura = false, humor = null }) {
+  const tamanho = limitarVw(tamanhoBruto);
   const p = personagem(id);
   const cor = p?.cor ?? '#5b4b8a';
   if (figura && ARTES.personagens && p) {
