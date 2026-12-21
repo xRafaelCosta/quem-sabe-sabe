@@ -123,7 +123,7 @@ function ZeDesenho({ falando }) {
 }
 
 export function Logo({ classe = '' }) {
-  return html`<div class=${`logo ${classe}`}><span class="logo-1">Quem Sabe,</span><span class="logo-2">Sabe!</span></div>`;
+  return html`<div class=${`logo ${classe}`}><span class="[color:#fff] [text-shadow:0_.06em_0_#c81d4e,_0_.1em_.2em_rgba(0,0,0,.5)]">Quem Sabe,</span><span class="logo-2">Sabe!</span></div>`;
 }
 
 export function pontos(n) {

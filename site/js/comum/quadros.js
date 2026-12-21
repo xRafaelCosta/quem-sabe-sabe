@@ -275,6 +275,6 @@ export function LogoQuadro({ q, mini = false, classe = '' }) {
   }
   return html`<div class=${`logo-quadro lq-${q} ${classe}`} style=${coresQuadro(q)}>
     <${IconeQuadro} q=${q} classe="lq-icone" />
-    <div class="lq-texto">${Q.linhas.map((l, i) => html`<span class=${`lq-linha lq-${i + 1}`}>${l}</span>`)}</div>
+    <div class="tw-flex tw-flex-col tw-items-center">${Q.linhas.map((l, i) => html`<span class=${`lq-linha lq-${i + 1}`}>${l}</span>`)}</div>
   </div>`;
 }

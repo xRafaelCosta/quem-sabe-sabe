@@ -1,0 +1,9 @@
+/* Entrada do Tailwind: o CSS antigo entra como está (ordem igual à do index.html)
+   e as classes utilitárias do Tailwind vêm por último. Gera site/css/estilo.css. */
+@import "./jogo.css";
+@import "./programa.css";
+@import "./mapa.css";
+@import "./rabisco.css";
+@import "./palco.css";
+
+@tailwind utilities;

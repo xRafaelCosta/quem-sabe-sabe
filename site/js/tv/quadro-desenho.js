@@ -31,5 +31,5 @@ export function QuadroDesenho({ tracos, geracao = 0 }) {
     e.feito = pintarIncremental(e.ctx, tracos || [], e.feito);
   });
 
-  return html`<div class="rabisco-tv-moldura"><canvas class="rabisco-tv-canvas" ref=${ref}></canvas></div>`;
+  return html`<div class="[width:100%] [height:100%] tw-flex tw-items-center tw-justify-center"><canvas class="rabisco-tv-canvas" ref=${ref}></canvas></div>`;
 }

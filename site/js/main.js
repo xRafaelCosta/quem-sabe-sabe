@@ -8,7 +8,7 @@ const codigo = (new URLSearchParams(location.search).get('s') || '').toUpperCase
 
 function falha(e) {
   console.error(e);
-  raiz.innerHTML = '<div class="carregando-tela">Não deu para abrir o jogo. Recarregue a página.</div>';
+  raiz.innerHTML = '<div class="tw-min-h-screen tw-flex tw-items-center tw-justify-center tw-text-[28px] tw-opacity-[.85] tw-text-center tw-p-5">Não deu para abrir o jogo. Recarregue a página.</div>';
 }
 
 function abrirCelular(c) {
@@ -130,9 +130,9 @@ function medirQuadros(fim) {
 }
 
 function mostrarInicio() {
-  raiz.innerHTML = `<div class="inicio">
-    <div class="logo grande"><span class="logo-1">Quem Sabe,</span><span class="logo-2">Sabe!</span></div>
-    <p class="inicio-sub">O jogo de perguntas da sala de casa</p>
+  raiz.innerHTML = `<div class="inicio tw-h-screen tw-overflow-y-auto tw-flex tw-flex-col tw-items-center tw-justify-center tw-gap-[clamp(6px,2vh,22px)] tw-text-center tw-p-[clamp(8px,2vh,24px)]">
+    <div class="logo grande"><span class="[color:#fff] [text-shadow:0_.06em_0_#c81d4e,_0_.1em_.2em_rgba(0,0,0,.5)]">Quem Sabe,</span><span class="logo-2">Sabe!</span></div>
+    <p class="inicio-sub tw-m-0 tw-text-[length:clamp(14px,min(2.2vw,3vh),30px)] tw-opacity-[.85]">O jogo de perguntas da sala de casa</p>
     <button id="btn-tv" class="botao grande" autofocus>Abrir o jogo nesta TV</button>
     <button id="btn-cel" class="botao fino">Vou jogar pelo celular ou computador</button>
     <button id="btn-novidades" class="botao fino">✨ Novidades</button>

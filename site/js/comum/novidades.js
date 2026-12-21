@@ -4,6 +4,18 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-21d',
+    titulo: 'Visual mais bonito e organizado',
+    secoes: [
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Melhoria de aparência: tela inicial, sala de espera na TV, celular e modo computador ficaram mais bonitos, organizados e fáceis de ler',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-21c',
     titulo: 'Ajustes no celular e no computador',
     secoes: [
@@ -196,7 +208,7 @@ function dataDaNota(id) {
 function htmlNota(n, nova) {
   const data = dataDaNota(n.id);
   return `<article class="nota-versao${nova ? ' nota-nova' : ''}">
-    <h3>${nova ? '<span class="nota-selo">Novo</span> ' : ''}${escapar(n.titulo)}${data ? ` <span class="nota-data">${data}</span>` : ''}</h3>
+    <h3>${nova ? '<span class="tw-inline-block [padding:.05em_.5em] [border-radius:999px] [background:#ffd600] [color:#2b1066] [font-size:.8em] tw-font-extrabold [vertical-align:middle]">Novo</span> ' : ''}${escapar(n.titulo)}${data ? ` <span class="[font-weight:400] [font-size:.85em] [opacity:.8] tw-whitespace-nowrap">${data}</span>` : ''}</h3>
     ${n.secoes.map((s) => `<section><h4>${escapar(s.titulo)}</h4><ul>${s.itens.map((i) => `<li>${escapar(i)}</li>`).join('')}</ul></section>`).join('')}
   </article>`;
 }

@@ -61,7 +61,7 @@ export function MapaTV({ mapa, certo = null, pinos = [] }) {
         ${t.p.src ? html`<image href=${t.p.src} x=${-r} y=${-2 * r - 8 * u} width=${2 * r} height=${2 * r} clip-path="url(#mapa-rosto)" preserveAspectRatio="xMidYMid slice" />` : null}
         <g transform=${`translate(0 ${t.ty - t.pt.y})`}>
           <rect x=${-t.larg / 2} y=${-13 * u} width=${t.larg} height=${28 * u} rx=${14 * u} fill="#1b1030" opacity=".88" />
-          <text class="mapa-etiqueta" x="0" y=${8 * u} font-size=${21 * u} text-anchor="middle">${t.texto}</text>
+          <text class="[fill:#fff] [font-family:inherit] tw-font-extrabold" x="0" y=${8 * u} font-size=${21 * u} text-anchor="middle">${t.texto}</text>
         </g>
       </g>
     </g>`)}

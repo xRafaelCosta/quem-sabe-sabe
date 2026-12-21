@@ -11,8 +11,6 @@
 /* Celular */
 .mapa-cel { width: 100%; }
 .mapa-cel .mapa-svg { border-radius: 14px; overflow: hidden; box-shadow: 0 4px 14px rgba(0,0,0,.35); }
-.mapa-dica { margin: 10px 4px 8px; text-align: center; font-size: 15px; opacity: .85; }
-.mapa-botoes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .mapa-btn { min-height: 56px; font-size: 18px; font-weight: 800; border: 0; border-radius: 14px; color: #fff; background: #3b82f6; box-shadow: 0 4px 0 rgba(0,0,0,.3); touch-action: manipulation; }
 .mapa-btn:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 2px 0 rgba(0,0,0,.3); }
 .mapa-btn:disabled { opacity: .4; }
@@ -24,7 +22,6 @@
 .mapa-estrela { animation: mapa-cair-estrela .8s cubic-bezier(.3, 1.4, .5, 1) both; }
 .mapa-pino-tv { opacity: 0; animation: mapa-surgir-pino .35s cubic-bezier(.3, 1.5, .5, 1) forwards; }
 .mapa-linha { stroke: #fff; stroke-linecap: round; opacity: 0; animation: mapa-aparecer .4s ease forwards; }
-.mapa-etiqueta { fill: #fff; font-family: inherit; font-weight: 800; }
 @keyframes mapa-cair-estrela { from { transform: translateY(-500px) rotate(-200deg) scale(.4); opacity: 0; } 60% { opacity: 1; } to { transform: none; opacity: 1; } }
 @keyframes mapa-surgir-pino { from { transform: translateY(-30px) scale(.3); opacity: 0; } to { transform: none; opacity: 1; } }
 @keyframes mapa-aparecer { to { opacity: .9; } }
