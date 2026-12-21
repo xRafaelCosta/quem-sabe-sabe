@@ -4,6 +4,18 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-21b',
+    titulo: 'Ajuste no Jogo do Impostor',
+    secoes: [
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'O balão do Zé não cobre mais a lista de votos na revelação do Impostor',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-21',
     titulo: 'Quatro jogos novos e mini-games entre as rodadas',
     secoes: [

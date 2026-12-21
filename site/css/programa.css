@@ -790,6 +790,9 @@
 .imp-veredito.escapou .imp-frase { color: #ff9aa2; }
 .imp-votos { display: flex; flex-direction: column; gap: 6px; width: 100%; }
 .imp-votos.duas { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; }
+/* a lista de votos começa depois do Zé e do balão dele (canto esquerdo) */
+.tela-impostor.f-impostorResultado .imp-resultado { width: 100%; }
+.tela-impostor.f-impostorResultado .imp-votos { width: calc(100% - 390px); margin-left: 390px; }
 .imp-voto { display: grid; grid-template-columns: auto 240px 1fr auto auto; align-items: center; gap: 14px; background: rgba(0, 0, 0, .38); border-radius: 20px; padding: 2px 18px; animation: surgir .35s ease-out backwards; }
 .imp-voto.impostor { background: linear-gradient(90deg, rgba(230, 57, 70, .7), rgba(0, 0, 0, .38)); box-shadow: 0 0 0 4px var(--ouro); }
 .imp-voto .imp-nome { font-size: 30px; }
