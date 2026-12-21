@@ -1684,6 +1684,44 @@ body.modo-celular {
   justify-self: end;
 }
 
+/* tela larga (computador, tablet): painel de personalização com largura limitada e cada rodada numa linha só:
+   número, caixa de seleção, − n +, setas e o requisito como rótulo pequeno, tudo junto */
+
+.config {
+  max-width: 720px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 500px) {
+  .lista-rodadas li.editando {
+    grid-template-columns: 26px minmax(150px, 1fr) auto auto;
+    grid-template-areas: "n sel passo mov" ". lab lab lab";
+    gap: 0 10px;
+  }
+
+  .lista-rodadas li.editando::before {
+    align-self: center;
+    margin-top: 0;
+  }
+
+  .lista-rodadas li.editando .passo {
+    margin-right: 4px;
+  }
+
+  .lista-rodadas li.editando > small {
+    padding-top: 3px;
+    font-size: 12px;
+    opacity: .65;
+  }
+
+  .lista-rodadas li.editando .passo button, .lista-rodadas li.editando .mover button {
+    width: 32px;
+    height: 32px;
+  }
+}
+
 .passo b {
   min-width: 26px;
   text-align: center;
