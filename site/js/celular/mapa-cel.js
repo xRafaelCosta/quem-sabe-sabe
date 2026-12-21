@@ -99,8 +99,8 @@ export function MapaCel({ mapa, aoResponder, aoMarcar }) {
     <${MapaSVG} mapa=${mapa} viewBox=${viewBox} filhos=${filhos} svgRef=${svg}
       style=${`aspect-ratio:${L}/${A}`}
       onPointerDown=${aoPressionar} onPointerMove=${aoMover} onPointerUp=${aoSoltar} onPointerCancel=${() => { arrasto.current = null; }} />
-    <p class="mapa-dica">${enviado ? 'Resposta enviada!' : pino ? (zoom === 1 ? 'Toque de novo para mover o pino.' : 'Arraste para andar pelo mapa; toque para mover o pino.') : 'Toque no mapa para pôr o pino.'}</p>
-    <div class="mapa-botoes">
+    <p class="[margin:10px_4px_8px] tw-text-center [font-size:15px] [opacity:.85]">${enviado ? 'Resposta enviada!' : pino ? (zoom === 1 ? 'Toque de novo para mover o pino.' : 'Arraste para andar pelo mapa; toque para mover o pino.') : 'Toque no mapa para pôr o pino.'}</p>
+    <div class="tw-grid [grid-template-columns:1fr_1fr] [gap:10px]">
       <button class="mapa-btn" disabled=${enviado || zoom > 1} onClick=${aproximar}>🔍 Aproximar</button>
       <button class="mapa-btn" disabled=${enviado || zoom === 1} onClick=${afastar}>Afastar</button>
       <button class="mapa-btn mapa-confirmar" disabled=${!pino || enviado} onClick=${confirmar}>Confirmar</button>

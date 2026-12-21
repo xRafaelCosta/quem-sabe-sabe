@@ -1,7 +1,7 @@
 /** Tailwind v3 de propósito: não usa @layer nativo nem @property, que navegadores
     antigos de TV (Fire TV) podem não entender. */
 module.exports = {
-  prefix: "tw-", // só vira CSS o que for escrito com tw-: palavras soltas do JS (flex, hidden...) não geram nada
+  prefix: "tw-", // (propriedades arbitrárias como [margin:0] não levam prefixo) só vira CSS o que for escrito com tw-: palavras soltas do JS (flex, hidden...) não geram nada
   content: ["./site/**/*.html", "./site/js/**/*.js"],
   corePlugins: { preflight: false }, // o reset do jogo continua sendo o CSS atual
   theme: {

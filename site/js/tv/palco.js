@@ -136,7 +136,7 @@ export function haReacoes(agora = Date.now()) {
 export function CamadaReacoes() {
   const agora = Date.now();
   limpar(agora);
-  return html`<div class="camada-reacoes" aria-hidden="true">
+  return html`<div class="tw-absolute [inset:0] [z-index:70] tw-pointer-events-none tw-overflow-hidden" aria-hidden="true">
     ${emotes.map((e) => html`<div class=${`emote-voo ${e.reserva ? 'reserva' : ''}`} key=${e.k}
         style=${`left:${e.x.toFixed(0)}px;top:${e.y.toFixed(0)}px;--desvio:${e.desvio}px`}>
       <span>${e.emoji}</span>${e.reserva ? html`<small>${e.nome}</small>` : ''}

@@ -97,13 +97,11 @@
 .destaque-figura { position: relative; animation: comemora .8s cubic-bezier(.2, 1.4, .4, 1) .3s 2; }
 .destaque-carimbo { position: relative; margin-top: 10px; padding: 10px 34px; border-radius: 20px; background: var(--rosa); color: #fff; font-family: var(--fonte-forte); font-size: 56px; text-transform: uppercase; white-space: nowrap;
   transform: rotate(-6deg); box-shadow: 0 0 0 6px #fff, 0 10px 0 rgba(0,0,0,.35); animation: carimbo-ok .45s cubic-bezier(.2, 1.6, .4, 1) .35s backwards; }
-.destaque-legenda { position: relative; margin-top: 18px; padding: 4px 22px; border-radius: 999px; background: rgba(0,0,0,.55); font-size: 28px; font-weight: 800; }
 .destaque-confete { position: absolute; left: 50%; top: 52%; }
 .destaque-confete i { position: absolute; width: 14px; height: 22px; border-radius: 3px; opacity: 0; animation: confete-estoura 1.6s cubic-bezier(.2, .8, .4, 1) .25s forwards; }
 @keyframes confete-estoura { 0% { opacity: 1; transform: translate(0, 0) rotate(0); } 55% { opacity: 1; transform: translate(calc(var(--x) * 2.3), var(--y)) rotate(var(--r)); } 100% { opacity: 0; transform: translate(calc(var(--x) * 2.8), calc(var(--y) + 300px)) rotate(calc(var(--r) * 2)); } }
 
 /* ------------------------------------------------ emotes, frases e combo (E01-E03) */
-.camada-reacoes { position: absolute; inset: 0; z-index: 70; pointer-events: none; overflow: hidden; }
 .emote-voo { position: absolute; display: flex; flex-direction: column; align-items: center; transform: translate(-50%, -100%); animation: emote-sobe 2.2s ease-out forwards; }
 .emote-voo span { font-size: 88px; line-height: 1; filter: drop-shadow(0 6px 8px rgba(0,0,0,.45)); }
 .emote-voo small { margin-top: 4px; padding: 2px 12px; border-radius: 999px; background: rgba(0,0,0,.6); font-size: 22px; font-weight: 800; white-space: nowrap; }
@@ -177,4 +175,3 @@ body.digitando .reacoes-cel { display: none; }
 @keyframes danca-toque { 40% { transform: scale(.95) rotate(-2deg); } }
 .botao-dancar small { font: 700 14px var(--fonte); opacity: .9; }
 .botao-dancar:active { transform: translateY(3px); box-shadow: 0 3px 0 rgba(0,0,0,.3); }
-.rabisco-palavra-lendo { display: block; margin: 6px 0; font-family: var(--fonte-forte); font-size: 40px; color: var(--ouro); text-transform: uppercase; }

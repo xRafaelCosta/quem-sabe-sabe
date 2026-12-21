@@ -56,11 +56,6 @@ button:focus-visible {
   letter-spacing: .01em;
 }
 
-.logo-1 {
-  color: #fff;
-  text-shadow: 0 .06em 0 #c81d4e, 0 .1em .2em rgba(0,0,0,.5);
-}
-
 .logo-2 {
   color: var(--ouro);
   font-size: 1.35em;
@@ -445,13 +440,6 @@ body.modo-tv {
   height: 100%;
 }
 
-.lobby-esq {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 30px;
-}
-
 .lobby-instrucao {
   text-align: center;
   font-size: 30px;
@@ -485,14 +473,6 @@ body.modo-tv {
   opacity: .7;
   font-weight: 400;
   margin-left: 12px;
-}
-
-.grade-jogadores {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 12px 18px;
-  align-content: start;
-  flex: 1;
 }
 
 .cartao-jogador {
@@ -546,13 +526,6 @@ body.modo-tv {
 .painel-config p {
   margin: 14px 0 0;
   font-size: 26px;
-}
-
-.chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  font-size: 24px;
 }
 
 /* pergunta */
@@ -772,12 +745,6 @@ body.modo-tv {
   box-shadow: 0 0 0 8px #fff, 0 0 60px 10px rgba(255,255,255,.55);
 }
 
-.vf-opcoes {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 30px;
-}
-
 .vf-op {
   display: flex;
   align-items: center;
@@ -866,15 +833,6 @@ body.modo-tv {
   justify-content: center;
   font-size: 40px;
   flex-shrink: 0;
-}
-
-.pista-texto {
-  flex: 1;
-}
-
-.pista-valor {
-  font-size: 30px;
-  opacity: .7;
 }
 
 .resposta-grande {
@@ -1013,15 +971,6 @@ body.modo-tv {
   width: 104px;
   position: relative;
   transition: opacity .3s, transform .3s;
-}
-
-.faixa-nome {
-  font-size: 24px;
-  font-weight: 700;
-  max-width: calc(var(--tam, 104px) + 28px);
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
 }
 
 .faixa-j.esperando {
@@ -1346,18 +1295,6 @@ body.modo-tv {
   opacity: .8;
 }
 
-.aviso-rede {
-  position: absolute;
-  right: 30px;
-  bottom: 30px;
-  z-index: 21;
-  background: var(--vermelho);
-  border-radius: 16px;
-  padding: 14px 22px;
-  font-size: 26px;
-  font-weight: 700;
-}
-
 /* =================================================================== celular */
 
 body.modo-celular {
@@ -1435,29 +1372,6 @@ body.modo-celular {
   border-width: 2px;
 }
 
-.cel-nome {
-  flex: 1;
-  font-weight: 800;
-  font-size: 18px;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.cel-pts {
-  color: var(--ouro);
-  font-size: 20px;
-}
-
-.cel-pos {
-  margin-left: 8px;
-  padding: 1px 8px;
-  border-radius: 999px;
-  background: rgba(255,255,255,.15);
-  color: #fff;
-  font-size: 15px;
-}
-
 .cel-corpo {
   flex: 1;
   padding: 14px;
@@ -1498,21 +1412,9 @@ body.modo-celular {
   font-size: 70px;
 }
 
-.cel-lobby {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
 .escolher h2, .config h2 {
   margin: 4px 0 10px;
   font-size: 20px;
-}
-
-.grade-personagens {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 10px 6px;
 }
 
 .op-personagem {
@@ -1557,20 +1459,6 @@ body.modo-celular {
   font-size: 20px;
 }
 
-.na-sala {
-  margin: 0;
-  opacity: .8;
-  font-size: 15px;
-}
-
-.aguarde {
-  background: rgba(0,0,0,.25);
-  border-radius: 16px;
-  padding: 18px;
-  text-align: center;
-  font-weight: 700;
-}
-
 .config {
   background: rgba(0,0,0,.25);
   border-radius: 18px;
@@ -1604,13 +1492,6 @@ body.modo-celular {
 
 .pacote small {
   opacity: .75;
-}
-
-.dica-pacote {
-  margin: 0;
-  font-size: 15px;
-  opacity: .8;
-  text-align: center;
 }
 
 .pacote.sel, .segmentos .sel, .tema.sel {
@@ -1764,13 +1645,6 @@ body.modo-celular {
 .resp:active {
   transform: translateY(5px);
   box-shadow: 0 3px 0 rgba(0,0,0,.35);
-}
-
-.botoes-vf {
-  flex: 1;
-  display: grid;
-  grid-template-rows: 1fr 1fr;
-  gap: 16px;
 }
 
 .resp.verdadeiro {
@@ -1927,10 +1801,6 @@ body.modo-celular {
   color: var(--ouro);
 }
 
-.res-certo {
-  font-size: 19px;
-}
-
 .posicao {
   flex: 1;
   display: flex;
@@ -1950,11 +1820,6 @@ body.modo-celular {
   font-size: 26px;
   color: #fff;
   font-family: var(--fonte);
-}
-
-.pos-pts {
-  font-size: 24px;
-  font-weight: 700;
 }
 
 .cel-podio {
@@ -2025,13 +1890,6 @@ body.modo-celular {
   font-size: 30px;
   font-weight: 900;
   pointer-events: none;
-}
-
-.dica-cel {
-  margin: 0;
-  text-align: center;
-  font-size: 18px;
-  opacity: .85;
 }
 
 /* ---------- quadros novos: Pensou Igual, Aposta, Na Berlinda (TV) ---------- */
@@ -2108,43 +1966,9 @@ body.modo-celular {
   font-size: 64px;
 }
 
-.berlinda-selo {
-  font-size: 38px;
-  font-weight: 800;
-  color: var(--qa, var(--ouro));
-}
-
-.pb-luz {
-  position: absolute;
-  left: 50%;
-  top: -60%;
-  width: 520px;
-  height: 180%;
-  margin-left: -260px;
-  pointer-events: none;
-  background: radial-gradient(ellipse at 50% 100%, rgba(255,240,180,.42), transparent 62%);
-  clip-path: polygon(40% 0, 60% 0, 100% 100%, 0 100%);
-}
-
-.faixa-aposta {
-  font-size: 19px;
-  font-weight: 900;
-  color: var(--qa, var(--ouro));
-  white-space: nowrap;
-}
-
 .faixa-pts.perda, .ganho.perda {
   background: var(--vermelho) !important;
   color: #fff;
-}
-
-.painel-berlinda {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  gap: 26px;
-  align-items: end;
-  margin-left: 380px;
-  min-height: 150px;
 }
 
 .pb-lado {
@@ -2185,14 +2009,6 @@ body.modo-celular {
   opacity: .45;
 }
 
-.pb-avatares {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 28px 12px;
-  min-height: 120px;
-  align-items: flex-end;
-}
-
 .pb-j {
   position: relative;
   display: flex;
@@ -2209,12 +2025,6 @@ body.modo-celular {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-}
-
-.pb-vazio {
-  opacity: .55;
-  font-size: 22px;
-  align-self: center;
 }
 
 .pb-centro {
@@ -2285,13 +2095,6 @@ body.modo-celular {
   font-size: 42px;
 }
 
-.grupos-pensou {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 18px;
-}
-
 .grupo {
   position: relative;
   display: flex;
@@ -2311,24 +2114,6 @@ body.modo-celular {
   color: #2a1a00;
   border-color: #fff;
   transform: scale(1.06);
-}
-
-.grupo-n {
-  width: 64px;
-  height: 64px;
-  flex-shrink: 0;
-  border-radius: 50%;
-  background: rgba(0,0,0,.28);
-  color: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 38px;
-  font-weight: 900;
-}
-
-.grupo-nome {
-  font-size: 40px;
 }
 
 .grupo-quem {
@@ -2394,13 +2179,6 @@ body.modo-celular {
   color: var(--ouro);
 }
 
-.apostar-regra {
-  margin: 0;
-  text-align: center;
-  font-size: 16px;
-  opacity: .85;
-}
-
 .botoes-aposta {
   flex: 1;
   display: grid;
@@ -2445,15 +2223,6 @@ body.modo-celular {
 
 .bomba-cel.minha .bomba-aviso {
   animation: pulsa-tensao .8s ease-in-out infinite;
-}
-
-.bomba-pergunta {
-  font-size: 21px;
-  font-weight: 800;
-  background: rgba(255,255,255,.95);
-  color: #24104f;
-  border-radius: 16px;
-  padding: 12px 14px;
 }
 
 .bomba-faixa b {
@@ -2511,12 +2280,6 @@ body.modo-celular {
 
 .duelo-cel p {
   margin: 0;
-}
-
-.duelo-titulo {
-  font-size: 26px;
-  font-weight: 900;
-  color: var(--ouro);
 }
 
 .dupla-cel {
@@ -2602,17 +2365,6 @@ body.modo-celular {
   opacity: .7;
 }
 
-.sorteado-cel {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  font-size: 20px;
-  background: rgba(0,0,0,.25);
-  border-radius: 16px;
-  padding: 10px;
-}
-
 .minha-aposta {
   text-align: center;
   font-size: 17px;
@@ -2632,10 +2384,6 @@ body.modo-celular {
 .berlinda-eu b {
   font-size: 28px;
   color: var(--ouro);
-}
-
-.qtd-obs {
-  opacity: .75;
 }
 
 /* ---------- revelação: a resposta de cada jogador embaixo do personagem ---------- */
@@ -2799,11 +2547,6 @@ body.modo-celular {
   text-shadow: 0 4px 0 rgba(0,0,0,.35);
 }
 
-.pista-quem {
-  flex-shrink: 0;
-  display: flex;
-}
-
 .pista-palpite {
   flex-shrink: 0;
   font-size: 30px;
@@ -2856,15 +2599,6 @@ body.modo-celular {
 .cena-balao {
   position: relative;
   height: 820px;
-}
-
-.balao-ancora {
-  position: absolute;
-  left: 62%;
-  top: 430px;
-  width: 0;
-  height: 0;
-  z-index: 2;
 }
 
 .balao-voo {
@@ -3291,22 +3025,6 @@ body.modo-celular {
   font-size: 48px;
 }
 
-.faixa-bomba {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  font-size: 34px;
-  font-weight: 900;
-}
-
-.trilho {
-  position: relative;
-  flex: 1;
-  height: 34px;
-  border-radius: 999px;
-  background: rgba(255,255,255,.15);
-}
-
 .janela {
   position: absolute;
   top: 0;
@@ -3510,14 +3228,6 @@ body.modo-celular {
   text-align: center;
 }
 
-.pv-resto {
-  font-size: 22px;
-  font-weight: 900;
-  padding: 6px 12px;
-  border-radius: 999px;
-  background: rgba(0,0,0,.45);
-}
-
 /* ------------------------------------------------------------ longe da TV (celular) */
 
 .lobby-longe {
@@ -3700,27 +3410,6 @@ body.modo-celular {
   animation: surgir .35s ease-out both;
 }
 
-.so-assiste {
-  margin: 0;
-  text-align: center;
-  font-weight: 800;
-  opacity: .85;
-}
-
-.res-pergunta {
-  margin: 0;
-  font-size: 15px;
-  opacity: .8;
-}
-
-.res-extra {
-  margin: 0;
-  font-size: 16px;
-  background: rgba(0,0,0,.25);
-  border-radius: 12px;
-  padding: 8px 12px;
-}
-
 .placar-cel h3 {
   margin: 0 0 8px;
   text-align: center;
@@ -3759,11 +3448,6 @@ body.modo-celular {
 
 .placar-cel li.pos3 {
   background: linear-gradient(90deg, rgba(222,140,80,.45), rgba(0,0,0,.3));
-}
-
-.pc-pos {
-  width: 30px;
-  opacity: .85;
 }
 
 .pc-nome {
@@ -4210,16 +3894,6 @@ body.modo-celular {
   text-align: center;
 }
 
-.tema-cel {
-  display: block;
-  text-align: center;
-  font-size: 13px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: .05em;
-  opacity: .75;
-}
-
 .resultado.compacto {
   flex: none;
   gap: 8px;
@@ -4376,12 +4050,6 @@ body.modo-celular {
   margin: 0;
 }
 
-.boom-tit {
-  font-size: 22px;
-  font-weight: 900;
-  color: var(--ouro, #ffd23f);
-}
-
 .boom-meu {
   font-size: 16px;
   font-weight: 800;
@@ -4423,13 +4091,6 @@ body.modo-celular {
 .boom-cod-cel i.vermelho {
   background: #ef476f;
   color: #fff;
-}
-
-.boom-teclado {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  width: 100%;
 }
 
 .boom-fileira small {
@@ -4499,11 +4160,6 @@ body.modo-celular {
   outline: 2px solid var(--ouro, #ffd23f);
 }
 
-.boom-hist-vazio {
-  opacity: .7;
-  font-size: 14px;
-}
-
 .boom-todos {
   display: flex;
   flex-wrap: wrap;
@@ -4566,20 +4222,6 @@ body.modo-celular {
   border-color: var(--ouro, #ffd23f);
 }
 
-.escudo-cel {
-  position: fixed;
-  top: 8px;
-  left: 50%;
-  transform: translateX(-50%);
-  font-size: 13px;
-  font-weight: 800;
-  background: rgba(6,214,160,.9);
-  color: #053;
-  border-radius: 999px;
-  padding: 2px 10px;
-  z-index: 20;
-}
-
 /* Novidades: aviso de atualização (uma vez por versão) e histórico na tela inicial */
 
 .novidades-fundo {
@@ -4638,24 +4280,6 @@ body.modo-celular {
 .novidades-lista::-webkit-scrollbar-thumb {
   background: #ffd600;
   border-radius: 10px;
-}
-
-.nota-data {
-  font-weight: 400;
-  font-size: .85em;
-  opacity: .8;
-  white-space: nowrap;
-}
-
-.nota-selo {
-  display: inline-block;
-  padding: .05em .5em;
-  border-radius: 999px;
-  background: #ffd600;
-  color: #2b1066;
-  font-size: .8em;
-  font-weight: 800;
-  vertical-align: middle;
 }
 
 .nota-nova h3 {
@@ -4811,21 +4435,6 @@ body.modo-celular {
   font-size: 72px;
 }
 
-.rel-cel-dedo {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  align-items: stretch;
-}
-
-.rel-cel-tempo {
-  text-align: center;
-  font-size: 56px;
-  font-weight: 900;
-  color: var(--qa, var(--ouro));
-}
-
 .rel-cel-botao, .rel-cel-segura, .rel-cel-sinal {
   -webkit-touch-callout: none;
   -webkit-user-select: none;
@@ -4947,23 +4556,6 @@ body.modo-celular {
   font-family: inherit;
 }
 
-.rel-cel-tinta {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  text-align: center;
-  font-size: 20px;
-}
-
-.rel-cel-palavra {
-  font-size: 15vw;
-  font-weight: 900;
-  letter-spacing: 2px;
-  padding: 4vh 0;
-  text-shadow: 0 3px 0 rgba(0, 0, 0, .55);
-  -webkit-text-stroke: 2px rgba(0, 0, 0, .45);
-}
-
 .rel-cel-cores {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -4985,14 +4577,6 @@ body.modo-celular {
 .rel-cel-cores button:active {
   transform: translateY(4px);
   box-shadow: 0 2px 0 rgba(0, 0, 0, .35);
-}
-
-.rel-cel-genius {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  text-align: center;
-  font-size: 20px;
 }
 
 .rel-cel-pads {
@@ -5162,14 +4746,6 @@ body.modo-celular {
   text-align: center;
 }
 
-.imp-votar {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  text-align: center;
-  font-size: 22px;
-}
-
 .imp-voto-bt {
   display: flex;
   align-items: center;
@@ -5188,14 +4764,6 @@ body.modo-celular {
 .imp-voto-bt:active {
   background: var(--qa, var(--ouro));
   color: #2b0f54;
-}
-
-.imp-cel-palavras {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-  margin-top: 8px;
-  font-size: 18px;
 }
 
 .imp-cel-cab, .imp-cel-linha {
@@ -5269,17 +4837,6 @@ body.modo-celular {
 
 /* Quem Escreveu? (celular) */
 
-.qe-cel-pergunta {
-  text-align: center;
-  font-size: 22px;
-  font-weight: 800;
-  line-height: 1.2;
-  margin: 8px 0;
-  padding: 10px 14px;
-  border-radius: 16px;
-  background: rgba(255, 255, 255, .14);
-}
-
 .qe-cel-resposta {
   text-align: center;
   margin: 8px 0;
@@ -5316,25 +4873,6 @@ body.modo-celular {
   gap: 14px;
 }
 
-.cas-corpo {
-  flex: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 70px;
-  min-height: 0;
-  padding-left: 380px;
-}
-
-.cas-esq {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 16px;
-  text-align: center;
-  max-width: 900px;
-}
-
 .tela-cassino .apostas-titulo {
   font-size: 84px;
 }
@@ -5361,12 +4899,6 @@ body.modo-celular {
   align-items: center;
   gap: 10px;
   animation: pulsar .5s ease-out;
-}
-
-.cas-pilha {
-  position: relative;
-  width: 210px;
-  height: 190px;
 }
 
 .cas-ficha {
@@ -5470,24 +5002,6 @@ body.modo-celular {
   box-shadow: 0 0 26px 6px rgba(34,197,94,.75);
 }
 
-.cas-botao {
-  position: absolute;
-  top: -10px;
-  left: -6px;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  background: #fff;
-  color: #111;
-  font-style: normal;
-  font-weight: 900;
-  font-size: 22px;
-  display: grid;
-  place-items: center;
-  box-shadow: 0 3px 0 rgba(0,0,0,.4);
-  z-index: 2;
-}
-
 .cas-j .faixa-pts.zero {
   background: rgba(0,0,0,.55);
 }
@@ -5503,40 +5017,6 @@ body.modo-celular {
 }
 
 /* celular: tudo numa coluna, botões grandes com cara de ficha */
-
-.cassino-cel {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.cas-cel-topo {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
-  font-size: 14px;
-  opacity: .95;
-}
-
-.cas-cel-pote {
-  font-size: 20px;
-  color: var(--ouro);
-}
-
-.cas-cel-saldo {
-  font-weight: 700;
-}
-
-.cas-cel-enunciado {
-  background: rgba(0,0,0,.35);
-  border-radius: 14px;
-  padding: 12px 14px;
-  font-size: 20px;
-  font-weight: 700;
-  text-align: center;
-}
 
 .cas-botoes {
   flex: 1;
@@ -6377,15 +5857,6 @@ body.modo-celular {
   font-size: 96px;
 }
 
-.vinheta-nome {
-  font-family: var(--fonte-forte);
-  font-size: 100px;
-  line-height: 1;
-  color: #fff;
-  text-transform: uppercase;
-  text-shadow: 0 8px 0 var(--q1), 0 16px 30px rgba(0, 0, 0, .45);
-}
-
 .vinheta.tipo-corte .logo {
   font-size: 64px;
 }
@@ -6445,12 +5916,6 @@ body.modo-celular {
   height: 100px;
   font-size: 62px;
   filter: none;
-}
-
-.lq-texto {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
 }
 
 .lq-linha {
@@ -6520,24 +5985,12 @@ body.modo-celular {
   gap: 18px;
 }
 
-.topo-rodada {
-  font-size: 24px;
-  text-transform: uppercase;
-  letter-spacing: .06em;
-  opacity: .85;
-}
-
 .topo .logo-quadro.mini {
   background: var(--q1);
   border: 3px solid var(--q2);
   border-radius: 999px;
   padding: 6px 24px 6px 12px;
   box-shadow: 0 4px 0 rgba(0, 0, 0, .3);
-}
-
-.ze-pulo {
-  position: absolute;
-  inset: 0;
 }
 
 /* =================================================================== avatar que sai do disco */
@@ -7795,14 +7248,6 @@ body.modo-celular {
   text-shadow: none;
 }
 
-.ad-cartas {
-  position: relative;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 110px;
-  padding: 0 40px;
-}
-
 .ad-carta {
   position: relative;
   display: flex;
@@ -8042,15 +7487,6 @@ body.modo-celular {
   color: var(--qa);
 }
 
-.roubo-palco {
-  flex: 1;
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 220px;
-}
-
 .roubo-ladrao {
   position: relative;
   display: flex;
@@ -8081,14 +7517,6 @@ body.modo-celular {
   font-weight: 800;
 }
 
-.roubo-alvos {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 30px 40px;
-  max-width: 980px;
-  justify-content: center;
-}
-
 .roubo-alvo {
   position: relative;
   display: flex;
@@ -8102,12 +7530,6 @@ body.modo-celular {
 
 .roubo-alvo .roubo-nome {
   font-size: 26px;
-}
-
-.roubo-pts {
-  font-size: 26px;
-  font-weight: 900;
-  color: var(--ouro);
 }
 
 .roubo-alvo.salvo {
@@ -8308,15 +7730,6 @@ body.modo-celular {
   box-shadow: 0 0 0 8px #fff, 0 0 60px 10px rgba(255,255,255,.55);
 }
 
-.fuja-n {
-  background: rgba(0,0,0,.35);
-  border-radius: 999px;
-  min-width: 64px;
-  padding: 2px 16px;
-  text-align: center;
-  font-size: 40px;
-}
-
 .fuja-selo {
   position: absolute;
   top: -26px;
@@ -8334,14 +7747,6 @@ body.modo-celular {
 
 /* Quem é Mais Provável? */
 
-.provavel-votos {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  width: min(1300px, 100%);
-  align-self: center;
-}
-
 .provavel-linha {
   display: grid;
   grid-template-columns: 140px 260px 1fr;
@@ -8350,12 +7755,6 @@ body.modo-celular {
   animation: alt-entra .45s cubic-bezier(.2, 1.2, .4, 1) backwards;
   animation-delay: calc(.2s + var(--k) * .12s);
   --de: -80px;
-}
-
-.provavel-quem {
-  position: relative;
-  display: flex;
-  justify-content: center;
 }
 
 .provavel-coroa {
@@ -8687,26 +8086,6 @@ body.modo-celular {
   padding-top: 6px;
 }
 
-.rabisco-tv {
-  flex: 1;
-  min-height: 0;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 440px;
-  gap: 28px;
-}
-
-.rabisco-tv-quadro {
-  min-height: 0;
-  display: flex;
-}
-
-.rabisco-tv-lado {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-  min-width: 0;
-}
-
 .rabisco-tv-artista {
   display: flex;
   align-items: center;
@@ -8754,14 +8133,6 @@ body.modo-celular {
   font-size: 52px;
   letter-spacing: .02em;
   animation: carimbo-ok .45s cubic-bezier(.2, 1.4, .4, 1);
-}
-
-.rabisco-tv-chutes {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  min-height: 0;
-  overflow: hidden;
 }
 
 .rabisco-chute {
@@ -8872,11 +8243,6 @@ body.modo-celular {
   resize: none;
 }
 
-.lorota-conta {
-  align-self: flex-end;
-  opacity: .7;
-}
-
 .aviso-erro {
   color: #fff;
   background: var(--vermelho);
@@ -8921,32 +8287,6 @@ body.modo-celular {
 
 .resp.lorota-op-cel.minha {
   opacity: .45;
-}
-
-.rabisco-rodape {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 2vw;
-  margin-top: 2vw;
-}
-
-.rabisco-quem {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 3vw;
-  font-size: 4.6vw;
-  margin-bottom: 2vw;
-}
-
-.rabisco-mascara {
-  text-align: center;
-  font-family: var(--fonte-forte);
-  font-size: 6.5vw;
-  letter-spacing: .08em;
-  white-space: pre-wrap;
-  margin: 2vw 0;
 }
 
 .rabisco-cel-quadro {
@@ -9001,14 +8341,6 @@ body.modo-celular {
   text-align: right;
 }
 
-.foto-erro {
-  padding: 60px 80px;
-  border-radius: 22px;
-  background: rgba(0,0,0,.4);
-  font-size: 34px;
-  font-weight: 800;
-}
-
 @keyframes foto-entra {
   from {
     transform: scale(.92);
@@ -9040,15 +8372,6 @@ body.modo-celular {
 
 .foto-titulo b {
   color: var(--ouro);
-}
-
-.foto-grade {
-  flex: 1;
-  min-height: 0;
-  display: grid;
-  grid-template-columns: minmax(0, 62fr) minmax(0, 38fr);
-  gap: 26px;
-  align-items: stretch;
 }
 
 .foto-quadro {
@@ -9212,32 +8535,12 @@ body.modo-celular {
   color: var(--qa, #ef476f);
 }
 
-.boom-turno {
-  margin: -8px 0 0;
-  font-size: 34px;
-  font-weight: 800;
-  opacity: .9;
-}
-
-.boom-palco {
-  display: grid;
-  grid-template-columns: 300px 1fr 640px;
-  gap: 40px;
-  width: 100%;
-  align-items: start;
-}
-
 .boom-alvo {
   position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 16px;
-}
-
-.boom-cadeado {
-  display: flex;
-  gap: 12px;
 }
 
 .boom-dig {
@@ -9274,12 +8577,6 @@ body.modo-celular {
   text-shadow: 0 3px 0 rgba(0,0,0,.4);
 }
 
-.boom-lista {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
 .boom-linha {
   display: flex;
   align-items: center;
@@ -9297,18 +8594,6 @@ body.modo-celular {
 
 .boom-linha.novo {
   outline: 4px solid var(--ouro, #ffd23f);
-}
-
-.boom-quem {
-  flex: 1;
-  font-size: 36px;
-  font-weight: 800;
-}
-
-.boom-vazio {
-  font-size: 34px;
-  opacity: .8;
-  margin: 0;
 }
 
 .boom-possiveis {
@@ -9352,14 +8637,6 @@ body.modo-celular {
   text-decoration: line-through;
 }
 
-.boom-jogadores {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 30px;
-  margin-top: auto;
-}
-
 .boom-j {
   display: flex;
   flex-direction: column;
@@ -9377,26 +8654,6 @@ body.modo-celular {
 
 .boom-j.destruido {
   filter: grayscale(1) brightness(.6);
-}
-
-.boom-cod {
-  font-size: 36px;
-  letter-spacing: 6px;
-  color: var(--qa, #ef476f);
-}
-
-.boom-ok {
-  position: absolute;
-  top: -6px;
-  right: -10px;
-  background: #06d6a0;
-  color: #053;
-  border-radius: 50%;
-  width: 44px;
-  height: 44px;
-  display: grid;
-  place-items: center;
-  font-size: 28px;
 }
 
 .boom-explosao {
@@ -9531,25 +8788,6 @@ body.modo-celular {
   animation: flutua 1s ease-in-out infinite alternate;
 }
 
-.rel-valor {
-  font-size: 34px;
-  font-weight: 900;
-  color: var(--qa);
-  background: rgba(0, 0, 0, .35);
-  border-radius: 999px;
-  padding: 4px 28px;
-  margin-bottom: 8px;
-}
-
-.rel-palco {
-  flex: 1;
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 0;
-}
-
 .rel-explica {
   display: flex;
   flex-direction: column;
@@ -9664,15 +8902,6 @@ body.modo-celular {
   animation: surgir .25s ease-out;
 }
 
-.rel-palavra {
-  font-family: var(--fonte-forte);
-  font-size: 250px;
-  line-height: 1;
-  letter-spacing: 6px;
-  text-shadow: 0 0 0 #000, 0 8px 0 rgba(0, 0, 0, .55), 0 0 28px rgba(0, 0, 0, .6);
-  -webkit-text-stroke: 4px rgba(0, 0, 0, .5);
-}
-
 .rel-opcoes {
   display: flex;
   gap: 22px;
@@ -9725,16 +8954,6 @@ body.modo-celular {
   height: 46px;
   border-radius: 12px;
   box-shadow: 0 4px 0 rgba(0, 0, 0, .4);
-}
-
-.rel-prontos {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px 22px;
-  padding-bottom: 6px;
-  max-width: 1300px;
-  margin-left: 380px;
 }
 
 .rel-jog {
@@ -9790,14 +9009,6 @@ body.modo-celular {
   line-height: 30px;
   text-align: center;
   animation: surgir .25s ease-out;
-}
-
-.rel-resultado {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-  width: 1100px;
 }
 
 .rel-certo {
@@ -9883,17 +9094,6 @@ body.modo-celular {
   opacity: .85;
 }
 
-.imp-dica {
-  display: flex;
-  align-items: center;
-  gap: 22px;
-  font-size: 38px;
-  font-weight: 800;
-  text-align: center;
-  margin: 4px 0 12px;
-  max-width: 1500px;
-}
-
 .imp-tempo {
   display: inline-block;
   min-width: 76px;
@@ -9910,22 +9110,6 @@ body.modo-celular {
   background: var(--vermelho);
   color: #fff;
   animation: bob 0.6s ease-in-out infinite;
-}
-
-.imp-palco {
-  flex: 1;
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  min-height: 0;
-}
-
-.imp-tabela {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  width: min(1400px, 100%);
-  max-height: 720px;
 }
 
 .imp-cab, .imp-linha {
@@ -9954,14 +9138,6 @@ body.modo-celular {
 
 .imp-linha.votou {
   box-shadow: 0 0 0 4px var(--verde);
-}
-
-.imp-quem-linha {
-  position: relative;
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  min-width: 0;
 }
 
 .imp-nome {
@@ -10202,11 +9378,6 @@ body.modo-celular {
   text-shadow: 0 2px 4px rgba(0, 0, 0, .5);
 }
 
-.imp-eleitores {
-  display: flex;
-  gap: 2px;
-}
-
 /* Quem Escreveu? (TV) */
 
 .palco[data-quadro="quemescreveu"] .cen-tinta {
@@ -10252,14 +9423,6 @@ body.modo-celular {
   justify-content: center;
   gap: 14px;
   min-height: 0;
-}
-
-.qe-prontos {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px 26px;
-  justify-content: center;
-  max-width: 1500px;
 }
 
 .qe-pessoa {
@@ -10387,13 +9550,6 @@ body.modo-celular {
 
 .qe-autor .rel-mais {
   font-size: 44px;
-}
-
-.qe-frase {
-  margin: 0;
-  font-size: 30px;
-  font-weight: 800;
-  text-align: center;
 }
 
 .qe-chutes {
@@ -10551,19 +9707,6 @@ body.modo-celular {
   box-shadow: 0 4px 14px rgba(0,0,0,.35);
 }
 
-.mapa-dica {
-  margin: 10px 4px 8px;
-  text-align: center;
-  font-size: 15px;
-  opacity: .85;
-}
-
-.mapa-botoes {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
-}
-
 .mapa-btn {
   min-height: 56px;
   font-size: 18px;
@@ -10624,12 +9767,6 @@ body.modo-celular {
   animation: mapa-aparecer .4s ease forwards;
 }
 
-.mapa-etiqueta {
-  fill: #fff;
-  font-family: inherit;
-  font-weight: 800;
-}
-
 @keyframes mapa-cair-estrela {
   from {
     transform: translateY(-500px) rotate(-200deg) scale(.4);
@@ -10668,17 +9805,6 @@ body.modo-celular {
 
 /* ---- celular: prancheta ---- */
 
-.rabisco-prancheta {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  width: 100%;
-  max-width: 560px;
-  margin: 0 auto;
-  padding: 8px;
-  box-sizing: border-box;
-}
-
 .rabisco-palavra {
   text-align: center;
   font-family: var(--fonte);
@@ -10711,12 +9837,6 @@ body.modo-celular {
   box-sizing: border-box;
 }
 
-.rabisco-paleta {
-  display: flex;
-  justify-content: space-between;
-  gap: 6px;
-}
-
 .rabisco-cor {
   flex: 1 1 0;
   max-width: 46px;
@@ -10733,17 +9853,6 @@ body.modo-celular {
   border-color: var(--ouro);
   transform: scale(1.18);
   box-shadow: 0 0 0 2px rgba(0, 0, 0, .4);
-}
-
-.rabisco-ferramentas {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.rabisco-tamanhos {
-  display: flex;
-  gap: 6px;
 }
 
 .rabisco-tamanho {
@@ -10786,14 +9895,6 @@ body.modo-celular {
 }
 
 /* ---- TV: quadro ---- */
-
-.rabisco-tv-moldura {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
 
 .rabisco-tv-canvas {
   display: block;
@@ -11476,16 +10577,6 @@ body.modo-celular {
   animation: carimbo-ok .45s cubic-bezier(.2, 1.6, .4, 1) .35s backwards;
 }
 
-.destaque-legenda {
-  position: relative;
-  margin-top: 18px;
-  padding: 4px 22px;
-  border-radius: 999px;
-  background: rgba(0,0,0,.55);
-  font-size: 28px;
-  font-weight: 800;
-}
-
 .destaque-confete {
   position: absolute;
   left: 50%;
@@ -11519,14 +10610,6 @@ body.modo-celular {
 }
 
 /* ------------------------------------------------ emotes, frases e combo (E01-E03) */
-
-.camada-reacoes {
-  position: absolute;
-  inset: 0;
-  z-index: 70;
-  pointer-events: none;
-  overflow: hidden;
-}
 
 .emote-voo {
   position: absolute;
@@ -12018,17 +11101,28 @@ body.digitando .reacoes-cel {
   box-shadow: 0 3px 0 rgba(0,0,0,.3);
 }
 
-.rabisco-palavra-lendo {
-  display: block;
-  margin: 6px 0;
-  font-family: var(--fonte-forte);
-  font-size: 40px;
-  color: var(--ouro);
-  text-transform: uppercase;
+.tw-pointer-events-none {
+  pointer-events: none;
+}
+
+.tw-fixed {
+  position: fixed;
+}
+
+.tw-absolute {
+  position: absolute;
+}
+
+.tw-relative {
+  position: relative;
 }
 
 .tw-m-0 {
   margin: 0px;
+}
+
+.tw-block {
+  display: block;
 }
 
 .tw-inline-block {
@@ -12039,24 +11133,60 @@ body.digitando .reacoes-cel {
   display: flex;
 }
 
+.tw-grid {
+  display: grid;
+}
+
 .tw-min-h-screen {
   min-height: 100vh;
+}
+
+.tw-shrink-0 {
+  flex-shrink: 0;
 }
 
 .tw-flex-col {
   flex-direction: column;
 }
 
+.tw-flex-wrap {
+  flex-wrap: wrap;
+}
+
+.tw-items-end {
+  align-items: flex-end;
+}
+
 .tw-items-center {
   align-items: center;
+}
+
+.tw-items-stretch {
+  align-items: stretch;
 }
 
 .tw-justify-center {
   justify-content: center;
 }
 
+.tw-justify-between {
+  justify-content: space-between;
+}
+
 .tw-gap-\[22px\] {
   gap: 22px;
+}
+
+.tw-overflow-hidden {
+  overflow: hidden;
+}
+
+.tw-text-ellipsis {
+  text-overflow: ellipsis;
+}
+
+.tw-whitespace-nowrap {
+  white-space: nowrap;
 }
 
 .tw-rounded-\[10px\] {
@@ -12120,6 +11250,10 @@ body.digitando .reacoes-cel {
   font-weight: 900;
 }
 
+.tw-font-bold {
+  font-weight: 700;
+}
+
 .tw-font-extrabold {
   font-weight: 800;
 }
@@ -12135,4 +11269,840 @@ body.digitando .reacoes-cel {
 
 .tw-opacity-\[\.85\] {
   opacity: .85;
+}
+
+.\[-webkit-text-stroke\:2px_rgba\(0\2c _0\2c _0\2c _\.45\)\] {
+  -webkit-text-stroke: 2px rgba(0, 0, 0, .45);
+}
+
+.\[-webkit-text-stroke\:4px_rgba\(0\2c _0\2c _0\2c _\.5\)\] {
+  -webkit-text-stroke: 4px rgba(0, 0, 0, .5);
+}
+
+.\[align-content\:start\] {
+  align-content: start;
+}
+
+.\[align-items\:end\] {
+  align-items: end;
+}
+
+.\[align-items\:start\] {
+  align-items: start;
+}
+
+.\[align-self\:center\] {
+  align-self: center;
+}
+
+.\[align-self\:flex-end\] {
+  align-self: flex-end;
+}
+
+.\[background\:\#06d6a0\] {
+  background: #06d6a0;
+}
+
+.\[background\:\#ffd600\] {
+  background: #ffd600;
+}
+
+.\[background\:\#fff\] {
+  background: #fff;
+}
+
+.\[background\:radial-gradient\(ellipse_at_50\%_100\%\2c _rgba\(255\2c 240\2c 180\2c \.42\)\2c _transparent_62\%\)\] {
+  background: radial-gradient(ellipse at 50% 100%, rgba(255,240,180,.42), transparent 62%);
+}
+
+.\[background\:rgba\(0\2c 0\2c 0\2c \.25\)\] {
+  background: rgba(0,0,0,.25);
+}
+
+.\[background\:rgba\(0\2c 0\2c 0\2c \.28\)\] {
+  background: rgba(0,0,0,.28);
+}
+
+.\[background\:rgba\(0\2c 0\2c 0\2c \.35\)\] {
+  background: rgba(0,0,0,.35);
+}
+
+.\[background\:rgba\(0\2c 0\2c 0\2c \.4\)\] {
+  background: rgba(0,0,0,.4);
+}
+
+.\[background\:rgba\(0\2c 0\2c 0\2c \.45\)\] {
+  background: rgba(0,0,0,.45);
+}
+
+.\[background\:rgba\(0\2c 0\2c 0\2c \.55\)\] {
+  background: rgba(0,0,0,.55);
+}
+
+.\[background\:rgba\(0\2c _0\2c _0\2c _\.35\)\] {
+  background: rgba(0, 0, 0, .35);
+}
+
+.\[background\:rgba\(255\2c 255\2c 255\2c \.15\)\] {
+  background: rgba(255,255,255,.15);
+}
+
+.\[background\:rgba\(255\2c 255\2c 255\2c \.95\)\] {
+  background: rgba(255,255,255,.95);
+}
+
+.\[background\:rgba\(255\2c _255\2c _255\2c _\.14\)\] {
+  background: rgba(255, 255, 255, .14);
+}
+
+.\[background\:rgba\(6\2c 214\2c 160\2c \.9\)\] {
+  background: rgba(6,214,160,.9);
+}
+
+.\[background\:var\(--vermelho\)\] {
+  background: var(--vermelho);
+}
+
+.\[border-radius\:12px\] {
+  border-radius: 12px;
+}
+
+.\[border-radius\:14px\] {
+  border-radius: 14px;
+}
+
+.\[border-radius\:16px\] {
+  border-radius: 16px;
+}
+
+.\[border-radius\:22px\] {
+  border-radius: 22px;
+}
+
+.\[border-radius\:50\%\] {
+  border-radius: 50%;
+}
+
+.\[border-radius\:999px\] {
+  border-radius: 999px;
+}
+
+.\[bottom\:30px\] {
+  bottom: 30px;
+}
+
+.\[box-shadow\:0_3px_0_rgba\(0\2c 0\2c 0\2c \.4\)\] {
+  box-shadow: 0 3px 0 rgba(0,0,0,.4);
+}
+
+.\[box-sizing\:border-box\] {
+  box-sizing: border-box;
+}
+
+.\[clip-path\:polygon\(40\%_0\2c _60\%_0\2c _100\%_100\%\2c _0_100\%\)\] {
+  clip-path: polygon(40% 0, 60% 0, 100% 100%, 0 100%);
+}
+
+.\[color\:\#053\] {
+  color: #053;
+}
+
+.\[color\:\#111\] {
+  color: #111;
+}
+
+.\[color\:\#24104f\] {
+  color: #24104f;
+}
+
+.\[color\:\#2b1066\] {
+  color: #2b1066;
+}
+
+.\[color\:\#fff\] {
+  color: #fff;
+}
+
+.\[color\:var\(--ouro\)\] {
+  color: var(--ouro);
+}
+
+.\[color\:var\(--ouro\2c _\#ffd23f\)\] {
+  color: var(--ouro, #ffd23f);
+}
+
+.\[color\:var\(--qa\)\] {
+  color: var(--qa);
+}
+
+.\[color\:var\(--qa\2c _\#ef476f\)\] {
+  color: var(--qa, #ef476f);
+}
+
+.\[color\:var\(--qa\2c _var\(--ouro\)\)\] {
+  color: var(--qa, var(--ouro));
+}
+
+.\[fill\:\#fff\] {
+  fill: #fff;
+}
+
+.\[flex\:1\] {
+  flex: 1;
+}
+
+.\[font-family\:inherit\] {
+  font-family: inherit;
+}
+
+.\[font-family\:var\(--fonte-forte\)\] {
+  font-family: var(--fonte-forte);
+}
+
+.\[font-size\:\.85em\] {
+  font-size: .85em;
+}
+
+.\[font-size\:\.8em\] {
+  font-size: .8em;
+}
+
+.\[font-size\:100px\] {
+  font-size: 100px;
+}
+
+.\[font-size\:13px\] {
+  font-size: 13px;
+}
+
+.\[font-size\:14px\] {
+  font-size: 14px;
+}
+
+.\[font-size\:15px\] {
+  font-size: 15px;
+}
+
+.\[font-size\:15vw\] {
+  font-size: 15vw;
+}
+
+.\[font-size\:16px\] {
+  font-size: 16px;
+}
+
+.\[font-size\:18px\] {
+  font-size: 18px;
+}
+
+.\[font-size\:19px\] {
+  font-size: 19px;
+}
+
+.\[font-size\:20px\] {
+  font-size: 20px;
+}
+
+.\[font-size\:21px\] {
+  font-size: 21px;
+}
+
+.\[font-size\:22px\] {
+  font-size: 22px;
+}
+
+.\[font-size\:24px\] {
+  font-size: 24px;
+}
+
+.\[font-size\:250px\] {
+  font-size: 250px;
+}
+
+.\[font-size\:26px\] {
+  font-size: 26px;
+}
+
+.\[font-size\:28px\] {
+  font-size: 28px;
+}
+
+.\[font-size\:30px\] {
+  font-size: 30px;
+}
+
+.\[font-size\:34px\] {
+  font-size: 34px;
+}
+
+.\[font-size\:36px\] {
+  font-size: 36px;
+}
+
+.\[font-size\:38px\] {
+  font-size: 38px;
+}
+
+.\[font-size\:4\.6vw\] {
+  font-size: 4.6vw;
+}
+
+.\[font-size\:40px\] {
+  font-size: 40px;
+}
+
+.\[font-size\:56px\] {
+  font-size: 56px;
+}
+
+.\[font-size\:6\.5vw\] {
+  font-size: 6.5vw;
+}
+
+.\[font-style\:normal\] {
+  font-style: normal;
+}
+
+.\[font-weight\:400\] {
+  font-weight: 400;
+}
+
+.\[gap\:10px\] {
+  gap: 10px;
+}
+
+.\[gap\:10px_6px\] {
+  gap: 10px 6px;
+}
+
+.\[gap\:110px\] {
+  gap: 110px;
+}
+
+.\[gap\:12px\] {
+  gap: 12px;
+}
+
+.\[gap\:12px_18px\] {
+  gap: 12px 18px;
+}
+
+.\[gap\:14px\] {
+  gap: 14px;
+}
+
+.\[gap\:16px\] {
+  gap: 16px;
+}
+
+.\[gap\:18px\] {
+  gap: 18px;
+}
+
+.\[gap\:18px_26px\] {
+  gap: 18px 26px;
+}
+
+.\[gap\:220px\] {
+  gap: 220px;
+}
+
+.\[gap\:22px\] {
+  gap: 22px;
+}
+
+.\[gap\:26px\] {
+  gap: 26px;
+}
+
+.\[gap\:28px\] {
+  gap: 28px;
+}
+
+.\[gap\:28px_12px\] {
+  gap: 28px 12px;
+}
+
+.\[gap\:2px\] {
+  gap: 2px;
+}
+
+.\[gap\:2vw\] {
+  gap: 2vw;
+}
+
+.\[gap\:30px\] {
+  gap: 30px;
+}
+
+.\[gap\:30px_40px\] {
+  gap: 30px 40px;
+}
+
+.\[gap\:3vw\] {
+  gap: 3vw;
+}
+
+.\[gap\:40px\] {
+  gap: 40px;
+}
+
+.\[gap\:5px\] {
+  gap: 5px;
+}
+
+.\[gap\:6px\] {
+  gap: 6px;
+}
+
+.\[gap\:70px\] {
+  gap: 70px;
+}
+
+.\[gap\:8px\] {
+  gap: 8px;
+}
+
+.\[gap\:8px_22px\] {
+  gap: 8px 22px;
+}
+
+.\[grid-template-columns\:1fr_1fr\] {
+  grid-template-columns: 1fr 1fr;
+}
+
+.\[grid-template-columns\:1fr_auto_1fr\] {
+  grid-template-columns: 1fr auto 1fr;
+}
+
+.\[grid-template-columns\:300px_1fr_640px\] {
+  grid-template-columns: 300px 1fr 640px;
+}
+
+.\[grid-template-columns\:minmax\(0\2c _1fr\)_440px\] {
+  grid-template-columns: minmax(0, 1fr) 440px;
+}
+
+.\[grid-template-columns\:minmax\(0\2c _62fr\)_minmax\(0\2c _38fr\)\] {
+  grid-template-columns: minmax(0, 62fr) minmax(0, 38fr);
+}
+
+.\[grid-template-columns\:repeat\(4\2c _1fr\)\] {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.\[grid-template-rows\:1fr_1fr\] {
+  grid-template-rows: 1fr 1fr;
+}
+
+.\[height\:0\] {
+  height: 0;
+}
+
+.\[height\:100\%\] {
+  height: 100%;
+}
+
+.\[height\:180\%\] {
+  height: 180%;
+}
+
+.\[height\:190px\] {
+  height: 190px;
+}
+
+.\[height\:34px\] {
+  height: 34px;
+}
+
+.\[height\:44px\] {
+  height: 44px;
+}
+
+.\[height\:64px\] {
+  height: 64px;
+}
+
+.\[inset\:0\] {
+  inset: 0;
+}
+
+.\[left\:-6px\] {
+  left: -6px;
+}
+
+.\[left\:50\%\] {
+  left: 50%;
+}
+
+.\[left\:62\%\] {
+  left: 62%;
+}
+
+.\[letter-spacing\:\.05em\] {
+  letter-spacing: .05em;
+}
+
+.\[letter-spacing\:\.06em\] {
+  letter-spacing: .06em;
+}
+
+.\[letter-spacing\:\.08em\] {
+  letter-spacing: .08em;
+}
+
+.\[letter-spacing\:2px\] {
+  letter-spacing: 2px;
+}
+
+.\[letter-spacing\:6px\] {
+  letter-spacing: 6px;
+}
+
+.\[line-height\:1\.2\] {
+  line-height: 1.2;
+}
+
+.\[line-height\:1\] {
+  line-height: 1;
+}
+
+.\[margin-bottom\:2vw\] {
+  margin-bottom: 2vw;
+}
+
+.\[margin-bottom\:8px\] {
+  margin-bottom: 8px;
+}
+
+.\[margin-left\:-260px\] {
+  margin-left: -260px;
+}
+
+.\[margin-left\:380px\] {
+  margin-left: 380px;
+}
+
+.\[margin-left\:8px\] {
+  margin-left: 8px;
+}
+
+.\[margin-top\:18px\] {
+  margin-top: 18px;
+}
+
+.\[margin-top\:2vw\] {
+  margin-top: 2vw;
+}
+
+.\[margin-top\:8px\] {
+  margin-top: 8px;
+}
+
+.\[margin-top\:auto\] {
+  margin-top: auto;
+}
+
+.\[margin\:-8px_0_0\] {
+  margin: -8px 0 0;
+}
+
+.\[margin\:0\] {
+  margin: 0;
+}
+
+.\[margin\:0_auto\] {
+  margin: 0 auto;
+}
+
+.\[margin\:10px_4px_8px\] {
+  margin: 10px 4px 8px;
+}
+
+.\[margin\:2vw_0\] {
+  margin: 2vw 0;
+}
+
+.\[margin\:4px_0_12px\] {
+  margin: 4px 0 12px;
+}
+
+.\[margin\:6px_0\] {
+  margin: 6px 0;
+}
+
+.\[margin\:8px_0\] {
+  margin: 8px 0;
+}
+
+.\[max-height\:720px\] {
+  max-height: 720px;
+}
+
+.\[max-width\:1300px\] {
+  max-width: 1300px;
+}
+
+.\[max-width\:1500px\] {
+  max-width: 1500px;
+}
+
+.\[max-width\:560px\] {
+  max-width: 560px;
+}
+
+.\[max-width\:900px\] {
+  max-width: 900px;
+}
+
+.\[max-width\:980px\] {
+  max-width: 980px;
+}
+
+.\[max-width\:calc\(var\(--tam\2c _104px\)_\+_28px\)\] {
+  max-width: calc(var(--tam, 104px) + 28px);
+}
+
+.\[min-height\:0\] {
+  min-height: 0;
+}
+
+.\[min-height\:120px\] {
+  min-height: 120px;
+}
+
+.\[min-height\:150px\] {
+  min-height: 150px;
+}
+
+.\[min-width\:0\] {
+  min-width: 0;
+}
+
+.\[min-width\:64px\] {
+  min-width: 64px;
+}
+
+.\[opacity\:\.55\] {
+  opacity: .55;
+}
+
+.\[opacity\:\.75\] {
+  opacity: .75;
+}
+
+.\[opacity\:\.7\] {
+  opacity: .7;
+}
+
+.\[opacity\:\.85\] {
+  opacity: .85;
+}
+
+.\[opacity\:\.8\] {
+  opacity: .8;
+}
+
+.\[opacity\:\.95\] {
+  opacity: .95;
+}
+
+.\[opacity\:\.9\] {
+  opacity: .9;
+}
+
+.\[padding-bottom\:6px\] {
+  padding-bottom: 6px;
+}
+
+.\[padding-left\:380px\] {
+  padding-left: 380px;
+}
+
+.\[padding\:\.05em_\.5em\] {
+  padding: .05em .5em;
+}
+
+.\[padding\:0_40px\] {
+  padding: 0 40px;
+}
+
+.\[padding\:10px\] {
+  padding: 10px;
+}
+
+.\[padding\:10px_14px\] {
+  padding: 10px 14px;
+}
+
+.\[padding\:12px_14px\] {
+  padding: 12px 14px;
+}
+
+.\[padding\:14px_22px\] {
+  padding: 14px 22px;
+}
+
+.\[padding\:18px\] {
+  padding: 18px;
+}
+
+.\[padding\:1px_8px\] {
+  padding: 1px 8px;
+}
+
+.\[padding\:2px_10px\] {
+  padding: 2px 10px;
+}
+
+.\[padding\:2px_16px\] {
+  padding: 2px 16px;
+}
+
+.\[padding\:4px_22px\] {
+  padding: 4px 22px;
+}
+
+.\[padding\:4px_28px\] {
+  padding: 4px 28px;
+}
+
+.\[padding\:4vh_0\] {
+  padding: 4vh 0;
+}
+
+.\[padding\:60px_80px\] {
+  padding: 60px 80px;
+}
+
+.\[padding\:6px_12px\] {
+  padding: 6px 12px;
+}
+
+.\[padding\:8px\] {
+  padding: 8px;
+}
+
+.\[padding\:8px_12px\] {
+  padding: 8px 12px;
+}
+
+.\[place-items\:center\] {
+  place-items: center;
+}
+
+.\[right\:-10px\] {
+  right: -10px;
+}
+
+.\[right\:30px\] {
+  right: 30px;
+}
+
+.\[text-shadow\:0_\.06em_0_\#c81d4e\2c _0_\.1em_\.2em_rgba\(0\2c 0\2c 0\2c \.5\)\] {
+  text-shadow: 0 .06em 0 #c81d4e, 0 .1em .2em rgba(0,0,0,.5);
+}
+
+.\[text-shadow\:0_0_0_\#000\2c _0_8px_0_rgba\(0\2c _0\2c _0\2c _\.55\)\2c _0_0_28px_rgba\(0\2c _0\2c _0\2c _\.6\)\] {
+  text-shadow: 0 0 0 #000, 0 8px 0 rgba(0, 0, 0, .55), 0 0 28px rgba(0, 0, 0, .6);
+}
+
+.\[text-shadow\:0_3px_0_rgba\(0\2c _0\2c _0\2c _\.55\)\] {
+  text-shadow: 0 3px 0 rgba(0, 0, 0, .55);
+}
+
+.\[text-shadow\:0_8px_0_var\(--q1\)\2c _0_16px_30px_rgba\(0\2c _0\2c _0\2c _\.45\)\] {
+  text-shadow: 0 8px 0 var(--q1), 0 16px 30px rgba(0, 0, 0, .45);
+}
+
+.\[top\:-10px\] {
+  top: -10px;
+}
+
+.\[top\:-60\%\] {
+  top: -60%;
+}
+
+.\[top\:-6px\] {
+  top: -6px;
+}
+
+.\[top\:430px\] {
+  top: 430px;
+}
+
+.\[top\:8px\] {
+  top: 8px;
+}
+
+.\[transform\:translateX\(-50\%\)\] {
+  transform: translateX(-50%);
+}
+
+.\[vertical-align\:middle\] {
+  vertical-align: middle;
+}
+
+.\[white-space\:pre-wrap\] {
+  white-space: pre-wrap;
+}
+
+.\[width\:0\] {
+  width: 0;
+}
+
+.\[width\:100\%\] {
+  width: 100%;
+}
+
+.\[width\:1100px\] {
+  width: 1100px;
+}
+
+.\[width\:210px\] {
+  width: 210px;
+}
+
+.\[width\:30px\] {
+  width: 30px;
+}
+
+.\[width\:34px\] {
+  width: 34px;
+}
+
+.\[width\:44px\] {
+  width: 44px;
+}
+
+.\[width\:520px\] {
+  width: 520px;
+}
+
+.\[width\:64px\] {
+  width: 64px;
+}
+
+.\[width\:min\(1300px\2c _100\%\)\] {
+  width: min(1300px, 100%);
+}
+
+.\[width\:min\(1400px\2c _100\%\)\] {
+  width: min(1400px, 100%);
+}
+
+.\[z-index\:20\] {
+  z-index: 20;
+}
+
+.\[z-index\:21\] {
+  z-index: 21;
+}
+
+.\[z-index\:2\] {
+  z-index: 2;
+}
+
+.\[z-index\:70\] {
+  z-index: 70;
 }
