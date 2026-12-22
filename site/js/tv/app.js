@@ -14,7 +14,7 @@ import { formatarNumero, textoValor } from '../core/leitura.js';
 import { PERSONAGENS } from '../core/personagens.js';
 import { mascaraPalavra, dicaLetras } from '../core/leitura.js';
 import { possibilidades } from '../core/codeboom.js';
-import { INFO_RELAMPAGO, corTinta } from '../core/relampago.js';
+import { INFO_RELAMPAGO, corTinta, comoRelampago, textoSegundos } from '../core/relampago.js';
 import { COR_GENIUS, corAcesaGenius } from '../core/genius.js';
 import { MapaTV } from './mapa-tv.js';
 import { QuadroDesenho } from './quadro-desenho.js';
@@ -682,10 +682,12 @@ function TelaRelampago() {
   const fim = r.etapa === 'resultado';
   let palco = null;
   if (r.etapa === 'explicando') {
-    palco = html`<div class="rel-explica"><div class="rel-icone">${info.icone}</div><p>${info.como}</p></div>`;
+    palco = html`<div class="rel-explica"><div class="rel-icone">${info.icone}</div><p>${comoRelampago(r.tipo, d)}</p>
+      ${r.tipo === 'segura' ? html`<div class="rel-numero">${d.alvoMs / 1000}</div>` : ''}</div>`;
   } else if (fim) {
     palco = html`<div class="tw-flex tw-flex-col tw-items-center [gap:8px] [width:1100px]">
       ${r.tipo === 'bolinhas' ? html`<div class="rel-certo">Eram <b>${d.n}</b> bolinhas!</div>` : ''}
+      ${r.tipo === 'segura' ? html`<div class="rel-certo">O tempo era <b>${textoSegundos(d.alvoMs)}</b>!</div>` : ''}
       ${r.tipo === 'tinta' ? html`<div class="rel-certo">A tinta era <b style=${`color:${corTinta(d.tinta).css}`}>${corTinta(d.tinta).nome.toLowerCase()}</b>!</div>` : ''}
       ${r.tipo === 'genius' ? html`<${SequenciaGenius} sequencia=${d.sequencia} />` : ''}
       <div class="rel-ordem">${r.ordem.map((o, i) => {
@@ -705,7 +707,8 @@ function TelaRelampago() {
   } else if (r.tipo === 'sinal') {
     palco = html`<div class="rel-grande"><div class=${`rel-semaforo ${r.verde ? 'verde' : 'vermelho'}`}><span>${r.verde ? 'TOQUE!' : 'Espere…'}</span></div></div>`;
   } else if (r.tipo === 'segura') {
-    palco = html`<div class="rel-grande"><div class="rel-segura">⏱️</div><p>Segure o dedo e solte quando passarem <b>5 segundos</b>.<br />Sem relógio!</p></div>`;
+    palco = html`<div class="rel-grande"><div class="rel-segura">⏱️</div><div class="rel-numero">${d.alvoMs / 1000}</div>
+      <p>Segure o dedo e solte quando passarem <b>${textoSegundos(d.alvoMs)}</b>.<br />Sem relógio!</p></div>`;
   } else if (r.tipo === 'bolinhas') {
     palco = r.etapa === 'mostrando'
       ? html`<div class="rel-bolinhas">${d.pontos.map((p, i) => html`<i key=${i} style=${`left:${p.x}%;top:${p.y}%;background:${p.cor}`}></i>`)}</div>`

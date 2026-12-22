@@ -24,8 +24,8 @@ levam). Desliga junto com os mini-games na configuração. Aprovados:
 - **Dedo Nervoso**: quem tocar mais vezes na tela do celular em 10 segundos.
 - **Sinal Verde**: a TV fica vermelha; quando ficar verde, toque. Mais rápido ganha; quem tocar
   antes do verde queima a vez.
-- **Segura 5 Segundos**: segure o dedo e solte quando achar que passaram 5 s, sem relógio. Mais
-  perto ganha.
+- **Segura o Tempo** (antes Segura 5 Segundos): a cada vez sai um tempo de 3 a 9 s (mostrado na TV e no
+  celular, e dito pelo Zé); segure o dedo e solte quando achar que passou, sem relógio. Mais perto ganha.
 - **Quantas Bolinhas?**: a TV mostra bolinhas por 2 s e some; chute o número. Mais perto ganha.
 - **Cor da Tinta**: a TV escreve o nome de uma cor pintado de outra; toque na cor da TINTA.
   Mais rápido acertando ganha.

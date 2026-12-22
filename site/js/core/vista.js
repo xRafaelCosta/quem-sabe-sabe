@@ -4,7 +4,7 @@ import { possibilidades } from './codeboom.js';
 import { textoResposta, textoValor, formatarNumero, textoAnos, mascaraPalavra, dicaLetras } from './leitura.js';
 import { CATEGORIAS, TEMAS } from './conteudo.js';
 import { CHANCES_EMOJI } from './config.js';
-import { corTinta } from './relampago.js';
+import { corTinta, textoSegundos } from './relampago.js';
 import { PASSO_GENIUS_MS } from './genius.js';
 import { VALORES_CASSINO, FASES_CASSINO } from './cassino.js';
 
@@ -451,6 +451,8 @@ function vistaRelampago(p, id, agora) {
     prontos: r.ids.filter((x) => r.resultados[x]).length,
     total: r.ids.length,
   };
+  if (r.tipo === 'segura') { v.alvoMs = d.alvoMs; v.limiteMs = d.limiteMs ?? 12000; }
+  if (r.tipo === 'sinal') v.janelaMs = d.janelaMs;
   if (r.tipo === 'bolinhas' && r.etapa === 'mostrando' && longe) v.bolinhas = d.pontos;
   if (r.tipo === 'tinta') {
     v.opcoes = d.opcoes.map((o) => ({ id: o, nome: corTinta(o).nome, css: corTinta(o).css }));
@@ -465,6 +467,7 @@ function vistaRelampago(p, id, agora) {
     v.ganhei = r.ganhadores.includes(id);
     v.ordem = r.ordem.map((o) => ({ ...pessoa(o.id), rotulo: o.rotulo, fora: o.fora, eu: o.id === id, ganhou: r.ganhadores.includes(o.id) }));
     if (r.tipo === 'bolinhas') v.certo = `${d.n} bolinhas`;
+    if (r.tipo === 'segura') v.certo = `O tempo era ${textoSegundos(d.alvoMs)}`;
     if (r.tipo === 'tinta') v.certo = `A tinta era ${corTinta(d.tinta).nome.toLowerCase()}`;
     if (r.tipo === 'genius') v.sequencia = d.sequencia.slice();
   }

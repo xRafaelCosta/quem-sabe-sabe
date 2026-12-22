@@ -1240,6 +1240,8 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       if (r.etapa === 'explicando') {
         await falar(t, fala('relampagoAviso'));
         await falar(t, fala(FALA_RELAMPAGO[r.tipo]));
+        // o tempo sorteado do Segura o Tempo também é dito em voz alta (uma fala gravada para cada tempo)
+        if (r.tipo === 'segura') await falar(t, fala(`relampagoSeguraTempo${r.dados.alvoMs / 1000}`));
         await esperar(t, 400);
       }
       partida.abrirRelampago(Date.now());
