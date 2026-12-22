@@ -1306,7 +1306,8 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
 
   /** Chamar a cada ~100 ms: dispara o roteiro quando a fase muda. */
   function verificar() {
-    const c = `${partida.fase}|${partida.rodadaIdx}|${partida.numeroPergunta}`;
+    // no Quem Escreveu? a mesma fase repete para cada resposta (votação e revelação)
+    const c = `${partida.fase}|${partida.rodadaIdx}|${partida.numeroPergunta}|${partida.qe ? partida.qe.item : ''}`;
     if (c === chave) return;
     chave = c;
     token += 1;

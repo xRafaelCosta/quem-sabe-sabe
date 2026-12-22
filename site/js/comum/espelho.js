@@ -77,7 +77,7 @@ export function retratoPartida(p) {
   // Quem Escreveu?: as respostas de cada um e o autor da resposta da vez são segredo até a revelação
   // (o texto de cada resposta só vai para o computador quando a votação chega nela)
   if (p.qe) {
-    const { respostas, autores, votos, recusadas, itens, ...publico } = p.qe; // eslint-disable-line no-unused-vars
+    const { respostas, autores, votos, todosVotos, recusadas, itens, ...publico } = p.qe; // eslint-disable-line no-unused-vars
     const aberto = p.qe.revelado;
     const mostrar = ['qeVotando', 'qeRevelando'].includes(p.fase);
     o.qe = {
@@ -85,8 +85,10 @@ export function retratoPartida(p) {
       recusadas: [],
       respostas: Object.fromEntries(Object.keys(respostas).map((id) => [id, true])),
       votos: Object.fromEntries(Object.keys(votos).map((id) => [id, true])),
-      itens: mostrar ? itens.map((it, k) => (k <= p.qe.item ? { texto: it.texto } : { texto: '' })) : [],
-      autores: aberto ? autores.slice(0, p.qe.item + 1) : autores.slice(0, p.qe.item).map(() => null),
+      // na votação só vão as respostas até a da vez; na revelação a votação já acabou e todas já apareceram
+      itens: mostrar ? itens.map((it, k) => (p.fase === 'qeRevelando' || k <= p.qe.item ? { texto: it.texto } : { texto: '' })) : [],
+      // só os autores já revelados vão; a votação inteira (e a vez da revelação) fica sem autor
+      autores: p.fase !== 'qeRevelando' ? [] : autores.slice(0, p.qe.item + 1).map((a, k) => (k < p.qe.item || aberto ? a : null)),
     };
     if (p.resultado?.qe && !aberto) {
       const r = p.resultado.qe;

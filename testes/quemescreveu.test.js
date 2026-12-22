@@ -45,6 +45,15 @@ function escreverTodos(p, t0 = 1000) {
 
 const autorAtual = (p) => p.qe.autores[p.qe.item];
 const votantes = (p) => p.qe.ids.filter((x) => x !== autorAtual(p));
+/** Termina a votação das respostas que faltam (ninguém mais vota): a revelação começa pela primeira resposta. */
+function fecharResto(p) {
+  for (let guarda = 0; guarda < 20 && p.fase === 'qeVotando'; guarda += 1) {
+    if (p.qe.etapa === 'espera') p.abrirQE(9000 + guarda);
+    p.tique(p.prazo);
+  }
+  assert.equal(p.fase, 'qeRevelando');
+  assert.equal(p.qe.item, 0, 'a revelação começa pela primeira resposta');
+}
 const pontosDe = (p) => Object.fromEntries(p.qe.ids.map((n) => [n, p.jogador(n).pontos]));
 
 // ------------------------------------------------------------ peças puras
@@ -252,16 +261,57 @@ test('quem escreveu: voto inválido (autor, em si, número ruim, repetido) e fec
   assert.equal(p.responderQE(y, autor).ok, true);
   assert.equal(p.fase, 'qeVotando');
   assert.equal(p.tique(p.prazo - 1), false);
-  assert.equal(p.tique(p.prazo), true, 'acabou o tempo: apura com quem votou');
-  assert.equal(p.fase, 'qeRevelando');
-  assert.equal(p.resultado.qe.autor, autor);
+  assert.equal(p.tique(p.prazo), true, 'acabou o tempo: guarda os votos de quem votou');
+  assert.equal(p.fase, 'qeVotando', 'nada é revelado: segue para a próxima resposta');
+  assert.equal(p.qe.item, 1);
+  assert.equal(p.qe.etapa, 'espera');
+  assert.equal(p.resultado, null, 'sem revelação no meio da votação');
+  assert.deepEqual(p.qe.todosVotos[0], { [x]: p.candidatosQE(x)[0], [y]: autor });
   assert.equal(p.responderQE(z, autor).erro, 'fora-de-hora');
   // todos votando fecha sozinho
   const q = partidaQE({ semente: 6 });
   escreverTodos(q);
   q.abrirQE(3000);
   votantes(q).forEach((id) => q.responderQE(id, autorAtual(q)));
-  assert.equal(q.fase, 'qeRevelando');
+  assert.equal(q.fase, 'qeVotando');
+  assert.equal(q.qe.item, 1);
+  fecharResto(q);
+  assert.equal(q.resultado.qe.autor, q.qe.autores[0]);
+});
+
+test('quem escreveu: vota em todas as respostas primeiro e só depois revela, uma a uma, do começo ao fim', () => {
+  const p = partidaQE({ semente: 21 });
+  escreverTodos(p);
+  const ordem = [...p.qe.autores];
+  const pontosAntes = pontosDe(p);
+  for (let k = 0; k < ordem.length; k += 1) {
+    assert.equal(p.fase, 'qeVotando');
+    assert.equal(p.qe.item, k);
+    assert.equal(p.resultado, null, 'nenhum resultado durante a votação');
+    assert.equal(p.abrirQE(3000 + k), true);
+    // ninguém sabe (nem a TV) quem escreveu as já votadas: o celular nunca recebe o autor nem o resultado
+    for (const id of NOMES) {
+      const bruto = JSON.stringify(vistaCelular(p, id, 3500));
+      assert.equal(vistaCelular(p, id, 3500).qe.resultado, undefined);
+      assert.equal(bruto.includes('"autor":{'), false);
+    }
+    votantes(p).forEach((id) => p.responderQE(id, ordem[k]));
+    assert.deepEqual(pontosDe(p), pontosAntes, 'ninguém pontua antes da revelação');
+  }
+  assert.equal(p.fase, 'qeRevelando');
+  assert.equal(p.qe.item, 0);
+  for (let k = 0; k < ordem.length; k += 1) {
+    assert.equal(p.fase, 'qeRevelando');
+    assert.equal(p.qe.item, k);
+    assert.equal(p.resultado.qe.autor, ordem[k]);
+    assert.equal(p.resultado.qe.ultimoItem, k === ordem.length - 1);
+    assert.equal(p.qe.revelado, false);
+    assert.equal(p.revelarQE(), true);
+    p.seguirQE();
+  }
+  assert.equal(p.qe.jogo, 2, 'depois da última revelação vem a próxima pergunta');
+  assert.equal(p.fase, 'qeEscrevendo');
+  for (const id of NOMES) assert.equal(p.jogador(id).pontos, 3 * PONTOS.quemEscreveuAcerto, 'cada um acertou as 3 que não eram dele');
 });
 
 test('quem escreveu: o diretor pula a espera, a escrita e a votação', () => {
@@ -275,6 +325,9 @@ test('quem escreveu: o diretor pula a espera, a escrita e a votação', () => {
   assert.equal(p.pular('a', 2000).ok, true);
   assert.equal(p.qe.etapa, 'votando');
   assert.equal(p.pular('a', 2500).ok, true);
+  assert.equal(p.fase, 'qeVotando', 'a segunda resposta (ainda sem revelar)');
+  assert.equal(p.pular('a', 3000).ok, true);
+  assert.equal(p.pular('a', 3500).ok, true);
   assert.equal(p.fase, 'qeRevelando');
   assert.equal(p.resultado.qe.acertaram.length + p.resultado.qe.enganados.length, 0, 'ninguém votou');
 });
@@ -292,7 +345,7 @@ test('quem escreveu: 250 por acerto e 150 ao autor por cada enganado; só entram
   p.responderQE(x, autor);
   p.responderQE(y, autor);
   p.responderQE(z, x);
-  assert.equal(p.fase, 'qeRevelando');
+  fecharResto(p);
   const r = p.resultado.qe;
   assert.deepEqual(r.acertaram.sort(), [x, y].sort());
   assert.deepEqual(r.enganados, [z]);
@@ -322,7 +375,7 @@ test('quem escreveu: ninguém acerta (o autor leva por todos) e todos acertam (o
   p.responderQE(x, errado(x));
   p.responderQE(y, errado(y));
   p.responderQE(z, errado(z));
-  assert.equal(p.fase, 'qeRevelando');
+  fecharResto(p);
   p.revelarQE();
   assert.equal(p.jogador(autor).pontos, 3 * PONTOS.quemEscreveuEnganou);
   for (const id of [x, y, z]) assert.equal(p.jogador(id).pontos, 0);
@@ -331,6 +384,7 @@ test('quem escreveu: ninguém acerta (o autor leva por todos) e todos acertam (o
   p.abrirQE(3000);
   autor = autorAtual(p);
   votantes(p).forEach((id) => p.responderQE(id, autor));
+  fecharResto(p);
   p.revelarQE();
   assert.equal(p.jogador(autor).pontos, 0);
   assert.ok(votantes(p).every((id) => p.jogador(id).pontos === PONTOS.quemEscreveuAcerto));
@@ -344,7 +398,7 @@ test('quem escreveu: quem não votou não ganha nem conta como enganado; ningué
   const [x] = votantes(p);
   p.responderQE(x, autor);
   p.tique(p.prazo);
-  assert.equal(p.fase, 'qeRevelando');
+  fecharResto(p);
   const r = p.resultado.qe;
   assert.deepEqual(r.acertaram, [x]);
   assert.deepEqual(r.enganados, []);
@@ -357,6 +411,7 @@ test('quem escreveu: quem não votou não ganha nem conta como enganado; ningué
   escreverTodos(q);
   q.abrirQE(3000);
   q.tique(q.prazo);
+  fecharResto(q);
   q.revelarQE();
   assert.deepEqual(Object.values(pontosDe(q)), [0, 0, 0, 0]);
 });
@@ -372,6 +427,7 @@ test('quem escreveu: jogador que não respondeu a pergunta ainda vota nas respos
   assert.equal(p.responderQE('d', autor).ok, true);
   assert.equal(p.qe.votos.d, autor);
   p.tique(p.prazo);
+  fecharResto(p);
   p.revelarQE();
   assert.equal(p.jogador('d').pontos, PONTOS.quemEscreveuAcerto);
 });
@@ -386,6 +442,7 @@ test('quem escreveu: a última rodada vale o dobro', () => {
   p.responderQE(x, autor);
   p.responderQE(y, z);
   p.responderQE(z, y);
+  fecharResto(p);
   p.revelarQE();
   assert.equal(p.jogador(x).pontos, PONTOS.quemEscreveuAcerto * 2);
   assert.equal(p.jogador(autor).pontos, PONTOS.quemEscreveuEnganou * 2 * 2);
@@ -455,7 +512,9 @@ test('quem escreveu: o celular de ninguém recebe a resposta de outro durante a 
   assert.equal(vistaCelular(p, y, 0).qe.prontos, 1);
   // apurado, mas ainda sem revelar: o celular só sabe que a revelação vem aí
   votantes(p).forEach((id) => p.responderQE(id, autor));
-  assert.equal(p.fase, 'qeRevelando');
+  assert.equal(p.fase, 'qeVotando', 'votou: vai para a próxima resposta, sem revelar');
+  for (const id of NOMES) assert.equal(vistaCelular(p, id, 0).qe.resultado, undefined, 'nada de resultado durante a votação');
+  fecharResto(p);
   for (const id of NOMES) {
     const r = vistaCelular(p, id, 0).qe.resultado;
     assert.equal(r.revelado, false);
@@ -494,7 +553,14 @@ test('quem escreveu: o espelho do computador não leva respostas escondidas, aut
   assert.deepEqual(r.qe.autores, [], 'o autor não vai');
   votantes(p).forEach((id) => p.responderQE(id, autor));
   r = ler();
+  assert.equal(r.fase, 'qeVotando', 'depois de votar, segue para a próxima resposta sem revelar');
+  assert.equal(r.resultado, null);
+  assert.ok(!JSON.stringify(r).includes('todosVotos'), 'os votos guardados das outras respostas não vão');
+  assert.deepEqual(r.qe.autores, []);
+  fecharResto(p);
+  r = ler();
   assert.equal(r.fase, 'qeRevelando');
+  assert.ok(r.qe.itens.every((i, k) => i.texto === p.qe.itens[k].texto), 'na revelação todas as respostas já apareceram');
   assert.deepEqual(r.resultado.porJogador, {});
   assert.ok(!('autor' in r.resultado.qe) && !('votos' in r.resultado.qe) && !('acertaram' in r.resultado.qe));
   assert.ok(Object.values(r.qe.votos).every((x) => x === true), 'os votos viram marcas');

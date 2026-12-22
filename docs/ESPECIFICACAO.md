@@ -87,7 +87,7 @@ cenário ou apresentador real**: tudo é original.
 | **Code BOOM** | Sem perguntas: cada um **esconde no celular um código de 2 números** (0 a 9, pode repetir; 30 s, quem não escolhe ganha um sorteado). Em cada **turno**, cada jogador de pé vira **alvo** uma vez e todos os outros chutam **ao mesmo tempo** o código inteiro dele (20 s). Antes de chutar, a TV e o celular mostram **todos os chutes já feitos contra aquele alvo** (de todo mundo) e o quadro de possibilidades de cada posição. Na revelação, cada número fica **verde** (certo naquela posição) ou **vermelho** (errado). Quem acertar os dois **destrói** o alvo e leva **+250** (se vários acertam juntos, todos levam). Destruído não é mais alvo, mas **continua chutando** e pontuando. Acaba quando sobra um ou no limite de turnos (configurável, 3 a 10; padrão 6): quem sobrou com o código inteiro leva **+750**. Tudo dobra na última rodada. Os códigos dos outros nunca vão para o celular (nem para o espelho do computador) antes de cair. Precisa de 2 jogadores ou mais; fica fora da partida Rápida. |
 | **Genius** | Sem perguntas: a TV acende uma sequência de 4 cores (3 na 1ª volta, mais uma a cada volta) e **todos repetem ao mesmo tempo** no celular. Errou ou não respondeu, sai (continua assistindo). Cada volta sobrevivida vale **+50**; o último de pé leva **+750**, e se os que restam errarem na mesma volta **empatam e todos levam o bônus**. Limite de voltas configurável (5 a 25; padrão 12). Precisa de 2 jogadores ou mais. Detalhes na seção "Genius (rodada)" no fim. |
 | **Jogo do Impostor** | Todos recebem no celular a mesma palavra secreta; um impostor sorteado (só ele sabe) recebe apenas o tema. Duas voltas: cada um escreve **uma** palavra ligada à secreta (nunca ela nem algo que a contenha); as palavras aparecem na TV com o nome de quem escreveu. Depois todos votam em quem é o impostor. Impostor **não descoberto** leva **+1000**; quem votou nele leva **+500**; descoberto não ganha nada ("pegou, perdeu"). Precisa de **4 jogadores ou mais**. Detalhes na seção "Jogo do Impostor (rodada)" no fim. |
-| **Quem Escreveu?** | A TV faz uma pergunta pessoal e todos respondem escondido no celular (texto curto). As respostas aparecem **uma a uma**, embaralhadas e sem nome, e todos escolhem no celular quem escreveu (não vale votar em si; o autor não vota na dele). Acertou o autor: **+250**. O autor leva **+150** por cada pessoa que chutou outra. Precisa de **3 jogadores ou mais**. Detalhes na seção "Quem Escreveu? (rodada)" no fim. |
+| **Quem Escreveu?** | A TV faz uma pergunta pessoal e todos respondem escondido no celular (texto curto). As respostas aparecem **uma a uma**, embaralhadas e sem nome, e todos escolhem no celular quem escreveu (não vale votar em si; o autor não vota na dele). **Os autores só são revelados depois de todas as respostas votadas** (assim ninguém acerta as últimas por eliminação). Acertou o autor: **+250**. O autor leva **+150** por cada pessoa que chutou outra. Precisa de **3 jogadores ou mais**. Detalhes na seção "Quem Escreveu? (rodada)" no fim. |
 | **Rabisco** | Cada um desenha uma vez (a rodada tem uma vez por pessoa). Quem desenha vê a palavra no celular e desenha com o dedo (cores, espessuras, desfazer, limpar; pode trocar a palavra uma vez). Os outros chutam no celular quantas vezes quiserem (70 s); o chute errado passa na TV. Na metade do tempo aparece a primeira letra. Acertar vale 500, 250 ou 100, conforme o terço do tempo; quem desenhou ganha +250 por acerto. Quem joga longe da TV vê o desenho no celular. Precisa de 2 jogadores ou mais. |
 
 **Partidas prontas** (Rápida, Normal, Festa, Longa) fixam só o número de rodadas; os quadros
@@ -385,8 +385,10 @@ padrão 12; "até N voltas").
   (como o Impostor). Núcleo puro em `core/quemescreveu.js`; estado em `partida.qe`.
 - **Perguntas**: `dados/quemescreveu.js` (`PERGUNTAS_QE`, 136 perguntas pessoais, família). `escolherPerguntasQE`
   (`core/selecao.js`) não repete na partida e prefere as fora do histórico das vistas (ids `qe-` + texto normalizado).
-- **Fases**: `qeEscrevendo` (40 s, todos ao mesmo tempo) → `qeVotando` (uma resposta por vez, 15 s) →
-  `qeRevelando` → próxima resposta... → próxima pergunta ou `fimRodada`. `qeVazio` quando saem menos de 2 respostas
+- **Fases**: `qeEscrevendo` (40 s, todos ao mesmo tempo) → `qeVotando` (uma resposta por vez, 15 s, **sem revelar
+  nada entre elas**; os votos ficam em `qe.todosVotos`) → `qeRevelando` (uma resposta por vez, do começo ao fim:
+  autor, acertos, enganados e pontos) → próxima pergunta ou `fimRodada`. (Até 22/12 cada resposta era revelada logo
+  depois de votada; com poucos jogadores as últimas saíam por eliminação dos autores já revelados.) `qeVazio` quando saem menos de 2 respostas
   (nada a adivinhar). Cada etapa tem `espera` (a TV fala) e só depois `abrirQE` abre o relógio.
 - **Votação resposta por resposta** (escolha): a TV mostra só a resposta da vez, grande, e o celular lista os
   jogadores. É mais claro que uma tela com várias associações e deixa a revelação divertida. Para não alongar,
@@ -398,7 +400,7 @@ padrão 12; "até N voltas").
   na revelação (`revelarQE`), para os pontos não entregarem o autor.
 - **Sigilo**: a vista do celular só leva a própria resposta durante a escrita; na votação, o texto da vez (sem autor;
   só o autor recebe `souAutor`); o autor, os acertos e os enganados só depois de `revelado`. A TV mostra só
-  quantos votaram (quem faltasse seria o autor). O espelho do PC esconde respostas, autores futuros e votos.
+  quantos votaram (quem faltasse seria o autor). O espelho do PC esconde respostas, autores ainda não revelados e votos.
 - **Falas** `quemescreveu*` (21 trechos com voz) e jingle `jingle-quemescreveu`. Testes: `testes/quemescreveu.test.js`.
 
 ## Cassino (rodada) (20/12/2026)

@@ -4,6 +4,18 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-22d',
+    titulo: 'Quem Escreveu? mais difícil no final',
+    secoes: [
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Quem Escreveu?: agora todo mundo vota em todas as respostas primeiro, e os autores só aparecem no final, uma resposta de cada vez. Assim as últimas respostas não ficam fáceis de adivinhar por eliminação',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-22',
     titulo: 'Vem pro X1 mais ligeiro, Cassino mais fácil de acompanhar e ajustes nos mini-games',
     secoes: [
