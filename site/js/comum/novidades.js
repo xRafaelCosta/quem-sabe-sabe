@@ -4,6 +4,18 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-22b',
+    titulo: 'Onde Fica? com o mapa no celular',
+    secoes: [
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Onde Fica?: na hora do resultado, o celular também mostra o mapa com o lugar certo e o pino de cada jogador, como na TV (vale também para quem joga de longe)',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-22',
     titulo: 'Vem pro X1 mais ligeiro, Cassino mais fácil de acompanhar e ajustes nos mini-games',
     secoes: [
