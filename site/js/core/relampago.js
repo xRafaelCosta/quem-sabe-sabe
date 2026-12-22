@@ -20,7 +20,7 @@ export const CHANCE_RELAMPAGO = 0.5;
 export const INFO_RELAMPAGO = {
   dedo: { nome: 'Dedo Nervoso', icone: '👆', como: 'Toque na tela do celular o máximo de vezes que conseguir em 10 segundos!' },
   sinal: { nome: 'Sinal Verde', icone: '🚦', como: 'A tela está vermelha. Quando ficar verde, toque! Quem tocar antes queima a vez.' },
-  segura: { nome: 'Segura 5 Segundos', icone: '⏱️', como: 'Segure o dedo na tela e solte quando achar que passaram 5 segundos. Sem relógio!' },
+  segura: { nome: 'Segura o Tempo', icone: '⏱️', como: 'Segure o dedo na tela e solte quando achar que passou o tempo sorteado. Sem relógio!' },
   bolinhas: { nome: 'Quantas Bolinhas?', icone: '🔵', como: 'As bolinhas aparecem por 2 segundos e somem. Chute quantas eram!' },
   tinta: { nome: 'Cor da Tinta', icone: '🎨', como: 'Toque na cor da TINTA, não na que a palavra diz!' },
   genius: { nome: 'Genius Relâmpago', icone: '🧠', como: 'Memorize a sequência de cores e repita no celular. Quem for mais longe ganha!' },
@@ -30,7 +30,9 @@ export const INFO_RELAMPAGO = {
 
 export const MAX_TOQUES = 300; // 30 por segundo (vários dedos juntos): passou disso, vale o teto, nunca recusa
 export const MIN_REACAO_MS = 90; // menos que isso, chutou antes do sinal
-export const ALVO_SEGURA_MS = 5000;
+/** Segura o Tempo: o tempo a acertar é sorteado a cada vez, em segundos inteiros. */
+export const ALVOS_SEGURA_S = [3, 4, 5, 6, 7, 8, 9];
+export const LIMITE_SEGURA_MS = 12000; // o celular solta sozinho aqui (dá para segurar bem mais que o maior alvo)
 export const GRACA_MS = 5000; // folga para a resposta atravessar a rede depois do fim do tempo
 export const TAMANHO_GENIUS = 7;
 
@@ -98,7 +100,7 @@ export function criarRelampago(tipo, rng) {
   switch (tipo) {
     case 'dedo': return { jogarMs: 10000 };
     case 'sinal': return { esperaMin: 2000, esperaMax: 5500, janelaMs: 4000 };
-    case 'segura': return { alvoMs: ALVO_SEGURA_MS, jogarMs: 15000 };
+    case 'segura': return { alvoMs: 1000 * sortear(ALVOS_SEGURA_S, rng), jogarMs: 15000, limiteMs: LIMITE_SEGURA_MS };
     case 'bolinhas': {
       const n = 12 + Math.floor(rng() * 29); // 12 a 40
       return { n, pontos: espalharBolinhas(n, rng), mostrarMs: 2000, jogarMs: 9000 };
@@ -119,6 +121,15 @@ export function criarRelampago(tipo, rng) {
   }
 }
 
+/** "7 segundos" (ou "1 segundo"): o tempo sorteado do Segura o Tempo, para falar e escrever. */
+export const textoSegundos = (ms) => { const n = Math.round(ms / 1000); return `${n} segundo${n === 1 ? '' : 's'}`; };
+
+/** A explicação do mini-game; no Segura o Tempo ela já diz quanto tempo saiu no sorteio. */
+export function comoRelampago(tipo, dados) {
+  if (tipo === 'segura' && dados?.alvoMs) return `Segure o dedo na tela e solte quando passarem ${textoSegundos(dados.alvoMs)}. Sem relógio!`;
+  return INFO_RELAMPAGO[tipo]?.como ?? '';
+}
+
 /** O mini-game tem uma fase em que a TV mostra algo antes de abrir as respostas? */
 export const temFaseMostrar = (tipo) => tipo === 'bolinhas' || tipo === 'genius';
 
@@ -134,6 +145,8 @@ const inteiro = (x) => (typeof x === 'number' || (typeof x === 'string' && x.tri
 export function validarResultado(tipo, dados, bruto, decorridoMs = Infinity) {
   if (!bruto || typeof bruto !== 'object') return null;
   const folga = 400;
+  // o celular avisa que o tempo acabou sem jogada: a TV fecha na hora, sem esperar a folga da rede
+  if (bruto.semResposta === true && ['sinal', 'segura', 'bolinhas', 'tinta'].includes(tipo)) return { semResposta: true };
   switch (tipo) {
     case 'dedo': {
       if (!inteiro(bruto.toques)) return null;
@@ -186,6 +199,7 @@ export function resolverRelampago(tipo, dados, resultados, ids = Object.keys(res
   const avaliar = (id) => {
     const r = resultados[id];
     if (!r) return { fora: true, rotulo: 'não jogou' };
+    if (r.semResposta) return { fora: true, rotulo: 'não jogou a tempo' };
     switch (tipo) {
       case 'dedo': return { chave: -r.toques, fora: r.toques < 1, rotulo: `${r.toques} toque${r.toques === 1 ? '' : 's'}` };
       case 'sinal': return r.queimou ? { fora: true, rotulo: 'queimou a largada' } : { chave: r.ms, rotulo: seg(r.ms) };

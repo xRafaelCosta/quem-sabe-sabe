@@ -738,9 +738,17 @@ export const FALAS = {
     'Sinal Verde! Esperem o verde e toquem o mais rápido que der. Tocou no vermelho, está fora!',
   ],
   relampagoSegura: [
-    'Segura Cinco Segundos! Segurem o dedo na tela e soltem quando acharem que passaram cinco segundos. Sem relógio! Quem chegar mais perto, ganha!',
-    'Segura Cinco Segundos! Dedo na tela, conta de cabeça, e solta aos cinco. Valendo!',
+    'Segura o Tempo! Eu sorteio um tempo, segurem o dedo na tela e soltem quando acharem que ele passou. Sem relógio! Quem chegar mais perto, ganha!',
+    'Segura o Tempo! Dedo na tela, conta de cabeça, e solta quando achar que o tempo acabou. Valendo!',
   ],
+  // o tempo que saiu no sorteio (uma fala para cada, porque a voz é gravada)
+  relampagoSeguraTempo3: ['O tempo sorteado é: três segundos!'],
+  relampagoSeguraTempo4: ['O tempo sorteado é: quatro segundos!'],
+  relampagoSeguraTempo5: ['O tempo sorteado é: cinco segundos!'],
+  relampagoSeguraTempo6: ['O tempo sorteado é: seis segundos!'],
+  relampagoSeguraTempo7: ['O tempo sorteado é: sete segundos!'],
+  relampagoSeguraTempo8: ['O tempo sorteado é: oito segundos!'],
+  relampagoSeguraTempo9: ['O tempo sorteado é: nove segundos!'],
   relampagoBolinhas: [
     'Quantas Bolinhas! Eu mostro bolinhas por dois segundos, elas somem, e vocês chutam quantas eram. Olho vivo!',
     'Quantas Bolinhas! Bolinhas na tela por dois segundinhos. Depois, é só chutar o número!',

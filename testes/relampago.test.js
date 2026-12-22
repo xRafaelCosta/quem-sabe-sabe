@@ -10,7 +10,7 @@ import { quadroDepoisDoFimRodada, quadroDaTela } from '../site/js/comum/quadros.
 import { todasAsFalas } from '../site/js/tv/falas.js';
 import {
   MINIS_RELAMPAGO, sortearRelampagos, criarRelampago, validarResultado, resolverRelampago, espalharBolinhas,
-  CORES_TINTA, MAX_TOQUES, TAMANHO_GENIUS,
+  CORES_TINTA, MAX_TOQUES, TAMANHO_GENIUS, ALVOS_SEGURA_S, comoRelampago, textoSegundos,
 } from '../site/js/core/relampago.js';
 
 const rodadasFalsas = (n) => Array.from({ length: n }, () => ({ tipo: 'multipla', perguntas: [{}] }));
@@ -138,7 +138,60 @@ test('sinal: o mais rápido ganha; quem queimou e quem não tocou ficam de fora'
   assert.deepEqual(resolverRelampago('sinal', {}, { a: { ms: 300 }, b: { ms: 300 } }).ids.sort(), ['a', 'b'], 'empate');
 });
 
-test('segura 5 s: quem chega mais perto de 5 segundos ganha (para mais ou para menos)', () => {
+test('segura o tempo: o alvo é sorteado a cada vez (3 a 9 segundos inteiros) e a TV e o celular recebem o valor', () => {
+  const vistos = new Set();
+  for (let s = 1; s <= 200; s += 1) {
+    const d = criarRelampago('segura', criarRng(s));
+    assert.ok(ALVOS_SEGURA_S.includes(d.alvoMs / 1000), `alvo ${d.alvoMs}`);
+    assert.ok(d.alvoMs + 3000 <= d.limiteMs, 'o celular segura bem mais que o alvo antes de soltar sozinho');
+    assert.ok(d.limiteMs <= d.jogarMs, 'o teto do celular cabe no tempo do jogo');
+    vistos.add(d.alvoMs);
+  }
+  assert.equal(vistos.size, ALVOS_SEGURA_S.length, 'todos os tempos aparecem');
+  assert.equal(textoSegundos(7000), '7 segundos');
+  assert.equal(textoSegundos(1000), '1 segundo');
+  assert.match(comoRelampago('segura', { alvoMs: 8000 }), /8 segundos/);
+});
+
+test('segura o tempo: a vista do celular traz o tempo sorteado e o resultado diz qual era', () => {
+  const p = noFimDaPrimeira('segura');
+  p.avancar();
+  const alvo = p.relampago.dados.alvoMs;
+  assert.equal(vistaCelular(p, 'a', 0).relampago.alvoMs, alvo, 'já na explicação');
+  p.abrirRelampago(0);
+  assert.equal(vistaCelular(p, 'b', 10).relampago.alvoMs, alvo);
+  assert.equal(vistaCelular(p, 'b', 10).relampago.limiteMs, p.relampago.dados.limiteMs);
+  // a (mais perto do alvo) ganha, não importa qual seja o alvo
+  assert.ok(p.responderRelampago('a', { ms: alvo + 120 }, 20000).ok);
+  assert.ok(p.responderRelampago('b', { ms: alvo - 900 }, 20000).ok);
+  assert.ok(p.responderRelampago('c', { ms: alvo + 1500 }, 20000).ok);
+  assert.deepEqual(p.relampago.ganhadores, ['a']);
+  assert.match(vistaCelular(p, 'a', 30000).relampago.certo, new RegExp(`${alvo / 1000} segundo`));
+  assert.match(p.relampago.ordem[0].rotulo, /\(\+0,12\)$/);
+});
+
+test('fim do tempo sem jogada: o celular avisa, a TV fecha na hora e quem não jogou fica de fora', () => {
+  for (const tipo of ['sinal', 'segura', 'bolinhas', 'tinta']) {
+    assert.deepEqual(validarResultado(tipo, criarRelampago(tipo, criarRng(3)), { semResposta: true }, 0), { semResposta: true }, tipo);
+  }
+  assert.equal(validarResultado('dedo', {}, { semResposta: true }, 0), null, 'o Dedo e o Genius mandam a contagem no fim, nunca "sem resposta"');
+  const d = { alvoMs: 6000 };
+  const r = resolverRelampago('segura', d, { a: { semResposta: true }, b: { ms: 7000 } }, ['a', 'b']);
+  assert.deepEqual(r.ids, ['b']);
+  assert.equal(r.ordem.at(-1).id, 'a');
+  assert.equal(r.ordem.at(-1).fora, true);
+  const p = noFimDaPrimeira('tinta');
+  p.avancar();
+  p.abrirRelampago(0);
+  p.responderRelampago('a', { semResposta: true }, 7000);
+  p.responderRelampago('b', { semResposta: true }, 7000);
+  assert.equal(p.relampago.etapa, 'jogando', 'falta o c');
+  p.responderRelampago('c', { semResposta: true }, 7000);
+  assert.equal(p.relampago.etapa, 'resultado', 'todos avisaram: fecha sem esperar a folga');
+  assert.deepEqual(p.relampago.ganhadores, []);
+});
+
+test('segura o tempo: quem chega mais perto de 5 segundos ganha (para mais ou para menos)', () => {
   const d = { alvoMs: 5000 };
   assert.deepEqual(resolverRelampago('segura', d, { a: { ms: 4700 }, b: { ms: 5150 }, c: { ms: 6000 } }).ids, ['b']);
   assert.deepEqual(resolverRelampago('segura', d, { a: { ms: 4900 }, b: { ms: 5100 } }).ids.sort(), ['a', 'b'], 'mesma distância: empate');
@@ -380,7 +433,7 @@ test('pular (diretor): abre, fecha e passa o relâmpago', () => {
 
 test('falas novas do Zé existem para todos os mini-games e resultados', () => {
   const chaves = new Set(todasAsFalas().map((f) => f.chave));
-  for (const g of ['relampagoAviso', 'relampagoDedo', 'relampagoSinal', 'relampagoSegura', 'relampagoBolinhas', 'relampagoTinta', 'relampagoGenius',
+  for (const g of ['relampagoAviso', 'relampagoDedo', 'relampagoSinal', 'relampagoSegura', ...ALVOS_SEGURA_S.map((n) => `relampagoSeguraTempo${n}`), 'relampagoBolinhas', 'relampagoTinta', 'relampagoGenius',
     'relampagoGanhou', 'relampagoEmpate', 'relampagoNinguem']) {
     assert.ok(chaves.has(`f/${g}-1`), g);
   }

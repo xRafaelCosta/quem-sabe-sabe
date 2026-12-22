@@ -4,6 +4,31 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-22f',
+    titulo: 'Segura o Tempo com tempo sorteado e mini-games de tempo mais justos',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Segura 5 Segundos virou Segura o Tempo: a cada vez sai um tempo diferente (de 3 a 9 segundos), mostrado na TV e no celular e dito pelo Zé',
+        ],
+      },
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Mini-games entre as rodadas: quem não joga a tempo fica de fora e o resultado sai assim que o tempo acaba, sem espera extra',
+          'Quantas Bolinhas? e Cor da Tinta: o celular agora mostra o tempo e não aceita jogada depois que ele acaba, igual à TV',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Segura o Tempo: encostar e tirar outro dedo da tela não solta mais o botão antes da hora',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-22',
     titulo: 'Vem pro X1 mais ligeiro, Cassino mais fácil de acompanhar e ajustes nos mini-games',
     secoes: [

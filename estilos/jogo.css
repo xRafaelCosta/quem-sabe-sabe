@@ -833,6 +833,8 @@ body.modo-celular { min-height: 100dvh; font-size: 17px; }
 .rel-cel-sinal.vermelho { background: #d1202f; }
 .rel-cel-sinal.verde { background: #1fbf55; font-size: 72px; }
 .rel-cel-segura { flex: 1; min-height: 60vh; border: 0; border-radius: 28px; background: var(--azul, #1d8cff); color: #fff; font-family: inherit; font-weight: 900; font-size: 30px; padding: 20px; box-shadow: 0 8px 0 rgba(0, 0, 0, .35); }
+.rel-cel-segura { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
+.rel-cel-alvo { font-size: 120px; line-height: 1; font-family: var(--fonte-forte, inherit); }
 .rel-cel-segura.segurando { background: var(--vermelho, #e63946); transform: translateY(5px); box-shadow: 0 3px 0 rgba(0, 0, 0, .35); }
 .rel-cel-bolinhas { position: relative; width: 100%; aspect-ratio: 1.6; background: rgba(0, 0, 0, .35); border-radius: 22px; }
 .rel-cel-bolinhas i { position: absolute; width: 8%; aspect-ratio: 1; margin: -4% 0 0 -4%; border-radius: 50%; box-shadow: inset -2px -3px 0 rgba(0, 0, 0, .2); }

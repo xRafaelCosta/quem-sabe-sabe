@@ -6,7 +6,7 @@ import { PERSONAGENS, personagem } from '../core/personagens.js';
 import { RODADAS, TEMAS } from '../core/conteudo.js';
 import { PACOTES, LIMITES_CONFIG, MIN_JOGADORES, configDoPacote, qtdPadrao, limitesQtd, rotuloQtd } from '../core/config.js';
 import { PONTOS } from '../core/pontuacao.js';
-import { INFO_RELAMPAGO } from '../core/relampago.js';
+import { INFO_RELAMPAGO, comoRelampago, textoSegundos } from '../core/relampago.js';
 import { COR_GENIUS, NOME_COR_GENIUS, corAcesaGenius } from '../core/genius.js';
 import { TAMANHO_NOME } from '../core/partida.js';
 import {
@@ -414,6 +414,18 @@ function useFaltam(ms) {
   return Math.max(0, fim.current - performance.now());
 }
 
+/**
+ * Acabou o tempo do mini-game sem jogada: avisa a TV (que fecha na hora, sem esperar a folga da
+ * rede) e devolve quanto falta. `jogou` é verdadeiro depois que o jogador mandou algo.
+ */
+function useTempoDoJogo(restanteMs, jogou, mandar) {
+  const falta = useFaltam(restanteMs);
+  useEffect(() => {
+    if (falta <= 0 && !jogou) mandar({ semResposta: true });
+  }, [falta <= 0]);
+  return falta;
+}
+
 /** Dedo Nervoso: conta os toques por 10 segundos e manda o total. */
 function DedoCel({ m, mandar }) {
   const [toques, setToques] = useState(0);
@@ -445,6 +457,12 @@ function SinalCel({ m, mandar }) {
   const [feito, setFeito] = useState(null);
   const t0 = useRef(null);
   if (m.verde && t0.current == null) t0.current = performance.now();
+  // passou a janela depois do verde sem tocar: avisa a TV
+  useEffect(() => {
+    if (!m.verde || feito) return undefined;
+    const id = setTimeout(() => { setFeito({ tarde: true }); mandar({ semResposta: true }); }, m.janelaMs ?? 4000);
+    return () => clearTimeout(id);
+  }, [m.verde, Boolean(feito)]);
   const tocar = (e) => {
     e.preventDefault();
     if (feito) return;
@@ -460,20 +478,26 @@ function SinalCel({ m, mandar }) {
     vibrar(30);
   };
   if (feito?.queimou) return html`<div class="aviso-cel olhe"><div class="olho">🔥</div><b>Queimou a largada!</b>Tocou antes do verde.</div>`;
+  if (feito?.tarde) return html`<div class="aviso-cel olhe"><div class="olho">⏰</div><b>Passou o tempo!</b>Aguarde os outros…</div>`;
   if (feito) return html`<div class="aviso-cel olhe"><div class="olho">⚡</div><b>${(feito.ms / 1000).toFixed(3).replace('.', ',')} s</b>Aguarde os outros…</div>`;
   return html`<button class=${`rel-cel-sinal ${m.verde ? 'verde' : 'vermelho'}`} onPointerDown=${tocar} onContextMenu=${(e) => e.preventDefault()}>
     ${m.verde ? 'TOQUE!' : 'Espere o verde…'}</button>`;
 }
 
-/** Segura 5 Segundos: segura o dedo e solta quando achar que passaram 5 s (sem relógio). */
-function SeguraCel({ mandar }) {
+/** Segura o Tempo: segura o dedo e solta quando achar que passou o tempo sorteado (sem relógio). */
+function SeguraCel({ m, mandar }) {
   const [estado, setEstado] = useState('espera');
   const inicio = useRef(0);
-  const limite = useRef(null);
-  const soltar = () => {
+  const dedo = useRef(null); // só o dedo que apertou solta: outro dedo encostando e saindo não conta
+  const trava = useRef(null);
+  const tetoMs = m.limiteMs ?? 12000;
+  const alvo = textoSegundos(m.alvoMs ?? 5000);
+  const falta = useTempoDoJogo(m.restanteMs, estado !== 'espera', mandar);
+  const soltar = (e) => {
     if (inicio.current === 0) return;
-    clearTimeout(limite.current);
-    const ms = Math.min(12000, Math.round(performance.now() - inicio.current));
+    if (e && dedo.current != null && e.pointerId !== dedo.current) return;
+    clearTimeout(trava.current);
+    const ms = Math.min(tetoMs, Math.round(performance.now() - inicio.current));
     inicio.current = 0;
     setEstado('solto');
     mandar({ ms });
@@ -481,34 +505,44 @@ function SeguraCel({ mandar }) {
   };
   const apertar = (e) => {
     e.preventDefault();
-    if (estado !== 'espera') return;
+    if (estado !== 'espera' || falta <= 0) return;
     inicio.current = performance.now();
+    dedo.current = e.pointerId;
     setEstado('segurando');
     vibrar(20);
-    limite.current = setTimeout(soltar, 12000);
+    trava.current = setTimeout(() => soltar(null), tetoMs);
     try { e.currentTarget.setPointerCapture?.(e.pointerId); } catch { /* sem captura */ }
   };
   if (estado === 'solto') return html`<div class="aviso-cel olhe"><div class="olho">✋</div><b>Soltou!</b>Aguarde os outros…</div>`;
+  if (estado === 'espera' && falta <= 0) return html`<div class="aviso-cel olhe"><div class="olho">⏰</div><b>Passou o tempo!</b>Aguarde os outros…</div>`;
   return html`<button class=${`rel-cel-segura ${estado}`} onPointerDown=${apertar} onPointerUp=${soltar} onPointerCancel=${soltar}
-    onContextMenu=${(e) => e.preventDefault()}>${estado === 'segurando' ? 'Segurando… solte aos 5 s!' : 'Segure aqui'}</button>`;
+    onContextMenu=${(e) => e.preventDefault()}><span class="rel-cel-alvo">${(m.alvoMs ?? 5000) / 1000}</span>
+    ${estado === 'segurando' ? `Segurando… solte aos ${alvo}!` : `Segure por ${alvo}`}</button>`;
 }
 
 /** Quantas Bolinhas?: longe da TV as bolinhas aparecem aqui por 2 s; depois é só chutar. */
 function BolinhasCel({ m, mandar }) {
-  const [texto, setTexto] = useState('');
-  const [enviado, setEnviado] = useState(null);
   if (m.etapa === 'mostrando') {
     return m.bolinhas
       ? html`<div class="rel-cel-bolinhas">${m.bolinhas.map((p, i) => html`<i key=${i} style=${`left:${p.x}%;top:${p.y}%;background:${p.cor}`}></i>`)}</div><p class="[margin:0] tw-text-center [font-size:18px] [opacity:.85]">Conte rápido!</p>`
       : html`<div class="aviso-cel olhe"><div class="olho">👀</div>Conte as bolinhas na TV!</div>`;
   }
+  return html`<${ChuteBolinhas} m=${m} mandar=${mandar} />`;
+}
+
+/** A hora de chutar: o tempo é o mesmo da TV; passou, o chute não vale. */
+function ChuteBolinhas({ m, mandar }) {
+  const [texto, setTexto] = useState('');
+  const [enviado, setEnviado] = useState(null);
+  const falta = useTempoDoJogo(m.restanteMs, enviado != null, mandar);
   const enviarChute = () => {
     const n = Number(texto);
-    if (!Number.isInteger(n) || n < 0 || n > 200) return;
+    if (falta <= 0 || !Number.isInteger(n) || n < 0 || n > 200) return;
     if (mandar({ palpite: n })) { setEnviado(n); vibrar(30); }
   };
   if (enviado != null) return html`<div class="aviso-cel olhe"><div class="olho">🔵</div><b>Chute: ${enviado}</b>Aguarde os outros…</div>`;
-  return html`<div class="rel-cel-chute"><b>Quantas bolinhas eram?</b>
+  if (falta <= 0) return html`<div class="aviso-cel olhe"><div class="olho">⏰</div><b>Passou o tempo!</b>Aguarde os outros…</div>`;
+  return html`<div class="rel-cel-chute"><b>Quantas bolinhas eram?</b><small>${Math.ceil(falta / 1000)} s</small>
     <input type="number" inputmode="numeric" min="0" max="200" value=${texto} onInput=${(e) => setTexto(e.target.value)} placeholder="?" />
     <button class="botao grande" disabled=${texto === ''} onClick=${enviarChute}>Enviar chute</button></div>`;
 }
@@ -517,12 +551,14 @@ function BolinhasCel({ m, mandar }) {
 function TintaCel({ m, mandar }) {
   const t0 = useRef(performance.now());
   const [enviado, setEnviado] = useState(false);
+  const falta = useTempoDoJogo(m.restanteMs, enviado, mandar);
   const tocar = (i) => {
-    if (enviado) return;
+    if (enviado || falta <= 0) return;
     const ms = Math.max(1, Math.round(performance.now() - t0.current));
     if (mandar({ opcao: i, ms })) { setEnviado(true); vibrar(30); }
   };
   if (enviado) return html`<div class="aviso-cel olhe"><div class="olho">🎨</div><b>Enviado!</b>Aguarde os outros…</div>`;
+  if (falta <= 0) return html`<div class="aviso-cel olhe"><div class="olho">⏰</div><b>Passou o tempo!</b>Aguarde os outros…</div>`;
   return html`<div class="tw-flex tw-flex-col [gap:12px] tw-text-center [font-size:20px]">
     ${m.palavra ? html`<div class="[font-size:min(15vw,66px)] tw-font-black [letter-spacing:2px] [padding:4vh_0] [text-shadow:0_3px_0_rgba(0,_0,_0,_.55)] [-webkit-text-stroke:2px_rgba(0,_0,_0,_.45)]" style=${`color:${m.palavra.css}`}>${m.palavra.texto}</div>` : html`<p class="[margin:0] tw-text-center [font-size:18px] [opacity:.85]">Olhe a TV: qual é a cor da tinta?</p>`}
     <b>Toque na cor da tinta:</b>
@@ -802,7 +838,7 @@ function RelampagoCel({ v }) {
   }, [confirmado]);
   let corpo;
   if (m.etapa === 'explicando') {
-    corpo = html`<div class="aviso-cel olhe"><div class="olho">${info.icone}</div><p>${info.como}</p><small>Prepare o dedo!</small></div>`;
+    corpo = html`<div class="aviso-cel olhe"><div class="olho">${info.icone}</div><p>${comoRelampago(m.tipo, m)}</p><small>Prepare o dedo!</small></div>`;
   } else if (m.etapa === 'resultado') {
     corpo = html`<div class=${`rel-cel-fim ${m.ganhei ? 'ganhei' : ''}`}>
       <div class="olho">${m.ganhei ? '🏆' : '😅'}</div>
@@ -818,7 +854,7 @@ function RelampagoCel({ v }) {
     corpo = html`<div class="aviso-cel olhe"><div class="olho">✅</div><b>Resposta enviada!</b>Aguarde os outros…</div>`;
   } else if (m.tipo === 'dedo') corpo = html`<${DedoCel} m=${m} mandar=${mandar} />`;
   else if (m.tipo === 'sinal') corpo = html`<${SinalCel} m=${m} mandar=${mandar} />`;
-  else if (m.tipo === 'segura') corpo = html`<${SeguraCel} mandar=${mandar} />`;
+  else if (m.tipo === 'segura') corpo = html`<${SeguraCel} m=${m} mandar=${mandar} />`;
   else if (m.tipo === 'bolinhas') corpo = html`<${BolinhasCel} m=${m} mandar=${mandar} />`;
   else if (m.tipo === 'tinta') corpo = html`<${TintaCel} m=${m} mandar=${mandar} />`;
   else corpo = html`<${GeniusCel} m=${m} mandar=${mandar} />`;
