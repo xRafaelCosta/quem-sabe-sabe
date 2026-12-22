@@ -1966,7 +1966,7 @@ export class Partida {
     }
     this.qe = {
       ids, jogo: 0, totalJogos: this.rodada.perguntas.length, texto: '', etapa: 'espera',
-      respostas: {}, recusadas: new Set(), itens: [], autores: [], item: 0, votos: {}, revelado: false,
+      respostas: {}, recusadas: new Set(), itens: [], autores: [], item: 0, votos: {}, todosVotos: [], revelado: false,
     };
     this.novaPerguntaQE();
   }
@@ -1984,6 +1984,7 @@ export class Partida {
     Q.autores = [];
     Q.item = 0;
     Q.votos = {};
+    Q.todosVotos = [];
     Q.revelado = false;
     this.resultado = null;
     this.prazo = null;
@@ -2082,6 +2083,7 @@ export class Partida {
       Q.itens = autores.map((a) => ({ texto: Q.respostas[a] }));
       Q.item = 0;
       Q.votos = {};
+      Q.todosVotos = [];
       Q.etapa = 'espera';
       this.fase = 'qeVotando';
     }
@@ -2090,14 +2092,37 @@ export class Partida {
   }
 
   /**
-   * Acabou a votação da resposta: apura, mas ainda não dá pontos nem entrega o autor
-   * (isso só sai em `revelarQE`, no momento da revelação na TV).
+   * Acabou a votação da resposta: guarda os votos e passa para a próxima resposta, SEM revelar nada.
+   * Só depois que todas as respostas foram votadas começa a revelação (uma a uma, `seguirQE`): assim
+   * ninguém descobre o autor das últimas respostas por eliminação dos que já apareceram.
    */
   fecharVotoQE() {
     const Q = this.qe;
     if (this.fase !== 'qeVotando' || !Q || Q.etapa !== 'votando') return false;
-    const autor = Q.autores[Q.item];
-    const ap = apurarRespostaQE(Q.ids, autor, Q.votos);
+    Q.todosVotos[Q.item] = { ...Q.votos };
+    this.prazo = null;
+    this.duracao = null;
+    if (Q.item < Q.itens.length - 1) {
+      Q.item += 1;
+      Q.votos = {};
+      Q.etapa = 'espera';
+      this.fase = 'qeVotando';
+    } else {
+      this.prepararRevelacaoQE(0);
+    }
+    this.mudou();
+    return true;
+  }
+
+  /**
+   * Apura a resposta `item` com os votos guardados, mas ainda não dá pontos nem entrega o autor
+   * (isso só sai em `revelarQE`, no momento da revelação na TV).
+   */
+  prepararRevelacaoQE(item) {
+    const Q = this.qe;
+    const autor = Q.autores[item];
+    const votos = Q.todosVotos[item] ?? {};
+    const ap = apurarRespostaQE(Q.ids, autor, votos);
     const mult = this.rodada?.dobro ? 2 : 1;
     const pontosAutor = ap.enganados.length * PONTOS.quemEscreveuEnganou * mult;
     const porJogador = {};
@@ -2105,23 +2130,22 @@ export class Partida {
       const acertou = ap.acertaram.includes(id);
       const enganado = ap.enganados.includes(id);
       const pontos = (acertou ? PONTOS.quemEscreveuAcerto * mult : 0) + (id === autor ? pontosAutor : 0);
-      porJogador[id] = { respondeu: id in Q.votos, voto: Q.votos[id] ?? null, acertou, enganado, pontos, autor: id === autor };
+      porJogador[id] = { respondeu: id in votos, voto: votos[id] ?? null, acertou, enganado, pontos, autor: id === autor };
     }
-    const ultimoItem = Q.item >= Q.itens.length - 1;
+    const ultimoItem = item >= Q.itens.length - 1;
+    Q.item = item;
+    Q.votos = { ...votos };
+    Q.revelado = false;
     this.resultado = {
       porJogador,
       qe: {
-        jogo: Q.jogo, totalJogos: Q.totalJogos, item: Q.item, totalItens: Q.itens.length, ultimoItem,
-        fim: ultimoItem && Q.jogo >= Q.totalJogos, mult, texto: Q.itens[Q.item].texto,
-        autor, votos: { ...Q.votos }, acertaram: ap.acertaram, enganados: ap.enganados, pontosAutor,
+        jogo: Q.jogo, totalJogos: Q.totalJogos, item, totalItens: Q.itens.length, ultimoItem,
+        fim: ultimoItem && Q.jogo >= Q.totalJogos, mult, texto: Q.itens[item].texto,
+        autor, votos: { ...votos }, acertaram: ap.acertaram, enganados: ap.enganados, pontosAutor,
       },
     };
     Q.etapa = 'resultado';
-    this.prazo = null;
-    this.duracao = null;
     this.fase = 'qeRevelando';
-    this.mudou();
-    return true;
   }
 
   /** A TV faz a revelação: só agora o autor vira público e os pontos entram. */
@@ -2139,7 +2163,7 @@ export class Partida {
     return true;
   }
 
-  /** Depois da revelação: próxima resposta, próxima pergunta ou fim da rodada. */
+  /** Depois de revelar uma resposta: a próxima revelação, a próxima pergunta ou o fim da rodada. */
   seguirQE() {
     const Q = this.qe;
     const r = this.resultado?.qe;
@@ -2151,14 +2175,7 @@ export class Partida {
     this.revelarQE();
     if (r?.fim) this.fase = 'fimRodada';
     else if (r?.ultimoItem) this.novaPerguntaQE();
-    else {
-      Q.item += 1;
-      Q.votos = {};
-      Q.revelado = false;
-      Q.etapa = 'espera';
-      this.resultado = null;
-      this.fase = 'qeVotando';
-    }
+    else this.prepararRevelacaoQE(Q.item + 1); // a próxima resposta da revelação (a votação já acabou)
   }
 
   /** Relógio da escrita e da votação. */
