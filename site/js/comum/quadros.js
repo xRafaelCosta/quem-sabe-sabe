@@ -114,7 +114,7 @@ export const QUADROS = {
   },
   x1: {
     nome: 'Vem pro X1', linhas: ['Vem pro', 'X1'], icone: 'espadas',
-    slogan: 'Escolha seu adversário. Melhor de 3, quem vencer leva mil!',
+    slogan: 'Escolha seu adversário. Melhor de 3: quem fizer 2 leva 500!',
     cores: ['#1a0526', '#ff006e', '#ffbe0b'], musica: 'coracao', cenario: 'desempate',
   },
   codeboom: {
