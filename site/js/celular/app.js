@@ -777,7 +777,16 @@ function RelampagoCel({ v }) {
   const m = v.relampago;
   const info = INFO_RELAMPAGO[m.tipo];
   const mandou = useRef(false);
-  const mandar = (dados) => { mandou.current = true; return acao('relampago', { dados }); };
+  // o que o celular mediu fica guardado e é reenviado até a TV confirmar (m.respondi): se a conexão
+  // piscar na hora de mandar, a jogada não se perde
+  const pendente = useRef(null);
+  const mandar = (dados) => { mandou.current = true; pendente.current = dados; return acao('relampago', { dados }); };
+  const confirmado = m.respondi || m.etapa === 'resultado';
+  useEffect(() => {
+    if (confirmado) { pendente.current = null; return undefined; }
+    const id = setInterval(() => { if (pendente.current) acao('relampago', { dados: pendente.current }); }, 700);
+    return () => clearInterval(id);
+  }, [confirmado]);
   let corpo;
   if (m.etapa === 'explicando') {
     corpo = html`<div class="aviso-cel olhe"><div class="olho">${info.icone}</div><p>${info.como}</p><small>Prepare o dedo!</small></div>`;
