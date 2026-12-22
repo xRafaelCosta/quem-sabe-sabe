@@ -5,7 +5,7 @@
 export const NOVIDADES = [
   {
     id: '2026-12-22g',
-    titulo: 'Crie seu personagem, Segura o Tempo e o mapa no celular',
+    titulo: 'Crie seu personagem, Segura o Tempo, mapa no celular e jogo mais vivo para quem está longe',
     secoes: [
       {
         titulo: '✨ Novidades',
@@ -21,6 +21,9 @@ export const NOVIDADES = [
           'Quem Escreveu?: agora todo mundo vota em todas as respostas primeiro, e os autores só aparecem no final, uma de cada vez. Assim as últimas não ficam fáceis de adivinhar por eliminação',
           'Mini-games entre as rodadas: quem não joga a tempo fica de fora, e o resultado sai assim que o tempo acaba',
           'Quantas Bolinhas? e Cor da Tinta: o celular mostra o tempo e não aceita jogada depois que ele acaba, igual à TV',
+          'Estou longe: o celular agora toca os efeitos e a música do jogo (baixinha, dá para desligar no botão do alto-falante), o Zé aparece falando no alto da tela com a mesma cara da TV e os emotes e frases dos outros jogadores sobem na tela',
+          'Estou longe: depois de responder, a pergunta e as alternativas continuam na tela, com a sua marcada',
+          'Quem acerta vê uma chuva de confete no celular, e o relógio fica vermelho nos últimos 5 segundos',
         ],
       },
       {
@@ -28,6 +31,12 @@ export const NOVIDADES = [
         itens: [
           'Mini-games entre as rodadas: se a conexão de alguém cair por um instante, o resultado espera a jogada em vez de dar "não jogou"',
           'Segura o Tempo: encostar e tirar outro dedo da tela não solta mais o botão antes da hora',
+          'Mão na Campainha: o botão de apertar fica no alto da tela, sem precisar rolar para achar',
+          'Na Berlinda: os dois botões cabem na tela de celulares pequenos',
+          'A fala do Zé no celular não empurra mais a tela para baixo na hora de tocar',
+          'Jogo do Impostor e Quem Escreveu?: quem joga longe vê as palavras dos outros logo no começo da tela, sem rolar',
+          'Vem pro X1: a tela do celular não balança mais de lado',
+          'Fuja da Maioria: o celular mostra o objetivo da rodada',
         ],
       },
     ],
