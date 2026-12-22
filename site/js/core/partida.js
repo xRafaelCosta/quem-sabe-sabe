@@ -41,7 +41,7 @@ import {
   TEMPO_CAMPAINHA, TEMPO_VEZ_CAMPAINHA, TEMPO_ROUBO, TEMPO_RELAMPAGO, PASSO_SUMINDO, TEMPO_CORINGA, TEMPO_CODIGO_BOOM, TEMPO_CHUTE_BOOM, DICA_EMOJI, CHANCES_EMOJI,
   TEMPO_VOTO_LOROTA, DICA_RABISCO, FATORES_TEMPO,
 } from './config.js';
-import { montarRodadas, perguntaDesempate, prepararPergunta, MAX_PERGUNTAS_X1 } from './selecao.js';
+import { montarRodadas, perguntaDesempate, prepararPergunta, MAX_PERGUNTAS_X1, MAX_SEM_PONTO_X1 } from './selecao.js';
 import { confereTexto, confereFrase, lerNumero, ordemCerta, agruparRespostas } from './respostas.js';
 import {
   PONTOS, pontosVelocidade, bonusSequencia, pontosPistas, pontosVF, pontosEstimativa, erroRelativo,
@@ -1153,9 +1153,11 @@ export class Partida {
     const ponto = ids.filter((id) => porJogador[id]?.acertou)
       .sort((a, b) => (porJogador[a].ms ?? Infinity) - (porJogador[b].ms ?? Infinity))[0] ?? null;
     if (ponto) d.placar[ponto] += 1;
+    // duas perguntas seguidas em que os dois erram: o duelo acaba (quem está na frente leva; empatado, ninguém)
+    d.semPonto = ponto ? 0 : (d.semPonto ?? 0) + 1;
     let fim = false;
     if (ponto && d.placar[ponto] >= 2) { d.vencedor = ponto; fim = true; }
-    else if (d.n >= MAX_PERGUNTAS_X1) { this.fimDueloX1(); fim = true; }
+    else if (d.n >= MAX_PERGUNTAS_X1 || d.semPonto >= MAX_SEM_PONTO_X1) { this.fimDueloX1(); fim = true; }
     if (d.vencedor && !d.pago) {
       d.pago = true;
       const bonus = PONTOS.x1 * (this.rodada?.dobro ? 2 : 1);

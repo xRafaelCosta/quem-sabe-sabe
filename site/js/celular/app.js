@@ -1265,13 +1265,18 @@ function CassinoCel({ v }) {
     ${c.etapa === 'aberta' && c.totalDecidem > 1 ? html`<small class="cas-cel-prontos">${c.prontos}/${c.totalDecidem} decidiram</small>` : ''}</div>`;
 }
 
-/** Quem não ficou na pergunta (não foi, ou correu): só assiste. */
+/**
+ * Quem não ficou na pergunta (não foi, ou correu): só assiste. A pergunta e as alternativas
+ * aparecem aqui também (sem botão de resposta), para acompanhar quem ficou.
+ */
 function CassinoFora({ v }) {
   const c = v.cassino;
-  return html`<div class="aviso-cel cas-fora"><div class="olho">${c?.correu ? '🏃' : '🙈'}</div>
+  const acompanha = Boolean(v.pergunta?.texto) && ['lendo', 'respondendo'].includes(v.fase);
+  return html`<div class=${`aviso-cel cas-fora ${acompanha ? 'cas-acompanha' : ''}`}><div class="olho">${c?.correu ? '🏃' : '🙈'}</div>
     <b>${c?.correu ? 'Você correu!' : 'Você está fora desta pergunta'}</b>
     ${c ? html`<span>🪙 Pote ${pontos(c.pote)}</span>` : ''}
-    ${v.longe ? '' : 'Assista na TV!'}</div>`;
+    ${acompanha ? html`<small>Acompanhe a pergunta:</small>` : v.longe ? '' : 'Assista na TV!'}</div>
+    ${acompanha ? html`<${CartaoPergunta} v=${v} alternativas />` : ''}`;
 }
 
 /** Aposta (quanto arriscar) e Berlinda (vai acertar ou errar), antes da pergunta. */

@@ -16,6 +16,8 @@ const CICLO_RACIOCINIO = ['logica', 'estimativa', 'conta', 'logica', 'ordenar', 
 const FILA_BALAO = 14;
 // Vem pro X1: perguntas no máximo por duelo (melhor de 3, com sobra para quando ninguém acerta)
 export const MAX_PERGUNTAS_X1 = 5;
+// Vem pro X1: o duelo acaba se os dois erram esta quantidade de perguntas seguidas
+export const MAX_SEM_PONTO_X1 = 2;
 
 /**
  * Instância da pergunta como ela vai para a tela. Múltipla e lógica NÃO são

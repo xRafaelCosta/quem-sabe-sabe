@@ -5365,6 +5365,25 @@ body.modo-celular {
   font-size: 22px;
 }
 
+/* quem correu ou ficou de fora acompanha a pergunta: o aviso encolhe para as alternativas caberem na tela */
+
+.cas-fora.cas-acompanha {
+  flex: 0 0 auto;
+  min-height: 0;
+  padding: 4px 12px 0;
+  gap: 2px;
+  font-size: 16px;
+}
+
+.cas-fora.cas-acompanha .olho {
+  font-size: 38px;
+  line-height: 1;
+}
+
+.cas-fora.cas-acompanha b {
+  font-size: 20px;
+}
+
 /* palavras longas na tabela do impostor: letra menor em vez de quebrar a palavra no meio */
 
 .imp-cel-linha > :not(.imp-cel-quem) {

@@ -416,7 +416,7 @@ test('X1: do líder ao último, cada um chama quem ainda não duelou; melhor de 
   assert.equal(p.fase, 'fimRodada');
 });
 
-test('X1: com 5 perguntas sem ninguém chegar a 2, vence quem está na frente; empatado, ninguém', () => {
+test('X1: sem ninguém chegar a 2, vence quem está na frente; empatado, ninguém', () => {
   const p = partidaX1(['a', 'b'], true);
   assert.equal(p.x1.desafiante, 'b');
   p.desafiar('b', 0);
@@ -424,12 +424,34 @@ test('X1: com 5 perguntas sem ninguém chegar a 2, vence quem está na frente; e
   pontoPara(p, 'a', 0); p.avancar();
   pontoPara(p, 'b', 1000); p.avancar();
   pontoPara(p, null, 2000); p.avancar();
-  pontoPara(p, null, 3000); p.avancar();
-  const r = pontoPara(p, null, 4000);
-  assert.equal(r.fim, true);
+  const r = pontoPara(p, null, 3000);
+  assert.equal(r.fim, true, 'duas seguidas sem ponto encerram o duelo');
   assert.equal(r.vencedor, null, '1 a 1: ninguém leva');
   p.avancar();
   assert.equal(p.fase, 'fimRodada');
+});
+
+test('X1: se os dois erram duas seguidas, quem estava na frente leva; uma só errada não encerra', () => {
+  const p = partidaX1(['a', 'b'], true);
+  p.desafiar('b', 0);
+  p.avancar();
+  pontoPara(p, 'a', 0); p.avancar();
+  let r = pontoPara(p, null, 1000);
+  assert.equal(r.fim, false, 'uma pergunta errada pelos dois não acaba o duelo');
+  p.avancar();
+  pontoPara(p, 'b', 2000); p.avancar(); // zera a contagem de erros seguidos
+  pontoPara(p, null, 3000); p.avancar();
+  r = pontoPara(p, null, 4000);
+  assert.equal(r.fim, true);
+  assert.equal(r.vencedor, null, '1 a 1');
+  const q = partidaX1(['a', 'b'], true);
+  q.desafiar('b', 0);
+  q.avancar();
+  pontoPara(q, 'a', 0); q.avancar();
+  pontoPara(q, null, 1000); q.avancar();
+  r = pontoPara(q, null, 2000);
+  assert.equal(r.fim, true);
+  assert.equal(r.vencedor, 'a', '1 a 0 quando acabam as tentativas: quem está na frente leva');
 });
 
 test('X1: na última rodada o bônus dobra', () => {

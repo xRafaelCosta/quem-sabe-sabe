@@ -308,6 +308,26 @@ test('cassino: pagar completa até a mesa; correr sai e perde o que pôs na fase
   assert.equal(total(p), 4000, 'o pote só muda de mãos: nada some nem aparece');
 });
 
+test('cassino: quem correu (ou não foi) acompanha a pergunta e as alternativas, sem poder responder', () => {
+  const p = partidaCassino();
+  fasetema(p, 100, ['b', 'c']); // d fica de fora
+  p.avancar();
+  passo(p, { a: 500, b: 100, c: 250 }, 3000);
+  p.avancar();
+  passo(p, { b: 'pagar', c: 'correr' }, 4000);
+  p.avancar();
+  assert.equal(p.fase, 'lendo');
+  for (const id of ['c', 'd']) {
+    const v = vistaCelular(p, id, 5000);
+    assert.equal(v.pergunta.participa, false, `${id} não responde`);
+    assert.ok(v.pergunta.texto, `${id} vê o enunciado já na leitura`);
+    assert.deepEqual(v.pergunta.alternativas, ['a', 'b', 'c', 'd'], `${id} vê as alternativas`);
+  }
+  p.abrirRespostas(5000);
+  for (const id of ['c', 'd']) assert.equal(p.responder(id, 2, 5050).erro, 'nao-participa');
+  assert.deepEqual(vistaCelular(p, 'c', 5100).pergunta.alternativas, ['a', 'b', 'c', 'd'], 'e durante a resposta');
+});
+
 test('cassino: se todos correrem, quem apostou mais leva o pote sozinho, sem pergunta', () => {
   const p = partidaCassino();
   fasetema(p, 50, ['b', 'c']);

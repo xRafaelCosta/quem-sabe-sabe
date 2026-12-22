@@ -4,6 +4,19 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-22',
+    titulo: 'Vem pro X1 mais ligeiro e Cassino mais fácil de acompanhar',
+    secoes: [
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Vem pro X1: se os dois erram, o jogo segue mais rápido, e o duelo acaba se os dois errarem duas perguntas seguidas',
+          'Cassino: quem correu ou ficou de fora agora vê a pergunta e as alternativas no celular para acompanhar quem ficou na mão',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-21d',
     titulo: 'Visual mais bonito e organizado',
     secoes: [

@@ -832,10 +832,12 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       if (!comentario && !rapida && fogo.acendeu) comentario = fala('fogo');
       if (!comentario && !rapida && fogo.apagou) comentario = fala('fogoApagou');
       if (comentario) await falar(t, comentario);
-      const extra = !rapida && (q.curiosidade || q.explicacao || q.significado);
+      // Vem pro X1: se os dois erraram, segue rápido (sem parar para ler a curiosidade)
+      const x1Erraram = Boolean(r.x1) && !r.x1.ponto;
+      const extra = !rapida && !x1Erraram && (q.curiosidade || q.explicacao || q.significado);
       // um respiro para ler a curiosidade (que não é falada) e ver o placar mudar de lugar;
       // curto de propósito: o jogo não pode ficar parado entre uma pergunta e outra
-      await esperar(t, extra ? Math.min(5000, Math.max(2000, extra.length * 32)) : (rapida ? 700 : 1400));
+      await esperar(t, extra ? Math.min(5000, Math.max(2000, extra.length * 32)) : (rapida || x1Erraram ? 700 : 1400));
       // no relâmpago as frases emendam direto; o resto passa pela vinheta (o roubo vem sem corte)
       const vemRoubo = r.roubo && !r.roubo.feito;
       if (destaque) mudarCena({ destaque: null });
