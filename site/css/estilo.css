@@ -10138,6 +10138,20 @@ body.modo-celular {
   }
 }
 
+/* Resultado do Onde Fica? no celular: o mapa com a estrela e os pinos de todos */
+
+.mapa-resultado-cel {
+  width: 100%;
+  margin-top: 12px;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0,0,0,.35);
+}
+
+.mapa-resultado-cel .mapa-tv {
+  height: 100%;
+}
+
 /* Rabisco: prancheta no celular e quadro na TV */
 
 /* ---- celular: prancheta ---- */

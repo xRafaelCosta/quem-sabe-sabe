@@ -15,6 +15,8 @@ import {
 import { coresQuadro, LogoQuadro } from '../comum/quadros.js';
 import { LIMITES } from '../core/conteudo.js';
 import { MapaCel } from './mapa-cel.js';
+import { MapaTV } from '../tv/mapa-tv.js';
+import { geometria } from '../core/mapa.js';
 import { Prancheta } from './prancheta.js';
 import { QuadroDesenho } from '../tv/quadro-desenho.js';
 
@@ -1092,6 +1094,19 @@ function LocalCel({ v }) {
       aoResponder=${(valor) => { if (acao('responder', { valor })) vibrar(30); }} />`;
 }
 
+const FOLGA_MAPA_CEL = 0.14;
+
+/** Onde Fica?: na revelação, o lugar certo (estrela) e o pino de cada jogador, como na TV. */
+function MapaResultadoCel({ mapa }) {
+  if (!mapa?.pinos?.length) return null;
+  const pinos = mapa.pinos.map((x) => ({
+    id: x.id, lat: x.lat, lon: x.lon, km: x.km, nome: x.eu ? 'Você' : x.nome,
+    src: srcPersonagem(x.personagem, x.perto ? 'acertou' : null),
+  }));
+  const g = geometria(mapa.mapa);
+  return html`<div class="mapa-resultado-cel" style=${`aspect-ratio:${g.largura}/${g.altura * (1 + FOLGA_MAPA_CEL * 1.4)}`}><${MapaTV} mapa=${mapa.mapa} certo=${mapa.certo} pinos=${pinos} escala=${mapa.mapa === 'mundo' ? 2.1 : 1.6} folga=${FOLGA_MAPA_CEL} /></div>`;
+}
+
 /** Rabisco: quem desenha ganha a prancheta; os outros chutam até acertar. */
 function RabiscoCel({ v }) {
   const p = v.pergunta;
@@ -1552,7 +1567,7 @@ function Resultado({ v }) {
     titulo = !r.respondeu ? 'Não respondeu' : r.iguais ? `Pensou igual a mais ${r.iguais === 1 ? '1 pessoa' : `${r.iguais} pessoas`}!` : 'Ninguém pensou igual a você!';
     linha = html`Você escreveu: <b>${r.valor ?? '—'}</b>${r.certo ? html`<br />A mais escrita: <b>${r.certo}</b>` : ''}`;
   }
-  return html`<div class=${`resultado ${classe} ${v.longe ? 'compacto' : ''}`}>
+  return html`<div class=${`resultado ${classe} ${v.longe || r.mapa ? 'compacto' : ''}`}>
     ${v.eu?.personagem && !assistiu ? html`<img class="reacao" src=${srcPersonagem(v.eu.personagem, feliz ? 'acertou' : 'errou')} alt="" draggable="false" />` : ''}
     <div class="res-titulo">${titulo}</div>
     ${r.pontos > 0 && !v.secreto ? html`<div class="res-pontos">+${pontos(r.pontos)}</div>` : ''}
@@ -1567,7 +1582,7 @@ function Resultado({ v }) {
     <div class="[font-size:19px]">${linha}</div>
     ${v.longe && v.pergunta?.texto && !r.bomba ? html`<p class="[margin:0] [font-size:15px] [opacity:.8]">${v.pergunta.texto}</p>` : ''}
     ${v.longe && r.extra ? html`<p class="[margin:0] [font-size:16px] [background:rgba(0,0,0,.25)] [border-radius:12px] [padding:8px_12px]">${r.extra}</p>` : ''}
-  </div>${v.longe ? html`<${RespostasDeTodos} r=${r} />` : ''}`;
+  </div>${r.mapa ? html`<${MapaResultadoCel} mapa=${r.mapa} />` : ''}${v.longe ? html`<${RespostasDeTodos} r=${r} />` : ''}`;
 }
 
 /** Emotes e frases prontas que aparecem saindo do seu personagem na TV. */

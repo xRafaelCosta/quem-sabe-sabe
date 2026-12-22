@@ -4,9 +4,10 @@ import { DESENHO_MAPAS } from './mapas.js';
 
 /**
  * `viewBox` (texto) permite aproximar; sem ele mostra o mapa inteiro.
+ * `margemTopo` e `margemBase` esticam o mar para cima e para baixo (quando o enquadramento passa da borda).
  * `destaque` (sigla da UF) pinta um estado de leve. `svgRef` e demais props vão para o <svg>.
  */
-export function MapaSVG({ mapa, viewBox, filhos = null, destaque = null, svgRef = null, ...resto }) {
+export function MapaSVG({ mapa, viewBox, filhos = null, destaque = null, svgRef = null, margemTopo = 0, margemBase = 0, ...resto }) {
   const d = DESENHO_MAPAS[mapa];
   const caixa = viewBox ?? `0 0 ${d.largura} ${d.altura}`;
   const mar = `mapa-mar-${mapa}`;
@@ -16,7 +17,7 @@ export function MapaSVG({ mapa, viewBox, filhos = null, destaque = null, svgRef 
         <stop offset="0" stop-color="#2a6fdb" /><stop offset="1" stop-color="#1d4e89" />
       </linearGradient>
     </defs>
-    <rect class="mapa-mar" x="0" y="0" width=${d.largura} height=${d.altura} fill=${`url(#${mar})`} />
+    <rect class="mapa-mar" x="0" y=${-margemTopo} width=${d.largura} height=${d.altura + margemTopo + margemBase} fill=${`url(#${mar})`} />
     ${mapa === 'brasil'
       ? html`<path class="mapa-vizinhos" d=${d.vizinhos} />
         <g class="mapa-estados">${d.estados.map((e) => html`<path key=${e.uf} d=${e.d} />`)}</g>
