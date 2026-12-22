@@ -317,6 +317,31 @@ test('partida: sem mini marcado, desligado ou com um jogador só conectado, pula
   }
 });
 
+test('partida: quem teve a conexão piscando no meio do jogo ainda é esperado e a jogada reenviada conta', () => {
+  const p = noFimDaPrimeira('segura');
+  p.avancar();
+  p.abrirRelampago(0);
+  p.desconectar('c', 1000);
+  assert.ok(p.responderRelampago('a', { ms: 2100 }, 2000).ok);
+  assert.ok(p.responderRelampago('b', { ms: 1800 }, 2000).ok);
+  assert.equal(p.tique(2500), false);
+  assert.equal(p.relampago.etapa, 'jogando', 'c acabou de cair: o jogo espera');
+  p.entrar('c', 'C'); // o celular reconectou e reenviou
+  assert.ok(p.responderRelampago('c', { ms: 2900 }, 3000).ok);
+  assert.equal(p.relampago.etapa, 'resultado');
+  assert.deepEqual(p.relampago.resultados.c, { ms: 2900 });
+  // quem caiu e não volta: o jogo espera só a folga e segue sem ele
+  const q = noFimDaPrimeira('segura');
+  q.avancar();
+  q.abrirRelampago(0);
+  q.desconectar('c', 1000);
+  q.responderRelampago('a', { ms: 2100 }, 2000);
+  q.responderRelampago('b', { ms: 1800 }, 2000);
+  assert.equal(q.relampago.etapa, 'jogando');
+  assert.ok(q.tique(6100), 'passada a folga, fecha');
+  assert.equal(q.relampago.etapa, 'resultado');
+});
+
 test('partida: tempo esgotado fecha; quem não respondeu não pontua', () => {
   const p = noFimDaPrimeira('segura');
   p.avancar();

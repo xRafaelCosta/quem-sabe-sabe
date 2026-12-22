@@ -239,10 +239,11 @@ export class Partida {
   }
 
   /** Quem cai fica na lista (esmaecido) e volta com o mesmo id; no início do jogo sai. */
-  desconectar(id) {
+  desconectar(id, agora = Date.now()) {
     const j = this.jogadores.get(id);
     if (!j) return;
     j.conectado = false;
+    j.caiuEm = agora;
     this.mudou();
   }
 
@@ -1428,10 +1429,16 @@ export class Partida {
     this.prazo = agora + this.duracao + GRACA_MS;
   }
 
-  /** Quem tinha de jogar e ainda está na sala já respondeu? */
-  todosRelampagoResponderam() {
+  /**
+   * Quem tinha de jogar e ainda está na sala já respondeu? Quem acabou de cair (conexão que piscou)
+   * ainda é esperado por GRACA_MS: o celular reconecta e reenvia a jogada, que não pode ser perdida.
+   */
+  todosRelampagoResponderam(agora = null) {
     const r = this.relampago;
-    const esperando = r.ids.filter((id) => this.jogadores.get(id)?.conectado);
+    const esperando = r.ids.filter((id) => {
+      const j = this.jogadores.get(id);
+      return j?.conectado || (agora != null && j?.caiuEm != null && agora - j.caiuEm < GRACA_MS);
+    });
     return esperando.every((id) => r.resultados[id]);
   }
 
@@ -1446,7 +1453,7 @@ export class Partida {
     const res = validarResultado(r.tipo, r.dados, entrada, agora - (r.t0 ?? agora));
     if (!res) return { ok: false, erro: 'invalido' };
     r.resultados[id] = res;
-    if (this.todosRelampagoResponderam()) this.fecharRelampago();
+    if (this.todosRelampagoResponderam(agora)) this.fecharRelampago();
     else this.mudou();
     return { ok: true };
   }
@@ -1485,7 +1492,7 @@ export class Partida {
       this.mudou();
       return true;
     }
-    if (agora >= this.prazo || this.todosRelampagoResponderam()) return this.fecharRelampago();
+    if (agora >= this.prazo || this.todosRelampagoResponderam(agora)) return this.fecharRelampago();
     return false;
   }
 

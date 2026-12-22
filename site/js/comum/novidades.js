@@ -24,6 +24,7 @@ export const NOVIDADES = [
         titulo: '🔧 Ajustes',
         itens: [
           'Segura o Tempo: encostar e tirar outro dedo da tela não solta mais o botão antes da hora',
+          'Mini-games entre as rodadas: se a conexão de alguém cair por um instante, o resultado espera a jogada dele em vez de dar "não jogou"',
         ],
       },
     ],
