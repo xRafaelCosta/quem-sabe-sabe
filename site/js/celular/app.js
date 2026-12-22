@@ -2090,14 +2090,23 @@ function aplicarMusica() {
   if (somLigado) { volumeMusica(0.07); tocarMusica(musicaDaTv); } else tocarMusica(null);
 }
 document.addEventListener('pointerdown', () => { if (lerLonge()) { iniciarEfeitos(); aplicarMusica(); } }, { capture: true, passive: true });
+let vozDoSistema = null; // a fala do sistema que está tocando (para a música voltar na hora certa)
 function falarNoCelular(voz) {
   if (!voz) return;
+  vozDoSistema = null;
   try { window.speechSynthesis?.cancel(); } catch { /* sem voz do sistema */ }
   const doSistema = () => {
+    abaixarMusica(false);
     if (!voz.texto || !window.speechSynthesis || typeof SpeechSynthesisUtterance === 'undefined') return;
     const u = new SpeechSynthesisUtterance(voz.texto);
     u.lang = 'pt-BR';
-    try { window.speechSynthesis.speak(u); } catch { /* sem voz */ }
+    // a música também abaixa com a voz do sistema e volta quando ela termina ou falha
+    // (só a fala mais recente mexe na música: a anterior, cancelada, avisa tarde)
+    const voltar = () => { if (vozDoSistema === u) { vozDoSistema = null; abaixarMusica(false); } };
+    u.onend = voltar;
+    u.onerror = voltar;
+    vozDoSistema = u;
+    try { window.speechSynthesis.speak(u); abaixarMusica(true); } catch { voltar(); }
   };
   if (!voz.chave || voz.chave === '-' || !audioCel) { doSistema(); return; }
   audioCel.onerror = doSistema;
@@ -2105,6 +2114,7 @@ function falarNoCelular(voz) {
   audioCel.play().then(() => abaixarMusica(true)).catch(() => {});
 }
 function calarCelular() {
+  vozDoSistema = null;
   abaixarMusica(false);
   try { audioCel?.pause(); } catch { /* nada */ }
   try { window.speechSynthesis?.cancel(); } catch { /* nada */ }
