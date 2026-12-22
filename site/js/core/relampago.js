@@ -28,10 +28,10 @@ export const INFO_RELAMPAGO = {
 
 // ------------------------------------------------------------ limites e tempos
 
-export const MAX_TOQUES = 140; // 14 por segundo: mais que isso o dedo humano não faz
+export const MAX_TOQUES = 300; // 30 por segundo (vários dedos juntos): passou disso, vale o teto, nunca recusa
 export const MIN_REACAO_MS = 90; // menos que isso, chutou antes do sinal
 export const ALVO_SEGURA_MS = 5000;
-export const GRACA_MS = 2500; // folga para a resposta atravessar a rede depois do fim do tempo
+export const GRACA_MS = 5000; // folga para a resposta atravessar a rede depois do fim do tempo
 export const TAMANHO_GENIUS = 7;
 
 /** As cores do Cor da Tinta (nome em maiúsculas, para a palavra) e o tom que as pinta. */
@@ -138,7 +138,7 @@ export function validarResultado(tipo, dados, bruto, decorridoMs = Infinity) {
     case 'dedo': {
       if (!inteiro(bruto.toques)) return null;
       const n = Number(bruto.toques);
-      return n >= 0 && n <= MAX_TOQUES ? { toques: n } : null;
+      return n >= 0 ? { toques: Math.min(n, MAX_TOQUES) } : null;
     }
     case 'sinal': {
       if (bruto.queimou) return { queimou: true };

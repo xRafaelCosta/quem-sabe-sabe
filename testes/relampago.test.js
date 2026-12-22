@@ -85,7 +85,7 @@ test('cor da tinta: a palavra e a tinta são cores diferentes e a tinta está en
 test('validação: toques, sinal, segura, bolinhas, tinta e genius', () => {
   // Dedo Nervoso
   assert.deepEqual(validarResultado('dedo', {}, { toques: 42 }), { toques: 42 });
-  assert.equal(validarResultado('dedo', {}, { toques: MAX_TOQUES + 1 }), null, 'mais que o dedo humano faz');
+  assert.deepEqual(validarResultado('dedo', {}, { toques: MAX_TOQUES + 50 }), { toques: MAX_TOQUES }, 'muito toque vira o teto, não é recusado');
   assert.equal(validarResultado('dedo', {}, { toques: -1 }), null);
   assert.equal(validarResultado('dedo', {}, { toques: 2.5 }), null);
   assert.equal(validarResultado('dedo', {}, { toques: 'abc' }), null);
@@ -206,7 +206,7 @@ test('partida: o mini-game entra entre as rodadas, vale 250 e depois vem a rodad
   assert.equal(p.relampago.etapa, 'jogando');
   assert.ok(p.responderRelampago('a', { toques: 30 }, 20000).ok);
   assert.equal(p.responderRelampago('a', { toques: 99 }, 20001).ok, false, 'só uma resposta por jogador');
-  assert.equal(p.responderRelampago('b', { toques: 9999 }, 20000).ok, false, 'valor impossível');
+  assert.equal(p.responderRelampago('b', { toques: 'abc' }, 20000).ok, false, 'valor impossível');
   assert.ok(p.responderRelampago('b', { toques: 30 }, 20000).ok);
   assert.equal(p.fase, 'relampago');
   assert.equal(p.relampago.etapa, 'jogando', 'falta o c');
