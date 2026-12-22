@@ -292,6 +292,61 @@ body.modo-celular { min-height: 100dvh; font-size: 17px; }
 .op-personagem span { max-width: 100%; font-size: 11px; line-height: 1.15; text-align: center; overflow-wrap: anywhere; }
 .op-personagem.meu { background: rgba(255,210,63,.3); }
 .op-personagem:disabled { opacity: .25; }
+/* criar o próprio personagem */
+.criar-convite, .criar-guardado { width: 100%; display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 16px; background: rgba(255,210,63,.14); border: 2px dashed var(--ouro); text-align: left; }
+.criar-guardado { border-style: solid; background: rgba(0,0,0,.25); }
+.criar-guardado b { flex: 1; min-width: 0; font-size: 17px; overflow-wrap: anywhere; }
+.criar-guardado .botao { padding: 10px 14px; font-size: 16px; }
+.criar-convite i { flex: none; width: 46px; height: 46px; display: grid; place-items: center; border-radius: 50%; background: var(--ouro); color: #3a2400; font-style: normal; font-size: 30px; font-weight: 900; line-height: 1; }
+.criar-convite span { display: flex; flex-direction: column; gap: 2px; }
+.criar-convite small { opacity: .8; }
+.ou-pronto { margin: 12px 0 8px; font-size: 15px; opacity: .8; }
+/* o editor ocupa a tela toda e não rola: só a grade de opções rola por dentro, se precisar */
+body.criando { overflow: hidden; }
+.criar { --previa: clamp(84px, 17vh, 150px); position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 30; display: flex; flex-direction: column; gap: 10px;
+  padding: calc(10px + env(safe-area-inset-top, 0px)) max(12px, calc(50% - 380px)) calc(10px + env(safe-area-inset-bottom, 0px)); background: radial-gradient(ellipse at 50% 0%, #5a23a8 0%, #2a0f5e 45%, #12062b 100%); }
+.criar > * { flex: none; }
+.criar-topo { display: flex; align-items: center; gap: clamp(20px, 7vw, 34px); padding: calc(var(--previa) * .2) 0 0 calc(var(--previa) * .13); }
+.criar-lado { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.criar-lado input { font: inherit; font-weight: 700; width: 100%; padding: 7px 12px; border: 0; border-radius: 12px; color: #24104f; }
+.criar-lado .segmentos { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+.criar-lado .segmentos button { padding: 7px 0; font-size: clamp(11px, 3.4vw, 13px); }
+.criar-lado .botao { padding: 6px 12px; font-size: 15px; }
+.criar-abas, .criar-cores { display: flex; overflow-x: auto; scrollbar-width: none; margin: 0 -12px; padding: 0 12px; }
+.criar-abas::-webkit-scrollbar, .criar-cores::-webkit-scrollbar { display: none; }
+.criar-grupos { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; }
+.criar-grupos button { min-width: 0; display: flex; flex-direction: column; align-items: center; border: 0; border-radius: 12px; padding: 4px 1px 5px; background: rgba(255,255,255,.12); font-weight: 700; font-size: clamp(10.5px, 3.2vw, 13px); }
+.criar-grupos i { font-style: normal; font-size: 19px; line-height: 1.25; }
+.criar-grupos .sel { background: var(--ouro); color: #3a2400; }
+.criar-abas { gap: 6px; }
+.criar-abas button { flex: none; border: 2px solid transparent; border-radius: 999px; padding: 5px 13px; background: rgba(255,255,255,.1); font-weight: 700; font-size: 14px; white-space: nowrap; }
+.criar-abas .sel { border-color: var(--ouro); background: rgba(255,210,63,.22); color: var(--ouro); }
+.criar > .criar-cores { padding: 4px 12px; }
+.criar-cores { gap: 9px; }
+.criar-cores button { flex: none; width: 36px; height: 36px; border-radius: 50%; border: 3px solid rgba(255,255,255,.35); }
+.criar-cores .original { background: linear-gradient(135deg, #fff 46%, #ef4444 46% 54%, #fff 54%); }
+.criar-cores .sel { border-color: #fff; box-shadow: 0 0 0 3px var(--ouro); }
+.criar-cores.grandes { flex-wrap: wrap; gap: 14px; margin: 0; padding: 4px; }
+.criar-cores.grandes button { width: 52px; height: 52px; }
+.criar .criar-painel { flex: 1 1 0; min-height: 0; overflow-y: auto; overscroll-behavior: contain; border-radius: 16px; padding: 8px; background: rgba(0,0,0,.28); }
+.criar-opcoes { display: grid; grid-template-columns: repeat(auto-fill, minmax(53px, 1fr)); gap: 4px; }
+.criar-opcoes.fantasias { grid-template-columns: repeat(auto-fill, minmax(62px, 1fr)); }
+.criar-opcoes button { min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 2px 0; border-radius: 12px; border: 2px solid transparent; background: rgba(255,255,255,.07); font-size: 11px; line-height: 1.1; }
+.criar-opcoes span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.criar-opcoes .avatar { border-width: 2px; }
+.criar-opcoes .sel { border-color: var(--ouro); background: rgba(255,210,63,.25); }
+.foco-rosto .avatar img { transform: scale(1.75); transform-origin: 50% 54%; }
+.foco-corpo .avatar img { transform: scale(1.5); transform-origin: 50% 100%; }
+.foco-mao .avatar img { transform: scale(1.6); transform-origin: 96% 62%; }
+.criar .aviso-erro { margin: 0; text-align: center; font-size: 14px; }
+.criar-pe { display: flex; gap: 8px; }
+.criar-pe .botao { padding: 12px 16px; }
+.criar-pe .botao:last-child { flex: 1; }
+/* computador: as abas cabem todas, em linhas, sem arrastar */
+@media (min-width: 760px) { .criar-abas { flex-wrap: wrap; } .criar-opcoes, .criar-opcoes.fantasias { grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); } }
+/* celular deitado: prévia menor para sobrar lugar para as opções */
+@media (max-height: 480px) { .criar { --previa: 64px; gap: 6px; } .criar-lado { flex-direction: row; } .criar-lado > * { flex: 1; } .criar-grupos i { display: none; } }
+.perfil-botoes { display: flex; gap: 8px; }
 .meu-perfil { display: flex; align-items: center; gap: 16px; background: rgba(0,0,0,.25); border-radius: 18px; padding: 12px; }
 .meu-perfil .perfil-info { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; font-size: 20px; }
 .config { background: rgba(0,0,0,.25); border-radius: 16px; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; }

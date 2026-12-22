@@ -4,6 +4,18 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-22b',
+    titulo: 'Crie o seu personagem',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Além dos personagens prontos, agora dá para montar o seu, com mais de 450 opções: rosto, cabelo, maquiagem, pintura, máscara, chapéu, roupa, asas, efeitos, e fantasias prontas de futebol, Carnaval e muito mais. Ele comemora e lamenta na TV como os outros, e fica guardado no celular para a próxima partida',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-22',
     titulo: 'Vem pro X1 mais ligeiro, Cassino mais fácil de acompanhar e ajustes nos mini-games',
     secoes: [

@@ -9,7 +9,7 @@ controle (QR code). Roda no navegador: Firestick, smart TV ou notebook ligado na
 
 1. Na TV, abra o endereço e aperte **Abrir o jogo nesta TV**.
 2. Cada jogador lê o QR code com o celular (ou digita o código de 4 letras), põe o nome e
-   escolhe um personagem. O primeiro celular a entrar é o **diretor**: escolhe o pacote de
+   escolhe um personagem ou monta o seu. O primeiro celular a entrar é o **diretor**: escolhe o pacote de
    rodadas e começa a partida.
 3. A pergunta aparece na TV; cada um responde no seu celular. Até 16 jogadores.
 

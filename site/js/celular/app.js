@@ -2,7 +2,9 @@
 // configura e controla a partida. Só desenha o que a TV manda.
 import { html, render, useState, useEffect, useRef } from '../../vendor/preact-htm.js';
 import { conectar, idDoAparelho } from '../rede/controle.js';
-import { PERSONAGENS, personagem } from '../core/personagens.js';
+import {
+  PERSONAGENS, PECAS, FANTASIAS, vestirFantasia, TAMANHO_NOME_PERSONAGEM, personagem, lerCriado, idDoCriado, sortearAparencia,
+} from '../core/personagens.js';
 import { RODADAS, TEMAS } from '../core/conteudo.js';
 import { PACOTES, LIMITES_CONFIG, MIN_JOGADORES, configDoPacote, qtdPadrao, limitesQtd, rotuloQtd } from '../core/config.js';
 import { PONTOS } from '../core/pontuacao.js';
@@ -99,10 +101,119 @@ function Entrada({ codigoInicial, aoEntrar }) {
 
 // ------------------------------------------------------------ lobby
 
-function EscolherPersonagem({ v }) {
+// o personagem que a pessoa montou fica guardado no aparelho, para a próxima partida
+const CHAVE_CRIADO = `qss-meu-personagem${SUFIXO ? `-${SUFIXO}` : ''}`;
+const lerMeuPersonagem = () => { try { return lerCriado(localStorage.getItem(CHAVE_CRIADO)); } catch { return null; } };
+
+// grupos e, em cada um, uma aba por peça; `cor` é a paleta que acompanha, `foco` aproxima a
+// miniatura da parte que muda
+const GRUPOS_CRIAR = [
+  { icone: '🎭', nome: 'Fantasias', abas: [{ peca: 'fantasia', nome: 'Fantasias prontas' }] },
+  { icone: '😀', nome: 'Rosto', abas: [
+    { peca: 'pele' }, { peca: 'olhos', cor: 'corOlhos', foco: 'rosto' }, { peca: 'boca', cor: 'corBatom', foco: 'rosto' },
+    { peca: 'maquiagem', cor: 'corMaquiagem', foco: 'rosto' }, { peca: 'pintura', cor: 'corPintura', foco: 'rosto' }, { peca: 'detalhe', foco: 'rosto' },
+    { peca: 'barba', cor: 'corCabelo', foco: 'rosto' }, { peca: 'sobrancelha', foco: 'rosto' }, { peca: 'nariz', foco: 'rosto' },
+  ] },
+  { icone: '💇', nome: 'Cabeça', abas: [
+    { peca: 'cabelo', cor: 'corCabelo' }, { peca: 'chapeu', nome: 'Chapéu', cor: 'corChapeu' }, { peca: 'oculos', foco: 'rosto' },
+    { peca: 'mascara', cor: 'corMascara', foco: 'rosto' }, { peca: 'brinco', foco: 'rosto' },
+  ] },
+  { icone: '👕', nome: 'Corpo', abas: [
+    { peca: 'roupa', cor: 'corRoupa', foco: 'corpo' }, { peca: 'capa', nome: 'Capa e asas', cor: 'corCapa' }, { peca: 'pescoco', foco: 'corpo' }, { peca: 'mao', foco: 'mao' },
+  ] },
+  { icone: '🎨', nome: 'Fundo', abas: [{ peca: 'estampa', cor: 'fundo' }, { peca: 'moldura' }, { peca: 'efeito' }] },
+];
+const pecaDe = (id) => PECAS.find((p) => p.id === id);
+
+/** Monta o próprio personagem numa tela só: prévia fixa em cima, abas, opções e botões embaixo. */
+function CriarPersonagem({ inicial, aoPronto, aoCancelar }) {
+  const [aparencia, setAparencia] = useState(() => inicial?.aparencia ?? sortearAparencia());
+  const [nome, setNome] = useState(inicial?.nome ?? '');
+  const [semFantasia, setSemFantasia] = useState(null); // como estava antes de provar fantasias
+  const [grupo, setGrupo] = useState(GRUPOS_CRIAR[0]);
+  const [aba, setAba] = useState(GRUPOS_CRIAR[0].abas[0]);
+  const [humor, setHumor] = useState(null);
+  const [erro, setErro] = useState(false);
+  const painel = useRef(null);
+  useEffect(() => {
+    document.body.classList.add('criando');
+    return () => document.body.classList.remove('criando');
+  }, []);
+  const trocarTudo = (nova) => { vibrar(20); setSemFantasia(null); setAparencia(nova); };
+  const mudar = (peca, i) => trocarTudo({ ...aparencia, [peca]: i });
+  const vestir = (f) => { // de uma fantasia para outra, nada da anterior sobra
+    const antes = semFantasia ?? aparencia;
+    vibrar(20);
+    setSemFantasia(antes);
+    setAparencia(vestirFantasia(antes, f));
+  };
+  const abrir = (a, e) => {
+    setAba(a);
+    setHumor(null);
+    if (painel.current) painel.current.scrollTop = 0;
+    e.currentTarget.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+  };
+  const abrirGrupo = (g) => { setGrupo(g); setAba(g.abas[0]); if (painel.current) painel.current.scrollTop = 0; };
+  const usar = () => {
+    const id = idDoCriado(aparencia, nome);
+    try { localStorage.setItem(CHAVE_CRIADO, id); } catch { /* sem armazenamento */ }
+    vibrar();
+    if (acao('personagem', { personagem: id })) aoPronto(); else setErro(true);
+  };
+  const cores = (p) => p.opcoes.map((cor, i) => html`<button type="button" class=${`${aparencia[p.id] === i ? 'sel' : ''} ${cor ? '' : 'original'}`}
+    style=${cor ? `background:${cor}` : ''} aria-label=${cor ? `${p.nome} ${i + 1}` : `${p.nome}: original`} aria-pressed=${aparencia[p.id] === i}
+    onClick=${() => mudar(p.id, i)}></button>`);
+  const peca = pecaDe(aba.peca);
+  return html`<div class="criar" role="dialog" aria-label="Crie seu personagem">
+    <div class="criar-topo">
+      <${Avatar} id=${idDoCriado(aparencia, nome)} tamanho="var(--previa)" figura humor=${humor} />
+      <div class="criar-lado">
+        <input value=${nome} maxlength=${TAMANHO_NOME_PERSONAGEM} autocomplete="off" aria-label="Nome do personagem"
+          placeholder="Dê um nome" onInput=${(e) => setNome(e.target.value)} />
+        <div class="segmentos">${[[null, 'Normal'], ['acertou', 'Acertou'], ['errou', 'Errou']].map(([h, rotulo]) => html`
+          <button type="button" class=${humor === h ? 'sel' : ''} onClick=${() => setHumor(h)}>${rotulo}</button>`)}</div>
+        <button type="button" class="botao fino" onClick=${() => trocarTudo(sortearAparencia())}>🎲 Sortear</button>
+      </div>
+    </div>
+    <div class="criar-grupos">${GRUPOS_CRIAR.map((g) => html`<button type="button" key=${g.nome} class=${g === grupo ? 'sel' : ''} aria-pressed=${g === grupo}
+      onClick=${() => abrirGrupo(g)}><i>${g.icone}</i>${g.nome}</button>`)}</div>
+    ${grupo.abas.length > 1 ? html`<div class="criar-abas" key=${grupo.nome}>${grupo.abas.map((a) => html`<button type="button" key=${a.peca} class=${a === aba ? 'sel' : ''} aria-pressed=${a === aba}
+      onClick=${(e) => abrir(a, e)}>${a.nome ?? pecaDe(a.peca).nome}</button>`)}</div>` : ''}
+    ${aba.cor ? html`<div class="criar-cores" key=${aba.cor} aria-label=${pecaDe(aba.cor).nome}>${cores(pecaDe(aba.cor))}</div>` : ''}
+    <div class="criar-painel" ref=${painel}>
+      ${!peca ? html`<div class="criar-opcoes fantasias">
+          <button type="button" disabled=${!semFantasia} onClick=${() => trocarTudo(semFantasia)}>
+            <${Avatar} id=${idDoCriado(semFantasia ?? aparencia, nome)} tamanho="54px" /><span>Tirar</span></button>
+          ${FANTASIAS.map((f) => html`<button type="button" key=${f.nome} onClick=${() => vestir(f)}>
+            <${Avatar} id=${idDoCriado(vestirFantasia(semFantasia ?? aparencia, f), nome)} tamanho="54px" /><span>${f.nome}</span></button>`)}</div>`
+        : peca.cor ? html`<div class="criar-cores grandes">${cores(peca)}</div>`
+          : html`<div class=${`criar-opcoes foco-${aba.foco ?? 'todo'}`}>${peca.opcoes.map((o, i) => html`
+          <button type="button" key=${`${peca.id}${i}`} class=${aparencia[peca.id] === i ? 'sel' : ''} aria-label=${o} title=${o} aria-pressed=${aparencia[peca.id] === i} onClick=${() => mudar(peca.id, i)}>
+            <${Avatar} id=${idDoCriado({ ...aparencia, [peca.id]: i }, nome)} tamanho="50px" /></button>`)}</div>`}
+    </div>
+    ${erro ? html`<p class="aviso-erro">Sem conexão com a TV. Ficou guardado: tente de novo daqui a pouco.</p>` : ''}
+    <div class="criar-pe">
+      <button type="button" class="botao fino" onClick=${aoCancelar}>Voltar</button>
+      <button type="button" class="botao" onClick=${usar}>Usar personagem</button>
+    </div>
+  </div>`;
+}
+
+function EscolherPersonagem({ v, aoCriar }) {
   const livres = new Set(v.livres ?? []);
+  const guardado = lerMeuPersonagem();
   return html`<div class="escolher">
     <h2>Escolha seu personagem</h2>
+    ${guardado ? html`<div class="criar-guardado">
+      <${Avatar} id=${guardado.id} tamanho="64px" />
+      <b>${guardado.nome}</b>
+      <button type="button" class="botao fino" onClick=${aoCriar}>Editar</button>
+      <button type="button" class="botao" disabled=${v.eu.personagem === guardado.id}
+        onClick=${() => { vibrar(); acao('personagem', { personagem: guardado.id }); }}>Usar</button>
+    </div>` : html`<button type="button" class="criar-convite" onClick=${aoCriar}>
+      <i>+</i><span><b>Criar o meu personagem</b><small>Rosto, cabelo, roupa e cores do seu jeito</small></span>
+    </button>`}
+    <p class="ou-pronto">ou use um pronto</p>
     <div class="tw-grid [grid-template-columns:repeat(auto-fill,minmax(64px,1fr))] [gap:8px_4px]">
       ${PERSONAGENS.map((p) => {
         const meu = v.eu.personagem === p.id;
@@ -189,15 +300,21 @@ function Configurar({ cfg, n = 99 }) {
 
 function Lobby({ v }) {
   const [trocar, setTrocar] = useState(false);
+  const [criando, setCriando] = useState(false);
   const escolher = !v.eu.personagem || trocar;
+  const meu = lerCriado(v.eu.personagem);
   useEffect(() => {
     setTrocar(false);
     if (v.eu.personagem) precarregar([srcPersonagem(v.eu.personagem, 'acertou'), srcPersonagem(v.eu.personagem, 'errou')]);
   }, [v.eu.personagem]);
   return html`<div class="lobby-cel tw-flex tw-flex-col [gap:16px]">
-    ${escolher ? html`<${EscolherPersonagem} v=${v} />` : html`<div class="meu-perfil">
+    ${criando ? html`<${CriarPersonagem} inicial=${meu ?? lerMeuPersonagem()} aoCancelar=${() => setCriando(false)}
+        aoPronto=${() => { setCriando(false); setTrocar(false); }} />`
+      : escolher ? html`<${EscolherPersonagem} v=${v} aoCriar=${() => setCriando(true)} />` : html`<div class="meu-perfil">
       <${Avatar} id=${v.eu.personagem} tamanho="24vw" />
-      <div class="perfil-info"><b>${personagem(v.eu.personagem)?.nome}</b><button class="botao fino" onClick=${() => setTrocar(true)}>Trocar</button></div>
+      <div class="perfil-info"><b>${personagem(v.eu.personagem)?.nome}</b><div class="perfil-botoes">
+        ${meu ? html`<button class="botao fino" onClick=${() => setCriando(true)}>Editar</button>` : ''}
+        <button class="botao fino" onClick=${() => setTrocar(true)}>Trocar</button></div></div>
     </div>`}
     <p class="[margin:0] [opacity:.8] [font-size:15px]">Na sala: ${v.lobby.jogadores.map((j) => j.nome).join(', ')}</p>
     <${OndeEstou} v=${v} />

@@ -2022,7 +2022,9 @@ function tratarAcao(id, m) {
   const agora = Date.now();
   const diretor = id === partida.diretor;
   switch (m.acao) {
-    case 'personagem': partida.escolherPersonagem(id, m.personagem); break;
+    case 'personagem':
+      if (partida.escolherPersonagem(id, m.personagem).ok) precarregar([null, 'acertou', 'errou'].map((h) => srcPersonagem(partida.jogador(id).personagem, h)));
+      break;
     case 'config': partida.configurar(id, m.config); break;
     // trocas de tela pedidas pelo diretor passam pela vinheta do quadro que vem
     case 'iniciar':

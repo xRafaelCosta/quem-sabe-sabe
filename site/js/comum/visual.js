@@ -1,6 +1,7 @@
 // Peças visuais usadas na TV e no celular.
 import { html } from '../../vendor/preact-htm.js';
-import { personagem } from '../core/personagens.js';
+import { personagem, lerCriado } from '../core/personagens.js';
+import { srcDesenho } from './desenho-personagem.js';
 
 /** Liga quando as artes de site/img/ estiverem prontas. */
 export const ARTES = { personagens: true, apresentador: true };
@@ -46,6 +47,8 @@ export const CORES_9 = [...CORES_RESPOSTA, '#10b981', '#f97316', '#6366f1', '#ec
 
 /** Arte do personagem; `humor` 'acertou' ou 'errou' troca pela reação. */
 export function srcPersonagem(id, humor = null) {
+  const criado = lerCriado(id);
+  if (criado) return srcDesenho(criado.aparencia, humor);
   return `img/personagens/${id}${humor ? `-${humor}` : ''}.webp`;
 }
 

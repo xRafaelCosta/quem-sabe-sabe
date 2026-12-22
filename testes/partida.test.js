@@ -5,6 +5,8 @@ import { Partida, MAX_JOGADORES } from '../site/js/core/partida.js';
 import { montarRodadas } from '../site/js/core/selecao.js';
 import { criarRng } from '../site/js/core/aleatorio.js';
 import { vistaCelular } from '../site/js/core/vista.js';
+import { IDS_PERSONAGENS, PECAS, FANTASIAS, vestirFantasia, personagem, lerCriado, idDoCriado } from '../site/js/core/personagens.js';
+import { srcDesenho } from '../site/js/comum/desenho-personagem.js';
 
 function bancoTeste() {
   const banco = [];
@@ -88,6 +90,58 @@ test('nomes repetidos ganham número; personagem não pode repetir', () => {
   assert.ok(p.escolherPersonagem('a', 'capivara').ok);
   assert.equal(p.escolherPersonagem('b', 'capivara').ok, false);
   assert.ok(!p.personagensLivres('b').includes('capivara'));
+});
+
+test('personagem criado: a TV aceita o que foi montado e recusa peça que não existe', () => {
+  const p = novaPartida();
+  p.entrar('a', 'Ana');
+  p.entrar('b', 'Bia');
+  const id = idDoCriado({ pele: 2, cabelo: 3, chapeu: 1, fundo: 4 }, '  Zé <b>da: Esquina ');
+  assert.ok(p.escolherPersonagem('a', id).ok);
+  assert.equal(p.jogador('a').personagem, id);
+  assert.equal(personagem(id).nome, 'Zé b da: Esquina');
+  assert.equal(personagem(id).aparencia.cabelo, 3);
+  // dois jogadores podem montar igual, e os prontos continuam todos livres
+  assert.ok(p.escolherPersonagem('b', id).ok);
+  assert.equal(p.personagensLivres('b').length, IDS_PERSONAGENS.length);
+  for (const ruim of ['meu:', 'meu:1.2:X', id.replace('meu:2.', 'meu:99.'), `${id}${'x'.repeat(200)}`, null, 7, {}]) {
+    assert.equal(p.escolherPersonagem('b', ruim).ok, false, String(ruim));
+  }
+  assert.equal(vistaCelular(p, 'a', 0).eu.personagem, id);
+  // guardado antes de existirem as peças novas: continua igual, com elas no padrão
+  const antigo = lerCriado('meu:3.4.0.0.0.3.8.0.1.3.8.2:Zé');
+  assert.equal(antigo.aparencia.roupa, 3);
+  assert.equal(antigo.aparencia.mao, 0);
+  assert.equal(antigo.cor, '#f77f00');
+});
+
+test('personagem criado: toda peça tem desenho nas três reações', () => {
+  for (const peca of PECAS) {
+    peca.opcoes.forEach((_, i) => {
+      const { aparencia, cor } = lerCriado(idDoCriado({ [peca.id]: i }, 'X'));
+      assert.ok(cor);
+      for (const humor of [null, 'acertou', 'errou']) {
+        const svg = decodeURIComponent(srcDesenho(aparencia, humor));
+        assert.match(svg, /^data:image\/svg\+xml,<svg .*<\/svg>$/);
+        assert.doesNotMatch(svg, /undefined|NaN|null/, `${peca.id} ${i} ${humor}`);
+      }
+    });
+  }
+});
+
+test('fantasias prontas: pele verde vira natural, tom de pele natural fica', () => {
+  const noel = FANTASIAS.find((f) => f.nome === 'Papai Noel');
+  assert.equal(vestirFantasia({ pele: 6 }, noel).pele, noel.pecas.pele);
+  assert.equal(vestirFantasia({ pele: 5 }, noel).pele, 5);
+  assert.ok(FANTASIAS.every((f) => ![6, 7, 8, 12, 13, 14].includes(f.pecas.pele)));
+});
+
+test('fantasias prontas: só usam peças que existem', () => {
+  for (const f of FANTASIAS) {
+    for (const [id, i] of Object.entries(f.pecas)) {
+      assert.ok(i in PECAS.find((p) => p.id === id).opcoes, `${f.nome}: ${id}`);
+    }
+  }
 });
 
 test('sala cheia recusa o 17º', () => {

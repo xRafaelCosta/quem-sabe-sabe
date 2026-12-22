@@ -35,7 +35,7 @@
 // Onde Fica?: cada um toca no mapa; pontos pela distância (o mais perto leva bônus).
 // Rabisco: um por vez desenha a palavra secreta no celular; os outros chutam até acertar.
 // Quem acerta mais cedo ganha mais, e quem desenhou ganha por cada um que acertou.
-import { IDS_PERSONAGENS } from './personagens.js';
+import { IDS_PERSONAGENS, lerCriado } from './personagens.js';
 import {
   configDoPacote, normalizarConfig, tempoRespostaMs, tempoApostaMs, pavioMs, segundosMs, ajustarAoGrupo,
   TEMPO_CAMPAINHA, TEMPO_VEZ_CAMPAINHA, TEMPO_ROUBO, TEMPO_RELAMPAGO, PASSO_SUMINDO, TEMPO_CORINGA, TEMPO_CODIGO_BOOM, TEMPO_CHUTE_BOOM, DICA_EMOJI, CHANCES_EMOJI,
@@ -266,8 +266,10 @@ export class Partida {
   escolherPersonagem(id, personagemId) {
     const j = this.jogadores.get(id);
     if (!j) return { ok: false, erro: 'jogador' };
-    if (!this.personagensLivres(id).includes(personagemId)) return { ok: false, erro: 'ocupado' };
-    j.personagem = personagemId;
+    // o que o jogador montou no celular é só dele: não disputa vaga com os prontos
+    const criado = lerCriado(personagemId);
+    if (!criado && !this.personagensLivres(id).includes(personagemId)) return { ok: false, erro: 'ocupado' };
+    j.personagem = criado?.id ?? personagemId;
     this.mudou();
     return { ok: true };
   }
