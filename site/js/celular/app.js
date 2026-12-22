@@ -293,10 +293,23 @@ function PartidaEscolhida({ cfg }) {
   </div>`;
 }
 
+/** Às Cegas na etapa de decorar: o celular recebe as alternativas, mas ainda sem a pergunta. */
+function decorandoCegas(p) {
+  return p?.mini?.tipo === 'cegas' && p.mini.etapa === 'alternativas' && Boolean(p.alternativas?.length);
+}
+
 /** O que a TV mostra: tema, pergunta e, se quiser, as alternativas. Aparece para todos
  *  (perto da TV também: às vezes é mais fácil ler no celular). */
 function CartaoPergunta({ v, alternativas = false }) {
   const p = v.pergunta;
+  // Às Cegas, hora de decorar: a TV mostra só as alternativas (sem a pergunta); o celular também
+  if (decorandoCegas(p)) {
+    return html`<div class="cel-pergunta">
+      <p class="cel-enunciado">Decore as respostas!</p>
+      <ol class="cel-alts">${p.alternativas.map((a, i) => html`
+        <li style=${`--cor:${CORES_RESPOSTA[i]}`}><b>${LETRAS[i]}</b><span>${a}</span></li>`)}</ol>
+    </div>`;
+  }
   if (!p?.texto) return null;
   return html`<div class="cel-pergunta">
     ${p.categoria && p.tipo !== 'pensou' ? html`<small>${p.categoria}</small>` : ''}
@@ -1709,13 +1722,13 @@ function Jogo({ v }) {
         break;
       }
       // a pergunta escrita aparece no celular de todos (perto da TV também ajuda a ler)
-      if (v.longe || v.pergunta?.texto) {
+      if (v.longe || v.pergunta?.texto || decorandoCegas(v.pergunta)) {
         corpo = html`<div class="cel-lendo">
           ${v.desempate ? html`<b>Desempate!</b>` : html`<small>Pergunta ${v.rodada?.pergunta} de ${v.rodada?.perguntas}</small>`}
           ${v.aposta?.souSorteado ? html`<b>Você está na berlinda!</b>` : ''}
           <${MinhaAposta} v=${v} />
           ${v.pergunta?.tipo === 'memoria' ? html`<${Memorizar} v=${v} />` : html`<${CartaoPergunta} v=${v} />`}
-          <p class="[margin:0] tw-text-center [font-size:18px] [opacity:.85]">${v.rodada?.tipo === 'campainha' && !v.longe ? 'Prepare o dedo: já vai valer!' : 'Prepare-se: já vai valer!'}</p>
+          <p class="[margin:0] tw-text-center [font-size:18px] [opacity:.85]">${decorandoCegas(v.pergunta) ? 'Decore bem: daqui a pouco elas somem!' : v.rodada?.tipo === 'campainha' && !v.longe ? 'Prepare o dedo: já vai valer!' : 'Prepare-se: já vai valer!'}</p>
         </div>`;
         break;
       }

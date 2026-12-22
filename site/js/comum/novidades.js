@@ -4,6 +4,18 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-22c',
+    titulo: 'Ajuste no mini-game Às Cegas',
+    secoes: [
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'No Às Cegas, as respostas agora aparecem no celular na hora de decorar, junto com a TV, e somem na hora certa',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-21d',
     titulo: 'Visual mais bonito e organizado',
     secoes: [
