@@ -579,10 +579,10 @@ export const FALAS = {
   ],
   x1Venceu: [
     'Fim de duelo! Levou o X1 e os quinhentos pontos!',
-    'Vitória no X1! Mil pontos no bolso!',
+    'Vitória no X1! Levou o prêmio pra casa!',
   ],
   x1Empate: [
-    'Acabaram as perguntas e ficou empatado! Ninguém leva o X1.',
+    'Ficou empatado! Ninguém leva o X1.',
   ],
   rouboEscolha: [
     'Quem acertou mais rápido, escolha: de quem você vai roubar?',

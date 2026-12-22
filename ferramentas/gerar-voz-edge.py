@@ -18,6 +18,7 @@
 import argparse
 import asyncio
 import json
+import os
 import pathlib
 import subprocess
 import sys
@@ -55,7 +56,7 @@ async def gravar(t, args, sem, placar):
     async with sem:
         for tentativa in range(6):
             try:
-                await edge_tts.Communicate(t['texto'], args.voz, rate=args.velocidade, connect_timeout=10, receive_timeout=25).save(str(bruto))
+                await edge_tts.Communicate(t['texto'], args.voz, rate=args.velocidade, proxy=os.environ.get('HTTPS_PROXY'), connect_timeout=10, receive_timeout=25).save(str(bruto))
                 if bruto.stat().st_size < 800:
                     raise RuntimeError('áudio vazio')
                 break
