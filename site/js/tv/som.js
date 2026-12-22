@@ -4,6 +4,7 @@
 import { frasesParaVoz } from '../core/leitura.js';
 
 let ctx = null;
+let volumeBase = 0.16; // volume da música (o celular de quem joga longe usa um mais baixo)
 let mestre;
 let canalMusica;
 let canalEfeitos;
@@ -21,6 +22,11 @@ function midi(nome) {
 /** Precisa ser chamado num clique (o navegador só libera som assim). */
 export function iniciarAudio() {
   destravarVozSistema();
+  iniciarEfeitos();
+}
+
+/** Só o som dos efeitos (sem a voz do sistema): é o que o celular de quem joga longe usa. */
+export function iniciarEfeitos() {
   if (ctx) { ctx.resume(); return; }
   const AC = window.AudioContext || window.webkitAudioContext;
   if (!AC) return;
@@ -30,7 +36,7 @@ export function iniciarAudio() {
   mestre.gain.value = 0.9;
   mestre.connect(ctx.destination);
   canalMusica = ctx.createGain();
-  canalMusica.gain.value = 0.16;
+  canalMusica.gain.value = volumeBase;
   canalMusica.connect(mestre);
   canalEfeitos = ctx.createGain();
   canalEfeitos.gain.value = 0.5;
@@ -394,7 +400,12 @@ function varrida(t, dur, de, ate, vol) {
   s.stop(t + dur + 0.1);
 }
 
+// quem quiser saber de cada efeito que toca (a TV repassa aos celulares de quem está longe)
+let ouvinteEfeito = null;
+export function ouvirEfeitos(fn) { ouvinteEfeito = fn; }
+
 export function efeito(nome) {
+  if (EFEITOS[nome] && ouvinteEfeito) { try { ouvinteEfeito(nome); } catch { /* o aviso não pode quebrar o som */ } }
   if (!ctx || !EFEITOS[nome]) return;
   EFEITOS[nome](ctx.currentTime + 0.01);
 }
@@ -506,7 +517,14 @@ function agendarPasso(m, passo, t, dur) {
   }
 }
 
+// quem quiser saber da música que muda (a TV repassa aos celulares de quem está longe)
+let ouvinteMusica = null;
+export function ouvirMusica(fn) { ouvinteMusica = fn; }
+export const musicaAtual = () => tocando ?? null;
+export function volumeMusica(v) { volumeBase = v; if (canalMusica) canalMusica.gain.value = v; }
+
 export function musica(nome) {
+  if (ouvinteMusica && tocando !== nome) { try { ouvinteMusica(nome ?? null); } catch { /* o aviso não pode quebrar o som */ } }
   if (!ctx) return;
   if (tocando === nome) return;
   clearInterval(timerMusica);
@@ -527,9 +545,9 @@ export function musica(nome) {
   }, 30);
 }
 
-function abaixarMusica(sim) {
+export function abaixarMusica(sim) {
   if (!ctx) return;
-  canalMusica.gain.setTargetAtTime(sim ? 0.05 : 0.16, ctx.currentTime, 0.12);
+  canalMusica.gain.setTargetAtTime(sim ? volumeBase * 0.3 : volumeBase, ctx.currentTime, 0.12);
 }
 
 // ------------------------------------------------------------ voz

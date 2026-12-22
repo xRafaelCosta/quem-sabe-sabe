@@ -277,7 +277,8 @@ body.modo-celular { min-height: 100dvh; font-size: 17px; }
 .sala-info { text-align: center; font-size: 22px; margin: 0; }
 .sala-info b { color: var(--ouro); letter-spacing: .15em; }
 
-.cel-jogo { display: flex; flex-direction: column; min-height: 100dvh; }
+.cel-jogo { display: flex; flex-direction: column; min-height: 100dvh; overflow-x: clip; }
+body.modo-celular { overflow-x: clip; }
 .cel-topo { display: flex; align-items: center; gap: 8px; padding: 6px 12px; background: rgba(0,0,0,.35); position: sticky; top: 0; z-index: 3; }
 .cel-topo .avatar { border-width: 2px; }
 .cel-corpo { flex: 1; padding: 14px; display: flex; flex-direction: column; gap: 14px; }
@@ -394,6 +395,9 @@ body.criando { overflow: hidden; }
 
 .relogio-cel { position: relative; height: 16px; background: rgba(255,255,255,.15); border-radius: 999px; margin-right: 34px; }
 .relogio-cel div { height: 100%; background: var(--ciano); border-radius: 999px; transition: width .2s linear; }
+.relogio-cel.urgente div { background: var(--vermelho, #ff3d4f); }
+.relogio-cel.urgente span { color: #ff8a8a; animation: relogio-pulsa .5s ease-in-out infinite alternate; }
+@keyframes relogio-pulsa { from { transform: translateY(-50%) scale(1); } to { transform: translateY(-50%) scale(1.3); } }
 .relogio-cel span { position: absolute; right: -36px; top: 50%; transform: translateY(-50%); font-weight: 900; font-size: 20px; }
 .botoes-resposta { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .resp { border: 0; border-radius: 24px; background: var(--cor); color: #fff; font-size: min(20vw, 88px); font-weight: 900; min-height: 28vh; box-shadow: 0 8px 0 rgba(0,0,0,.35); text-shadow: 0 3px 6px rgba(0,0,0,.35); }
@@ -416,6 +420,12 @@ body.criando { overflow: hidden; }
 .enviado .check { width: 110px; height: 110px; border-radius: 50%; background: var(--verde); display: flex; align-items: center; justify-content: center; font-size: 64px; }
 .enviado span { background: rgba(255,255,255,.15); border-radius: 12px; padding: 6px 14px; }
 .enviado small { opacity: .7; }
+.enviado.compacto { flex: none; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 4px 10px; font-size: 18px; padding: 6px 0; }
+.enviado.compacto b { color: var(--verde, #06d6a0); }
+.cel-alts.travadas li:not(.marcada) { opacity: .55; }
+.cel-alts li { position: relative; }
+.cel-alts li.marcada { outline: 3px solid #fff; box-shadow: 0 0 0 5px rgba(255,255,255,.2); }
+.cel-alts li .sua { margin-left: auto; font-style: normal; font-size: 12px; background: rgba(0,0,0,.35); border-radius: 999px; padding: 2px 8px; }
 .resultado { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; border-radius: 24px; padding: 20px; }
 .resultado.acertou { background: rgba(34,197,94,.3); }
 .resultado.errou, .resultado.nao { background: rgba(239,68,68,.25); }
@@ -484,6 +494,8 @@ body.criando { overflow: hidden; }
 .apostar { flex: 1; display: flex; flex-direction: column; gap: 12px; }
 .apostar-tema { margin: 0; text-align: center; font-size: 22px; }
 .apostar-tema b { color: var(--ouro); }
+/* Na Berlinda: os dois botões cabem na tela mesmo em celular pequeno */
+.apostar .resp.verdadeiro, .apostar .resp.falso { min-height: 17vh; }
 .botoes-aposta { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .resp.aposta { font-size: min(9vw, 39.6px); min-height: 22vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; }
 .resp.aposta small { font-size: min(4.5vw, 19.8px); opacity: .9; }
@@ -704,7 +716,7 @@ body.criando { overflow: hidden; }
 .resp.ad.c1 { background: linear-gradient(160deg, #ff9f1c, #e85d04); }
 
 /* Mão na Campainha */
-.campainha-cel { flex: 1; align-self: center; width: min(78vw, 46vh); aspect-ratio: 1; margin: auto 0; border: 0; border-radius: 50%; color: #fff;
+.campainha-cel { flex: none; align-self: center; width: min(64vw, 31vh); aspect-ratio: 1; margin: 2px 0 12px; border: 0; border-radius: 50%; color: #fff;
   background: radial-gradient(circle at 38% 30%, #ffd08a, #ff9f1c 40%, #c25e00); box-shadow: 0 14px 0 #7a3a00, 0 20px 40px rgba(0,0,0,.45), inset 0 -10px 0 rgba(0,0,0,.18);
   font-family: var(--fonte-forte); font-size: min(11vw, 48.4px); text-shadow: 0 4px 0 rgba(0,0,0,.3); animation: campainha-chama 1.1s ease-in-out infinite; }
 .campainha-cel:active { transform: translateY(10px); box-shadow: 0 4px 0 #7a3a00, 0 8px 20px rgba(0,0,0,.45); animation: none; }
@@ -739,10 +751,19 @@ body.criando { overflow: hidden; }
 .votar-cel .alvo span { width: 100%; }
 
 /* ---- quem joga só pelo celular (longe da TV) ---- */
-.fala-ze { display: flex; align-items: flex-start; gap: 10px; background: rgba(255,255,255,.95); color: #24104f; border-radius: 16px; padding: 8px 12px; margin-bottom: 10px; box-shadow: 0 4px 0 rgba(0,0,0,.25); animation: fala-ze-entra .25s ease-out; }
-.fala-ze img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; object-position: top; background: #ffd23f; flex: none; }
-.fala-ze p { margin: 0; font-size: 16px; line-height: 1.3; }
-@keyframes fala-ze-entra { from { transform: translateY(-8px); opacity: 0; } to { transform: none; opacity: 1; } }
+.fala-ze { position: fixed; left: 0; right: 0; top: 0; z-index: 7; pointer-events: none; display: flex; align-items: center; gap: 8px; min-height: 52px;
+  padding: 3px 10px 3px 6px; background: rgba(255,255,255,.97); color: #24104f; border-bottom: 3px solid var(--ouro, #ffd23f); border-radius: 0 0 18px 18px;
+  box-shadow: 0 6px 0 rgba(0,0,0,.22); animation: fala-ze-entra .25s ease-out; }
+.fala-ze .ze-cel { width: 46px; height: 50px; flex: none; position: relative; }
+.fala-ze p { margin: 0; font-size: 14px; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+@keyframes fala-ze-entra { from { transform: translateY(-10px); opacity: 0; } to { transform: none; opacity: 1; } }
+/* emotes e frases dos outros jogadores, subindo na tela de quem joga longe da TV */
+.reacoes-voo { position: fixed; left: 0; right: 0; bottom: 74px; height: 46vh; z-index: 5; pointer-events: none; overflow: hidden; }
+.reacao-voo { position: absolute; bottom: 0; display: flex; flex-direction: column; align-items: center; gap: 2px; animation: reacao-sobe 2.6s ease-out forwards; }
+.reacao-voo .rv-emoji { font-size: 44px; line-height: 1; filter: drop-shadow(0 3px 0 rgba(0,0,0,.3)); }
+.reacao-voo .rv-texto { background: #fff; color: #24104f; font-weight: 800; font-size: 15px; border-radius: 14px; padding: 5px 10px; box-shadow: 0 3px 0 rgba(0,0,0,.25); white-space: nowrap; }
+.reacao-voo .rv-quem { display: flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 800; background: rgba(0,0,0,.45); border-radius: 999px; padding: 1px 8px 1px 2px; white-space: nowrap; }
+@keyframes reacao-sobe { 0% { transform: translateY(20px) scale(.6); opacity: 0; } 12% { transform: translateY(0) scale(1.1); opacity: 1; } 80% { opacity: 1; } 100% { transform: translateY(-34vh) scale(1); opacity: 0; } }
 .quem-resp { margin-top: 14px; text-align: center; }
 .quem-resp small { display: block; opacity: .8; font-weight: 700; margin-bottom: 6px; }
 .quem-resp > div { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
@@ -984,3 +1005,10 @@ body.criando { overflow: hidden; }
 .cas-fora.cas-acompanha b { font-size: 20px; }
 /* palavras longas na tabela do impostor: letra menor em vez de quebrar a palavra no meio */
 .imp-cel-linha > :not(.imp-cel-quem) { font-size: 15px; overflow-wrap: normal; word-break: normal; hyphens: auto; text-align: center; }
+
+/* confete no resultado de quem acertou */
+.resultado { position: relative; overflow: hidden; }
+.confete { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 2; }
+.confete i { position: absolute; top: -14px; width: 9px; height: 14px; border-radius: 2px; opacity: 0; animation: confete-cai 2.4s ease-in 1 forwards; }
+@keyframes confete-cai { 0% { transform: translateY(0) rotate(0); opacity: 1; } 100% { transform: translateY(420px) rotate(var(--giro, 180deg)); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .confete { display: none; } .relogio-cel.urgente span { animation: none; } }

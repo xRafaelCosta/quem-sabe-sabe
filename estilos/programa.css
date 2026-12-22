@@ -348,6 +348,7 @@
 .tela-podio .podio { transform: translateX(190px); }
 
 /* celular: espera a revelação da TV e reage no fim */
+.aviso-cel.suspense .ze-suspense { width: 150px; height: 170px; position: relative; animation: rufar-cel .18s linear infinite alternate; }
 .aviso-cel.suspense .olho { animation: rufar-cel .18s linear infinite alternate; }
 @keyframes rufar-cel { from { transform: rotate(-8deg); } to { transform: rotate(8deg) translateY(-3px); } }
 .aviso-cel.suspense .logo-quadro .lq-icone { width: 90px; height: 90px; }
@@ -808,3 +809,7 @@
 .qe-veredito { width: min(1200px, 100%); }
 .qe-chutes { width: min(1150px, 100%); }
 .qe-chute { grid-template-columns: auto 190px 1fr auto; }
+
+/* aviso de espera que não ocupa meia tela: quem joga longe lê logo abaixo o que a TV mostra */
+.aviso-cel.compacto { flex: none; min-height: 0; padding: 8px 12px; font-size: 18px; gap: 6px; }
+.aviso-cel.compacto .olho { font-size: 40px; }

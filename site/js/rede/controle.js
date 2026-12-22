@@ -78,6 +78,9 @@ export function conectar(codigo, h) {
       if (msg.t === 'pong') ultimoPong = Date.now();
       else if (msg.t === 'vista') { ultimoPong = Date.now(); h.aoVista(msg.vista); }
       else if (msg.t === 'vistas') h.aoVistas?.(msg.ids);
+      else if (msg.t === 'som') h.aoSom?.(msg.nome);
+      else if (msg.t === 'musica') h.aoMusica?.(msg.nome);
+      else if (msg.t === 'reacao') h.aoReacao?.(msg);
       else if (msg.t === 'espelho') { h.aoEspelho?.(msg.estado); ultimoPong = Date.now(); } // depois: o espelho acerta o relógio
       else if (msg.t === 'recusado') { encerrado = true; h.aoStatus('recusado', msg.motivo); }
     });

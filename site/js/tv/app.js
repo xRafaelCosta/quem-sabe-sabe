@@ -2021,6 +2021,14 @@ function Destaque() {
   </div>`;
 }
 
+/** Emote ou frase de alguém: quem joga longe da TV vê também no celular (a TV mostra no palco). */
+function avisarLonge(quem, reacao) {
+  const j = partida.jogador(quem);
+  if (!j) return;
+  const msg = { t: 'reacao', nome: j.nome, personagem: j.personagem, de: quem, ...reacao };
+  for (const id of sala.conectados()) if (partida.jogador(id)?.longe) sala.enviar(id, msg);
+}
+
 function tratarAcao(id, m) {
   const agora = Date.now();
   const diretor = id === partida.diretor;
@@ -2046,15 +2054,19 @@ function tratarAcao(id, m) {
     case 'pino': partida.marcarPino(id, m.valor); break;
     case 'rabisco': partida.rabiscar(id, m.dados); break;
     case 'trocarPalavra': partida.trocarPalavra(id); break;
-    case 'longe': partida.marcarLonge(id, m.longe); break;
+    case 'longe':
+      partida.marcarLonge(id, m.longe);
+      // quem passou a jogar longe ouve já a música que está tocando
+      if (m.longe) sala.enviar(id, { t: 'musica', nome: som.musicaAtual() });
+      break;
     // reações do palco: não mudam a partida, só a TV
     case 'reagir': {
       const r = palco.emote(id, m.emoji, infoPalco(id));
-      if (r) { som.efeito(r === 'combo' ? 'plateia' : 'pop'); redesenhar(); }
+      if (r) { som.efeito(r === 'combo' ? 'plateia' : 'pop'); avisarLonge(id, { emoji: m.emoji }); redesenhar(); }
       break;
     }
     case 'frase':
-      if (palco.frase(id, m.i, infoPalco(id))) { som.efeito('pop'); redesenhar(); }
+      if (palco.frase(id, m.i, infoPalco(id))) { som.efeito('pop'); avisarLonge(id, { frase: m.i }); redesenhar(); }
       break;
     case 'dancar':
       if (['ranking', 'fimRodada'].includes(partida.fase) && palco.dancar(id)) redesenhar();
@@ -2199,6 +2211,15 @@ export async function iniciarTV(raiz) {
     aoErro: (e) => { erroRede = e; redesenhar(); },
   });
 
+  // quem joga longe da TV ouve no celular os mesmos efeitos de som que a TV toca
+  som.ouvirEfeitos((nome) => {
+    for (const id of sala.conectados()) if (partida.jogador(id)?.longe) sala.enviar(id, { t: 'som', nome });
+  });
+
+  som.ouvirMusica((nome) => {
+    for (const id of sala.conectados()) if (partida.jogador(id)?.longe) sala.enviar(id, { t: 'musica', nome });
+  });
+
   raiz.innerHTML = '';
   const casca = document.createElement('div');
   casca.className = 'casca-tv';
@@ -2239,9 +2260,11 @@ export async function iniciarTV(raiz) {
     // a fala do Zé vai junto: quem joga longe lê no celular o que ele diz na TV
     // e a fala que está tocando (chave do mp3): quem joga longe ouve o Zé no celular
     const vz = roteiro.cena.voz;
+    // o humor e a boca do Zé vão junto: no celular ele reage como na TV
+    const humor = partida.pausa ? 'piscando' : roteiro.cena.humor;
     const tv = { revelado: Boolean(roteiro.cena.detalhe), podioRevelado: roteiro.cena.podioPasso >= 3, memoria: roteiro.cena.memoria, bolha: roteiro.cena.bolha ?? null,
-      voz: vz ? { chave: vz.chave, texto: vz.texto, k: vz.k } : null };
-    const estado = `${tv.revelado}|${tv.podioRevelado}|${tv.memoria}|${tv.bolha}|${vz?.k ?? ''}`;
+      voz: vz ? { chave: vz.chave, texto: vz.texto, k: vz.k } : null, humor, falando: Boolean(roteiro.cena.falando && !partida.pausa) };
+    const estado = `${tv.revelado}|${tv.podioRevelado}|${tv.memoria}|${tv.bolha}|${vz?.k ?? ''}|${humor}|${tv.falando}`;
     if (partida.versao !== versaoEnviada || estado !== palcoEnviado) {
       versaoEnviada = partida.versao;
       palcoEnviado = estado;
