@@ -5,13 +5,20 @@
 export const NOVIDADES = [
   {
     id: '2026-12-22',
-    titulo: 'Vem pro X1 mais ligeiro e Cassino mais fácil de acompanhar',
+    titulo: 'Vem pro X1 mais ligeiro, Cassino mais fácil de acompanhar e ajustes nos mini-games',
     secoes: [
       {
         titulo: '⚖️ Melhorias',
         itens: [
           'Vem pro X1: se os dois erram, o jogo segue mais rápido, e o duelo acaba se os dois errarem duas perguntas seguidas',
           'Cassino: quem correu ou ficou de fora agora vê a pergunta e as alternativas no celular para acompanhar quem ficou na mão',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Mini-games entre as rodadas: a jogada de quem estava com a conexão instável não se perde mais',
+          'No Às Cegas, as respostas agora aparecem no celular na hora de decorar, junto com a TV, e somem na hora certa',
         ],
       },
     ],
