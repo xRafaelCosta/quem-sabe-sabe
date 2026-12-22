@@ -4,27 +4,30 @@
 
 export const NOVIDADES = [
   {
-    id: '2026-12-22f',
-    titulo: 'Segura o Tempo com tempo sorteado e mini-games de tempo mais justos',
+    id: '2026-12-22g',
+    titulo: 'Crie seu personagem, Segura o Tempo e o mapa no celular',
     secoes: [
       {
         titulo: '✨ Novidades',
         itens: [
-          'Segura 5 Segundos virou Segura o Tempo: a cada vez sai um tempo diferente (de 3 a 9 segundos), mostrado na TV e no celular e dito pelo Zé',
+          'Crie o seu personagem: monte o seu no celular, com rosto, cabelo, roupa, chapéu e efeitos, ou escolha uma das 24 fantasias prontas',
+          'Segura 5 Segundos virou Segura o Tempo: a cada vez sai um tempo diferente, de 3 a 9 segundos, mostrado na TV e no celular e dito pelo Zé',
         ],
       },
       {
         titulo: '⚖️ Melhorias',
         itens: [
-          'Mini-games entre as rodadas: quem não joga a tempo fica de fora e o resultado sai assim que o tempo acaba, sem espera extra',
-          'Quantas Bolinhas? e Cor da Tinta: o celular agora mostra o tempo e não aceita jogada depois que ele acaba, igual à TV',
+          'Onde fica: na hora do resultado, o celular mostra o mapa com as marcações de todos e o lugar certo',
+          'Quem Escreveu?: agora todo mundo vota em todas as respostas primeiro, e os autores só aparecem no final, uma de cada vez. Assim as últimas não ficam fáceis de adivinhar por eliminação',
+          'Mini-games entre as rodadas: quem não joga a tempo fica de fora, e o resultado sai assim que o tempo acaba',
+          'Quantas Bolinhas? e Cor da Tinta: o celular mostra o tempo e não aceita jogada depois que ele acaba, igual à TV',
         ],
       },
       {
         titulo: '🔧 Ajustes',
         itens: [
+          'Mini-games entre as rodadas: se a conexão de alguém cair por um instante, o resultado espera a jogada em vez de dar "não jogou"',
           'Segura o Tempo: encostar e tirar outro dedo da tela não solta mais o botão antes da hora',
-          'Mini-games entre as rodadas: se a conexão de alguém cair por um instante, o resultado espera a jogada dele em vez de dar "não jogou"',
         ],
       },
     ],

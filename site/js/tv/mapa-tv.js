@@ -26,12 +26,26 @@ function enquadrar(g, mapa, pontos) {
   return { caixa: `${x.toFixed(1)} ${y.toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}`, zoom: g.largura / w };
 }
 
-export function MapaTV({ mapa, certo = null, pinos = [] }) {
+/**
+ * `escala` aumenta pinos, estrela e letras (no celular o mapa é bem menor que na TV).
+ * `folga` (fração da altura) abre espaço em cima do mapa para as etiquetas dos pinos mais ao norte
+ * e um pouco embaixo (a estrela perto da borda sul). A altura total fica `altura * (1 + folga * 1.4)`.
+ */
+export function MapaTV({ mapa, certo = null, pinos = [], escala = 1, folga = 0 }) {
   const g = geometria(mapa);
   const alvo = certo ? projetar(mapa, certo.lat, certo.lon) : null;
   const quadro = alvo ? enquadrar(g, mapa, [alvo, ...pinos.map((p) => projetar(mapa, p.lat, p.lon))]) : null;
+  let caixa = quadro?.caixa;
+  let margemTopo = 0;
+  let margemBase = 0;
+  if (folga > 0) {
+    const [qx, qy, qw, qh] = (caixa ?? `0 0 ${g.largura} ${g.altura}`).split(' ').map(Number);
+    margemTopo = qh * folga;
+    margemBase = qh * folga * 0.4;
+    caixa = `${qx} ${(qy - margemTopo).toFixed(1)} ${qw} ${(qh + margemTopo + margemBase).toFixed(1)}`;
+  }
   // tamanho dos elementos em unidades do viewBox: o mesmo na tela, com ou sem aproximação
-  const u = (mapa === 'mundo' ? 0.9 : 1.35) / (quadro?.zoom ?? 1);
+  const u = ((mapa === 'mundo' ? 0.9 : 1.35) * escala) / (quadro?.zoom ?? 1);
   const r = 30 * u;
   const destaque = alvo && mapa === 'brasil' ? estadoNoPonto(alvo.x, alvo.y) : null;
 
@@ -70,5 +84,5 @@ export function MapaTV({ mapa, certo = null, pinos = [] }) {
     </g>`}
   </g>`;
 
-  return html`<div class="mapa-tv"><${MapaSVG} mapa=${mapa} viewBox=${quadro?.caixa} destaque=${destaque} filhos=${filhos} /></div>`;
+  return html`<div class="mapa-tv"><${MapaSVG} mapa=${mapa} viewBox=${caixa} margemTopo=${margemTopo} margemBase=${margemBase} destaque=${destaque} filhos=${filhos} /></div>`;
 }

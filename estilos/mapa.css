@@ -25,3 +25,7 @@
 @keyframes mapa-cair-estrela { from { transform: translateY(-500px) rotate(-200deg) scale(.4); opacity: 0; } 60% { opacity: 1; } to { transform: none; opacity: 1; } }
 @keyframes mapa-surgir-pino { from { transform: translateY(-30px) scale(.3); opacity: 0; } to { transform: none; opacity: 1; } }
 @keyframes mapa-aparecer { to { opacity: .9; } }
+
+/* Resultado do Onde Fica? no celular: o mapa com a estrela e os pinos de todos */
+.mapa-resultado-cel { width: 100%; margin-top: 12px; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 14px rgba(0,0,0,.35); }
+.mapa-resultado-cel .mapa-tv { height: 100%; }

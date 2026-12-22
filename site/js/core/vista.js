@@ -345,6 +345,20 @@ export function vistaCelular(p, id, agora = 0) {
         ? { vencedor: p.jogador(p.resultado.primeiroLeva.vencedor)?.nome ?? null, souEu: p.resultado.primeiroLeva.vencedor === id }
         : null,
     };
+    // Onde Fica?: na revelação o celular vê o mapa com o lugar certo e o pino de cada um (como a TV)
+    if (q.tipo === 'local') {
+      v.resultado.mapa = {
+        mapa: q.mapa,
+        onde: q.onde ?? null,
+        certo: { lat: q.lat, lon: q.lon },
+        pinos: Object.entries(p.resultado.porJogador).map(([x, r]) => {
+          const jx = p.jogador(x);
+          const pino = p.respostas.get(x)?.valor;
+          if (!jx || !r.respondeu || !pino) return null;
+          return { id: x, eu: x === id, lat: pino.lat, lon: pino.lon, km: r.km ?? 0, nome: jx.nome, personagem: jx.personagem, perto: (r.pontos ?? 0) > 0 };
+        }).filter(Boolean),
+      };
+    }
     // o que cada um respondeu (na TV aparece embaixo de cada personagem)
     if (!rb && !p.resultado.rabisco && !p.resultado.lorota && !p.resultado.provavel && !p.duelo && !b && !p.resultado.cassino) {
       v.resultado.todos = Object.entries(p.resultado.porJogador).map(([x, r]) => {
