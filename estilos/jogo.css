@@ -290,7 +290,7 @@ body.modo-celular { overflow-x: clip; }
 
 .escolher h2, .config h2 { margin: 2px 0 8px; font-size: 18px; }
 .op-personagem { min-width: 0; background: none; border: 0; padding: 3px 2px; display: flex; flex-direction: column; align-items: center; gap: 4px; border-radius: 14px; }
-.op-personagem span { max-width: 100%; font-size: 11px; line-height: 1.15; text-align: center; overflow-wrap: anywhere; }
+.op-personagem span { max-width: 100%; font-size: 11px; line-height: 1.15; text-align: center; overflow-wrap: anywhere; -webkit-hyphens: auto; hyphens: auto; }
 .op-personagem.meu { background: rgba(255,210,63,.3); }
 .op-personagem:disabled { opacity: .25; }
 .caminhos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }

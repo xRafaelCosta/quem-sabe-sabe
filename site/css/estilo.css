@@ -1594,6 +1594,8 @@ body.modo-celular {
   line-height: 1.15;
   text-align: center;
   overflow-wrap: anywhere;
+  -webkit-hyphens: auto;
+  hyphens: auto;
 }
 
 .op-personagem.meu {
