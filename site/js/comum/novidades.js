@@ -4,7 +4,7 @@
 
 export const NOVIDADES = [
   {
-    id: '2026-12-23b',
+    id: '2026-12-23d',
     titulo: 'Entrar na sala ficou mais firme',
     secoes: [
       {
