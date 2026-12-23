@@ -56,6 +56,7 @@ function contarPosicao(grupo, q) {
   if (Number.isInteger(q.correta) && q.correta >= 0 && q.correta <= 3) posicoesCertas[grupo][q.correta] += 1;
 }
 const perguntasPorCena = {};
+const LICENCA_LIVRE = /^(CC0|Public domain|PD|FAL|CC BY(-SA)? [\d.]+)/i;
 const separarEmojis = new Intl.Segmenter('pt', { granularity: 'grapheme' });
 
 const validadores = {
@@ -91,15 +92,15 @@ const validadores = {
     for (const c of ['origem', 'pagina']) {
       if (!/^https:\/\/(upload|thumb|commons)\.wikimedia\.org\//.test(im[c] ?? '')) erros.push(`${onde}: imagem.${c} deve ser um endereço do Wikimedia Commons`);
     }
-    if (!im.licenca || !/^(CC0|Public domain|PD|FAL|CC BY(-SA)? [\d.]+)/i.test(im.licenca)) erros.push(`${onde}: licença não livre ou ausente (${im.licenca})`);
+    if (!LICENCA_LIVRE.test(im.licenca ?? '')) erros.push(`${onde}: licença não livre ou ausente (${im.licenca})`);
     if (!im.autor) avisos.push(`${onde}: foto sem autor`);
   },
-  // Jogo da Memória: gerado por ferramentas/gerar-cenas.mjs (a resposta sai do próprio desenho)
+  // Jogo da Memória: gerado por ferramentas/gerar-cenas.mjs (desenhos) e gerar-fotos-memoria.py (fotos)
   cena(q, onde) {
     if (!/^[a-z]+-\d+$/.test(q.cena ?? '')) erros.push(`${onde}: "cena" deve ser o nome da imagem (praia-1)`);
     else {
       for (const arq of [`${q.cena}.webp`, `${q.cena}-cel.webp`]) {
-        if (!existsSync(join(raiz, 'site', 'img', 'memoria', arq))) erros.push(`${onde}: falta o arquivo site/img/memoria/${arq} (rode gerar-cenas.mjs)`);
+        if (!existsSync(join(raiz, 'site', 'img', 'memoria', arq))) erros.push(`${onde}: falta o arquivo site/img/memoria/${arq} (rode gerar-cenas.mjs ou gerar-fotos-memoria.py)`);
       }
     }
     texto(q, 'pergunta', LIMITES.pergunta, onde);
@@ -107,6 +108,8 @@ const validadores = {
     indice(q, onde);
     const noQuadro = (m) => Array.isArray(m) && m.length === 4 && m.every((n) => typeof n === 'number' && n >= 0 && n <= 100) && m[0] + m[2] <= 100.5 && m[1] + m[3] <= 100.5;
     if (!Array.isArray(q.marcas) || !q.marcas.every(noQuadro)) erros.push(`${onde}: "marcas" deve ser lista de [x, y, largura, altura] em % da imagem`);
+    // cena-gerais são os desenhos; cena-brasil e cena-mundo, as fotos (gerar-fotos-memoria.py), que pedem crédito
+    if (q.categoria !== 'gerais' && (!q.foto?.autor || !LICENCA_LIVRE.test(q.foto?.licenca ?? ''))) erros.push(`${onde}: foto sem autor ou sem licença livre`);
     contarPosicao('cena', q);
     perguntasPorCena[q.cena] = (perguntasPorCena[q.cena] ?? 0) + 1;
     registrarTexto(`cena ${q.cena} ${q.pergunta}`, onde);

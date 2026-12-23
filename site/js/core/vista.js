@@ -60,7 +60,7 @@ function controles(p, id, agora) {
   // mesmo só vai para quem joga longe (perto da TV todos olham para a TV)
   if (q.cena && p.imagem) {
     const longe = Boolean(p.jogador(id)?.longe);
-    c.imagem = { ...p.imagem, src: longe && p.imagem.etapa === 'mostrando' ? imagemDaCena(q).cel : null };
+    c.imagem = { ...p.imagem, src: longe && p.imagem.etapa === 'mostrando' ? imagemDaCena(q).cel : null, credito: q.foto ? creditoFoto(q.foto) : null };
     if (p.fase === 'lendo' && p.imagem.etapa !== 'depois') {
       c.texto = null;
       c.alternativas = null;
@@ -381,7 +381,7 @@ export function vistaCelular(p, id, agora = 0) {
         : null,
     };
     // Jogo da Memória: na revelação a imagem volta, com a resposta destacada
-    if (q.cena && j.longe) v.resultado.cena = { src: imagemDaCena(q).cel, marcas: q.marcas ?? [] };
+    if (q.cena && j.longe) v.resultado.cena = { src: imagemDaCena(q).cel, marcas: q.marcas ?? [], credito: q.foto ? creditoFoto(q.foto) : null };
     // Onde Fica?: na revelação o celular vê o mapa com o lugar certo e o pino de cada um (como a TV)
     if (q.tipo === 'local') {
       v.resultado.mapa = {

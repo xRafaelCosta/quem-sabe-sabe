@@ -297,7 +297,9 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
         historico, usadasAgora, rng,
         escolher: (lista, repetida, k) => {
           const progresso = (idx + k / n) / Math.max(1, config.rodadas.length);
-          return sortear(naDificuldade(lista, repetida ? PESOS_IMAGEM_REPETIDA : pesosDificuldade(r.tipo, progresso), rng), rng);
+          if (!repetida) return sortear(naDificuldade(lista, pesosDificuldade(r.tipo, progresso), rng), rng);
+          const semFaceis = lista.filter((q) => q.dificuldade !== 'facil');
+          return sortear(naDificuldade(semFaceis.length ? semFaceis : lista, PESOS_IMAGEM_REPETIDA, rng), rng);
         },
       });
       return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: idx === config.rodadas.length - 1, perguntas };

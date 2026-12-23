@@ -43,14 +43,25 @@ export function ordemDasImagens(n, nImagens, rng) {
   return ordem;
 }
 
-/** Escolhe as imagens da rodada: fora as que já saíram na partida, um lugar de cada, as menos vistas antes. */
+/** Desenhos e fotos se alternam, começando por um dos dois no sorteio; quando um acaba, segue o outro. */
+function alternar(desenhos, fotos, rng) {
+  const [a, b] = rng() < 0.5 ? [desenhos, fotos] : [fotos, desenhos];
+  return Array.from({ length: Math.max(a.length, b.length) }, (_, i) => [a[i], b[i]]).flat().filter(Boolean);
+}
+
+/**
+ * Escolhe as imagens da rodada: fora as que já saíram na partida, um lugar de cada, as menos vistas
+ * antes, metade desenho e metade foto de verdade.
+ */
 function escolherImagens(quantas, porImagem, usadasAgora, historico, rng) {
   const vistas = (cena) => porImagem.get(cena).filter((q) => historico.has(q.id)).length;
   const naPartida = (cena) => porImagem.get(cena).some((q) => usadasAgora.has(q.id));
   const fila = embaralhar([...porImagem.keys()], rng)
     .sort((a, b) => Number(naPartida(a)) - Number(naPartida(b)) || vistas(a) - vistas(b));
   const lugares = new Set();
-  const escolhidas = fila.filter((c) => !lugares.has(lugarDaCena(c)) && lugares.add(lugarDaCena(c)));
+  const umaDeCada = fila.filter((c) => !lugares.has(lugarDaCena(c)) && lugares.add(lugarDaCena(c)));
+  const ehFoto = (cena) => Boolean(porImagem.get(cena)[0].foto);
+  const escolhidas = alternar(umaDeCada.filter((c) => !ehFoto(c)), umaDeCada.filter(ehFoto), rng);
   // rodada com mais imagens do que lugares: completa com outras versões
   return [...escolhidas, ...fila.filter((c) => !escolhidas.includes(c))].slice(0, quantas);
 }

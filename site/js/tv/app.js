@@ -507,6 +507,7 @@ function ImagemMemoria({ q, resta = null, marcada = false }) {
       : html`<img src=${imagemDaCena(q).tv} alt="" onError=${() => setErro(true)} />`}
     ${marcada && !erro ? (q.marcas ?? []).map(([x, y, w, h]) => html`<i class=${`cena-marca ${faltavam ? 'estava' : ''}`} style=${`left:${x}%;top:${y}%;width:${w}%;height:${h}%`}></i>`) : ''}
     ${resta ? html`<b class="cena-conta" key=${resta}>${resta}</b>` : ''}
+    ${q.foto && !erro ? html`<small class="cena-credito">${creditoFoto(q.foto)}</small>` : ''}
   </div></div>`;
 }
 
