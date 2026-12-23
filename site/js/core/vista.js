@@ -7,6 +7,7 @@ import { CHANCES_EMOJI } from './config.js';
 import { corTinta, textoSegundos } from './relampago.js';
 import { PASSO_GENIUS_MS } from './genius.js';
 import { TIMES, textosAproveitamento } from './times.js';
+import { imagemDaCena } from './cenas.js';
 import { VALORES_CASSINO, FASES_CASSINO } from './cassino.js';
 import { PONTOS } from './pontuacao.js';
 
@@ -43,7 +44,7 @@ function controles(p, id, agora) {
     restanteMs: p.prazo != null ? Math.max(0, p.prazo - agora) : null,
     // para quem joga longe da TV: o que está escrito na tela (nunca a resposta certa)
     texto: textoNaTela(q),
-    categoria: CATEGORIAS[q.categoria] ?? null,
+    categoria: q.cena ? null : CATEGORIAS[q.categoria] ?? null, // Jogo da Memória: o tema não ajuda em nada
     primeiroLeva: Boolean(q.primeiroLeva) && !p.desempate,
     ouro: Boolean(q.ouro) && q.tipo === 'vf',
     mini: vistaMini(p, id, agora),
@@ -54,6 +55,16 @@ function controles(p, id, agora) {
   if (c.mini?.tipo === 'cegas' && p.fase !== 'revelando') {
     if (c.mini.etapa === 'alternativas') c.texto = null;
     else c.alternativas = c.alternativas.map(() => '');
+  }
+  // Jogo da Memória: a pergunta e as alternativas só vão depois que a imagem some; a imagem
+  // mesmo só vai para quem joga longe (perto da TV todos olham para a TV)
+  if (q.cena && p.imagem) {
+    const longe = Boolean(p.jogador(id)?.longe);
+    c.imagem = { ...p.imagem, src: longe && p.imagem.etapa === 'mostrando' ? imagemDaCena(q).cel : null };
+    if (p.fase === 'lendo' && p.imagem.etapa !== 'depois') {
+      c.texto = null;
+      c.alternativas = null;
+    }
   }
   if (q.tipo === 'provavel') {
     c.candidatos = (p.candidatos ?? []).map((x) => ({ nome: p.jogador(x).nome, personagem: p.jogador(x).personagem, eu: x === id }));
@@ -158,6 +169,10 @@ export function vistaCelular(p, id, agora = 0) {
       total: p.rodadas.length,
       dobro: p.rodada.dobro,
     };
+  }
+  // Jogo da Memória: quem joga longe baixa antes as imagens da rodada (o tempo de olhar é curto)
+  if (p.rodada?.tipo === 'jogodamemoria' && !p.desempate && j.longe) {
+    v.baixar = [...new Set(p.rodada.perguntas.map((q) => imagemDaCena(q).cel))];
   }
   if (p.desempate) v.desempate = { participo: p.desempate.ids.includes(id) };
   // Balão-Bomba: com quem está o balão, a pergunta dele e os chutes (o pavio nunca vai)
@@ -365,6 +380,8 @@ export function vistaCelular(p, id, agora = 0) {
         ? { vencedor: p.jogador(p.resultado.primeiroLeva.vencedor)?.nome ?? null, souEu: p.resultado.primeiroLeva.vencedor === id }
         : null,
     };
+    // Jogo da Memória: na revelação a imagem volta, com a resposta destacada
+    if (q.cena && j.longe) v.resultado.cena = { src: imagemDaCena(q).cel, marcas: q.marcas ?? [] };
     // Onde Fica?: na revelação o celular vê o mapa com o lugar certo e o pino de cada um (como a TV)
     if (q.tipo === 'local') {
       v.resultado.mapa = {

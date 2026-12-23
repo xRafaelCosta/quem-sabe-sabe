@@ -303,6 +303,7 @@ const COMO_JOGAR_LONGE = {
   cassino: 'Cada pergunta é uma mão. Primeiro só o tema: quem abre escolhe a aposta mínima (50, 100, 250 ou 500) e você vai (põe o mesmo valor) ou fica de fora sem perder nada. Depois vem a pergunta, sem as alternativas: aposte de novo, a maior aposta vira a mesa, e quem apostou menos paga ou corre (perde o que pôs no tema). Quem ficar vê as alternativas aqui: quem acertar divide o pote, quem errar perde o que pôs. Quem correu também acompanha a pergunta aqui, só olhando.',
   quemescreveu: 'Aparece uma pergunta pessoal: responda escondido, com poucas palavras (vale imitar outra pessoa!). Depois as respostas aparecem uma a uma, sem nome, e você escolhe quem escreveu. Os autores só são revelados no final, depois de todas as respostas votadas. Não vale votar em você, e o autor não vota na própria. Acertou, +250; o autor leva +150 por cada pessoa que chutou outra.',
   ondefica: 'Aparece o nome de um lugar. Toque no mapa (dá para aproximar) e confirme. Quanto mais perto, mais pontos; o mais perto de todos ganha bônus.',
+  jogodamemoria: 'Uma imagem fica 5 segundos aqui no celular (deitado, ela fica maior). Decore tudo! Ela some e vem uma pergunta sobre um detalhe. Acertou, +500, e quem responde rápido ganha um bônus (até +250). A mesma imagem pode voltar com outra pergunta.',
   provavel: 'Aparece "quem é mais provável de..." e cada um vota em alguém da sala. Votou no mais votado, +500. Quem recebe os votos não perde nada.',
 };
 const comoJogar = (tipo, longe) => (longe && COMO_JOGAR_LONGE[tipo]) || COMO_JOGAR[tipo];
@@ -397,6 +398,31 @@ function Memorizar({ v }) {
   }
   if (fase === 'antes') return html`<div class="aviso-cel"><div class="olho">🧠</div>Memorize a sequência!<small>Ela aparece aqui em instantes</small></div>`;
   return html`<${CartaoPergunta} v=${v} alternativas />`;
+}
+
+/** Jogo da Memória: a hora de olhar. Quem está longe vê a imagem aqui; os outros, na TV. */
+function OlharImagem({ v }) {
+  const { etapa, resta, repetida, src } = v.pergunta.imagem;
+  const mostrando = etapa === 'mostrando';
+  if (mostrando && v.longe && !v.pausado) {
+    return html`<div class="cena-cel"><p>Decore a imagem! <b>${resta}</b></p><${ImagemCel} src=${src} key=${v.pergunta.n} /></div>`;
+  }
+  return html`<div class="aviso-cel olhe">
+    <small>Pergunta ${v.rodada?.pergunta} de ${v.rodada?.perguntas}</small>
+    <div class="olho">👀</div>
+    <b>${v.longe ? 'Decore a imagem!' : 'Olhe para a TV!'}</b>
+    ${mostrando && !v.longe ? html`<b class="cena-cel-conta" key=${resta}>${resta}</b>` : ''}
+    <small>${repetida ? 'A mesma imagem, com outra pergunta' : v.longe ? 'Ela aparece aqui em instantes e some em 5 segundos' : 'A imagem some em 5 segundos. A pergunta vem depois.'}</small>
+  </div>`;
+}
+
+/** A imagem do Jogo da Memória no celular; na revelação, com a resposta destacada. */
+function ImagemCel({ src, marcas = [], estavam = false }) {
+  const [erro, setErro] = useState(false);
+  if (!src) return null;
+  if (erro) return html`<div class="cena-quadro cena-erro">🖼️ A imagem não carregou</div>`;
+  return html`<div class="cena-quadro"><img src=${src} alt="" onError=${() => setErro(true)} />
+    ${marcas.map(([x, y, w, h]) => html`<i class=${`cena-marca ${estavam ? 'estava' : ''}`} style=${`left:${x}%;top:${y}%;width:${w}%;height:${h}%`}></i>`)}</div>`;
 }
 
 /** Placar inteiro, em ordem, com você em destaque. */
@@ -1777,7 +1803,7 @@ function Resultado({ v }) {
     <div class="[font-size:19px]">${linha}</div>
     ${v.longe && v.pergunta?.texto && !r.bomba ? html`<p class="[margin:0] [font-size:15px] [opacity:.8]">${v.pergunta.texto}</p>` : ''}
     ${v.longe && r.extra ? html`<p class="[margin:0] [font-size:16px] [background:rgba(0,0,0,.25)] [border-radius:12px] [padding:8px_12px]">${r.extra}</p>` : ''}
-  </div>${r.mapa ? html`<${MapaResultadoCel} mapa=${r.mapa} />` : ''}${v.longe ? html`<${RespostasDeTodos} r=${r} />` : ''}`;
+  </div>${r.cena ? html`<${ImagemCel} src=${r.cena.src} marcas=${r.cena.marcas} estavam=${/NÃO/.test(v.pergunta?.texto ?? '')} />` : ''}${r.mapa ? html`<${MapaResultadoCel} mapa=${r.mapa} />` : ''}${v.longe ? html`<${RespostasDeTodos} r=${r} />` : ''}`;
 }
 
 /** Emotes e frases prontas que aparecem saindo do seu personagem na TV. */
@@ -1881,7 +1907,18 @@ function quadroDoCelular(v) {
   return v.rodada?.tipo ?? 'lobby';
 }
 
+/** Jogo da Memória: baixa antes as imagens da rodada (só quem joga longe recebe a lista). */
+const imagensPedidas = new Set();
+function baixarAntes(lista = []) {
+  for (const src of lista) {
+    if (imagensPedidas.has(src)) continue;
+    imagensPedidas.add(src);
+    new Image().src = src;
+  }
+}
+
 function Jogo({ v }) {
+  baixarAntes(v.baixar);
   useEffect(() => { window.scrollTo(0, 0); }, [v.fase, v.pergunta?.n]);
   let corpo;
   switch (v.fase) {
@@ -1944,6 +1981,10 @@ function Jogo({ v }) {
         corpo = p.souDesenhista
           ? html`<div class="aviso-cel olhe"><small>Sua vez de desenhar!</small><div class="olho">✏️</div>A palavra é<b class="tw-block [margin:6px_0] [font-family:var(--fonte-forte)] [font-size:40px] [color:var(--ouro)] tw-uppercase">${p.palavra}</b>Prepare o dedo!</div>`
           : html`<div class="aviso-cel olhe"><small>Rabisco</small><${Avatar} id=${p.desenhista?.personagem} tamanho="22vw" /><b>${p.desenhista?.nome ?? ''}</b> vai desenhar. Prepare os chutes!</div>`;
+        break;
+      }
+      if (v.pergunta?.imagem && v.pergunta.imagem.etapa !== 'depois') {
+        corpo = html`<${OlharImagem} v=${v} />`;
         break;
       }
       // a pergunta escrita aparece no celular de todos (perto da TV também ajuda a ler)
@@ -2009,7 +2050,7 @@ function Jogo({ v }) {
   const mostraPos = v.eu?.posicao && v.eu.total > 1 && !suspense && !['lobby', 'podio'].includes(v.fase);
   // durante a partida a tela não rola: o miolo se ajusta ao espaço (lobby e pódio rolam)
   const fixa = !['lobby', 'podio', 'fora'].includes(v.fase);
-  marcarTroca(`${v.fase}|${v.pergunta?.n ?? ''}|${v.pergunta?.etapa ?? ''}|${v.pergunta?.respondi ? 1 : 0}`);
+  marcarTroca(`${v.fase}|${v.pergunta?.n ?? ''}|${v.pergunta?.etapa ?? v.pergunta?.imagem?.etapa ?? ''}|${v.pergunta?.respondi ? 1 : 0}`);
   const dicaTeclado = v.pc && TECLAS_FASES.has(v.fase);
   return html`<div class=${`cel-jogo ${fixa ? 'tela-fixa' : ''}`} data-fase=${v.fase} style=${coresQuadro(quadroDoCelular(v))}>
     <header class="cel-topo">

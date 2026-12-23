@@ -736,6 +736,20 @@ export const FALAS = {
     'E essa foto, onde foi tirada?',
     'Olhem bem! Onde fica?',
   ],
+  jogodamemoria: [
+    'Jogo da Memória! Eu mostro uma imagem por cinco segundos. Decorem tudo, porque depois ela some e vem uma pergunta!',
+    'Hora do Jogo da Memória! Cinco segundos de olho na imagem: cores, bichos, quantidades. Depois, quero ver quem lembra!',
+  ],
+  imagemDecore: [
+    'Olho na tela! Decore a imagem!',
+    'Preparem os olhos! Lá vem a imagem!',
+    'Cinco segundos! Grava tudo!',
+  ],
+  imagemDeNovo: [
+    'Essa imagem voltou! Mas a pergunta é outra.',
+    'De novo ela! Agora repare nos detalhes.',
+    'Olha quem voltou! Será que sobrou algum detalhe?',
+  ],
   ondeficaRevela: [
     'Vamos ver no mapa!',
     'Olha onde fica!',

@@ -85,3 +85,20 @@ Aprovada pelo Rafa em 23/12/2026 e programada; falta aprovar a nota de Novidades
    rodada). Empate paga os dois; ninguém acertou, ninguém leva.
 
 Regras do código: `site/js/core/times.js` e `partida.js` (iniciarTimes até revelarTimes).
+
+## 7. Jogo da Memória (rodada)
+
+Pedido pelo Rafa em 23/12/2026 e programado. Regras abaixo aprovadas em 23/12/2026; falta publicar.
+
+Pedido: mostrar uma imagem por 5 s, depois fazer uma pergunta sobre ela com alternativas; a mesma
+imagem pode voltar com perguntas diferentes.
+
+Regras: 6 perguntas por rodada (2 a 15), 15 s para responder, pontos
+da múltipla escolha; a cada 6 perguntas são 4 imagens, e 2 delas voltam com uma pergunta mais difícil, nunca
+em seguida; a imagem volta na revelação com a resposta marcada; entra no sorteio das partidas prontas.
+
+Próxima versão (escolha do Rafa em 23/12/2026): os desenhos ficam e entram também **algumas fotos reais**, com
+licença livre e crédito na tela. Cada pergunta de foto é escrita e conferida olhando a foto.
+
+Código: `site/js/core/cenas.js`, `partida.js` (mostrarImagem, esconderImagem), `estilos/jogo-da-memoria.css`.
+Imagens e perguntas: `ferramentas/gerar-cenas.mjs` (rodar com `npm i --no-save @iconify-json/fluent-emoji`).

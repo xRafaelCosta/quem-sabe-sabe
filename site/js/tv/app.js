@@ -14,6 +14,7 @@ import { formatarNumero, textoValor } from '../core/leitura.js';
 import { PERSONAGENS } from '../core/personagens.js';
 import { mascaraPalavra, dicaLetras } from '../core/leitura.js';
 import { possibilidades } from '../core/codeboom.js';
+import { imagemDaCena } from '../core/cenas.js';
 import { INFO_RELAMPAGO, corTinta, comoRelampago, textoSegundos } from '../core/relampago.js';
 import { COR_GENIUS, corAcesaGenius } from '../core/genius.js';
 import { TIMES, textosAproveitamento } from '../core/times.js';
@@ -96,7 +97,7 @@ function Cenario({ q }) {
 const CENOGRAFIA_DE = {
   campainha: 'multipla', antesdepois: 'raciocinio', ultimo: 'desempate', ladrao: 'aposta',
   emoji: 'pistas', fuja: 'pensou', ditado: 'multipla', provavel: 'berlinda',
-  lorota: 'pistas', ondefica: 'raciocinio', rabisco: 'pensou', fotos: 'raciocinio', x1: 'desempate', codeboom: 'raciocinio', genius: 'raciocinio', impostor: 'pistas', quemescreveu: 'pistas', cassino: 'aposta', times: 'multipla',
+  lorota: 'pistas', ondefica: 'raciocinio', rabisco: 'pensou', fotos: 'raciocinio', x1: 'desempate', codeboom: 'raciocinio', genius: 'raciocinio', jogodamemoria: 'raciocinio', impostor: 'pistas', quemescreveu: 'pistas', cassino: 'aposta', times: 'multipla',
   relampago: 'vf',
 };
 
@@ -484,14 +485,44 @@ function preCarregarFotos() {
   if (!rodada) return;
   const seguintes = rodada.perguntas.slice(Math.max(0, partida.perguntaIdx), Math.max(0, partida.perguntaIdx) + 3);
   const proxima = partida.rodadas[partida.rodadaIdx + 1]?.perguntas[0];
-  for (const q of [...seguintes, proxima]) {
-    const src = q?.imagem?.tv;
+  for (const q of [partida.pergunta, ...seguintes, proxima]) {
+    const src = q?.cena ? imagemDaCena(q).tv : q?.imagem?.tv;
     if (!src || fotosPedidas.has(src)) continue;
     fotosPedidas.add(src);
     const im = new Image();
     im.decoding = 'async';
     im.src = src;
   }
+}
+
+/**
+ * Jogo da Memória: a imagem enche a tela por alguns segundos, some, e só então aparecem a pergunta
+ * e as alternativas. Na revelação ela volta, com a resposta destacada.
+ */
+function ImagemMemoria({ q, resta = null, marcada = false }) {
+  const [erro, setErro] = useState(false);
+  const faltavam = /NÃO/.test(q.pergunta); // aí o destaque mostra as que estavam na imagem
+  return html`<div class="cena-area"><div class="cena-quadro">
+    ${erro ? html`<div class="cena-erro">🖼️ A imagem não carregou</div>`
+      : html`<img src=${imagemDaCena(q).tv} alt="" onError=${() => setErro(true)} />`}
+    ${marcada && !erro ? (q.marcas ?? []).map(([x, y, w, h]) => html`<i class=${`cena-marca ${faltavam ? 'estava' : ''}`} style=${`left:${x}%;top:${y}%;width:${w}%;height:${h}%`}></i>`) : ''}
+    ${resta ? html`<b class="cena-conta" key=${resta}>${resta}</b>` : ''}
+  </div></div>`;
+}
+
+function JogoMemoria({ q, revelado }) {
+  const im = partida.imagem;
+  if (partida.fase === 'lendo' && im?.etapa === 'antes') {
+    return html`<div class="cena-aviso"><span class="cena-olho"><${IconeQuadro} q="jogodamemoria" /></span>
+      <b>${im.repetida ? 'A mesma imagem, outra pergunta!' : 'Decore a imagem!'}</b></div>`;
+  }
+  // pausado com a imagem na tela: ela some, senão dava para decorar com calma
+  if (partida.fase === 'lendo' && im?.etapa === 'mostrando') {
+    return partida.pausa ? null : html`<${ImagemMemoria} q=${q} resta=${im.resta} key=${q.id} />`;
+  }
+  if (!revelado) return html`<${Enunciado} texto=${q.pergunta} /><${Alternativas} q=${q} revelado=${false} />`;
+  return html`<div class="foto-titulo">${q.pergunta}</div>
+    <div class="cena-revela"><${ImagemMemoria} q=${q} marcada key=${q.id} /><${Alternativas} q=${q} revelado /></div>`;
 }
 
 /** Lorota: a palavra; depois as definições para votar; na revelação, quem inventou e quem caiu. */
@@ -1813,6 +1844,7 @@ function TelaPergunta() {
   const revelado = partida.fase === 'revelando' && roteiro.cena.detalhe;
   let corpo;
   if (q.tipo === 'memoria') corpo = html`<${Memoria} q=${q} />`;
+  else if (q.cena) corpo = html`<${JogoMemoria} q=${q} revelado=${revelado} />`;
   else if (q.imagem) {
     // Onde Fica Isso?: a foto grande à esquerda e os 4 lugares à direita; na revelação, o nome do lugar
     corpo = html`<div class="foto-titulo">${revelado ? html`<b>${q.lugar}</b>` : 'Onde fica isso?'}</div>
@@ -1840,8 +1872,10 @@ function TelaPergunta() {
   else corpo = html`<${Numero} q=${q} revelado=${revelado} />`;
   const extra = revelado && q.tipo !== 'vf' && q.tipo !== 'antesdepois' ? (q.curiosidade || q.explicacao || q.significado) : null;
   // nas rodadas de opinião e de votar a categoria não diz nada
-  const semCategoria = ['pensou', 'maioria', 'provavel', 'lorota'].includes(q.tipo);
-  return html`<div class=${`tela-pergunta tipo-${q.tipo} ${q.imagem ? 'com-foto' : ''} ${revelado ? 'revelado' : ''}`}>
+  const semCategoria = ['pensou', 'maioria', 'provavel', 'lorota'].includes(q.tipo) || Boolean(q.cena);
+  // Jogo da Memória: enquanto a imagem está na tela, só ela aparece (bem grande)
+  const soImagem = Boolean(q.cena) && partida.fase === 'lendo' && partida.imagem?.etapa !== 'depois';
+  return html`<div class=${`tela-pergunta tipo-${q.tipo} ${q.imagem ? 'com-foto' : ''} ${q.cena ? 'com-cena' : ''} ${soImagem ? 'so-imagem' : ''} ${revelado ? 'revelado' : ''}`}>
     <div class="pergunta-cabecalho">
       ${partida.desempate ? html`<span class="chip ouro">Desempate</span><${Duelo} />` : ''}
       ${CATEGORIAS[q.categoria] && !semCategoria ? html`<span class="chip">${CATEGORIAS[q.categoria]}</span>` : ''}

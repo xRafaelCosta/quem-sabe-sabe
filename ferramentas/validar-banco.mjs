@@ -51,6 +51,11 @@ function registrarTexto(chave, onde) {
 }
 
 const posicoesCertas = {};
+function contarPosicao(grupo, q) {
+  posicoesCertas[grupo] ??= [0, 0, 0, 0];
+  if (Number.isInteger(q.correta) && q.correta >= 0 && q.correta <= 3) posicoesCertas[grupo][q.correta] += 1;
+}
+const perguntasPorCena = {};
 const separarEmojis = new Intl.Segmenter('pt', { granularity: 'grapheme' });
 
 const validadores = {
@@ -88,6 +93,23 @@ const validadores = {
     }
     if (!im.licenca || !/^(CC0|Public domain|PD|FAL|CC BY(-SA)? [\d.]+)/i.test(im.licenca)) erros.push(`${onde}: licença não livre ou ausente (${im.licenca})`);
     if (!im.autor) avisos.push(`${onde}: foto sem autor`);
+  },
+  // Jogo da Memória: gerado por ferramentas/gerar-cenas.mjs (a resposta sai do próprio desenho)
+  cena(q, onde) {
+    if (!/^[a-z]+-\d+$/.test(q.cena ?? '')) erros.push(`${onde}: "cena" deve ser o nome da imagem (praia-1)`);
+    else {
+      for (const arq of [`${q.cena}.webp`, `${q.cena}-cel.webp`]) {
+        if (!existsSync(join(raiz, 'site', 'img', 'memoria', arq))) erros.push(`${onde}: falta o arquivo site/img/memoria/${arq} (rode gerar-cenas.mjs)`);
+      }
+    }
+    texto(q, 'pergunta', LIMITES.pergunta, onde);
+    lista(q, 'alternativas', 4, LIMITES.alternativa, onde);
+    indice(q, onde);
+    const noQuadro = (m) => Array.isArray(m) && m.length === 4 && m.every((n) => typeof n === 'number' && n >= 0 && n <= 100) && m[0] + m[2] <= 100.5 && m[1] + m[3] <= 100.5;
+    if (!Array.isArray(q.marcas) || !q.marcas.every(noQuadro)) erros.push(`${onde}: "marcas" deve ser lista de [x, y, largura, altura] em % da imagem`);
+    contarPosicao('cena', q);
+    perguntasPorCena[q.cena] = (perguntasPorCena[q.cena] ?? 0) + 1;
+    registrarTexto(`cena ${q.cena} ${q.pergunta}`, onde);
   },
   rabisco(q, onde) {
     texto(q, 'palavra', LIMITES.palavra, onde);
@@ -132,8 +154,7 @@ const validadores = {
     if (!c.startsWith(normalizar(q.inicio ?? ''))) erros.push(`${onde}: "completo" não começa com o "inicio"`);
     const certa = Array.isArray(q.alternativas) ? q.alternativas[q.correta] : '';
     if (certa && !c.endsWith(normalizar(certa))) erros.push(`${onde}: "completo" não termina com a alternativa certa`);
-    posicoesCertas[q.categoria] ??= [0, 0, 0, 0];
-    if (Number.isInteger(q.correta) && q.correta >= 0 && q.correta <= 3) posicoesCertas[q.categoria][q.correta] += 1;
+    contarPosicao(`ditado-${q.categoria}`, q);
     registrarTexto(`ditado ${q.inicio}`, onde);
   },
   provavel(q, onde) {
@@ -249,11 +270,14 @@ for (const arq of arquivos) {
   });
 }
 
-// Complete o Ditado: a certa não pode cair quase sempre na mesma letra (o jogo não embaralha)
-for (const [cat, pos] of Object.entries(posicoesCertas)) {
+// Complete o Ditado e Jogo da Memória: a certa não pode cair quase sempre na mesma letra (o jogo não embaralha)
+for (const [grupo, pos] of Object.entries(posicoesCertas)) {
   const n = pos.reduce((a, b) => a + b, 0);
-  if (n >= 20 && pos.some((x) => x / n > 0.35 || x / n < 0.15)) erros.push(`ditado-${cat}: a certa está mal distribuída entre A, B, C e D (${pos.join('/')})`);
+  if (n >= 20 && pos.some((x) => x / n > 0.35 || x / n < 0.15)) erros.push(`${grupo}: a certa está mal distribuída entre A, B, C e D (${pos.join('/')})`);
 }
+
+// Jogo da Memória: a mesma imagem volta com outra pergunta, então cada uma precisa de várias
+for (const [cena, n] of Object.entries(perguntasPorCena)) if (n < 8) erros.push(`cena ${cena}: só ${n} perguntas (mín. 8)`);
 
 const total = Object.values(contagem).reduce((s, c) => s + c.total, 0);
 console.log(`Arquivos: ${arquivos.length}   Perguntas: ${total}`);

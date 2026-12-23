@@ -7,5 +7,6 @@
 @import "./palco.css";
 @import "./telas.css";
 @import "./menu.css";
+@import "./jogo-da-memoria.css";
 
 @tailwind utilities;

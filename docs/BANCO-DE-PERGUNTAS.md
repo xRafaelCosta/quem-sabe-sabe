@@ -137,6 +137,17 @@ resolve; difícil = precisa de cena.
  "palavra":"Chapéu","aceitas":[]}
 ```
 
+**cena** (Jogo da Memória) — `cena` (nome da imagem em `site/img/memoria/`), `pergunta`,
+`alternativas` (4) e `correta` como na múltipla, e `marcas`: os retângulos (`[x, y, largura, altura]`,
+em % da imagem) que recebem o anel na revelação. Cada imagem tem pelo menos 8 perguntas. **Não se escreve à
+mão**: sai de `ferramentas/gerar-cenas.mjs` junto com a imagem, para a resposta sempre bater com o desenho.
+
+```json
+{"id":"me-gerais-001","tipo":"cena","categoria":"gerais","dificuldade":"facil","cena":"sala-1",
+ "pergunta":"Qual era a cor do sofá?","alternativas":["Vermelho","Roxo","Azul","Verde"],
+ "correta":1,"marcas":[[32.5,46.7,35,33.3]]}
+```
+
 ## Regras de qualidade
 
 1. **Fato certo e verificável.** Na dúvida, não escreva a pergunta.
@@ -182,6 +193,7 @@ resolve; difícil = precisa de cena.
 | provavel | gerais 250 |
 | lorota | portugues 300 |
 | local | brasil 141 (todos os estados), mundo 109 |
+| cena | gerais 515 (42 imagens) |
 | rabisco | gerais 120, ciencia 60, comida 50, esportes 25, musica 15, tecnologia 15, biblia 15 |
 
 Em **Desenhos e infância** a mistura é mais fácil (~50% fácil), porque criança joga junto.
