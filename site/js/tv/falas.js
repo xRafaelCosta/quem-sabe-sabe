@@ -20,7 +20,7 @@ export const FALAS = {
   ],
   multipla: [
     'Rodada de múltipla escolha! Quatro alternativas, uma certa. E quanto mais rápido, mais ponto!',
-    'Múltipla escolha na área! Olha a pergunta na TV e responde no celular, rapidinho!',
+    'Múltipla escolha na área! Pergunta e alternativas no seu celular: é ler e responder, rapidinho!',
   ],
   pistas: [
     'Rodada das três pistas, no duelo! Dois de cada vez: a primeira pista é de um. Errou, a próxima vai para o outro!',

@@ -1,7 +1,8 @@
 // Lado da TV: abre a sala no PeerJS e conversa com cada celular por WebRTC.
 // Protocolo (JSON):
 //   celular → TV: {t:'ola', id, nome, aparelho, voltar} na conexão; depois {t:'acao', acao, ...dados}; {t:'ping', oculto}
-//   TV → celular: {t:'vista', vista}; {t:'pong'}; {t:'recusado', motivo}; {t:'tirado'} (quem dirige tirou)
+//   TV → celular: {t:'vista', vista}; {t:'pong'}; {t:'recusado', motivo}; {t:'tirado'} (quem dirige tirou);
+//     {t:'reacao', ...}; {t:'desenho', acao, geracao} (cada traço do Rabisco); {t:'som'|'musica', nome} (só com o som ligado)
 /* global Peer */
 import { configRede, prepararRede } from './ice.js';
 

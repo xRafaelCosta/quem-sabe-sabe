@@ -306,18 +306,20 @@ body.modo-celular { overflow-x: clip; }
 
 .escolher h2, .config h2 { margin: 2px 0 8px; font-size: 18px; }
 .op-personagem { min-width: 0; background: none; border: 0; padding: 3px 2px; display: flex; flex-direction: column; align-items: center; gap: 4px; border-radius: 14px; }
-.op-personagem span { max-width: 100%; font-size: 11px; line-height: 1.15; text-align: center; overflow-wrap: anywhere; }
+.op-personagem span { max-width: 100%; font-size: 11px; line-height: 1.15; text-align: center; overflow-wrap: anywhere; -webkit-hyphens: auto; hyphens: auto; }
 .op-personagem.meu { background: rgba(255,210,63,.3); }
 .op-personagem:disabled { opacity: .25; }
+.caminhos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.caminhos button { min-width: 0; min-height: 132px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 4px; padding: 12px 6px 10px; border: 2px solid var(--ouro); border-radius: 18px; background: rgba(255,210,63,.14); text-align: center; line-height: 1.2; }
+.caminhos button:active { background: rgba(255,210,63,.3); }
+.caminhos b { font-size: 16px; }
+.caminhos small { max-width: 100%; font-size: 13px; opacity: .8; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.caminhos i { width: 58px; height: 58px; display: grid; place-items: center; border-radius: 50%; background: var(--ouro); color: #3a2400; font-style: normal; font-size: 36px; font-weight: 900; line-height: 1; }
+.caminho-rostos { display: flex; margin: auto 0 6px; }
+.caminho-rostos .avatar + .avatar { margin-left: -14px; }
+.escolher > .botao { margin-top: 10px; }
+.prontos { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 10px 4px; }
 /* criar o próprio personagem */
-.criar-convite, .criar-guardado { width: 100%; display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 16px; background: rgba(255,210,63,.14); border: 2px dashed var(--ouro); text-align: left; }
-.criar-guardado { border-style: solid; background: rgba(0,0,0,.25); }
-.criar-guardado b { flex: 1; min-width: 0; font-size: 17px; overflow-wrap: anywhere; }
-.criar-guardado .botao { padding: 10px 14px; font-size: 16px; }
-.criar-convite i { flex: none; width: 46px; height: 46px; display: grid; place-items: center; border-radius: 50%; background: var(--ouro); color: #3a2400; font-style: normal; font-size: 30px; font-weight: 900; line-height: 1; }
-.criar-convite span { display: flex; flex-direction: column; gap: 2px; }
-.criar-convite small { opacity: .8; }
-.ou-pronto { margin: 12px 0 8px; font-size: 15px; opacity: .8; }
 /* o editor ocupa a tela toda e não rola: só a grade de opções rola por dentro, se precisar */
 body.criando { overflow: hidden; }
 .criar { --previa: clamp(84px, 17vh, 150px); position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 30; display: flex; flex-direction: column; gap: 10px;
@@ -662,13 +664,13 @@ body.criando { overflow: hidden; }
 .pv-segredo { display: inline-flex; align-items: center; gap: 8px; padding: 8px 20px; border-radius: 999px; background: rgba(0, 0, 0, .45); border: 2px solid var(--ouro); color: var(--ouro); font-size: 24px; font-weight: 800; box-shadow: 0 4px 0 rgba(0, 0, 0, .3); }
 .placar-secreto-aviso { margin: -12px 0 18px; padding: 8px 24px; border-radius: 999px; background: rgba(0, 0, 0, .45); border: 2px solid var(--ouro); color: var(--ouro); font-size: 28px; font-weight: 800; text-align: center; }
 
-/* ------------------------------------------------------------ longe da TV (celular) */
+/* ------------------------------------------------------------ o jogo inteiro no celular */
 .lobby-longe { margin: 0; text-align: center; font-size: 22px; opacity: .85; max-width: 560px; }
 .lobby-longe b { color: var(--ouro); }
-.onde-estou { display: flex; flex-direction: column; gap: 8px; background: rgba(0,0,0,.25); border-radius: 16px; padding: 12px; }
-.onde-estou .segmentos { grid-template-columns: 1fr 1fr; }
-.onde-estou small { text-align: center; opacity: .8; font-size: 14px; }
-.onde-estou .aviso-link { opacity: 1; color: var(--ouro); word-break: break-all; }
+.som-e-convite { display: flex; flex-direction: column; gap: 8px; background: rgba(0,0,0,.25); border-radius: 16px; padding: 12px; }
+.som-e-convite .segmentos { grid-template-columns: 1fr 1fr; }
+.som-e-convite small { text-align: center; opacity: .8; font-size: 14px; }
+.som-e-convite .aviso-link { opacity: 1; color: var(--ouro); word-break: break-all; }
 .cel-onde { border: 0; background: rgba(255,255,255,.15); border-radius: 50%; width: 40px; height: 40px; font-size: 20px; flex-shrink: 0; }
 .cel-pergunta { display: flex; flex-direction: column; gap: 10px; background: #fff; color: #24104f; border-radius: 18px; padding: 14px 16px; box-shadow: 0 6px 0 rgba(0,0,0,.3); }
 .cel-pergunta > small { font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; opacity: .65; }
@@ -707,7 +709,7 @@ body.criando { overflow: hidden; }
 /* Mão na Campainha */
 .campainha-cel { flex: none; align-self: center; width: min(64vw, 31vh); aspect-ratio: 1; margin: 2px 0 12px; border: 0; border-radius: 50%; color: #fff;
   background: radial-gradient(circle at 38% 30%, #ffd08a, #ff9f1c 40%, #c25e00); box-shadow: 0 14px 0 #7a3a00, 0 20px 40px rgba(0,0,0,.45), inset 0 -10px 0 rgba(0,0,0,.18);
-  font-family: var(--fonte-forte); font-size: min(11vw, 48.4px); text-shadow: 0 4px 0 rgba(0,0,0,.3); animation: campainha-chama 1.1s ease-in-out infinite; }
+  font-family: var(--fonte-forte); font-size: min(11vw, 5.4vh, 48.4px); text-shadow: 0 4px 0 rgba(0,0,0,.3); animation: campainha-chama 1.1s ease-in-out infinite; }
 .campainha-cel:active { transform: translateY(10px); box-shadow: 0 4px 0 #7a3a00, 0 8px 20px rgba(0,0,0,.45); animation: none; }
 @keyframes campainha-chama { 50% { box-shadow: 0 14px 0 #7a3a00, 0 20px 40px rgba(0,0,0,.45), 0 0 0 14px rgba(255,159,28,.25); } }
 .campainha-vez { text-align: center; font-size: 18px; margin: 0; }
@@ -739,14 +741,14 @@ body.criando { overflow: hidden; }
 .votar-cel .alvo { flex-direction: column; text-align: center; gap: 6px; padding: 10px 8px; font-size: 18px; }
 .votar-cel .alvo span { width: 100%; }
 
-/* ---- quem joga só pelo celular (longe da TV) ---- */
+/* ---- a fala do Zé e as reações no celular ---- */
 .fala-ze { position: fixed; left: 0; right: 0; top: 0; z-index: 7; pointer-events: none; display: flex; align-items: center; gap: 8px; min-height: 52px;
   padding: 3px 10px 3px 6px; background: rgba(255,255,255,.97); color: #24104f; border-bottom: 3px solid var(--ouro, #ffd23f); border-radius: 0 0 18px 18px;
   box-shadow: 0 6px 0 rgba(0,0,0,.22); animation: fala-ze-entra .25s ease-out; }
 .fala-ze .ze-cel { width: 46px; height: 50px; flex: none; position: relative; }
 .fala-ze p { margin: 0; font-size: 14px; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 @keyframes fala-ze-entra { from { transform: translateY(-10px); opacity: 0; } to { transform: none; opacity: 1; } }
-/* emotes e frases dos outros jogadores, subindo na tela de quem joga longe da TV */
+/* emotes e frases dos outros jogadores, subindo na tela do celular */
 .reacoes-voo { position: fixed; left: 0; right: 0; bottom: 74px; height: 46vh; z-index: 5; pointer-events: none; overflow: hidden; }
 .reacao-voo { position: absolute; bottom: 0; display: flex; flex-direction: column; align-items: center; gap: 2px; animation: reacao-sobe 2.6s ease-out forwards; }
 .reacao-voo .rv-emoji { font-size: 44px; line-height: 1; filter: drop-shadow(0 3px 0 rgba(0,0,0,.3)); }
@@ -865,7 +867,7 @@ body.criando { overflow: hidden; }
 .novidades-ok { align-self: center; font-size: clamp(15px, min(1.6vw, 2.8vh), 20px); padding: .45em 1.5em; }
 .novidades-ok:focus { outline: 4px solid #ffd600; outline-offset: 3px; }
 @keyframes novidades-entra { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: none; } }
-/* dancinha no celular de quem joga longe da TV */
+/* dancinha no celular */
 .danca-cel { position: relative; display: flex; justify-content: center; margin: 4px auto 0; width: max-content; }
 .danca-cel .avatar.figura img { transform-origin: 50% 90%; }
 .danca-cel.rebola .avatar.figura img { animation: rebola .55s ease-in-out infinite; }

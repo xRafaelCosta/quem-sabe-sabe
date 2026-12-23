@@ -125,6 +125,7 @@ export function conectar(codigo, h) {
       else if (msg.t === 'som') h.aoSom?.(msg.nome);
       else if (msg.t === 'musica') h.aoMusica?.(msg.nome);
       else if (msg.t === 'reacao') h.aoReacao?.(msg);
+      else if (msg.t === 'desenho') h.aoDesenho?.(msg);
       else if (msg.t === 'espelho') { h.aoEspelho?.(msg.estado); ultimoPong = Date.now(); } // depois: o espelho acerta o relógio
       else if (msg.t === 'recusado') { encerrado = true; h.aoStatus('recusado', msg.motivo); }
       else if (msg.t === 'tirado') { encerrado = true; conn = null; h.aoStatus('tirado'); }

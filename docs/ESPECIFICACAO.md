@@ -48,18 +48,20 @@ cenário ou apresentador real**: tudo é original.
 
 ## 2. Jeito de jogar (Kahoot)
 
-- Pergunta e alternativas aparecem **só na TV**; o celular mostra **botões grandes de cor
-  e forma**.
+- **O jogo inteiro aparece no celular de todos (23/12/2026):** pergunta, alternativas no próprio
+  botão, imagens, desenho do Rabisco, sequências, falas do Zé, resposta certa, placar e pódio,
+  estejam ou não vendo a TV. Ninguém precisa alternar o olhar entre a TV e o celular, e não
+  existe mais a escolha entre "Estou vendo a TV" e "Estou longe".
 - **Jogar pelo computador (18/12/2026):** em tela grande com mouse (ou com `&pc=1` no link) o
   jogador vê **a mesma tela da TV**, espelhada (a TV manda o estado da partida e da cena), com a
   voz do Zé (botão 🔊/🔇 para quem está na sala da TV) e o painel do celular ao lado. As
   alternativas da tela respondem ao **clique**; o resto (digitar, apostar, votar) é pelo painel.
   O botão 💻/📱 no topo troca entre essa tela e a de celular; a escolha fica guardada.
-- **Jogar de longe (11/12/2026):** quem não está vendo a TV marca **"Estou longe"** no celular
-  (ou entra pelo botão **"Convidar quem está longe"**, que manda o link com `&longe=1`). Aí o
-  celular mostra o que a TV mostra: pergunta, alternativas no próprio botão, sequência da
-  memória, pistas do duelo, resposta certa com a curiosidade, placar e pódio. Dá para trocar
-  a qualquer hora pelo botão 📺/📱 no topo. A conexão passa pela internet (PeerJS, com
+- **Som no celular (23/12/2026):** quem entra pelo código da TV começa **sem som** (só a TV toca,
+  senão os celulares juntos dariam eco); quem entra pelo convite começa **com som**. Cada um liga
+  ou desliga no lobby ou no 🔊/🔇 do topo, e a escolha vale para aquela sala.
+- **Jogar de longe (11/12/2026):** o botão **"Convidar quem está longe"** manda o link com
+  `&longe=1`. A conexão passa pela internet (PeerJS, com
   servidor de retransmissão quando a rede bloqueia a ligação direta, se ele estiver ligado:
   ver `ferramentas/registro-partidas.gs`).
 - Ponto = acerto + **velocidade**. O cronômetro começa **depois que o apresentador termina
@@ -115,8 +117,8 @@ cenário ou apresentador real**: tudo é original.
 | **Jogo do Impostor** | Todos recebem no celular a mesma palavra secreta; um impostor sorteado (só ele sabe) recebe apenas o tema. Duas voltas: cada um escreve **uma** palavra ligada à secreta (nunca ela nem algo que a contenha); as palavras aparecem na TV com o nome de quem escreveu. Depois todos votam em quem é o impostor. Impostor **não descoberto** leva **+1000**; quem votou nele leva **+500**; descoberto não ganha nada ("pegou, perdeu"). Precisa de **4 jogadores ou mais**. Detalhes na seção "Jogo do Impostor (rodada)" no fim. |
 | **Quem Escreveu?** | A TV faz uma pergunta pessoal e todos respondem escondido no celular (texto curto). As respostas aparecem **uma a uma**, embaralhadas e sem nome, e todos escolhem no celular quem escreveu (não vale votar em si; o autor não vota na dele). **Os autores só são revelados depois de todas as respostas votadas** (assim ninguém acerta as últimas por eliminação). Acertou o autor: **+250**. O autor leva **+150** por cada pessoa que chutou outra. Precisa de **3 jogadores ou mais**. Detalhes na seção "Quem Escreveu? (rodada)" no fim. |
 | **Time contra Time** | O jogo **sorteia dois times**, Azul e Laranja (com número ímpar, um fica com uma pessoa a mais; quem dirige pode **sortear de novo** só antes da 1ª pergunta). Todos respondem às mesmas perguntas de múltipla escolha (5, de 3 a 10) e ganham os próprios pontos. No fim, o time com o maior **aproveitamento** (acertos ÷ respostas possíveis) leva **+500 para cada jogador conectado** (dobra na última rodada). Empate paga os dois times; se ninguém acertou nada, ninguém leva. Quem cai continua no time e as perguntas que perdeu não contam; se um time inteiro cair, a rodada acaba depois da pergunta atual, sem bônus. Sem mini-games dentro da rodada. Precisa de **4 jogadores ou mais**. |
-| **Jogo da Memória** | A TV mostra uma **imagem por 5 s**, ela some e só então aparece uma pergunta sobre ela, com 4 alternativas (15 s; pontua como a múltipla escolha). São 6 perguntas (2 a 15) sobre 4 imagens: **a mesma imagem pode voltar** com outra pergunta, mais difícil, e nunca duas vezes seguidas. Na revelação a imagem volta com um **anel em volta da resposta**. Quem está perto olha para a TV; no "Estou longe" a imagem aparece no celular pelos mesmos 5 s. A pergunta e as alternativas só vão para o celular depois que a imagem some, e pausar esconde a imagem. |
-| **Rabisco** | Cada um desenha uma vez (a rodada tem uma vez por pessoa). Quem desenha vê a palavra no celular e desenha com o dedo (cores, espessuras, desfazer, limpar; pode trocar a palavra uma vez). Os outros chutam no celular quantas vezes quiserem (70 s); o chute errado passa na TV. Na metade do tempo aparece a primeira letra. Acertar vale 500, 250 ou 100, conforme o terço do tempo; quem desenhou ganha +250 por acerto. Quem joga longe da TV vê o desenho no celular. Precisa de 2 jogadores ou mais. |
+| **Jogo da Memória** | A TV mostra uma **imagem por 5 s**, ela some e só então aparece uma pergunta sobre ela, com 4 alternativas (15 s; pontua como a múltipla escolha). São 6 perguntas (2 a 15) sobre 4 imagens: **a mesma imagem pode voltar** com outra pergunta, mais difícil, e nunca duas vezes seguidas. Na revelação a imagem volta com um **anel em volta da resposta**. A imagem aparece também no celular de cada um, pelos mesmos 5 s. A pergunta e as alternativas só vão para o celular depois que a imagem some, e pausar esconde a imagem. |
+| **Rabisco** | Cada um desenha uma vez (a rodada tem uma vez por pessoa). Quem desenha vê a palavra no celular e desenha com o dedo (cores, espessuras, desfazer, limpar; pode trocar a palavra uma vez). Os outros chutam no celular quantas vezes quiserem (70 s); o chute errado passa na TV. Na metade do tempo aparece a primeira letra. Acertar vale 500, 250 ou 100, conforme o terço do tempo; quem desenhou ganha +250 por acerto. Quem chuta vê o desenho também no celular (cada traço novo vai sozinho, em mensagem `desenho`). Precisa de 2 jogadores ou mais. |
 
 **Partidas prontas** (Rápida, Normal, Festa, Longa) fixam só o número de rodadas; os quadros
 são sorteados, sem repetir, a cada escolha. Com menos de 3 jogadores, Fuja da Maioria, Quem
@@ -131,7 +133,7 @@ Arte Livre), escolhidas por `ferramentas/buscar-fotos.mjs` a partir de
 `ferramentas/fotos-lugares.json` (a imagem principal do lugar na Wikidata, ou a do artigo da
 Wikipédia em inglês; trocas à mão com o campo `arquivo`) e conferidas a olho. Ficam
 **junto com o site** (`site/img/fotos/`, baixadas e reduzidas por `ferramentas/baixar-fotos.py`):
-WebP em Full HD (até 1920×1080, ou o tamanho original se for menor) para a TV e de 480 px para o celular de quem joga longe, então a partida
+WebP em Full HD (até 1920×1080, ou o tamanho original se for menor) para a TV e de 480 px para o celular, então a partida
 não depende do Commons. A TV já pede as próximas fotos antes de mostrar. Cada foto aparece com o
 crédito "Foto: autor · licença · Wikimedia Commons"; a lista completa fica em
 `docs/CREDITOS-FOTOS.md`. Se uma foto não carregar, a TV avisa e a pergunta segue.
@@ -152,7 +154,7 @@ de novo pode mudar textos de perguntas: nesse caso, apagar os áudios `me-gerais
 olhando cada foto. A lista, o recorte e as perguntas ficam em `ferramentas/cenas/fotos.json`; quem gera as imagens,
 o banco (`cena-brasil.json` e `cena-mundo.json`) e os créditos é `ferramentas/gerar-fotos-memoria.py`. A opção
 `--conferir pasta` grava cada foto com as respostas marcadas, para conferir a olho. O crédito (autor e licença)
-aparece no canto da foto, na TV e no celular de quem joga longe. Mudou o texto de uma pergunta, ou a ordem delas:
+aparece no canto da foto, na TV e no celular. Mudou o texto de uma pergunta, ou a ordem delas:
 apagar os áudios `me-brasil-*` e `me-mundo-*` afetados e gravar outra vez.
 
 ### Mini-games (surpresas dentro das rodadas)
@@ -321,14 +323,14 @@ No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game
 
 ## Celular: pergunta escrita, voz e dança (20/12/2026)
 
-- **Pergunta e alternativas no celular para todos**, perto ou longe da TV: o cartão com o tema
+- **Pergunta e alternativas no celular para todos**: o cartão com o tema
   e o enunciado aparece já na leitura, e os botões de resposta trazem o texto da alternativa.
   Exceções que continuam valendo: Às Cegas (texto escondido na hora certa), Sumindo e Jogo da Memória (a pergunta só chega depois que a imagem some).
-- **Voz do Zé no celular de quem está longe**: a TV manda junto da vista qual fala está
+- **Voz do Zé no celular com o som ligado**: a TV manda junto da vista qual fala está
   tocando (`tv.voz = {chave, texto, k}`); o celular toca o mesmo mp3 (ou a voz do sistema, se a
   fala não tiver áudio gravado). O primeiro toque na tela destrava o áudio; botão 🔊/🔇 no topo.
   No modo computador não toca (a TV-espelho já fala).
-- **Dançar longe da TV**: o botão aparece também para quem está longe, e o próprio
+- **Dançar no celular**: o botão aparece para todos, e o próprio
   personagem dança no celular (além de dançar na TV).
 
 ## Mini-games relâmpago entre as rodadas (20/12/2026)
@@ -357,11 +359,11 @@ vencedores), fase na `Partida` (`iniciarRelampago`, `abrirRelampago`, `responder
 | **Dedo Nervoso** | 10 s tocando o botão do celular (contador local). | Mais toques. |
 | **Sinal Verde** | A TV e o celular ficam vermelhos; o verde acende (2 a 5,5 s, segredo da TV) e o celular mede o tempo desde que acendeu. Tocar antes queima a vez. | Menor tempo. |
 | **Segura 5 Segundos** | Segura o dedo e solta quando achar que passaram 5 s, sem relógio. | Mais perto de 5,00 s. |
-| **Quantas Bolinhas?** | 12 a 40 bolinhas por 2 s na TV (e no celular de quem está longe); depois cada um digita o chute. | Palpite mais perto. |
-| **Cor da Tinta** | A TV escreve o nome de uma cor pintado de outra; 4 botões de cor no celular (longe: a palavra pintada também aparece lá). | Acertou a tinta e foi o mais rápido. |
-| **Genius Relâmpago** | Sequência de 7 cores acende na TV (longe: no celular); cada um repete nos 4 botões, e a primeira cor errada encerra. | Mais cores certas seguidas. |
+| **Quantas Bolinhas?** | 12 a 40 bolinhas por 2 s na TV (e no celular); depois cada um digita o chute. | Palpite mais perto. |
+| **Cor da Tinta** | A TV escreve o nome de uma cor pintado de outra; 4 botões de cor no celular, junto com a palavra pintada. | Acertou a tinta e foi o mais rápido. |
+| **Genius Relâmpago** | Sequência de 7 cores acende na TV e no celular; cada um repete nos 4 botões, e a primeira cor errada encerra. | Mais cores certas seguidas. |
 
-Quem joga longe da TV vê no celular tudo o que a TV mostra (bolinhas, sequência, palavra pintada,
+O celular mostra tudo o que a TV mostra (bolinhas, sequência, palavra pintada,
 resultado e placar). O `retratoPartida` (espelho do computador) não leva o momento do verde nem
 a quantidade de bolinhas antes do resultado.
 
@@ -389,8 +391,8 @@ padrão 12; "até N voltas").
   O diretor pode "Pular" (abre, passa a apresentação ou fecha a volta).
 - **Celular**: manda a ação `genius` com os toques (`{toques:[0..3]}`); quem toca confere cada toque
   na hora (recebe a sequência só ao repetir) e envia ao errar, ao completar ou quando o tempo
-  acaba; a TV confere de novo (`avaliarVoltaGenius`). Quem está **longe** vê a sequência acender no
-  celular (também depois de cair); perto da TV só olha a TV. A vista usa os mesmos nomes de campo do
+  acaba; a TV confere de novo (`avaliarVoltaGenius`). A sequência acende também no
+  celular (até para quem já caiu). A vista usa os mesmos nomes de campo do
   mini-game (`etapa`, `sequencia`, `passoMs`, `decorridoMs`, `restanteMs`) e o mesmo componente de
   pads (`GeniusCel`).
 - **Código comum** com o Genius Relâmpago em `core/genius.js` (cores, notas, `corAcesaGenius`,

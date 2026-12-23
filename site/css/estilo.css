@@ -1699,6 +1699,8 @@ body.modo-celular {
   line-height: 1.15;
   text-align: center;
   overflow-wrap: anywhere;
+  -webkit-hyphens: auto;
+  hyphens: auto;
 }
 
 .op-personagem.meu {
@@ -1709,67 +1711,79 @@ body.modo-celular {
   opacity: .25;
 }
 
-/* criar o próprio personagem */
-
-.criar-convite, .criar-guardado {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 10px 12px;
-  border-radius: 16px;
-  background: rgba(255,210,63,.14);
-  border: 2px dashed var(--ouro);
-  text-align: left;
+.caminhos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
 }
 
-.criar-guardado {
-  border-style: solid;
-  background: rgba(0,0,0,.25);
-}
-
-.criar-guardado b {
-  flex: 1;
+.caminhos button {
   min-width: 0;
-  font-size: 17px;
-  overflow-wrap: anywhere;
+  min-height: 132px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  padding: 12px 6px 10px;
+  border: 2px solid var(--ouro);
+  border-radius: 18px;
+  background: rgba(255,210,63,.14);
+  text-align: center;
+  line-height: 1.2;
 }
 
-.criar-guardado .botao {
-  padding: 10px 14px;
+.caminhos button:active {
+  background: rgba(255,210,63,.3);
+}
+
+.caminhos b {
   font-size: 16px;
 }
 
-.criar-convite i {
-  flex: none;
-  width: 46px;
-  height: 46px;
+.caminhos small {
+  max-width: 100%;
+  font-size: 13px;
+  opacity: .8;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.caminhos i {
+  width: 58px;
+  height: 58px;
   display: grid;
   place-items: center;
   border-radius: 50%;
   background: var(--ouro);
   color: #3a2400;
   font-style: normal;
-  font-size: 30px;
+  font-size: 36px;
   font-weight: 900;
   line-height: 1;
 }
 
-.criar-convite span {
+.caminho-rostos {
   display: flex;
-  flex-direction: column;
-  gap: 2px;
+  margin: auto 0 6px;
 }
 
-.criar-convite small {
-  opacity: .8;
+.caminho-rostos .avatar + .avatar {
+  margin-left: -14px;
 }
 
-.ou-pronto {
-  margin: 12px 0 8px;
-  font-size: 15px;
-  opacity: .8;
+.escolher > .botao {
+  margin-top: 10px;
 }
+
+.prontos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+  gap: 10px 4px;
+}
+
+/* criar o próprio personagem */
 
 /* o editor ocupa a tela toda e não rola: só a grade de opções rola por dentro, se precisar */
 
@@ -3853,7 +3867,7 @@ body.criando {
   text-align: center;
 }
 
-/* ------------------------------------------------------------ longe da TV (celular) */
+/* ------------------------------------------------------------ o jogo inteiro no celular */
 
 .lobby-longe {
   margin: 0;
@@ -3867,7 +3881,7 @@ body.criando {
   color: var(--ouro);
 }
 
-.onde-estou {
+.som-e-convite {
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -3876,17 +3890,17 @@ body.criando {
   padding: 12px;
 }
 
-.onde-estou .segmentos {
+.som-e-convite .segmentos {
   grid-template-columns: 1fr 1fr;
 }
 
-.onde-estou small {
+.som-e-convite small {
   text-align: center;
   opacity: .8;
   font-size: 14px;
 }
 
-.onde-estou .aviso-link {
+.som-e-convite .aviso-link {
   opacity: 1;
   color: var(--ouro);
   word-break: break-all;
@@ -4132,7 +4146,7 @@ body.criando {
   background: radial-gradient(circle at 38% 30%, #ffd08a, #ff9f1c 40%, #c25e00);
   box-shadow: 0 14px 0 #7a3a00, 0 20px 40px rgba(0,0,0,.45), inset 0 -10px 0 rgba(0,0,0,.18);
   font-family: var(--fonte-forte);
-  font-size: min(11vw, 48.4px);
+  font-size: min(11vw, 5.4vh, 48.4px);
   text-shadow: 0 4px 0 rgba(0,0,0,.3);
   animation: campainha-chama 1.1s ease-in-out infinite;
 }
@@ -4316,7 +4330,7 @@ body.criando {
   width: 100%;
 }
 
-/* ---- quem joga só pelo celular (longe da TV) ---- */
+/* ---- a fala do Zé e as reações no celular ---- */
 
 .fala-ze {
   position: fixed;
@@ -4367,7 +4381,7 @@ body.criando {
   }
 }
 
-/* emotes e frases dos outros jogadores, subindo na tela de quem joga longe da TV */
+/* emotes e frases dos outros jogadores, subindo na tela do celular */
 
 .reacoes-voo {
   position: fixed;
@@ -5077,7 +5091,7 @@ body.criando {
   }
 }
 
-/* dancinha no celular de quem joga longe da TV */
+/* dancinha no celular */
 
 .danca-cel {
   position: relative;
@@ -10442,7 +10456,7 @@ body.criando {
   grid-template-columns: auto 190px 1fr auto;
 }
 
-/* aviso de espera que não ocupa meia tela: quem joga longe lê logo abaixo o que a TV mostra */
+/* aviso de espera que não ocupa meia tela: logo abaixo vem o que a TV mostra */
 
 .aviso-cel.compacto {
   flex: none;
@@ -12293,10 +12307,53 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
 }
 
 .tela-fixa .cel-corpo > .quem-resp {
-  flex-shrink: 1;
+  flex: 0 1 auto;
   min-height: 24px;
   overflow: hidden;
   padding: 0 3px;
+  margin-top: 0;
+  display: flex;
+  flex-flow: column wrap;
+  align-content: flex-start;
+}
+
+/* sem altura para as carinhas, elas passam para a "coluna" ao lado, fora da tela: ficam inteiras ou não aparecem
+   (nunca cortadas nem por cima das respostas); a contagem continua */
+
+.tela-fixa .cel-corpo > .quem-resp > * {
+  flex: none;
+  width: 100%;
+}
+
+.tela-fixa .cel-corpo > .quem-resp > div {
+  padding: 2px 0 5px;
+}
+
+/* com lista de respostas para tocar, os botões têm preferência: sem altura nenhuma, some também a contagem */
+
+.tela-fixa .cel-corpo:has(> .lorota-votar, > .ordenar-cel, > .votar-cel) > .quem-resp {
+  min-height: 0;
+}
+
+.tela-fixa .cel-corpo > .quem-resp::before {
+  content: "";
+  width: 100%;
+  height: 0;
+}
+
+/* aviso com a pergunta logo embaixo (quem só acompanha): ocupa só o seu texto, para as alternativas aparecerem */
+
+.tela-fixa .aviso-cel:has(+ .cel-pergunta) {
+  flex: none;
+  min-height: 0;
+  padding: 6px 10px;
+  gap: 6px;
+  font-size: 19px;
+}
+
+.tela-fixa .aviso-cel:has(+ .cel-pergunta) .olho {
+  font-size: 40px;
+  line-height: 1.1;
 }
 
 .tela-fixa .vf-botoes {
@@ -12309,16 +12366,29 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
   grid-template-rows: auto minmax(0, 1fr) minmax(0, 1fr);
 }
 
+/* listas de resposta: cada botão tem pelo menos a altura do seu texto e cresce até onde couber. A lista nunca
+   encolhe para menos que isso (senão o que vem embaixo sobe por cima dela); se não couber, o miolo rola */
+
 .tela-fixa .ordenar-cel {
-  flex: 1;
-  min-height: 0;
+  flex: 1 0 auto;
+  gap: clamp(7px, 1.3dvh, 12px);
+}
+
+.tela-fixa .ordenar-cel > p {
+  font-size: clamp(14px, 2dvh, 17px);
+  line-height: 1.2;
+}
+
+.tela-fixa .ordenar-cel > .botao {
+  padding: clamp(8px, 1.6dvh, 16px);
+  font-size: clamp(18px, 2.8dvh, 24px);
 }
 
 .tela-fixa .item-ord {
-  flex: 1 1 0;
+  flex: 1 0 auto;
   min-height: 44px;
   max-height: 84px;
-  padding: 8px 14px;
+  padding: 4px 14px;
   font-size: clamp(15px, 2.6dvh, 19px);
 }
 
@@ -12328,16 +12398,59 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
 }
 
 .tela-fixa .lorota-votar {
-  flex: 1;
-  min-height: 0;
+  flex: 1 0 auto;
+  min-height: -moz-min-content;
+  min-height: min-content;
+  max-height: calc(var(--n, 4) * 106px + 36px);
 }
 
 .tela-fixa .resp.lorota-op-cel {
-  flex: 1 1 0;
+  flex: 1 0 auto;
   min-height: 44px;
-  max-height: 96px;
-  overflow: hidden;
   font-size: clamp(14px, min(4.6vw, 2.5dvh), 20px);
+}
+
+.resp.lorota-op-cel span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* 6 opções ou mais: topo numa altura menor, letras e espaços mais enxutos */
+
+.tela-fixa .lorota-cheia .lorota-cel {
+  margin: 0;
+  font-size: clamp(14px, 2.2dvh, 20px);
+}
+
+.tela-fixa .lorota-cheia .lorota-cel b {
+  font-size: clamp(22px, min(8vw, 3.8dvh), 34px);
+}
+
+.tela-fixa .lorota-votar.cheia {
+  gap: clamp(7px, 1.1dvh, 11px);
+}
+
+.tela-fixa .lorota-votar.cheia > small {
+  font-size: clamp(14px, 2.1dvh, 18px);
+}
+
+.tela-fixa .lorota-votar.cheia .lorota-op-cel {
+  min-height: 40px;
+  padding: 5px 14px;
+  border-radius: 18px;
+  box-shadow: 0 5px 0 rgba(0,0,0,.35);
+  font-size: clamp(14px, min(4.3vw, 2.2dvh), 19px);
+  line-height: 1.15;
+}
+
+.tela-fixa .lorota-votar.lotada .lorota-op-cel {
+  min-height: 36px;
+  padding: 4px 12px;
+  font-size: clamp(14px, min(4vw, 2dvh), 18px);
+}
+
+.tela-fixa .lorota-votar.cheia .lorota-op-cel b {
+  font-size: clamp(18px, 2.8dvh, 24px);
 }
 
 .tela-fixa .resultado .reacao {
@@ -12354,17 +12467,22 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
    com 2, 3 ou 4 colunas conforme o tanto de gente (--cols vem do jogo) */
 
 .tela-fixa .votar-cel {
-  flex: 1;
-  min-height: 0;
+  flex: 1 0 auto;
+  gap: clamp(6px, 1.3dvh, 12px);
+}
+
+.tela-fixa .votar-cel > small {
+  font-size: clamp(15px, 2.4dvh, 20px);
 }
 
 .tela-fixa .alvos-roubo.grade-gente {
-  flex: 1;
-  min-height: 0;
+  flex: 1 0 auto;
+  min-height: -moz-min-content;
+  min-height: min-content;
   max-height: calc(var(--linhas, 2) * 150px + 24px);
   display: grid;
   grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr));
-  grid-auto-rows: minmax(0, 1fr);
+  grid-auto-rows: minmax(min-content, 1fr);
   gap: clamp(6px, 1.2dvh, 12px);
 }
 
@@ -12373,8 +12491,8 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
   flex-direction: column;
   justify-content: center;
   text-align: center;
-  gap: 4px;
-  padding: 6px;
+  gap: 3px;
+  padding: calc(9px - var(--linhas, 2) * 1.5px) 6px;
   font-size: clamp(14px, min(4.2vw, 2.4dvh), 20px);
 }
 
@@ -12639,7 +12757,7 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
   .tela-fixa .ordenar-cel {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-auto-rows: minmax(0, 1fr);
+    grid-auto-rows: minmax(min-content, 1fr);
     gap: 8px;
   }
 
@@ -12659,8 +12777,13 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
   .tela-fixa .lorota-votar {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-auto-rows: minmax(0, 1fr);
+    grid-template-rows: auto;
+    grid-auto-rows: minmax(min-content, 1fr);
     gap: 8px;
+  }
+
+  .tela-fixa .lorota-cel b {
+    display: inline;
   }
 
   .tela-fixa .lorota-votar > small {
@@ -12668,7 +12791,10 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
   }
 
   .tela-fixa .resp.lorota-op-cel {
-    max-height: none;
+    min-height: 40px;
+    padding: 5px 14px;
+    border-radius: 14px;
+    box-shadow: 0 5px 0 rgba(0,0,0,.35);
   }
 
   .tela-fixa .votar-cel > small {
@@ -12771,7 +12897,8 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
   }
 
   .tela-fixa .aviso-cel {
-    min-height: 0;
+    min-height: -moz-min-content;
+    min-height: min-content;
     font-size: 18px;
     padding: 8px;
   }
@@ -12787,12 +12914,9 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
     font-size: 32px;
   }
 
-  .tela-fixa .quem-resp {
-    margin-top: 4px;
-  }
-
   .tela-fixa .campainha-cel {
     width: min(40vw, 46dvh);
+    font-size: 8dvh;
   }
 }
 
@@ -12815,6 +12939,12 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
 
   .tela-fixa .emotes-cel button {
     min-height: 38px;
+  }
+
+  /* 8 ou 9 lorotas: os emotes dão lugar às respostas (voltam depois do voto) */
+
+  .tela-fixa:has(.lorota-votar.lotada) .reacoes-cel {
+    display: none;
   }
 }
 
@@ -14823,7 +14953,7 @@ body.com-folha {
   animation: none;
 }
 
-/* celular de quem joga longe */
+/* celular */
 
 .cena-cel {
   flex: 1;
@@ -15472,10 +15602,6 @@ body.com-folha {
   gap: 8px 22px;
 }
 
-.\[gap\:8px_4px\] {
-  gap: 8px 4px;
-}
-
 .\[gap\:min\(2vw\2c 8\.8px\)\] {
   gap: min(2vw, 8.8px);
 }
@@ -15502,10 +15628,6 @@ body.com-folha {
 
 .\[grid-template-columns\:minmax\(0\2c _62fr\)_minmax\(0\2c _38fr\)\] {
   grid-template-columns: minmax(0, 62fr) minmax(0, 38fr);
-}
-
-.\[grid-template-columns\:repeat\(auto-fill\2c minmax\(64px\2c 1fr\)\)\] {
-  grid-template-columns: repeat(auto-fill,minmax(64px,1fr));
 }
 
 .\[grid-template-rows\:1fr_1fr\] {

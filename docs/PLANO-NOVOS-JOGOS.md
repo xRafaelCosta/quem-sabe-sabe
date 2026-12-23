@@ -11,7 +11,7 @@ Já pronto e esperando a mesma publicação: Aposta mostra o tema; faixa dos min
 pergunta e alternativas no celular de todos; voz do Zé no celular de quem está longe; dançar
 longe da TV (ver ESPECIFICACAO.md, "Celular: pergunta escrita, voz e dança").
 
-Regras gerais de todos: celular de quem está longe mostra tudo o que a TV mostra; falas novas do
+Regras gerais de todos: o celular de todos mostra tudo o que a TV mostra (desde 23/12/2026 não há mais a opção "Estou longe"); falas novas do
 Zé entram em `falas.js` e ganham voz (`gerar-voz-edge.py`); testes em `testes/`; nada de mexer
 nas regras das rodadas que já existem.
 
@@ -99,7 +99,7 @@ em seguida; a imagem volta na revelação com a resposta marcada; entra no sorte
 
 **Fotos reais** (escolha do Rafa em 23/12/2026: "Desenhos e fotos juntos"; fotos, perguntas e mistura aprovadas por ele no mesmo dia):
 23 fotos livres que o jogo já tinha no Onde Fica Isso? e 186 perguntas, escritas e conferidas olhando cada foto.
-O crédito aparece na TV e no celular de quem está longe. Em cada rodada, metade das imagens é desenho e metade
+O crédito aparece na TV e no celular. Em cada rodada, metade das imagens é desenho e metade
 é foto, alternadas. O nome do lugar não aparece, porque a mesma foto pode sair no Onde Fica Isso?.
 
 Código: `site/js/core/cenas.js`, `partida.js` (mostrarImagem, esconderImagem), `estilos/jogo-da-memoria.css`.
@@ -109,7 +109,7 @@ Fotos: `ferramentas/cenas/fotos.json` (escolha, recorte e perguntas) e `ferramen
 ## 8. Quem caiu sai da partida
 
 Pedido pelo Rafa em 23/12/2026: gente que caía ou saía continuava na partida e atrapalhava. As regras (5 s para
-parar de esperar, 30 s para sair, 15 s com o jogo fora da tela) foram propostas por nós e esperam o ok dele.
+parar de esperar, 30 s para sair, 15 s com o jogo fora da tela) foram propostas por nós e aprovadas por ele no mesmo dia.
 Tudo em `docs/ESPECIFICACAO.md`, "Quem cai ou sai". Código: `partida.js` (retirar, tirarQuemCaiu, esperados),
 `rede/sala.js`, `celular/jogadores.js`. Testes: `testes/sair-da-partida.test.js`.
 

@@ -278,16 +278,16 @@ test('genius: a pausa congela o relógio da volta', () => {
 
 test('genius: vista do celular — a sequência só vai para quem precisa e na hora certa', () => {
   const p = partidaGenius({ nomes: ['a', 'b', 'c'] });
-  p.marcarLonge('c', true);
+  p.marcarPc('a', true);
   let va = vistaCelular(p, 'a', 0).genius;
   assert.equal(va.etapa, 'espera');
   assert.equal(va.sequencia, undefined);
   p.abrirGenius(1000);
   va = vistaCelular(p, 'a', 1300).genius;
   assert.equal(va.etapa, 'mostrando');
-  assert.equal(va.sequencia, undefined, 'quem está perto da TV não recebe a sequência acendendo');
+  assert.equal(va.sequencia, undefined, 'no computador ela acende na tela da TV ao lado');
   assert.equal(va.decorridoMs, 300);
-  assert.deepEqual(vistaCelular(p, 'c', 1300).genius.sequencia, certos(p), 'quem está longe vê acender no celular');
+  assert.deepEqual(vistaCelular(p, 'c', 1300).genius.sequencia, certos(p), 'acende também no celular');
   p.tique(p.prazo);
   va = vistaCelular(p, 'a', p.genius.t0 + 1000).genius;
   assert.equal(va.etapa, 'repetindo');
@@ -304,13 +304,13 @@ test('genius: vista do celular — a sequência só vai para quem precisa e na h
   assert.equal(vc.genius.resultado.passei, false);
   assert.equal(vistaCelular(p, 'a', 0).genius.resultado.passei, true);
   assert.equal(vistaCelular(p, 'a', 0).genius.resultado.pontos, PONTOS.geniusVolta);
-  assert.ok(vc.placar, 'quem está longe vê o placar no resultado');
-  // quem caiu só assiste: não recebe a sequência na hora de repetir (e continua vendo se estiver longe)
+  assert.ok(vc.placar, 'o placar aparece no resultado');
+  // quem caiu só assiste: não recebe a sequência na hora de repetir (mas continua vendo acender)
   p.avancar();
   p.abrirGenius(9000);
   const vcAssiste = vistaCelular(p, 'c', 9100).genius;
   assert.equal(vcAssiste.assistindo, true);
-  assert.deepEqual(vcAssiste.sequencia, certos(p), 'longe e caiu: ainda vê a sequência acender');
+  assert.deepEqual(vcAssiste.sequencia, certos(p), 'caiu: ainda vê a sequência acender');
   p.tique(p.prazo);
   assert.equal(vistaCelular(p, 'c', 0).genius.sequencia, undefined);
   assert.equal(vistaCelular(p, 'c', 0).genius.vivo, false);

@@ -26,22 +26,47 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) { overscroll-behavi
 /* falta espaço (celular pequeno, sala cheia, quem joga longe): as alternativas nunca ficam uma por cima
    da outra; quem encolhe é a fileira de quem já respondeu */
 .tela-fixa .botoes-resposta.com-texto { min-height: min-content; flex-shrink: 0; }
-.tela-fixa .cel-corpo > .quem-resp { flex-shrink: 1; min-height: 24px; overflow: hidden; padding: 0 3px; }
+.tela-fixa .cel-corpo > .quem-resp { flex: 0 1 auto; min-height: 24px; overflow: hidden; padding: 0 3px;
+  margin-top: 0; display: flex; flex-flow: column wrap; align-content: flex-start; }
+/* sem altura para as carinhas, elas passam para a "coluna" ao lado, fora da tela: ficam inteiras ou não aparecem
+   (nunca cortadas nem por cima das respostas); a contagem continua */
+.tela-fixa .cel-corpo > .quem-resp > * { flex: none; width: 100%; }
+.tela-fixa .cel-corpo > .quem-resp > div { padding: 2px 0 5px; }
+/* com lista de respostas para tocar, os botões têm preferência: sem altura nenhuma, some também a contagem */
+.tela-fixa .cel-corpo:has(> .lorota-votar, > .ordenar-cel, > .votar-cel) > .quem-resp { min-height: 0; }
+.tela-fixa .cel-corpo > .quem-resp::before { content: ""; width: 100%; height: 0; }
+/* aviso com a pergunta logo embaixo (quem só acompanha): ocupa só o seu texto, para as alternativas aparecerem */
+.tela-fixa .aviso-cel:has(+ .cel-pergunta) { flex: none; min-height: 0; padding: 6px 10px; gap: 6px; font-size: 19px; }
+.tela-fixa .aviso-cel:has(+ .cel-pergunta) .olho { font-size: 40px; line-height: 1.1; }
 .tela-fixa .vf-botoes { min-height: 0; grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); }
 .tela-fixa .botoes-ad { min-height: 0; grid-template-rows: auto minmax(0, 1fr) minmax(0, 1fr); }
-.tela-fixa .ordenar-cel { flex: 1; min-height: 0; }
-.tela-fixa .item-ord { flex: 1 1 0; min-height: 44px; max-height: 84px; padding: 8px 14px; font-size: clamp(15px, 2.6dvh, 19px); }
+/* listas de resposta: cada botão tem pelo menos a altura do seu texto e cresce até onde couber. A lista nunca
+   encolhe para menos que isso (senão o que vem embaixo sobe por cima dela); se não couber, o miolo rola */
+.tela-fixa .ordenar-cel { flex: 1 0 auto; gap: clamp(7px, 1.3dvh, 12px); }
+.tela-fixa .ordenar-cel > p { font-size: clamp(14px, 2dvh, 17px); line-height: 1.2; }
+.tela-fixa .ordenar-cel > .botao { padding: clamp(8px, 1.6dvh, 16px); font-size: clamp(18px, 2.8dvh, 24px); }
+.tela-fixa .item-ord { flex: 1 0 auto; min-height: 44px; max-height: 84px; padding: 4px 14px; font-size: clamp(15px, 2.6dvh, 19px); }
 .tela-fixa .item-ord b { width: clamp(32px, 5.4dvh, 42px); height: clamp(32px, 5.4dvh, 42px); }
-.tela-fixa .lorota-votar { flex: 1; min-height: 0; }
-.tela-fixa .resp.lorota-op-cel { flex: 1 1 0; min-height: 44px; max-height: 96px; overflow: hidden; font-size: clamp(14px, min(4.6vw, 2.5dvh), 20px); }
+.tela-fixa .lorota-votar { flex: 1 0 auto; min-height: min-content; max-height: calc(var(--n, 4) * 106px + 36px); }
+.tela-fixa .resp.lorota-op-cel { flex: 1 0 auto; min-height: 44px; font-size: clamp(14px, min(4.6vw, 2.5dvh), 20px); }
+.resp.lorota-op-cel span { min-width: 0; overflow-wrap: anywhere; }
+/* 6 opções ou mais: topo numa altura menor, letras e espaços mais enxutos */
+.tela-fixa .lorota-cheia .lorota-cel { margin: 0; font-size: clamp(14px, 2.2dvh, 20px); }
+.tela-fixa .lorota-cheia .lorota-cel b { font-size: clamp(22px, min(8vw, 3.8dvh), 34px); }
+.tela-fixa .lorota-votar.cheia { gap: clamp(7px, 1.1dvh, 11px); }
+.tela-fixa .lorota-votar.cheia > small { font-size: clamp(14px, 2.1dvh, 18px); }
+.tela-fixa .lorota-votar.cheia .lorota-op-cel { min-height: 40px; padding: 5px 14px; border-radius: 18px; box-shadow: 0 5px 0 rgba(0,0,0,.35); font-size: clamp(14px, min(4.3vw, 2.2dvh), 19px); line-height: 1.15; }
+.tela-fixa .lorota-votar.lotada .lorota-op-cel { min-height: 36px; padding: 4px 12px; font-size: clamp(14px, min(4vw, 2dvh), 18px); }
+.tela-fixa .lorota-votar.cheia .lorota-op-cel b { font-size: clamp(18px, 2.8dvh, 24px); }
 .tela-fixa .resultado .reacao { max-height: 30dvh; width: auto; }
 .tela-fixa .cel-rodada .lq-icone { width: clamp(52px, 10dvh, 84px); height: clamp(52px, 10dvh, 84px); }
 
 /* listas de gente para escolher (votar, roubar, chamar pro X1): grade que cabe na tela,
    com 2, 3 ou 4 colunas conforme o tanto de gente (--cols vem do jogo) */
-.tela-fixa .votar-cel { flex: 1; min-height: 0; }
-.tela-fixa .alvos-roubo.grade-gente { flex: 1; min-height: 0; max-height: calc(var(--linhas, 2) * 150px + 24px); display: grid; grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr)); grid-auto-rows: minmax(0, 1fr); gap: clamp(6px, 1.2dvh, 12px); }
-.alvos-roubo.grade-gente .alvo { min-height: 0; flex-direction: column; justify-content: center; text-align: center; gap: 4px; padding: 6px; font-size: clamp(14px, min(4.2vw, 2.4dvh), 20px); }
+.tela-fixa .votar-cel { flex: 1 0 auto; gap: clamp(6px, 1.3dvh, 12px); }
+.tela-fixa .votar-cel > small { font-size: clamp(15px, 2.4dvh, 20px); }
+.tela-fixa .alvos-roubo.grade-gente { flex: 1 0 auto; min-height: min-content; max-height: calc(var(--linhas, 2) * 150px + 24px); display: grid; grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr)); grid-auto-rows: minmax(min-content, 1fr); gap: clamp(6px, 1.2dvh, 12px); }
+.alvos-roubo.grade-gente .alvo { min-height: 0; flex-direction: column; justify-content: center; text-align: center; gap: 3px; padding: calc(9px - var(--linhas, 2) * 1.5px) 6px; font-size: clamp(14px, min(4.2vw, 2.4dvh), 20px); }
 .alvos-roubo.grade-gente .alvo span { width: 100%; flex: none; }
 .alvos-roubo.grade-gente .alvo .avatar { width: var(--av, min(14vw, 8dvh, 64px)) !important; height: var(--av, min(14vw, 8dvh, 64px)) !important; }
 .alvos-roubo.grade-gente .alvo b { font-size: .85em; }
@@ -104,13 +129,14 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) { overscroll-behavi
   .tela-fixa .vf-botoes { grid-template-rows: minmax(0, 1fr); grid-template-columns: 1fr 1fr; gap: 10px; }
   .tela-fixa .botoes-ad { grid-template-rows: auto minmax(0, 1fr); grid-template-columns: 1fr 1fr; gap: 10px; }
   .tela-fixa .botoes-ad small { grid-column: 1 / -1; font-size: 16px; }
-  .tela-fixa .ordenar-cel { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: minmax(0, 1fr); gap: 8px; }
+  .tela-fixa .ordenar-cel { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: minmax(min-content, 1fr); gap: 8px; }
   .tela-fixa .ordenar-cel > p, .tela-fixa .ordenar-cel > .botao { grid-column: 1 / -1; }
   .tela-fixa .ordenar-cel > .botao { padding: 8px; font-size: 18px; }
   .tela-fixa .item-ord { max-height: none; }
-  .tela-fixa .lorota-votar { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: minmax(0, 1fr); gap: 8px; }
+  .tela-fixa .lorota-votar { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto; grid-auto-rows: minmax(min-content, 1fr); gap: 8px; }
+  .tela-fixa .lorota-cel b { display: inline; }
   .tela-fixa .lorota-votar > small { grid-column: 1 / -1; }
-  .tela-fixa .resp.lorota-op-cel { max-height: none; }
+  .tela-fixa .resp.lorota-op-cel { min-height: 40px; padding: 5px 14px; border-radius: 14px; box-shadow: 0 5px 0 rgba(0,0,0,.35); }
   .tela-fixa .votar-cel > small { font-size: 16px; }
   .tela-fixa .alvos-roubo.grade-gente { grid-template-columns: repeat(var(--cols-deitado, 4), minmax(0, 1fr)); max-height: calc(var(--linhas-deitado, 1) * 110px + 16px); }
   .tela-fixa .alvos-roubo.grade-gente .alvo { flex-direction: row; justify-content: flex-start; text-align: left; padding: 6px 10px; }
@@ -132,11 +158,10 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) { overscroll-behavi
   .tela-fixa .res-titulo { font-size: 30px; }
   .tela-fixa .res-pontos { font-size: 28px; }
   .tela-fixa .pos-num { font-size: 56px; }
-  .tela-fixa .aviso-cel { min-height: 0; font-size: 18px; padding: 8px; }
+  .tela-fixa .aviso-cel { min-height: min-content; font-size: 18px; padding: 8px; }
   .tela-fixa .enviado { gap: 4px; font-size: 18px; }
   .tela-fixa .enviado .check { width: 56px; height: 56px; font-size: 32px; }
-  .tela-fixa .quem-resp { margin-top: 4px; }
-  .tela-fixa .campainha-cel { width: min(40vw, 46dvh); }
+  .tela-fixa .campainha-cel { width: min(40vw, 46dvh); font-size: 8dvh; }
 }
 
 /* ------------------------------------------------------------ celular baixinho em pé */
@@ -145,6 +170,8 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) { overscroll-behavi
   .tela-fixa .cel-pergunta { padding: 10px 12px; gap: 6px; }
   .tela-fixa .botoes-resposta { gap: 10px; }
   .tela-fixa .emotes-cel button { min-height: 38px; }
+  /* 8 ou 9 lorotas: os emotes dão lugar às respostas (voltam depois do voto) */
+  .tela-fixa:has(.lorota-votar.lotada) .reacoes-cel { display: none; }
 }
 
 /* ------------------------------------------------------------ mouse: o botão reage ao passar */
