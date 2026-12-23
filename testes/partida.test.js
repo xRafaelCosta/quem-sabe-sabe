@@ -251,7 +251,7 @@ test('V ou F: acertos seguidos multiplicam e não há ranking entre afirmações
     t += 7000;
   }
   // única rodada = última = dobro
-  assert.deepEqual(ganhos, [500, 1000, 1500, 0, 500, 1000]);
+  assert.deepEqual(ganhos, [100, 200, 500, 0, 100, 200]);
   assert.equal(p.fase, 'fimRodada');
 });
 

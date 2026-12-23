@@ -148,7 +148,22 @@ test('Antes ou Depois: relâmpago com sequência multiplicando, como o V ou F', 
     assert.match(textoAnos(p.pergunta), /: \d{4} · /);
     p.avancar();
   }
-  assert.deepEqual(seq, [250, 500, 750]);
+  assert.deepEqual(seq, [50, 100, 250]);
+});
+
+test('V ou F e Antes ou Depois: a sequência de acertos recomeça a cada rodada', () => {
+  const p = partidaCom([{ tipo: 'antesdepois', perguntas: 5 }, { tipo: 'antesdepois', perguntas: 5 }, { tipo: 'multipla', perguntas: 2 }], ['a']);
+  const ganhos = { 0: [], 1: [] };
+  let t = 0;
+  for (let i = 0; i < 40 && p.rodadaIdx < 2; i += 1) {
+    if (p.fase !== 'lendo') { assert.notEqual(p.avancar(), false, p.fase); continue; }
+    p.abrirRespostas(t);
+    p.responder('a', p.pergunta.correta, t + 100);
+    ganhos[p.rodadaIdx].push(p.resultado.porJogador.a.pontos);
+    t += 10000;
+  }
+  assert.deepEqual(ganhos[0], [50, 100, 250, 250, 250]);
+  assert.deepEqual(ganhos[1], [50, 100, 250, 250, 250], 'a rodada seguinte começa do 50');
 });
 
 // ------------------------------------------------------------ Último de Pé

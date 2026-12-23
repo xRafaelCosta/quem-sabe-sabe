@@ -620,7 +620,7 @@ function FaixaMini({ q, revelado }) {
     const valor = q.tipo === 'emoji' ? PONTOS.emojiRelampago : PONTOS.primeiroLeva;
     return html`<div class="faixa-mini">⚡ ${q.tipo === 'emoji' ? 'Emoji Relâmpago: ' : ''}Quem acertar primeiro leva ${valor}!${res?.primeiroLeva ? html` <b>${nome(res.primeiroLeva.vencedor) || 'Ninguém acertou'}</b>` : ''}</div>`;
   }
-  if (q.ouro && q.tipo === 'vf') return html`<div class="faixa-mini ouro">✨ Frase de Ouro: vale 750!</div>`;
+  if (q.ouro && q.tipo === 'vf') return html`<div class="faixa-mini ouro">✨ Frase de Ouro: vale 500!</div>`;
   const m = partida.mini;
   if (!m) return null;
   const rm = res?.mini;
