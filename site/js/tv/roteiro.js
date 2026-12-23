@@ -10,6 +10,7 @@ import { fala, comentarioResultado, falaDicaEmoji } from './falas.js';
 import { temAudio, chaveAudio, textoLeitura, textoPista, textoRevelacao, textoRevelacaoPensou, formatarNumero } from '../core/leitura.js';
 import { PONTOS } from '../core/pontuacao.js';
 import { passoGenius } from '../core/genius.js';
+import { timeNaFrente } from '../core/times.js';
 import { FATORES_TEMPO, TEMPO_CEGAS } from '../core/config.js';
 import { CATEGORIAS } from '../core/conteudo.js';
 import { ESCALA_LOCAL } from '../core/mapa.js';
@@ -274,6 +275,14 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
 
   function trecho(q, parte, texto) {
     return { chave: temAudio(q) ? chaveAudio(q, parte) : '-', texto, bolha: false };
+  }
+
+  /** Time contra Time: o que o Zé diz quando a disputa vira ou empata (nada se segue igual). */
+  function falaTimes({ antes, placar }) {
+    const era = timeNaFrente(antes);
+    const agora = timeNaFrente(placar);
+    if (agora === era) return null;
+    return fala(agora == null ? 'timesIguais' : agora === 0 ? 'timesAzulFrente' : 'timesLaranjaFrente');
   }
 
   const musicaDoQuadro = () => QUADROS[quadroDaTela(partida)]?.musica ?? 'pensando';
@@ -831,6 +840,8 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
           comentario = comentarioResultado(r, partida.participantes().length);
           const marcante = acertos === 0 || acertos === partida.participantes().length || acertos === 1;
           if (!marcante && Math.random() < 0.5) comentario = null;
+          // na última pergunta quem conta como ficou é a tela do resultado
+          if (r.times && !partida.ultimaDaRodada) comentario = falaTimes(r.times) ?? comentario;
         }
       }
       // a coroa troca de dono e o fogo de quem está embalado acende (ou apaga)
@@ -960,6 +971,52 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       await esperar(t, 900);
       await falar(t, fala(r.sobreviventes.length === 1 ? 'boomSobreviveu' : r.sobreviventes.length ? 'boomVarios' : 'boomNinguemSobrou'));
       await esperar(t, 2200);
+      await cobrir(t, 'corte', quadroDaTela(partida));
+      partida.avancar();
+    },
+
+    // Time contra Time: os times na tela; quem dirige pode sortear de novo enquanto o relógio corre
+    async timesSorteio(t) {
+      descobrir();
+      som.musica(musicaDoQuadro());
+      som.efeito('zap');
+      mudarCena({ bolha: null, detalhe: false, humor: 'piscando', flash: cena.flash + 1 });
+      let sorteio = 0;
+      let restante = 0;
+      while (sorteio !== partida.times.sorteio || restante > 0) {
+        if (sorteio !== partida.times.sorteio) {
+          if (sorteio) { som.efeito('whoosh'); mudarCena({ humor: 'surpresa', flash: cena.flash + 1 }); }
+          falarSolto(t, fala(sorteio ? 'timesDeNovo' : 'timesSorteio'), 3000);
+          sorteio = partida.times.sorteio;
+          restante = 9000; // tempo de se achar na tela (e de pedir outro sorteio)
+        }
+        await esperar(t, PASSO);
+        if (!partida.pausa) restante -= PASSO;
+      }
+      som.musica(null);
+      await cobrir(t, 'corte', quadroDaTela(partida));
+      partida.avancar();
+    },
+
+    // Time contra Time: o placar final, o suspense e o bônus do time vencedor
+    async timesResultado(t) {
+      descobrir();
+      som.musica(null);
+      mudarCena({ bolha: null, detalhe: false, humor: 'suspense' });
+      if (!partida.times.vazio) {
+        som.efeito('rufar');
+        await falar(t, fala('timesFinal'));
+        await esperar(t, 900);
+      }
+      partida.revelarTimes();
+      const r = partida.resultado.times;
+      const ninguem = !r.vencedores.length;
+      mudarCena({ detalhe: true, humor: ninguem ? 'decepcionado' : 'comemorando', flash: cena.flash + 1 });
+      som.efeito(ninguem ? 'erro' : 'vitoria');
+      await esperar(t, 800);
+      await falar(t, fala(r.vazio ? 'timesVazio' : ninguem ? 'timesZero' : r.empate ? 'timesEmpate' : r.vencedores[0] === 0 ? 'timesAzulVenceu' : 'timesLaranjaVenceu'));
+      if (atualizarLider()) await falar(t, fala('liderMudou'));
+      await esperar(t, 3000);
       await cobrir(t, 'corte', quadroDaTela(partida));
       partida.avancar();
     },

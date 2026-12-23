@@ -10566,6 +10566,219 @@ body.criando {
   font-size: 40px;
 }
 
+/* Time contra Time (TV) */
+
+.palco[data-quadro="times"] .cen-tinta {
+  background: linear-gradient(100deg, rgba(12, 48, 130, .72), rgba(8, 14, 46, .9) 50%, rgba(140, 62, 6, .72));
+}
+
+.placar-times {
+  margin-left: auto;
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-weight: 900;
+}
+
+.pt-time {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 4px 26px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 30px;
+  white-space: nowrap;
+  box-shadow: 0 5px 0 rgba(0, 0, 0, .3);
+}
+
+.pt-time.t0, .times-quadro.t0 h2 {
+  background: #1f62d0;
+}
+
+.pt-time.t1, .times-quadro.t1 h2 {
+  background: #c95a00;
+}
+
+.pt-valor {
+  font-size: 42px;
+  animation: carimbo-ok .4s cubic-bezier(.2, 1.4, .4, 1);
+}
+
+.pt-time small {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.pt-x {
+  font-size: 40px;
+}
+
+.faixa.por-time .abre-time {
+  margin-left: 34px;
+}
+
+.faixa.por-time .faixa-j::after {
+  content: '';
+  order: 9;
+  width: 78%;
+  height: 8px;
+  border-radius: 999px;
+  background: #4da3ff;
+}
+
+.faixa.por-time .faixa-j.time-1::after {
+  background: #ff8a1f;
+}
+
+.tela-times {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 60px 34px 400px;
+  gap: 40px;
+}
+
+.tela-times .titulo {
+  font-size: 78px;
+  margin: 0;
+}
+
+.tela-times .roubo-dica {
+  margin: -14px 0 0;
+  text-align: center;
+}
+
+.times-quadros {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 26px;
+  width: 100%;
+}
+
+.times-vs {
+  align-self: center;
+  font-size: 84px;
+  font-weight: 900;
+}
+
+.times-quadro {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 0 20px 26px;
+  border-radius: 30px;
+  background: rgba(0, 0, 0, .42);
+  transition: opacity .4s, transform .4s;
+}
+
+.times-quadro.t0 {
+  box-shadow: 0 0 0 6px #4da3ff;
+  animation: time-entra-e .5s ease-out;
+}
+
+.times-quadro.t1 {
+  box-shadow: 0 0 0 6px #ff8a1f;
+  animation: time-entra-d .5s ease-out;
+}
+
+.times-quadro h2 {
+  margin: -26px 0 0;
+  padding: 4px 34px 8px;
+  border-radius: 999px;
+  font-size: 44px;
+}
+
+.times-gente {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  gap: 14px 18px;
+}
+
+.times-j {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 150px;
+  font-size: 28px;
+  font-weight: 800;
+  animation: surgir .35s ease-out backwards;
+  animation-delay: calc(.35s + var(--i) * .12s);
+}
+
+.times-j span {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.times-j.fora {
+  opacity: .35;
+}
+
+.times-pct {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+}
+
+.times-pct b {
+  font-family: var(--fonte-forte, inherit);
+  font-size: 110px;
+}
+
+.times-pct small {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.times-quadro.venceu {
+  transform: scale(1.03);
+  box-shadow: 0 0 0 8px var(--ouro), 0 0 70px rgba(255, 210, 63, .6);
+}
+
+.times-quadro.perdeu {
+  opacity: .6;
+}
+
+.times-bonus {
+  background: var(--ouro);
+  color: #3a2400;
+  border-radius: 999px;
+  padding: 4px 30px;
+  font-size: 38px;
+  font-weight: 900;
+  animation: carimbo-ok .5s cubic-bezier(.2, 1.4, .4, 1);
+}
+
+@keyframes time-entra-e {
+  from {
+    transform: translateX(-160px);
+    opacity: 0;
+  }
+}
+
+@keyframes time-entra-d {
+  from {
+    transform: translateX(160px);
+    opacity: 0;
+  }
+}
+
 /* Onde Fica?: mapas na TV e no celular */
 
 .mapa-svg {
@@ -12180,6 +12393,22 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
   font-size: clamp(19px, 3.4dvh, 26px);
 }
 
+/* falta espaço (celular pequeno, sala cheia, quem joga longe): as alternativas nunca ficam uma por cima
+   da outra; quem encolhe é a fileira de quem já respondeu */
+
+.tela-fixa .botoes-resposta.com-texto {
+  min-height: -moz-min-content;
+  min-height: min-content;
+  flex-shrink: 0;
+}
+
+.tela-fixa .cel-corpo > .quem-resp {
+  flex-shrink: 1;
+  min-height: 24px;
+  overflow: hidden;
+  padding: 0 3px;
+}
+
 .tela-fixa .vf-botoes {
   min-height: 0;
   grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
@@ -12938,6 +13167,217 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
     font-size: 16px;
     padding-right: 14px;
   }
+}
+
+/* Time contra Time no celular */
+
+.time-cel {
+  flex: none;
+  padding: 5px 14px;
+  border-radius: 999px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.time-cel.t0, .times-cel-titulo.t0 {
+  background: #1f62d0;
+}
+
+.time-cel.t1, .times-cel-titulo.t1 {
+  background: #b85200;
+}
+
+.placar-times-cel {
+  flex: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.placar-times-cel > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0 8px;
+  padding: 4px 8px;
+  border-radius: 14px;
+  font-size: 14px;
+  font-weight: 800;
+  background: #1f62d0;
+  color: #fff;
+}
+
+.placar-times-cel > .t1 {
+  background: #b85200;
+}
+
+.placar-times-cel > .meu {
+  box-shadow: 0 0 0 3px var(--ouro);
+}
+
+.placar-times-cel b {
+  font-size: 20px;
+}
+
+.placar-times-cel small {
+  flex-basis: 100%;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.placar-times-cel i {
+  font-style: normal;
+}
+
+@media (max-width: 350px) {
+  .placar-times-cel > div {
+    gap: 0 5px;
+    padding: 3px 4px;
+    font-size: 13px;
+  }
+
+  .placar-times-cel b {
+    font-size: 16px;
+  }
+
+  .placar-times-cel i {
+    display: none;
+  }
+}
+
+@media (orientation: portrait) and (max-height: 680px) {
+  .time-cel.com-placar {
+    display: none;
+  }
+
+  .tela-fixa .placar-times-cel ~ .botoes-resposta.com-texto {
+    gap: 7px;
+  }
+
+  .tela-fixa .placar-times-cel ~ .botoes-resposta.com-texto .resp {
+    min-height: 44px;
+    padding: 4px 12px;
+  }
+}
+
+.times-cel {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(6px, 1.6dvh, 14px);
+  text-align: center;
+}
+
+.times-cel-titulo {
+  padding: 8px 14px;
+  border-radius: 18px;
+  font-size: clamp(19px, 3.4dvh, 26px);
+  font-weight: 800;
+  background: rgba(0, 0, 0, .35);
+  color: #fff;
+}
+
+.times-cel-bonus {
+  align-self: center;
+  background: var(--ouro);
+  color: #3a2400;
+  border-radius: 999px;
+  padding: 2px 20px;
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.times-cel-quadros {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.times-cel-quadros section {
+  min-width: 0;
+  padding: 8px;
+  border-radius: 18px;
+  background: rgba(0, 0, 0, .32);
+  box-shadow: inset 0 0 0 3px #4da3ff;
+}
+
+.times-cel-quadros section.t1 {
+  box-shadow: inset 0 0 0 3px #ff8a1f;
+}
+
+.times-cel-quadros section.venceu {
+  box-shadow: inset 0 0 0 4px var(--ouro);
+}
+
+.times-cel-quadros section.perdeu {
+  opacity: .65;
+}
+
+.times-cel-quadros h3 {
+  margin: 0 0 4px;
+  font-size: 18px;
+}
+
+.times-cel-quadros ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2px, .6dvh, 5px);
+}
+
+.times-cel-quadros li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 4px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.times-cel-quadros li.eu {
+  background: rgba(255, 255, 255, .22);
+}
+
+.times-cel-quadros li.fora {
+  opacity: .4;
+}
+
+.times-cel-quadros li span:last-child {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.times-cel-pct {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 4px;
+  line-height: 1.1;
+}
+
+.times-cel-pct b {
+  font-size: clamp(24px, 4.6dvh, 36px);
+}
+
+.times-cel-pct small {
+  font-size: 13px;
+}
+
+.times-cel-dica {
+  font-size: 14px;
 }
 
 .tw-pointer-events-none {

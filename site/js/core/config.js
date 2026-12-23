@@ -4,6 +4,7 @@ import { PONTOS as PONTOS_PAVIO } from './pontuacao.js';
 import { GENIUS_VOLTAS_PADRAO } from './genius.js';
 import { IMPOSTOR_MIN_JOGADORES, IMPOSTOR_JOGOS_PADRAO } from './impostor.js';
 import { QE_MIN_JOGADORES, QE_PERGUNTAS_PADRAO } from './quemescreveu.js';
+import { TIMES_MIN_JOGADORES, TIMES_PERGUNTAS_PADRAO } from './times.js';
 import { CASSINO_MIN_JOGADORES, CASSINO_PERGUNTAS_PADRAO, perguntasPadraoCassino } from './cassino.js';
 
 /** Segundos para responder, por tipo de pergunta (pistas = segundos de cada vez no duelo). */
@@ -40,7 +41,7 @@ export const CHANCES_EMOJI = 3;
 
 /** Rodadas de votar na sala: com menos gente que isto não tem graça (cara ou coroa). */
 // Vem pro X1 funciona com 2, mas só entra nas partidas prontas com 4 ou mais (mais duelos)
-export const MIN_JOGADORES = { fuja: 3, provavel: 3, lorota: 3, rabisco: 2, x1: 4, codeboom: 2, genius: 2, impostor: IMPOSTOR_MIN_JOGADORES, quemescreveu: QE_MIN_JOGADORES, cassino: CASSINO_MIN_JOGADORES };
+export const MIN_JOGADORES = { fuja: 3, provavel: 3, lorota: 3, rabisco: 2, x1: 4, codeboom: 2, genius: 2, impostor: IMPOSTOR_MIN_JOGADORES, quemescreveu: QE_MIN_JOGADORES, cassino: CASSINO_MIN_JOGADORES, times: TIMES_MIN_JOGADORES };
 
 /** Rodadas compridas (cada pergunta passa de um minuto): ficam fora da partida Rápida. */
 export const DEMORADAS = new Set(['lorota', 'rabisco', 'codeboom', 'impostor', 'quemescreveu', 'cassino']);
@@ -103,6 +104,7 @@ export function qtdPadrao(tipo, nJogadores) {
   if (tipo === 'quemescreveu') return QE_PERGUNTAS_PADRAO;
   // Cassino: uma pergunta por jogador (cada um abre uma vez), de 3 a 6
   if (tipo === 'cassino') return nJogadores == null ? CASSINO_PERGUNTAS_PADRAO : perguntasPadraoCassino(nJogadores);
+  if (tipo === 'times') return TIMES_PERGUNTAS_PADRAO;
   if (POR_PESSOA.has(tipo) || tipo === 'x1') return 1;
   return 5;
 }
@@ -117,6 +119,7 @@ export function limitesQtd(tipo) {
   if (tipo === 'impostor') return { min: 1, max: 3 };
   if (tipo === 'quemescreveu') return { min: 1, max: 4 };
   if (tipo === 'cassino') return { min: 2, max: 8 };
+  if (tipo === 'times') return { min: 3, max: 10 };
   if (POR_PESSOA.has(tipo)) return { min: L.voltasMin, max: L.voltasMax };
   if (tipo === 'bomba') return { min: L.baloesMin, max: L.baloesMax };
   return { min: L.perguntasMin, max: L.perguntasMax };
@@ -180,11 +183,11 @@ export function sortearRodadas(pacote, rng = Math.random, nJogadores = Infinity)
 }
 
 /**
- * Personalizada com pouca gente: o Jogo do Impostor precisa de 4 jogadores e o Quem Escreveu? de 3;
+ * Personalizada com pouca gente: o Jogo do Impostor e o Time contra Time precisam de 4 jogadores e o Quem Escreveu? de 3;
  * sem eles a rodada sai (a não ser que fosse a única rodada da partida: aí o diretor vê o aviso
  * e a TV pula a rodada).
  */
-const COM_MINIMO_NA_PERSONALIZADA = ['impostor', 'quemescreveu', 'cassino'];
+const COM_MINIMO_NA_PERSONALIZADA = ['impostor', 'quemescreveu', 'cassino', 'times'];
 function semImpostorSeFaltaGente(config, nJogadores) {
   const falta = (r) => COM_MINIMO_NA_PERSONALIZADA.includes(r.tipo) && nJogadores < MIN_JOGADORES[r.tipo];
   if (!config.rodadas.some(falta)) return config;

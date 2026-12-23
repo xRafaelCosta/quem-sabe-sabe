@@ -6,6 +6,7 @@ import { CATEGORIAS, TEMAS } from './conteudo.js';
 import { CHANCES_EMOJI } from './config.js';
 import { corTinta, textoSegundos } from './relampago.js';
 import { PASSO_GENIUS_MS } from './genius.js';
+import { TIMES, textosAproveitamento } from './times.js';
 import { VALORES_CASSINO, FASES_CASSINO } from './cassino.js';
 import { PONTOS } from './pontuacao.js';
 
@@ -242,6 +243,8 @@ export function vistaCelular(p, id, agora = 0) {
   if (p.qe && p.modo === 'quemescreveu') v.qe = vistaQE(p, id, agora);
   // Cassino: o pote, o tema (e a pergunta, sem alternativas, na segunda fase) e a decisão de cada um
   if (p.cassino && p.modo === 'cassino' && p.pergunta) v.cassino = vistaCassino(p, id, agora);
+  // Time contra Time: os dois times, o meu e o placar de aproveitamento
+  if (p.times && p.modo === 'times') v.times = vistaTimes(p, id);
   // Vem pro X1: quem desafia, quem foi chamado e o placar do duelo
   const x = p.x1;
   if (x && p.modo === 'x1') {
@@ -451,7 +454,7 @@ export function vistaCelular(p, id, agora = 0) {
     }
   }
   // placar para quem está longe (o celular só mostra depois que a TV revela)
-  if ((!secreto && ['revelando', 'roubando', 'ranking', 'fimRodada', 'relampago', 'geniusResultado'].includes(p.fase)) || p.fase === 'podio' || (p.fase === 'impostorResultado' && !secreto && p.impostor?.revelado) || (p.fase === 'qeRevelando' && !secreto && p.qe?.revelado)) {
+  if ((!secreto && ['revelando', 'roubando', 'ranking', 'fimRodada', 'relampago', 'geniusResultado'].includes(p.fase)) || p.fase === 'podio' || (p.fase === 'impostorResultado' && !secreto && p.impostor?.revelado) || (p.fase === 'qeRevelando' && !secreto && p.qe?.revelado) || (p.fase === 'timesResultado' && !secreto && p.times?.revelado)) {
     v.placar = rank.map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos, eu: x.id === id }));
   }
   if (p.fase === 'podio') v.podio = rank.slice(0, 3).map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos }));
@@ -771,6 +774,33 @@ export function vistaBoom(p, id, agora) {
       chutes: undefined,
     } : null,
     restanteMs: ['escolhendoCodigo', 'chutandoBoom'].includes(p.fase) && p.prazo != null ? Math.max(0, p.prazo - agora) : null,
+  };
+}
+
+/**
+ * Time contra Time visto por um jogador. Na revelação vão os dois placares: o de antes da pergunta e
+ * o novo (o celular só troca quando a TV mostra a resposta, para não estragar a surpresa).
+ */
+export function vistaTimes(p, id) {
+  const T = p.times;
+  const r = p.resultado?.times ?? null;
+  const pergunta = p.fase === 'revelando' ? r : null;
+  const fim = p.fase === 'timesResultado' && T.revelado ? r : null;
+  const textos = textosAproveitamento(T.placar);
+  const textosAntes = pergunta ? textosAproveitamento(pergunta.antes) : textos;
+  return {
+    minha: T.ids.findIndex((ids) => ids.includes(id)),
+    sorteio: T.sorteio,
+    revelado: T.revelado,
+    times: T.ids.map((ids, k) => ({
+      ...TIMES[k],
+      membros: ids.map((x) => ({ nome: p.jogador(x)?.nome ?? '', personagem: p.jogador(x)?.personagem, eu: x === id, fora: !p.jogador(x)?.conectado })),
+      placar: { ...T.placar[k], texto: textos[k] },
+      antes: { ...(pergunta ? pergunta.antes[k] : T.placar[k]), texto: textosAntes[k] },
+      pergunta: pergunta ? { ...pergunta.pergunta[k] } : null,
+      venceu: fim ? fim.vencedores.includes(k) : null,
+    })),
+    fim: fim ? { ganhei: (p.resultado.porJogador[id]?.pontos ?? 0) > 0, bonus: fim.bonus, empate: fim.empate, vazio: Boolean(fim.vazio), ninguem: !fim.vencedores.length } : null,
   };
 }
 

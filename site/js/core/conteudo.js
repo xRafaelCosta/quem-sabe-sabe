@@ -48,6 +48,8 @@ export const RODADAS = {
   quemescreveu: { nome: 'Quem Escreveu?', tipos: [] },
   // Cassino: pote com duas rodadas de apostas (o tema, depois a pergunta sem as alternativas); usa a múltipla escolha
   cassino: { nome: 'Cassino', tipos: ['multipla'] },
+  // Time contra Time: dois times sorteados; o de maior aproveitamento leva o bônus para todos os seus
+  times: { nome: 'Time contra Time', tipos: ['multipla'] },
 };
 
 /**

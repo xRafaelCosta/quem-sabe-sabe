@@ -74,3 +74,14 @@ Valores de aposta nas duas fases: **50, 100, 250 ou 500**. Quem abre reveza a ca
 4. Quem ficou responde; quem acertar **divide o pote**; quem errar perde o que pôs.
 
 Regra adotada: se ninguém acertar, o pote some.
+
+## 6. Time contra Time (rodada)
+
+Aprovada pelo Rafa em 23/12/2026 e programada; falta aprovar a nota de Novidades e publicar.
+
+1. Sorteio dos times Azul e Laranja (4 a 16 jogadores), com "Sortear de novo" para quem dirige.
+2. 5 perguntas de múltipla escolha (3 a 10), com os pontos normais de cada um.
+3. Vence o time com a maior porcentagem de acertos: **+500** para cada jogador (dobra na última
+   rodada). Empate paga os dois; ninguém acertou, ninguém leva.
+
+Regras do código: `site/js/core/times.js` e `partida.js` (iniciarTimes até revelarTimes).

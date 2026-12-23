@@ -57,6 +57,8 @@ export const PONTOS = {
   // Code BOOM: cada um que descobrir um código; quem sobrar com o código inteiro
   boomDestruir: 250,
   boomSobrevivente: 750,
+  // Time contra Time: cada um do time vencedor (no empate, os dois times)
+  times: 500,
   // Genius (rodada): cada volta sobrevivida rende pouco; o último de pé (ou os que empatam no fim) leva o bônus
   geniusVolta: 50,
   geniusUltimo: 750,

@@ -32,6 +32,8 @@
 // todos votam em quem é o impostor. Pegou, perdeu; escapou, 1000; quem votou nele, 500.
 // Cassino: pote com duas rodadas de apostas antes da pergunta (cassinoMinima/Ir: só o tema; cassinoAposta/Paga:
 // a pergunta sem alternativas); quem ficou responde (lendo/respondendo/revelando) e quem acerta divide o pote.
+// Time contra Time: dois times sorteados (timesSorteio) respondem múltipla escolha, cada um pelos
+// próprios pontos. No fim (timesResultado), o time de maior aproveitamento leva o bônus para todos os seus.
 // Onde Fica?: cada um toca no mapa; pontos pela distância (o mais perto leva bônus).
 // Rabisco: um por vez desenha a palavra secreta no celular; os outros chutam até acertar.
 // Quem acerta mais cedo ganha mais, e quem desenhou ganha por cada um que acertou.
@@ -66,6 +68,7 @@ import {
 import {
   VALORES_CASSINO, FASES_CASSINO, CASSINO_MIN_JOGADORES, quemAbreCassino, mesaDasApostas, liquidoCassino, dividirPote,
 } from './cassino.js';
+import { TIMES_MIN_JOGADORES, dividirTimes, mesmaDivisao, timesVencedores } from './times.js';
 import { criarRelampago, validarResultado, resolverRelampago, temFaseMostrar, GRACA_MS, INFO_RELAMPAGO } from './relampago.js';
 
 export const MAX_JOGADORES = 16;
@@ -123,6 +126,7 @@ export class Partida {
     this.qe = null;
     this.cassino = null;
     this.ordemCassino = [];
+    this.times = null;
     this.mini = null;
     this.coringa = null;
     // mini-game relâmpago entre as rodadas: o que está no ar e depois de qual rodada o último saiu
@@ -178,6 +182,7 @@ export class Partida {
     if (this.impostor) return this.impostor.ids.slice();
     if (this.qe) return this.qe.ids.slice();
     if (this.cassino && this.modo === 'cassino') return this.participantesCassino();
+    if (this.times && this.modo === 'times') return this.times.ids.flat().filter((id) => this.jogadores.get(id)?.ativo);
     if (this.bomba) return this.bomba.dono ? [this.bomba.dono] : [];
     if (this.mini?.tipo === 'dueloSurpresa') return this.mini.ids.filter((id) => this.jogadores.get(id)?.ativo);
     if (this.sorteado) return [this.sorteado];
@@ -2035,6 +2040,96 @@ export class Partida {
     return this.fase === 'impostorEscrevendo' ? this.fecharEscritaImpostor() : this.fecharVotacaoImpostor();
   }
 
+  // ------------------------------------------------------------ Time contra Time (rodada)
+
+  /** Começo da rodada: sorteia os dois times. Com menos de 4 na sala a rodada é pulada. */
+  iniciarTimes() {
+    const presentes = this.ativos().filter((id) => this.jogadores.get(id).conectado);
+    if (presentes.length < TIMES_MIN_JOGADORES) {
+      this.fase = 'fimRodada';
+      return;
+    }
+    this.times = {
+      ids: dividirTimes(presentes, this.rng), sorteio: 1,
+      placar: [{ acertos: 0, possiveis: 0 }, { acertos: 0, possiveis: 0 }], revelado: false,
+    };
+    this.resultado = null;
+    this.prazo = null;
+    this.duracao = null;
+    this.fase = 'timesSorteio';
+  }
+
+  /** Quem dirige pode sortear de novo, só antes da primeira pergunta. A divisão nova é sempre outra. */
+  sortearTimes(id) {
+    const T = this.times;
+    if (id !== this.diretor || this.fase !== 'timesSorteio' || this.pausa || !T) return { ok: false, erro: 'nao-pode' };
+    const presentes = this.ativos().filter((x) => this.jogadores.get(x).conectado);
+    if (presentes.length < TIMES_MIN_JOGADORES) return { ok: false, erro: 'falta-gente' };
+    let novo = dividirTimes(presentes, this.rng);
+    for (let k = 0; k < 20 && mesmaDivisao(novo, T.ids); k += 1) novo = dividirTimes(presentes, this.rng);
+    T.ids = novo;
+    T.sorteio += 1;
+    this.mudou();
+    return { ok: true };
+  }
+
+  /** Um dos times ficou sem ninguém conectado? */
+  timeVazio() {
+    return Boolean(this.times) && this.times.ids.some((ids) => !ids.some((id) => this.jogadores.get(id)?.conectado));
+  }
+
+  /**
+   * Fecha a pergunta para os times: soma os acertos e as respostas possíveis. Quem estava sem
+   * conexão e não respondeu não conta (nem como acerto nem como erro).
+   */
+  pontuarTimes(porJogador) {
+    const T = this.times;
+    const antes = T.placar.map((x) => ({ ...x }));
+    const pergunta = T.ids.map((ids) => {
+      const contam = ids.filter((id) => porJogador[id] && (porJogador[id].respondeu || this.jogadores.get(id).conectado));
+      return { acertos: contam.filter((id) => porJogador[id].acertou).length, possiveis: contam.length };
+    });
+    T.placar = antes.map((x, k) => ({ acertos: x.acertos + pergunta[k].acertos, possiveis: x.possiveis + pergunta[k].possiveis }));
+    return { pergunta, antes, placar: T.placar.map((x) => ({ ...x })) };
+  }
+
+  /** Acabou a última pergunta (ou um time ficou vazio): a TV mostra o placar final e revela o vencedor. */
+  fecharTimes() {
+    this.resultado = null;
+    this.prazo = null;
+    this.duracao = null;
+    this.times.vazio = this.timeVazio();
+    this.fase = 'timesResultado';
+  }
+
+  /** A TV faz a revelação: só agora o bônus entra, para quem é do time vencedor e está conectado. */
+  revelarTimes() {
+    const T = this.times;
+    if (this.fase !== 'timesResultado' || !T || T.revelado) return false;
+    const rank = this.ranking().map((j) => j.id);
+    for (const j of this.jogadores.values()) {
+      const i = rank.indexOf(j.id);
+      j.posicaoAntes = i === -1 ? null : i;
+    }
+    const vencedores = T.vazio ? [] : timesVencedores(T.placar);
+    const bonus = PONTOS.times * (this.rodada?.dobro ? 2 : 1);
+    const porJogador = {};
+    T.ids.forEach((ids, k) => {
+      for (const id of ids) {
+        const j = this.jogadores.get(id);
+        if (!j) continue;
+        const ganhou = vencedores.includes(k);
+        const pontos = ganhou && j.conectado ? bonus : 0;
+        j.pontos += pontos;
+        porJogador[id] = { respondeu: true, acertou: ganhou, pontos, sequencia: j.sequencia };
+      }
+    });
+    T.revelado = true;
+    this.resultado = { porJogador, times: { vencedores, bonus, vazio: T.vazio, empate: vencedores.length === 2 } };
+    this.mudou();
+    return true;
+  }
+
   // ------------------------------------------------------------ Quem Escreveu? (rodada)
 
   /**
@@ -2820,6 +2915,7 @@ export class Partida {
       distribuicao = q.tipo === 'vf' ? { true: 0, false: 0 } : q.tipo === 'antesdepois' ? [0, 0] : [0, 0, 0, 0];
       for (const r of this.respostas.values()) distribuicao[r.valor] += 1;
     }
+    const times = this.times && modo === 'times' ? this.pontuarTimes(porJogador) : null;
     const resMini = mini ? this.fecharMini(mini, ids, porJogador, maisRapidoCerto) : null;
     const x1 = this.x1?.duelo && !this.desempate ? this.pontoX1(ids, porJogador) : null;
     this.resultado = {
@@ -2827,6 +2923,7 @@ export class Partida {
       primeiroLeva: primeiroLeva ? { vencedor: vencedorPrimeiro } : null,
       mini: resMini,
       x1,
+      times,
     };
     this.prazo = null;
     this.duracao = null;
@@ -3008,6 +3105,10 @@ export class Partida {
           this.vivos = this.ativos().filter((id) => this.jogadores.get(id).conectado);
           this.inicioUltimo = this.vivos.length;
         }
+        if (this.rodada.tipo === 'times') {
+          this.iniciarTimes();
+          break;
+        }
         this.carregar(this.rodada.perguntas[0]);
         break;
       // o placar ao vivo fica na tela: o ranking inteiro só aparece no fim da rodada
@@ -3079,6 +3180,16 @@ export class Partida {
         if (this.resultado?.impostor?.fim) this.fase = 'fimRodada';
         else this.novoJogoImpostor();
         break;
+      case 'timesSorteio':
+        // um time inteiro caiu antes de começar: não tem disputa
+        if (this.timeVazio()) this.fecharTimes();
+        else this.carregar(this.rodada.perguntas[0]);
+        break;
+      case 'timesResultado':
+        // pulou a revelação: ela acontece agora (o bônus só entra nela)
+        this.revelarTimes();
+        this.fase = 'fimRodada';
+        break;
       case 'geniusResultado':
         if (this.resultado?.genius?.fim) this.fase = 'fimRodada';
         else this.novaVoltaGenius();
@@ -3126,6 +3237,7 @@ export class Partida {
     this.qe = null;
     this.cassino = null;
     this.ordemCassino = [];
+    this.times = null;
     this.relampago = null;
     this.ativarTodos();
     this.fase = 'aberturaRodada';
@@ -3134,6 +3246,7 @@ export class Partida {
   /** Depois da resposta: próxima pergunta, fim da rodada ou (no desempate) o pódio. */
   seguir() {
     if (this.desempate) this.fase = 'podio';
+    else if (this.modo === 'times' && (this.ultimaDaRodada || this.timeVazio())) this.fecharTimes();
     else if (this.ultimaDaRodada) this.fase = 'fimRodada';
     else {
       this.perguntaIdx += 1;
@@ -3262,7 +3375,7 @@ export class Partida {
       desempate: null, pausa: null, numeroPergunta: 0,
       apostas: new Map(), sorteado: null, filaBerlinda: [], ultimoSorteado: null, duracao: null,
       duelo: null, ordemDuelo: [], bomba: null, ordemBomba: [], vezBomba: 0,
-      campainha: null, x1: null, boom: null, genius: null, impostor: null, qe: null, cassino: null, ordemCassino: [], mini: null, coringa: null, relampago: null, relampagoFeito: -1, escudoSalvou: null, vivos: null, inicioUltimo: 0, ultimaVitima: null,
+      campainha: null, x1: null, boom: null, genius: null, impostor: null, qe: null, cassino: null, ordemCassino: [], times: null, mini: null, coringa: null, relampago: null, relampagoFeito: -1, escudoSalvou: null, vivos: null, inicioUltimo: 0, ultimaVitima: null,
     });
     this.mudou();
     return { ok: true };
