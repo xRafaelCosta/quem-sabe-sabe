@@ -10,7 +10,8 @@ import { fala, comentarioResultado, falaDicaEmoji } from './falas.js';
 import { temAudio, chaveAudio, textoLeitura, textoPista, textoRevelacao, textoRevelacaoPensou, formatarNumero } from '../core/leitura.js';
 import { PONTOS } from '../core/pontuacao.js';
 import { passoGenius } from '../core/genius.js';
-import { FATORES_TEMPO, TEMPO_CEGAS } from '../core/config.js';
+import { timeNaFrente } from '../core/times.js';
+import { FATORES_TEMPO, TEMPO_CEGAS, TEMPO_IMAGEM } from '../core/config.js';
 import { CATEGORIAS } from '../core/conteudo.js';
 import { ESCALA_LOCAL } from '../core/mapa.js';
 import { QUADROS, quadroDaTela, quadroDepoisDoFimRodada } from '../comum/quadros.js';
@@ -28,6 +29,9 @@ const FALA_RELAMPAGO = {
 };
 /** V ou F e Antes ou Depois: perguntas relâmpago que emendam uma na outra. */
 const relampago = (q) => q?.tipo === 'vf' || q?.tipo === 'antesdepois';
+
+/** Quanto a voz pode ficar parada no mesmo ponto antes de o roteiro seguir sem ela. */
+const VOZ_PARADA_MS = 4000;
 
 class Cancelado extends Error {}
 
@@ -131,10 +135,17 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       let acabou = false;
       v.fim.then(() => { acabou = true; });
       let pausada = false;
+      // áudio que não chega (rede lenta) nunca avisa que acabou: sem andar por VOZ_PARADA_MS, segue sem ele
+      let posicao = -1;
+      let andouEm = performance.now();
       try {
         while (!acabou) {
           await dormir(PASSO);
           vivo(t);
+          const agora = performance.now();
+          const p = v.posicao?.();
+          if (partida.pausa || p == null || p !== posicao) { posicao = p; andouEm = agora; }
+          else if (agora - andouEm > VOZ_PARADA_MS) { v.parar(); break; }
           if (partida.pausa && !pausada) { v.pausar(); pausada = true; }
           if (!partida.pausa && pausada) { v.continuar(); pausada = false; }
         }
@@ -264,6 +275,14 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
 
   function trecho(q, parte, texto) {
     return { chave: temAudio(q) ? chaveAudio(q, parte) : '-', texto, bolha: false };
+  }
+
+  /** Time contra Time: o que o Zé diz quando a disputa vira ou empata (nada se segue igual). */
+  function falaTimes({ antes, placar }) {
+    const era = timeNaFrente(antes);
+    const agora = timeNaFrente(placar);
+    if (agora === era) return null;
+    return fala(agora == null ? 'timesIguais' : agora === 0 ? 'timesAzulFrente' : 'timesLaranjaFrente');
   }
 
   const musicaDoQuadro = () => QUADROS[quadroDaTela(partida)]?.musica ?? 'pensando';
@@ -577,6 +596,21 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         som.efeito('whoosh');
         mudarCena({ memoria: 'depois', humor: 'feliz' });
       }
+      // Jogo da Memória: a imagem fica uns segundos na tela, some, e só então vem a pergunta
+      if (q.cena) {
+        mudarCena({ humor: 'suspense' });
+        await falar(t, { ...fala(q.imagemRepetida ? 'imagemDeNovo' : 'imagemDecore'), bolha: false });
+        som.efeito('revela');
+        for (let s = TEMPO_IMAGEM; s > 0; s -= 1) {
+          partida.mostrarImagem(s);
+          if (s <= 3) som.efeito('tic');
+          await esperar(t, 1000);
+        }
+        som.efeito('whoosh');
+        partida.esconderImagem();
+        mudarCena({ humor: 'feliz' });
+        await esperar(t, 350);
+      }
       // Emojinário: os emojis não se leem; o Zé só chama a charada (no Rabisco, a palavra é segredo)
       if (q.tipo === 'emoji' || q.tipo === 'rabisco') {
         await falar(t, { ...fala(q.tipo === 'emoji' ? 'emojiLeitura' : 'rabiscoLeitura'), bolha: false });
@@ -821,6 +855,8 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
           comentario = comentarioResultado(r, partida.participantes().length);
           const marcante = acertos === 0 || acertos === partida.participantes().length || acertos === 1;
           if (!marcante && Math.random() < 0.5) comentario = null;
+          // na última pergunta quem conta como ficou é a tela do resultado
+          if (r.times && !partida.ultimaDaRodada) comentario = falaTimes(r.times) ?? comentario;
         }
       }
       // a coroa troca de dono e o fogo de quem está embalado acende (ou apaga)
@@ -950,6 +986,52 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       await esperar(t, 900);
       await falar(t, fala(r.sobreviventes.length === 1 ? 'boomSobreviveu' : r.sobreviventes.length ? 'boomVarios' : 'boomNinguemSobrou'));
       await esperar(t, 2200);
+      await cobrir(t, 'corte', quadroDaTela(partida));
+      partida.avancar();
+    },
+
+    // Time contra Time: os times na tela; quem dirige pode sortear de novo enquanto o relógio corre
+    async timesSorteio(t) {
+      descobrir();
+      som.musica(musicaDoQuadro());
+      som.efeito('zap');
+      mudarCena({ bolha: null, detalhe: false, humor: 'piscando', flash: cena.flash + 1 });
+      let sorteio = 0;
+      let restante = 0;
+      while (sorteio !== partida.times.sorteio || restante > 0) {
+        if (sorteio !== partida.times.sorteio) {
+          if (sorteio) { som.efeito('whoosh'); mudarCena({ humor: 'surpresa', flash: cena.flash + 1 }); }
+          falarSolto(t, fala(sorteio ? 'timesDeNovo' : 'timesSorteio'), 3000);
+          sorteio = partida.times.sorteio;
+          restante = 9000; // tempo de se achar na tela (e de pedir outro sorteio)
+        }
+        await esperar(t, PASSO);
+        if (!partida.pausa) restante -= PASSO;
+      }
+      som.musica(null);
+      await cobrir(t, 'corte', quadroDaTela(partida));
+      partida.avancar();
+    },
+
+    // Time contra Time: o placar final, o suspense e o bônus do time vencedor
+    async timesResultado(t) {
+      descobrir();
+      som.musica(null);
+      mudarCena({ bolha: null, detalhe: false, humor: 'suspense' });
+      if (!partida.times.vazio) {
+        som.efeito('rufar');
+        await falar(t, fala('timesFinal'));
+        await esperar(t, 900);
+      }
+      partida.revelarTimes();
+      const r = partida.resultado.times;
+      const ninguem = !r.vencedores.length;
+      mudarCena({ detalhe: true, humor: ninguem ? 'decepcionado' : 'comemorando', flash: cena.flash + 1 });
+      som.efeito(ninguem ? 'erro' : 'vitoria');
+      await esperar(t, 800);
+      await falar(t, fala(r.vazio ? 'timesVazio' : ninguem ? 'timesZero' : r.empate ? 'timesEmpate' : r.vencedores[0] === 0 ? 'timesAzulVenceu' : 'timesLaranjaVenceu'));
+      if (atualizarLider()) await falar(t, fala('liderMudou'));
+      await esperar(t, 3000);
       await cobrir(t, 'corte', quadroDaTela(partida));
       partida.avancar();
     },
@@ -1191,6 +1273,33 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       partida.avancar();
     },
 
+    // Vem pro X1: quem está de fora vota em quem vai ganhar o duelo
+    async x1Votando(t) {
+      descobrir();
+      som.musica('coracao');
+      mudarCena({ detalhe: false, humor: 'piscando' });
+      partida.abrirVotosX1(Date.now());
+      const aviso = falar(t, fala('x1Votar')).catch(() => {});
+      let tic = null;
+      while (!partida.x1.votos.fechado) {
+        const resta = partida.prazo ? Math.ceil((partida.prazo - Date.now()) / 1000) : null;
+        if (!partida.pausa && resta != null && resta >= 1 && resta <= 5 && resta !== tic) {
+          tic = resta;
+          som.efeito('tic');
+        }
+        await esperar(t, PASSO);
+      }
+      await aviso;
+      som.musica(null);
+      som.efeito('zap');
+      mudarCena({ detalhe: true, humor: 'zoando', flash: cena.flash + 1 });
+      await esperar(t, 700);
+      await falar(t, fala('x1VotosFechados'));
+      await esperar(t, 2200);
+      await cobrir(t, 'corte', quadroDaTela(partida));
+      partida.avancar();
+    },
+
     async ranking(t) {
       descobrir();
       som.efeito('placar');
@@ -1249,15 +1358,15 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ humor: 'suspense' });
       // sinais da TV durante o jogo: o verde acende com som, e a sequência do Genius toca nota a nota
       let verde = false;
-      let passoGenius = -1;
+      let ultimoPasso = -1;
       let ticRel = null;
       while (partida.relampago.etapa !== 'resultado') {
         const x = partida.relampago;
         if (x.tipo === 'sinal' && x.verde && !verde) { verde = true; som.efeito('verde'); }
         if (x.tipo === 'genius' && x.etapa === 'mostrando' && x.mostrarDesde != null) {
           const passo = passoGenius(Date.now() - x.mostrarDesde, x.dados.passoMs);
-          if (passo !== passoGenius && passo >= 0 && passo < x.dados.sequencia.length) {
-            passoGenius = passo;
+          if (passo !== ultimoPasso && passo >= 0 && passo < x.dados.sequencia.length) {
+            ultimoPasso = passo;
             som.efeito(`genius${x.dados.sequencia[passo]}`);
           }
         }

@@ -306,14 +306,14 @@ export const FALAS = {
     'Hora do coringa! O lanterna escolhe o tema agora!',
   ],
   miniOuro: [
-    'Frase de ouro! Acertou essa, leva o máximo, setecentos e cinquenta!',
+    'Frase de ouro! Acertou essa, leva quinhentos pontos!',
   ],
   miniEmoji: [
     'Emoji relâmpago! O primeiro que acertar a charada leva quinhentos sozinho!',
   ],
   codeboom: [
     'Code BOOM! Cada um esconde um código de dois números. Em cada turno, cada jogador vira alvo e todo mundo chuta o código dele ao mesmo tempo. Verde, acertou o número. Vermelho, errou. Descobriu o código inteiro? BOOM! Duzentos e cinquenta pontos. E quem sobrar com o código inteiro leva setecentos e cinquenta!',
-    'Hora do Code BOOM! Esconda bem seus dois números. Quem descobrir o código de alguém destrói esse jogador e leva quinhentos pontos. Sobreviveu até o fim? Mil pontos!',
+    'Hora do Code BOOM! Esconda bem seus dois números. Quem descobrir o código de alguém destrói esse jogador e leva duzentos e cinquenta pontos. Sobreviveu até o fim? Setecentos e cinquenta!',
   ],
   boomEscolha: [
     'Escondam seus códigos! Dois números de zero a nove, no celular. Ninguém pode ver!',
@@ -355,6 +355,53 @@ export const FALAS = {
   ],
   boomNinguemSobrou: [
     'Fim do Code BOOM! Todo mundo foi pelos ares!',
+  ],
+  // Time contra Time: dois times sorteados; o bônus é do time com o maior aproveitamento
+  times: [
+    'Time contra Time! Vou sortear dois times, o Azul e o Laranja. Cada um responde por si, e o time que acertar mais, em porcentagem, leva quinhentos pontos para cada jogador!',
+    'Hora do Time contra Time! Azul de um lado, Laranja do outro. Responda no seu celular e ajude o seu time: quem tiver a maior porcentagem de acertos leva quinhentos para cada um!',
+  ],
+  timesSorteio: [
+    'Times sorteados! Olha aí na tela quem está do seu lado!',
+    'Estão formados os times! Confere no celular qual é a sua cor!',
+  ],
+  timesDeNovo: [
+    'Embaralhei tudo! Olha os times novos!',
+    'Novo sorteio! Confere a sua cor de novo!',
+  ],
+  timesAzulFrente: [
+    'O time Azul passa na frente!',
+    'Azul na frente! Reage, Laranja!',
+  ],
+  timesLaranjaFrente: [
+    'O time Laranja passa na frente!',
+    'Laranja na frente! Reage, Azul!',
+  ],
+  timesIguais: [
+    'Tudo igual entre os times!',
+    'Azul e Laranja empatados! Que disputa!',
+  ],
+  timesFinal: [
+    'Acabaram as perguntas! E o time vencedor é...',
+    'Fim da disputa! Quem levou essa foi...',
+  ],
+  timesAzulVenceu: [
+    'O time Azul! Bônus para todo mundo do time!',
+    'Deu Azul! Pode comemorar, que o bônus é de cada um!',
+  ],
+  timesLaranjaVenceu: [
+    'O time Laranja! Bônus para todo mundo do time!',
+    'Deu Laranja! Pode comemorar, que o bônus é de cada um!',
+  ],
+  timesEmpate: [
+    'Empate! Os dois times levam o bônus!',
+    'Ninguém ficou para trás! Deu empate, e o bônus é de todo mundo!',
+  ],
+  timesZero: [
+    'Ninguém! Os dois times passaram em branco, e o bônus ficou comigo!',
+  ],
+  timesVazio: [
+    'Um dos times ficou sem ninguém na sala! A disputa acaba aqui, sem bônus.',
   ],
   genius: [
     'Genius! Eu acendo uma sequência de cores e todo mundo repete no celular, ao mesmo tempo. A cada volta entra uma cor nova. Errou, está fora! Cada volta que você sobrevive vale cinquenta pontos, e o último de pé leva setecentos e cinquenta!',
@@ -564,6 +611,13 @@ export const FALAS = {
     'Desafio aceito! Que comece o duelo!',
     'Está feito o X1! Só os dois respondem, o resto torce!',
   ],
+  x1Votar: [
+    'Quem está de fora, vote! Quem vai levar esse X1? Acertou o vencedor, ganha pontos!',
+    'Hora do palpite! Vote no celular em quem vai ganhar o duelo. Quem acertar leva pontos!',
+  ],
+  x1VotosFechados: [
+    'Votos fechados! Agora vamos ver quem sabe!',
+  ],
   x1Repescagem: [
     'Sobrou alguém sem par? Aqui ninguém fica de fora! Repescagem: escolha qual dos perdedores você quer enfrentar!',
   ],
@@ -609,7 +663,7 @@ export const FALAS = {
     'E essa aqui? Decifra pra mim!',
   ],
   fuja: [
-    'Fuja da Maioria! Aqui não tem resposta certa: ganha quem escolher o que pouca gente escolheu. Ficou sozinho? Setecentos e cinquenta pontos!',
+    'Fuja da Maioria! Aqui não tem resposta certa: ganha quem escolher o que pouca gente escolheu. Ficou sozinho? Quinhentos pontos!',
     'Rodada Fuja da Maioria! Pense no que a turma vai escolher... e escolha o contrário!',
   ],
   fujaVenceu: [
@@ -617,7 +671,7 @@ export const FALAS = {
     'A minoria venceu essa!',
   ],
   fujaSozinho: [
-    'Teve gente sozinha numa opção! Setecentos e cinquenta pontos para quem fugiu de todo mundo!',
+    'Teve gente sozinha numa opção! Quinhentos pontos para quem fugiu de todo mundo!',
   ],
   fujaEmpate: [
     'Empate! Ninguém conseguiu fugir da turma.',
@@ -681,6 +735,20 @@ export const FALAS = {
     'Onde fica isso?',
     'E essa foto, onde foi tirada?',
     'Olhem bem! Onde fica?',
+  ],
+  jogodamemoria: [
+    'Jogo da Memória! Eu mostro uma imagem por cinco segundos. Decorem tudo, porque depois ela some e vem uma pergunta!',
+    'Hora do Jogo da Memória! Cinco segundos de olho na imagem: cores, bichos, quantidades. Depois, quero ver quem lembra!',
+  ],
+  imagemDecore: [
+    'Olho na tela! Decore a imagem!',
+    'Preparem os olhos! Lá vem a imagem!',
+    'Cinco segundos! Grava tudo!',
+  ],
+  imagemDeNovo: [
+    'Essa imagem voltou! Mas a pergunta é outra.',
+    'De novo ela! Agora repare nos detalhes.',
+    'Olha quem voltou! Será que sobrou algum detalhe?',
   ],
   ondeficaRevela: [
     'Vamos ver no mapa!',

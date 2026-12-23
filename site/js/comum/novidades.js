@@ -4,6 +4,50 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-23h',
+    titulo: 'Time contra Time, Jogo da Memória, votação no X1 e menu novo',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Time contra Time: o jogo sorteia dois times, o Azul e o Laranja, e todos respondem às mesmas perguntas. Cada um ganha os próprios pontos',
+          'O time com a maior porcentagem de acertos leva +500 para cada jogador (+1000 na última rodada). Empatou, os dois times ganham',
+          'Quem dirige o jogo pode sortear os times de novo antes da primeira pergunta',
+          'Time contra Time precisa de 4 jogadores ou mais',
+          'Jogo da Memória: decore a imagem em 5 segundos e responda o que estava lá',
+          'Vem pro X1: antes de cada duelo, quem está de fora vota no celular em quem vai ganhar a melhor de 3. Quem votar no vencedor leva 250 pontos (500 na rodada dobrada). Se o duelo terminar empatado, ninguém leva',
+        ],
+      },
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Montar a partida ficou mais fácil: cada rodada é uma carta com as cores do jogo. Toque nela para ver como joga, mudar a quantidade, trocar ou tirar',
+          'Personalizar: todos os jogos aparecem em cartas, separados por tipo. É só tocar para colocar ou tirar da partida',
+          'Arraste as rodadas para mudar a ordem, e veja as cartas girarem quando sortear outras',
+          'O botão Começar o jogo fica sempre à mão, sem rolar a tela até o fim',
+          'Quem está esperando também pode tocar nas rodadas para ver como cada jogo funciona',
+          'Onde Fica Isso?: saiu do menu de partidas e aparece como as outras rodadas, no sorteio das partidas prontas e no Personalizar',
+          'Verdadeiro ou Falso e Antes ou Depois: os acertos seguidos agora valem 50, 100 e 250 pontos (antes 250, 500 e 750), para essas rodadas rápidas não passarem na frente das outras',
+          'Frase de Ouro: agora vale 500 pontos (antes 750)',
+          'Dedo Nervoso: acabou o limite de 300 toques, agora todos os toques contam',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Genius Relâmpago: o jogo não fica mais parado no resultado; segue sozinho para a próxima rodada',
+          'Genius Relâmpago: as quatro cores sempre aparecem na sequência, e as notas voltaram a tocar na TV',
+          'Se a voz do Zé demorar a carregar, o jogo segue sem ela em vez de ficar esperando',
+          'Celular deitado: os botões dos mini-games relâmpago e do Genius cabem inteiros na tela',
+          'Estou longe: em celular pequeno e com a sala cheia, as alternativas não ficam mais uma em cima da outra',
+          'Fuja da Maioria e Code BOOM: o Zé agora diz os pontos certos',
+          'Quando o Wi-Fi não deixa o celular falar com a TV, o celular agora explica o motivo e o que fazer',
+          'Uma queda rápida da internet não troca mais o código da sala nem derruba quem já estava jogando',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23',
     titulo: 'Telas sem rolar no celular e jogo mais bonito no computador',
     secoes: [

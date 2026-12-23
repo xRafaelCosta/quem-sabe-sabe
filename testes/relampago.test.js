@@ -10,7 +10,7 @@ import { quadroDepoisDoFimRodada, quadroDaTela } from '../site/js/comum/quadros.
 import { todasAsFalas } from '../site/js/tv/falas.js';
 import {
   MINIS_RELAMPAGO, sortearRelampagos, criarRelampago, validarResultado, resolverRelampago, espalharBolinhas,
-  CORES_TINTA, MAX_TOQUES, TAMANHO_GENIUS, ALVOS_SEGURA_S, comoRelampago, textoSegundos,
+  CORES_TINTA, TAMANHO_GENIUS, ALVOS_SEGURA_S, comoRelampago, textoSegundos,
 } from '../site/js/core/relampago.js';
 
 const rodadasFalsas = (n) => Array.from({ length: n }, () => ({ tipo: 'multipla', perguntas: [{}] }));
@@ -85,7 +85,7 @@ test('cor da tinta: a palavra e a tinta são cores diferentes e a tinta está en
 test('validação: toques, sinal, segura, bolinhas, tinta e genius', () => {
   // Dedo Nervoso
   assert.deepEqual(validarResultado('dedo', {}, { toques: 42 }), { toques: 42 });
-  assert.deepEqual(validarResultado('dedo', {}, { toques: MAX_TOQUES + 50 }), { toques: MAX_TOQUES }, 'muito toque vira o teto, não é recusado');
+  assert.deepEqual(validarResultado('dedo', {}, { toques: 500 }), { toques: 500 }, 'sem limite de toques');
   assert.equal(validarResultado('dedo', {}, { toques: -1 }), null);
   assert.equal(validarResultado('dedo', {}, { toques: 2.5 }), null);
   assert.equal(validarResultado('dedo', {}, { toques: 'abc' }), null);
@@ -461,5 +461,15 @@ test('falas novas do Zé existem para todos os mini-games e resultados', () => {
   for (const g of ['relampagoAviso', 'relampagoDedo', 'relampagoSinal', 'relampagoSegura', ...ALVOS_SEGURA_S.map((n) => `relampagoSeguraTempo${n}`), 'relampagoBolinhas', 'relampagoTinta', 'relampagoGenius',
     'relampagoGanhou', 'relampagoEmpate', 'relampagoNinguem']) {
     assert.ok(chaves.has(`f/${g}-1`), g);
+  }
+});
+
+test('genius relâmpago: toda sequência traz as quatro cores', () => {
+  for (let semente = 1; semente <= 500; semente += 1) {
+    let s = semente;
+    const rng = () => { s = (s * 16807) % 2147483647; return s / 2147483647; };
+    const d = criarRelampago('genius', rng);
+    assert.equal(d.sequencia.length, TAMANHO_GENIUS);
+    for (let cor = 0; cor < 4; cor += 1) assert.ok(d.sequencia.includes(cor), `semente ${semente}: faltou a cor ${cor}`);
   }
 });

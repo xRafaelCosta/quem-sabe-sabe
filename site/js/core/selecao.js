@@ -9,6 +9,7 @@ import { PARES_IMPOSTOR } from '../../dados/impostor.js';
 import { idDoPar } from './impostor.js';
 import { PERGUNTAS_QE } from '../../dados/quemescreveu.js';
 import { idDaPerguntaQE } from './quemescreveu.js';
+import { montarRodadaDeCenas } from './cenas.js';
 
 // Raciocínio: lógica e estimativa ("quem chega mais perto") aparecem o dobro das outras
 const CICLO_RACIOCINIO = ['logica', 'estimativa', 'conta', 'logica', 'ordenar', 'estimativa', 'memoria'];
@@ -79,6 +80,9 @@ export function pesosDificuldade(tipoRodada, progresso = 0) {
   const f = Math.min(Math.max(progresso, 0), 1);
   return { facil: 0.3 - 0.1 * f, media: 0.4, dificil: 0.3 + 0.1 * f };
 }
+
+/** Jogo da Memória: a imagem que já apareceu na rodada volta com pergunta média ou difícil. */
+const PESOS_IMAGEM_REPETIDA = { facil: 0, media: 0.4, dificil: 0.6 };
 
 /** Sorteia a dificuldade pelos pesos e fica só com as perguntas dela (se não houver, todas). */
 function naDificuldade(lista, pesos, rng) {
@@ -286,6 +290,17 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
     if (r.tipo === 'antesdepois') {
       const pares = escolherAntesDepois(n, paresAntesDepois(banco), categorias, historico, usadasAgora, rng);
       return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: idx === config.rodadas.length - 1, perguntas: pares };
+    }
+    // Jogo da Memória: a imagem que volta traz uma pergunta mais difícil (todos já a viram)
+    if (r.tipo === 'jogodamemoria') {
+      const perguntas = montarRodadaDeCenas(n, porTipo.get('cena') ?? [], {
+        historico, usadasAgora, rng,
+        escolher: (lista, repetida, k) => {
+          const progresso = (idx + k / n) / Math.max(1, config.rodadas.length);
+          return sortear(naDificuldade(lista, repetida ? PESOS_IMAGEM_REPETIDA : pesosDificuldade(r.tipo, progresso), rng), rng);
+        },
+      });
+      return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: idx === config.rodadas.length - 1, perguntas };
     }
     if (r.tipo === 'raciocinio') {
       tipos = [];

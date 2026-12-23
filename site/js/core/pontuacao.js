@@ -10,8 +10,8 @@ export const PONTOS = {
   rapidez: [100, 50, 0],
   sequencia: 100,
   pistas: [750, 500, 250],
-  vfBase: 250,
-  vfMultiplicadorMax: 3,
+  // V ou F e Antes ou Depois (5 a 6 s, chute de 50%): 1º acerto, 2º seguido, 3º seguido em diante
+  vfSequencia: [50, 100, 250],
   // Estimativa: errou até 5% / 15% / 30% / menos da metade
   estimativaFaixas: [[0.05, 750], [0.15, 500], [0.3, 250], [0.5, 100]],
   estimativaMaisPerto: 250,
@@ -50,12 +50,15 @@ export const PONTOS = {
   dueloSurpresa: 500, // quem acertar primeiro no duelo
   palpiteDuelo: 500, // quem votou em quem ganhou o duelo
   emojiRelampago: 500, // Emoji Relâmpago: o primeiro acerto
-  ouro: 750, // Frase de Ouro: a frase vale o máximo do V ou F, sem depender da sequência
+  ouro: 500, // Frase de Ouro: prêmio fixo da frase especial, sem depender da sequência
   // Vem pro X1: quem vence o duelo (melhor de 3)
   x1: 500,
+  palpiteX1: 250, // quem votou, antes do duelo, em quem venceu a melhor de 3
   // Code BOOM: cada um que descobrir um código; quem sobrar com o código inteiro
   boomDestruir: 250,
   boomSobrevivente: 750,
+  // Time contra Time: cada um do time vencedor (no empate, os dois times)
+  times: 500,
   // Genius (rodada): cada volta sobrevivida rende pouco; o último de pé (ou os que empatam no fim) leva o bônus
   geniusVolta: 50,
   geniusUltimo: 750,
@@ -158,10 +161,10 @@ export function pontosPistas(pistaIdx) {
   return PONTOS.pistas[pistaIdx] ?? 0;
 }
 
-/** V ou F: acertos seguidos multiplicam (250, 500, 750). */
+/** V ou F e Antes ou Depois: acertos seguidos valem mais (50, 100, 250; para no 250). */
 export function pontosVF(sequenciaVF) {
-  const mult = Math.min(Math.max(sequenciaVF, 1), PONTOS.vfMultiplicadorMax);
-  return PONTOS.vfBase * mult;
+  const i = Math.min(Math.max(sequenciaVF, 1), PONTOS.vfSequencia.length) - 1;
+  return PONTOS.vfSequencia[i];
 }
 
 export function erroRelativo(palpite, resposta) {

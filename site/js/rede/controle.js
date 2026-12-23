@@ -2,10 +2,13 @@
 // (tela bloqueada, troca de Wi-Fi, TV recarregada).
 /* global Peer */
 import { PREFIXO_SALA } from './sala.js';
+import { configRede, prepararRede } from './ice.js';
 import { aparelho } from '../comum/aparelho.js';
 
 const PING_MS = 2500;
 const SEM_RESPOSTA_MS = 7000;
+const SERVIDOR_MS = 10000;
+const LIGACAO_MS = 12000;
 
 /** Id fixo do aparelho (para reconectar). `sufixo` separa jogadores no mesmo navegador em testes. */
 export function idDoAparelho(sufixo = '') {
@@ -24,7 +27,7 @@ export function idDoAparelho(sufixo = '') {
 
 /**
  * @param {string} codigo  código da sala (4 letras)
- * @param {{id:string, nome:()=>string, aoVista:(v:object)=>void, aoStatus:(s:'conectando'|'conectado'|'sem-sala'|'recusado', detalhe?:string)=>void}} h
+ * @param {{id:string, nome:()=>string, aoVista:(v:object)=>void, aoStatus:(s:'conectando'|'conectado'|'sem-sala'|'sem-servidor'|'sem-caminho'|'recusado', detalhe?:string)=>void}} h
  */
 export function conectar(codigo, h) {
   let peer = null;
@@ -33,6 +36,14 @@ export function conectar(codigo, h) {
   let encerrado = false;
   let tentativa = 0;
   let timerReconexao = null;
+  let falhou = false; // já avisou o motivo: a nova tentativa não apaga o aviso
+
+  const ligado = () => Boolean(conn && conn.open);
+  function avisarFalha(s) {
+    if (encerrado || ligado()) return;
+    falhou = true;
+    h.aoStatus(s);
+  }
 
   function agendarReconexao() {
     if (encerrado || timerReconexao) return;
@@ -43,20 +54,38 @@ export function conectar(codigo, h) {
 
   function abrir() {
     if (encerrado) return;
-    h.aoStatus('conectando');
+    // só o servidor de salas caiu: a conversa com a TV é direta e segue valendo
+    if (!ligado() && !falhou) h.aoStatus('conectando');
     if (!peer || peer.destroyed) {
-      peer = new Peer({ debug: 0 });
-      peer.on('open', ligar);
-      peer.on('error', (e) => {
-        if (e.type === 'peer-unavailable') h.aoStatus('sem-sala');
+      const p = new Peer({ debug: 0, config: configRede });
+      peer = p;
+      p.on('open', () => { if (p === peer && !ligado()) ligar(); });
+      p.on('error', (e) => {
+        if (p !== peer) return;
+        avisarFalha(e.type === 'peer-unavailable' ? 'sem-sala' : 'sem-servidor');
         agendarReconexao();
       });
-      peer.on('disconnected', () => { if (!peer.destroyed) peer.reconnect(); });
+      p.on('disconnected', () => { if (p === peer) agendarReconexao(); });
+      vigiarServidor(p);
     } else if (peer.open) {
-      ligar();
+      if (!ligado()) ligar();
     } else if (peer.disconnected) {
       peer.reconnect();
+      vigiarServidor(peer);
+    } else if (!ligado()) {
+      vigiarServidor(peer); // ainda chamando o servidor: espera mais um pouco e recomeça
     }
+  }
+
+  // Wi-Fi que segura a ligação com o servidor sem dar erro: larga e começa de novo
+  function vigiarServidor(p) {
+    setTimeout(() => {
+      if (encerrado || p !== peer || p.open || p.destroyed || p.disconnected || ligado()) return;
+      peer = null;
+      p.destroy();
+      avisarFalha('sem-servidor');
+      agendarReconexao();
+    }, SERVIDOR_MS);
   }
 
   function ligar() {
@@ -65,10 +94,12 @@ export function conectar(codigo, h) {
     conn = c;
     // conexão que nunca abre (rede travada no meio do caminho): desiste e tenta de novo
     setTimeout(() => {
-      if (c === conn && !c.open) { try { c.close(); } catch { /* ignora */ } conn = null; agendarReconexao(); }
-    }, 12000);
+      if (c === conn && !c.open) semCaminho(c);
+    }, LIGACAO_MS);
     c.on('open', () => {
+      if (c !== conn) return;
       tentativa = 0;
+      falhou = false;
       ultimoPong = Date.now();
       c.send({ t: 'ola', id: h.id, nome: h.nome(), aparelho: aparelho() });
       h.aoStatus('conectado');
@@ -85,7 +116,16 @@ export function conectar(codigo, h) {
       else if (msg.t === 'recusado') { encerrado = true; h.aoStatus('recusado', msg.motivo); }
     });
     c.on('close', () => { if (c === conn) { conn = null; agendarReconexao(); } });
-    c.on('error', () => { if (c === conn) { conn = null; agendarReconexao(); } });
+    c.on('error', () => { if (c === conn) { if (c.open) { conn = null; agendarReconexao(); } else semCaminho(c); } });
+  }
+
+  // a TV respondeu ao convite, mas a rede não deixa os dois aparelhos se falarem
+  function semCaminho(c) {
+    const tvRespondeu = Boolean(c.peerConnection?.remoteDescription);
+    conn = null;
+    try { c.close(); } catch { /* ignora */ }
+    if (tvRespondeu) avisarFalha('sem-caminho');
+    agendarReconexao();
   }
 
   const batimento = setInterval(() => {
@@ -96,9 +136,10 @@ export function conectar(codigo, h) {
   }, PING_MS);
 
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'visible' && !(conn && conn.open)) { tentativa = 0; abrir(); }
+    if (document.visibilityState === 'visible' && !ligado()) { tentativa = 0; abrir(); }
   });
 
+  prepararRede(); // sem esperar: se a primeira ligação falhar, a próxima já tem a retransmissão
   abrir();
 
   return {

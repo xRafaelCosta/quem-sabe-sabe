@@ -308,6 +308,12 @@ const EFEITOS = {
     nota(hz(midi('E5')), t + 0.5, 0.2, { tipo: 'square', vol: 0.1 });
     nota(hz(midi('A5')), t + 0.72, 0.4, { tipo: 'sine', vol: 0.2, deslize: hz(midi('D6')) });
   },
+  'jingle-times': (t) => {
+    [0, 0.14, 0.28].forEach((x) => bumbo(t + x, canalEfeitos, 0.8));
+    arpejo(['C4', 'E4', 'G4'], t + 0.4, 0.08, { tipo: 'square', vol: 0.11 });
+    arpejo(['F4', 'A4', 'C5'], t + 0.68, 0.08, { tipo: 'sawtooth', vol: 0.11 });
+    nota(hz(midi('G5')), t + 0.98, 0.5, { tipo: 'triangle', vol: 0.22 });
+  },
   'jingle-x1': (t) => {
     [0, 0.18, 0.36].forEach((x) => bumbo(t + x, canalEfeitos, 0.9));
     arpejo(['D4', 'F4', 'A4', 'D5'], t + 0.55, 0.08, { tipo: 'sawtooth', vol: 0.13 });
@@ -353,6 +359,12 @@ const EFEITOS = {
     chiado(t + 0.12, 0.04, { vol: 0.22, freq: 3000 });
     arpejo(['D5', 'F#5', 'A5', 'D6'], t + 0.3, 0.08, { tipo: 'sine', vol: 0.22 });
     bumbo(t + 0.75, canalEfeitos, 0.6);
+  },
+  'jingle-jogodamemoria': (t) => {
+    // a melodia toca e volta mais baixinho, como uma lembrança
+    arpejo(['E5', 'G5', 'C6', 'B5'], t, 0.1, { tipo: 'triangle', vol: 0.24 });
+    arpejo(['E5', 'G5', 'C6', 'B5'], t + 0.55, 0.1, { tipo: 'sine', vol: 0.1 });
+    nota(hz(midi('E6')), t + 1, 0.45, { tipo: 'sine', vol: 0.16 });
   },
   'jingle-rabisco': (t) => {
     [0, 0.12, 0.24].forEach((x, i) => nota(hz(midi(['G5', 'A5', 'B5'][i])), t + x, 0.08, { tipo: 'square', vol: 0.1 }));
@@ -719,6 +731,7 @@ export function voz(chave, texto) {
   audio.play().catch(() => audio.dispatchEvent(new Event('error')));
   return {
     fim,
+    posicao: () => audio.currentTime, // parada no mesmo ponto = o áudio não está chegando
     pausar: () => audio.pause(),
     continuar: () => { if (audio.paused && !audio.ended) audio.play().catch(() => {}); },
     parar: () => { audio.pause(); audio.dispatchEvent(new Event('ended')); },

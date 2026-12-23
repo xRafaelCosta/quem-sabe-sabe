@@ -142,6 +142,16 @@ export const QUADROS = {
     slogan: 'Aposte no tema, aposte na pergunta. Acertou, divide o pote!',
     cores: ['#06301a', '#22c55e', '#facc15'], musica: 'misterio', cenario: 'podio',
   },
+  times: {
+    nome: 'Time contra Time', linhas: ['Time contra', 'Time'], icone: 'bandeiras',
+    slogan: 'O time que acertar mais leva o bônus!',
+    cores: ['#0b1b4d', '#4da3ff', '#ff9a3d'], musica: 'pensando', cenario: 'multipla',
+  },
+  jogodamemoria: {
+    nome: 'Jogo da Memória', linhas: ['Jogo da', 'Memória'], icone: 'olho',
+    slogan: 'Cinco segundos para decorar a imagem. Depois, a pergunta!',
+    cores: ['#0a3a5c', '#3ddc97', '#ffd23f'], musica: 'misterio', cenario: 'raciocinio',
+  },
   relampago: {
     nome: 'Mini-game Relâmpago', linhas: ['Mini-game', 'Relâmpago'], icone: 'raio',
     slogan: 'Uns 20 segundinhos e 250 pontos para quem ganhar!',
@@ -251,6 +261,11 @@ const ICONES = {
   balaoescrita: html`<svg viewBox="0 0 100 100"><path d="M10 12 H90 A6 6 0 0 1 96 18 V66 A6 6 0 0 1 90 72 H46 L24 92 V72 H10 A6 6 0 0 1 4 66 V18 A6 6 0 0 1 10 12 Z" />
     <path d="M20 32 H80 M20 46 H64" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".85" />
     <text x="76" y="62" text-anchor="middle" font-size="26" font-weight="900" fill="#fff">?</text></svg>`,
+  bandeiras: html`<svg viewBox="0 0 100 100"><path d="M46 96 L14 14" stroke="#fff" stroke-width="7" stroke-linecap="round" /><path d="M54 96 L86 14" stroke="#fff" stroke-width="7" stroke-linecap="round" />
+    <path d="M13 12 C24 2 32 16 46 6 L58 38 C44 48 36 34 25 44 Z" fill="#2f80ff" /><path d="M87 12 C76 2 68 16 54 6 L42 38 C56 48 64 34 75 44 Z" fill="#ff8a1f" /></svg>`,
+  olho: html`<svg viewBox="0 0 100 100"><path d="M4 54 C20 28 36 18 50 18 C64 18 80 28 96 54 C80 80 64 90 50 90 C36 90 20 80 4 54 Z" />
+    <circle cx="50" cy="54" r="24" fill="#fff" /><circle cx="50" cy="54" r="14" /><circle cx="57" cy="47" r="5" fill="#fff" />
+    <path d="M18 24 L10 13 M50 10 V0 M82 24 L90 13" stroke="currentColor" stroke-width="7" stroke-linecap="round" /></svg>`,
   trofeu: html`<svg viewBox="0 0 100 100"><path d="M27 8 H73 V30 C73 48 63 58 50 60 C37 58 27 48 27 30 Z" />
     <path d="M28 15 H12 C12 33 20 40 31 43 M72 15 H88 C88 33 80 40 69 43" fill="none" stroke="currentColor" stroke-width="7" />
     <rect x="44" y="59" width="12" height="17" /><rect x="31" y="75" width="38" height="10" rx="3" /><rect x="24" y="87" width="52" height="10" rx="3" /></svg>`,

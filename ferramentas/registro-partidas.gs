@@ -9,6 +9,13 @@
 //     Executar como: Eu. Quem pode acessar: Qualquer pessoa. Implantar.
 //  5. Copie o endereço que termina em /exec e cole em site/js/comum/registro.js (URL_REGISTRO).
 //
+// Retransmissão (para celulares que o Wi-Fi não deixa falar direto com a TV):
+//  1. Em dash.cloudflare.com, crie uma chave em Realtime > TURN (grátis até 1.000 GB por mês).
+//  2. No Apps Script: Configurações do projeto > Propriedades do script. Crie TURN_ID (o id da chave)
+//     e TURN_SEGREDO (o token dela). Nunca escreva o token no código nem no repositório.
+//  3. Execute a função "testarRede" uma vez e autorize. Ela deve escrever "retransmissão ligada".
+//  4. Implantar > Gerenciar implantações > editar > Nova versão (o endereço continua o mesmo).
+//
 // Abas: "Partidas" (uma linha por partida), "Jogadores" (uma linha por pessoa em cada partida)
 // e "Resumo" (contas prontas). A mesma partida manda várias atualizações: a linha é reescrita.
 
@@ -76,6 +83,7 @@ function doPost(e) {
  */
 function doGet(e) {
   const saida = (o) => ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
+  if (e && e.parameter && e.parameter.rede) return saida({ iceServers: servidoresRede() });
   try {
     const nomes = new Set(String((e && e.parameter && e.parameter.nomes) || '').toLowerCase().split('|')
       .map((n) => n.trim()).filter(Boolean).slice(0, 16));
@@ -99,6 +107,32 @@ function doGet(e) {
   } catch (err) {
     return saida({ ids: [] });
   }
+}
+
+/** Servidores com senha temporária (24 h), guardados por 6 h. Sem chave configurada: []. */
+function servidoresRede() {
+  try {
+    const cache = CacheService.getScriptCache();
+    const pronto = cache.get('rede');
+    if (pronto) return JSON.parse(pronto);
+    const p = PropertiesService.getScriptProperties();
+    const id = p.getProperty('TURN_ID');
+    const segredo = p.getProperty('TURN_SEGREDO');
+    if (!id || !segredo) return [];
+    const r = UrlFetchApp.fetch(`https://rtc.live.cloudflare.com/v1/turn/keys/${id}/credentials/generate-ice-servers`, {
+      method: 'post', contentType: 'application/json', headers: { Authorization: `Bearer ${segredo}` },
+      payload: JSON.stringify({ ttl: 86400 }), muteHttpExceptions: true,
+    });
+    const lista = [].concat(JSON.parse(r.getContentText()).iceServers || []);
+    if (lista.length) cache.put('rede', JSON.stringify(lista), 21600);
+    return lista;
+  } catch (err) {
+    return [];
+  }
+}
+
+function testarRede() {
+  Logger.log(servidoresRede().length ? 'retransmissão ligada' : 'sem retransmissão: confira TURN_ID e TURN_SEGREDO');
 }
 
 /** Rodar uma vez pelo editor: cria as abas e o Resumo com as contas. */

@@ -35,7 +35,8 @@ cenário ou apresentador real**: tudo é original.
   celular mostra o que a TV mostra: pergunta, alternativas no próprio botão, sequência da
   memória, pistas do duelo, resposta certa com a curiosidade, placar e pódio. Dá para trocar
   a qualquer hora pelo botão 📺/📱 no topo. A conexão passa pela internet (PeerJS, com
-  servidor de retransmissão quando a rede bloqueia a ligação direta).
+  servidor de retransmissão quando a rede bloqueia a ligação direta, se ele estiver ligado:
+  ver `ferramentas/registro-partidas.gs`).
 - Ponto = acerto + **velocidade**. O cronômetro começa **depois que o apresentador termina
   de ler**.
 - Na revelação, a TV mostra **o que cada jogador respondeu** ao lado da resposta certa.
@@ -88,6 +89,8 @@ cenário ou apresentador real**: tudo é original.
 | **Genius** | Sem perguntas: a TV acende uma sequência de 4 cores (3 na 1ª volta, mais uma a cada volta) e **todos repetem ao mesmo tempo** no celular. Errou ou não respondeu, sai (continua assistindo). Cada volta sobrevivida vale **+50**; o último de pé leva **+750**, e se os que restam errarem na mesma volta **empatam e todos levam o bônus**. Limite de voltas configurável (5 a 25; padrão 12). Precisa de 2 jogadores ou mais. Detalhes na seção "Genius (rodada)" no fim. |
 | **Jogo do Impostor** | Todos recebem no celular a mesma palavra secreta; um impostor sorteado (só ele sabe) recebe apenas o tema. Duas voltas: cada um escreve **uma** palavra ligada à secreta (nunca ela nem algo que a contenha); as palavras aparecem na TV com o nome de quem escreveu. Depois todos votam em quem é o impostor. Impostor **não descoberto** leva **+1000**; quem votou nele leva **+500**; descoberto não ganha nada ("pegou, perdeu"). Precisa de **4 jogadores ou mais**. Detalhes na seção "Jogo do Impostor (rodada)" no fim. |
 | **Quem Escreveu?** | A TV faz uma pergunta pessoal e todos respondem escondido no celular (texto curto). As respostas aparecem **uma a uma**, embaralhadas e sem nome, e todos escolhem no celular quem escreveu (não vale votar em si; o autor não vota na dele). **Os autores só são revelados depois de todas as respostas votadas** (assim ninguém acerta as últimas por eliminação). Acertou o autor: **+250**. O autor leva **+150** por cada pessoa que chutou outra. Precisa de **3 jogadores ou mais**. Detalhes na seção "Quem Escreveu? (rodada)" no fim. |
+| **Time contra Time** | O jogo **sorteia dois times**, Azul e Laranja (com número ímpar, um fica com uma pessoa a mais; quem dirige pode **sortear de novo** só antes da 1ª pergunta). Todos respondem às mesmas perguntas de múltipla escolha (5, de 3 a 10) e ganham os próprios pontos. No fim, o time com o maior **aproveitamento** (acertos ÷ respostas possíveis) leva **+500 para cada jogador conectado** (dobra na última rodada). Empate paga os dois times; se ninguém acertou nada, ninguém leva. Quem cai continua no time e as perguntas que perdeu não contam; se um time inteiro cair, a rodada acaba depois da pergunta atual, sem bônus. Sem mini-games dentro da rodada. Precisa de **4 jogadores ou mais**. |
+| **Jogo da Memória** | A TV mostra uma **imagem por 5 s**, ela some e só então aparece uma pergunta sobre ela, com 4 alternativas (15 s; pontua como a múltipla escolha). São 6 perguntas (2 a 15) sobre 4 imagens: **a mesma imagem pode voltar** com outra pergunta, mais difícil, e nunca duas vezes seguidas. Na revelação a imagem volta com um **anel em volta da resposta**. Quem está perto olha para a TV; no "Estou longe" a imagem aparece no celular pelos mesmos 5 s. A pergunta e as alternativas só vão para o celular depois que a imagem some, e pausar esconde a imagem. |
 | **Rabisco** | Cada um desenha uma vez (a rodada tem uma vez por pessoa). Quem desenha vê a palavra no celular e desenha com o dedo (cores, espessuras, desfazer, limpar; pode trocar a palavra uma vez). Os outros chutam no celular quantas vezes quiserem (70 s); o chute errado passa na TV. Na metade do tempo aparece a primeira letra. Acertar vale 500, 250 ou 100, conforme o terço do tempo; quem desenhou ganha +250 por acerto. Quem joga longe da TV vê o desenho no celular. Precisa de 2 jogadores ou mais. |
 
 **Partidas prontas** (Rápida, Normal, Festa, Longa) fixam só o número de rodadas; os quadros
@@ -95,9 +98,8 @@ são sorteados, sem repetir, a cada escolha. Com menos de 3 jogadores, Fuja da M
 é Mais Provável? e Lorota são trocados por outros quadros ao começar. A Partida Rápida não
 sorteia Lorota nem Rabisco, que são mais demorados.
 
-**Partida "Onde Fica Isso?"** (botão 📷 na escolha da partida): três rodadas de Onde Fica
-Isso? com 6 fotos cada (a última vale dobro), fixas, para qualquer número de jogadores. A
-rodada também entra no sorteio das outras partidas prontas e no Personalizar.
+**Onde Fica Isso?** não tem partida própria no menu: é uma rodada como as outras, que entra
+no sorteio das partidas prontas e no Personalizar (6 fotos por padrão).
 
 **Fotos**: só imagens livres do Wikimedia Commons (domínio público, CC0, CC BY, CC BY-SA ou
 Arte Livre), escolhidas por `ferramentas/buscar-fotos.mjs` a partir de
@@ -108,6 +110,15 @@ WebP em Full HD (até 1920×1080, ou o tamanho original se for menor) para a TV 
 não depende do Commons. A TV já pede as próximas fotos antes de mostrar. Cada foto aparece com o
 crédito "Foto: autor · licença · Wikimedia Commons"; a lista completa fica em
 `docs/CREDITOS-FOTOS.md`. Se uma foto não carregar, a TV avisa e a pergunta segue.
+
+### Imagens do Jogo da Memória
+
+São **42 imagens** (14 cenários, 3 versões de cada) e **515 perguntas**, todas criadas para o jogo por
+`ferramentas/gerar-cenas.mjs`: ele sorteia os objetos, as cores e as quantidades de cada cenário,
+desenha a imagem e escreve as perguntas a partir do que desenhou, então a resposta sempre bate com a
+imagem. Ficam em `site/img/memoria/` (WebP grande para a TV e pequeno para o celular). Os
+desenhos prontos são do Fluent Emoji, da Microsoft (licença MIT; ver `docs/CREDITOS-IMAGENS.md`). Rodar o gerador
+de novo pode mudar textos de perguntas: nesse caso, apagar os áudios `me-gerais-*` e gravar outra vez.
 
 ### Mini-games (surpresas dentro das rodadas)
 
@@ -122,7 +133,7 @@ crédito "Foto: autor · licença · Wikimedia Commons"; a lista completa fica e
 | **Escudo** | Quem acertar primeiro ganha um escudo: na próxima vez que ia perder pontos (Campainha, Balão, Ladrão ou Aposta), não perde. |
 | **Duelo Surpresa** | Com 4 ou mais jogadores e sem rodada Na Berlinda. Só dois sorteados respondem; quem acertar primeiro leva **500**. Os outros palpitam no celular em quem ganha: palpite certo vale **500**. |
 | **Coringa do Lanterna** | Uma vez por partida, perto do meio: antes da pergunta, o **último colocado** escolhe entre 3 temas e a pergunta passa a ser desse tema. |
-| **Frase de Ouro** | Em toda rodada de Verdadeiro ou Falso, uma frase (da 4ª em diante) vale **750**, sem depender da sequência. |
+| **Frase de Ouro** | Em toda rodada de Verdadeiro ou Falso, uma frase (da 4ª em diante) vale **500** fixos, sem depender da sequência (era 750 até 23/12/2026). |
 | **Emoji Relâmpago** | Em metade das partidas com Emojinário, uma charada vira corrida: o primeiro acerto encerra e leva **500**. |
 
 No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game, nunca a primeira, e só um por pergunta. Tudo dobra na última rodada. O desempate nunca tem mini-game.
@@ -134,8 +145,8 @@ No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game
   vale **500**; a rapidez é só um bônus pequeno: **+100** no 1º terço do tempo, **+50** no 2º.
   Estimativa por faixas (errou até 5%: 750; 15%: 500; 30%: 250; menos da metade: 100) e +250
   para quem chegou mais perto. Pensou Igual: 250 ou 500 conforme quantos escreveram igual.
-  Três Pistas: 750, 500 ou 250. Verdadeiro ou Falso e Antes ou Depois: 250, 500 e 750 com
-  acertos seguidos (para no 750). Aposta: 250, 500, 750 ou 1000; acertou ganha o que apostou.
+  Três Pistas: 750, 500 ou 250. Verdadeiro ou Falso e Antes ou Depois: 50, 100 e 250 com
+  acertos seguidos (para no 250 e recomeça a cada rodada; mudou em 23/12/2026, antes era 250, 500 e 750). Aposta: 250, 500, 750 ou 1000; acertou ganha o que apostou.
   Prêmios únicos: Campainha 500, Berlinda 500, X1 500, Code BOOM 250 por código e 750 para
   quem sobrar, Quem acertar primeiro leva 500.
 - **Erro não tira ponto**, com exceções combinadas: na **Aposta** quem erra perde o que
@@ -277,7 +288,7 @@ No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game
 
 - **Pergunta e alternativas no celular para todos**, perto ou longe da TV: o cartão com o tema
   e o enunciado aparece já na leitura, e os botões de resposta trazem o texto da alternativa.
-  Exceções que continuam valendo: Às Cegas (texto escondido na hora certa) e Sumindo.
+  Exceções que continuam valendo: Às Cegas (texto escondido na hora certa), Sumindo e Jogo da Memória (a pergunta só chega depois que a imagem some).
 - **Voz do Zé no celular de quem está longe**: a TV manda junto da vista qual fala está
   tocando (`tv.voz = {chave, texto, k}`); o celular toca o mesmo mp3 (ou a voz do sistema, se a
   fala não tiver áudio gravado). O primeiro toque na tela destrava o áudio; botão 🔊/🔇 no topo.

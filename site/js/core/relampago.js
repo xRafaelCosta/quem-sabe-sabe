@@ -28,7 +28,6 @@ export const INFO_RELAMPAGO = {
 
 // ------------------------------------------------------------ limites e tempos
 
-export const MAX_TOQUES = 300; // 30 por segundo (vários dedos juntos): passou disso, vale o teto, nunca recusa
 export const MIN_REACAO_MS = 90; // menos que isso, chutou antes do sinal
 /** Segura o Tempo: o tempo a acertar é sorteado a cada vez, em segundos inteiros. */
 export const ALVOS_SEGURA_S = [3, 4, 5, 6, 7, 8, 9];
@@ -95,6 +94,23 @@ export function espalharBolinhas(n, rng) {
   return pontos;
 }
 
+/**
+ * Sequência do Genius Relâmpago: sorteada, mas com as quatro cores pelo menos uma vez (sem isso,
+ * uma cor ficava de fora em cerca de 4 de cada 10 sequências e parecia defeito).
+ */
+export function sequenciaGeniusRelampago(rng, tamanho = TAMANHO_GENIUS) {
+  const sequencia = [];
+  for (let i = 0; i < tamanho; i += 1) sequencia.push(Math.floor(rng() * 4));
+  const posicoes = embaralhar(sequencia.map((_, i) => i), rng);
+  for (let cor = 0; cor < 4; cor += 1) {
+    if (sequencia.includes(cor)) continue;
+    // põe a cor que faltou no lugar de uma que se repete (nunca tira a única de outra cor)
+    const pos = posicoes.find((i) => sequencia.filter((c) => c === sequencia[i]).length > 1);
+    sequencia[pos] = cor;
+  }
+  return sequencia;
+}
+
 /** O que é sorteado no começo do mini-game (vai para a TV e, o que couber, para os celulares). */
 export function criarRelampago(tipo, rng) {
   switch (tipo) {
@@ -113,8 +129,7 @@ export function criarRelampago(tipo, rng) {
       return { palavra, tinta, opcoes: embaralhar([palavra, tinta, ...outras], rng), jogarMs: 7000 };
     }
     case 'genius': {
-      const sequencia = [];
-      for (let i = 0; i < TAMANHO_GENIUS; i += 1) sequencia.push(Math.floor(rng() * 4));
+      const sequencia = sequenciaGeniusRelampago(rng);
       return { sequencia, passoMs: PASSO_GENIUS_MS, mostrarMs: INICIO_GENIUS_MS + TAMANHO_GENIUS * PASSO_GENIUS_MS + 300, jogarMs: 14000 };
     }
     default: return {};
@@ -151,7 +166,7 @@ export function validarResultado(tipo, dados, bruto, decorridoMs = Infinity) {
     case 'dedo': {
       if (!inteiro(bruto.toques)) return null;
       const n = Number(bruto.toques);
-      return n >= 0 ? { toques: Math.min(n, MAX_TOQUES) } : null;
+      return n >= 0 ? { toques: n } : null;
     }
     case 'sinal': {
       if (bruto.queimou) return { queimou: true };

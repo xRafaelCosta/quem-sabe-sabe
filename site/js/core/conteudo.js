@@ -4,7 +4,7 @@
 /** Tipos de pergunta guardados no banco (arquivos em site/dados/perguntas/). */
 export const TIPOS_BANCO = [
   'multipla', 'vf', 'pistas', 'ordenar', 'estimativa', 'logica', 'pensou', 'bomba',
-  'emoji', 'maioria', 'ditado', 'provavel', 'lorota', 'local', 'rabisco', 'foto',
+  'emoji', 'maioria', 'ditado', 'provavel', 'lorota', 'local', 'rabisco', 'foto', 'cena',
 ];
 
 /** Onde Fica Isso?: o que a foto mostra (para equilibrar o sorteio e conferir o banco). */
@@ -48,6 +48,10 @@ export const RODADAS = {
   quemescreveu: { nome: 'Quem Escreveu?', tipos: [] },
   // Cassino: pote com duas rodadas de apostas (o tema, depois a pergunta sem as alternativas); usa a múltipla escolha
   cassino: { nome: 'Cassino', tipos: ['multipla'] },
+  // Time contra Time: dois times sorteados; o de maior aproveitamento leva o bônus para todos os seus
+  times: { nome: 'Time contra Time', tipos: ['multipla'] },
+  // Jogo da Memória: uma imagem por alguns segundos e, depois que ela some, uma pergunta sobre ela
+  jogodamemoria: { nome: 'Jogo da Memória', tipos: ['cena'] },
 };
 
 /**
@@ -146,5 +150,5 @@ export const MAPAS = {
 /** Prefixo do id por tipo: id = `${prefixo}-${categoria}-${nnn}`. */
 export const PREFIXO_ID = {
   multipla: 'mc', vf: 'vf', pistas: 'tp', ordenar: 'or', estimativa: 'es', logica: 'lg', pensou: 'pi', bomba: 'bb',
-  emoji: 'em', maioria: 'fm', ditado: 'cd', provavel: 'qp', lorota: 'lo', local: 'of', rabisco: 'rb', foto: 'fo',
+  emoji: 'em', maioria: 'fm', ditado: 'cd', provavel: 'qp', lorota: 'lo', local: 'of', rabisco: 'rb', foto: 'fo', cena: 'me',
 };

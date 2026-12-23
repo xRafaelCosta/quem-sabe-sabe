@@ -6,7 +6,10 @@ import { CATEGORIAS, TEMAS } from './conteudo.js';
 import { CHANCES_EMOJI } from './config.js';
 import { corTinta, textoSegundos } from './relampago.js';
 import { PASSO_GENIUS_MS } from './genius.js';
+import { TIMES, textosAproveitamento } from './times.js';
+import { imagemDaCena } from './cenas.js';
 import { VALORES_CASSINO, FASES_CASSINO } from './cassino.js';
+import { PONTOS } from './pontuacao.js';
 
 /** O texto que a TV mostra como pergunta (quem joga de longe lê no celular). */
 function textoNaTela(q) {
@@ -41,7 +44,7 @@ function controles(p, id, agora) {
     restanteMs: p.prazo != null ? Math.max(0, p.prazo - agora) : null,
     // para quem joga longe da TV: o que está escrito na tela (nunca a resposta certa)
     texto: textoNaTela(q),
-    categoria: CATEGORIAS[q.categoria] ?? null,
+    categoria: q.cena ? null : CATEGORIAS[q.categoria] ?? null, // Jogo da Memória: o tema não ajuda em nada
     primeiroLeva: Boolean(q.primeiroLeva) && !p.desempate,
     ouro: Boolean(q.ouro) && q.tipo === 'vf',
     mini: vistaMini(p, id, agora),
@@ -52,6 +55,16 @@ function controles(p, id, agora) {
   if (c.mini?.tipo === 'cegas' && p.fase !== 'revelando') {
     if (c.mini.etapa === 'alternativas') c.texto = null;
     else c.alternativas = c.alternativas.map(() => '');
+  }
+  // Jogo da Memória: a pergunta e as alternativas só vão depois que a imagem some; a imagem
+  // mesmo só vai para quem joga longe (perto da TV todos olham para a TV)
+  if (q.cena && p.imagem) {
+    const longe = Boolean(p.jogador(id)?.longe);
+    c.imagem = { ...p.imagem, src: longe && p.imagem.etapa === 'mostrando' ? imagemDaCena(q).cel : null };
+    if (p.fase === 'lendo' && p.imagem.etapa !== 'depois') {
+      c.texto = null;
+      c.alternativas = null;
+    }
   }
   if (q.tipo === 'provavel') {
     c.candidatos = (p.candidatos ?? []).map((x) => ({ nome: p.jogador(x).nome, personagem: p.jogador(x).personagem, eu: x === id }));
@@ -157,6 +170,10 @@ export function vistaCelular(p, id, agora = 0) {
       dobro: p.rodada.dobro,
     };
   }
+  // Jogo da Memória: quem joga longe baixa antes as imagens da rodada (o tempo de olhar é curto)
+  if (p.rodada?.tipo === 'jogodamemoria' && !p.desempate && j.longe) {
+    v.baixar = [...new Set(p.rodada.perguntas.map((q) => imagemDaCena(q).cel))];
+  }
   if (p.desempate) v.desempate = { participo: p.desempate.ids.includes(id) };
   // Balão-Bomba: com quem está o balão, a pergunta dele e os chutes (o pavio nunca vai)
   if (p.bomba && p.pergunta) {
@@ -241,6 +258,8 @@ export function vistaCelular(p, id, agora = 0) {
   if (p.qe && p.modo === 'quemescreveu') v.qe = vistaQE(p, id, agora);
   // Cassino: o pote, o tema (e a pergunta, sem alternativas, na segunda fase) e a decisão de cada um
   if (p.cassino && p.modo === 'cassino' && p.pergunta) v.cassino = vistaCassino(p, id, agora);
+  // Time contra Time: os dois times, o meu e o placar de aproveitamento
+  if (p.times && p.modo === 'times') v.times = vistaTimes(p, id);
   // Vem pro X1: quem desafia, quem foi chamado e o placar do duelo
   const x = p.x1;
   if (x && p.modo === 'x1') {
@@ -255,7 +274,18 @@ export function vistaCelular(p, id, agora = 0) {
       repescagem: Boolean(x.repescagem),
       duelo: x.duelo ? x.duelo.ids.map((i) => ({ ...pessoa(i), placar: x.duelo.placar[i], eu: i === id })) : null,
       jaDuelei: x.usados.includes(id) && !(x.duelo?.ids.includes(id)),
-      restanteMs: p.fase === 'desafiando' && p.prazo != null ? Math.max(0, p.prazo - agora) : null,
+      restanteMs: (p.fase === 'desafiando' || p.fase === 'x1Votando') && p.prazo != null ? Math.max(0, p.prazo - agora) : null,
+      // votação antes do duelo: quem está de fora aposta em quem vai levar
+      votacao: p.fase === 'x1Votando' && x.votos && x.escolhido ? {
+        dupla: [x.desafiante, x.escolhido].map(pessoa),
+        souVotante: p.votantesX1().includes(id),
+        meuVoto: x.votos.palpites[id] ? [x.desafiante, x.escolhido].indexOf(x.votos.palpites[id]) : null,
+        votos: Object.keys(x.votos.palpites).length,
+        total: p.votantesX1().length,
+        premio: PONTOS.palpiteX1 * (p.rodada?.dobro ? 2 : 1),
+      } : null,
+      // o voto de cada um segue na tela durante o duelo (só o meu, e o prêmio)
+      meuVoto: x.votos?.palpites[id] ? { nome: p.jogador(x.votos.palpites[id])?.nome ?? '', premio: PONTOS.palpiteX1 * (p.rodada?.dobro ? 2 : 1) } : null,
     };
   }
   // Coringa do Lanterna: o último colocado escolhe o tema da próxima pergunta
@@ -340,11 +370,18 @@ export function vistaCelular(p, id, agora = 0) {
         vencedor: p.jogador(p.resultado.x1.vencedor)?.nome ?? null,
         souVencedor: p.resultado.x1.vencedor === id,
         placar: p.resultado.x1.ids.map((i) => ({ nome: p.jogador(i)?.nome ?? '', n: p.resultado.x1.placar[i] })),
+        // o meu voto no duelo (só no fim do duelo) e quantos acertaram
+        palpite: p.resultado.x1.palpites?.[id]
+          ? { nome: p.jogador(p.resultado.x1.palpites[id].alvo)?.nome ?? '', acertou: p.resultado.x1.palpites[id].acertou, pontos: p.resultado.x1.palpites[id].pontos }
+          : null,
+        acertaramVoto: p.resultado.x1.palpites ? Object.values(p.resultado.x1.palpites).filter((x) => x.acertou).length : 0,
       } : null,
       primeiroLeva: p.resultado.primeiroLeva
         ? { vencedor: p.jogador(p.resultado.primeiroLeva.vencedor)?.nome ?? null, souEu: p.resultado.primeiroLeva.vencedor === id }
         : null,
     };
+    // Jogo da Memória: na revelação a imagem volta, com a resposta destacada
+    if (q.cena && j.longe) v.resultado.cena = { src: imagemDaCena(q).cel, marcas: q.marcas ?? [] };
     // Onde Fica?: na revelação o celular vê o mapa com o lugar certo e o pino de cada um (como a TV)
     if (q.tipo === 'local') {
       v.resultado.mapa = {
@@ -434,7 +471,7 @@ export function vistaCelular(p, id, agora = 0) {
     }
   }
   // placar para quem está longe (o celular só mostra depois que a TV revela)
-  if ((!secreto && ['revelando', 'roubando', 'ranking', 'fimRodada', 'relampago', 'geniusResultado'].includes(p.fase)) || p.fase === 'podio' || (p.fase === 'impostorResultado' && !secreto && p.impostor?.revelado) || (p.fase === 'qeRevelando' && !secreto && p.qe?.revelado)) {
+  if ((!secreto && ['revelando', 'roubando', 'ranking', 'fimRodada', 'relampago', 'geniusResultado'].includes(p.fase)) || p.fase === 'podio' || (p.fase === 'impostorResultado' && !secreto && p.impostor?.revelado) || (p.fase === 'qeRevelando' && !secreto && p.qe?.revelado) || (p.fase === 'timesResultado' && !secreto && p.times?.revelado)) {
     v.placar = rank.map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos, eu: x.id === id }));
   }
   if (p.fase === 'podio') v.podio = rank.slice(0, 3).map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos }));
@@ -754,6 +791,33 @@ export function vistaBoom(p, id, agora) {
       chutes: undefined,
     } : null,
     restanteMs: ['escolhendoCodigo', 'chutandoBoom'].includes(p.fase) && p.prazo != null ? Math.max(0, p.prazo - agora) : null,
+  };
+}
+
+/**
+ * Time contra Time visto por um jogador. Na revelação vão os dois placares: o de antes da pergunta e
+ * o novo (o celular só troca quando a TV mostra a resposta, para não estragar a surpresa).
+ */
+export function vistaTimes(p, id) {
+  const T = p.times;
+  const r = p.resultado?.times ?? null;
+  const pergunta = p.fase === 'revelando' ? r : null;
+  const fim = p.fase === 'timesResultado' && T.revelado ? r : null;
+  const textos = textosAproveitamento(T.placar);
+  const textosAntes = pergunta ? textosAproveitamento(pergunta.antes) : textos;
+  return {
+    minha: T.ids.findIndex((ids) => ids.includes(id)),
+    sorteio: T.sorteio,
+    revelado: T.revelado,
+    times: T.ids.map((ids, k) => ({
+      ...TIMES[k],
+      membros: ids.map((x) => ({ nome: p.jogador(x)?.nome ?? '', personagem: p.jogador(x)?.personagem, eu: x === id, fora: !p.jogador(x)?.conectado })),
+      placar: { ...T.placar[k], texto: textos[k] },
+      antes: { ...(pergunta ? pergunta.antes[k] : T.placar[k]), texto: textosAntes[k] },
+      pergunta: pergunta ? { ...pergunta.pergunta[k] } : null,
+      venceu: fim ? fim.vencedores.includes(k) : null,
+    })),
+    fim: fim ? { ganhei: (p.resultado.porJogador[id]?.pontos ?? 0) > 0, bonus: fim.bonus, empate: fim.empate, vazio: Boolean(fim.vazio), ninguem: !fim.vencedores.length } : null,
   };
 }
 
