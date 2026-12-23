@@ -240,3 +240,78 @@ test('celular: o ping conta para a TV se o jogo está na tela', () => {
   mock.timers.tick(3000);
   assert.deepEqual(c.enviados.at(-1), { t: 'ping', oculto: true });
 });
+
+// ------------------------------------------------------------ a TV recarregou
+
+function tvDeVolta(antiga) {
+  const codigos = [];
+  sala = abrirSala({ aoAbrir: (c) => codigos.push(c), aoOla: () => true, aoAcao() {}, aoSair() {}, aoErro() {} }, antiga);
+  return codigos;
+}
+
+test('TV que recarregou: pega o mesmo código, com a mesma senha', () => {
+  tv();
+  peers[0].abrir();
+  const antiga = { codigo: sala.codigo, chave: sala.chave };
+  assert.ok(antiga.chave.length >= 16);
+  assert.equal(peers[0].op.token, antiga.chave);
+  sala.fechar();
+  const codigos = tvDeVolta(antiga);
+  assert.equal(peers[1].id, `qss-${antiga.codigo}`);
+  assert.equal(peers[1].op.token, antiga.chave);
+  peers[1].abrir();
+  assert.deepEqual(codigos, [antiga.codigo]);
+});
+
+test('TV que recarregou: servidor ainda segura o código → insiste nele; só desiste depois de muito tempo', () => {
+  const codigos = tvDeVolta({ codigo: 'WXYZ', chave: 'senha' });
+  for (let i = 0; i < 10; i += 1) { peers.at(-1).cair('unavailable-id'); mock.timers.tick(3000); }
+  assert.equal(peers.length, 11);
+  assert.ok(peers.every((p) => p.id === 'qss-WXYZ'));
+  peers.at(-1).abrir();
+  assert.deepEqual(codigos, ['WXYZ']);
+  sala.fechar();
+  peers = [];
+  const outra = tvDeVolta({ codigo: 'WXYZ', chave: 'senha' });
+  for (let i = 0; i < 36; i += 1) { peers.at(-1).cair('unavailable-id'); mock.timers.tick(3000); }
+  peers.at(-1).abrir();
+  assert.notEqual(outra[0], 'WXYZ');
+  assert.notEqual(peers.at(-1).op.token, 'senha');
+});
+
+test('TV que recarregou: servidor devolve o código sem avisar → vale quando um celular chega, ou abre de novo', () => {
+  let codigos = tvDeVolta({ codigo: 'WXYZ', chave: 'senha' });
+  peers[0].emit('connection', new ConexaoFalsa());
+  assert.deepEqual(codigos, ['WXYZ']);
+  mock.timers.tick(20000);
+  assert.equal(peers.length, 1);
+  sala.fechar();
+  peers = [];
+  codigos = tvDeVolta({ codigo: 'WXYZ', chave: 'senha' });
+  mock.timers.tick(4000);
+  assert.equal(peers[0].destroyed, true);
+  mock.timers.tick(300);
+  assert.equal(peers.length, 2);
+  assert.equal(peers[1].id, 'qss-WXYZ');
+  peers[1].abrir();
+  mock.timers.tick(20000);
+  assert.deepEqual(codigos, ['WXYZ']);
+  assert.equal(peers.length, 2);
+});
+
+test('celular: a TV sumiu no meio do jogo → procura por ela sem demorar cada vez mais', () => {
+  const status = celular();
+  peers[0].abrir();
+  peers[0].conexoes[0].abrir();
+  peers[0].conexoes[0].close();
+  let antes = peers[0].conexoes.length;
+  for (let i = 0; i < 20; i += 1) {
+    mock.timers.tick(1500);
+    assert.equal(peers[0].conexoes.length, antes + 1, `tentativa ${i + 1}`);
+    antes += 1;
+    peers[0].emit('error', { type: 'peer-unavailable' });
+  }
+  assert.equal(status.at(-1), 'sem-sala');
+  peers[0].conexoes.at(-1).abrir();
+  assert.equal(status.at(-1), 'conectado');
+});

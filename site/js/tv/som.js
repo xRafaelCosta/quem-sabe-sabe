@@ -4,6 +4,7 @@
 import { frasesParaVoz } from '../core/leitura.js';
 
 let ctx = null;
+let jaTocou = false; // o navegador já liberou o som alguma vez nesta página
 let volumeBase = 0.16; // volume da música (o celular de quem joga longe usa um mais baixo)
 let mestre;
 let canalMusica;
@@ -31,7 +32,10 @@ export function iniciarEfeitos() {
   const AC = window.AudioContext || window.webkitAudioContext;
   if (!AC) return;
   ctx = new AC();
-  ctx.addEventListener?.('statechange', () => window.dispatchEvent(new Event('som-mudou')));
+  ctx.addEventListener?.('statechange', () => {
+    if (ctx.state === 'running') jaTocou = true;
+    window.dispatchEvent(new Event('som-mudou'));
+  });
   mestre = ctx.createGain();
   mestre.gain.value = 0.9;
   mestre.connect(ctx.destination);
@@ -61,6 +65,9 @@ export function estadoSom() {
   if (!ctx) return (window.AudioContext || window.webkitAudioContext) ? 'travado' : 'sem';
   return ctx.state === 'running' ? 'ok' : 'travado';
 }
+
+/** O navegador ainda não liberou o som (na pausa do jogo ele também para, mas já esteve liberado). */
+export const somTravado = () => Boolean(ctx) && !jaTocou && ctx.state !== 'running';
 
 /** Botão "Testar o som": efeito, música curta e a voz, para conferir tudo de uma vez. */
 let gravadaTocou = false;

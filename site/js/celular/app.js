@@ -2078,7 +2078,7 @@ function Jogo({ v: vista }) {
       <${BarraReacoes} v=${v} />
       <${Diretor} v=${v} />
     </footer>
-    ${v.pausado ? html`<div class="cel-pausa">Jogo pausado</div>` : ''}
+    ${v.pausado && !(v.voltando && v.pc) ? html`<div class=${`cel-pausa ${v.voltando ? 'voltando' : ''}`}>${v.voltando ? html`<span>A TV voltou!<small>O jogo já continua de onde parou.</small></span>` : 'Jogo pausado'}</div>` : ''}
     ${salaAberta && v.sala ? html`<${FolhaJogadores} sala=${v.sala} aoFechar=${() => setSalaAberta(false)}
       tirar=${(nome) => { vibrar(40); acao('tirar', { nome }); }} />` : ''}
   </div>`;
@@ -2113,6 +2113,8 @@ const MENSAGENS = {
   'sem-caminho': 'Achamos a TV, mas o Wi-Fi não deixa este celular falar com ela. Desligue o Wi-Fi e use os dados móveis. Tentando de novo…',
   recusado: 'A TV recusou a entrada.',
 };
+// no meio do jogo o código está certo: é a TV que saiu do ar (recarregou, reiniciou)
+const TV_SUMIU = 'A TV saiu do ar. Esperando ela voltar: seu lugar e seus pontos estão guardados.';
 
 /** Quem dirige tirou esta pessoa: o celular para de tentar entrar até ela querer voltar. */
 function ForaDaPartida({ aoVoltar }) {
@@ -2343,8 +2345,8 @@ function App({ codigoInicial }) {
   if (!entrou) return html`<${Entrada} codigoInicial=${codigoInicial} aoEntrar=${entrar} />`;
   if (status?.s === 'tirado') return html`<${ForaDaPartida} aoVoltar=${() => { vibrar(); setStatus({ s: 'conectando' }); rede.voltar(); }} />`;
   const faixa = status && status.s !== 'conectado'
-    ? html`<div class=${`faixa-status ${status.s}`}>${status.detalhe || MENSAGENS[status.s]}
-        ${status.s === 'recusado' || status.s === 'sem-sala' ? html` <button class="botao fino" onClick=${() => { sessionStorage.removeItem(CHAVE_SALA); location.assign(location.pathname); }}>Voltar</button>` : ''}</div>`
+    ? html`<div class=${`faixa-status ${status.s}`}>${status.detalhe || (vista && status.s === 'sem-sala' ? TV_SUMIU : MENSAGENS[status.s])}
+        ${status.s === 'recusado' || status.s === 'sem-sala' ? html` <button class="botao fino" onClick=${() => { sessionStorage.removeItem(CHAVE_SALA); location.assign(location.pathname); }}>${vista ? 'Sair da sala' : 'Voltar'}</button>` : ''}</div>`
     : null;
   if (!vista) return html`${faixa}<div class="aviso-cel">Conectando na sala ${entrou.codigo}…</div>`;
   // no computador o painel é o mesmo do celular (perto da TV: a TV é o espelho ao lado)

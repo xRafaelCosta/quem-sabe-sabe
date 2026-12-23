@@ -112,3 +112,13 @@ Pedido pelo Rafa em 23/12/2026: gente que caía ou saía continuava na partida e
 parar de esperar, 30 s para sair, 15 s com o jogo fora da tela) foram propostas por nós e esperam o ok dele.
 Tudo em `docs/ESPECIFICACAO.md`, "Quem cai ou sai". Código: `partida.js` (retirar, tirarQuemCaiu, esperados),
 `rede/sala.js`, `celular/jogadores.js`. Testes: `testes/sair-da-partida.test.js`.
+
+## 9. A partida volta se a TV reiniciar
+
+Pedido pelo Rafa em 23/12/2026: a TV recarregou a página e a partida inteira se perdeu. As regras (esperar 20 s, relógio
+com pelo menos 8 s, recomeçar Genius, relâmpago e imagem de decorar, oferecer por 12 h) foram propostas por nós e esperam o ok dele.
+Tudo em `docs/ESPECIFICACAO.md`, "Se a TV recarregar ou desligar no meio". Feito em cima do item 8.
+Código: `core/guardar.js` (salvar e refazer), `tv/guardada.js` (onde fica guardada), `core/partida.js` (prepararVolta,
+continuarVolta), `rede/sala.js` (mesmo código), `tv/app.js` (EsperaVolta). Testes: `testes/volta-da-tv.test.js`.
+Ao criar uma rodada nova: o que ela guarda em `Partida` volta sozinho; se ela mostra algo para decorar ou medir reação,
+colocar em `recomecarEtapa`.

@@ -141,6 +141,7 @@ export function vistaCelular(p, id, agora = 0) {
     v: p.versao,
     fase: p.fase,
     pausado: Boolean(p.pausa),
+    voltando: Boolean(p.volta), // a TV recarregou e está esperando os celulares
     souDiretor: p.diretor === id,
     secreto,
     eu: {

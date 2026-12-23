@@ -111,7 +111,8 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     if (f.bolha) mudarCena({ bolha: f.texto });
     // o espelho do computador toca a mesma fala
     mudarCena({ voz: { chave: f.chave, texto: f.texto, k: (cena.voz?.k ?? 0) + 1 } });
-    const v = som.voz(f.chave, f.texto);
+    // TV que ainda não liberou o som (página recarregada sem ninguém tocar nela): espera o tempo de leitura
+    const v = som.somTravado() ? null : som.voz(f.chave, f.texto);
     const mexe = Boolean(f.bolha || v);
     if (mexe) mudarCena({ falando: true });
     try {
@@ -644,13 +645,15 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       let tic = null;
       let respostas = partida.respostas.size;
       let vez = null;
-      let tentativas = 0;
+      // a TV pode ter recarregado no meio da pergunta: o que já aconteceu não é anunciado de novo
+      const pistaInicial = partida.pistaIdx;
+      let tentativas = partida.campainha?.tentativas.length ?? 0;
       let dica = partida.dicaEmoji;
       let etapa = partida.lorota?.etapa ?? null;
       let dicaRabisco = partida.rabisco?.dica ?? false;
       if (partida.campainha) {
         som.efeito('sino');
-        if (partida.perguntaIdx === 0) falarSolto(t, fala('campainhaAbriu'));
+        if (partida.perguntaIdx === 0 && !tentativas) falarSolto(t, fala('campainhaAbriu'));
       }
       for (;;) {
         // Mão na Campainha: plim quando alguém aperta, buzina quando erra
@@ -704,7 +707,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         if (q.tipo === 'pistas' && partida.pistaIdx !== pista) {
           pista = partida.pistaIdx;
           const anterior = partida.duelo?.tentativas[pista - 1];
-          if (pista > 0) {
+          if (pista > pistaInicial) {
             // duelo: o erro (ou o tempo) de um passa a vez; o Zé avisa e lê a pista do outro
             som.efeito(anterior?.valor == null ? 'tempo' : 'erro');
             mudarCena({ humor: 'surpresa' });
@@ -1447,5 +1450,29 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     if (roteiro) roteiro(t).catch((e) => { if (!(e instanceof Cancelado)) console.error(e); });
   }
 
-  return { cena, verificar, trocarComVinheta, avisarSala };
+  // ------------------------------------------------------------ a TV recarregou no meio do jogo
+
+  /** O que a cena precisa lembrar se a página recarregar (o resto o roteiro da fase refaz). */
+  const guardar = () => ({ sequencias: [...seqAntes], lider: cena.lider, voz: cena.voz ?? null });
+
+  function restaurar(g) {
+    for (const [id, n] of g?.sequencias ?? []) seqAntes.set(id, n);
+    // a fala que estava no ar não toca de novo nos celulares de quem está longe
+    mudarCena({ sequencias: new Map(seqAntes), lider: g?.lider ?? null, voz: g?.voz ?? undefined });
+  }
+
+  /** "Voltamos!": o Zé avisa que o jogo vai continuar. Não passa por `falar`: o jogo ainda está parado. */
+  let vozVolta = null;
+  function avisarVolta() {
+    const f = fala('partidaVoltou');
+    vozVolta = som.somTravado() ? null : som.voz(f.chave, f.texto);
+    mudarCena({ bolha: f.texto, humor: 'comemorando', falando: true, voz: { chave: f.chave, texto: f.texto, k: (cena.voz?.k ?? 0) + 1 } });
+  }
+  function calarVolta() {
+    vozVolta?.parar();
+    vozVolta = null;
+    mudarCena({ bolha: null, falando: false });
+  }
+
+  return { cena, verificar, trocarComVinheta, avisarSala, guardar, restaurar, avisarVolta, calarVolta };
 }

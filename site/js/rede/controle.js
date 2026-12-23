@@ -9,6 +9,9 @@ const PING_MS = 2500;
 const SEM_RESPOSTA_MS = 7000;
 const SERVIDOR_MS = 10000;
 const LIGACAO_MS = 12000;
+// a TV sumiu no meio do jogo (recarregou, reiniciou): por este tempo o celular procura por ela mais depressa
+const PROCURA_MS = 3 * 60000;
+const PROCURA_PASSO_MS = 1500;
 
 /** Id fixo do aparelho (para reconectar). `sufixo` separa jogadores no mesmo navegador em testes. */
 export function idDoAparelho(sufixo = '') {
@@ -37,6 +40,7 @@ export function conectar(codigo, h) {
   let tentativa = 0;
   let timerReconexao = null;
   let falhou = false; // já avisou o motivo: a nova tentativa não apaga o aviso
+  let perdeuEm = null; // quando a conversa com a TV caiu (null: nunca conectou, ou está conectado)
   let pediuVolta = false; // quem dirige tirou, e a pessoa tocou em "Voltar para a partida"
 
   const ligado = () => Boolean(conn && conn.open);
@@ -46,9 +50,16 @@ export function conectar(codigo, h) {
     h.aoStatus(s);
   }
 
+  /** A conversa que estava aberta caiu. */
+  function perder() {
+    conn = null;
+    perdeuEm ??= Date.now();
+  }
+
   function agendarReconexao() {
     if (encerrado || timerReconexao) return;
-    const espera = Math.min(1000 * 2 ** tentativa, 8000);
+    const procurando = perdeuEm != null && Date.now() - perdeuEm < PROCURA_MS;
+    const espera = Math.min(1000 * 2 ** tentativa, procurando ? PROCURA_PASSO_MS : 8000);
     tentativa += 1;
     timerReconexao = setTimeout(() => { timerReconexao = null; abrir(); }, espera);
   }
@@ -101,6 +112,7 @@ export function conectar(codigo, h) {
       if (c !== conn) return;
       tentativa = 0;
       falhou = false;
+      perdeuEm = null;
       ultimoPong = Date.now();
       c.send({ t: 'ola', id: h.id, nome: h.nome(), aparelho: aparelho(), ...(pediuVolta ? { voltar: true } : {}) });
       h.aoStatus('conectado');
@@ -117,8 +129,8 @@ export function conectar(codigo, h) {
       else if (msg.t === 'recusado') { encerrado = true; h.aoStatus('recusado', msg.motivo); }
       else if (msg.t === 'tirado') { encerrado = true; conn = null; h.aoStatus('tirado'); }
     });
-    c.on('close', () => { if (c === conn) { conn = null; agendarReconexao(); } });
-    c.on('error', () => { if (c === conn) { if (c.open) { conn = null; agendarReconexao(); } else semCaminho(c); } });
+    c.on('close', () => { if (c === conn) { perder(); agendarReconexao(); } });
+    c.on('error', () => { if (c === conn) { if (c.open) { perder(); agendarReconexao(); } else semCaminho(c); } });
   }
 
   // a TV respondeu ao convite, mas a rede não deixa os dois aparelhos se falarem
@@ -137,7 +149,7 @@ export function conectar(codigo, h) {
   const batimento = setInterval(() => {
     if (conn && conn.open) {
       pingar();
-      if (Date.now() - ultimoPong > SEM_RESPOSTA_MS) { try { conn.close(); } catch { /* ignora */ } conn = null; agendarReconexao(); }
+      if (Date.now() - ultimoPong > SEM_RESPOSTA_MS) { try { conn.close(); } catch { /* ignora */ } perder(); agendarReconexao(); }
     }
   }, PING_MS);
 

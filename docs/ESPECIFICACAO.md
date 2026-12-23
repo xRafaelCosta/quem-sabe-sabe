@@ -32,6 +32,18 @@ cenário ou apresentador real**: tudo é original.
     ficou volta para a fila; saiu no meio, quem ficou leva. Ladrão de Pontos: o ladrão saiu, ninguém é
     roubado. Último de Pé e Genius: quem saiu não volta naquela rodada. Impostor e Quem Escreveu?: com
     menos de 3 pessoas a rodada acaba. Code BOOM: quem caiu sem esconder o código ganha um sorteado.
+- **Se a TV recarregar ou desligar no meio (23/12/2026):** a partida fica guardada no navegador da TV e volta do
+  mesmo ponto, com o **mesmo código de sala** e os mesmos pontos.
+  - Recarregou a mesma aba: volta **sozinha** (até 30 min). Abriu o jogo de novo: a tela inicial mostra
+    **"Continuar a partida"** (até **12 h**; depois disso, ou no pódio, não oferece mais).
+  - A TV mostra "A partida voltou!" e espera os celulares: todos de volta, segue em 3,6 s; faltou alguém, segue
+    **20 s** depois do primeiro que voltar (`ESPERA_VOLTA_MS`). O botão "Continuar agora" não espera.
+  - Quem não voltou começa a contar os 30 s de "quem cai" só quando o jogo segue. Quem foi tirado continua tirado.
+  - O relógio da pergunta volta com pelo menos **8 s** (`FOLGA_VOLTA_MS`), ou o tempo inteiro se for menor.
+    As respostas já dadas valem.
+  - O que depende de ver a tela ou reagir na hora **recomeça para todos**: decorar imagem ou texto (Às Cegas, Jogo
+    da Memória), a sequência do Genius e o mini-game relâmpago que estava rolando.
+  - Se estava pausada, volta pausada. Se o navegador segurar o som, a TV pede "Aperte OK no controle para ligar o som".
 - Quem chega no meio entra **entre rodadas**, com zero pontos.
 
 ## 2. Jeito de jogar (Kahoot)

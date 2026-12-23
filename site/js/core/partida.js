@@ -79,6 +79,10 @@ export const MAX_JOGADORES = 16;
 export const TAMANHO_NOME = 14;
 // quem cai e não volta neste tempo sai da partida sozinho (se voltar, continua com os pontos)
 export const SAIR_MS = 30000;
+// a TV voltou depois de recarregar: do primeiro celular que volta, quanto o jogo espera pelos outros
+export const ESPERA_VOLTA_MS = 20000;
+// e o relógio da pergunta volta com pelo menos isto: ninguém perde a vez porque a TV reiniciou
+export const FOLGA_VOLTA_MS = 8000;
 const ESCOLHA = new Set(['multipla', 'logica', 'memoria', 'ditado']);
 
 function limparNome(nome) {
@@ -144,6 +148,7 @@ export class Partida {
     this.versaoDesenho = 0;
     this.versao = 0;
     this.avisosSala = []; // quem saiu ou voltou: a TV mostra e esvazia
+    this.volta = null; // a TV recarregou no meio do jogo e está esperando os celulares: {esperando, pausada, desde, continuaEm}
   }
 
   mudou() { this.versao += 1; }
@@ -3555,7 +3560,15 @@ export class Partida {
 
   retomar(id, agora) {
     if (id !== this.diretor || !this.pausa) return { ok: false };
-    const delta = agora - this.pausa.inicio;
+    // a TV acabou de voltar e quem dirige não quer esperar os outros
+    this.soltarPausa(agora, this.volta ? this.folgaDaVolta() : 0);
+    this.volta = null;
+    return { ok: true };
+  }
+
+  /** O relógio anda de novo; `folga` devolve esse tanto de tempo a quem está jogando. */
+  soltarPausa(agora, folga = 0) {
+    const delta = agora - this.pausa.inicio + folga;
     if (this.abertura != null) this.abertura += delta;
     if (this.prazo != null) this.prazo += delta;
     if (this.genius) {
@@ -3578,12 +3591,83 @@ export class Partida {
     for (const j of this.jogadores.values()) if (!j.conectado && !j.saiu) j.caiuEm = agora;
     this.pausa = null;
     this.mudou();
-    return { ok: true };
+  }
+
+  // ------------------------------------------------------------ a TV recarregou no meio do jogo
+
+  /**
+   * A partida acabou de ser refeita do que a TV guardou em `em`: ninguém está conectado. No meio do jogo
+   * ela fica parada (como na pausa) até os celulares voltarem; no início e no pódio não há o que esperar.
+   */
+  prepararVolta(em, agora = em) {
+    const antes = this.volta; // recarregou de novo enquanto ainda esperava
+    const esperando = this.ordem.filter((id) => {
+      const j = this.jogadores.get(id);
+      return !j.saiu && (j.conectado || antes?.esperando.includes(id));
+    });
+    for (const j of this.jogadores.values()) if (!j.saiu) Object.assign(j, { conectado: false, caiuEm: agora });
+    this.volta = null;
+    if (this.fase !== 'lobby' && this.fase !== 'podio') {
+      this.volta = { esperando, pausada: antes ? antes.pausada : Boolean(this.pausa), desde: null, continuaEm: null };
+      this.pausa ??= { inicio: em };
+      this.recomecarEtapa();
+    }
+    this.mudou();
+  }
+
+  /** O que a TV estava mostrando e ninguém mais viu recomeça do início; as respostas já dadas ficam. */
+  recomecarEtapa() {
+    if (this.fase === 'lendo') {
+      if (this.mini?.tipo === 'cegas') this.mini.etapa = 'alternativas';
+      if (this.imagem) Object.assign(this.imagem, { etapa: 'antes', resta: TEMPO_IMAGEM });
+    }
+    // Genius e mini-games relâmpago medem o tempo no celular: a volta (ou o mini-game) recomeça para todos
+    const g = this.genius;
+    if (this.fase === 'geniusJogando' && g) {
+      Object.assign(g, { etapa: 'espera', mostrarDesde: null, t0: null, jogarMs: 0, toques: {} });
+      this.prazo = null;
+      this.duracao = null;
+    }
+    const r = this.relampago;
+    if (this.fase === 'relampago' && r && r.etapa !== 'resultado') {
+      Object.assign(r, { etapa: 'explicando', resultados: {}, verde: false, t0: null, mostrarDesde: null, segredo: {} });
+      this.prazo = null;
+      this.duracao = null;
+    }
+  }
+
+  /** Já dá para continuar? Todos voltaram, ou o primeiro voltou há ESPERA_VOLTA_MS. */
+  podeContinuar(agora) {
+    const v = this.volta;
+    if (!v) return false;
+    if (!this.diretor) { v.desde = null; return false; } // ninguém voltou ainda
+    v.desde ??= agora;
+    const falta = v.esperando.some((id) => { const j = this.jogadores.get(id); return j && !j.conectado && !j.saiu; });
+    return !falta || agora - v.desde >= ESPERA_VOLTA_MS;
+  }
+
+  /** Quanto devolver ao relógio para sobrarem FOLGA_VOLTA_MS (ou o tempo todo da etapa, se for menor). */
+  folgaDaVolta() {
+    const fim = this.prazo ?? this.bomba?.estouraEm;
+    if (fim == null) return 0;
+    return Math.max(0, Math.min(this.duracao ?? FOLGA_VOLTA_MS, FOLGA_VOLTA_MS) - (fim - this.pausa.inicio));
+  }
+
+  /** O jogo segue de onde parou. Se quem dirige tinha pausado antes, continua pausado. */
+  continuarVolta(agora) {
+    const v = this.volta;
+    if (!v) return false;
+    const folga = v.pausada ? 0 : this.folgaDaVolta();
+    this.volta = null;
+    if (v.pausada) this.mudou();
+    else this.soltarPausa(agora, folga);
+    return true;
   }
 
   encerrar(id) {
     if (id !== this.diretor || this.fase === 'lobby') return { ok: false };
     this.pausa = null;
+    this.volta = null;
     this.fase = 'podio';
     this.mudou();
     return { ok: true };
@@ -3600,7 +3684,7 @@ export class Partida {
     Object.assign(this, {
       fase: 'lobby', rodadas: [], usadas: [], rodadaIdx: -1, perguntaIdx: -1, pergunta: null,
       respostas: new Map(), resultado: null, abertura: null, prazo: null, pistaIdx: 0,
-      desempate: null, pausa: null, numeroPergunta: 0,
+      desempate: null, pausa: null, volta: null, numeroPergunta: 0,
       apostas: new Map(), sorteado: null, filaBerlinda: [], ultimoSorteado: null, duracao: null,
       duelo: null, ordemDuelo: [], bomba: null, ordemBomba: [], vezBomba: 0,
       campainha: null, x1: null, boom: null, genius: null, impostor: null, qe: null, cassino: null, ordemCassino: [], times: null, mini: null, coringa: null, relampago: null, relampagoFeito: -1, escudoSalvou: null, vivos: null, inicioUltimo: 0, ultimaVitima: null,

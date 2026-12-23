@@ -226,6 +226,14 @@ option:checked {
   padding: .6em 1.4em;
 }
 
+.inicio-resumo {
+  margin: -4px 0 0;
+  max-width: 90vw;
+  font-size: clamp(14px, min(1.8vw, 2.6vh), 24px);
+  font-weight: 700;
+  opacity: .9;
+}
+
 .inicio .dica {
   opacity: .65;
   font-size: clamp(12px, min(1.4vw, 2vh), 20px);
@@ -1449,6 +1457,103 @@ body.modo-tv {
   opacity: .8;
 }
 
+/* a TV recarregou no meio do jogo: quem já voltou aparece aceso */
+
+.espera-volta {
+  gap: 26px;
+  background: rgba(10,3,25,.95);
+  font-family: var(--fonte);
+  font-size: 34px;
+}
+
+.espera-volta .ev-titulo {
+  font: 400 96px/1 var(--fonte-forte);
+}
+
+.espera-volta p {
+  margin: 0;
+  font-size: 42px;
+  font-weight: 800;
+}
+
+.espera-volta p b {
+  color: var(--ouro);
+  font-size: 56px;
+}
+
+.espera-volta small {
+  font-size: 28px;
+  opacity: .85;
+}
+
+.ev-gente {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px 30px;
+  max-width: 1500px;
+}
+
+.ev-gente > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 170px;
+  opacity: .35;
+  filter: grayscale(1);
+  transition: opacity .3s, filter .3s;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.ev-gente.muitos > div {
+  width: 150px;
+  font-size: 24px;
+}
+
+.ev-gente > div.dentro {
+  opacity: 1;
+  filter: none;
+}
+
+.ev-gente span {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ev-botoes {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.ev-botoes .botao {
+  font-size: 34px;
+  padding: 18px 34px;
+}
+
+.ev-botoes .botao.fino {
+  font-size: 26px;
+}
+
+.aviso-som {
+  position: absolute;
+  left: 50%;
+  top: 104px;
+  z-index: 22;
+  transform: translateX(-50%);
+  padding: 12px 28px;
+  border-radius: 999px;
+  background: var(--ouro);
+  color: #3a2400;
+  font-size: 30px;
+  font-weight: 800;
+  box-shadow: 0 8px 24px rgba(0,0,0,.45);
+}
+
 /* =================================================================== celular */
 
 body.modo-celular {
@@ -2386,6 +2491,24 @@ body.criando {
   font-size: 30px;
   font-weight: 900;
   pointer-events: none;
+}
+
+.cel-pausa span {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: center;
+  padding: 0 24px;
+}
+
+.cel-pausa.voltando {
+  background: rgba(10,3,25,.95);
+}
+
+.cel-pausa small {
+  font-size: 18px;
+  font-weight: 700;
+  opacity: .85;
 }
 
 /* ---------- quadros novos: Pensou Igual, Aposta, Na Berlinda (TV) ---------- */

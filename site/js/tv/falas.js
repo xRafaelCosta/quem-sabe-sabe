@@ -8,6 +8,11 @@ export const FALAS = {
     'Alô, alô, plateia! Celular na mão e câmera no código, que o holofote já está ligado!',
     'Chegou a hora! Escaneia o código aí na tela e escolhe o seu personagem.',
   ],
+  // a página da TV recarregou no meio do jogo e os celulares já voltaram
+  partidaVoltou: [
+    'Voltamos! O jogo continua!',
+    'A TV voltou! Vamos continuar!',
+  ],
   inicio: [
     'Valendo! O show vai começar!',
     'Atenção, plateia: luzes, câmera... e perguntas!',

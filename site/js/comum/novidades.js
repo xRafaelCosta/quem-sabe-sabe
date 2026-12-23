@@ -4,6 +4,26 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-23l',
+    titulo: 'A partida não se perde mais se a TV reiniciar',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Se a página da TV recarregar ou a TV desligar no meio do jogo, a partida continua de onde parou: mesma sala, mesma pergunta e mesmos pontos',
+          'Os celulares voltam sozinhos. A TV espera por eles até 20 segundos, e dá para continuar antes pelo botão Continuar agora',
+          'Se for preciso abrir o jogo de novo, a tela inicial da TV mostra o botão Continuar a partida por até 12 horas',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Encerrar uma partida pausada não deixa mais a TV parada no meio do caminho até o pódio',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23j',
     titulo: 'Quem caiu não atrapalha mais a partida',
     secoes: [

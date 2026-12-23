@@ -11,6 +11,10 @@ const SILENCIO_MAX_MS = 9000;
 // celular com o jogo fora da tela (bolso, outro app): em muitos aparelhos a conexão continua viva,
 // mas a pessoa não está jogando. Depois deste tempo conta como quem caiu, até a tela voltar.
 const OCULTO_MAX_MS = 15000;
+// a TV recarregou: o servidor de salas pode levar mais de um minuto para soltar o código antigo
+const RETOMAR_MS = 3000;
+const MAX_RETOMAR = 35;
+const SEM_RESPOSTA_MS = 4000;
 const RENOVAR_REDE_MS = 6 * 3600 * 1000; // a senha da retransmissão vence
 
 function gerarCodigo() {
@@ -19,32 +23,66 @@ function gerarCodigo() {
   return s;
 }
 
+/** Senha da sala no servidor: com ela, a TV que recarregou pega o mesmo código de volta na hora. */
+const gerarChave = () => Array.from({ length: 3 }, () => Math.random().toString(36).slice(2)).join('').slice(0, 24);
+
 /**
  * @param {{aoAbrir:(codigo:string)=>void, aoOla:(id:string,nome:string,aparelho?:string,voltar?:boolean)=>boolean|string,
  *          aoAcao:(id:string,msg:object)=>void, aoSair:(id:string)=>void, aoVoltar?:(id:string)=>boolean, contaOculto?:()=>boolean, aoErro:(texto:string)=>void}} h
  * `contaOculto` devolve false enquanto sair da tela do jogo não atrapalha ninguém (antes de começar a partida).
  * `aoOla` devolve true (entrou), 'tirado' (quem dirige tirou e a pessoa ainda não pediu para voltar) ou o motivo da recusa.
+ * @param {{codigo:string, chave:string}|null} antiga  sala de antes de a página recarregar (volta com o mesmo código)
  */
-export function abrirSala(h) {
+export function abrirSala(h, antiga = null) {
   const conexoes = new Map(); // id do jogador -> {conn, visto, ocultoDesde, ausente}
   let peer = null;
-  let codigo = null;
+  let codigo = antiga?.codigo ?? null;
+  let chave = antiga?.chave ?? gerarChave();
+  let retomando = Boolean(antiga);
   let tentativas = 0;
   let abriu = false; // o código já está na tela: não pode mais mudar
+  let fechada = false;
 
   function iniciar() {
-    if (!abriu) codigo = gerarCodigo();
-    const p = new Peer(PREFIXO_SALA + codigo, { debug: 0, config: configRede });
+    if (!abriu && !retomando) codigo = gerarCodigo();
+    const p = new Peer(PREFIXO_SALA + codigo, { debug: 0, config: configRede, token: chave });
     peer = p;
-    p.on('open', () => { tentativas = 0; abriu = true; h.aoAbrir(codigo); });
-    p.on('connection', receber);
+    const abrir = () => { tentativas = 0; abriu = true; retomando = false; h.aoAbrir(codigo); };
+    p.on('open', abrir);
+    p.on('connection', (conn) => {
+      if (retomando && p === peer) abrir(); // um celular já achou a sala: ela é nossa de novo
+      receber(conn);
+    });
+    if (retomando) vigiarRetomada(p);
     // o PeerJS avisa 'disconnected' em toda queda do servidor, até nas de erro
     p.on('disconnected', () => setTimeout(() => { if (!p.destroyed && p.disconnected) p.reconnect(); }, 1500));
     p.on('error', (e) => {
+      if (e.type === 'unavailable-id' && retomando) {
+        // os celulares estão procurando este código: insiste nele antes de abrir uma sala nova
+        p.destroy();
+        tentativas += 1;
+        if (tentativas > MAX_RETOMAR) { retomando = false; tentativas = 0; chave = gerarChave(); }
+        setTimeout(() => { if (!fechada) iniciar(); }, retomando ? RETOMAR_MS : 0);
+        return;
+      }
       if (e.type === 'unavailable-id' && !abriu && tentativas < 5) { tentativas += 1; peer.destroy(); iniciar(); return; }
       if (e.type === 'peer-unavailable') return;
       h.aoErro(e.type || String(e));
     });
+  }
+
+  /**
+   * TV desligada da tomada: o servidor ainda acha que ela está lá. Com a mesma senha ele passa o código
+   * para a TV nova, mas não avisa que abriu. Fechar e abrir de novo faz a sala nascer do zero.
+   */
+  let esperaRetomada = SEM_RESPOSTA_MS;
+  function vigiarRetomada(p) {
+    setTimeout(() => {
+      if (fechada || !retomando || p !== peer || p.destroyed) return;
+      esperaRetomada = Math.min(esperaRetomada * 1.5, 15000); // internet lenta: dá mais tempo na próxima
+      p.destroy();
+      setTimeout(() => { if (!fechada) iniciar(); }, 300);
+    }, esperaRetomada);
   }
 
   const fecharLogo = (conn) => setTimeout(() => { try { conn.close(); } catch { /* já fechada */ } }, 500);
@@ -108,6 +146,7 @@ export function abrirSala(h) {
 
   return {
     get codigo() { return codigo; },
+    get chave() { return chave; },
     conectados: () => [...conexoes.keys()],
     enviar(id, msg) {
       const c = conexoes.get(id);
@@ -121,6 +160,6 @@ export function abrirSala(h) {
       try { c.conn.send({ t: 'tirado' }); } catch { /* conexão caindo */ }
       fecharLogo(c.conn);
     },
-    fechar() { clearInterval(vigia); clearInterval(renovar); if (peer) peer.destroy(); },
+    fechar() { fechada = true; clearInterval(vigia); clearInterval(renovar); if (peer) peer.destroy(); },
   };
 }
