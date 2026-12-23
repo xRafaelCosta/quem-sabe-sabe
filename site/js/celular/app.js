@@ -517,7 +517,7 @@ function FaixaMiniCel({ v }) {
   const p = v.pergunta;
   if (!p || v.fase === 'revelando') return null;
   if (p.primeiroLeva) return html`<div class="faixa-mini">⚡ Quem acertar primeiro leva ${pontos(p.tipo === 'emoji' ? PONTOS.emojiRelampago : PONTOS.primeiroLeva)}!</div>`;
-  if (p.ouro) return html`<div class="faixa-mini">✨ Frase de Ouro: vale 750!</div>`;
+  if (p.ouro) return html`<div class="faixa-mini">✨ Frase de Ouro: vale 500!</div>`;
   const m = p.mini;
   if (!m) return null;
   const textos = {

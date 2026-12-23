@@ -50,7 +50,7 @@ export const PONTOS = {
   dueloSurpresa: 500, // quem acertar primeiro no duelo
   palpiteDuelo: 500, // quem votou em quem ganhou o duelo
   emojiRelampago: 500, // Emoji Relâmpago: o primeiro acerto
-  ouro: 750, // Frase de Ouro: prêmio fixo da frase especial, sem depender da sequência
+  ouro: 500, // Frase de Ouro: prêmio fixo da frase especial, sem depender da sequência
   // Vem pro X1: quem vence o duelo (melhor de 3)
   x1: 500,
   // Code BOOM: cada um que descobrir um código; quem sobrar com o código inteiro

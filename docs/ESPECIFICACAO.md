@@ -122,7 +122,7 @@ crédito "Foto: autor · licença · Wikimedia Commons"; a lista completa fica e
 | **Escudo** | Quem acertar primeiro ganha um escudo: na próxima vez que ia perder pontos (Campainha, Balão, Ladrão ou Aposta), não perde. |
 | **Duelo Surpresa** | Com 4 ou mais jogadores e sem rodada Na Berlinda. Só dois sorteados respondem; quem acertar primeiro leva **500**. Os outros palpitam no celular em quem ganha: palpite certo vale **500**. |
 | **Coringa do Lanterna** | Uma vez por partida, perto do meio: antes da pergunta, o **último colocado** escolhe entre 3 temas e a pergunta passa a ser desse tema. |
-| **Frase de Ouro** | Em toda rodada de Verdadeiro ou Falso, uma frase (da 4ª em diante) vale **750** fixos, sem depender da sequência. |
+| **Frase de Ouro** | Em toda rodada de Verdadeiro ou Falso, uma frase (da 4ª em diante) vale **500** fixos, sem depender da sequência (era 750 até 23/12/2026). |
 | **Emoji Relâmpago** | Em metade das partidas com Emojinário, uma charada vira corrida: o primeiro acerto encerra e leva **500**. |
 
 No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game, nunca a primeira, e só um por pergunta. Tudo dobra na última rodada. O desempate nunca tem mini-game.
@@ -135,7 +135,7 @@ No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game
   Estimativa por faixas (errou até 5%: 750; 15%: 500; 30%: 250; menos da metade: 100) e +250
   para quem chegou mais perto. Pensou Igual: 250 ou 500 conforme quantos escreveram igual.
   Três Pistas: 750, 500 ou 250. Verdadeiro ou Falso e Antes ou Depois: 50, 100 e 250 com
-  acertos seguidos (para no 250; mudou em 23/12/2026, antes era 250, 500 e 750). Aposta: 250, 500, 750 ou 1000; acertou ganha o que apostou.
+  acertos seguidos (para no 250 e recomeça a cada rodada; mudou em 23/12/2026, antes era 250, 500 e 750). Aposta: 250, 500, 750 ou 1000; acertou ganha o que apostou.
   Prêmios únicos: Campainha 500, Berlinda 500, X1 500, Code BOOM 250 por código e 750 para
   quem sobrar, Quem acertar primeiro leva 500.
 - **Erro não tira ponto**, com exceções combinadas: na **Aposta** quem erra perde o que

@@ -179,7 +179,8 @@ test('Coringa do Lanterna: o último colocado escolhe o tema da próxima pergunt
   assert.equal(p.mini.tipo, 'coringa');
 });
 
-test('Frase de Ouro: a frase vale o triplo', () => {
+test('Frase de Ouro: vale 500 fixos, sem depender da sequência', () => {
+  assert.equal(PONTOS.ouro, 500);
   const p = comMini(null, ['a'], [{ tipo: 'vf', perguntas: 5 }]);
   p.pergunta.ouro = true;
   p.abrirRespostas(0);

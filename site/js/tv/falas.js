@@ -306,7 +306,7 @@ export const FALAS = {
     'Hora do coringa! O lanterna escolhe o tema agora!',
   ],
   miniOuro: [
-    'Frase de ouro! Acertou essa, leva o máximo, setecentos e cinquenta!',
+    'Frase de ouro! Acertou essa, leva quinhentos pontos!',
   ],
   miniEmoji: [
     'Emoji relâmpago! O primeiro que acertar a charada leva quinhentos sozinho!',

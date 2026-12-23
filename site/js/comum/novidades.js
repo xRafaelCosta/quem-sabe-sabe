@@ -11,6 +11,8 @@ export const NOVIDADES = [
         titulo: '⚖️ Melhorias',
         itens: [
           'Verdadeiro ou Falso e Antes ou Depois: os acertos seguidos agora valem 50, 100 e 250 pontos (antes 250, 500 e 750), para essas rodadas rápidas não passarem na frente das outras',
+          'Frase de Ouro: agora vale 500 pontos (antes 750)',
+          'Dedo Nervoso: acabou o limite de 300 toques, agora todos os toques contam',
         ],
       },
     ],
