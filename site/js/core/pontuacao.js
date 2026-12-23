@@ -10,9 +10,8 @@ export const PONTOS = {
   rapidez: [100, 50, 0],
   sequencia: 100,
   pistas: [750, 500, 250],
-  // V ou F e Antes ou Depois (5 a 6 s, chute de 50%): 150, 300 e 450 com acertos seguidos (para no 450)
-  vfBase: 150,
-  vfMultiplicadorMax: 3,
+  // V ou F e Antes ou Depois (5 a 6 s, chute de 50%): 1º acerto, 2º seguido, 3º seguido em diante
+  vfSequencia: [50, 100, 250],
   // Estimativa: errou até 5% / 15% / 30% / menos da metade
   estimativaFaixas: [[0.05, 750], [0.15, 500], [0.3, 250], [0.5, 100]],
   estimativaMaisPerto: 250,
@@ -159,10 +158,10 @@ export function pontosPistas(pistaIdx) {
   return PONTOS.pistas[pistaIdx] ?? 0;
 }
 
-/** V ou F e Antes ou Depois: acertos seguidos multiplicam (150, 300, 450). */
+/** V ou F e Antes ou Depois: acertos seguidos valem mais (50, 100, 250; para no 250). */
 export function pontosVF(sequenciaVF) {
-  const mult = Math.min(Math.max(sequenciaVF, 1), PONTOS.vfMultiplicadorMax);
-  return PONTOS.vfBase * mult;
+  const i = Math.min(Math.max(sequenciaVF, 1), PONTOS.vfSequencia.length) - 1;
+  return PONTOS.vfSequencia[i];
 }
 
 export function erroRelativo(palpite, resposta) {

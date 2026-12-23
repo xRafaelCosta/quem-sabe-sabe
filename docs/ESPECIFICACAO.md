@@ -134,8 +134,8 @@ No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game
   vale **500**; a rapidez é só um bônus pequeno: **+100** no 1º terço do tempo, **+50** no 2º.
   Estimativa por faixas (errou até 5%: 750; 15%: 500; 30%: 250; menos da metade: 100) e +250
   para quem chegou mais perto. Pensou Igual: 250 ou 500 conforme quantos escreveram igual.
-  Três Pistas: 750, 500 ou 250. Verdadeiro ou Falso e Antes ou Depois: 150, 300 e 450 com
-  acertos seguidos (para no 450; mudou em 23/12/2026, antes era 250, 500 e 750). Aposta: 250, 500, 750 ou 1000; acertou ganha o que apostou.
+  Três Pistas: 750, 500 ou 250. Verdadeiro ou Falso e Antes ou Depois: 50, 100 e 250 com
+  acertos seguidos (para no 250; mudou em 23/12/2026, antes era 250, 500 e 750). Aposta: 250, 500, 750 ou 1000; acertou ganha o que apostou.
   Prêmios únicos: Campainha 500, Berlinda 500, X1 500, Code BOOM 250 por código e 750 para
   quem sobrar, Quem acertar primeiro leva 500.
 - **Erro não tira ponto**, com exceções combinadas: na **Aposta** quem erra perde o que

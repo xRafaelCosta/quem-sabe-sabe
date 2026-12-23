@@ -148,7 +148,7 @@ test('Antes ou Depois: relâmpago com sequência multiplicando, como o V ou F', 
     assert.match(textoAnos(p.pergunta), /: \d{4} · /);
     p.avancar();
   }
-  assert.deepEqual(seq, [150, 300, 450]);
+  assert.deepEqual(seq, [50, 100, 250]);
 });
 
 // ------------------------------------------------------------ Último de Pé
