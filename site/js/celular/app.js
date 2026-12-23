@@ -1177,10 +1177,10 @@ function VotoX1Cel({ v }) {
   const [a, b] = vo.dupla;
   if (!vo.souVotante) {
     return html`<div class="aviso-cel olhe"><b>${x.souDesafiante || x.souEscolhido ? 'Você vai pro X1!' : 'Vem pro X1'}</b>
-      <small>Quem está de fora está votando em quem vai ganhar de ${x.souDesafiante ? b.nome : x.souEscolhido ? a.nome : 'quem'}.</small>
+      <small>Quem está de fora está votando em quem vai ganhar: ${a.nome} ou ${b.nome}.</small>
       <small>Votos: ${vo.votos} de ${vo.total}</small></div>`;
   }
-  return html`<div class="aviso-cel olhe"><b>${a.nome} × ${b.nome}</b><small>Quem leva o X1? Acertou, ganha +${vo.premio} se ele vencer a melhor de 3.</small>
+  return html`<div class="aviso-cel olhe"><b>${a.nome} × ${b.nome}</b><small>Quem leva o X1? Vote: +${vo.premio} se a sua escolha vencer a melhor de 3.</small>
     <div class="palpite-duelo">${vo.dupla.map((d, i) => html`<button class=${vo.meuVoto === i ? 'marcado' : ''} disabled=${vo.meuVoto != null}
       onClick=${() => { if (acao('votarX1', { alvo: i })) vibrar(40); }}><${Avatar} id=${d.personagem} tamanho="16vw" />${d.nome}</button>`)}</div>
     ${vo.meuVoto != null ? html`<small>Voto enviado! Votos: ${vo.votos} de ${vo.total}</small>` : ''}</div>`;
@@ -1622,7 +1622,7 @@ function Responder({ v }) {
   if (!p.participa && v.x1?.duelo) {
     const [a, b] = v.x1.duelo;
     return html`<div class="aviso-cel olhe"><small>Vem pro X1</small><b>${a.nome} ${a.placar} × ${b.placar} ${b.nome}</b>
-      ${v.x1.meuVoto ? html`Seu voto: <b>${v.x1.meuVoto.nome}</b> (+${v.x1.meuVoto.premio} se ele vencer)<br />` : ''}${v.x1.jaDuelei ? 'Você já duelou. Torça!' : 'Aguarde: você ainda vai duelar.'}</div><${CartaoPergunta} v=${v} alternativas />`;
+      ${v.x1.meuVoto ? html`Seu voto: <b>${v.x1.meuVoto.nome}</b> (+${v.x1.meuVoto.premio} se vencer)<br />` : ''}${v.x1.jaDuelei ? 'Você já duelou. Torça!' : 'Aguarde: você ainda vai duelar.'}</div><${CartaoPergunta} v=${v} alternativas />`;
   }
   if (!p.participa && p.mini?.tipo === 'dueloSurpresa') return html`<${PalpiteCel} v=${v} /><${CartaoPergunta} v=${v} alternativas />`;
   if (!p.participa) {
@@ -1950,7 +1950,7 @@ function Jogo({ v }) {
           <p class="[font-size:26px] tw-font-black [color:var(--ouro)]">${euJogo ? 'Você está no X1!' : 'Vem pro X1'}</p>
           <p><b>${a.nome}</b> ${a.placar} × ${b.placar} <b>${b.nome}</b></p>
           <p>${euJogo ? 'Quem acertar primeiro marca o ponto. Faça 2 e leve 500!' : v.longe ? 'Acompanhe a pergunta aqui.' : 'Olhe para a TV'}</p>
-          ${v.x1.meuVoto && !euJogo ? html`<p>Seu voto: <b>${v.x1.meuVoto.nome}</b> (+${v.x1.meuVoto.premio} se ele vencer)</p>` : ''}
+          ${v.x1.meuVoto && !euJogo ? html`<p>Seu voto: <b>${v.x1.meuVoto.nome}</b> (+${v.x1.meuVoto.premio} se vencer)</p>` : ''}
         </div>`;
         break;
       }
