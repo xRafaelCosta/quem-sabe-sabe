@@ -4,6 +4,30 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-23',
+    titulo: 'Telas sem rolar no celular e jogo mais bonito no computador',
+    secoes: [
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Celular: durante a partida a tela não rola mais. A pergunta, as alternativas, o mapa e os votos se ajustam ao tamanho da tela, em pé ou deitado',
+          'Celular deitado: as alternativas ficam lado a lado, Verdadeiro e Falso ficam um ao lado do outro e o mapa fica à esquerda com os botões à direita',
+          'Computador: a TV aparece como um telão com moldura e luz, sem as faixas pretas, e o painel de respostas ficou maior, com a mesma cara do celular',
+          'Computador: dá para responder pelo teclado (A, B, C, D ou 1, 2, 3, 4; no Verdadeiro ou Falso, V e F), e os botões reagem quando o mouse passa por cima',
+          'Sala de espera: aparecem as carinhas de quem já entrou, e no computador a partida escolhida fica ao lado, sem metade da tela vazia',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Arrastar o dedo na tela e soltar em cima de uma alternativa não marca mais a resposta sem querer',
+          'Onde Fica?: arrastar o dedo no mapa não muda mais o pino de lugar; para marcar, é só tocar',
+          'Um toque que cai num botão que acabou de aparecer (a tela trocou embaixo do dedo) não conta como resposta',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-22g',
     titulo: 'Crie seu personagem, Segura o Tempo, mapa no celular e jogo mais vivo para quem está longe',
     secoes: [

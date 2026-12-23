@@ -320,12 +320,14 @@ function Lobby({ v }) {
         ${meu ? html`<button class="botao fino" onClick=${() => setCriando(true)}>Editar</button>` : ''}
         <button class="botao fino" onClick=${() => setTrocar(true)}>Trocar</button></div></div>
     </div>`}
-    <p class="[margin:0] [opacity:.8] [font-size:15px]">Na sala: ${v.lobby.jogadores.map((j) => j.nome).join(', ')}</p>
+    <div class="na-sala"><small>Na sala (${v.lobby.jogadores.length})</small>
+      <ul>${v.lobby.jogadores.map((j) => html`<li>${j.personagem ? html`<${Avatar} id=${j.personagem} tamanho="30px" />` : html`<span class="na-sala-vazio">?</span>`}<span>${j.nome}</span></li>`)}</ul>
+    </div>
     <${OndeEstou} v=${v} />
     ${v.souDiretor ? html`
       <${Configurar} cfg=${v.lobby.config} n=${v.lobby.jogadores.length} />
       <button class="botao grande comecar" onClick=${() => { vibrar(60); acao('iniciar'); }}>Começar o jogo!</button>`
-      : html`<${PartidaEscolhida} cfg=${v.lobby.config} /><div class="[background:rgba(0,0,0,.25)] [border-radius:16px] [padding:18px] tw-text-center tw-font-bold">Aguardando quem dirige escolher a partida e começar…</div>`}
+      : html`<${PartidaEscolhida} cfg=${v.lobby.config} /><div class="aguardando-diretor [background:rgba(0,0,0,.25)] [border-radius:16px] [padding:18px] tw-text-center tw-font-bold">Aguardando quem dirige escolher a partida e começar…</div>`}
   </div>`;
 }
 
@@ -486,6 +488,16 @@ function PlacarCel({ v, titulo }) {
 }
 
 // ------------------------------------------------------------ respostas
+
+/** Grade de gente para escolher (votar, roubar, chamar pro X1): colunas pelo tanto de gente,
+ *  para caber na tela sem rolar. Em pé: 2, 3 ou 4 colunas; deitado: até 4 por linha. */
+function estiloGrade(n) {
+  const cols = n <= 1 ? 1 : n <= 4 ? 2 : n <= 9 ? 3 : 4;
+  const deitado = n <= 4 ? Math.max(n, 1) : n <= 6 ? 3 : 4;
+  const linhas = Math.ceil(n / cols);
+  const av = linhas <= 2 ? 'min(16vw, 9dvh, 72px)' : linhas <= 3 ? 'min(13vw, 7dvh, 56px)' : 'min(10vw, 5.5dvh, 44px)';
+  return `--cols:${cols};--cols-deitado:${deitado};--linhas:${linhas};--linhas-deitado:${Math.ceil(n / deitado)};--av:${av}`;
+}
 
 function Escolha({ aoResponder, alternativas, sumidas = [] }) {
   // Alternativas Sumindo: a que sumiu fica invisível (sem mudar os outros de lugar)
@@ -1005,7 +1017,7 @@ function RelampagoCel({ v }) {
 }
 
 function VF({ aoResponder }) {
-  return html`<div class="[flex:1] tw-grid [grid-template-rows:1fr_1fr] [gap:16px]">
+  return html`<div class="vf-botoes [flex:1] tw-grid [grid-template-rows:1fr_1fr] [gap:16px]">
     <button class="resp verdadeiro" onClick=${() => aoResponder(true, 'Verdadeiro')}>Verdadeiro</button>
     <button class="resp falso" onClick=${() => aoResponder(false, 'Falso')}>Falso</button>
   </div>`;
@@ -1150,7 +1162,7 @@ function DesafioCel({ v }) {
   }
   if (x.souDesafiante && x.alvos) {
     return html`<div class="roubo-cel"><b>${x.repescagem ? 'Repescagem!' : 'Sua vez de chamar!'}</b><small>${x.repescagem ? 'Escolha qual dos perdedores você quer enfrentar.' : 'Quem vem pro X1 com você?'}</small></div>
-      <div class="alvos-roubo">${x.alvos.map((a, i) => html`<button class="alvo" onClick=${() => { if (acao('desafiar', { alvo: i })) vibrar(60); }}>
+      <div class="alvos-roubo grade-gente" style=${estiloGrade(x.alvos.length)}>${x.alvos.map((a, i) => html`<button class="alvo" onClick=${() => { if (acao('desafiar', { alvo: i })) vibrar(60); }}>
         <${Avatar} id=${a.personagem} tamanho="14vw" /><span>${a.nome}</span></button>`)}</div>`;
   }
   return html`<div class="aviso-cel olhe"><${Avatar} id=${x.desafiante.personagem} tamanho="24vw" />
@@ -1174,7 +1186,7 @@ function RouboCel({ v }) {
   }
   if (rb.souLadrao && rb.alvos) {
     return html`<div class="roubo-cel"><b>Você acertou mais rápido!</b><small>De quem você vai roubar?</small></div>
-      <div class="alvos-roubo">${rb.alvos.map((a, i) => html`<button class="alvo" onClick=${() => { if (acao('roubar', { alvo: i })) vibrar(60); }}>
+      <div class="alvos-roubo grade-gente" style=${estiloGrade(rb.alvos.length)}>${rb.alvos.map((a, i) => html`<button class="alvo" onClick=${() => { if (acao('roubar', { alvo: i })) vibrar(60); }}>
         <${Avatar} id=${a.personagem} tamanho="14vw" /><span>${a.nome}</span>${a.pontos != null ? html`<b>${pontos(a.pontos)}</b>` : ''}</button>`)}</div>`;
   }
   return html`<div class="aviso-cel olhe"><${Avatar} id=${rb.ladrao.personagem} tamanho="24vw" />
@@ -1319,7 +1331,7 @@ function RabiscoCel({ v }) {
 /** Quem é Mais Provável?: um botão para cada pessoa da sala (pode votar em si mesmo). */
 function VotoCel({ candidatos, aoResponder }) {
   return html`<div class="votar-cel"><small>Vote em alguém da sala</small>
-    <div class="alvos-roubo">${candidatos.map((c, i) => html`<button class="alvo" onClick=${() => aoResponder(i, c.eu ? 'Você mesmo' : c.nome)}>
+    <div class="alvos-roubo grade-gente" style=${estiloGrade(candidatos.length)}>${candidatos.map((c, i) => html`<button class="alvo" onClick=${() => aoResponder(i, c.eu ? 'Você mesmo' : c.nome)}>
       <${Avatar} id=${c.personagem} tamanho="14vw" /><span>${c.eu ? 'Eu' : c.nome}</span></button>`)}</div>
   </div>`;
 }
@@ -2000,7 +2012,11 @@ function Jogo({ v }) {
   const suspense = v.fase === 'revelando' && !v.tv?.revelado;
   const ptsTopo = (v.eu?.pontos ?? 0) - (suspense && !v.bomba ? (v.resultado?.pontos ?? 0) : 0);
   const mostraPos = v.eu?.posicao && v.eu.total > 1 && !suspense && !['lobby', 'podio'].includes(v.fase);
-  return html`<div class="cel-jogo" style=${coresQuadro(quadroDoCelular(v))}>
+  // durante a partida a tela não rola: o miolo se ajusta ao espaço (lobby e pódio rolam)
+  const fixa = !['lobby', 'podio', 'fora'].includes(v.fase);
+  marcarTroca(`${v.fase}|${v.pergunta?.n ?? ''}|${v.pergunta?.etapa ?? ''}|${v.pergunta?.respondi ? 1 : 0}`);
+  const dicaTeclado = v.pc && TECLAS_FASES.has(v.fase);
+  return html`<div class=${`cel-jogo ${fixa ? 'tela-fixa' : ''}`} data-fase=${v.fase} style=${coresQuadro(quadroDoCelular(v))}>
     <header class="cel-topo">
       <${Avatar} id=${v.eu?.personagem} tamanho="min(10vw, 40px)" />
       <span class="[flex:1] tw-font-extrabold [font-size:18px] tw-overflow-hidden tw-text-ellipsis tw-whitespace-nowrap">${v.eu?.nome}${v.souDiretor ? ' 👑' : ''}</span>
@@ -2014,6 +2030,7 @@ function Jogo({ v }) {
     </header>
     <main class="cel-corpo"><${FalaZe} v=${v} /><${ReacoesCel} lista=${v.longe ? v.reacoes : null} />${v.escudo ? html`<div class="tw-fixed [top:8px] [left:50%] [transform:translateX(-50%)] [font-size:13px] tw-font-extrabold [background:rgba(6,214,160,.9)] [color:#053] [border-radius:999px] [padding:2px_10px] [z-index:20]">🛡️ Escudo ativo</div>` : ''}<${FaixaMiniCel} v=${v} />${v.x1?.duelo && v.x1.duelo.some((j) => j.eu) && v.fase === 'respondendo' ? html`<div class="faixa-mini">⚔️ X1: ${v.x1.duelo.map((j) => `${j.eu ? 'Você' : j.nome} ${j.placar}`).join(' × ')}</div>` : ''}${corpo}</main>
     <footer class="cel-rodape">
+      ${dicaTeclado ? html`<p class="dica-teclado">Pelo teclado: <kbd>A</kbd><kbd>B</kbd><kbd>C</kbd><kbd>D</kbd> ou <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd> escolhem a opção</p>` : ''}
       <${BarraReacoes} v=${v} />
       <${Diretor} v=${v} />
     </footer>
@@ -2062,6 +2079,53 @@ document.addEventListener('visibilitychange', () => { if (rede) manterTelaAcesa(
 // com o teclado aberto a fileira de emotes some (não cobre o campo de resposta)
 document.addEventListener('focusin', (e) => { if (e.target.matches?.('input, textarea')) document.body.classList.add('digitando'); });
 document.addEventListener('focusout', () => document.body.classList.remove('digitando'));
+
+// ------------------------------------------------------------ toque sem querer e teclado
+
+// Arrastou a tela e soltou em cima de um botão? Esse toque não vale. Também não vale o toque
+// que cai num botão que acabou de aparecer (a tela trocou embaixo do dedo).
+const FOLGA_ROLAGEM_MS = 350;
+const FOLGA_TROCA_MS = 300;
+let ultimaRolagem = -1e9;
+let ultimaTroca = -1e9;
+let chaveTroca = '';
+function marcarTroca(chave) {
+  if (chave !== chaveTroca) { chaveTroca = chave; ultimaTroca = performance.now(); }
+}
+document.addEventListener('scroll', () => { ultimaRolagem = performance.now(); }, { capture: true, passive: true });
+document.addEventListener('click', (e) => {
+  if (!e.isTrusted || !e.target?.closest) return;
+  const botao = e.target.closest('.cel-corpo button');
+  if (!botao) return;
+  const agora = performance.now();
+  if (agora - ultimaRolagem < FOLGA_ROLAGEM_MS || agora - ultimaTroca < FOLGA_TROCA_MS) {
+    e.preventDefault();
+    e.stopPropagation();
+  }
+}, true);
+
+// No computador, as teclas escolhem: A/B/C/D… ou 1/2/3/4… (na ordem dos botões da tela);
+// no Verdadeiro ou Falso, V e F também valem.
+const TECLAS_FASES = new Set(['respondendo', 'desafiando', 'roubando']);
+const SELETOR_OPCOES = '.cel-corpo .resp:not(:disabled):not(.sumiu), .cel-corpo .alvo:not(:disabled), .cel-corpo .item-ord';
+document.addEventListener('keydown', (e) => {
+  if (e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.target?.closest?.('input, textarea, select, [contenteditable]')) return;
+  const k = e.key.toLowerCase();
+  let alvo = null;
+  if (k === 'v') alvo = document.querySelector('.cel-corpo .resp.verdadeiro');
+  else if (k === 'f' && document.querySelector('.cel-corpo .resp.falso')) alvo = document.querySelector('.cel-corpo .resp.falso');
+  if (!alvo) {
+    const i = /^[1-9]$/.test(k) ? Number(k) - 1 : /^[a-i]$/.test(k) ? k.charCodeAt(0) - 97 : -1;
+    if (i < 0) return;
+    alvo = document.querySelectorAll(SELETOR_OPCOES)[i] ?? null;
+  }
+  if (!alvo) return;
+  e.preventDefault();
+  alvo.classList.add('tecla');
+  setTimeout(() => alvo.classList.remove('tecla'), 140);
+  alvo.click();
+});
 
 // ------------------------------------------------------------ voz no celular (longe da TV)
 
@@ -2224,7 +2288,7 @@ function App({ codigoInicial }) {
   // no computador o painel é o mesmo do celular (perto da TV: a TV é o espelho ao lado)
   const v = { ...vista, longe: pc ? false : longe, mudarLonge, codigo: entrou.codigo, pc, mudarPc, somCel, mudarSomCel, reacoes };
   if (pc && vista.fase !== 'lobby' && vista.fase !== 'fora') {
-    return html`${faixa}<div class="pc-grade"><${TelaEspelho} estado=${espelho} /><aside class="pc-lado"><${Jogo} v=${v} /></aside></div>`;
+    return html`${faixa}<div class="pc-grade" style=${coresQuadro(quadroDoCelular(v))}><${TelaEspelho} estado=${espelho} /><aside class="pc-lado"><${Jogo} v=${v} /></aside></div>`;
   }
   return html`${faixa}<div class=${pc ? 'pc-lobby' : ''}><${Jogo} v=${v} /></div>`;
 }
