@@ -4,6 +4,19 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-23b',
+    titulo: 'Entrar na sala ficou mais firme',
+    secoes: [
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Quando o Wi-Fi não deixa o celular falar com a TV, o celular agora explica o motivo e o que fazer',
+          'Uma queda rápida da internet não troca mais o código da sala nem derruba quem já estava jogando',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23',
     titulo: 'Telas sem rolar no celular e jogo mais bonito no computador',
     secoes: [
