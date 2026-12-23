@@ -4,7 +4,7 @@
 
 export const NOVIDADES = [
   {
-    id: '2026-12-23c',
+    id: '2026-12-23d',
     titulo: 'Mini-games relâmpago sem travar',
     secoes: [
       {
