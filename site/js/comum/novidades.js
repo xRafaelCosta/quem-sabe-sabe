@@ -15,6 +15,12 @@ export const NOVIDADES = [
           'Dedo Nervoso: acabou o limite de 300 toques, agora todos os toques contam',
         ],
       },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Fuja da Maioria e Code BOOM: o Zé agora diz os pontos certos',
+        ],
+      },
     ],
   },
   {
