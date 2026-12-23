@@ -313,7 +313,7 @@ export const FALAS = {
   ],
   codeboom: [
     'Code BOOM! Cada um esconde um código de dois números. Em cada turno, cada jogador vira alvo e todo mundo chuta o código dele ao mesmo tempo. Verde, acertou o número. Vermelho, errou. Descobriu o código inteiro? BOOM! Duzentos e cinquenta pontos. E quem sobrar com o código inteiro leva setecentos e cinquenta!',
-    'Hora do Code BOOM! Esconda bem seus dois números. Quem descobrir o código de alguém destrói esse jogador e leva quinhentos pontos. Sobreviveu até o fim? Mil pontos!',
+    'Hora do Code BOOM! Esconda bem seus dois números. Quem descobrir o código de alguém destrói esse jogador e leva duzentos e cinquenta pontos. Sobreviveu até o fim? Setecentos e cinquenta!',
   ],
   boomEscolha: [
     'Escondam seus códigos! Dois números de zero a nove, no celular. Ninguém pode ver!',
@@ -609,7 +609,7 @@ export const FALAS = {
     'E essa aqui? Decifra pra mim!',
   ],
   fuja: [
-    'Fuja da Maioria! Aqui não tem resposta certa: ganha quem escolher o que pouca gente escolheu. Ficou sozinho? Setecentos e cinquenta pontos!',
+    'Fuja da Maioria! Aqui não tem resposta certa: ganha quem escolher o que pouca gente escolheu. Ficou sozinho? Quinhentos pontos!',
     'Rodada Fuja da Maioria! Pense no que a turma vai escolher... e escolha o contrário!',
   ],
   fujaVenceu: [
@@ -617,7 +617,7 @@ export const FALAS = {
     'A minoria venceu essa!',
   ],
   fujaSozinho: [
-    'Teve gente sozinha numa opção! Setecentos e cinquenta pontos para quem fugiu de todo mundo!',
+    'Teve gente sozinha numa opção! Quinhentos pontos para quem fugiu de todo mundo!',
   ],
   fujaEmpate: [
     'Empate! Ninguém conseguiu fugir da turma.',
