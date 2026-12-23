@@ -53,6 +53,7 @@ export const PONTOS = {
   ouro: 750, // Frase de Ouro: a frase vale o máximo do V ou F, sem depender da sequência
   // Vem pro X1: quem vence o duelo (melhor de 3)
   x1: 500,
+  palpiteX1: 250, // quem votou, antes do duelo, em quem venceu a melhor de 3
   // Code BOOM: cada um que descobrir um código; quem sobrar com o código inteiro
   boomDestruir: 250,
   boomSobrevivente: 750,

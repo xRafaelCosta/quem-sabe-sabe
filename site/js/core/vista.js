@@ -7,6 +7,7 @@ import { CHANCES_EMOJI } from './config.js';
 import { corTinta, textoSegundos } from './relampago.js';
 import { PASSO_GENIUS_MS } from './genius.js';
 import { VALORES_CASSINO, FASES_CASSINO } from './cassino.js';
+import { PONTOS } from './pontuacao.js';
 
 /** O texto que a TV mostra como pergunta (quem joga de longe lê no celular). */
 function textoNaTela(q) {
@@ -255,7 +256,18 @@ export function vistaCelular(p, id, agora = 0) {
       repescagem: Boolean(x.repescagem),
       duelo: x.duelo ? x.duelo.ids.map((i) => ({ ...pessoa(i), placar: x.duelo.placar[i], eu: i === id })) : null,
       jaDuelei: x.usados.includes(id) && !(x.duelo?.ids.includes(id)),
-      restanteMs: p.fase === 'desafiando' && p.prazo != null ? Math.max(0, p.prazo - agora) : null,
+      restanteMs: (p.fase === 'desafiando' || p.fase === 'x1Votando') && p.prazo != null ? Math.max(0, p.prazo - agora) : null,
+      // votação antes do duelo: quem está de fora aposta em quem vai levar
+      votacao: p.fase === 'x1Votando' && x.votos && x.escolhido ? {
+        dupla: [x.desafiante, x.escolhido].map(pessoa),
+        souVotante: p.votantesX1().includes(id),
+        meuVoto: x.votos.palpites[id] ? [x.desafiante, x.escolhido].indexOf(x.votos.palpites[id]) : null,
+        votos: Object.keys(x.votos.palpites).length,
+        total: p.votantesX1().length,
+        premio: PONTOS.palpiteX1 * (p.rodada?.dobro ? 2 : 1),
+      } : null,
+      // o voto de cada um segue na tela durante o duelo (só o meu, e o prêmio)
+      meuVoto: x.votos?.palpites[id] ? { nome: p.jogador(x.votos.palpites[id])?.nome ?? '', premio: PONTOS.palpiteX1 * (p.rodada?.dobro ? 2 : 1) } : null,
     };
   }
   // Coringa do Lanterna: o último colocado escolhe o tema da próxima pergunta
@@ -340,6 +352,11 @@ export function vistaCelular(p, id, agora = 0) {
         vencedor: p.jogador(p.resultado.x1.vencedor)?.nome ?? null,
         souVencedor: p.resultado.x1.vencedor === id,
         placar: p.resultado.x1.ids.map((i) => ({ nome: p.jogador(i)?.nome ?? '', n: p.resultado.x1.placar[i] })),
+        // o meu voto no duelo (só no fim do duelo) e quantos acertaram
+        palpite: p.resultado.x1.palpites?.[id]
+          ? { nome: p.jogador(p.resultado.x1.palpites[id].alvo)?.nome ?? '', acertou: p.resultado.x1.palpites[id].acertou, pontos: p.resultado.x1.palpites[id].pontos }
+          : null,
+        acertaramVoto: p.resultado.x1.palpites ? Object.values(p.resultado.x1.palpites).filter((x) => x.acertou).length : 0,
       } : null,
       primeiroLeva: p.resultado.primeiroLeva
         ? { vencedor: p.jogador(p.resultado.primeiroLeva.vencedor)?.nome ?? null, souEu: p.resultado.primeiroLeva.vencedor === id }

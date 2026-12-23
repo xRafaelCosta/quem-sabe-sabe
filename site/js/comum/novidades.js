@@ -4,6 +4,18 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-23c',
+    titulo: 'Vote em quem vai ganhar o Vem pro X1',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Vem pro X1: antes de cada duelo, quem está de fora vota no celular em quem vai ganhar a melhor de 3. Quem votar no vencedor leva 250 pontos (500 na rodada dobrada). Se o duelo terminar empatado, ninguém leva',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23',
     titulo: 'Telas sem rolar no celular e jogo mais bonito no computador',
     secoes: [

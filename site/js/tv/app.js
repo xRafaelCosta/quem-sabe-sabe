@@ -178,7 +178,7 @@ function plano() {
   switch (partida.fase) {
     case 'aberturaRodada': return 'abertura';
     case 'apostando': case 'lendo': case 'cassinoMinima': case 'cassinoIr': case 'cassinoAposta': case 'cassinoPaga': return 'leitura';
-    case 'respondendo': case 'roubando': case 'desafiando': case 'coringa': case 'escolhendoCodigo': case 'chutandoBoom': case 'relampago': case 'geniusJogando': case 'impostorEscrevendo': case 'impostorVotando': case 'qeEscrevendo': case 'qeVotando': return 'resposta';
+    case 'respondendo': case 'roubando': case 'desafiando': case 'x1Votando': case 'coringa': case 'escolhendoCodigo': case 'chutandoBoom': case 'relampago': case 'geniusJogando': case 'impostorEscrevendo': case 'impostorVotando': case 'qeEscrevendo': case 'qeVotando': return 'resposta';
     case 'impostorMostrando': case 'qeVazio': return 'leitura';
     case 'qeRevelando': return partida.qe?.revelado ? 'revela' : 'suspense';
     case 'impostorResultado': return partida.impostor?.revelado ? 'revela' : 'suspense';
@@ -297,7 +297,7 @@ function AberturaRodada() {
 // ------------------------------------------------------------ pergunta
 
 function Cronometro() {
-  if (!['respondendo', 'apostando', 'roubando', 'desafiando', 'coringa', 'escolhendoCodigo', 'chutandoBoom', 'cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(partida.fase) || partida.prazo == null) return html`<div class="cronometro parado"></div>`;
+  if (!['respondendo', 'apostando', 'roubando', 'desafiando', 'x1Votando', 'coringa', 'escolhendoCodigo', 'chutandoBoom', 'cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(partida.fase) || partida.prazo == null) return html`<div class="cronometro parado"></div>`;
   const agora = partida.pausa ? partida.pausa.inicio : Date.now();
   const resta = Math.max(0, partida.prazo - agora);
   const seg = Math.ceil(resta / 1000);
@@ -1043,8 +1043,41 @@ function PainelX1() {
       <span class="pd-nome">${j.nome}</span>
       <span class="x1-placar">${[0, 1].map((i) => html`<i class=${i < placar(id) ? 'cheio' : ''}></i>`)}</span>
       ${venceu ? html`<b class="faixa-pts">${comSinal(partida.resultado.porJogador[id]?.pontos)}</b>` : ''}
+      ${votantesDoLado(id).length ? html`<span class="tw-flex tw-flex-wrap tw-justify-center [gap:6px] [max-width:300px]">${votantesDoLado(id).map((v) => html`<${Avatar} id=${partida.jogador(v).personagem} tamanho="40px" figura key=${v} />`)}</span>` : ''}
+      ${venceu && rx?.palpites && votantesDoLado(id).length ? html`<span class="[font-size:26px] tw-font-extrabold [color:#7CFF9B] tw-text-center">${comSinal(PONTOS.palpiteX1 * (partida.rodada?.dobro ? 2 : 1))} pra quem votou</span>` : ''}
     </div>`;
   })}</div>`;
+}
+
+/** Quem votou em cada lado do duelo (a TV só mostra de que lado depois que a votação fecha). */
+function votantesDoLado(lado) {
+  const pal = partida.x1?.votos?.palpites ?? {};
+  return Object.keys(pal).filter((id) => pal[id] === lado);
+}
+
+/** Vem pro X1: antes do duelo, quem está de fora vota no celular em quem vai ganhar. */
+function TelaVotoX1() {
+  const x = partida.x1;
+  const dupla = [x.desafiante, x.escolhido].map((id) => partida.jogador(id));
+  const votos = x.votos?.palpites ?? {};
+  const fechado = Boolean(x.votos?.fechado);
+  const total = partida.votantesX1().length;
+  const premio = PONTOS.palpiteX1 * (partida.rodada?.dobro ? 2 : 1);
+  return html`<div class=${`tela-roubo tela-x1 ${fechado ? 'feito' : ''}`}>
+    <${Cronometro} />
+    <h1 class="titulo">${fechado ? html`Votos fechados! <b>${dupla[0].nome}</b> × <b>${dupla[1].nome}</b>` : html`Quem leva o X1? <b>Vote no celular!</b>`}</h1>
+    <div class="[flex:1] [width:100%] tw-flex tw-items-center tw-justify-center [gap:160px]">
+      ${dupla.map((j, k) => html`<div class="roubo-ladrao" key=${j.id}>
+        <${Avatar} id=${j.personagem} tamanho="230px" figura humor=${fechado ? null : 'piscando'} />
+        <span class="roubo-nome">${j.nome}</span>
+        <div class="tw-flex tw-flex-wrap tw-justify-center [gap:8px] [max-width:380px] [min-height:64px]">${fechado
+          ? votantesDoLado(j.id).map((id) => html`<${Avatar} id=${partida.jogador(id).personagem} tamanho="56px" figura key=${id} />`)
+          : ''}</div>
+        ${fechado ? html`<span class="[font-size:30px] tw-font-extrabold [color:var(--ouro)]">${votantesDoLado(j.id).length} ${votantesDoLado(j.id).length === 1 ? 'voto' : 'votos'}</span>` : ''}
+      </div>`)}
+    </div>
+    <p class="roubo-dica">${fechado ? `Quem votou em quem vencer a melhor de 3 leva ${premio} pontos!` : `Votaram: ${Object.keys(votos).length} de ${total}. Acertou o vencedor do duelo? Leva ${premio} pontos!`}</p>
+  </div>`;
 }
 
 /** Vem pro X1: quem desafia escolhe no celular; a TV mostra quem ainda pode ser chamado. */
@@ -1280,9 +1313,9 @@ function PlacarAoVivo() {
   const caixa = useRef(null);
   const antes = useRef(new Map());
   const revelado = partida.fase === 'revelando' && roteiro.cena.detalhe;
-  const res = partida.fase === 'revelando' && !revelado && !partida.bomba ? partida.resultado?.porJogador : null;
+  const res = partida.fase === 'revelando' && !revelado && !partida.bomba;
   const lista = partida.ranking()
-    .map((j, k) => ({ j, k, pts: j.pontos - (res?.[j.id]?.pontos ?? 0) }))
+    .map((j, k) => ({ j, k, pts: j.pontos - (res ? partida.ganhoNaPergunta(j.id) : 0) }))
     .sort((a, b) => b.pts - a.pts || a.k - b.k);
   const compacto = lista.length > 8;
   const mostra = lista.length > 10 ? lista.slice(0, 9) : lista;
@@ -1783,7 +1816,7 @@ function Ranking({ ganhos }) {
   const duasColunas = rk.length > 8;
   const porColuna = duasColunas ? Math.ceil(rk.length / 2) : rk.length;
   const altura = duasColunas ? 86 : 92;
-  const res = ganhos ? partida.resultado?.porJogador : null;
+  const res = ganhos;
   return html`<div class=${`ranking ${duasColunas ? 'duas' : ''}`} style=${`height:${porColuna * altura}px`}>
     ${rk.map((j, idx) => {
       const antes = secreto ? idx : j.posicaoAntes ?? idx;
@@ -1791,7 +1824,7 @@ function Ranking({ ganhos }) {
       const col = Math.floor(pos / porColuna);
       const lin = pos % porColuna;
       const mov = partida.numeroPergunta <= 1 ? '' : antes > idx ? 'subiu' : antes < idx ? 'caiu' : '';
-      const ganho = res?.[j.id]?.pontos;
+      const ganho = res ? partida.ganhoNaPergunta(j.id) : undefined;
       const danca = palco.dancaDe(j.id);
       let humor = null;
       if (ganhos) humor = ganho > 0 ? 'acertou' : 'errou';
@@ -1886,6 +1919,7 @@ function Tela() {
     case 'qeEscrevendo': case 'qeVotando': case 'qeRevelando': case 'qeVazio':
       return html`<${TelaQE} key=${`qe-${partida.rodadaIdx}`} />`;
     case 'desafiando': return html`<${TelaDesafio} key=${`x1-${partida.x1?.usados.length}`} />`;
+    case 'x1Votando': return html`<${TelaVotoX1} key=${`x1v-${partida.x1?.usados.length}`} />`;
     case 'escolhendoCodigo': case 'chutandoBoom': case 'revelandoBoom': case 'boomFinal':
       return html`<${TelaBoom} key=${`boom-${partida.fase === 'escolhendoCodigo' ? 'cod' : partida.fase === 'boomFinal' ? 'fim' : `${partida.boom?.turno}-${partida.boom?.alvo}`}`} />`;
     case 'ranking': return html`<${TelaRanking} key=${`r-${partida.numeroPergunta}`} />`;
@@ -2075,6 +2109,7 @@ function tratarAcao(id, m) {
       break;
     case 'roubar': partida.roubar(id, m.alvo); break;
     case 'desafiar': partida.desafiar(id, m.alvo); break;
+    case 'votarX1': partida.votarX1(id, m.alvo); break;
     case 'codigoBoom': partida.definirCodigo(id, m.codigo); break;
     case 'genius': partida.responderGenius(id, m.toques); break;
     case 'impostor': partida.responderImpostor(id, m.valor); break;
