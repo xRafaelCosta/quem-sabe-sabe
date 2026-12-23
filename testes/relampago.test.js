@@ -463,3 +463,13 @@ test('falas novas do Zé existem para todos os mini-games e resultados', () => {
     assert.ok(chaves.has(`f/${g}-1`), g);
   }
 });
+
+test('genius relâmpago: toda sequência traz as quatro cores', () => {
+  for (let semente = 1; semente <= 500; semente += 1) {
+    let s = semente;
+    const rng = () => { s = (s * 16807) % 2147483647; return s / 2147483647; };
+    const d = criarRelampago('genius', rng);
+    assert.equal(d.sequencia.length, TAMANHO_GENIUS);
+    for (let cor = 0; cor < 4; cor += 1) assert.ok(d.sequencia.includes(cor), `semente ${semente}: faltou a cor ${cor}`);
+  }
+});

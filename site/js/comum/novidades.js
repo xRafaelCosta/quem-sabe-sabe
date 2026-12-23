@@ -4,6 +4,21 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-23c',
+    titulo: 'Mini-games relâmpago sem travar',
+    secoes: [
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Genius Relâmpago: o jogo não fica mais parado no resultado; segue sozinho para a próxima rodada',
+          'Genius Relâmpago: as quatro cores sempre aparecem na sequência, e as notas voltaram a tocar na TV',
+          'Se a voz do Zé demorar a carregar, o jogo segue sem ela em vez de ficar esperando',
+          'Celular deitado: os botões dos mini-games relâmpago e do Genius cabem inteiros na tela',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23',
     titulo: 'Telas sem rolar no celular e jogo mais bonito no computador',
     secoes: [

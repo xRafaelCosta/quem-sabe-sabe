@@ -719,6 +719,7 @@ export function voz(chave, texto) {
   audio.play().catch(() => audio.dispatchEvent(new Event('error')));
   return {
     fim,
+    posicao: () => audio.currentTime, // parada no mesmo ponto = o áudio não está chegando
     pausar: () => audio.pause(),
     continuar: () => { if (audio.paused && !audio.ended) audio.play().catch(() => {}); },
     parar: () => { audio.pause(); audio.dispatchEvent(new Event('ended')); },
