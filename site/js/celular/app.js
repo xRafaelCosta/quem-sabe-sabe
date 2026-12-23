@@ -218,7 +218,7 @@ function EscolherPersonagem({ v, aoCriar, aoVoltar }) {
       ${guardado ? html`<button type="button" onClick=${() => usar(guardado.id)}>
         <${Avatar} id=${guardado.id} tamanho="58px" /><b>Usar o meu</b><small>${guardado.nome}</small></button>`
         : html`<button type="button" onClick=${aoCriar}>
-        <i>+</i><b>Criar o meu</b><small>Rosto, cabelo e roupa</small></button>`}
+        <i>+</i><b>Criar o meu</b><small>Do seu jeito</small></button>`}
     </div>
     ${atual ? html`<button type="button" class="botao fino" onClick=${aoVoltar}>Voltar</button>` : ''}
     ${prontos ? html`<${Folha} rotulo="Personagens prontos" classe="folha-prontos" aoFechar=${() => setProntos(false)}>
