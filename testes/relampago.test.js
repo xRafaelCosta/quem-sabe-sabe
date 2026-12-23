@@ -380,10 +380,10 @@ test('sinal verde: o verde acende sozinho; tocar antes queima; tempo maior que o
 test('vista: o segredo não vai para o celular nem para o espelho antes da hora', () => {
   const p = noFimDaPrimeira('bolinhas');
   p.avancar();
-  p.jogador('c').longe = true;
+  p.marcarPc('a', true);
   p.abrirRelampago(0);
   assert.equal(p.relampago.etapa, 'mostrando');
-  // quem joga longe vê as bolinhas; quem está na sala, não
+  // o celular mostra as bolinhas; no computador elas já estão na tela da TV ao lado
   assert.equal(vistaCelular(p, 'c', 500).relampago.bolinhas.length, p.relampago.dados.n);
   assert.equal(vistaCelular(p, 'a', 500).relampago.bolinhas, undefined);
   assert.ok(p.tique(p.prazo + 1));

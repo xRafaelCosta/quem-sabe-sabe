@@ -67,7 +67,7 @@ test('a foto vira múltipla escolha: 4 lugares do mesmo mapa, sem repetir cidade
   assert.ok(posicoes.size >= 3);
 });
 
-test('Onde Fica Isso?: foto na TV, quatro lugares, acerto pela velocidade; o celular de longe recebe a foto', () => {
+test('Onde Fica Isso?: foto na TV, quatro lugares, acerto pela velocidade; o celular recebe a foto', () => {
   const p = partidaCom([{ tipo: 'fotos', perguntas: 3 }, { tipo: 'multipla', perguntas: 2 }]);
   const q = p.pergunta;
   assert.equal(q.tipo, 'multipla');

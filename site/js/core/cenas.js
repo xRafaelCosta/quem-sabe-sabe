@@ -2,7 +2,7 @@
 // Cada imagem tem várias perguntas no banco (tipo 'cena'); na mesma rodada ela pode voltar com outra.
 import { embaralhar, sortear } from './aleatorio.js';
 
-/** Os dois tamanhos da imagem de uma pergunta: a da TV e a do celular de quem joga longe. */
+/** Os dois tamanhos da imagem de uma pergunta: a da TV e a do celular. */
 export function imagemDaCena(q) {
   return { tv: `img/memoria/${q.cena}.webp`, cel: `img/memoria/${q.cena}-cel.webp` };
 }

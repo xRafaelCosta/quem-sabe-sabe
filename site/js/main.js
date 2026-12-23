@@ -2,6 +2,7 @@
 // inicial (a TV aperta "Abrir o jogo nesta TV").
 import { iniciarAudio, destravarSom } from './tv/som.js';
 import { mostrarNovidades, avisarSeNova } from './comum/novidades.js';
+import { lerGuardada, voltaDireto, valeOferecer, pegarVez, vezLivre, soltarAba } from './tv/guardada.js';
 
 const raiz = document.getElementById('app');
 const codigo = (new URLSearchParams(location.search).get('s') || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4);
@@ -87,9 +88,16 @@ function diagnostico() {
   caixaDiag.textContent = `Trava de tela: ${trava} · Vídeo: ${video}`;
 }
 
-function abrirTV() {
+function telaCheia() {
+  try { if (!document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(() => {}); } catch { /* sem tela cheia */ }
+}
+
+/** @param {object|null} guardada  partida guardada para continuar (null: abre uma sala nova) */
+function abrirTV(guardada = null) {
   iniciarAudio();
-  try { document.documentElement.requestFullscreen?.().catch(() => {}); } catch { /* sem tela cheia */ }
+  telaCheia();
+  // voltou sozinha: tela cheia e som só no primeiro toque ou tecla (o navegador não deixa antes)
+  if (guardada) ['keydown', 'pointerdown'].forEach((ev) => window.addEventListener(ev, telaCheia, { once: true }));
   ficarAcordado();
   setInterval(ficarAcordado, 10000);
   document.addEventListener('visibilitychange', ficarAcordado);
@@ -103,7 +111,7 @@ function abrirTV() {
   if (leve.has('leve')) { if (leve.get('leve') !== '0') document.body.classList.add('leve'); }
   else if (tvFraca()) document.body.classList.add('leve');
   else medirQuadros((lento) => { if (lento) document.body.classList.add('leve'); });
-  import('./tv/app.js').then((m) => m.iniciarTV(raiz)).catch(falha);
+  import('./tv/app.js').then((m) => m.iniciarTV(raiz, guardada)).catch(falha);
 }
 
 /** Fire TV, Android TV e afins: aparelhos de TV com processador fraco. */
@@ -129,22 +137,45 @@ function medirQuadros(fim) {
   setTimeout(() => requestAnimationFrame(passo), 3000); // depois que a tela inicial assentou
 }
 
-function mostrarInicio() {
+/** "Rodada 2 de 5 · Ana, Beto e mais 3" */
+function resumoDaPartida({ rodada, rodadas, nomes }) {
+  const quem = nomes.length > 4 ? `${nomes.slice(0, 3).join(', ')} e mais ${nomes.length - 3}` : nomes.join(', ').replace(/, ([^,]*)$/, ' e $1');
+  return `Rodada ${rodada} de ${rodadas} · ${quem}`;
+}
+
+function mostrarInicio(guardada = null) {
   raiz.innerHTML = `<div class="inicio tw-h-screen tw-overflow-y-auto tw-flex tw-flex-col tw-items-center tw-justify-center tw-gap-[clamp(6px,2vh,22px)] tw-text-center tw-p-[clamp(8px,2vh,24px)]">
     <div class="logo grande"><span class="[color:#fff] [text-shadow:0_.06em_0_#c81d4e,_0_.1em_.2em_rgba(0,0,0,.5)]">Quem Sabe,</span><span class="logo-2">Sabe!</span></div>
     <p class="inicio-sub tw-m-0 tw-text-[length:clamp(14px,min(2.2vw,3vh),30px)] tw-opacity-[.85]">O jogo de perguntas da sala de casa</p>
-    <button id="btn-tv" class="botao grande" autofocus>Abrir o jogo nesta TV</button>
+    ${guardada ? '<button id="btn-continuar" class="botao grande">▶ Continuar a partida</button><p id="resumo-partida" class="inicio-resumo"></p>' : ''}
+    <button id="btn-tv" class="botao ${guardada ? 'fino' : 'grande'}" autofocus>${guardada ? 'Abrir uma sala nova nesta TV' : 'Abrir o jogo nesta TV'}</button>
     <button id="btn-cel" class="botao fino">Vou jogar pelo celular ou computador</button>
     <button id="btn-novidades" class="botao fino">✨ Novidades</button>
     <p class="dica">Na TV, aperte o botão do meio do controle.</p>
   </div>`;
-  const btn = document.getElementById('btn-tv');
-  btn.addEventListener('click', abrirTV);
+  const btnTV = document.getElementById('btn-tv');
+  btnTV.addEventListener('click', () => abrirTV());
+  const btnContinuar = document.getElementById('btn-continuar');
+  if (guardada) {
+    document.getElementById('resumo-partida').textContent = resumoDaPartida(guardada.resumo); // nomes: só como texto
+    btnContinuar.addEventListener('click', () => abrirTV(guardada));
+  }
+  const btn = btnContinuar ?? btnTV;
   document.getElementById('btn-cel').addEventListener('click', () => abrirCelular(null));
   document.getElementById('btn-novidades').addEventListener('click', () => mostrarNovidades({ todas: true }));
   btn.focus();
   avisarSeNova({ aoFechar: () => btn.focus() });
 }
 
+/** A TV recarregou no meio do jogo: volta sozinha. Senão, a tela inicial (que oferece continuar, se der). */
+async function comecar() {
+  const guardada = lerGuardada();
+  if (!guardada) { mostrarInicio(); return; }
+  // outra aba deste navegador pode estar com o jogo aberto: não mexe na sala dela
+  if (voltaDireto(guardada) && await pegarVez(1500)) { abrirTV(guardada); return; }
+  soltarAba();
+  mostrarInicio(valeOferecer(guardada) && await vezLivre() ? guardada : null);
+}
+
 if (codigo) abrirCelular(codigo);
-else mostrarInicio();
+else comecar().catch(falha);

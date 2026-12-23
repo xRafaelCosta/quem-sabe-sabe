@@ -21,10 +21,10 @@ const MULTIPLAS = Array.from({ length: 12 }, (_, i) => ({
   id: `mc-brasil-${i}`, tipo: 'multipla', categoria: 'brasil', dificuldade: 'facil', pergunta: `P ${i}?`, alternativas: ['a', 'b', 'c', 'd'], correta: 1,
 }));
 
-function partidaCom(rodadas, { longe = [] } = {}) {
+function partidaCom(rodadas, { pc = [] } = {}) {
   const p = new Partida({ banco: [...CENAS, ...MULTIPLAS], rng: criarRng(7), historico: new Set() });
   ['a', 'b', 'c'].forEach((n) => p.entrar(n, n.toUpperCase()));
-  longe.forEach((id) => p.marcarLonge(id, true));
+  pc.forEach((id) => p.marcarPc(id, true));
   p.configurar('a', { rodadas, tempo: 'normal', categorias: ['gerais'] });
   assert.ok(p.iniciar('a').ok);
   p.avancar();
@@ -87,9 +87,9 @@ test('metade das imagens é desenho e metade é foto, misturadas; se só há um 
   for (const banco of [DESENHOS, FOTOS]) assert.equal(rodada(6, banco, 1).length, 6);
 });
 
-test('o crédito da foto aparece para quem está longe, com a imagem e na revelação; desenho não tem', () => {
+test('o crédito da foto aparece no celular, com a imagem e na revelação; desenho não tem', () => {
   const vistos = new Set();
-  const p = partidaCom([{ tipo: 'jogodamemoria', perguntas: 6 }], { longe: ['b'] });
+  const p = partidaCom([{ tipo: 'jogodamemoria', perguntas: 6 }]);
   for (let i = 0; i < 6; i += 1) {
     const q = p.pergunta;
     const credito = q.foto ? `Foto: ${q.foto.autor} · ${q.foto.licenca} · Wikimedia Commons` : null;
@@ -112,30 +112,30 @@ test('o histórico evita perguntas e imagens já vistas', () => {
 });
 
 test('a pergunta e as alternativas só chegam ao celular depois que a imagem some', () => {
-  const p = partidaCom(RODADA, { longe: ['b'] });
+  const p = partidaCom(RODADA, { pc: ['a'] });
   const q = p.pergunta;
-  const perto = () => vistaCelular(p, 'a', 0);
-  const longe = () => vistaCelular(p, 'b', 0);
+  const computador = () => vistaCelular(p, 'a', 0);
+  const celular = () => vistaCelular(p, 'b', 0);
   assert.equal(p.imagem.etapa, 'antes');
-  for (const v of [perto(), longe()]) {
+  for (const v of [computador(), celular()]) {
     assert.equal(v.pergunta.texto, null);
     assert.equal(v.pergunta.alternativas, null);
     assert.equal(v.pergunta.imagem.src, null);
     assert.ok(!JSON.stringify(v).includes(q.pergunta));
   }
-  // quem está longe baixa antes as imagens da rodada; quem está perto não recebe nada
-  assert.equal(longe().baixar.length, 4);
-  assert.ok(longe().baixar.includes(imagemDaCena(q).cel));
-  assert.equal(perto().baixar, undefined);
+  // o celular baixa antes as imagens da rodada; o computador, que já vê a tela da TV, não recebe nada
+  assert.equal(celular().baixar.length, 4);
+  assert.ok(celular().baixar.includes(imagemDaCena(q).cel));
+  assert.equal(computador().baixar, undefined);
 
   p.mostrarImagem(TEMPO_IMAGEM);
-  assert.equal(perto().pergunta.imagem.src, null, 'perto da TV a imagem é só na TV');
-  assert.equal(longe().pergunta.imagem.src, imagemDaCena(q).cel);
-  assert.equal(longe().pergunta.imagem.resta, 5);
-  assert.equal(longe().pergunta.texto, null);
+  assert.equal(computador().pergunta.imagem.src, null, 'no computador a imagem aparece na tela da TV ao lado');
+  assert.equal(celular().pergunta.imagem.src, imagemDaCena(q).cel);
+  assert.equal(celular().pergunta.imagem.resta, 5);
+  assert.equal(celular().pergunta.texto, null);
 
   p.esconderImagem();
-  for (const v of [perto(), longe()]) {
+  for (const v of [computador(), celular()]) {
     assert.equal(v.pergunta.imagem.src, null);
     assert.equal(v.pergunta.texto, q.pergunta);
     assert.deepEqual(v.pergunta.alternativas, q.alternativas);
@@ -143,8 +143,8 @@ test('a pergunta e as alternativas só chegam ao celular depois que a imagem som
   }
 });
 
-test('pontos como na múltipla escolha, 15 segundos; na revelação a imagem volta para quem está longe', () => {
-  const p = partidaCom(RODADA, { longe: ['b'] });
+test('pontos como na múltipla escolha, 15 segundos; na revelação a imagem volta no celular', () => {
+  const p = partidaCom(RODADA, { pc: ['a'] });
   const q = p.pergunta;
   p.mostrarImagem();
   p.esconderImagem();

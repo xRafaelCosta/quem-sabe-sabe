@@ -28,7 +28,7 @@ export function desempacotar(x) {
 }
 
 // o que não vai: o banco inteiro, o histórico e as perguntas das próximas rodadas
-const FORA = new Set(['banco', 'rng', 'historico', 'usadas', 'rodadas']);
+const FORA = new Set(['banco', 'rng', 'historico', 'usadas', 'rodadas', 'avisosSala']);
 
 /** O estado da partida que a tela da TV usa, sem o banco nem as perguntas que ainda vão sair. */
 export function retratoPartida(p) {

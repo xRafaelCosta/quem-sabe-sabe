@@ -482,7 +482,7 @@ test('vista do celular não entrega a resposta antes da revelação', () => {
   assert.equal(vistaCelular(p, 'a', 6000).resultado.acertou, true);
 });
 
-test('celular longe da TV: quem já respondeu e o que cada um respondeu na revelação', () => {
+test('celular: quem já respondeu e o que cada um respondeu na revelação', () => {
   const p = novaPartida(18);
   p.entrar('a', 'Leo');
   p.entrar('b', 'Bia');
@@ -534,7 +534,7 @@ test('empatadosNoTopo: vazio sem empate ou sem pontos', () => {
   assert.deepEqual(p.empatadosNoTopo().sort(), ['a', 'b']);
 });
 
-test('longe da TV: o celular recebe pergunta, alternativas e placar, nunca a resposta antes', () => {
+test('o celular recebe pergunta, alternativas e placar, nunca a resposta antes', () => {
   const p = novaPartida(4);
   p.entrar('a', 'Ana');
   p.entrar('b', 'Bia');

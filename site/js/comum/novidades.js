@@ -4,6 +4,45 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-23m',
+    titulo: 'O jogo inteiro no celular, e a partida não se perde mais',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Se a página da TV recarregar ou a TV desligar no meio do jogo, a partida continua de onde parou: mesma sala, mesma pergunta e mesmos pontos',
+          'Os celulares voltam sozinhos. A TV espera por eles até 20 segundos, e dá para continuar antes pelo botão Continuar agora',
+          'Se for preciso abrir o jogo de novo, a tela inicial da TV mostra o botão Continuar a partida por até 12 horas',
+          'Quem dirige pode tirar alguém da partida: toque em 👥 na barra de baixo do celular, ou em Tirar alguém antes de começar',
+          'A TV avisa quando alguém sai da partida e quando volta',
+        ],
+      },
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Agora dá para jogar olhando só para o celular: perguntas, respostas, imagens, desenhos, falas do Zé e placar aparecem sempre nele, mesmo para quem está na frente da TV',
+          'Não precisa mais escolher entre "Estou vendo a TV" e "Estou longe"',
+          'Entrada mais limpa: escolha um personagem pronto ou crie o seu em dois botões, sem a lista inteira na tela',
+          'Som no celular: na sala, ele começa desligado e só a TV toca. Quem entra pelo convite de longe começa ouvindo o Zé, os efeitos e a música. O botão 🔊 liga e desliga quando quiser',
+          'Quem cai ou fecha o jogo não segura mais a partida: em 5 segundos ninguém espera por essa pessoa, e em 30 segundos ela sai sozinha',
+          'Durante a partida, ficar 15 segundos com o jogo fora da tela do celular conta como ter caído',
+          'Quem volta continua com os pontos que tinha e joga a partir da próxima pergunta',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Lorota: no celular, as respostas não ficam mais umas por cima das outras, mesmo com a sala cheia e textos compridos',
+          'O mesmo acerto em Quem é Mais Provável?, Ladrão de Pontos, Vem pro X1 e nas perguntas de colocar em ordem, com o celular em pé ou deitado',
+          'Berlinda, Mão na Campainha e Duelo Surpresa: quem só acompanha a pergunta vê as alternativas mais para cima na tela',
+          'Duelo Surpresa e Derruba o Líder: a faixa que explica o mini-game não aparece mais vazia no celular',
+          'Code BOOM: o jogo não trava mais quando alguém cai antes de esconder o código',
+          'Encerrar uma partida pausada não deixa mais a TV parada no meio do caminho até o pódio',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23i',
     titulo: 'Fotos reais no Jogo da Memória',
     secoes: [

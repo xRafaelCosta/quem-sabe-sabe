@@ -11,7 +11,7 @@ Já pronto e esperando a mesma publicação: Aposta mostra o tema; faixa dos min
 pergunta e alternativas no celular de todos; voz do Zé no celular de quem está longe; dançar
 longe da TV (ver ESPECIFICACAO.md, "Celular: pergunta escrita, voz e dança").
 
-Regras gerais de todos: celular de quem está longe mostra tudo o que a TV mostra; falas novas do
+Regras gerais de todos: o celular de todos mostra tudo o que a TV mostra (desde 23/12/2026 não há mais a opção "Estou longe"); falas novas do
 Zé entram em `falas.js` e ganham voz (`gerar-voz-edge.py`); testes em `testes/`; nada de mexer
 nas regras das rodadas que já existem.
 
@@ -99,9 +99,26 @@ em seguida; a imagem volta na revelação com a resposta marcada; entra no sorte
 
 **Fotos reais** (escolha do Rafa em 23/12/2026: "Desenhos e fotos juntos"; fotos, perguntas e mistura aprovadas por ele no mesmo dia):
 23 fotos livres que o jogo já tinha no Onde Fica Isso? e 186 perguntas, escritas e conferidas olhando cada foto.
-O crédito aparece na TV e no celular de quem está longe. Em cada rodada, metade das imagens é desenho e metade
+O crédito aparece na TV e no celular. Em cada rodada, metade das imagens é desenho e metade
 é foto, alternadas. O nome do lugar não aparece, porque a mesma foto pode sair no Onde Fica Isso?.
 
 Código: `site/js/core/cenas.js`, `partida.js` (mostrarImagem, esconderImagem), `estilos/jogo-da-memoria.css`.
 Desenhos: `ferramentas/gerar-cenas.mjs` (rodar com `npm i --no-save @iconify-json/fluent-emoji`).
 Fotos: `ferramentas/cenas/fotos.json` (escolha, recorte e perguntas) e `ferramentas/gerar-fotos-memoria.py`.
+
+## 8. Quem caiu sai da partida
+
+Pedido pelo Rafa em 23/12/2026: gente que caía ou saía continuava na partida e atrapalhava. As regras (5 s para
+parar de esperar, 30 s para sair, 15 s com o jogo fora da tela) foram propostas por nós e aprovadas por ele no mesmo dia.
+Tudo em `docs/ESPECIFICACAO.md`, "Quem cai ou sai". Código: `partida.js` (retirar, tirarQuemCaiu, esperados),
+`rede/sala.js`, `celular/jogadores.js`. Testes: `testes/sair-da-partida.test.js`.
+
+## 9. A partida volta se a TV reiniciar
+
+Pedido pelo Rafa em 23/12/2026: a TV recarregou a página e a partida inteira se perdeu. As regras (esperar 20 s, relógio
+com pelo menos 8 s, recomeçar Genius, relâmpago e imagem de decorar, oferecer por 12 h) foram propostas por nós e aprovadas por ele no mesmo dia.
+Tudo em `docs/ESPECIFICACAO.md`, "Se a TV recarregar ou desligar no meio". Feito em cima do item 8.
+Código: `core/guardar.js` (salvar e refazer), `tv/guardada.js` (onde fica guardada), `core/partida.js` (prepararVolta,
+continuarVolta), `rede/sala.js` (mesmo código), `tv/app.js` (EsperaVolta). Testes: `testes/volta-da-tv.test.js`.
+Ao criar uma rodada nova: o que ela guarda em `Partida` volta sozinho; se ela mostra algo para decorar ou medir reação,
+colocar em `recomecarEtapa`.

@@ -4,7 +4,8 @@
 import { frasesParaVoz } from '../core/leitura.js';
 
 let ctx = null;
-let volumeBase = 0.16; // volume da música (o celular de quem joga longe usa um mais baixo)
+let jaTocou = false; // o navegador já liberou o som alguma vez nesta página
+let volumeBase = 0.16; // volume da música (o celular usa um mais baixo)
 let mestre;
 let canalMusica;
 let canalEfeitos;
@@ -25,13 +26,16 @@ export function iniciarAudio() {
   iniciarEfeitos();
 }
 
-/** Só o som dos efeitos (sem a voz do sistema): é o que o celular de quem joga longe usa. */
+/** Só o som dos efeitos (sem a voz do sistema): é o que o celular usa. */
 export function iniciarEfeitos() {
   if (ctx) { ctx.resume(); return; }
   const AC = window.AudioContext || window.webkitAudioContext;
   if (!AC) return;
   ctx = new AC();
-  ctx.addEventListener?.('statechange', () => window.dispatchEvent(new Event('som-mudou')));
+  ctx.addEventListener?.('statechange', () => {
+    if (ctx.state === 'running') jaTocou = true;
+    window.dispatchEvent(new Event('som-mudou'));
+  });
   mestre = ctx.createGain();
   mestre.gain.value = 0.9;
   mestre.connect(ctx.destination);
@@ -61,6 +65,9 @@ export function estadoSom() {
   if (!ctx) return (window.AudioContext || window.webkitAudioContext) ? 'travado' : 'sem';
   return ctx.state === 'running' ? 'ok' : 'travado';
 }
+
+/** O navegador ainda não liberou o som (na pausa do jogo ele também para, mas já esteve liberado). */
+export const somTravado = () => Boolean(ctx) && !jaTocou && ctx.state !== 'running';
 
 /** Botão "Testar o som": efeito, música curta e a voz, para conferir tudo de uma vez. */
 let gravadaTocou = false;
@@ -412,7 +419,7 @@ function varrida(t, dur, de, ate, vol) {
   s.stop(t + dur + 0.1);
 }
 
-// quem quiser saber de cada efeito que toca (a TV repassa aos celulares de quem está longe)
+// quem quiser saber de cada efeito que toca (a TV repassa aos celulares com o som ligado)
 let ouvinteEfeito = null;
 export function ouvirEfeitos(fn) { ouvinteEfeito = fn; }
 
@@ -529,7 +536,7 @@ function agendarPasso(m, passo, t, dur) {
   }
 }
 
-// quem quiser saber da música que muda (a TV repassa aos celulares de quem está longe)
+// quem quiser saber da música que muda (a TV repassa aos celulares com o som ligado)
 let ouvinteMusica = null;
 export function ouvirMusica(fn) { ouvinteMusica = fn; }
 export const musicaAtual = () => tocando ?? null;

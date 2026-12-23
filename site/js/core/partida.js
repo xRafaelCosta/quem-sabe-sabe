@@ -36,6 +36,9 @@
 // próprios pontos. No fim (timesResultado), o time de maior aproveitamento leva o bônus para todos os seus.
 // Onde Fica?: cada um toca no mapa; pontos pela distância (o mais perto leva bônus).
 // Jogo da Memória: a imagem aparece alguns segundos, some, e só então vem a pergunta (múltipla escolha).
+// Quem cai (ou some com o celular escondido) deixa de ser esperado em GRACA_MS e sai da partida em
+// SAIR_MS (`retirar`); quem dirige também pode tirar alguém (`tirar`). Quem saiu continua em `jogadores`
+// (os pontos ficam guardados), mas não conta em nada: `ativos`, `ranking` e os sorteios pulam.
 // Rabisco: um por vez desenha a palavra secreta no celular; os outros chutam até acertar.
 // Quem acerta mais cedo ganha mais, e quem desenhou ganha por cada um que acertou.
 import { IDS_PERSONAGENS, lerCriado } from './personagens.js';
@@ -74,6 +77,12 @@ import { criarRelampago, validarResultado, resolverRelampago, temFaseMostrar, GR
 
 export const MAX_JOGADORES = 16;
 export const TAMANHO_NOME = 14;
+// quem cai e não volta neste tempo sai da partida sozinho (se voltar, continua com os pontos)
+export const SAIR_MS = 30000;
+// a TV voltou depois de recarregar: do primeiro celular que volta, quanto o jogo espera pelos outros
+export const ESPERA_VOLTA_MS = 20000;
+// e o relógio da pergunta volta com pelo menos isto: ninguém perde a vez porque a TV reiniciou
+export const FOLGA_VOLTA_MS = 8000;
 const ESCOLHA = new Set(['multipla', 'logica', 'memoria', 'ditado']);
 
 function limparNome(nome) {
@@ -138,6 +147,8 @@ export class Partida {
     // o desenho muda muitas vezes por segundo: conta à parte para não reenviar tudo a todos
     this.versaoDesenho = 0;
     this.versao = 0;
+    this.avisosSala = []; // quem saiu ou voltou: a TV mostra e esvazia
+    this.volta = null; // a TV recarregou no meio do jogo e está esperando os celulares: {esperando, pausada, desde, continuaEm}
   }
 
   mudou() { this.versao += 1; }
@@ -207,22 +218,27 @@ export class Partida {
 
   personagensLivres(excetoId = null) {
     const ocupados = new Set([...this.jogadores.values()]
-      .filter((j) => j.id !== excetoId && j.personagem).map((j) => j.personagem));
+      .filter((j) => j.id !== excetoId && j.personagem && !j.saiu).map((j) => j.personagem));
     return IDS_PERSONAGENS.filter((p) => !ocupados.has(p));
   }
 
   /** Entra ou reconecta (mesmo id guardado no celular). */
   entrar(id, nome) {
     const existente = this.jogadores.get(id);
+    const naPartida = () => [...this.jogadores.values()].filter((j) => !j.saiu).length;
     if (existente) {
+      if (existente.saiu && naPartida() >= MAX_JOGADORES) return { ok: false, erro: 'sala-cheia' };
       existente.conectado = true;
+      existente.caiuEm = null;
+      // no pódio o resultado já está na tela: quem tinha saído só volta a contar na próxima partida
+      if (existente.saiu && this.fase !== 'podio') this.trazerDeVolta(existente);
       const n = limparNome(nome);
       if (n && this.fase === 'lobby') existente.nome = this.nomeUnico(n, id);
       this.mudou();
       return { ok: true, reconectou: true };
     }
-    if (this.jogadores.size >= MAX_JOGADORES && this.fase === 'lobby') this.removerDesconectados();
-    if (this.jogadores.size >= MAX_JOGADORES) return { ok: false, erro: 'sala-cheia' };
+    if (naPartida() >= MAX_JOGADORES && this.fase === 'lobby') this.removerDesconectados();
+    if (naPartida() >= MAX_JOGADORES) return { ok: false, erro: 'sala-cheia' };
     const n = limparNome(nome) || `Jogador ${this.jogadores.size + 1}`;
     this.jogadores.set(id, {
       id,
@@ -232,9 +248,11 @@ export class Partida {
       sequencia: 0,
       sequenciaVF: 0,
       conectado: true,
+      caiuEm: null,
+      saiu: null, // fora da partida: 'caiu' (não voltou a tempo) ou 'lider' (quem dirige tirou)
       ativo: this.fase === 'lobby',
       posicaoAntes: null,
-      longe: false,
+      pc: false,
     });
     this.ordem.push(id);
     this.mudou();
@@ -250,13 +268,77 @@ export class Partida {
     }
   }
 
-  /** Quem cai fica na lista (esmaecido) e volta com o mesmo id; no início do jogo sai. */
+  /** Quem cai fica na lista (esmaecido) por SAIR_MS e volta com o mesmo id; no início do jogo sai. */
   desconectar(id, agora = Date.now()) {
     const j = this.jogadores.get(id);
     if (!j) return;
     j.conectado = false;
     j.caiuEm = agora;
     this.mudou();
+  }
+
+  /** Voltou depois de ter saído: os pontos continuam lá; joga a partir da próxima pergunta. */
+  trazerDeVolta(j) {
+    j.saiu = null;
+    if (this.fase === 'lobby') j.ativo = true;
+    else j.voltou = true;
+    // alguém pode ter pegado o personagem enquanto ele estava fora
+    if (j.personagem && !lerCriado(j.personagem) && !this.personagensLivres(j.id).includes(j.personagem)) {
+      j.personagem = this.personagensLivres(j.id)[0] ?? null;
+    }
+    this.avisosSala.push({ tipo: 'voltou', nome: j.nome, personagem: j.personagem });
+  }
+
+  /** Quem tinha saído e voltou entra de novo no jogo (a cada pergunta nova). */
+  reativar() {
+    for (const j of this.jogadores.values()) {
+      if (j.voltou && j.conectado) Object.assign(j, { ativo: true, voltou: false });
+    }
+  }
+
+  /**
+   * Tira alguém da partida: some do placar, dos sorteios e das listas, e ninguém mais espera por ele.
+   * O jogador continua guardado (com os pontos) para o caso de voltar.
+   */
+  retirar(id, motivo) {
+    const j = this.jogadores.get(id);
+    if (!j || j.saiu) return false;
+    Object.assign(j, { saiu: motivo, conectado: false, caiuEm: null, ativo: false, voltou: false, sequencia: 0, sequenciaVF: 0, posicaoAntes: null });
+    if (this.vivos) this.vivos = this.vivos.filter((x) => x !== id);
+    // Code BOOM: não é mais alvo; se era o da vez, o jogo mostra os chutes e passa para o próximo
+    const b = this.boom;
+    if (b && !b.sobreviventes) {
+      b.vivos = b.vivos.filter((x) => x !== id);
+      b.fila = b.fila.filter((x) => x !== id);
+      if (this.fase === 'chutandoBoom' && b.alvo === id) this.fecharChutes();
+    }
+    if (this.genius) this.genius.vivos = this.genius.vivos.filter((x) => x !== id);
+    // Vem pro X1: ninguém pode chamar quem saiu; sem ninguém para chamar, vem o próximo desafio
+    const x = this.x1;
+    if (this.fase === 'desafiando' && x && !x.escolhido) {
+      x.alvos = x.alvos.filter((a) => a !== id);
+      if (x.desafiante === id || !x.alvos.length) this.proximoX1();
+    }
+    this.avisosSala.push({ tipo: 'saiu', nome: j.nome, personagem: j.personagem });
+    this.mudou();
+    return true;
+  }
+
+  /** Quem dirige tira alguém da partida, pelo nome (não se repete). Vale até com o jogo pausado. */
+  tirar(id, nome) {
+    if (id !== this.diretor || this.fase === 'podio') return { ok: false, erro: 'nao-pode' };
+    const j = [...this.jogadores.values()].find((x) => x.nome === nome);
+    if (!j || j.id === id) return { ok: false, erro: 'invalido' };
+    return this.retirar(j.id, 'lider') ? { ok: true, id: j.id } : { ok: false, erro: 'ja-saiu' };
+  }
+
+  /** Quem caiu há mais de SAIR_MS sai da partida (no pódio não: o resultado já está valendo). */
+  tirarQuemCaiu(agora) {
+    if (this.fase === 'podio') return;
+    const fora = [...this.jogadores.values()].filter((j) => !j.conectado && !j.saiu);
+    // todos caíram juntos: foi a internet da TV, não as pessoas. A conta só começa quando alguém voltar
+    if (!this.diretor) { for (const j of fora) j.caiuEm = agora; return; }
+    for (const j of fora) if (j.caiuEm != null && agora - j.caiuEm >= SAIR_MS) this.retirar(j.id, 'caiu');
   }
 
   removerDesconectados() {
@@ -268,11 +350,11 @@ export class Partida {
     }
   }
 
-  /** O celular avisa se está longe da TV (aí recebe o desenho do Rabisco, que a TV mostra). */
-  marcarLonge(id, longe) {
+  /** Quem joga pelo computador vê a tela da TV espelhada; todos os outros veem o jogo no celular. */
+  marcarPc(id, pc) {
     const j = this.jogadores.get(id);
-    if (!j || j.longe === Boolean(longe)) return;
-    j.longe = Boolean(longe);
+    if (!j || j.pc === Boolean(pc)) return;
+    j.pc = Boolean(pc);
     this.mudou();
   }
 
@@ -294,7 +376,7 @@ export class Partida {
       return i === -1 ? Infinity : i;
     };
     return [...this.jogadores.values()]
-      .filter((j) => j.ativo || j.pontos > 0)
+      .filter((j) => !j.saiu && (j.ativo || j.pontos > 0))
       .sort((a, b) => (b.pontos - a.pontos)
         || (pos(a.id) - pos(b.id))
         || (this.ordem.indexOf(a.id) - this.ordem.indexOf(b.id)));
@@ -338,7 +420,7 @@ export class Partida {
 
   ativarTodos() {
     for (const j of this.jogadores.values()) {
-      if (j.conectado) j.ativo = true;
+      if (j.conectado) Object.assign(j, { ativo: true, voltou: false });
       j.sequenciaVF = 0;
     }
   }
@@ -346,6 +428,7 @@ export class Partida {
   // ------------------------------------------------------------ perguntas
 
   carregar(pergunta) {
+    this.reativar();
     this.pergunta = pergunta;
     this.respostas = new Map();
     this.pinos = new Map(); // Onde Fica?: pino marcado e ainda não confirmado
@@ -402,12 +485,13 @@ export class Partida {
     const R = this.rabisco;
     if (!R || id !== R.desenhista || this.fase !== 'respondendo' || this.pausa) return { ok: false, erro: 'fora-de-hora' };
     const novo = aplicarAcao(R.tracos, acao);
-    if (novo !== R.tracos) {
+    const mudou = novo !== R.tracos;
+    if (mudou) {
       R.tracos = novo;
       if (acao?.op !== 'traco') R.geracao += 1;
       this.versaoDesenho += 1;
     }
-    return { ok: true };
+    return { ok: true, mudou };
   }
 
   /** Rabisco: o desenhista pode trocar a palavra uma vez (o desenho recomeça). */
@@ -1073,6 +1157,7 @@ export class Partida {
   proximoX1() {
     const x = this.x1;
     const livres = this.livresX1();
+    x.vez = (x.vez ?? 0) + 1; // a TV recomeça a tela mesmo quando um desafio vem logo depois do outro
     x.duelo = null;
     x.escolhido = null;
     x.votos = null;
@@ -1130,7 +1215,8 @@ export class Partida {
   escolherX1(quem) {
     const x = this.x1;
     x.escolhido = quem;
-    for (const i of [x.desafiante, quem]) if (!x.usados.includes(i)) x.usados.push(i);
+    x.estreiam = [x.desafiante, quem].filter((i) => !x.usados.includes(i));
+    x.usados.push(...x.estreiam);
     this.prazo = null;
     this.duracao = null;
     this.mudou();
@@ -1202,9 +1288,17 @@ export class Partida {
     return true;
   }
 
-  /** Começa o duelo escolhido (a TV chama depois de mostrar quem foi chamado). */
+  /**
+   * Começa o duelo escolhido (a TV chama depois de mostrar quem foi chamado). Se um dos dois saiu da
+   * partida antes de começar, não tem duelo: quem ficou volta para a fila e vem o próximo desafio.
+   */
   comecarDueloX1() {
     const x = this.x1;
+    if ([x.desafiante, x.escolhido].some((i) => this.jogadores.get(i)?.saiu)) {
+      x.usados = x.usados.filter((i) => !x.estreiam.includes(i));
+      this.proximoX1();
+      return;
+    }
     x.duelo = { ids: [x.desafiante, x.escolhido], placar: { [x.desafiante]: 0, [x.escolhido]: 0 }, n: 0, vencedor: null };
     this.proximaPerguntaX1();
   }
@@ -1232,7 +1326,10 @@ export class Partida {
     // duas perguntas seguidas em que os dois erram: o duelo acaba (quem está na frente leva; empatado, ninguém)
     d.semPonto = ponto ? 0 : (d.semPonto ?? 0) + 1;
     let fim = false;
+    const ficaram = ids.filter((id) => !this.jogadores.get(id).saiu);
     if (ponto && d.placar[ponto] >= 2) { d.vencedor = ponto; fim = true; }
+    // um dos dois saiu da partida: quem ficou leva o duelo (saíram os dois, ninguém leva)
+    else if (ficaram.length < d.ids.length) { d.vencedor = ficaram[0] ?? null; fim = true; }
     else if (d.n >= MAX_PERGUNTAS_X1 || d.semPonto >= MAX_SEM_PONTO_X1) { this.fimDueloX1(); fim = true; }
     if (d.vencedor && !d.pago) {
       d.pago = true;
@@ -1607,7 +1704,7 @@ export class Partida {
   iniciarBoom() {
     const ids = this.ativos().filter((id) => this.jogadores.get(id).conectado);
     this.boom = {
-      ids, codigos: {}, vivos: ids.slice(), fila: [], alvo: null, turno: 0,
+      ids, codigos: {}, escolhaFechada: false, vivos: ids.slice(), fila: [], alvo: null, turno: 0,
       maxTurnos: this.rodada.turnos ?? 6, chutes: {}, atuais: {}, destruidos: [], sobreviventes: null,
     };
     for (const id of ids) this.boom.chutes[id] = [];
@@ -1618,7 +1715,8 @@ export class Partida {
   }
 
   abrirCodigos(agora) {
-    if (this.fase !== 'escolhendoCodigo' || this.prazo != null || this.todosEscolheramBoom()) return false;
+    if (this.fase !== 'escolhendoCodigo' || this.prazo != null) return false;
+    if (this.todosEscolheramBoom()) { this.boom.escolhaFechada = true; return false; }
     this.duracao = segundosMs(TEMPO_CODIGO_BOOM, this.config.tempo);
     this.prazo = agora + this.duracao;
     this.mudou();
@@ -1638,7 +1736,7 @@ export class Partida {
     const c = codigoValido(codigo);
     if (!c) return { ok: false, erro: 'invalido' };
     b.codigos[id] = c;
-    if (this.todosEscolheramBoom()) { this.prazo = null; this.duracao = null; }
+    if (this.todosEscolheramBoom()) { b.escolhaFechada = true; this.prazo = null; this.duracao = null; }
     this.mudou();
     return { ok: true };
   }
@@ -1647,11 +1745,17 @@ export class Partida {
   codigosSozinhos() {
     const b = this.boom;
     if (!b || this.fase !== 'escolhendoCodigo') return false;
-    for (const id of b.ids) if (!b.codigos[id]) b.codigos[id] = codigoAleatorio(this.rng);
+    this.sortearCodigosQueFaltam();
     this.prazo = null;
     this.duracao = null;
     this.mudou();
     return true;
+  }
+
+  /** Quem caiu sem esconder um código ganha um sorteado: sem código não dá para conferir os chutes. */
+  sortearCodigosQueFaltam() {
+    const b = this.boom;
+    for (const id of b.ids) if (!b.codigos[id]) b.codigos[id] = codigoAleatorio(this.rng);
   }
 
   /** Quem chuta no alvo da vez: todos da rodada menos o alvo (destruído também chuta). */
@@ -1897,15 +2001,31 @@ export class Partida {
       return;
     }
     this.impostor = {
-      ids, jogo: 0, totalJogos: this.rodada.perguntas.length, usados: [], impostor: null, tema: null, palavra: null,
+      ids, inscritos: ids.slice(), jogo: 0, totalJogos: this.rodada.perguntas.length, usados: [], impostor: null, tema: null, palavra: null,
       volta: 1, etapa: 'espera', palavras: [{}, {}], votos: {}, recusadas: new Set(), revelado: false,
     };
     this.novoJogoImpostor();
   }
 
+  /** Impostor e Quem Escreveu?: quem começou a rodada e ainda está na partida (quem saiu e voltou também). */
+  quemSegue(inscritos) {
+    this.reativar();
+    return inscritos.filter((id) => !this.jogadores.get(id)?.saiu);
+  }
+
+  /** Saiu gente demais para continuar: a rodada acaba aqui. */
+  semGente() {
+    this.resultado = null;
+    this.prazo = null;
+    this.duracao = null;
+    this.fase = 'fimRodada';
+  }
+
   /** Sorteia o impostor e a palavra do próximo jogo e abre a volta 1 (a TV só abre o relógio depois da fala). */
   novoJogoImpostor() {
     const I = this.impostor;
+    I.ids = this.quemSegue(I.inscritos);
+    if (I.ids.length < 3) { this.semGente(); return; }
     I.jogo += 1;
     this.perguntaIdx = I.jogo - 1;
     const par = this.rodada.perguntas[I.jogo - 1];
@@ -2165,7 +2285,7 @@ export class Partida {
       return;
     }
     this.qe = {
-      ids, jogo: 0, totalJogos: this.rodada.perguntas.length, texto: '', etapa: 'espera',
+      ids, inscritos: ids.slice(), jogo: 0, totalJogos: this.rodada.perguntas.length, texto: '', etapa: 'espera',
       respostas: {}, recusadas: new Set(), itens: [], autores: [], item: 0, votos: {}, todosVotos: [], revelado: false,
     };
     this.novaPerguntaQE();
@@ -2174,6 +2294,8 @@ export class Partida {
   /** Abre a pergunta seguinte (a TV só abre o relógio depois da fala). */
   novaPerguntaQE() {
     const Q = this.qe;
+    Q.ids = this.quemSegue(Q.inscritos);
+    if (Q.ids.length < QE_MIN_JOGADORES) { this.semGente(); return; }
     Q.jogo += 1;
     this.perguntaIdx = Q.jogo - 1;
     Q.texto = this.rodada.perguntas[Q.jogo - 1].texto;
@@ -2633,9 +2755,91 @@ export class Partida {
     return this.fecharCassino();
   }
 
+  // ------------------------------------------------------------ quem caiu não segura o jogo
+
+  /**
+   * De quem o jogo está esperando resposta, aposta, voto ou escolha agora (só quem ainda não mandou).
+   * Null: a fase não espera ninguém. O Genius, o relâmpago e o balão cuidam disso no próprio relógio.
+   */
+  esperados() {
+    if (this.prazo == null) return null;
+    const faltam = (ids, feitos) => ids.filter((id) => !(feitos instanceof Map ? feitos.has(id) : id in feitos));
+    const { x1, boom, impostor: I, qe: Q, cassino: C, campainha, lorota, rabisco } = this;
+    switch (this.fase) {
+      case 'apostando': return faltam(this.apostadores(), this.apostas);
+      case 'roubando': return this.resultado?.roubo && !this.resultado.roubo.feito ? [this.resultado.roubo.ladrao] : null;
+      case 'coringa': return this.coringa?.escolhido ? null : [this.coringa.quem];
+      case 'desafiando': return x1.escolhido ? null : [x1.desafiante];
+      case 'x1Votando': return x1.votos.fechado ? null
+        : faltam(this.ativos().filter((id) => id !== x1.desafiante && id !== x1.escolhido), x1.votos.palpites);
+      case 'escolhendoCodigo': return faltam(boom.ids, boom.codigos);
+      case 'chutandoBoom': return faltam(boom.ids.filter((id) => id !== boom.alvo), boom.atuais);
+      case 'impostorEscrevendo': return faltam(I.ids, I.palavras[I.volta - 1]);
+      case 'impostorVotando': return faltam(I.ids, I.votos);
+      case 'qeEscrevendo': return faltam(Q.ids, Q.respostas);
+      case 'qeVotando': return faltam(Q.ids.filter((id) => id !== Q.autores[Q.item]), Q.votos);
+      case 'cassinoMinima': case 'cassinoIr': case 'cassinoAposta': case 'cassinoPaga':
+        return faltam(this.quemDecideCassino(), C.pendentes);
+      case 'respondendo':
+        if (this.bomba) return null;
+        if (campainha) return campainha.vez ? [campainha.vez] : null; // ninguém é obrigado a apertar
+        if (this.duelo) return [this.daVez];
+        // um dos dois do X1 saiu da partida: o duelo acaba já
+        if (x1?.duelo && !this.desempate && x1.duelo.ids.some((id) => this.jogadores.get(id)?.saiu)) return [];
+        if (lorota?.etapa === 'votar') return faltam(this.participantes(), lorota.votos);
+        return faltam(this.participantes().filter((id) => id !== rabisco?.desenhista), this.respostas);
+      default: return null;
+    }
+  }
+
+  /** Está na sala, ou caiu agora mesmo (a conexão pode só ter piscado). */
+  presente(id, agora) {
+    const j = this.jogadores.get(id);
+    return Boolean(j) && (j.conectado || (j.caiuEm != null && agora - j.caiuEm < GRACA_MS));
+  }
+
+  /** Todos os que faltavam caíram ou saíram: não adianta esperar o tempo acabar. */
+  ninguemFalta(agora) {
+    if (!this.diretor) return false; // caiu todo mundo: o jogo não sai correndo sozinho
+    const faltam = this.esperados();
+    return faltam != null && !faltam.some((id) => this.presente(id, agora));
+  }
+
+  /** Fecha a espera como se o tempo tivesse acabado. */
+  fecharSemQuemCaiu(agora) {
+    switch (this.fase) {
+      case 'apostando': return this.fecharApostas();
+      case 'roubando': return this.jogadores.get(this.resultado.roubo.ladrao)?.saiu ? this.cancelarRoubo() : this.roubarSozinho();
+      case 'coringa': return this.coringaSozinho();
+      // quem ia desafiar caiu: a vez passa para o próximo (ele ainda pode duelar se voltar)
+      case 'desafiando': this.proximoX1(); this.mudou(); return true;
+      case 'x1Votando': return this.fecharVotosX1();
+      case 'escolhendoCodigo': return this.codigosSozinhos();
+      case 'chutandoBoom': return this.fecharChutes();
+      case 'impostorEscrevendo': return this.fecharEscritaImpostor();
+      case 'impostorVotando': return this.fecharVotacaoImpostor();
+      case 'qeEscrevendo': return this.fecharEscritaQE();
+      case 'qeVotando': return this.fecharVotoQE();
+      case 'respondendo': return this.acabouOTempo(agora);
+      default: return this.fecharCassino();
+    }
+  }
+
+  /** O ladrão saiu da partida antes de escolher: ninguém é roubado e o jogo segue. */
+  cancelarRoubo() {
+    this.resultado.roubo = null;
+    this.prazo = null;
+    this.duracao = null;
+    this.seguir();
+    this.mudou();
+    return true;
+  }
+
   /** Chamar a cada ~200 ms na TV: fecha quando acaba o tempo (no duelo, passa a vez). */
   tique(agora) {
     if (this.pausa) return false;
+    this.tirarQuemCaiu(agora);
+    if (this.ninguemFalta(agora)) return this.fecharSemQuemCaiu(agora);
     // Alternativas Sumindo: a cada passo some uma errada (a tela e os celulares precisam saber)
     if (this.fase === 'respondendo' && this.mini?.tipo === 'sumindo') {
       const n = this.sumidas(agora).length;
@@ -2706,6 +2910,11 @@ export class Partida {
       if (agora < this.prazo) return true;
     }
     if (agora < this.prazo) return false;
+    return this.acabouOTempo(agora);
+  }
+
+  /** Fim do tempo de responder: na campainha conta como erro, no duelo passa a vez, no resto fecha. */
+  acabouOTempo(agora) {
     if (this.campainha) {
       const c = this.campainha;
       // ninguém apertou, ou quem apertou não respondeu a tempo (conta como erro): acabou
@@ -3141,7 +3350,7 @@ export class Partida {
           break;
         }
         // Ladrão de Pontos: antes da próxima pergunta, o roubo
-        if (this.resultado?.roubo && !this.resultado.roubo.feito) {
+        if (this.resultado?.roubo && !this.resultado.roubo.feito && !this.jogadores.get(this.resultado.roubo.ladrao)?.saiu) {
           this.fase = 'roubando';
           this.prazo = null;
           break;
@@ -3166,7 +3375,9 @@ export class Partida {
         this.carregar(this.rodada.perguntas[this.perguntaIdx]);
         break;
       case 'escolhendoCodigo':
-        if (!this.todosEscolheramBoom()) return false;
+        // depois de fechada, quem estava fora e voltou nesse instante também ganha um código sorteado
+        if (!this.boom.escolhaFechada && !this.todosEscolheramBoom()) return false;
+        this.sortearCodigosQueFaltam();
         this.proximoAlvoBoom();
         break;
       case 'revelandoBoom':
@@ -3350,7 +3561,15 @@ export class Partida {
 
   retomar(id, agora) {
     if (id !== this.diretor || !this.pausa) return { ok: false };
-    const delta = agora - this.pausa.inicio;
+    // a TV acabou de voltar e quem dirige não quer esperar os outros
+    this.soltarPausa(agora, this.volta ? this.folgaDaVolta() : 0);
+    this.volta = null;
+    return { ok: true };
+  }
+
+  /** O relógio anda de novo; `folga` devolve esse tanto de tempo a quem está jogando. */
+  soltarPausa(agora, folga = 0) {
+    const delta = agora - this.pausa.inicio + folga;
     if (this.abertura != null) this.abertura += delta;
     if (this.prazo != null) this.prazo += delta;
     if (this.genius) {
@@ -3369,14 +3588,87 @@ export class Partida {
       this.bomba.inicio += delta;
       if (this.bomba.desde != null) this.bomba.desde += delta;
     }
+    // o tempo parado não conta para quem caiu durante a pausa
+    for (const j of this.jogadores.values()) if (!j.conectado && !j.saiu) j.caiuEm = agora;
     this.pausa = null;
     this.mudou();
-    return { ok: true };
+  }
+
+  // ------------------------------------------------------------ a TV recarregou no meio do jogo
+
+  /**
+   * A partida acabou de ser refeita do que a TV guardou em `em`: ninguém está conectado. No meio do jogo
+   * ela fica parada (como na pausa) até os celulares voltarem; no início e no pódio não há o que esperar.
+   */
+  prepararVolta(em, agora = em) {
+    const antes = this.volta; // recarregou de novo enquanto ainda esperava
+    const esperando = this.ordem.filter((id) => {
+      const j = this.jogadores.get(id);
+      return !j.saiu && (j.conectado || antes?.esperando.includes(id));
+    });
+    for (const j of this.jogadores.values()) if (!j.saiu) Object.assign(j, { conectado: false, caiuEm: agora });
+    this.volta = null;
+    if (this.fase !== 'lobby' && this.fase !== 'podio') {
+      this.volta = { esperando, pausada: antes ? antes.pausada : Boolean(this.pausa), desde: null, continuaEm: null };
+      this.pausa ??= { inicio: em };
+      this.recomecarEtapa();
+    }
+    this.mudou();
+  }
+
+  /** O que a TV estava mostrando e ninguém mais viu recomeça do início; as respostas já dadas ficam. */
+  recomecarEtapa() {
+    if (this.fase === 'lendo') {
+      if (this.mini?.tipo === 'cegas') this.mini.etapa = 'alternativas';
+      if (this.imagem) Object.assign(this.imagem, { etapa: 'antes', resta: TEMPO_IMAGEM });
+    }
+    // Genius e mini-games relâmpago medem o tempo no celular: a volta (ou o mini-game) recomeça para todos
+    const g = this.genius;
+    if (this.fase === 'geniusJogando' && g) {
+      Object.assign(g, { etapa: 'espera', mostrarDesde: null, t0: null, jogarMs: 0, toques: {} });
+      this.prazo = null;
+      this.duracao = null;
+    }
+    const r = this.relampago;
+    if (this.fase === 'relampago' && r && r.etapa !== 'resultado') {
+      Object.assign(r, { etapa: 'explicando', resultados: {}, verde: false, t0: null, mostrarDesde: null, segredo: {} });
+      this.prazo = null;
+      this.duracao = null;
+    }
+  }
+
+  /** Já dá para continuar? Todos voltaram, ou o primeiro voltou há ESPERA_VOLTA_MS. */
+  podeContinuar(agora) {
+    const v = this.volta;
+    if (!v) return false;
+    if (!this.diretor) { v.desde = null; return false; } // ninguém voltou ainda
+    v.desde ??= agora;
+    const falta = v.esperando.some((id) => { const j = this.jogadores.get(id); return j && !j.conectado && !j.saiu; });
+    return !falta || agora - v.desde >= ESPERA_VOLTA_MS;
+  }
+
+  /** Quanto devolver ao relógio para sobrarem FOLGA_VOLTA_MS (ou o tempo todo da etapa, se for menor). */
+  folgaDaVolta() {
+    const fim = this.prazo ?? this.bomba?.estouraEm;
+    if (fim == null) return 0;
+    return Math.max(0, Math.min(this.duracao ?? FOLGA_VOLTA_MS, FOLGA_VOLTA_MS) - (fim - this.pausa.inicio));
+  }
+
+  /** O jogo segue de onde parou. Se quem dirige tinha pausado antes, continua pausado. */
+  continuarVolta(agora) {
+    const v = this.volta;
+    if (!v) return false;
+    const folga = v.pausada ? 0 : this.folgaDaVolta();
+    this.volta = null;
+    if (v.pausada) this.mudou();
+    else this.soltarPausa(agora, folga);
+    return true;
   }
 
   encerrar(id) {
     if (id !== this.diretor || this.fase === 'lobby') return { ok: false };
     this.pausa = null;
+    this.volta = null;
     this.fase = 'podio';
     this.mudou();
     return { ok: true };
@@ -3387,13 +3679,13 @@ export class Partida {
     if (id !== this.diretor || this.fase !== 'podio') return { ok: false };
     this.removerDesconectados();
     for (const j of this.jogadores.values()) {
-      Object.assign(j, { pontos: 0, sequencia: 0, sequenciaVF: 0, ativo: true, posicaoAntes: null });
+      Object.assign(j, { pontos: 0, sequencia: 0, sequenciaVF: 0, ativo: true, saiu: null, voltou: false, posicaoAntes: null });
     }
     for (const u of this.usadas) this.historico.add(u);
     Object.assign(this, {
       fase: 'lobby', rodadas: [], usadas: [], rodadaIdx: -1, perguntaIdx: -1, pergunta: null,
       respostas: new Map(), resultado: null, abertura: null, prazo: null, pistaIdx: 0,
-      desempate: null, pausa: null, numeroPergunta: 0,
+      desempate: null, pausa: null, volta: null, numeroPergunta: 0,
       apostas: new Map(), sorteado: null, filaBerlinda: [], ultimoSorteado: null, duracao: null,
       duelo: null, ordemDuelo: [], bomba: null, ordemBomba: [], vezBomba: 0,
       campainha: null, x1: null, boom: null, genius: null, impostor: null, qe: null, cassino: null, ordemCassino: [], times: null, mini: null, coringa: null, relampago: null, relampagoFeito: -1, escudoSalvou: null, vivos: null, inicioUltimo: 0, ultimaVitima: null,

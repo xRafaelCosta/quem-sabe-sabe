@@ -5,6 +5,7 @@ import { Partida } from '../site/js/core/partida.js';
 import { criarRng } from '../site/js/core/aleatorio.js';
 import { vistaCelular } from '../site/js/core/vista.js';
 import { trechosDaPergunta, textoRevelacao, mascaraPalavra } from '../site/js/core/leitura.js';
+import { aplicarAcao } from '../site/js/comum/rabisco.js';
 import { sortearRodadas } from '../site/js/core/config.js';
 import { pontosRabisco } from '../site/js/core/pontuacao.js';
 
@@ -207,15 +208,30 @@ test('Rabisco: cada um desenha uma vez; o desenhista que cai encerra sem pontos;
   assert.equal(vistos.size, 4);
 });
 
-test('Rabisco: quem está longe recebe o desenho na vista; perto não', () => {
+test('Rabisco: o celular recebe o desenho na vista e, com cada traço novo, fica igual ao da TV', () => {
   const p = partidaCom([{ tipo: 'rabisco', perguntas: 1 }, { tipo: 'multipla', perguntas: 2 }]);
   const des = p.rabisco.desenhista;
   const outro = ['a', 'b', 'c', 'd'].find((x) => x !== des);
   p.abrirRespostas(0);
   p.rabiscar(des, { op: 'traco', n: 0, cor: 1, esp: 1, p: [10, 10, 50, 50] });
-  assert.equal(vistaCelular(p, outro).pergunta.tracos, undefined);
-  p.marcarLonge(outro, true);
-  assert.equal(vistaCelular(p, outro).pergunta.tracos.length, 1);
+  let noCelular = vistaCelular(p, outro).pergunta.tracos;
+  assert.equal(noCelular.length, 1);
+  // dali em diante a TV só repassa o que mudou
+  const acoes = [
+    { op: 'traco', n: 0, cor: 1, esp: 1, p: [60, 60] },
+    { op: 'traco', n: 1, cor: 2, esp: 0, p: [5000, -3, 20, 20] },
+    { op: 'desfazer' },
+    { op: 'traco', n: 1, cor: 3, esp: 2, p: [30, 30] },
+  ];
+  for (const acao of acoes) {
+    assert.equal(p.rabiscar(des, acao).mudou, true);
+    noCelular = aplicarAcao(noCelular, acao);
+    assert.deepEqual(noCelular, p.rabisco.tracos);
+  }
+  assert.equal(p.rabiscar(des, { op: 'traco', n: 9, cor: 1, esp: 1, p: [1, 1] }).mudou, false, 'traço fora de ordem não vai para ninguém');
+  assert.ok(!p.rabiscar(outro, { op: 'limpar' }).ok, 'quem chuta não mexe no desenho');
+  p.marcarPc(outro, true);
+  assert.equal(vistaCelular(p, outro).pergunta.tracos, undefined, 'no computador o desenho está na tela da TV ao lado');
 });
 
 test('Áudio gravado: Rabisco só a revelação; Lorota e Onde Fica? leitura e revelação', () => {

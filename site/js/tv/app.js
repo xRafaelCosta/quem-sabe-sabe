@@ -23,6 +23,8 @@ import { QuadroDesenho } from './quadro-desenho.js';
 import { abrirSala } from '../rede/sala.js';
 import { carregarBanco, lerHistorico, gravarHistorico, marcarUsadas, juntarVistas } from './banco.js';
 import { criarRoteiro } from './roteiro.js';
+import { guardarPartida, restaurarPartida } from '../core/guardar.js';
+import { gravarGuardada, soltarAba, pegarVez } from './guardada.js';
 import * as som from './som.js';
 import * as palco from './palco.js';
 import {
@@ -244,7 +246,7 @@ function QR({ grande = false }) {
 // ------------------------------------------------------------ lobby
 
 function Lobby() {
-  const jogadores = partida.ordem.map((id) => partida.jogador(id));
+  const jogadores = partida.ordem.map((id) => partida.jogador(id)).filter((j) => !j.saiu);
   const diretor = partida.diretor ? partida.jogador(partida.diretor) : null;
   const cfg = partida.config;
   const pacote = PACOTES[cfg.pacote];
@@ -256,7 +258,7 @@ function Lobby() {
       <${QR} grande />
       <p class="lobby-instrucao">Aponte a câmera do celular para o código<br />
         ou entre em <b>${urlCurta}</b> e digite <b class="codigo">${codigo ?? '····'}</b></p>
-      <p class="lobby-longe">Tem gente longe? No celular, toque em <b>Convidar quem está longe</b>: eles jogam vendo tudo no celular.</p>
+      <p class="lobby-longe">O jogo inteiro aparece no celular. Tem gente em outro lugar? Toque em <b>Convidar quem está longe</b>, no seu celular.</p>
       ${som.estadoSom() === 'travado'
         ? html`<p class="lobby-voz travado">🔇 A TV segurou o som: aperte OK no controle</p>` : ''}
     </div>
@@ -868,7 +870,7 @@ function TelaGenius() {
     <h1 class="titulo"><span class="rel-ico">🧠</span> Volta ${g.volta} <small>· ${g.sequencia.length} cores</small></h1>
     <div class="[font-size:34px] tw-font-black [color:var(--qa)] [background:rgba(0,_0,_0,_.35)] [border-radius:999px] [padding:4px_28px] [margin-bottom:8px]">+${PONTOS.geniusVolta} por volta · último de pé +${PONTOS.geniusUltimo}</div>
     <div class="[flex:1] [width:100%] tw-flex tw-items-center tw-justify-center [min-height:0]">${palco}</div>
-    <div class="tw-flex tw-flex-wrap tw-justify-center [gap:8px_22px] [padding-bottom:6px] [max-width:1300px] [margin-left:380px]">${g.ids.map((id, k) => {
+    <div class="tw-flex tw-flex-wrap tw-justify-center [gap:8px_22px] [padding-bottom:6px] [max-width:1300px] [margin-left:380px]">${g.ids.filter((id) => !partida.jogador(id)?.saiu).map((id, k) => {
       const j = partida.jogador(id);
       const vivo = g.vivos.includes(id);
       const pronto = vivo && g.etapa === 'repetindo' && Boolean(g.toques[id]);
@@ -1092,7 +1094,7 @@ function TelaBoom() {
         ${pos.map((p, i) => html`<div class="boom-pos"><small>${i + 1}º</small>${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((d) => html`<span class=${`boom-mini ${p.certo === d ? 'verde' : p.certo != null || p.fora.includes(d) ? 'vermelho' : ''}`}>${d}</span>`)}</div>`)}
       </div>
     </div>` : ''}
-    <div class="tw-flex tw-flex-wrap tw-justify-center [gap:30px] [margin-top:auto]">${b.ids.map((id) => {
+    <div class="tw-flex tw-flex-wrap tw-justify-center [gap:30px] [margin-top:auto]">${b.ids.filter((id) => !partida.jogador(id)?.saiu).map((id) => {
       const j = partida.jogador(id);
       const d = destruido(id);
       const pronto = fase === 'escolhendoCodigo' ? Boolean(b.codigos[id]) : fase === 'chutandoBoom' ? Boolean(b.atuais[id]) : false;
@@ -1269,9 +1271,11 @@ function RespostaJogador({ q, r, id }) {
 
 /** "3/5" embaixo dos personagens: na Lorota conta votos; no Rabisco, só quem chuta. */
 function contagemFaixa(respondem) {
-  if (partida.lorota?.etapa === 'votar') return `${partida.lorota.votos.size}/${respondem.length}`;
-  if (partida.rabisco) return `${partida.respostas.size}/${Math.max(0, respondem.length - 1)}`;
-  return `${partida.respostas.size}/${respondem.length}`;
+  // só conta quem ainda está na partida: quem respondeu e saiu não entra em nenhum dos dois números
+  const feitos = (m) => respondem.filter((id) => m.has(id)).length;
+  if (partida.lorota?.etapa === 'votar') return `${feitos(partida.lorota.votos)}/${respondem.length}`;
+  if (partida.rabisco) return `${feitos(partida.respostas)}/${Math.max(0, respondem.length - 1)}`;
+  return `${feitos(partida.respostas)}/${respondem.length}`;
 }
 
 /** Os jogadores embaixo da pergunta: balançam, pulam ao responder e reagem na revelação. */
@@ -2040,13 +2044,15 @@ function App() {
     ${partida.fase !== 'lobby' ? html`<${Topo} q=${q} />` : ''}
     <div class="tensao"></div>
     <${Destaque} />
-    <${Ze} />
+    ${partida.volta ? '' : html`<${Ze} />`}
     <${CoroaVoo} />
     <${palco.CamadaReacoes} />
     ${roteiro.cena.flash ? html`<div class="flash" key=${roteiro.cena.flash}></div>` : ''}
     <${Vinheta} />
+    <${AvisoSala} />
+    <${AvisoSom} />
     <${BotaoVoz} />
-    ${partida.pausa ? html`<div class="pausa"><div>Pausado</div><small>Quem dirige continua pelo celular.</small></div>` : ''}
+    ${partida.volta ? html`<${EsperaVolta} />` : partida.pausa ? html`<div class="pausa"><div>Pausado</div><small>Quem dirige continua pelo celular.</small></div>` : ''}
     ${erroRede ? html`<div class="tw-absolute [right:30px] [bottom:30px] [z-index:21] [background:var(--vermelho)] [border-radius:16px] [padding:14px_22px] [font-size:26px] tw-font-bold">Sem conexão com o servidor de salas. Tentando de novo…</div>` : ''}
   </div>`;
 }
@@ -2147,12 +2153,54 @@ function Destaque() {
   </div>`;
 }
 
-/** Emote ou frase de alguém: quem joga longe da TV vê também no celular (a TV mostra no palco). */
-function avisarLonge(quem, reacao) {
+/** A página recarregou sozinha e o navegador segurou o som: qualquer tecla do controle libera. */
+function AvisoSom() {
+  if (aoClicar || partida.fase === 'lobby' || partida.volta || !som.somTravado()) return null;
+  return html`<div class="aviso-som">🔇 Aperte OK no controle para ligar o som</div>`;
+}
+
+/** A TV recarregou no meio do jogo: mostra quem já voltou e continua de onde parou. */
+function EsperaVolta() {
+  const v = partida.volta;
+  const gente = v.esperando.map((id) => partida.jogador(id)).filter((j) => j && !j.saiu);
+  const dentro = gente.filter((j) => j.conectado).length;
+  const alguem = Boolean(partida.diretor);
+  const seg = v.continuaEm ? Math.max(1, Math.ceil((v.continuaEm - Date.now()) / 1000)) : null;
+  const botao = useRef(null);
+  useEffect(() => { if (alguem) botao.current?.focus(); }, [alguem]);
+  return html`<div class="pausa espera-volta">
+    <div class="ev-titulo">A partida voltou!</div>
+    <p>${seg ? html`Continuando em <b>${seg}</b>…` : gente.length ? `Esperando os celulares: ${dentro} de ${gente.length}` : 'Esperando os celulares'}</p>
+    <div class=${`ev-gente ${gente.length > 8 ? 'muitos' : ''}`}>${gente.map((j) => html`<div class=${j.conectado ? 'dentro' : ''} key=${j.id}>
+      <${Avatar} id=${j.personagem} tamanho=${gente.length > 8 ? '84px' : '120px'} figura /><span>${j.nome}</span></div>`)}</div>
+    ${aoClicar ? '' : html`<div class="ev-botoes">
+      <button class="botao grande" ref=${botao} disabled=${!alguem} onClick=${continuarAgora}>▶ Continuar agora</button>
+      <button class="botao fino" onClick=${sairDaPartida}>Sair desta partida</button>
+    </div>`}
+    <small>${codigo ? html`Celular que não voltou sozinho: entre na sala <b>${codigo}</b> em ${urlCurta}` : 'Abrindo a sala…'}</small>
+  </div>`;
+}
+
+/** "Ana saiu da partida" / "Ana voltou!": some sozinho. */
+function AvisoSala() {
+  const a = roteiro.cena.avisoSala;
+  if (!a?.linhas.length) return null;
+  return html`<div class="aviso-sala" key=${a.k}>${a.linhas.map((l) => html`<div class=${l.tipo} key=${l.tipo}>
+    ${l.personagem ? html`<${Avatar} id=${l.personagem} tamanho="54px" />` : ''}<span><b>${l.nomes}</b> ${l.texto}</span>
+  </div>`)}</div>`;
+}
+
+/** Quem está conectado e acompanha pelo celular (no computador a tela da TV já está ao lado). */
+const nosCelulares = () => sala.conectados().filter((id) => { const j = partida.jogador(id); return j && !j.pc; });
+/** Os celulares com o som ligado: tocam o Zé, os efeitos e a música do jogo. */
+const comSom = () => sala.conectados().filter((id) => partida.jogador(id)?.som);
+
+/** Emote ou frase de alguém: aparece também nos celulares (a TV mostra no palco). */
+function avisarCelulares(quem, reacao) {
   const j = partida.jogador(quem);
   if (!j) return;
   const msg = { t: 'reacao', nome: j.nome, personagem: j.personagem, de: quem, ...reacao };
-  for (const id of sala.conectados()) if (partida.jogador(id)?.longe) sala.enviar(id, msg);
+  for (const id of nosCelulares()) sala.enviar(id, msg);
 }
 
 function tratarAcao(id, m) {
@@ -2170,6 +2218,7 @@ function tratarAcao(id, m) {
       }
       break;
     case 'encerrar':
+      if (diretor && partida.pausa) partida.retomar(id, agora); // parado, a vinheta não anda
       if (diretor && !['lobby', 'podio'].includes(partida.fase)) roteiro.trocarComVinheta('podio', () => partida.encerrar(id).ok);
       break;
     case 'novaPartida':
@@ -2178,21 +2227,31 @@ function tratarAcao(id, m) {
     case 'responder': partida.responder(id, m.valor, agora); break;
     case 'apertar': partida.apertar(id, agora); break;
     case 'pino': partida.marcarPino(id, m.valor); break;
-    case 'rabisco': partida.rabiscar(id, m.dados); break;
-    case 'trocarPalavra': partida.trocarPalavra(id); break;
-    case 'longe':
-      partida.marcarLonge(id, m.longe);
-      // quem passou a jogar longe ouve já a música que está tocando
-      if (m.longe) sala.enviar(id, { t: 'musica', nome: som.musicaAtual() });
+    case 'rabisco':
+      // só o pedaço novo vai para os celulares: o desenho inteiro, várias vezes por segundo e para
+      // a sala toda, pesaria demais na TV (ele vai completo na vista)
+      if (partida.rabiscar(id, m.dados).mudou) {
+        const msg = { t: 'desenho', acao: m.dados, geracao: partida.rabisco.geracao };
+        for (const x of nosCelulares()) if (x !== id) sala.enviar(x, msg);
+      }
       break;
+    case 'trocarPalavra': partida.trocarPalavra(id); break;
+    case 'som': {
+      const j = partida.jogador(id);
+      if (!j) break;
+      j.som = Boolean(m.ligado);
+      // quem ligou o som ouve já a música que está tocando
+      if (j.som) sala.enviar(id, { t: 'musica', nome: som.musicaAtual() });
+      break;
+    }
     // reações do palco: não mudam a partida, só a TV
     case 'reagir': {
       const r = palco.emote(id, m.emoji, infoPalco(id));
-      if (r) { som.efeito(r === 'combo' ? 'plateia' : 'pop'); avisarLonge(id, { emoji: m.emoji }); redesenhar(); }
+      if (r) { som.efeito(r === 'combo' ? 'plateia' : 'pop'); avisarCelulares(id, { emoji: m.emoji }); redesenhar(); }
       break;
     }
     case 'frase':
-      if (palco.frase(id, m.i, infoPalco(id))) { som.efeito('pop'); avisarLonge(id, { frase: m.i }); redesenhar(); }
+      if (palco.frase(id, m.i, infoPalco(id))) { som.efeito('pop'); avisarCelulares(id, { frase: m.i }); redesenhar(); }
       break;
     case 'dancar':
       if (['ranking', 'fimRodada'].includes(partida.fase) && palco.dancar(id)) redesenhar();
@@ -2213,12 +2272,87 @@ function tratarAcao(id, m) {
     // jogador no computador: passa a receber o espelho da tela da TV
     // o celular manda as perguntas que já viu em outras partidas (outra TV, outro navegador)
     case 'vistas': if (historicoTV) juntarVistas(historicoTV, (m.ids ?? []).slice(-2000)); break;
-    case 'pc': { const j = partida.jogador(id); if (j) { j.pc = Boolean(m.pc); espelhoEnviado = ''; } break; }
+    case 'pc': partida.marcarPc(id, m.pc); espelhoEnviado = ''; break;
     case 'apostar': partida.apostar(id, m.valor); break;
+    // quem dirige tira alguém da partida: o celular da pessoa mostra o aviso e o botão de voltar
+    case 'tirar': { const r = partida.tirar(id, m.nome); if (r.ok) sala.tirar(r.id); break; }
     case 'pausar': partida.pausar(id, agora); break;
     case 'continuar': partida.retomar(id, agora); break;
     case 'pular': partida.pular(id, agora); break;
     default: break;
+  }
+}
+
+// ------------------------------------------------------------ a TV recarregou no meio do jogo
+
+const CONTAGEM_VOLTA_MS = 3600; // cabe o "Voltamos!" do Zé
+let segVolta = null; // segundo da contagem que está na tela
+
+function continuarAgora() {
+  if (partida.volta && partida.diretor) terminarVolta(Date.now());
+}
+
+/** Vai para a tela inicial. A partida continua guardada: lá ainda dá para continuar. */
+function sairDaPartida() {
+  semGuardar = true;
+  soltarAba();
+  location.reload();
+}
+
+function terminarVolta(agora) {
+  roteiro.calarVolta();
+  partida.continuarVolta(agora);
+  if (reg && !reg.fechada) registrar(retratoRegistro('em andamento', agora));
+}
+
+/** Chamar a cada passo enquanto a TV espera os celulares. */
+function cuidarDaVolta(agora) {
+  const v = partida.volta;
+  if (v.continuaEm) {
+    const seg = Math.ceil((v.continuaEm - agora) / 1000);
+    if (seg <= 0) terminarVolta(agora);
+    else if (seg !== segVolta) { segVolta = seg; partida.mudou(); }
+    return;
+  }
+  if (!partida.podeContinuar(agora)) return;
+  if (v.pausada) { terminarVolta(agora); return; } // quem dirige tinha pausado: continua pausado
+  v.continuaEm = agora + CONTAGEM_VOLTA_MS;
+  roteiro.avisarVolta();
+}
+
+const GUARDAR_MS = 1000;
+let semGuardar = true; // só a aba que ficou com a vez guarda (ver pegarVez)
+let guardadoEm = 0;
+let versaoGuardada = '';
+
+/** Guarda a partida quando ela muda (no máximo uma vez por segundo) e, sem falta, quando a página fecha. */
+function guardar(agora, { ja = false } = {}) {
+  if (semGuardar || !partida || !sala?.codigo || !codigo) return;
+  if (!partida.jogadores.size) return; // sala vazia: não apaga a partida que ainda dá para continuar
+  const versao = `${partida.versao}|${partida.versaoDesenho}|${partida.fase}`;
+  if (!ja && (versao === versaoGuardada || agora - guardadoEm < GUARDAR_MS)) return;
+  versaoGuardada = versao;
+  guardadoEm = agora;
+  const ficaram = partida.ordem.map((id) => partida.jogador(id)).filter((j) => !j.saiu);
+  gravarGuardada({
+    sala: { codigo: sala.codigo, chave: sala.chave },
+    resumo: { fase: partida.fase, rodada: partida.rodadaIdx + 1, rodadas: partida.rodadas.length, nomes: ficaram.map((j) => j.nome) },
+    partida: guardarPartida(partida),
+    roteiro: roteiro.guardar(),
+    registro: reg,
+  }, agora);
+}
+window.addEventListener('pagehide', () => guardar(Date.now(), { ja: true }));
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') guardar(Date.now(), { ja: true }); });
+
+/** Refaz a partida guardada; se não der (guardada pela metade, versão antiga), null: abre uma sala nova. */
+function refazer(guardada, banco, historico) {
+  if (!guardada) return null;
+  try {
+    return restaurarPartida(guardada.partida, { banco, historico, em: guardada.em, agora: Date.now() });
+  } catch (e) {
+    console.error('Não deu para continuar a partida guardada', e);
+    return null;
   }
 }
 
@@ -2252,7 +2386,8 @@ function retratoRegistro(situacao, agora) {
       id: j.id,
       nome: j.nome,
       aparelho: aparelhos.get(j.id) ?? '',
-      jeito: j.pc ? 'computador' : j.longe ? 'longe da TV' : 'na sala',
+      // na sala quem toca é a TV; o som ligado no celular é de quem joga de outro lugar
+      jeito: j.pc ? 'computador' : j.som ? 'longe da TV' : 'na sala',
       pontos: j.pontos,
       posicao: rank.indexOf(j) + 1 || '',
     })),
@@ -2302,15 +2437,19 @@ window.addEventListener('pagehide', () => {
   if (reg && !reg.fechada && partida) registrar(retratoRegistro('interrompida', Date.now()), { saindo: true });
 });
 
-/** Liga a TV. Chamar depois do clique que liberou o som. */
-export async function iniciarTV(raiz) {
+/**
+ * Liga a TV. Chamar depois do clique que liberou o som (ou direto, quando a página recarregou no meio do
+ * jogo: `guardada` é a partida que estava aqui).
+ */
+export async function iniciarTV(raiz, guardada = null) {
   raiz.innerHTML = '<div class="tw-min-h-screen tw-flex tw-items-center tw-justify-center tw-text-[28px] tw-opacity-[.85] tw-text-center tw-p-5">Carregando perguntas…</div>';
   const [banco] = await Promise.all([carregarBanco(), som.carregarManifesto()]);
   window.speechSynthesis?.addEventListener?.('voiceschanged', () => redesenhar());
   window.addEventListener('som-mudou', () => redesenhar());
   const historico = lerHistorico();
   historicoTV = historico;
-  partida = new Partida({ banco, historico });
+  const refeita = refazer(guardada, banco, historico);
+  partida = refeita ?? new Partida({ banco, historico });
   roteiro = criarRoteiro({
     partida,
     aoCena: () => { versaoCena += 1; redesenhar(); },
@@ -2319,6 +2458,11 @@ export async function iniciarTV(raiz) {
       gravarHistorico(historico, banco.length);
     },
   });
+  if (refeita) {
+    roteiro.restaurar(guardada.roteiro);
+    reg = guardada.registro ?? null;
+  }
+  pegarVez().then((sim) => { semGuardar = !sim; });
   // cenários e reações já na memória: nenhuma troca de tela pisca
   precarregar([
     ...[...new Set(Object.keys(QUADROS).map(cenarioDoQuadro))].map((c) => `img/cenarios/${c}.webp`),
@@ -2327,7 +2471,8 @@ export async function iniciarTV(raiz) {
 
   sala = abrirSala({
     aoAbrir: (c) => { codigo = c; erroRede = null; redesenhar(); },
-    aoOla: (id, nome, aparelhoDele) => {
+    aoOla: (id, nome, aparelhoDele, voltar) => {
+      if (partida.jogador(id)?.saiu === 'lider' && !voltar) return 'tirado';
       const r = partida.entrar(id, nome);
       if (r.ok && aparelhoDele) aparelhos.set(id, aparelhoDele);
       if (r.ok) buscarVistasDosNomes();
@@ -2336,16 +2481,19 @@ export async function iniciarTV(raiz) {
     },
     aoAcao: tratarAcao,
     aoSair: (id) => partida.desconectar(id),
+    // no início do jogo a pessoa pode sair para mandar o convite: só conta depois que a partida começa
+    contaOculto: () => partida.fase !== 'lobby',
+    aoVoltar: (id) => Boolean(partida.jogador(id)) && partida.entrar(id).ok,
     aoErro: (e) => { erroRede = e; redesenhar(); },
-  });
+  }, refeita ? guardada.sala : null);
 
-  // quem joga longe da TV ouve no celular os mesmos efeitos de som que a TV toca
+  // o celular com o som ligado toca os mesmos efeitos e a mesma música que a TV
   som.ouvirEfeitos((nome) => {
-    for (const id of sala.conectados()) if (partida.jogador(id)?.longe) sala.enviar(id, { t: 'som', nome });
+    for (const id of comSom()) sala.enviar(id, { t: 'som', nome });
   });
 
   som.ouvirMusica((nome) => {
-    for (const id of sala.conectados()) if (partida.jogador(id)?.longe) sala.enviar(id, { t: 'musica', nome });
+    for (const id of comSom()) sala.enviar(id, { t: 'musica', nome });
   });
 
   raiz.innerHTML = '';
@@ -2364,9 +2512,14 @@ export async function iniciarTV(raiz) {
   let pausado = false;
   // o histórico grava assim que as perguntas são sorteadas: partida largada no meio
   // (TV recarregada, encerrada antes do pódio) também conta, e não repete na próxima
-  let usadasGravadas = 0;
+  let usadasGravadas = partida.usadas.length;
+  let roteiroAndou = false;
+  let voltando = Boolean(partida.volta);
   setInterval(() => {
     const agora = Date.now();
+    if (partida.volta) cuidarDaVolta(agora);
+    else if (voltando) roteiro.calarVolta(); // quem dirige pode ter continuado pelo celular, no meio do "Voltamos!"
+    voltando = Boolean(partida.volta);
     if (partida.usadas.length < usadasGravadas) usadasGravadas = 0;
     if (partida.usadas.length > usadasGravadas) {
       const novas = partida.usadas.slice(usadasGravadas);
@@ -2376,17 +2529,20 @@ export async function iniciarTV(raiz) {
       // cada celular guarda o que saiu, para a próxima partida em qualquer TV não repetir
       for (const id of sala.conectados()) sala.enviar(id, { t: 'vistas', ids: novas });
     }
-    if (partida.fase === 'aberturaRodada') preCarregarFotos();
+    if (partida.fase === 'aberturaRodada' || partida.volta) preCarregarFotos();
     partida.tique(agora);
-    roteiro.verificar();
+    // a TV voltou e o jogo ainda está parado: a fase só recomeça (fala, música, relógio) quando ele continuar
+    if (!partida.volta && (roteiroAndou || !partida.pausa)) { roteiroAndou = true; roteiro.verificar(); }
+    if (partida.avisosSala.length) roteiro.avisarSala(partida.avisosSala.splice(0));
     acompanharRegistro(agora);
+    guardar(agora);
     if (Boolean(partida.pausa) !== pausado) {
       pausado = Boolean(partida.pausa);
       som.pausarSom(pausado);
     }
     // o celular só mostra acerto e colocação quando a TV revela (não estraga o suspense)
-    // a fala do Zé vai junto: quem joga longe lê no celular o que ele diz na TV
-    // e a fala que está tocando (chave do mp3): quem joga longe ouve o Zé no celular
+    // a fala do Zé vai junto, para ler no celular o que ele diz na TV,
+    // e a chave do mp3 que está tocando, para o celular com o som ligado tocar a mesma voz
     const vz = roteiro.cena.voz;
     // o humor e a boca do Zé vão junto: no celular ele reage como na TV
     const humor = partida.pausa ? 'piscando' : roteiro.cena.humor;
@@ -2399,13 +2555,7 @@ export async function iniciarTV(raiz) {
       for (const id of sala.conectados()) sala.enviar(id, { t: 'vista', vista: { ...vistaCelular(partida, id, agora), tv } });
       redesenhar();
     } else if (partida.fase === 'respondendo') {
-      // Rabisco: o desenho novo só vai para quem joga longe da TV
       const desenhou = partida.versaoDesenho !== desenhoEnviado;
-      if (desenhou) {
-        for (const id of sala.conectados()) {
-          if (partida.jogador(id)?.longe) sala.enviar(id, { t: 'vista', vista: { ...vistaCelular(partida, id, agora), tv } });
-        }
-      }
       // redesenha só quando muda o segundo do relógio, o desenho ou (no balão, que cresce) a cada 200 ms;
       // redesenhar tudo 10 vezes por segundo travava a TV fraca
       const seg = partida.prazo == null ? null : Math.ceil((partida.prazo - agora) / 1000);

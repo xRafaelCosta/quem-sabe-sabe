@@ -8,6 +8,11 @@ export const FALAS = {
     'Alô, alô, plateia! Celular na mão e câmera no código, que o holofote já está ligado!',
     'Chegou a hora! Escaneia o código aí na tela e escolhe o seu personagem.',
   ],
+  // a página da TV recarregou no meio do jogo e os celulares já voltaram
+  partidaVoltou: [
+    'Voltamos! O jogo continua!',
+    'A TV voltou! Vamos continuar!',
+  ],
   inicio: [
     'Valendo! O show vai começar!',
     'Atenção, plateia: luzes, câmera... e perguntas!',
@@ -15,7 +20,7 @@ export const FALAS = {
   ],
   multipla: [
     'Rodada de múltipla escolha! Quatro alternativas, uma certa. E quanto mais rápido, mais ponto!',
-    'Múltipla escolha na área! Olha a pergunta na TV e responde no celular, rapidinho!',
+    'Múltipla escolha na área! Pergunta e alternativas no seu celular: é ler e responder, rapidinho!',
   ],
   pistas: [
     'Rodada das três pistas, no duelo! Dois de cada vez: a primeira pista é de um. Errou, a próxima vai para o outro!',

@@ -11,7 +11,13 @@ import { imagemDaCena } from './cenas.js';
 import { VALORES_CASSINO, FASES_CASSINO } from './cassino.js';
 import { PONTOS } from './pontuacao.js';
 
-/** O texto que a TV mostra como pergunta (quem joga de longe lê no celular). */
+/**
+ * O celular mostra tudo o que a TV mostra (imagens, desenho, bolinhas, sequências), para ninguém
+ * precisar olhar para a TV. Só quem joga pelo computador não recebe: lá a tela da TV já está ao lado.
+ */
+const veNoCelular = (j) => !j?.pc;
+
+/** O texto que a TV mostra como pergunta (todos leem no celular). */
 function textoNaTela(q) {
   switch (q.tipo) {
     case 'multipla': return q.pergunta ?? q.enunciado;
@@ -42,7 +48,7 @@ function controles(p, id, agora) {
     participa: p.participantes().includes(id),
     respondi: p.respostas.has(id),
     restanteMs: p.prazo != null ? Math.max(0, p.prazo - agora) : null,
-    // para quem joga longe da TV: o que está escrito na tela (nunca a resposta certa)
+    // o que está escrito na tela da TV (nunca a resposta certa)
     texto: textoNaTela(q),
     categoria: q.cena ? null : CATEGORIAS[q.categoria] ?? null, // Jogo da Memória: o tema não ajuda em nada
     primeiroLeva: Boolean(q.primeiroLeva) && !p.desempate,
@@ -57,10 +63,9 @@ function controles(p, id, agora) {
     else c.alternativas = c.alternativas.map(() => '');
   }
   // Jogo da Memória: a pergunta e as alternativas só vão depois que a imagem some; a imagem
-  // mesmo só vai para quem joga longe (perto da TV todos olham para a TV)
+  // vai na hora de decorar
   if (q.cena && p.imagem) {
-    const longe = Boolean(p.jogador(id)?.longe);
-    c.imagem = { ...p.imagem, src: longe && p.imagem.etapa === 'mostrando' ? imagemDaCena(q).cel : null, credito: q.foto ? creditoFoto(q.foto) : null };
+    c.imagem = { ...p.imagem, src: veNoCelular(p.jogador(id)) && p.imagem.etapa === 'mostrando' ? imagemDaCena(q).cel : null, credito: q.foto ? creditoFoto(q.foto) : null };
     if (p.fase === 'lendo' && p.imagem.etapa !== 'depois') {
       c.texto = null;
       c.alternativas = null;
@@ -114,8 +119,8 @@ function controles(p, id, agora) {
       c.mascara = mascaraPalavra(q.palavra, R.dica);
       c.acertei = p.respostas.has(id);
       c.meusChutes = R.chutes.filter((x) => x.id === id).map((x) => x.texto).slice(-4);
-      // quem está longe não vê a TV: o desenho vai junto (perto da TV não precisa)
-      if (p.jogador(id)?.longe) {
+      // o desenho inteiro; cada traço novo chega depois pela mensagem 'desenho'
+      if (veNoCelular(p.jogador(id))) {
         c.tracos = R.tracos;
         c.geracao = R.geracao;
       }
@@ -141,6 +146,7 @@ export function vistaCelular(p, id, agora = 0) {
     v: p.versao,
     fase: p.fase,
     pausado: Boolean(p.pausa),
+    voltando: Boolean(p.volta), // a TV recarregou e está esperando os celulares
     souDiretor: p.diretor === id,
     secreto,
     eu: {
@@ -154,9 +160,16 @@ export function vistaCelular(p, id, agora = 0) {
   };
   if (p.fase === 'lobby') {
     v.lobby = {
-      jogadores: p.ordem.map((x) => ({ nome: p.jogador(x).nome, personagem: p.jogador(x).personagem })),
+      jogadores: p.ordem.map((x) => p.jogador(x)).filter((x) => !x.saiu).map((x) => ({ nome: x.nome, personagem: x.personagem, caiu: !x.conectado })),
       config: p.config,
     };
+  }
+  // quem dirige vê a sala toda e pode tirar alguém (a TV acha a pessoa pelo nome, que não se repete)
+  if (v.souDiretor && p.fase !== 'podio') {
+    v.sala = p.ordem.map((x) => p.jogador(x)).map((x) => ({
+      nome: x.nome, personagem: x.personagem, eu: x.id === id,
+      estado: x.saiu === 'lider' ? 'tirado' : x.saiu ? 'saiu' : x.conectado ? 'dentro' : 'caiu',
+    }));
   }
   if (p.fase === 'lobby' || !j.personagem) v.livres = p.personagensLivres(id);
   if (p.rodada && p.fase !== 'lobby') {
@@ -170,8 +183,8 @@ export function vistaCelular(p, id, agora = 0) {
       dobro: p.rodada.dobro,
     };
   }
-  // Jogo da Memória: quem joga longe baixa antes as imagens da rodada (o tempo de olhar é curto)
-  if (p.rodada?.tipo === 'jogodamemoria' && !p.desempate && j.longe) {
+  // Jogo da Memória: o celular baixa antes as imagens da rodada (o tempo de olhar é curto)
+  if (p.rodada?.tipo === 'jogodamemoria' && !p.desempate && veNoCelular(j)) {
     v.baixar = [...new Set(p.rodada.perguntas.map((q) => imagemDaCena(q).cel))];
   }
   if (p.desempate) v.desempate = { participo: p.desempate.ids.includes(id) };
@@ -381,7 +394,7 @@ export function vistaCelular(p, id, agora = 0) {
         : null,
     };
     // Jogo da Memória: na revelação a imagem volta, com a resposta destacada
-    if (q.cena && j.longe) v.resultado.cena = { src: imagemDaCena(q).cel, marcas: q.marcas ?? [], credito: q.foto ? creditoFoto(q.foto) : null };
+    if (q.cena && veNoCelular(j)) v.resultado.cena = { src: imagemDaCena(q).cel, marcas: q.marcas ?? [], credito: q.foto ? creditoFoto(q.foto) : null };
     // Onde Fica?: na revelação o celular vê o mapa com o lugar certo e o pino de cada um (como a TV)
     if (q.tipo === 'local') {
       v.resultado.mapa = {
@@ -448,7 +461,7 @@ export function vistaCelular(p, id, agora = 0) {
         posicao: rr.ordem.indexOf(id) + 1,
       };
     }
-    // Quem é Mais Provável?: o mais votado (nomes: quem está longe não vê a TV)
+    // Quem é Mais Provável?: o mais votado (nomes)
     if (p.resultado.provavel) {
       const pv = p.resultado.provavel;
       v.resultado.provavel = {
@@ -470,7 +483,7 @@ export function vistaCelular(p, id, agora = 0) {
       };
     }
   }
-  // placar para quem está longe (o celular só mostra depois que a TV revela)
+  // o placar (o celular só mostra depois que a TV revela)
   if ((!secreto && ['revelando', 'roubando', 'ranking', 'fimRodada', 'relampago', 'geniusResultado'].includes(p.fase)) || p.fase === 'podio' || (p.fase === 'impostorResultado' && !secreto && p.impostor?.revelado) || (p.fase === 'qeRevelando' && !secreto && p.qe?.revelado) || (p.fase === 'timesResultado' && !secreto && p.times?.revelado)) {
     v.placar = rank.map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos, eu: x.id === id }));
   }
@@ -480,14 +493,14 @@ export function vistaCelular(p, id, agora = 0) {
 
 
 /**
- * Mini-game relâmpago visto por um jogador. Quem joga longe da TV recebe também o que a TV
- * mostra (bolinhas, sequência, palavra pintada); o resultado só aparece no fim.
+ * Mini-game relâmpago visto por um jogador. O celular recebe também o que a TV mostra
+ * (bolinhas, sequência, palavra pintada); o resultado só aparece no fim.
  */
 function vistaRelampago(p, id, agora) {
   const r = p.relampago;
   const d = r.dados;
   const pessoa = (x) => ({ nome: p.jogador(x)?.nome ?? '', personagem: p.jogador(x)?.personagem });
-  const longe = Boolean(p.jogador(id)?.longe);
+  const noCelular = veNoCelular(p.jogador(id));
   const v = {
     tipo: r.tipo,
     nome: r.nome,
@@ -504,15 +517,15 @@ function vistaRelampago(p, id, agora) {
   };
   if (r.tipo === 'segura') { v.alvoMs = d.alvoMs; v.limiteMs = d.limiteMs ?? 12000; }
   if (r.tipo === 'sinal') v.janelaMs = d.janelaMs;
-  if (r.tipo === 'bolinhas' && r.etapa === 'mostrando' && longe) v.bolinhas = d.pontos;
+  if (r.tipo === 'bolinhas' && r.etapa === 'mostrando' && noCelular) v.bolinhas = d.pontos;
   if (r.tipo === 'tinta') {
     v.opcoes = d.opcoes.map((o) => ({ id: o, nome: corTinta(o).nome, css: corTinta(o).css }));
-    if (longe && r.etapa === 'jogando') v.palavra = { texto: corTinta(d.palavra).nome, css: corTinta(d.tinta).css };
+    if (noCelular && r.etapa === 'jogando') v.palavra = { texto: corTinta(d.palavra).nome, css: corTinta(d.tinta).css };
   }
   if (r.tipo === 'genius') {
     v.passoMs = d.passoMs ?? PASSO_GENIUS_MS;
-    // o celular confere cada toque na hora; quem joga longe vê a sequência acender aqui
-    if (r.etapa === 'jogando' || (r.etapa === 'mostrando' && longe)) v.sequencia = d.sequencia.slice();
+    // o celular mostra a sequência acender e depois confere cada toque na hora
+    if (r.etapa === 'jogando' || (r.etapa === 'mostrando' && noCelular)) v.sequencia = d.sequencia.slice();
   }
   if (r.etapa === 'resultado') {
     v.ganhei = r.ganhadores.includes(id);
@@ -528,12 +541,11 @@ function vistaRelampago(p, id, agora) {
 /**
  * Genius (rodada) visto por um jogador. Os campos de tempo têm o mesmo nome do mini-game
  * relâmpago (etapa, sequencia, passoMs, decorridoMs, restanteMs), para o celular reaproveitar
- * os mesmos pads. Quem joga longe vê a sequência acender no celular; quem está de pé ganha a
+ * os mesmos pads. A sequência acende também no celular; quem está de pé ganha a
  * sequência na hora de repetir (o celular confere cada toque); nunca vai nada antes da volta.
  */
 export function vistaGenius(p, id, agora) {
   const g = p.genius;
-  const longe = Boolean(p.jogador(id)?.longe);
   const pessoa = (i) => ({ nome: p.jogador(i)?.nome ?? '', personagem: p.jogador(i)?.personagem, eu: i === id });
   const secreto = p.placarSecreto;
   const vivo = g.vivos.includes(id);
@@ -552,9 +564,9 @@ export function vistaGenius(p, id, agora) {
     total: g.vivos.length,
     decorridoMs: g.etapa === 'mostrando' && g.mostrarDesde != null ? Math.max(0, agora - g.mostrarDesde) : 0,
     restanteMs: g.etapa === 'repetindo' && g.t0 != null ? Math.max(0, g.t0 + g.jogarMs - agora) : null,
-    jogadores: g.ids.map((i) => ({ ...pessoa(i), vivo: g.vivos.includes(i), pronto: Boolean(g.toques[i]), caiNaVolta: g.saiu[i] ?? null })),
+    jogadores: g.ids.filter((i) => !p.jogador(i)?.saiu).map((i) => ({ ...pessoa(i), vivo: g.vivos.includes(i), pronto: Boolean(g.toques[i]), caiNaVolta: g.saiu[i] ?? null })),
   };
-  if (g.etapa === 'mostrando' && longe) v.sequencia = g.sequencia.slice();
+  if (g.etapa === 'mostrando' && veNoCelular(p.jogador(id))) v.sequencia = g.sequencia.slice();
   if (g.etapa === 'repetindo' && vivo) v.sequencia = g.sequencia.slice();
   const r = p.resultado?.genius;
   if (g.etapa === 'resultado' && r) {
@@ -766,7 +778,7 @@ export function vistaBoom(p, id, agora) {
     meuCodigo: b.codigos[id] ?? null,
     souDestruido: Boolean(destruido(id)),
     escolhendo: p.fase === 'escolhendoCodigo',
-    faltamEscolher: b.ids.filter((i) => !b.codigos[i]).length,
+    faltamEscolher: b.ids.filter((i) => !b.codigos[i] && p.jogador(i)?.conectado).length,
     turno: b.turno,
     maxTurnos: b.maxTurnos,
     alvo: b.alvo ? pessoa(b.alvo) : null,
@@ -777,7 +789,7 @@ export function vistaBoom(p, id, agora) {
     chutadores: chutadores.length,
     historico: b.alvo ? historicoDe(b.alvo) : [],
     possibilidades: b.alvo ? possibilidades(b.chutes[b.alvo] ?? []) : null,
-    jogadores: b.ids.map((i) => ({
+    jogadores: b.ids.filter((i) => !p.jogador(i)?.saiu).map((i) => ({
       ...pessoa(i), vivo: b.vivos.includes(i), eu: i === id,
       codigo: destruido(i)?.codigo ?? (p.fase === 'boomFinal' ? b.codigos[i] : null),
     })),
