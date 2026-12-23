@@ -77,14 +77,17 @@ Regra adotada: se ninguém acertar, o pote some.
 
 ## 7. Jogo da Memória (rodada)
 
-Pedido pelo Rafa em 23/12/2026 e programado; falta aprovar as regras abaixo, a nota de Novidades e publicar.
+Pedido pelo Rafa em 23/12/2026 e programado. Regras abaixo aprovadas em 23/12/2026; falta publicar.
 
 Pedido: mostrar uma imagem por 5 s, depois fazer uma pergunta sobre ela com alternativas; a mesma
 imagem pode voltar com perguntas diferentes.
 
-Regras definidas ao programar (a confirmar): 6 perguntas por rodada (2 a 15), 15 s para responder, pontos
+Regras: 6 perguntas por rodada (2 a 15), 15 s para responder, pontos
 da múltipla escolha; a cada 6 perguntas são 4 imagens, e 2 delas voltam com uma pergunta mais difícil, nunca
 em seguida; a imagem volta na revelação com a resposta marcada; entra no sorteio das partidas prontas.
+
+Próxima versão (escolha do Rafa em 23/12/2026): os desenhos ficam e entram também **algumas fotos reais**, com
+licença livre e crédito na tela. Cada pergunta de foto é escrita e conferida olhando a foto.
 
 Código: `site/js/core/cenas.js`, `partida.js` (mostrarImagem, esconderImagem), `estilos/jogo-da-memoria.css`.
 Imagens e perguntas: `ferramentas/gerar-cenas.mjs` (rodar com `npm i --no-save @iconify-json/fluent-emoji`).
