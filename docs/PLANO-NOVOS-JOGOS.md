@@ -74,3 +74,17 @@ Valores de aposta nas duas fases: **50, 100, 250 ou 500**. Quem abre reveza a ca
 4. Quem ficou responde; quem acertar **divide o pote**; quem errar perde o que pôs.
 
 Regra adotada: se ninguém acertar, o pote some.
+
+## 7. Jogo da Memória (rodada)
+
+Pedido pelo Rafa em 23/12/2026 e programado; falta aprovar as regras abaixo, a nota de Novidades e publicar.
+
+Pedido: mostrar uma imagem por 5 s, depois fazer uma pergunta sobre ela com alternativas; a mesma
+imagem pode voltar com perguntas diferentes.
+
+Regras definidas ao programar (a confirmar): 6 perguntas por rodada (2 a 15), 15 s para responder, pontos
+da múltipla escolha; a cada 6 perguntas são 4 imagens, e 2 delas voltam com uma pergunta mais difícil, nunca
+em seguida; a imagem volta na revelação com a resposta marcada; entra no sorteio das partidas prontas.
+
+Código: `site/js/core/cenas.js`, `partida.js` (mostrarImagem, esconderImagem), `estilos/jogo-da-memoria.css`.
+Imagens e perguntas: `ferramentas/gerar-cenas.mjs` (rodar com `npm i --no-save @iconify-json/fluent-emoji`).

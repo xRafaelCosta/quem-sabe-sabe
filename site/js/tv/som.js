@@ -354,6 +354,12 @@ const EFEITOS = {
     arpejo(['D5', 'F#5', 'A5', 'D6'], t + 0.3, 0.08, { tipo: 'sine', vol: 0.22 });
     bumbo(t + 0.75, canalEfeitos, 0.6);
   },
+  'jingle-jogodamemoria': (t) => {
+    // a melodia toca e volta mais baixinho, como uma lembrança
+    arpejo(['E5', 'G5', 'C6', 'B5'], t, 0.1, { tipo: 'triangle', vol: 0.24 });
+    arpejo(['E5', 'G5', 'C6', 'B5'], t + 0.55, 0.1, { tipo: 'sine', vol: 0.1 });
+    nota(hz(midi('E6')), t + 1, 0.45, { tipo: 'sine', vol: 0.16 });
+  },
   'jingle-rabisco': (t) => {
     [0, 0.12, 0.24].forEach((x, i) => nota(hz(midi(['G5', 'A5', 'B5'][i])), t + x, 0.08, { tipo: 'square', vol: 0.1 }));
     arpejo(['D5', 'G5', 'B5', 'D6'], t + 0.42, 0.07, { tipo: 'triangle', vol: 0.22 });

@@ -4,6 +4,18 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-23g',
+    titulo: 'Rodada nova: Jogo da Memória',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Jogo da Memória: a TV mostra uma imagem por 5 segundos, ela some e vem uma pergunta sobre o que estava lá. A mesma imagem pode voltar com outra pergunta, então decore tudo! No Estou longe, a imagem aparece no seu celular',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23',
     titulo: 'Telas sem rolar no celular e jogo mais bonito no computador',
     secoes: [

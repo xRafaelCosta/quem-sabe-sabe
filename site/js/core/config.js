@@ -26,7 +26,11 @@ export const TEMPOS = {
   local: 25,
   foto: 25, // Onde Fica Isso?: olhar a foto antes de escolher o lugar
   rabisco: 70,
+  cena: 15, // Jogo da Memória: responder de cabeça, sem a imagem
 };
+
+/** Jogo da Memória: segundos que a imagem fica na tela antes da pergunta. */
+export const TEMPO_IMAGEM = 5;
 
 /** Lorota: segundos para votar em qual definição é a verdadeira. */
 export const TEMPO_VOTO_LOROTA = 25;
@@ -94,7 +98,7 @@ export function qtdPadrao(tipo, nJogadores) {
   if (tipo === 'ultimo') return 8;
   if (tipo === 'bomba') return 3;
   if (tipo === 'lorota') return 4;
-  if (tipo === 'fotos') return 6;
+  if (tipo === 'fotos' || tipo === 'jogodamemoria') return 6;
   if (tipo === 'codeboom') return 6;
   if (tipo === 'genius') return GENIUS_VOLTAS_PADRAO;
   if (tipo === 'impostor') return IMPOSTOR_JOGOS_PADRAO;

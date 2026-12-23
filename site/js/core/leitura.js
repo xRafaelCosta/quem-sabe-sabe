@@ -15,7 +15,7 @@ export function chaveAudio(q, parte = '') {
 // O Zé lê só a pergunta: as alternativas ficam na tela (lidas em voz alta, atrasavam a resposta).
 export function textoLeitura(q) {
   switch (q.tipo) {
-    case 'multipla': return q.pergunta;
+    case 'multipla': case 'cena': return q.pergunta;
     case 'logica': case 'memoria': return q.enunciado;
     case 'vf': return q.afirmacao;
     case 'pistas': return `O tema é: ${q.tema}.`;
@@ -55,7 +55,7 @@ export function formatarNumero(n) {
 
 export function textoResposta(q) {
   switch (q.tipo) {
-    case 'multipla': case 'logica': case 'memoria': case 'ditado': return q.alternativas[q.correta];
+    case 'multipla': case 'logica': case 'memoria': case 'ditado': case 'cena': return q.alternativas[q.correta];
     case 'vf': return q.verdadeiro ? 'Verdadeiro' : 'Falso';
     case 'pistas': case 'emoji': return q.resposta;
     case 'maioria': case 'provavel': return '';
@@ -114,7 +114,7 @@ export function textoRevelacao(q) {
   if (q.tipo === 'lorota') return `${q.palavra}: ${q.definicao}`;
   if (q.tipo === 'local') return `${q.lugar}: ${q.onde}!`;
   if (q.tipo === 'rabisco') return `A palavra era: ${q.palavra}!`;
-  if (q.tipo === 'multipla' || q.tipo === 'logica' || q.tipo === 'memoria') {
+  if (['multipla', 'logica', 'memoria', 'cena'].includes(q.tipo)) {
     return `A resposta certa é a ${LETRAS[q.correta]}: ${q.alternativas[q.correta]}!`;
   }
   return `A resposta certa é: ${textoResposta(q)}!`;

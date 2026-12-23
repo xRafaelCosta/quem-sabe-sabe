@@ -10,7 +10,7 @@ import { fala, comentarioResultado, falaDicaEmoji } from './falas.js';
 import { temAudio, chaveAudio, textoLeitura, textoPista, textoRevelacao, textoRevelacaoPensou, formatarNumero } from '../core/leitura.js';
 import { PONTOS } from '../core/pontuacao.js';
 import { passoGenius } from '../core/genius.js';
-import { FATORES_TEMPO, TEMPO_CEGAS } from '../core/config.js';
+import { FATORES_TEMPO, TEMPO_CEGAS, TEMPO_IMAGEM } from '../core/config.js';
 import { CATEGORIAS } from '../core/conteudo.js';
 import { ESCALA_LOCAL } from '../core/mapa.js';
 import { QUADROS, quadroDaTela, quadroDepoisDoFimRodada } from '../comum/quadros.js';
@@ -576,6 +576,21 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         await esperar(t, q.exibirMs);
         som.efeito('whoosh');
         mudarCena({ memoria: 'depois', humor: 'feliz' });
+      }
+      // Jogo da Memória: a imagem fica uns segundos na tela, some, e só então vem a pergunta
+      if (q.cena) {
+        mudarCena({ humor: 'suspense' });
+        await falar(t, { ...fala(q.imagemRepetida ? 'imagemDeNovo' : 'imagemDecore'), bolha: false });
+        som.efeito('revela');
+        for (let s = TEMPO_IMAGEM; s > 0; s -= 1) {
+          partida.mostrarImagem(s);
+          if (s <= 3) som.efeito('tic');
+          await esperar(t, 1000);
+        }
+        som.efeito('whoosh');
+        partida.esconderImagem();
+        mudarCena({ humor: 'feliz' });
+        await esperar(t, 350);
       }
       // Emojinário: os emojis não se leem; o Zé só chama a charada (no Rabisco, a palavra é segredo)
       if (q.tipo === 'emoji' || q.tipo === 'rabisco') {

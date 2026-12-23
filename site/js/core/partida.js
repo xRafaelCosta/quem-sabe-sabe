@@ -33,13 +33,14 @@
 // Cassino: pote com duas rodadas de apostas antes da pergunta (cassinoMinima/Ir: só o tema; cassinoAposta/Paga:
 // a pergunta sem alternativas); quem ficou responde (lendo/respondendo/revelando) e quem acerta divide o pote.
 // Onde Fica?: cada um toca no mapa; pontos pela distância (o mais perto leva bônus).
+// Jogo da Memória: a imagem aparece alguns segundos, some, e só então vem a pergunta (múltipla escolha).
 // Rabisco: um por vez desenha a palavra secreta no celular; os outros chutam até acertar.
 // Quem acerta mais cedo ganha mais, e quem desenhou ganha por cada um que acertou.
 import { IDS_PERSONAGENS, lerCriado } from './personagens.js';
 import {
   configDoPacote, normalizarConfig, tempoRespostaMs, tempoApostaMs, pavioMs, segundosMs, ajustarAoGrupo,
   TEMPO_CAMPAINHA, TEMPO_VEZ_CAMPAINHA, TEMPO_ROUBO, TEMPO_RELAMPAGO, PASSO_SUMINDO, TEMPO_CORINGA, TEMPO_CODIGO_BOOM, TEMPO_CHUTE_BOOM, DICA_EMOJI, CHANCES_EMOJI,
-  TEMPO_VOTO_LOROTA, DICA_RABISCO, FATORES_TEMPO,
+  TEMPO_VOTO_LOROTA, DICA_RABISCO, FATORES_TEMPO, TEMPO_IMAGEM,
 } from './config.js';
 import { montarRodadas, perguntaDesempate, prepararPergunta, MAX_PERGUNTAS_X1, MAX_SEM_PONTO_X1 } from './selecao.js';
 import { confereTexto, confereFrase, lerNumero, ordemCerta, agruparRespostas } from './respostas.js';
@@ -125,6 +126,7 @@ export class Partida {
     this.ordemCassino = [];
     this.mini = null;
     this.coringa = null;
+    this.imagem = null;
     // mini-game relâmpago entre as rodadas: o que está no ar e depois de qual rodada o último saiu
     this.relampago = null;
     this.relampagoFeito = -1;
@@ -364,6 +366,8 @@ export class Partida {
     if (this.modo === 'pistas' && pergunta.tipo === 'pistas') this.duelo = this.montarDuelo();
     this.coringa = null;
     this.mini = this.montarMini(pergunta);
+    // Jogo da Memória: a pergunta só aparece (na TV e nos celulares) depois que a imagem some
+    this.imagem = pergunta.cena ? { etapa: 'antes', resta: TEMPO_IMAGEM, repetida: Boolean(pergunta.imagemRepetida) } : null;
     if (this.modo === 'cassino') { this.abrirMesaCassino(); return; }
     const aposta = this.modo === 'aposta' || (this.modo === 'berlinda' && this.sorteado);
     this.fase = aposta && this.apostadores().length ? 'apostando' : 'lendo';
@@ -545,12 +549,13 @@ export class Partida {
     // Onde Fica Isso?: olhar a foto pede um pouco mais de tempo
     const q = this.pergunta;
     if (this.mini?.tipo === 'relampago') return TEMPO_RELAMPAGO * 1000;
-    return tempoRespostaMs(q.imagem ? 'foto' : q.tipo, this.config.tempo);
+    return tempoRespostaMs(q.imagem ? 'foto' : q.cena ? 'cena' : q.tipo, this.config.tempo);
   }
 
   abrirRespostas(agora) {
     if (this.fase !== 'lendo') return false;
     if (this.bomba) return this.acenderPavio(agora);
+    if (this.imagem) this.imagem.etapa = 'depois';
     this.abertura = agora;
     this.duracao = this.campainha ? segundosMs(TEMPO_CAMPAINHA, this.config.tempo) : this.limiteMs();
     this.prazo = agora + this.duracao;
@@ -1223,6 +1228,22 @@ export class Partida {
   mostrarPerguntaCegas() {
     if (this.mini?.tipo !== 'cegas') return false;
     this.mini.etapa = 'pergunta';
+    this.mudou();
+    return true;
+  }
+
+  /** Jogo da Memória: a imagem está na tela e faltam `resta` segundos para ela sumir. */
+  mostrarImagem(resta = TEMPO_IMAGEM) {
+    if (!this.imagem || this.fase !== 'lendo') return false;
+    Object.assign(this.imagem, { etapa: 'mostrando', resta });
+    this.mudou();
+    return true;
+  }
+
+  /** Jogo da Memória: a imagem some e a pergunta aparece. */
+  esconderImagem() {
+    if (!this.imagem || this.fase !== 'lendo') return false;
+    Object.assign(this.imagem, { etapa: 'depois', resta: 0 });
     this.mudou();
     return true;
   }

@@ -88,6 +88,7 @@ cenário ou apresentador real**: tudo é original.
 | **Genius** | Sem perguntas: a TV acende uma sequência de 4 cores (3 na 1ª volta, mais uma a cada volta) e **todos repetem ao mesmo tempo** no celular. Errou ou não respondeu, sai (continua assistindo). Cada volta sobrevivida vale **+50**; o último de pé leva **+750**, e se os que restam errarem na mesma volta **empatam e todos levam o bônus**. Limite de voltas configurável (5 a 25; padrão 12). Precisa de 2 jogadores ou mais. Detalhes na seção "Genius (rodada)" no fim. |
 | **Jogo do Impostor** | Todos recebem no celular a mesma palavra secreta; um impostor sorteado (só ele sabe) recebe apenas o tema. Duas voltas: cada um escreve **uma** palavra ligada à secreta (nunca ela nem algo que a contenha); as palavras aparecem na TV com o nome de quem escreveu. Depois todos votam em quem é o impostor. Impostor **não descoberto** leva **+1000**; quem votou nele leva **+500**; descoberto não ganha nada ("pegou, perdeu"). Precisa de **4 jogadores ou mais**. Detalhes na seção "Jogo do Impostor (rodada)" no fim. |
 | **Quem Escreveu?** | A TV faz uma pergunta pessoal e todos respondem escondido no celular (texto curto). As respostas aparecem **uma a uma**, embaralhadas e sem nome, e todos escolhem no celular quem escreveu (não vale votar em si; o autor não vota na dele). **Os autores só são revelados depois de todas as respostas votadas** (assim ninguém acerta as últimas por eliminação). Acertou o autor: **+250**. O autor leva **+150** por cada pessoa que chutou outra. Precisa de **3 jogadores ou mais**. Detalhes na seção "Quem Escreveu? (rodada)" no fim. |
+| **Jogo da Memória** | A TV mostra uma **imagem por 5 s**, ela some e só então aparece uma pergunta sobre ela, com 4 alternativas (15 s; pontua como a múltipla escolha). São 6 perguntas (2 a 15) sobre 4 imagens: **a mesma imagem pode voltar** com outra pergunta, mais difícil, e nunca duas vezes seguidas. Na revelação a imagem volta com um **anel em volta da resposta**. Quem está perto olha para a TV; no "Estou longe" a imagem aparece no celular pelos mesmos 5 s. A pergunta e as alternativas só vão para o celular depois que a imagem some, e pausar esconde a imagem. |
 | **Rabisco** | Cada um desenha uma vez (a rodada tem uma vez por pessoa). Quem desenha vê a palavra no celular e desenha com o dedo (cores, espessuras, desfazer, limpar; pode trocar a palavra uma vez). Os outros chutam no celular quantas vezes quiserem (70 s); o chute errado passa na TV. Na metade do tempo aparece a primeira letra. Acertar vale 500, 250 ou 100, conforme o terço do tempo; quem desenhou ganha +250 por acerto. Quem joga longe da TV vê o desenho no celular. Precisa de 2 jogadores ou mais. |
 
 **Partidas prontas** (Rápida, Normal, Festa, Longa) fixam só o número de rodadas; os quadros
@@ -108,6 +109,15 @@ WebP em Full HD (até 1920×1080, ou o tamanho original se for menor) para a TV 
 não depende do Commons. A TV já pede as próximas fotos antes de mostrar. Cada foto aparece com o
 crédito "Foto: autor · licença · Wikimedia Commons"; a lista completa fica em
 `docs/CREDITOS-FOTOS.md`. Se uma foto não carregar, a TV avisa e a pergunta segue.
+
+### Imagens do Jogo da Memória
+
+São **42 imagens** (14 cenários, 3 versões de cada) e **515 perguntas**, todas criadas para o jogo por
+`ferramentas/gerar-cenas.mjs`: ele sorteia os objetos, as cores e as quantidades de cada cenário,
+desenha a imagem e escreve as perguntas a partir do que desenhou, então a resposta sempre bate com a
+imagem. Ficam em `site/img/memoria/` (WebP grande para a TV e pequeno para o celular). Os
+desenhos prontos são do Fluent Emoji, da Microsoft (licença MIT; ver `docs/CREDITOS-IMAGENS.md`). Rodar o gerador
+de novo pode mudar textos de perguntas: nesse caso, apagar os áudios `me-gerais-*` e gravar outra vez.
 
 ### Mini-games (surpresas dentro das rodadas)
 
@@ -277,7 +287,7 @@ No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game
 
 - **Pergunta e alternativas no celular para todos**, perto ou longe da TV: o cartão com o tema
   e o enunciado aparece já na leitura, e os botões de resposta trazem o texto da alternativa.
-  Exceções que continuam valendo: Às Cegas (texto escondido na hora certa) e Sumindo.
+  Exceções que continuam valendo: Às Cegas (texto escondido na hora certa), Sumindo e Jogo da Memória (a pergunta só chega depois que a imagem some).
 - **Voz do Zé no celular de quem está longe**: a TV manda junto da vista qual fala está
   tocando (`tv.voz = {chave, texto, k}`); o celular toca o mesmo mp3 (ou a voz do sistema, se a
   fala não tiver áudio gravado). O primeiro toque na tela destrava o áudio; botão 🔊/🔇 no topo.
