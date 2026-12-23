@@ -256,16 +256,14 @@ function Configurar({ cfg, n = 99 }) {
     <div class="pacotes">
       ${Object.entries(PACOTES).map(([k, p]) => html`<button class=${`pacote ${cfg.pacote === k ? 'sel' : ''}`}
           onClick=${() => { setAberto(false); mandar({ ...configDoPacote(k), tempo: cfg.tempo, categorias: cfg.categorias, ...(cfg.miniGames === false ? { miniGames: false } : {}) }); }}>
-        <b>${p.rodadas ? `📷 ${p.nome}` : p.nome}</b><small>~${p.minutos} min</small></button>`)}
+        <b>${p.nome}</b><small>~${p.minutos} min</small></button>`)}
       <button class=${`pacote ${cfg.pacote === 'personalizado' || aberto ? 'sel' : ''}`} onClick=${() => setAberto(!aberto)}>
         <b>Personalizar</b><small>${aberto ? 'fechar' : 'do seu jeito'}</small></button>
     </div>
     <button type="button" class=${`botao fino alterna-mini ${cfg.miniGames === false ? '' : 'sel'}`}
       onClick=${() => mandar(cfg.miniGames === false ? (({ miniGames, ...resto }) => resto)(cfg) : { ...cfg, miniGames: false })}>
       🎲 Mini-games: ${cfg.miniGames === false ? 'Desligados' : 'Ligados'}</button>
-    ${cfg.pacote !== 'personalizado' && !aberto ? html`<p class="[margin:0] [font-size:15px] [opacity:.8] tw-text-center">${PACOTES[cfg.pacote]?.rodadas
-      ? '📷 Fotos de lugares do Brasil e do mundo: escolha entre quatro lugares onde a foto foi tirada.'
-      : '🎲 As rodadas são sorteadas. Toque de novo na partida para sortear outras.'}</p>` : ''}
+    ${cfg.pacote !== 'personalizado' && !aberto ? html`<p class="[margin:0] [font-size:15px] [opacity:.8] tw-text-center">🎲 As rodadas são sorteadas. Toque de novo na partida para sortear outras.</p>` : ''}
     <ol class="lista-rodadas">${cfg.rodadas.map((r, i) => html`<li class=${aberto ? 'editando' : ''}>
       ${aberto ? html`<select value=${r.tipo} onChange=${(e) => mudarRodada(i, { tipo: e.target.value, perguntas: qtdPadrao(e.target.value, n) })}>
           ${Object.entries(RODADAS).map(([k, d]) => html`<option value=${k} disabled=${(k === 'impostor' || k === 'quemescreveu' || k === 'cassino') && n < MIN_JOGADORES[k] && r.tipo !== k}>${d.nome}${(k === 'impostor' || k === 'quemescreveu' || k === 'cassino') && n < MIN_JOGADORES[k] ? ` · ${MIN_JOGADORES[k]}+` : ''}</option>`)}
@@ -430,7 +428,7 @@ function PartidaEscolhida({ cfg }) {
   if (!cfg?.rodadas?.length) return null;
   const pac = PACOTES[cfg.pacote];
   return html`<div class="partida-escolhida">
-    <h3>${pac ? `${pac.rodadas ? '📷 ' : ''}${pac.nome} · ~${pac.minutos} min` : 'Partida personalizada'}</h3>
+    <h3>${pac ? `${pac.nome} · ~${pac.minutos} min` : 'Partida personalizada'}</h3>
     <ol>${cfg.rodadas.map((r) => html`<li><span>${RODADAS[r.tipo]?.nome ?? r.tipo}</span><small>${rotuloQtd(r)}</small></li>`)}</ol>
   </div>`;
 }

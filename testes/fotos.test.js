@@ -6,7 +6,8 @@ import { Partida } from '../site/js/core/partida.js';
 import { criarRng } from '../site/js/core/aleatorio.js';
 import { vistaCelular } from '../site/js/core/vista.js';
 import { trechosDaPergunta, textoRevelacao, textoLeitura, chaveAudio } from '../site/js/core/leitura.js';
-import { configDoPacote, ajustarAoGrupo, normalizarConfig, tempoRespostaMs } from '../site/js/core/config.js';
+import { PACOTES, sortearRodadas, normalizarConfig, tempoRespostaMs } from '../site/js/core/config.js';
+import { RODADAS } from '../site/js/core/conteudo.js';
 import { montarRodadas, perguntaDeFoto } from '../site/js/core/selecao.js';
 
 const IMAGEM = {
@@ -102,12 +103,19 @@ test('a mesma foto não sai duas vezes na partida', () => {
   assert.ok(rodadas.every((r) => r.perguntas.every((q) => q.tipo === 'multipla' && q.imagem)));
 });
 
-test('partida pronta "Onde Fica Isso?": só rodadas de foto, fixas, para qualquer número de jogadores', () => {
-  const cfg = configDoPacote('fotos');
-  assert.deepEqual(cfg.rodadas.map((r) => r.tipo), ['fotos', 'fotos', 'fotos']);
-  assert.deepEqual(configDoPacote('fotos').rodadas, cfg.rodadas, 'não sorteia');
-  assert.equal(ajustarAoGrupo(cfg, 1), cfg);
-  assert.equal(normalizarConfig(cfg).pacote, 'fotos');
+test('Onde Fica Isso? é uma rodada como as outras: sem partida própria no menu, entra no sorteio e no Personalizar', () => {
+  assert.ok(!('fotos' in PACOTES), 'sem botão próprio na escolha da partida');
+  assert.ok('fotos' in RODADAS, 'continua na lista do Personalizar');
+  for (const pacote of Object.keys(PACOTES)) {
+    const sorteios = Array.from({ length: 300 }, (_, s) => sortearRodadas(pacote, criarRng(s + 1), 4));
+    const comFoto = sorteios.filter((rs) => rs.some((r) => r.tipo === 'fotos'));
+    assert.ok(comFoto.length > 0 && comFoto.length < sorteios.length, `${pacote}: sai às vezes, não sempre`);
+    assert.ok(sorteios.every((rs) => rs.filter((r) => r.tipo === 'fotos').length <= 1), `${pacote}: no máximo uma por partida`);
+  }
+  // celular com a versão antiga ainda aberta: a partida só de fotos vira personalizada, sem travar
+  const antiga = normalizarConfig({ pacote: 'fotos', rodadas: [{ tipo: 'fotos', perguntas: 6 }], tempo: 'normal' });
+  assert.equal(antiga.pacote, 'personalizado');
+  assert.deepEqual(antiga.rodadas, [{ tipo: 'fotos', perguntas: 6 }]);
 });
 
 test('voz: a foto grava só a revelação (a leitura é uma fala fixa do Zé)', () => {

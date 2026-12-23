@@ -95,9 +95,8 @@ são sorteados, sem repetir, a cada escolha. Com menos de 3 jogadores, Fuja da M
 é Mais Provável? e Lorota são trocados por outros quadros ao começar. A Partida Rápida não
 sorteia Lorota nem Rabisco, que são mais demorados.
 
-**Partida "Onde Fica Isso?"** (botão 📷 na escolha da partida): três rodadas de Onde Fica
-Isso? com 6 fotos cada (a última vale dobro), fixas, para qualquer número de jogadores. A
-rodada também entra no sorteio das outras partidas prontas e no Personalizar.
+**Onde Fica Isso?** não tem partida própria no menu: é uma rodada como as outras, que entra
+no sorteio das partidas prontas e no Personalizar (6 fotos por padrão).
 
 **Fotos**: só imagens livres do Wikimedia Commons (domínio público, CC0, CC BY, CC BY-SA ou
 Arte Livre), escolhidas por `ferramentas/buscar-fotos.mjs` a partir de

@@ -146,17 +146,11 @@ export const PACOTES = {
   normal: { nome: 'Normal', minutos: 20, qtdRodadas: 5, ritmo: 1 },
   festa: { nome: 'Festa', minutos: 30, qtdRodadas: 6, ritmo: 1 },
   longa: { nome: 'Longa', minutos: 40, qtdRodadas: 8, ritmo: 1 },
-  // Onde Fica Isso?: a partida inteira de fotos no mapa (rodadas fixas, não sorteia)
-  fotos: {
-    nome: 'Onde Fica Isso?', minutos: 20, ritmo: 1,
-    rodadas: [{ tipo: 'fotos', perguntas: 6 }, { tipo: 'fotos', perguntas: 6 }, { tipo: 'fotos', perguntas: 6 }],
-  },
 };
 
 /** Sorteia os quadros de uma partida pronta, cada um com a quantidade padrão dele. */
 export function sortearRodadas(pacote, rng = Math.random, nJogadores = Infinity) {
   const p = PACOTES[pacote] ?? PACOTES.normal;
-  if (p.rodadas) return p.rodadas.filter((r) => (MIN_JOGADORES[r.tipo] ?? 1) <= nJogadores).map((r) => ({ ...r }));
   const tipos = Object.keys(RODADAS)
     .filter((t) => (MIN_JOGADORES[t] ?? 1) <= nJogadores && !(pacote === 'rapida' && DEMORADAS.has(t)));
   for (let i = tipos.length - 1; i > 0; i -= 1) {
@@ -207,11 +201,6 @@ function cassinoDoGrupo(config, nJogadores) {
 }
 
 function ajustarPronta(config, nJogadores, rng) {
-  // partida de rodadas fixas: a de votar só sai (as outras já são do mesmo assunto)
-  if (PACOTES[config.pacote].rodadas) {
-    const rodadas = config.rodadas.filter((r) => (MIN_JOGADORES[r.tipo] ?? 1) <= nJogadores);
-    return rodadas.length === config.rodadas.length ? config : { ...config, rodadas };
-  }
   const ruins = config.rodadas.filter((r) => (MIN_JOGADORES[r.tipo] ?? 1) > nJogadores);
   if (!ruins.length) return config;
   const usados = new Set(config.rodadas.map((r) => r.tipo));

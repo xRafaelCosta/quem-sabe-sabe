@@ -4,6 +4,18 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-23e',
+    titulo: 'Onde Fica Isso? entra no sorteio como as outras rodadas',
+    secoes: [
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Onde Fica Isso?: saiu do menu de partidas e aparece como as outras rodadas, no sorteio das partidas prontas e no Personalizar',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23',
     titulo: 'Telas sem rolar no celular e jogo mais bonito no computador',
     secoes: [
