@@ -8,7 +8,7 @@ export const GRUPOS = [
   { id: 'rapidos', nome: 'Rapidez', icone: '⚡', tipos: ['vf', 'antesdepois', 'campainha', 'bomba'] },
   { id: 'turma', nome: 'A turma', icone: '🎭', tipos: ['impostor', 'quemescreveu', 'lorota', 'rabisco', 'provavel', 'pensou', 'fuja'] },
   { id: 'disputa', nome: 'Disputa', icone: '⚔️', tipos: ['x1', 'times', 'cassino', 'aposta', 'berlinda', 'ladrao', 'ultimo'] },
-  { id: 'memoria', nome: 'Memória e lógica', icone: '🧩', tipos: ['genius', 'memoria', 'codeboom', 'raciocinio'] },
+  { id: 'memoria', nome: 'Memória e lógica', icone: '🧩', tipos: ['genius', 'jogodamemoria', 'codeboom', 'raciocinio'] },
 ];
 
 /** Só os grupos com jogos que existem, e no fim os jogos que ainda não têm grupo. */
