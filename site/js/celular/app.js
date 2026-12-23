@@ -773,7 +773,7 @@ function GeniusCel({ m, mandar: enviarLista }) {
       <b>${fim.completo ? 'Sequência perfeita!' : `Você foi até a ${fim.acertos}ª cor`}</b>Aguarde os outros…</div>`;
   }
   const jogando = repetindo && !m.assistindo;
-  return html`<div class="tw-flex tw-flex-col [gap:14px] tw-text-center [font-size:20px]">
+  return html`<div class="rel-cel-genius tw-flex tw-flex-col [gap:14px] tw-text-center [font-size:20px]">
     <b>${m.assistindo ? (repetindo ? 'Os outros estão repetindo…' : m.sequencia ? 'Você caiu, mas pode acompanhar!' : 'Você caiu. Olhe a TV!')
       : jogando ? `Repita a sequência (${toques.length} de ${m.sequencia?.length ?? 0})` : m.sequencia ? 'Memorize a sequência!' : 'Olhe a TV e memorize!'}</b>
     <div class="rel-cel-pads">${COR_GENIUS.map((c, i) => html`<button key=${i} class=${i === aceso ? 'aceso' : ''} style=${`--cor:${c}`} aria-label=${NOME_COR_GENIUS[i]}

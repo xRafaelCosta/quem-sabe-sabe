@@ -12313,6 +12313,49 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
   margin: 0;
 }
 
+/* mini-games relâmpago e Genius: o que se toca divide o espaço que sobra, sem ir para trás dos botões de baixo */
+
+.tela-fixa .cel-corpo > .rel-cel {
+  flex: 1 1 0;
+  min-height: 0;
+}
+
+.tela-fixa .rel-cel-topo {
+  flex: none;
+}
+
+.tela-fixa .rel-cel > div:not([class^="rel-cel-"]), .tela-fixa .rel-cel-genius {
+  min-height: 0;
+}
+
+.tela-fixa .rel-cel-botao, .tela-fixa .rel-cel-sinal, .tela-fixa .rel-cel-segura {
+  min-height: 0;
+}
+
+.tela-fixa .rel-cel-genius {
+  flex: 1;
+}
+
+.tela-fixa .rel-cel-pads {
+  flex: 1;
+  min-height: 0;
+  max-height: calc(52vh + 14px);
+  grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.tela-fixa .rel-cel-pads button {
+  min-height: 0;
+}
+
+.tela-fixa .rel-cel-cores button {
+  min-height: min(16vh, 130px);
+}
+
+.tela-fixa .rel-cel-bolinhas {
+  align-self: center;
+  width: min(100%, calc((100dvh - 270px) * 1.6));
+}
+
 /* ------------------------------------------------------------ celular deitado */
 
 @media (orientation: landscape) and (max-height: 540px) {
@@ -12348,6 +12391,59 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
 
   .tela-fixa[data-fase="respondendo"] .reacoes-cel {
     display: none;
+  }
+
+  .tela-fixa:has(.rel-cel-genius, .rel-cel-botao, .rel-cel-sinal, .rel-cel-segura, .rel-cel-cores, .rel-cel-bolinhas) .reacoes-cel {
+    display: none;
+  }
+
+  .tela-fixa .rel-cel {
+    gap: 6px;
+  }
+
+  .tela-fixa .rel-cel-topo {
+    flex-direction: row;
+    justify-content: center;
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  .tela-fixa .rel-cel-topo b {
+    font-size: 18px;
+  }
+
+  .tela-fixa .rel-cel-genius {
+    gap: 8px;
+    font-size: 16px;
+  }
+
+  .tela-fixa .rel-cel-pads {
+    gap: 10px;
+  }
+
+  .tela-fixa .rel-cel-botao span {
+    font-size: 56px;
+  }
+
+  .tela-fixa .rel-cel-alvo {
+    font-size: 64px;
+  }
+
+  .tela-fixa .rel-cel-segura {
+    font-size: 22px;
+    padding: 8px;
+  }
+
+  .tela-fixa .rel-cel-cores {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .tela-fixa .rel-cel-cores button {
+    font-size: 18px;
+  }
+
+  .tela-fixa .rel-cel-bolinhas {
+    width: min(100%, calc((100dvh - 190px) * 1.6));
   }
 
   .tela-fixa .barra-diretor {

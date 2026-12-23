@@ -29,6 +29,9 @@ const FALA_RELAMPAGO = {
 /** V ou F e Antes ou Depois: perguntas relâmpago que emendam uma na outra. */
 const relampago = (q) => q?.tipo === 'vf' || q?.tipo === 'antesdepois';
 
+/** Quanto a voz pode ficar parada no mesmo ponto antes de o roteiro seguir sem ela. */
+const VOZ_PARADA_MS = 4000;
+
 class Cancelado extends Error {}
 
 export function criarRoteiro({ partida, aoCena, aoPodio }) {
@@ -131,10 +134,17 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       let acabou = false;
       v.fim.then(() => { acabou = true; });
       let pausada = false;
+      // áudio que não chega (rede lenta) nunca avisa que acabou: sem andar por VOZ_PARADA_MS, segue sem ele
+      let posicao = -1;
+      let andouEm = performance.now();
       try {
         while (!acabou) {
           await dormir(PASSO);
           vivo(t);
+          const agora = performance.now();
+          const p = v.posicao?.();
+          if (partida.pausa || p == null || p !== posicao) { posicao = p; andouEm = agora; }
+          else if (agora - andouEm > VOZ_PARADA_MS) { v.parar(); break; }
           if (partida.pausa && !pausada) { v.pausar(); pausada = true; }
           if (!partida.pausa && pausada) { v.continuar(); pausada = false; }
         }
@@ -1276,15 +1286,15 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ humor: 'suspense' });
       // sinais da TV durante o jogo: o verde acende com som, e a sequência do Genius toca nota a nota
       let verde = false;
-      let passoGenius = -1;
+      let ultimoPasso = -1;
       let ticRel = null;
       while (partida.relampago.etapa !== 'resultado') {
         const x = partida.relampago;
         if (x.tipo === 'sinal' && x.verde && !verde) { verde = true; som.efeito('verde'); }
         if (x.tipo === 'genius' && x.etapa === 'mostrando' && x.mostrarDesde != null) {
           const passo = passoGenius(Date.now() - x.mostrarDesde, x.dados.passoMs);
-          if (passo !== passoGenius && passo >= 0 && passo < x.dados.sequencia.length) {
-            passoGenius = passo;
+          if (passo !== ultimoPasso && passo >= 0 && passo < x.dados.sequencia.length) {
+            ultimoPasso = passo;
             som.efeito(`genius${x.dados.sequencia[passo]}`);
           }
         }
