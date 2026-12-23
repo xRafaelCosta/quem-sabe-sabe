@@ -45,11 +45,12 @@ export function MapaCel({ mapa, aoResponder, aoMarcar }) {
 
   function aoMover(e) {
     const a = arrasto.current;
-    if (!a || zoom === 1) return;
+    if (!a) return;
     const dx = e.clientX - a.x0;
     const dy = e.clientY - a.y0;
+    // arrastou o dedo (mesmo sem aproximar): é gesto de rolar/arrastar, não de pôr o pino
     if (!a.moveu && Math.hypot(dx, dy) > TOLERANCIA_PX) a.moveu = true;
-    if (a.moveu) {
+    if (a.moveu && zoom > 1) {
       setCentro({
         x: limitar(a.centro.x - dx / a.escala, w / 2, L - w / 2),
         y: limitar(a.centro.y - dy / a.escala, h / 2, A - h / 2),
@@ -96,14 +97,18 @@ export function MapaCel({ mapa, aoResponder, aoMarcar }) {
     : null;
 
   return html`<div class="mapa-cel">
-    <${MapaSVG} mapa=${mapa} viewBox=${viewBox} filhos=${filhos} svgRef=${svg}
-      style=${`aspect-ratio:${L}/${A}`}
-      onPointerDown=${aoPressionar} onPointerMove=${aoMover} onPointerUp=${aoSoltar} onPointerCancel=${() => { arrasto.current = null; }} />
+    <div class="mapa-cel-area" style=${`--ar:${(L / A).toFixed(4)}`}>
+      <${MapaSVG} mapa=${mapa} viewBox=${viewBox} filhos=${filhos} svgRef=${svg}
+        style=${`aspect-ratio:${L}/${A}`}
+        onPointerDown=${aoPressionar} onPointerMove=${aoMover} onPointerUp=${aoSoltar} onPointerCancel=${() => { arrasto.current = null; }} />
+    </div>
+    <div class="mapa-cel-lado">
     <p class="[margin:10px_4px_8px] tw-text-center [font-size:15px] [opacity:.85]">${enviado ? 'Resposta enviada!' : pino ? (zoom === 1 ? 'Toque de novo para mover o pino.' : 'Arraste para andar pelo mapa; toque para mover o pino.') : 'Toque no mapa para pôr o pino.'}</p>
     <div class="tw-grid [grid-template-columns:1fr_1fr] [gap:10px]">
       <button class="mapa-btn" disabled=${enviado || zoom > 1} onClick=${aproximar}>🔍 Aproximar</button>
       <button class="mapa-btn" disabled=${enviado || zoom === 1} onClick=${afastar}>Afastar</button>
       <button class="mapa-btn mapa-confirmar" disabled=${!pino || enviado} onClick=${confirmar}>Confirmar</button>
+    </div>
     </div>
   </div>`;
 }

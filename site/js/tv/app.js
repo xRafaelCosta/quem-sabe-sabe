@@ -1930,7 +1930,9 @@ function App() {
 function medirEscala() {
   const w = cascaEspelho ? cascaEspelho.clientWidth : window.innerWidth;
   const h = cascaEspelho ? cascaEspelho.clientHeight : window.innerHeight;
-  escala = Math.min(w / 1920, h / 1080);
+  // no computador o telão ganha uma margem, para a moldura e a luz em volta aparecerem
+  const m = cascaEspelho ? Math.round(Math.min(36, Math.max(10, Math.min(w, h) * 0.035))) : 0;
+  escala = Math.min((w - 2 * m) / 1920, (h - 2 * m) / 1080);
 }
 
 const CHAVE_VOZ_PC = 'qss-pc-voz';

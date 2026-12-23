@@ -5,5 +5,6 @@
 @import "./mapa.css";
 @import "./rabisco.css";
 @import "./palco.css";
+@import "./telas.css";
 
 @tailwind utilities;
