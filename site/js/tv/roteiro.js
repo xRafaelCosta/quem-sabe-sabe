@@ -1191,6 +1191,33 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       partida.avancar();
     },
 
+    // Vem pro X1: quem está de fora vota em quem vai ganhar o duelo
+    async x1Votando(t) {
+      descobrir();
+      som.musica('coracao');
+      mudarCena({ detalhe: false, humor: 'piscando' });
+      partida.abrirVotosX1(Date.now());
+      const aviso = falar(t, fala('x1Votar')).catch(() => {});
+      let tic = null;
+      while (!partida.x1.votos.fechado) {
+        const resta = partida.prazo ? Math.ceil((partida.prazo - Date.now()) / 1000) : null;
+        if (!partida.pausa && resta != null && resta >= 1 && resta <= 5 && resta !== tic) {
+          tic = resta;
+          som.efeito('tic');
+        }
+        await esperar(t, PASSO);
+      }
+      await aviso;
+      som.musica(null);
+      som.efeito('zap');
+      mudarCena({ detalhe: true, humor: 'zoando', flash: cena.flash + 1 });
+      await esperar(t, 700);
+      await falar(t, fala('x1VotosFechados'));
+      await esperar(t, 2200);
+      await cobrir(t, 'corte', quadroDaTela(partida));
+      partida.avancar();
+    },
+
     async ranking(t) {
       descobrir();
       som.efeito('placar');

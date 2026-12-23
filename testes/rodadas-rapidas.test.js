@@ -373,6 +373,10 @@ test('X1: do líder ao último, cada um chama quem ainda não duelou; melhor de 
   assert.ok(p.desafiar('d', 3).ok); // chama o e
   assert.equal(p.x1.escolhido, 'e');
   assert.ok(p.avancar());
+  assert.equal(p.fase, 'x1Votando', 'antes do duelo, quem está de fora vota');
+  assert.equal(p.avancar(), false, 'não começa antes de fechar os votos');
+  assert.ok(p.pular('a', 0).ok);
+  assert.ok(p.avancar());
   assert.equal(p.fase, 'lendo');
   assert.deepEqual(p.participantes(), ['d', 'e'], 'só a dupla responde');
   assert.equal(p.responder('a', 2, 0).erro, 'fora-de-hora');
@@ -406,6 +410,9 @@ test('X1: do líder ao último, cada um chama quem ainda não duelou; melhor de 
   assert.ok(['a', 'c'].includes(p.x1.escolhido));
   assert.equal(p.x1.automatico, true);
   p.avancar();
+  assert.equal(p.fase, 'x1Votando');
+  p.pular('a', 0);
+  p.avancar();
   pontoPara(p, 'b', 20000);
   p.avancar();
   pontoPara(p, 'b', 21000);
@@ -420,6 +427,9 @@ test('X1: do líder ao último, cada um chama quem ainda não duelou; melhor de 
   assert.equal(p.desafiar('d', 0).erro, 'nao-e-sua-vez');
   assert.ok(p.desafiar(p.x1.desafiante, 1).ok);
   assert.equal(p.x1.escolhido, perdedorB);
+  p.avancar();
+  assert.equal(p.fase, 'x1Votando');
+  p.pular('a', 0);
   p.avancar();
   const sobrou = p.x1.desafiante;
   pontoPara(p, sobrou, 30000);
@@ -477,6 +487,100 @@ test('X1: na última rodada o bônus dobra', () => {
   const r = pontoPara(p, 'a', 1000);
   assert.equal(r.vencedor, 'a');
   assert.equal(p.resultado.porJogador.a.pontos, 1000);
+});
+
+/** Chama o primeiro alvo do desafiante e passa pela chamada: cai na votação (ou, sem ninguém de fora, no duelo). */
+function chamarX1(p, alvo = 0) {
+  assert.ok(p.desafiar(p.x1.desafiante, alvo).ok);
+  assert.ok(p.avancar());
+}
+
+test('X1: quem está de fora vota antes do duelo; só quem votou no vencedor leva 250', () => {
+  const p = partidaX1(); // d (900) desafia
+  chamarX1(p, 0); // d x b
+  assert.equal(p.fase, 'x1Votando');
+  assert.deepEqual(p.votantesX1(), ['a', 'c', 'e'], 'os dois do duelo não votam');
+  assert.equal(p.votarX1('d', 0).erro, 'nao-participa');
+  assert.equal(p.votarX1('b', 1).erro, 'nao-participa');
+  assert.equal(p.votarX1('a', 5).erro, 'invalido');
+  // a vista do celular de quem vota e de quem duela
+  p.abrirVotosX1(1000);
+  assert.equal(vistaCelular(p, 'a', 2000).x1.votacao.souVotante, true);
+  assert.equal(vistaCelular(p, 'a', 2000).x1.votacao.premio, 250);
+  assert.equal(vistaCelular(p, 'd', 2000).x1.votacao.souVotante, false);
+  assert.equal(vistaCelular(p, 'a', 2000).x1.restanteMs, 10000 - 1000);
+  assert.ok(p.votarX1('a', 0).ok); // vota no d
+  assert.equal(p.votarX1('a', 1).erro, 'ja-respondeu', 'só um voto por pessoa');
+  assert.equal(vistaCelular(p, 'a', 2000).x1.votacao.meuVoto, 0);
+  assert.equal(vistaCelular(p, 'c', 2000).x1.votacao.meuVoto, null);
+  assert.ok(p.votarX1('c', 1).ok); // vota no b
+  assert.equal(p.avancar(), false, 'falta o e votar');
+  // o e não vota: acaba o tempo e o duelo começa sem o voto dele
+  assert.equal(p.tique(1000 + 9999), false);
+  assert.equal(p.tique(1000 + 10001), true);
+  assert.equal(p.votarX1('e', 0).erro, 'fora-de-hora', 'depois de fechar, ninguém mais vota');
+  assert.ok(p.avancar());
+  assert.equal(p.fase, 'lendo');
+  assert.equal(vistaCelular(p, 'a', 0).x1.meuVoto.nome, vistaCelular(p, 'a', 0).x1.duelo[0].nome, 'o voto segue na tela durante o duelo');
+  assert.equal(vistaCelular(p, 'e', 0).x1.meuVoto, null);
+  const antes = { a: p.jogador('a').pontos, c: p.jogador('c').pontos, e: p.jogador('e').pontos };
+  pontoPara(p, 'd', 5000); p.avancar();
+  const r = pontoPara(p, 'd', 6000);
+  assert.equal(r.vencedor, 'd');
+  assert.equal(p.jogador('a').pontos, antes.a + 250, 'votou em quem venceu');
+  assert.equal(p.jogador('c').pontos, antes.c, 'votou no outro: nada');
+  assert.equal(p.jogador('e').pontos, antes.e, 'não votou: nada');
+  assert.equal(p.ganhoNaPergunta('a'), 250);
+  assert.equal(p.ganhoNaPergunta('d'), 500, 'o vencedor segue levando 500');
+  assert.equal(vistaCelular(p, 'a', 7000).resultado.x1.palpite.acertou, true);
+  assert.equal(vistaCelular(p, 'a', 7000).resultado.x1.palpite.pontos, 250);
+  assert.equal(vistaCelular(p, 'c', 7000).resultado.x1.palpite.acertou, false);
+  assert.equal(vistaCelular(p, 'e', 7000).resultado.x1.palpite, null);
+  assert.equal(vistaCelular(p, 'a', 7000).resultado.x1.acertaramVoto, 1);
+  // os votos não valem de novo no duelo seguinte
+  p.avancar();
+  assert.equal(p.x1.votos, null);
+});
+
+test('X1: o voto só paga no fim do duelo; empate no duelo = ninguém leva', () => {
+  const p = partidaX1(['a', 'b', 'c'], true);
+  chamarX1(p, 0); // b (líder) desafia... c é o terceiro
+  assert.equal(p.fase, 'x1Votando');
+  const votante = p.votantesX1()[0];
+  assert.ok(p.votarX1(votante, 0).ok);
+  assert.equal(p.fase, 'x1Votando');
+  assert.equal(p.x1.votos.fechado, true, 'todo mundo votou: fecha na hora');
+  assert.ok(p.avancar());
+  const pts = p.jogador(votante).pontos;
+  pontoPara(p, p.participantes()[0], 0);
+  assert.equal(p.jogador(votante).pontos, pts, 'no meio do duelo ninguém recebe');
+  p.avancar();
+  pontoPara(p, p.participantes()[1], 1000); p.avancar();
+  pontoPara(p, null, 2000); p.avancar();
+  const r = pontoPara(p, null, 3000);
+  assert.equal(r.fim, true);
+  assert.equal(r.vencedor, null, '1 a 1');
+  assert.equal(p.jogador(votante).pontos, pts, 'empate: o voto não paga');
+  assert.equal(r.palpites[votante].acertou, false);
+});
+
+test('X1: na rodada dobrada o voto certo vale 500; sem ninguém de fora, não há votação', () => {
+  const p = partidaX1(['a', 'b', 'c'], true);
+  chamarX1(p, 0);
+  const votante = p.votantesX1()[0];
+  const alvo = p.x1.desafiante; // vota no desafiante
+  p.votarX1(votante, 0);
+  assert.equal(vistaCelular(p, votante, 0).x1.votacao.premio, 500);
+  p.avancar();
+  const pts = p.jogador(votante).pontos;
+  pontoPara(p, alvo, 0); p.avancar();
+  const r = pontoPara(p, alvo, 1000);
+  assert.equal(r.vencedor, alvo);
+  assert.equal(p.jogador(votante).pontos, pts + 500);
+  const d = partidaX1(['a', 'b'], true);
+  assert.ok(d.desafiar('b', 0).ok);
+  assert.ok(d.avancar());
+  assert.equal(d.fase, 'lendo', 'só dois na sala: ninguém para votar, o duelo começa direto');
 });
 
 test('Três Pistas: com número par ou ímpar, todos começam e jogam o mesmo número de duelos', async () => {

@@ -564,6 +564,13 @@ export const FALAS = {
     'Desafio aceito! Que comece o duelo!',
     'Está feito o X1! Só os dois respondem, o resto torce!',
   ],
+  x1Votar: [
+    'Quem está de fora, vote! Quem vai levar esse X1? Acertou o vencedor, ganha pontos!',
+    'Hora do palpite! Vote no celular em quem vai ganhar o duelo. Quem acertar leva pontos!',
+  ],
+  x1VotosFechados: [
+    'Votos fechados! Agora vamos ver quem sabe!',
+  ],
   x1Repescagem: [
     'Sobrou alguém sem par? Aqui ninguém fica de fora! Repescagem: escolha qual dos perdedores você quer enfrentar!',
   ],

@@ -1169,6 +1169,23 @@ function DesafioCel({ v }) {
     <b>${x.desafiante.nome}</b> está escolhendo quem vai pro X1…<small>${x.jaDuelei ? 'Você já duelou.' : 'Pode ser você!'}</small></div>`;
 }
 
+/** Vem pro X1: antes do duelo, quem está de fora vota em quem vai ganhar a melhor de 3. */
+function VotoX1Cel({ v }) {
+  const x = v.x1;
+  const vo = x.votacao;
+  if (!vo) return html`<div class="aviso-cel olhe">Olhe a TV…</div>`;
+  const [a, b] = vo.dupla;
+  if (!vo.souVotante) {
+    return html`<div class="aviso-cel olhe"><b>${x.souDesafiante || x.souEscolhido ? 'Você vai pro X1!' : 'Vem pro X1'}</b>
+      <small>Quem está de fora está votando em quem vai ganhar: ${a.nome} ou ${b.nome}.</small>
+      <small>Votos: ${vo.votos} de ${vo.total}</small></div>`;
+  }
+  return html`<div class="aviso-cel olhe"><b>${a.nome} × ${b.nome}</b><small>Quem leva o X1? Vote: +${vo.premio} se a sua escolha vencer a melhor de 3.</small>
+    <div class="palpite-duelo">${vo.dupla.map((d, i) => html`<button class=${vo.meuVoto === i ? 'marcado' : ''} disabled=${vo.meuVoto != null}
+      onClick=${() => { if (acao('votarX1', { alvo: i })) vibrar(40); }}><${Avatar} id=${d.personagem} tamanho="16vw" />${d.nome}</button>`)}</div>
+    ${vo.meuVoto != null ? html`<small>Voto enviado! Votos: ${vo.votos} de ${vo.total}</small>` : ''}</div>`;
+}
+
 /** Ladrão de Pontos: quem rouba escolhe a vítima; os outros acompanham. */
 function RouboCel({ v }) {
   const rb = v.roubo;
@@ -1605,7 +1622,7 @@ function Responder({ v }) {
   if (!p.participa && v.x1?.duelo) {
     const [a, b] = v.x1.duelo;
     return html`<div class="aviso-cel olhe"><small>Vem pro X1</small><b>${a.nome} ${a.placar} × ${b.placar} ${b.nome}</b>
-      ${v.x1.jaDuelei ? 'Você já duelou. Torça!' : 'Aguarde: você ainda vai duelar.'}</div><${CartaoPergunta} v=${v} alternativas />`;
+      ${v.x1.meuVoto ? html`Seu voto: <b>${v.x1.meuVoto.nome}</b> (+${v.x1.meuVoto.premio} se vencer)<br />` : ''}${v.x1.jaDuelei ? 'Você já duelou. Torça!' : 'Aguarde: você ainda vai duelar.'}</div><${CartaoPergunta} v=${v} alternativas />`;
   }
   if (!p.participa && p.mini?.tipo === 'dueloSurpresa') return html`<${PalpiteCel} v=${v} /><${CartaoPergunta} v=${v} alternativas />`;
   if (!p.participa) {
@@ -1655,7 +1672,7 @@ function Relogio({ v }) {
   const estado = useRef({ n: null, v: null, total: 1, fim: 0 });
   const p = v.pergunta;
   // na campainha o relógio recomeça a cada vez; no roubo, conta o tempo do ladrão
-  const ms = v.fase === 'roubando' ? v.roubo?.restanteMs : v.fase === 'desafiando' ? v.x1?.restanteMs : v.fase === 'coringa' ? v.coringa?.restanteMs
+  const ms = v.fase === 'roubando' ? v.roubo?.restanteMs : (v.fase === 'desafiando' || v.fase === 'x1Votando') ? v.x1?.restanteMs : v.fase === 'coringa' ? v.coringa?.restanteMs
     : ['escolhendoCodigo', 'chutandoBoom'].includes(v.fase) ? v.boom?.restanteMs
       : ['impostorEscrevendo', 'impostorVotando'].includes(v.fase) ? v.impostor?.restanteMs
         : ['qeEscrevendo', 'qeVotando'].includes(v.fase) ? v.qe?.restanteMs
@@ -1670,7 +1687,7 @@ function Relogio({ v }) {
     const t = setInterval(() => setN((n) => n + 1), 200);
     return () => clearInterval(t);
   }, []);
-  if (!['respondendo', 'apostando', 'roubando', 'desafiando', 'coringa', 'escolhendoCodigo', 'chutandoBoom', 'impostorEscrevendo', 'impostorVotando', 'qeEscrevendo', 'qeVotando', 'cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(v.fase) || ms == null) return null;
+  if (!['respondendo', 'apostando', 'roubando', 'desafiando', 'x1Votando', 'coringa', 'escolhendoCodigo', 'chutandoBoom', 'impostorEscrevendo', 'impostorVotando', 'qeEscrevendo', 'qeVotando', 'cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(v.fase) || ms == null) return null;
   const e = estado.current;
   const resta = v.pausado ? ms : Math.max(0, e.fim - Date.now());
   return html`<div class=${`relogio-cel ${resta <= 5000 && !v.pausado ? 'urgente' : ''}`}><div style=${`width:${Math.min(100, (resta / e.total) * 100)}%`}></div><span>${Math.ceil(resta / 1000)}</span></div>`;
@@ -1728,7 +1745,8 @@ function Resultado({ v }) {
     const euJogo = v.x1?.duelo?.some((j) => j.eu);
     if (x.fim) titulo = x.souVencedor ? '⚔️ Você venceu o X1!' : x.vencedor ? (euJogo ? 'Perdeu o X1!' : `${x.vencedor} venceu o X1`) : 'X1 empatado: ninguém leva';
     else titulo = x.souPonto ? 'Ponto seu!' : x.ponto ? `Ponto de ${x.ponto}` : 'Ninguém marcou';
-    linha = html`${placar}<br />Resposta: <b>${r.certo}</b>`;
+    const pal = x.fim ? x.palpite : null;
+    linha = html`${placar}<br />Resposta: <b>${r.certo}</b>${pal ? html`<br />${pal.acertou ? html`Seu voto em <b>${pal.nome}</b> acertou! +${pontos(pal.pontos)}` : html`Seu voto em <b>${pal.nome}</b> não deu certo`}` : ''}`;
   } else if (r.primeiroLeva) {
     const pl = r.primeiroLeva;
     titulo = pl.souEu ? '⚡ Acertou primeiro e levou!' : pl.vencedor ? `⚡ ${pl.vencedor} acertou primeiro` : 'Ninguém acertou!';
@@ -1932,6 +1950,7 @@ function Jogo({ v }) {
           <p class="[font-size:26px] tw-font-black [color:var(--ouro)]">${euJogo ? 'Você está no X1!' : 'Vem pro X1'}</p>
           <p><b>${a.nome}</b> ${a.placar} × ${b.placar} <b>${b.nome}</b></p>
           <p>${euJogo ? 'Quem acertar primeiro marca o ponto. Faça 2 e leve 500!' : v.longe ? 'Acompanhe a pergunta aqui.' : 'Olhe para a TV'}</p>
+          ${v.x1.meuVoto && !euJogo ? html`<p>Seu voto: <b>${v.x1.meuVoto.nome}</b> (+${v.x1.meuVoto.premio} se vencer)</p>` : ''}
         </div>`;
         break;
       }
@@ -1984,6 +2003,7 @@ function Jogo({ v }) {
     case 'escolhendoCodigo': case 'chutandoBoom': case 'revelandoBoom': case 'boomFinal':
       corpo = v.boom ? html`<${Relogio} v=${v} /><${BoomCel} v=${v} />` : html`<div class="aviso-cel olhe">Olhe a TV…</div>`; break;
     case 'desafiando': corpo = v.x1 ? html`${v.x1.alvos ? html`<${Relogio} v=${v} />` : ''}<${DesafioCel} v=${v} />` : html`<div class="aviso-cel olhe">Olhe a TV…</div>`; break;
+    case 'x1Votando': corpo = v.x1 ? html`<${Relogio} v=${v} /><${VotoX1Cel} v=${v} />` : html`<div class="aviso-cel olhe">Olhe a TV…</div>`; break;
     case 'roubando': corpo = v.roubo ? html`${v.roubo.souLadrao && !v.roubo.feito ? html`<${Relogio} v=${v} />` : ''}<${RouboCel} v=${v} />` : html`<div class="aviso-cel olhe">Olhe a TV…</div>`; break;
     case 'revelando':
       corpo = v.tv && !v.tv.revelado
