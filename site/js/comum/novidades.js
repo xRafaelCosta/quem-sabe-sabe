@@ -4,6 +4,18 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-23b',
+    titulo: 'Verdadeiro ou Falso e Antes ou Depois com menos pontos',
+    secoes: [
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Verdadeiro ou Falso e Antes ou Depois: os acertos seguidos agora valem 150, 300 e 450 pontos (antes 250, 500 e 750), para essas rodadas rápidas não passarem na frente das outras',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23',
     titulo: 'Telas sem rolar no celular e jogo mais bonito no computador',
     secoes: [

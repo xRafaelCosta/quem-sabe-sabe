@@ -25,7 +25,7 @@ test('sequência ("pegando fogo"): do 2º acerto seguido em diante, só +100', (
 
 test('pistas, V ou F e estimativa: valores redondos', () => {
   assert.deepEqual([0, 1, 2].map(pontosPistas), [750, 500, 250]);
-  assert.deepEqual([1, 2, 3, 4, 9].map(pontosVF), [250, 500, 750, 750, 750]);
+  assert.deepEqual([1, 2, 3, 4, 9].map(pontosVF), [150, 300, 450, 450, 450]);
   assert.equal(pontosEstimativa(100, 100), 750);
   assert.equal(pontosEstimativa(90, 100), 500);
   assert.equal(pontosEstimativa(75, 100), 250);
