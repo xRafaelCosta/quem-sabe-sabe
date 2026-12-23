@@ -340,10 +340,12 @@ function QuemRespondeu({ v }) {
   const lista = v.quemRespondeu;
   if (!lista || lista.length < 2) return null;
   const feitos = lista.filter((j) => j.feito).length;
+  // sala cheia: carinhas menores, para dar no máximo duas fileiras
+  const tam = lista.length > 7 ? 'min(9.5vw, 40px, 9dvh)' : 'min(11vw, 44px, 11dvh)';
   return html`<div class="quem-resp">
     <small>${feitos === lista.length ? 'Todos responderam!' : `${feitos} de ${lista.length} já ${v.pergunta?.tipo === 'emoji' || v.pergunta?.tipo === 'rabisco' ? 'acertaram' : 'responderam'}`}</small>
     <div>${lista.map((j) => html`<span class=${`${j.feito ? 'feito' : ''} ${j.eu ? 'eu' : ''}`} title=${j.nome}>
-      <${Avatar} id=${j.personagem} tamanho="11vw" />${j.feito ? html`<i>✔</i>` : ''}</span>`)}</div>
+      <${Avatar} id=${j.personagem} tamanho=${tam} />${j.feito ? html`<i>✔</i>` : ''}</span>`)}</div>
   </div>`;
 }
 
@@ -446,7 +448,7 @@ function estiloGrade(n) {
   const cols = n <= 1 ? 1 : n <= 4 ? 2 : n <= 9 ? 3 : 4;
   const deitado = n <= 4 ? Math.max(n, 1) : n <= 6 ? 3 : 4;
   const linhas = Math.ceil(n / cols);
-  const av = linhas <= 2 ? 'min(16vw, 9dvh, 72px)' : linhas <= 3 ? 'min(13vw, 7dvh, 56px)' : 'min(10vw, 5.5dvh, 44px)';
+  const av = linhas <= 2 ? 'min(16vw, 9dvh, 72px)' : linhas <= 3 ? 'min(13vw, 7dvh, 56px)' : 'min(10vw, 4.7dvh, 44px)';
   return `--cols:${cols};--cols-deitado:${deitado};--linhas:${linhas};--linhas-deitado:${Math.ceil(n / deitado)};--av:${av}`;
 }
 
@@ -476,9 +478,9 @@ function FaixaMiniCel({ v }) {
     relampago: () => `⚡ Relâmpago: 5 segundos, vale ${PONTOS.relampago}`,
     cegas: () => m.etapa === 'alternativas' ? '🙈 Às Cegas: decore as respostas!' : '🙈 Às Cegas: lembra qual era qual?',
     equipes: () => m.equipes ? `🤝 Sua equipe: ${m.minha >= 0 ? m.equipes[m.minha].membros.map((x) => (x.eu ? 'você' : x.nome)).join(', ') : '—'}. Todos acertam = +${PONTOS.equipe} cada` : '',
-    derruba: () => m.souLider ? '🎯 Você é o líder: acerte e leve +250!' : () => `🎯 Derruba o Líder: se ${m.lider?.nome} errar, quem acertar leva +250`,
+    derruba: () => m.souLider ? '🎯 Você é o líder: acerte e leve +250!' : `🎯 Derruba o Líder: se ${m.lider?.nome} errar, quem acertar leva +250`,
     escudo: () => '🛡️ Quem acertar primeiro ganha um escudo',
-    dueloSurpresa: () => m.souDuelista ? `⚔️ Duelo Surpresa! Acerte primeiro: +${PONTOS.dueloSurpresa}` : () => `⚔️ ${m.duelistas.map((x) => x.nome).join(' × ')}: palpite em quem ganha (+${PONTOS.palpiteDuelo})`,
+    dueloSurpresa: () => m.souDuelista ? `⚔️ Duelo Surpresa! Acerte primeiro: +${PONTOS.dueloSurpresa}` : `⚔️ ${m.duelistas.map((x) => x.nome).join(' × ')}: palpite em quem ganha (+${PONTOS.palpiteDuelo})`,
     coringa: () => `🃏 Tema escolhido por ${m.quem}${m.tema ? `: ${m.tema}` : ''}`,
   };
   return textos[m.tipo] ? html`<div class="faixa-mini">${textos[m.tipo]()}</div>` : null;
@@ -1271,8 +1273,10 @@ function LorotaCel({ v }) {
   if (p.respondi) {
     return html`${topo}<div class="enviado"><div class="check">✔</div><b>Voto enviado!</b><span>${p.opcoes?.[p.meuVoto] ?? ''}</span><small>Aguarde os outros…</small></div>`;
   }
-  return html`${topo}
-    <div class="lorota-votar"><small>Qual é a <b>verdadeira</b>?</small>
+  // com muitas opções (sala cheia) o topo e as letras ficam mais enxutos, para caber tudo
+  const qtd = p.opcoes?.length ?? 0;
+  return html`<div class=${qtd > 5 ? 'lorota-cheia' : ''}>${topo}</div>
+    <div class=${`lorota-votar ${qtd > 5 ? 'cheia' : ''} ${qtd > 7 ? 'lotada' : ''}`} style=${`--n:${qtd}`}><small>Qual é a <b>verdadeira</b>?</small>
       ${(p.opcoes ?? []).map((o, i) => html`<button class=${`resp lorota-op-cel ${i === p.minha ? 'minha' : ''}`} style=${`--cor:${CORES_9[i]}`}
         disabled=${i === p.minha} onClick=${() => { if (acao('responder', { valor: i })) vibrar(30); }}>
         <b>${LETRAS_9[i]}</b><span>${o}</span>${i === p.minha ? html`<small>sua lorota</small>` : ''}</button>`)}

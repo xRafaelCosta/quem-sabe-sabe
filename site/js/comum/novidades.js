@@ -16,6 +16,15 @@ export const NOVIDADES = [
           'Som no celular: na sala, ele começa desligado e só a TV toca. Quem entra pelo convite de longe começa ouvindo o Zé, os efeitos e a música. O botão 🔊 liga e desliga quando quiser',
         ],
       },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Lorota: no celular, as respostas não ficam mais umas por cima das outras, mesmo com a sala cheia e textos compridos',
+          'O mesmo acerto em Quem é Mais Provável?, Ladrão de Pontos, Vem pro X1 e nas perguntas de colocar em ordem, com o celular em pé ou deitado',
+          'Berlinda, Mão na Campainha e Duelo Surpresa: quem só acompanha a pergunta vê as alternativas mais para cima na tela',
+          'Duelo Surpresa e Derruba o Líder: a faixa que explica o mini-game não aparece mais vazia no celular',
+        ],
+      },
     ],
   },
   {
