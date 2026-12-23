@@ -28,7 +28,6 @@ export const INFO_RELAMPAGO = {
 
 // ------------------------------------------------------------ limites e tempos
 
-export const MAX_TOQUES = 300; // 30 por segundo (vários dedos juntos): passou disso, vale o teto, nunca recusa
 export const MIN_REACAO_MS = 90; // menos que isso, chutou antes do sinal
 /** Segura o Tempo: o tempo a acertar é sorteado a cada vez, em segundos inteiros. */
 export const ALVOS_SEGURA_S = [3, 4, 5, 6, 7, 8, 9];
@@ -151,7 +150,7 @@ export function validarResultado(tipo, dados, bruto, decorridoMs = Infinity) {
     case 'dedo': {
       if (!inteiro(bruto.toques)) return null;
       const n = Number(bruto.toques);
-      return n >= 0 ? { toques: Math.min(n, MAX_TOQUES) } : null;
+      return n >= 0 ? { toques: n } : null;
     }
     case 'sinal': {
       if (bruto.queimou) return { queimou: true };

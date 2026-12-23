@@ -10,7 +10,7 @@ import { quadroDepoisDoFimRodada, quadroDaTela } from '../site/js/comum/quadros.
 import { todasAsFalas } from '../site/js/tv/falas.js';
 import {
   MINIS_RELAMPAGO, sortearRelampagos, criarRelampago, validarResultado, resolverRelampago, espalharBolinhas,
-  CORES_TINTA, MAX_TOQUES, TAMANHO_GENIUS, ALVOS_SEGURA_S, comoRelampago, textoSegundos,
+  CORES_TINTA, TAMANHO_GENIUS, ALVOS_SEGURA_S, comoRelampago, textoSegundos,
 } from '../site/js/core/relampago.js';
 
 const rodadasFalsas = (n) => Array.from({ length: n }, () => ({ tipo: 'multipla', perguntas: [{}] }));
@@ -85,7 +85,7 @@ test('cor da tinta: a palavra e a tinta são cores diferentes e a tinta está en
 test('validação: toques, sinal, segura, bolinhas, tinta e genius', () => {
   // Dedo Nervoso
   assert.deepEqual(validarResultado('dedo', {}, { toques: 42 }), { toques: 42 });
-  assert.deepEqual(validarResultado('dedo', {}, { toques: MAX_TOQUES + 50 }), { toques: MAX_TOQUES }, 'muito toque vira o teto, não é recusado');
+  assert.deepEqual(validarResultado('dedo', {}, { toques: 500 }), { toques: 500 }, 'sem limite de toques');
   assert.equal(validarResultado('dedo', {}, { toques: -1 }), null);
   assert.equal(validarResultado('dedo', {}, { toques: 2.5 }), null);
   assert.equal(validarResultado('dedo', {}, { toques: 'abc' }), null);
