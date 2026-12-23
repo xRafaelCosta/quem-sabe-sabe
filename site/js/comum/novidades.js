@@ -4,6 +4,22 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-23f',
+    titulo: 'Menu da partida de cara nova',
+    secoes: [
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Montar a partida ficou mais fácil: cada rodada é uma carta com as cores do jogo. Toque nela para ver como joga, mudar a quantidade, trocar ou tirar',
+          'Personalizar: todos os jogos aparecem em cartas, separados por tipo. É só tocar para colocar ou tirar da partida',
+          'Arraste as rodadas para mudar a ordem, e veja as cartas girarem quando sortear outras',
+          'O botão Começar o jogo fica sempre à mão, sem rolar a tela até o fim',
+          'Quem está esperando também pode tocar nas rodadas para ver como cada jogo funciona',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23e',
     titulo: 'Onde Fica Isso? entra no sorteio como as outras rodadas',
     secoes: [
