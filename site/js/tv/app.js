@@ -16,6 +16,7 @@ import { mascaraPalavra, dicaLetras } from '../core/leitura.js';
 import { possibilidades } from '../core/codeboom.js';
 import { INFO_RELAMPAGO, corTinta, comoRelampago, textoSegundos } from '../core/relampago.js';
 import { COR_GENIUS, corAcesaGenius } from '../core/genius.js';
+import { TIMES, textosAproveitamento } from '../core/times.js';
 import { MapaTV } from './mapa-tv.js';
 import { QuadroDesenho } from './quadro-desenho.js';
 import { abrirSala } from '../rede/sala.js';
@@ -95,7 +96,7 @@ function Cenario({ q }) {
 const CENOGRAFIA_DE = {
   campainha: 'multipla', antesdepois: 'raciocinio', ultimo: 'desempate', ladrao: 'aposta',
   emoji: 'pistas', fuja: 'pensou', ditado: 'multipla', provavel: 'berlinda',
-  lorota: 'pistas', ondefica: 'raciocinio', rabisco: 'pensou', fotos: 'raciocinio', x1: 'desempate', codeboom: 'raciocinio', genius: 'raciocinio', impostor: 'pistas', quemescreveu: 'pistas', cassino: 'aposta',
+  lorota: 'pistas', ondefica: 'raciocinio', rabisco: 'pensou', fotos: 'raciocinio', x1: 'desempate', codeboom: 'raciocinio', genius: 'raciocinio', impostor: 'pistas', quemescreveu: 'pistas', cassino: 'aposta', times: 'multipla',
   relampago: 'vf',
 };
 
@@ -179,7 +180,8 @@ function plano() {
     case 'aberturaRodada': return 'abertura';
     case 'apostando': case 'lendo': case 'cassinoMinima': case 'cassinoIr': case 'cassinoAposta': case 'cassinoPaga': return 'leitura';
     case 'respondendo': case 'roubando': case 'desafiando': case 'coringa': case 'escolhendoCodigo': case 'chutandoBoom': case 'relampago': case 'geniusJogando': case 'impostorEscrevendo': case 'impostorVotando': case 'qeEscrevendo': case 'qeVotando': return 'resposta';
-    case 'impostorMostrando': case 'qeVazio': return 'leitura';
+    case 'impostorMostrando': case 'qeVazio': case 'timesSorteio': return 'leitura';
+    case 'timesResultado': return partida.times?.revelado ? 'revela' : 'suspense';
     case 'qeRevelando': return partida.qe?.revelado ? 'revela' : 'suspense';
     case 'impostorResultado': return partida.impostor?.revelado ? 'revela' : 'suspense';
     case 'revelandoBoom': case 'boomFinal': case 'geniusResultado': return 'revela';
@@ -635,6 +637,55 @@ function FaixaMini({ q, revelado }) {
     case 'coringa': return html`<div class="faixa-mini">🃏 Tema escolhido por <b>${nome(m.quem)}</b>${m.tema ? `: ${TEMAS_TV[m.tema] ?? m.tema}` : ''}</div>`;
     default: return null;
   }
+}
+
+/** Time contra Time: o placar dos times no alto da pergunta (só muda quando a resposta aparece). */
+function PlacarTimes({ revelado }) {
+  const T = partida.times;
+  if (!T || partida.modo !== 'times') return null;
+  const r = partida.fase === 'revelando' ? partida.resultado?.times : null;
+  const placar = r && !revelado ? r.antes : T.placar;
+  const textos = textosAproveitamento(placar);
+  const comecou = placar.some((x) => x.possiveis);
+  return html`<div class="placar-times">${TIMES.map((time, k) => html`${k ? html`<b class="pt-x">×</b>` : ''}<div class=${`pt-time t${k}`} key=${k}>
+      <span class="pt-nome">${time.icone} ${time.nome}</span>
+      <b class="pt-valor" key=${textos[k]}>${comecou ? textos[k] : '–'}</b>
+      ${r && revelado ? html`<small>${r.pergunta[k].acertos} de ${r.pergunta[k].possiveis} ${r.pergunta[k].acertos === 1 ? 'acertou' : 'acertaram'}</small>`
+        : comecou ? html`<small>${placar[k].acertos} de ${placar[k].possiveis} certas</small>` : ''}
+    </div>`)}</div>`;
+}
+
+/** Time contra Time: o sorteio dos times e, no fim, quem venceu. */
+function TelaTimes() {
+  const T = partida.times;
+  if (!T) return null;
+  const fim = partida.fase === 'timesResultado';
+  const r = fim && T.revelado ? partida.resultado?.times : null;
+  const textos = textosAproveitamento(T.placar);
+  const maior = Math.max(...T.ids.map((x) => x.length));
+  const tam = maior <= 2 ? 170 : maior <= 4 ? 130 : maior <= 6 ? 104 : 84;
+  const titulo = !fim ? 'Os times são…' : !r ? 'E o vencedor é…' : r.vazio ? 'Disputa encerrada'
+    : !r.vencedores.length ? 'Ninguém pontuou!' : r.empate ? 'Empate!' : `${TIMES[r.vencedores[0]].nome} venceu!`;
+  return html`<div class=${`tela-times ${fim ? 'fim' : 'sorteio'} ${r ? 'revelado' : ''}`}>
+    ${r?.vencedores.length ? html`<div class="confete">${Array.from({ length: 40 }, (_, i) => html`<i style=${`left:${(i * 37) % 100}%;animation-delay:${(i % 10) * 0.32}s;background:${r.empate ? ['#2f80ff', '#ff8a1f'][i % 2] : [['#2f80ff', '#9cc7ff'], ['#ff8a1f', '#ffd0a0']][r.vencedores[0]][i % 2]}`}></i>`)}</div>` : ''}
+    <h1 class="titulo" key=${titulo}>${titulo}</h1>
+    <div class="times-quadros">${T.ids.map((ids, k) => {
+      const venceu = r ? r.vencedores.includes(k) : null;
+      return html`${k ? html`<b class="times-vs">×</b>` : ''}<section class=${`times-quadro t${k} ${venceu ? 'venceu' : r ? 'perdeu' : ''}`} key=${`${k}-${T.sorteio}`}>
+        <h2>${TIMES[k].icone} Time ${TIMES[k].nome}</h2>
+        ${fim ? html`<div class="times-pct"><b>${textos[k]}</b><small>${T.placar[k].acertos} de ${T.placar[k].possiveis} certas</small></div>` : ''}
+        <div class="times-gente">${ids.map((id, i) => {
+          const j = partida.jogador(id);
+          return html`<div class=${`times-j ${j?.conectado ? '' : 'fora'}`} key=${id} style=${`--i:${i}`}>
+            <${Avatar} id=${j?.personagem} tamanho=${`${fim ? Math.round(tam * 0.8) : tam}px`} figura humor=${r ? (venceu ? 'acertou' : 'errou') : null} />
+            <span>${j?.nome}</span></div>`;
+        })}</div>
+        ${venceu ? html`<div class="times-bonus">+${pontos(r.bonus)} para cada um</div>` : ''}
+      </section>`;
+    })}</div>
+    <p class="roubo-dica">${!fim ? 'Cada um responde por si. O time com a maior porcentagem de acertos leva o bônus!'
+      : r?.vazio ? 'Um dos times ficou sem ninguém na sala: sem bônus.' : r?.empate ? 'Mesma porcentagem de acertos: os dois times levam o bônus.' : ''}</p>
+  </div>`;
 }
 
 /** Coringa do Lanterna: o último colocado escolhe o tema da próxima pergunta. */
@@ -1174,7 +1225,9 @@ function Faixa() {
   const tam = partida.pergunta?.tipo === 'local'
     ? (ids.length <= 4 ? 96 : ids.length <= 8 ? 80 : 64)
     : ids.length <= 4 ? 156 : ids.length <= 8 ? 122 : ids.length <= 12 ? 90 : 72;
-  return html`<div class="faixa" style=${`--tam:${tam}px`}>
+  // Time contra Time: a faixa mostra um time e depois o outro, cada um na sua cor
+  const times = partida.modo === 'times' ? partida.times?.ids : null;
+  return html`<div class=${`faixa ${times ? 'por-time' : ''}`} style=${`--tam:${tam}px`}>
     ${ids.map((id, k) => {
       const j = partida.jogador(id);
       const r = res?.[id];
@@ -1201,7 +1254,8 @@ function Faixa() {
       const fogo = seq >= 7 ? 7 : seq >= 5 ? 5 : seq >= 3 ? 3 : 0;
       const apagou = roteiro.cena.apagados?.ids.has(id);
       const coroa = roteiro.cena.lider === id && roteiro.cena.coroaVoo?.para !== id && !caiu && !partida.placarSecreto;
-      return html`<div class=${`faixa-j ${estado} ${movimento(j.personagem)} ${aflito ? 'aflito' : ''} ${fogo ? 'em-chamas' : ''} ${j.conectado ? '' : 'fora'}`} key=${id} style=${`${defasagem(k)};--tam:${tam}px`} data-jogador=${id}>
+      const doTime = !times ? '' : `time-${times[1].includes(id) ? 1 : 0} ${id === times[1].find((x) => ids.includes(x)) ? 'abre-time' : ''}`;
+      return html`<div class=${`faixa-j ${estado} ${doTime} ${movimento(j.personagem)} ${aflito ? 'aflito' : ''} ${fogo ? 'em-chamas' : ''} ${j.conectado ? '' : 'fora'}`} key=${id} style=${`${defasagem(k)};--tam:${tam}px`} data-jogador=${id}>
         ${fogo ? html`<i class=${`fogo n${fogo}`} key=${`f${fogo}`}>${CHAMA}${fogo >= 5 ? html`<b></b><b></b><b></b><b></b>` : ''}</i>` : ''}
         ${apagou ? html`<i class="fumaca" key=${roteiro.cena.apagados.k}><b></b><b></b><b></b></i>` : ''}
         <${Avatar} id=${j.personagem} tamanho=${`${tam}px`} figura humor=${revelado && !caiu ? (feliz ? 'acertou' : 'errou') : null} />
@@ -1759,7 +1813,7 @@ function TelaPergunta() {
       ${partida.desempate ? html`<span class="chip ouro">Desempate</span><${Duelo} />` : ''}
       ${CATEGORIAS[q.categoria] && !semCategoria ? html`<span class="chip">${CATEGORIAS[q.categoria]}</span>` : ''}
       ${partida.cassino && partida.modo === 'cassino' ? html`<span class="chip ouro">🪙 Pote ${pontos(partida.poteCassino())}</span>` : ''}
-      ${partida.desempate ? '' : html`<${PlacarAoVivo} />`}
+      ${partida.desempate ? '' : partida.modo === 'times' ? html`<${PlacarTimes} revelado=${revelado} />` : html`<${PlacarAoVivo} />`}
     </div>
     <${FaixaMini} q=${q} revelado=${revelado} />
     <${Cronometro} />
@@ -1885,6 +1939,7 @@ function Tela() {
       return html`<${TelaImpostor} key=${`impostor-${partida.rodadaIdx}`} />`;
     case 'qeEscrevendo': case 'qeVotando': case 'qeRevelando': case 'qeVazio':
       return html`<${TelaQE} key=${`qe-${partida.rodadaIdx}`} />`;
+    case 'timesSorteio': case 'timesResultado': return html`<${TelaTimes} key=${`times-${partida.rodadaIdx}-${partida.fase}`} />`;
     case 'desafiando': return html`<${TelaDesafio} key=${`x1-${partida.x1?.usados.length}`} />`;
     case 'escolhendoCodigo': case 'chutandoBoom': case 'revelandoBoom': case 'boomFinal':
       return html`<${TelaBoom} key=${`boom-${partida.fase === 'escolhendoCodigo' ? 'cod' : partida.fase === 'boomFinal' ? 'fim' : `${partida.boom?.turno}-${partida.boom?.alvo}`}`} />`;
@@ -2080,6 +2135,7 @@ function tratarAcao(id, m) {
     case 'impostor': partida.responderImpostor(id, m.valor); break;
     case 'quemescreveu': partida.responderQE(id, m.valor); break;
     case 'cassino': partida.decidirCassino(id, m.valor); break;
+    case 'sortearTimes': partida.sortearTimes(id); break;
     case 'chutarBoom': partida.chutar(id, m.codigo); break;
     case 'palpitar': partida.palpitar(id, m.alvo); break;
     case 'escolherTema': partida.escolherTema(id, m.alvo); break;

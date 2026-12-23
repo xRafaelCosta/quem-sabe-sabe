@@ -356,6 +356,53 @@ export const FALAS = {
   boomNinguemSobrou: [
     'Fim do Code BOOM! Todo mundo foi pelos ares!',
   ],
+  // Time contra Time: dois times sorteados; o bônus é do time com o maior aproveitamento
+  times: [
+    'Time contra Time! Vou sortear dois times, o Azul e o Laranja. Cada um responde por si, e o time que acertar mais, em porcentagem, leva quinhentos pontos para cada jogador!',
+    'Hora do Time contra Time! Azul de um lado, Laranja do outro. Responda no seu celular e ajude o seu time: quem tiver a maior porcentagem de acertos leva quinhentos para cada um!',
+  ],
+  timesSorteio: [
+    'Times sorteados! Olha aí na tela quem está do seu lado!',
+    'Estão formados os times! Confere no celular qual é a sua cor!',
+  ],
+  timesDeNovo: [
+    'Embaralhei tudo! Olha os times novos!',
+    'Novo sorteio! Confere a sua cor de novo!',
+  ],
+  timesAzulFrente: [
+    'O time Azul passa na frente!',
+    'Azul na frente! Reage, Laranja!',
+  ],
+  timesLaranjaFrente: [
+    'O time Laranja passa na frente!',
+    'Laranja na frente! Reage, Azul!',
+  ],
+  timesIguais: [
+    'Tudo igual entre os times!',
+    'Azul e Laranja empatados! Que disputa!',
+  ],
+  timesFinal: [
+    'Acabaram as perguntas! E o time vencedor é...',
+    'Fim da disputa! Quem levou essa foi...',
+  ],
+  timesAzulVenceu: [
+    'O time Azul! Bônus para todo mundo do time!',
+    'Deu Azul! Pode comemorar, que o bônus é de cada um!',
+  ],
+  timesLaranjaVenceu: [
+    'O time Laranja! Bônus para todo mundo do time!',
+    'Deu Laranja! Pode comemorar, que o bônus é de cada um!',
+  ],
+  timesEmpate: [
+    'Empate! Os dois times levam o bônus!',
+    'Ninguém ficou para trás! Deu empate, e o bônus é de todo mundo!',
+  ],
+  timesZero: [
+    'Ninguém! Os dois times passaram em branco, e o bônus ficou comigo!',
+  ],
+  timesVazio: [
+    'Um dos times ficou sem ninguém na sala! A disputa acaba aqui, sem bônus.',
+  ],
   genius: [
     'Genius! Eu acendo uma sequência de cores e todo mundo repete no celular, ao mesmo tempo. A cada volta entra uma cor nova. Errou, está fora! Cada volta que você sobrevive vale cinquenta pontos, e o último de pé leva setecentos e cinquenta!',
     'Hora do Genius! Memorizem a sequência e repitam no celular. Uma cor nova a cada volta, e quem errar sai! Sobreviveu a uma volta, cinquenta pontos. O último de pé leva setecentos e cinquenta!',

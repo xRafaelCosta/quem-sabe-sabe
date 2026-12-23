@@ -813,3 +813,37 @@
 /* aviso de espera que não ocupa meia tela: quem joga longe lê logo abaixo o que a TV mostra */
 .aviso-cel.compacto { flex: none; min-height: 0; padding: 8px 12px; font-size: 18px; gap: 6px; }
 .aviso-cel.compacto .olho { font-size: 40px; }
+
+/* Time contra Time (TV) */
+.palco[data-quadro="times"] .cen-tinta { background: linear-gradient(100deg, rgba(12, 48, 130, .72), rgba(8, 14, 46, .9) 50%, rgba(140, 62, 6, .72)); }
+.placar-times { margin-left: auto; flex: none; display: flex; align-items: center; gap: 18px; font-weight: 900; }
+.pt-time { display: flex; align-items: center; gap: 16px; padding: 4px 26px; border-radius: 999px; color: #fff; font-size: 30px; white-space: nowrap; box-shadow: 0 5px 0 rgba(0, 0, 0, .3); }
+.pt-time.t0, .times-quadro.t0 h2 { background: #1f62d0; }
+.pt-time.t1, .times-quadro.t1 h2 { background: #c95a00; }
+.pt-valor { font-size: 42px; animation: carimbo-ok .4s cubic-bezier(.2, 1.4, .4, 1); }
+.pt-time small { font-size: 24px; font-weight: 700; }
+.pt-x { font-size: 40px; }
+.faixa.por-time .abre-time { margin-left: 34px; }
+.faixa.por-time .faixa-j::after { content: ''; order: 9; width: 78%; height: 8px; border-radius: 999px; background: #4da3ff; }
+.faixa.por-time .faixa-j.time-1::after { background: #ff8a1f; }
+.tela-times { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 100px 60px 34px 400px; gap: 40px; }
+.tela-times .titulo { font-size: 78px; margin: 0; }
+.tela-times .roubo-dica { margin: -14px 0 0; text-align: center; }
+.times-quadros { display: flex; align-items: stretch; justify-content: center; gap: 26px; width: 100%; }
+.times-vs { align-self: center; font-size: 84px; font-weight: 900; }
+.times-quadro { position: relative; flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 0 20px 26px; border-radius: 30px; background: rgba(0, 0, 0, .42); transition: opacity .4s, transform .4s; }
+.times-quadro.t0 { box-shadow: 0 0 0 6px #4da3ff; animation: time-entra-e .5s ease-out; }
+.times-quadro.t1 { box-shadow: 0 0 0 6px #ff8a1f; animation: time-entra-d .5s ease-out; }
+.times-quadro h2 { margin: -26px 0 0; padding: 4px 34px 8px; border-radius: 999px; font-size: 44px; }
+.times-gente { flex: 1; display: flex; flex-wrap: wrap; align-content: center; justify-content: center; gap: 14px 18px; }
+.times-j { display: flex; flex-direction: column; align-items: center; width: 150px; font-size: 28px; font-weight: 800; animation: surgir .35s ease-out backwards; animation-delay: calc(.35s + var(--i) * .12s); }
+.times-j span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.times-j.fora { opacity: .35; }
+.times-pct { display: flex; flex-direction: column; align-items: center; line-height: 1; }
+.times-pct b { font-family: var(--fonte-forte, inherit); font-size: 110px; }
+.times-pct small { font-size: 28px; font-weight: 700; }
+.times-quadro.venceu { transform: scale(1.03); box-shadow: 0 0 0 8px var(--ouro), 0 0 70px rgba(255, 210, 63, .6); }
+.times-quadro.perdeu { opacity: .6; }
+.times-bonus { background: var(--ouro); color: #3a2400; border-radius: 999px; padding: 4px 30px; font-size: 38px; font-weight: 900; animation: carimbo-ok .5s cubic-bezier(.2, 1.4, .4, 1); }
+@keyframes time-entra-e { from { transform: translateX(-160px); opacity: 0; } }
+@keyframes time-entra-d { from { transform: translateX(160px); opacity: 0; } }

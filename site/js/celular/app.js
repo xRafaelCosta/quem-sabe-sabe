@@ -240,6 +240,9 @@ function Passo({ valor, min, max, aoMudar }) {
   </span>`;
 }
 
+/** Rodadas que ficam de fora se faltar gente: na lista aparecem com o mínimo de jogadores. */
+const COM_AVISO_DE_MINIMO = new Set(['impostor', 'quemescreveu', 'cassino', 'times']);
+
 function Configurar({ cfg, n = 99 }) {
   const [aberto, setAberto] = useState(cfg.pacote === 'personalizado');
   const L = LIMITES_CONFIG;
@@ -268,7 +271,7 @@ function Configurar({ cfg, n = 99 }) {
       : '🎲 As rodadas são sorteadas. Toque de novo na partida para sortear outras.'}</p>` : ''}
     <ol class="lista-rodadas">${cfg.rodadas.map((r, i) => html`<li class=${aberto ? 'editando' : ''}>
       ${aberto ? html`<select value=${r.tipo} onChange=${(e) => mudarRodada(i, { tipo: e.target.value, perguntas: qtdPadrao(e.target.value, n) })}>
-          ${Object.entries(RODADAS).map(([k, d]) => html`<option value=${k} disabled=${(k === 'impostor' || k === 'quemescreveu' || k === 'cassino') && n < MIN_JOGADORES[k] && r.tipo !== k}>${d.nome}${(k === 'impostor' || k === 'quemescreveu' || k === 'cassino') && n < MIN_JOGADORES[k] ? ` · ${MIN_JOGADORES[k]}+` : ''}</option>`)}
+          ${Object.entries(RODADAS).map(([k, d]) => html`<option value=${k} disabled=${COM_AVISO_DE_MINIMO.has(k) && n < MIN_JOGADORES[k] && r.tipo !== k}>${d.nome}${COM_AVISO_DE_MINIMO.has(k) && n < MIN_JOGADORES[k] ? ` · ${MIN_JOGADORES[k]}+` : ''}</option>`)}
         </select>
         <${Passo} valor=${r.perguntas} min=${limitesQtd(r.tipo).min} max=${limitesQtd(r.tipo).max}
           aoMudar=${(n) => mudarRodada(i, { ...r, perguntas: n })} />
@@ -278,6 +281,7 @@ function Configurar({ cfg, n = 99 }) {
         ${r.tipo === 'impostor' ? html`<small class="[opacity:.75]">jogos · 4+ jogadores</small>` : ''}
         ${r.tipo === 'quemescreveu' ? html`<small class="[opacity:.75]">perguntas · 3+ jogadores</small>` : ''}
         ${r.tipo === 'cassino' ? html`<small class="[opacity:.75]">mãos · 2+ jogadores</small>` : ''}
+        ${r.tipo === 'times' ? html`<small class="[opacity:.75]">4+ jogadores</small>` : ''}
         <span class="mover">
           <button type="button" disabled=${i === 0} onClick=${() => mover(i, -1)}>↑</button>
           <button type="button" disabled=${i === cfg.rodadas.length - 1} onClick=${() => mover(i, 1)}>↓</button>
@@ -288,6 +292,7 @@ function Configurar({ cfg, n = 99 }) {
     ${cfg.rodadas.some((r) => r.tipo === 'impostor') && n < MIN_JOGADORES.impostor ? html`<p class="aviso-erro aviso-impostor">🕵️ O Jogo do Impostor precisa de ${MIN_JOGADORES.impostor} jogadores. Com menos gente, a rodada fica de fora.</p>` : ''}
     ${cfg.rodadas.some((r) => r.tipo === 'quemescreveu') && n < MIN_JOGADORES.quemescreveu ? html`<p class="aviso-erro aviso-impostor">💬 O Quem Escreveu? precisa de ${MIN_JOGADORES.quemescreveu} jogadores. Com menos gente, a rodada fica de fora.</p>` : ''}
     ${cfg.rodadas.some((r) => r.tipo === 'cassino') && n < MIN_JOGADORES.cassino ? html`<p class="aviso-erro aviso-impostor">🎰 O Cassino precisa de ${MIN_JOGADORES.cassino} jogadores. Com menos gente, a rodada fica de fora.</p>` : ''}
+    ${cfg.rodadas.some((r) => r.tipo === 'times') && n < MIN_JOGADORES.times ? html`<p class="aviso-erro aviso-impostor">🚩 O Time contra Time precisa de ${MIN_JOGADORES.times} jogadores. Com menos gente, a rodada fica de fora.</p>` : ''}
     ${aberto ? html`
       ${cfg.rodadas.length < L.rodadasMax ? html`<button class="botao fino" onClick=${() => personal({ rodadas: [...cfg.rodadas, { tipo: 'multipla', perguntas: 5 }] })}>+ Rodada</button>` : ''}
       <h3>Tempo para responder</h3>
@@ -531,6 +536,57 @@ function FaixaMiniCel({ v }) {
     coringa: () => `🃏 Tema escolhido por ${m.quem}${m.tema ? `: ${m.tema}` : ''}`,
   };
   return textos[m.tipo] ? html`<div class="faixa-mini">${textos[m.tipo]()}</div>` : null;
+}
+
+/**
+ * Time contra Time, no alto da pergunta: a cor e os colegas do time. Quem está longe vê também o
+ * placar dos times, como na TV; na revelação ele aparece para todos (só depois que a TV mostra).
+ */
+function FaixaTimeCel({ v }) {
+  const T = v.times;
+  if (!T || !['lendo', 'respondendo', 'revelando'].includes(v.fase)) return null;
+  const aberto = v.fase === 'revelando' && Boolean(v.tv?.revelado);
+  const meu = T.minha >= 0 ? T.times[T.minha] : null;
+  const comecou = T.times.some((t) => t.antes.possiveis);
+  const colegas = meu ? meu.membros.map((x) => (x.eu ? 'você' : x.nome)).join(', ') : '';
+  return html`${meu && v.fase !== 'revelando' ? html`<div class=${`time-cel t${T.minha} ${v.longe && comecou ? 'com-placar' : ''}`}>${meu.icone} <b>Time ${meu.nome}:</b> ${colegas}</div>` : ''}
+    ${(v.longe && comecou) || aberto ? html`<${PlacarTimesCel} T=${T} aberto=${aberto} />` : ''}`;
+}
+
+function PlacarTimesCel({ T, aberto }) {
+  return html`<div class="placar-times-cel">${T.times.map((t, k) => {
+    const p = aberto ? t.placar : t.antes;
+    return html`<div class=${`t${k} ${k === T.minha ? 'meu' : ''}`} key=${k}>
+      <span><i>${t.icone}</i> ${t.nome}${k === T.minha ? ' (seu)' : ''}</span><b>${p.possiveis ? p.texto : '–'}</b>
+      ${aberto && t.pergunta ? html`<small>${t.pergunta.acertos} de ${t.pergunta.possiveis} ${t.pergunta.acertos === 1 ? 'acertou' : 'acertaram'}</small>` : ''}</div>`;
+  })}</div>`;
+}
+
+/** Time contra Time: o sorteio (quem dirige pode sortear de novo) e o resultado da disputa. */
+function TimesCel({ v }) {
+  const T = v.times;
+  const f = T.fim;
+  const fim = v.fase === 'timesResultado';
+  const meu = T.minha >= 0 ? T.times[T.minha] : null;
+  useEffect(() => { vibrar(f?.ganhei ? [60, 50, 60] : 50); }, [T.sorteio, Boolean(f)]);
+  let titulo = meu ? html`Você é do time <b>${meu.nome}</b>!` : 'Você entra na próxima rodada';
+  if (fim) {
+    const venceu = f ? T.times.find((t) => t.venceu) : null;
+    titulo = !f ? 'E o time vencedor é…' : f.vazio ? 'Um time ficou sem ninguém' : f.ninguem ? 'Ninguém pontuou!' : f.empate ? 'Empate! Os dois times levam'
+      : meu?.venceu ? 'Seu time venceu!' : html`O time <b>${venceu.nome}</b> venceu!`;
+  }
+  return html`<div class="times-cel">
+    ${f?.ganhei && !v.secreto ? html`<${Confete} />` : ''}
+    <div class=${`times-cel-titulo ${meu ? `t${T.minha}` : ''}`}>${titulo}</div>
+    ${f?.ganhei ? html`<div class="times-cel-bonus">+${pontos(f.bonus)} para você</div>` : ''}
+    <div class="times-cel-quadros">${T.times.map((t, k) => html`<section class=${`t${k} ${t.venceu ? 'venceu' : t.venceu === false ? 'perdeu' : ''}`} key=${k}>
+      <h3>${t.icone} ${t.nome}</h3>
+      ${fim ? html`<div class="times-cel-pct"><b>${t.placar.texto}</b><small>${t.placar.acertos} de ${t.placar.possiveis} certas</small></div>` : ''}
+      <ul>${t.membros.map((x, i) => html`<li class=${`${x.eu ? 'eu' : ''} ${x.fora ? 'fora' : ''}`} key=${i}><${Avatar} id=${x.personagem} tamanho="min(8vw, 4.2dvh, 34px)" /><span>${x.eu ? 'Você' : x.nome}</span></li>`)}</ul>
+    </section>`)}</div>
+    ${!fim && v.souDiretor ? html`<button class="botao" onClick=${() => { if (acao('sortearTimes')) vibrar(40); }}>🔀 Sortear de novo</button>` : ''}
+    ${!fim ? html`<small class="times-cel-dica">O time com a maior porcentagem de acertos leva +${pontos(PONTOS.times * (v.rodada?.dobro ? 2 : 1))} para cada um</small>` : ''}
+  </div>`;
 }
 
 /** Duelo Surpresa: quem não está no duelo palpita em quem vai ganhar. */
@@ -1983,6 +2039,7 @@ function Jogo({ v }) {
       corpo = v.qe ? html`${['qeEscrevendo', 'qeVotando'].includes(v.fase) ? html`<${Relogio} v=${v} />` : ''}<${QuemEscreveuCel} v=${v} />` : html`<div class="aviso-cel olhe">Olhe a TV…</div>`; break;
     case 'escolhendoCodigo': case 'chutandoBoom': case 'revelandoBoom': case 'boomFinal':
       corpo = v.boom ? html`<${Relogio} v=${v} /><${BoomCel} v=${v} />` : html`<div class="aviso-cel olhe">Olhe a TV…</div>`; break;
+    case 'timesSorteio': case 'timesResultado': corpo = v.times ? html`<${TimesCel} v=${v} />` : html`<div class="aviso-cel olhe">Olhe a TV…</div>`; break;
     case 'desafiando': corpo = v.x1 ? html`${v.x1.alvos ? html`<${Relogio} v=${v} />` : ''}<${DesafioCel} v=${v} />` : html`<div class="aviso-cel olhe">Olhe a TV…</div>`; break;
     case 'roubando': corpo = v.roubo ? html`${v.roubo.souLadrao && !v.roubo.feito ? html`<${Relogio} v=${v} />` : ''}<${RouboCel} v=${v} />` : html`<div class="aviso-cel olhe">Olhe a TV…</div>`; break;
     case 'revelando':
@@ -2028,7 +2085,7 @@ function Jogo({ v }) {
       ${window.innerWidth >= 1000 ? html`<button class="cel-onde" title=${v.pc ? 'Voltar para a tela de celular' : 'Ver a tela da TV aqui no computador'}
         onClick=${() => v.mudarPc(!v.pc)}>${v.pc ? '📱' : '💻'}</button>` : ''}
     </header>
-    <main class="cel-corpo"><${FalaZe} v=${v} /><${ReacoesCel} lista=${v.longe ? v.reacoes : null} />${v.escudo ? html`<div class="tw-fixed [top:8px] [left:50%] [transform:translateX(-50%)] [font-size:13px] tw-font-extrabold [background:rgba(6,214,160,.9)] [color:#053] [border-radius:999px] [padding:2px_10px] [z-index:20]">🛡️ Escudo ativo</div>` : ''}<${FaixaMiniCel} v=${v} />${v.x1?.duelo && v.x1.duelo.some((j) => j.eu) && v.fase === 'respondendo' ? html`<div class="faixa-mini">⚔️ X1: ${v.x1.duelo.map((j) => `${j.eu ? 'Você' : j.nome} ${j.placar}`).join(' × ')}</div>` : ''}${corpo}</main>
+    <main class="cel-corpo"><${FalaZe} v=${v} /><${ReacoesCel} lista=${v.longe ? v.reacoes : null} />${v.escudo ? html`<div class="tw-fixed [top:8px] [left:50%] [transform:translateX(-50%)] [font-size:13px] tw-font-extrabold [background:rgba(6,214,160,.9)] [color:#053] [border-radius:999px] [padding:2px_10px] [z-index:20]">🛡️ Escudo ativo</div>` : ''}<${FaixaMiniCel} v=${v} /><${FaixaTimeCel} v=${v} />${v.x1?.duelo && v.x1.duelo.some((j) => j.eu) && v.fase === 'respondendo' ? html`<div class="faixa-mini">⚔️ X1: ${v.x1.duelo.map((j) => `${j.eu ? 'Você' : j.nome} ${j.placar}`).join(' × ')}</div>` : ''}${corpo}</main>
     <footer class="cel-rodape">
       ${dicaTeclado ? html`<p class="dica-teclado">Pelo teclado: <kbd>A</kbd><kbd>B</kbd><kbd>C</kbd><kbd>D</kbd> ou <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd> escolhem a opção</p>` : ''}
       <${BarraReacoes} v=${v} />

@@ -308,6 +308,12 @@ const EFEITOS = {
     nota(hz(midi('E5')), t + 0.5, 0.2, { tipo: 'square', vol: 0.1 });
     nota(hz(midi('A5')), t + 0.72, 0.4, { tipo: 'sine', vol: 0.2, deslize: hz(midi('D6')) });
   },
+  'jingle-times': (t) => {
+    [0, 0.14, 0.28].forEach((x) => bumbo(t + x, canalEfeitos, 0.8));
+    arpejo(['C4', 'E4', 'G4'], t + 0.4, 0.08, { tipo: 'square', vol: 0.11 });
+    arpejo(['F4', 'A4', 'C5'], t + 0.68, 0.08, { tipo: 'sawtooth', vol: 0.11 });
+    nota(hz(midi('G5')), t + 0.98, 0.5, { tipo: 'triangle', vol: 0.22 });
+  },
   'jingle-x1': (t) => {
     [0, 0.18, 0.36].forEach((x) => bumbo(t + x, canalEfeitos, 0.9));
     arpejo(['D4', 'F4', 'A4', 'D5'], t + 0.55, 0.08, { tipo: 'sawtooth', vol: 0.13 });

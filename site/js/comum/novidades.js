@@ -4,6 +4,27 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-23d',
+    titulo: 'Rodada nova: Time contra Time',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Time contra Time: o jogo sorteia dois times, o Azul e o Laranja, e todos respondem às mesmas perguntas. Cada um ganha os próprios pontos',
+          'O time com a maior porcentagem de acertos leva +500 para cada jogador (+1000 na última rodada). Empatou, os dois times ganham',
+          'Quem dirige o jogo pode sortear os times de novo antes da primeira pergunta',
+          'Precisa de 4 jogadores ou mais',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Estou longe: em celular pequeno e com a sala cheia, as alternativas não ficam mais uma em cima da outra',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23',
     titulo: 'Telas sem rolar no celular e jogo mais bonito no computador',
     secoes: [
