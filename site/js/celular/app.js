@@ -5,8 +5,6 @@ import { conectar, idDoAparelho } from '../rede/controle.js';
 import {
   PERSONAGENS, PECAS, FANTASIAS, vestirFantasia, TAMANHO_NOME_PERSONAGEM, personagem, lerCriado, idDoCriado, sortearAparencia,
 } from '../core/personagens.js';
-import { RODADAS, TEMAS } from '../core/conteudo.js';
-import { PACOTES, LIMITES_CONFIG, MIN_JOGADORES, configDoPacote, qtdPadrao, limitesQtd, rotuloQtd } from '../core/config.js';
 import { PONTOS } from '../core/pontuacao.js';
 import { INFO_RELAMPAGO, comoRelampago, textoSegundos } from '../core/relampago.js';
 import { COR_GENIUS, NOME_COR_GENIUS, corAcesaGenius } from '../core/genius.js';
@@ -17,6 +15,7 @@ import {
 } from '../comum/visual.js';
 import { coresQuadro, LogoQuadro } from '../comum/quadros.js';
 import { LIMITES } from '../core/conteudo.js';
+import { MenuPartida, PartidaEscolhida, folhaAcabouDeFechar } from './menu.js';
 import { MapaCel } from './mapa-cel.js';
 import { MapaTV } from '../tv/mapa-tv.js';
 import { geometria } from '../core/mapa.js';
@@ -232,81 +231,6 @@ function EscolherPersonagem({ v, aoCriar }) {
   </div>`;
 }
 
-function Passo({ valor, min, max, aoMudar }) {
-  return html`<span class="passo">
-    <button type="button" disabled=${valor <= min} onClick=${() => aoMudar(valor - 1)}>−</button>
-    <b>${valor}</b>
-    <button type="button" disabled=${valor >= max} onClick=${() => aoMudar(valor + 1)}>+</button>
-  </span>`;
-}
-
-/** Rodadas que ficam de fora se faltar gente: na lista aparecem com o mínimo de jogadores. */
-const COM_AVISO_DE_MINIMO = new Set(['impostor', 'quemescreveu', 'cassino', 'times']);
-
-function Configurar({ cfg, n = 99 }) {
-  const [aberto, setAberto] = useState(cfg.pacote === 'personalizado');
-  const L = LIMITES_CONFIG;
-  const mandar = (novo) => acao('config', { config: novo });
-  const personal = (mudanca) => mandar({ ...cfg, ...mudanca, pacote: 'personalizado' });
-  const mudarRodada = (i, r) => personal({ rodadas: cfg.rodadas.map((x, k) => (k === i ? r : x)) });
-  const mover = (i, d) => {
-    const rs = cfg.rodadas.slice();
-    [rs[i], rs[i + d]] = [rs[i + d], rs[i]];
-    personal({ rodadas: rs });
-  };
-  return html`<div class="config">
-    <h2>Escolha a partida</h2>
-    <div class="pacotes">
-      ${Object.entries(PACOTES).map(([k, p]) => html`<button class=${`pacote ${cfg.pacote === k ? 'sel' : ''}`}
-          onClick=${() => { setAberto(false); mandar({ ...configDoPacote(k), tempo: cfg.tempo, categorias: cfg.categorias, ...(cfg.miniGames === false ? { miniGames: false } : {}) }); }}>
-        <b>${p.rodadas ? `📷 ${p.nome}` : p.nome}</b><small>~${p.minutos} min</small></button>`)}
-      <button class=${`pacote ${cfg.pacote === 'personalizado' || aberto ? 'sel' : ''}`} onClick=${() => setAberto(!aberto)}>
-        <b>Personalizar</b><small>${aberto ? 'fechar' : 'do seu jeito'}</small></button>
-    </div>
-    <button type="button" class=${`botao fino alterna-mini ${cfg.miniGames === false ? '' : 'sel'}`}
-      onClick=${() => mandar(cfg.miniGames === false ? (({ miniGames, ...resto }) => resto)(cfg) : { ...cfg, miniGames: false })}>
-      🎲 Mini-games: ${cfg.miniGames === false ? 'Desligados' : 'Ligados'}</button>
-    ${cfg.pacote !== 'personalizado' && !aberto ? html`<p class="[margin:0] [font-size:15px] [opacity:.8] tw-text-center">${PACOTES[cfg.pacote]?.rodadas
-      ? '📷 Fotos de lugares do Brasil e do mundo: escolha entre quatro lugares onde a foto foi tirada.'
-      : '🎲 As rodadas são sorteadas. Toque de novo na partida para sortear outras.'}</p>` : ''}
-    <ol class="lista-rodadas">${cfg.rodadas.map((r, i) => html`<li class=${aberto ? 'editando' : ''}>
-      ${aberto ? html`<select value=${r.tipo} onChange=${(e) => mudarRodada(i, { tipo: e.target.value, perguntas: qtdPadrao(e.target.value, n) })}>
-          ${Object.entries(RODADAS).map(([k, d]) => html`<option value=${k} disabled=${COM_AVISO_DE_MINIMO.has(k) && n < MIN_JOGADORES[k] && r.tipo !== k}>${d.nome}${COM_AVISO_DE_MINIMO.has(k) && n < MIN_JOGADORES[k] ? ` · ${MIN_JOGADORES[k]}+` : ''}</option>`)}
-        </select>
-        <${Passo} valor=${r.perguntas} min=${limitesQtd(r.tipo).min} max=${limitesQtd(r.tipo).max}
-          aoMudar=${(n) => mudarRodada(i, { ...r, perguntas: n })} />
-        ${r.tipo === 'berlinda' || r.tipo === 'pistas' ? html`<small class="[opacity:.75]">por pessoa</small>` : ''}
-        ${r.tipo === 'fuja' || r.tipo === 'provavel' || r.tipo === 'lorota' ? html`<small class="[opacity:.75]">3+ jogadores</small>` : ''}
-        ${r.tipo === 'rabisco' ? html`<small class="[opacity:.75]">por pessoa · 2+</small>` : ''}
-        ${r.tipo === 'impostor' ? html`<small class="[opacity:.75]">jogos · 4+ jogadores</small>` : ''}
-        ${r.tipo === 'quemescreveu' ? html`<small class="[opacity:.75]">perguntas · 3+ jogadores</small>` : ''}
-        ${r.tipo === 'cassino' ? html`<small class="[opacity:.75]">mãos · 2+ jogadores</small>` : ''}
-        ${r.tipo === 'times' ? html`<small class="[opacity:.75]">4+ jogadores</small>` : ''}
-        <span class="mover">
-          <button type="button" disabled=${i === 0} onClick=${() => mover(i, -1)}>↑</button>
-          <button type="button" disabled=${i === cfg.rodadas.length - 1} onClick=${() => mover(i, 1)}>↓</button>
-          <button type="button" disabled=${cfg.rodadas.length <= L.rodadasMin} onClick=${() => personal({ rodadas: cfg.rodadas.filter((_, k) => k !== i) })}>✕</button>
-        </span>`
-        : html`<span>${RODADAS[r.tipo].nome}</span><small>${rotuloQtd(r)}</small>`}
-    </li>`)}</ol>
-    ${cfg.rodadas.some((r) => r.tipo === 'impostor') && n < MIN_JOGADORES.impostor ? html`<p class="aviso-erro aviso-impostor">🕵️ O Jogo do Impostor precisa de ${MIN_JOGADORES.impostor} jogadores. Com menos gente, a rodada fica de fora.</p>` : ''}
-    ${cfg.rodadas.some((r) => r.tipo === 'quemescreveu') && n < MIN_JOGADORES.quemescreveu ? html`<p class="aviso-erro aviso-impostor">💬 O Quem Escreveu? precisa de ${MIN_JOGADORES.quemescreveu} jogadores. Com menos gente, a rodada fica de fora.</p>` : ''}
-    ${cfg.rodadas.some((r) => r.tipo === 'cassino') && n < MIN_JOGADORES.cassino ? html`<p class="aviso-erro aviso-impostor">🎰 O Cassino precisa de ${MIN_JOGADORES.cassino} jogadores. Com menos gente, a rodada fica de fora.</p>` : ''}
-    ${cfg.rodadas.some((r) => r.tipo === 'times') && n < MIN_JOGADORES.times ? html`<p class="aviso-erro aviso-impostor">🚩 O Time contra Time precisa de ${MIN_JOGADORES.times} jogadores. Com menos gente, a rodada fica de fora.</p>` : ''}
-    ${aberto ? html`
-      ${cfg.rodadas.length < L.rodadasMax ? html`<button class="botao fino" onClick=${() => personal({ rodadas: [...cfg.rodadas, { tipo: 'multipla', perguntas: 5 }] })}>+ Rodada</button>` : ''}
-      <h3>Tempo para responder</h3>
-      <div class="segmentos">${[['curto', 'Curto'], ['normal', 'Normal'], ['longo', 'Longo']].map(([k, n]) => html`
-        <button class=${cfg.tempo === k ? 'sel' : ''} onClick=${() => personal({ tempo: k })}>${n}</button>`)}</div>
-      <h3>Temas</h3>
-      <div class="temas">${Object.entries(TEMAS).map(([k, n]) => {
-        const sel = cfg.categorias.includes(k);
-        return html`<button class=${`tema ${sel ? 'sel' : ''}`}
-          onClick=${() => personal({ categorias: sel ? cfg.categorias.filter((c) => c !== k) : [...cfg.categorias, k] })}>${n}</button>`;
-      })}</div>` : ''}
-  </div>`;
-}
-
 function Lobby({ v }) {
   const [trocar, setTrocar] = useState(false);
   const [criando, setCriando] = useState(false);
@@ -316,23 +240,27 @@ function Lobby({ v }) {
     setTrocar(false);
     if (v.eu.personagem) precarregar([srcPersonagem(v.eu.personagem, 'acertou'), srcPersonagem(v.eu.personagem, 'errou')]);
   }, [v.eu.personagem]);
-  return html`<div class="lobby-cel tw-flex tw-flex-col [gap:16px]">
-    ${criando ? html`<${CriarPersonagem} inicial=${meu ?? lerMeuPersonagem()} aoCancelar=${() => setCriando(false)}
+  const perfil = criando ? html`<${CriarPersonagem} inicial=${meu ?? lerMeuPersonagem()} aoCancelar=${() => setCriando(false)}
         aoPronto=${() => { setCriando(false); setTrocar(false); }} />`
-      : escolher ? html`<${EscolherPersonagem} v=${v} aoCriar=${() => setCriando(true)} />` : html`<div class="meu-perfil">
-      <${Avatar} id=${v.eu.personagem} tamanho="24vw" />
+    : escolher ? html`<${EscolherPersonagem} v=${v} aoCriar=${() => setCriando(true)} />` : html`<div class="meu-perfil">
+      <${Avatar} id=${v.eu.personagem} tamanho=${v.souDiretor ? '15vw' : '24vw'} />
       <div class="perfil-info"><b>${personagem(v.eu.personagem)?.nome}</b><div class="perfil-botoes">
         ${meu ? html`<button class="botao fino" onClick=${() => setCriando(true)}>Editar</button>` : ''}
         <button class="botao fino" onClick=${() => setTrocar(true)}>Trocar</button></div></div>
-    </div>`}
-    <div class="na-sala"><small>Na sala (${v.lobby.jogadores.length})</small>
+    </div>`;
+  const naSala = html`<div class="na-sala"><small>Na sala (${v.lobby.jogadores.length})</small>
       <ul>${v.lobby.jogadores.map((j) => html`<li>${j.personagem ? html`<${Avatar} id=${j.personagem} tamanho="30px" />` : html`<span class="na-sala-vazio">?</span>`}<span>${j.nome}</span></li>`)}</ul>
-    </div>
+    </div>`;
+  const explicar = (tipo) => comoJogar(tipo, v.longe);
+  const n = v.lobby.jogadores.length;
+  // quem dirige tem a partida logo no alto (e o Começar fixo embaixo); os outros, o próprio personagem
+  return html`<div class=${`lobby-cel tw-flex tw-flex-col [gap:16px] ${v.souDiretor ? 'dirige' : ''}`}>
+    ${perfil}
+    ${naSala}
+    ${v.souDiretor ? html`<${MenuPartida} cfg=${v.lobby.config} n=${n} enviar=${(config) => acao('config', { config })} vibrar=${vibrar} comoJogar=${explicar} />` : ''}
     <${OndeEstou} v=${v} />
-    ${v.souDiretor ? html`
-      <${Configurar} cfg=${v.lobby.config} n=${v.lobby.jogadores.length} />
-      <button class="botao grande comecar" onClick=${() => { vibrar(60); acao('iniciar'); }}>Começar o jogo!</button>`
-      : html`<${PartidaEscolhida} cfg=${v.lobby.config} /><div class="aguardando-diretor [background:rgba(0,0,0,.25)] [border-radius:16px] [padding:18px] tw-text-center tw-font-bold">Aguardando quem dirige escolher a partida e começar…</div>`}
+    ${v.souDiretor ? '' : html`<${PartidaEscolhida} cfg=${v.lobby.config} n=${n} vibrar=${vibrar} comoJogar=${explicar} />
+      <div class="aguardando-diretor [background:rgba(0,0,0,.25)] [border-radius:16px] [padding:18px] tw-text-center tw-font-bold">Aguardando quem dirige escolher a partida e começar…</div>`}
   </div>`;
 }
 
@@ -428,16 +356,6 @@ function RespostasDeTodos({ r }) {
       <span class="tr-valor">${j.valor || 'não respondeu'}</span>
       ${j.pontos ? html`<b>${j.pontos > 0 ? '+' : '−'}${pontos(Math.abs(j.pontos))}</b>` : html`<b class="tr-zero">${j.acertou ? '✔' : '✖'}</b>`}
     </li>`)}</ul></div>`;
-}
-
-/** Na sala de espera, a partida escolhida por quem dirige. */
-function PartidaEscolhida({ cfg }) {
-  if (!cfg?.rodadas?.length) return null;
-  const pac = PACOTES[cfg.pacote];
-  return html`<div class="partida-escolhida">
-    <h3>${pac ? `${pac.rodadas ? '📷 ' : ''}${pac.nome} · ~${pac.minutos} min` : 'Partida personalizada'}</h3>
-    <ol>${cfg.rodadas.map((r) => html`<li><span>${RODADAS[r.tipo]?.nome ?? r.tipo}</span><small>${rotuloQtd(r)}</small></li>`)}</ol>
-  </div>`;
 }
 
 /** Às Cegas na etapa de decorar: o celular recebe as alternativas, mas ainda sem a pergunta. */
@@ -2108,6 +2026,7 @@ function Jogo({ v }) {
     <main class="cel-corpo"><${FalaZe} v=${v} /><${ReacoesCel} lista=${v.longe ? v.reacoes : null} />${v.escudo ? html`<div class="tw-fixed [top:8px] [left:50%] [transform:translateX(-50%)] [font-size:13px] tw-font-extrabold [background:rgba(6,214,160,.9)] [color:#053] [border-radius:999px] [padding:2px_10px] [z-index:20]">🛡️ Escudo ativo</div>` : ''}<${FaixaMiniCel} v=${v} /><${FaixaTimeCel} v=${v} />${v.x1?.duelo && v.x1.duelo.some((j) => j.eu) && v.fase === 'respondendo' ? html`<div class="faixa-mini">⚔️ X1: ${v.x1.duelo.map((j) => `${j.eu ? 'Você' : j.nome} ${j.placar}`).join(' × ')}</div>` : ''}${corpo}</main>
     <footer class="cel-rodape">
       ${dicaTeclado ? html`<p class="dica-teclado">Pelo teclado: <kbd>A</kbd><kbd>B</kbd><kbd>C</kbd><kbd>D</kbd> ou <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd> escolhem a opção</p>` : ''}
+      ${v.fase === 'lobby' && v.souDiretor ? html`<button class="botao grande comecar" onClick=${() => { if (folhaAcabouDeFechar()) return; vibrar(60); acao('iniciar'); }}>Começar o jogo!</button>` : ''}
       <${BarraReacoes} v=${v} />
       <${Diretor} v=${v} />
     </footer>
@@ -2173,7 +2092,8 @@ document.addEventListener('scroll', () => { ultimaRolagem = performance.now(); }
 document.addEventListener('click', (e) => {
   if (!e.isTrusted || !e.target?.closest) return;
   const botao = e.target.closest('.cel-corpo button');
-  if (!botao) return;
+  // no menu da partida nada é definitivo: rolar a lista de jogos e tocar logo em seguida vale
+  if (!botao || botao.closest('.menu-partida')) return;
   const agora = performance.now();
   if (agora - ultimaRolagem < FOLGA_ROLAGEM_MS || agora - ultimaTroca < FOLGA_TROCA_MS) {
     e.preventDefault();
