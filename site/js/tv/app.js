@@ -244,7 +244,7 @@ function QR({ grande = false }) {
 // ------------------------------------------------------------ lobby
 
 function Lobby() {
-  const jogadores = partida.ordem.map((id) => partida.jogador(id));
+  const jogadores = partida.ordem.map((id) => partida.jogador(id)).filter((j) => !j.saiu);
   const diretor = partida.diretor ? partida.jogador(partida.diretor) : null;
   const cfg = partida.config;
   const pacote = PACOTES[cfg.pacote];
@@ -868,7 +868,7 @@ function TelaGenius() {
     <h1 class="titulo"><span class="rel-ico">🧠</span> Volta ${g.volta} <small>· ${g.sequencia.length} cores</small></h1>
     <div class="[font-size:34px] tw-font-black [color:var(--qa)] [background:rgba(0,_0,_0,_.35)] [border-radius:999px] [padding:4px_28px] [margin-bottom:8px]">+${PONTOS.geniusVolta} por volta · último de pé +${PONTOS.geniusUltimo}</div>
     <div class="[flex:1] [width:100%] tw-flex tw-items-center tw-justify-center [min-height:0]">${palco}</div>
-    <div class="tw-flex tw-flex-wrap tw-justify-center [gap:8px_22px] [padding-bottom:6px] [max-width:1300px] [margin-left:380px]">${g.ids.map((id, k) => {
+    <div class="tw-flex tw-flex-wrap tw-justify-center [gap:8px_22px] [padding-bottom:6px] [max-width:1300px] [margin-left:380px]">${g.ids.filter((id) => !partida.jogador(id)?.saiu).map((id, k) => {
       const j = partida.jogador(id);
       const vivo = g.vivos.includes(id);
       const pronto = vivo && g.etapa === 'repetindo' && Boolean(g.toques[id]);
@@ -1092,7 +1092,7 @@ function TelaBoom() {
         ${pos.map((p, i) => html`<div class="boom-pos"><small>${i + 1}º</small>${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((d) => html`<span class=${`boom-mini ${p.certo === d ? 'verde' : p.certo != null || p.fora.includes(d) ? 'vermelho' : ''}`}>${d}</span>`)}</div>`)}
       </div>
     </div>` : ''}
-    <div class="tw-flex tw-flex-wrap tw-justify-center [gap:30px] [margin-top:auto]">${b.ids.map((id) => {
+    <div class="tw-flex tw-flex-wrap tw-justify-center [gap:30px] [margin-top:auto]">${b.ids.filter((id) => !partida.jogador(id)?.saiu).map((id) => {
       const j = partida.jogador(id);
       const d = destruido(id);
       const pronto = fase === 'escolhendoCodigo' ? Boolean(b.codigos[id]) : fase === 'chutandoBoom' ? Boolean(b.atuais[id]) : false;
@@ -1269,9 +1269,11 @@ function RespostaJogador({ q, r, id }) {
 
 /** "3/5" embaixo dos personagens: na Lorota conta votos; no Rabisco, só quem chuta. */
 function contagemFaixa(respondem) {
-  if (partida.lorota?.etapa === 'votar') return `${partida.lorota.votos.size}/${respondem.length}`;
-  if (partida.rabisco) return `${partida.respostas.size}/${Math.max(0, respondem.length - 1)}`;
-  return `${partida.respostas.size}/${respondem.length}`;
+  // só conta quem ainda está na partida: quem respondeu e saiu não entra em nenhum dos dois números
+  const feitos = (m) => respondem.filter((id) => m.has(id)).length;
+  if (partida.lorota?.etapa === 'votar') return `${feitos(partida.lorota.votos)}/${respondem.length}`;
+  if (partida.rabisco) return `${feitos(partida.respostas)}/${Math.max(0, respondem.length - 1)}`;
+  return `${feitos(partida.respostas)}/${respondem.length}`;
 }
 
 /** Os jogadores embaixo da pergunta: balançam, pulam ao responder e reagem na revelação. */
@@ -2045,6 +2047,7 @@ function App() {
     <${palco.CamadaReacoes} />
     ${roteiro.cena.flash ? html`<div class="flash" key=${roteiro.cena.flash}></div>` : ''}
     <${Vinheta} />
+    <${AvisoSala} />
     <${BotaoVoz} />
     ${partida.pausa ? html`<div class="pausa"><div>Pausado</div><small>Quem dirige continua pelo celular.</small></div>` : ''}
     ${erroRede ? html`<div class="tw-absolute [right:30px] [bottom:30px] [z-index:21] [background:var(--vermelho)] [border-radius:16px] [padding:14px_22px] [font-size:26px] tw-font-bold">Sem conexão com o servidor de salas. Tentando de novo…</div>` : ''}
@@ -2147,6 +2150,15 @@ function Destaque() {
   </div>`;
 }
 
+/** "Ana saiu da partida" / "Ana voltou!": some sozinho. */
+function AvisoSala() {
+  const a = roteiro.cena.avisoSala;
+  if (!a?.linhas.length) return null;
+  return html`<div class="aviso-sala" key=${a.k}>${a.linhas.map((l) => html`<div class=${l.tipo} key=${l.tipo}>
+    ${l.personagem ? html`<${Avatar} id=${l.personagem} tamanho="54px" />` : ''}<span><b>${l.nomes}</b> ${l.texto}</span>
+  </div>`)}</div>`;
+}
+
 /** Emote ou frase de alguém: quem joga longe da TV vê também no celular (a TV mostra no palco). */
 function avisarLonge(quem, reacao) {
   const j = partida.jogador(quem);
@@ -2215,6 +2227,8 @@ function tratarAcao(id, m) {
     case 'vistas': if (historicoTV) juntarVistas(historicoTV, (m.ids ?? []).slice(-2000)); break;
     case 'pc': { const j = partida.jogador(id); if (j) { j.pc = Boolean(m.pc); espelhoEnviado = ''; } break; }
     case 'apostar': partida.apostar(id, m.valor); break;
+    // quem dirige tira alguém da partida: o celular da pessoa mostra o aviso e o botão de voltar
+    case 'tirar': { const r = partida.tirar(id, m.nome); if (r.ok) sala.tirar(r.id); break; }
     case 'pausar': partida.pausar(id, agora); break;
     case 'continuar': partida.retomar(id, agora); break;
     case 'pular': partida.pular(id, agora); break;
@@ -2327,7 +2341,8 @@ export async function iniciarTV(raiz) {
 
   sala = abrirSala({
     aoAbrir: (c) => { codigo = c; erroRede = null; redesenhar(); },
-    aoOla: (id, nome, aparelhoDele) => {
+    aoOla: (id, nome, aparelhoDele, voltar) => {
+      if (partida.jogador(id)?.saiu === 'lider' && !voltar) return 'tirado';
       const r = partida.entrar(id, nome);
       if (r.ok && aparelhoDele) aparelhos.set(id, aparelhoDele);
       if (r.ok) buscarVistasDosNomes();
@@ -2336,6 +2351,7 @@ export async function iniciarTV(raiz) {
     },
     aoAcao: tratarAcao,
     aoSair: (id) => partida.desconectar(id),
+    aoVoltar: (id) => Boolean(partida.jogador(id)) && partida.entrar(id).ok,
     aoErro: (e) => { erroRede = e; redesenhar(); },
   });
 
@@ -2379,6 +2395,7 @@ export async function iniciarTV(raiz) {
     if (partida.fase === 'aberturaRodada') preCarregarFotos();
     partida.tique(agora);
     roteiro.verificar();
+    if (partida.avisosSala.length) roteiro.avisarSala(partida.avisosSala.splice(0));
     acompanharRegistro(agora);
     if (Boolean(partida.pausa) !== pausado) {
       pausado = Boolean(partida.pausa);

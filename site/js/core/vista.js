@@ -154,9 +154,16 @@ export function vistaCelular(p, id, agora = 0) {
   };
   if (p.fase === 'lobby') {
     v.lobby = {
-      jogadores: p.ordem.map((x) => ({ nome: p.jogador(x).nome, personagem: p.jogador(x).personagem })),
+      jogadores: p.ordem.map((x) => p.jogador(x)).filter((x) => !x.saiu).map((x) => ({ nome: x.nome, personagem: x.personagem, caiu: !x.conectado })),
       config: p.config,
     };
+  }
+  // quem dirige vê a sala toda e pode tirar alguém (a TV acha a pessoa pelo nome, que não se repete)
+  if (v.souDiretor && p.fase !== 'podio') {
+    v.sala = p.ordem.map((x) => p.jogador(x)).map((x) => ({
+      nome: x.nome, personagem: x.personagem, eu: x.id === id,
+      estado: x.saiu === 'lider' ? 'tirado' : x.saiu ? 'saiu' : x.conectado ? 'dentro' : 'caiu',
+    }));
   }
   if (p.fase === 'lobby' || !j.personagem) v.livres = p.personagensLivres(id);
   if (p.rodada && p.fase !== 'lobby') {
@@ -552,7 +559,7 @@ export function vistaGenius(p, id, agora) {
     total: g.vivos.length,
     decorridoMs: g.etapa === 'mostrando' && g.mostrarDesde != null ? Math.max(0, agora - g.mostrarDesde) : 0,
     restanteMs: g.etapa === 'repetindo' && g.t0 != null ? Math.max(0, g.t0 + g.jogarMs - agora) : null,
-    jogadores: g.ids.map((i) => ({ ...pessoa(i), vivo: g.vivos.includes(i), pronto: Boolean(g.toques[i]), caiNaVolta: g.saiu[i] ?? null })),
+    jogadores: g.ids.filter((i) => !p.jogador(i)?.saiu).map((i) => ({ ...pessoa(i), vivo: g.vivos.includes(i), pronto: Boolean(g.toques[i]), caiNaVolta: g.saiu[i] ?? null })),
   };
   if (g.etapa === 'mostrando' && longe) v.sequencia = g.sequencia.slice();
   if (g.etapa === 'repetindo' && vivo) v.sequencia = g.sequencia.slice();
@@ -766,7 +773,7 @@ export function vistaBoom(p, id, agora) {
     meuCodigo: b.codigos[id] ?? null,
     souDestruido: Boolean(destruido(id)),
     escolhendo: p.fase === 'escolhendoCodigo',
-    faltamEscolher: b.ids.filter((i) => !b.codigos[i]).length,
+    faltamEscolher: b.ids.filter((i) => !b.codigos[i] && p.jogador(i)?.conectado).length,
     turno: b.turno,
     maxTurnos: b.maxTurnos,
     alvo: b.alvo ? pessoa(b.alvo) : null,
@@ -777,7 +784,7 @@ export function vistaBoom(p, id, agora) {
     chutadores: chutadores.length,
     historico: b.alvo ? historicoDe(b.alvo) : [],
     possibilidades: b.alvo ? possibilidades(b.chutes[b.alvo] ?? []) : null,
-    jogadores: b.ids.map((i) => ({
+    jogadores: b.ids.filter((i) => !p.jogador(i)?.saiu).map((i) => ({
       ...pessoa(i), vivo: b.vivos.includes(i), eu: i === id,
       codigo: destruido(i)?.codigo ?? (p.fase === 'boomFinal' ? b.codigos[i] : null),
     })),

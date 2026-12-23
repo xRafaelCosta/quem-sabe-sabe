@@ -203,3 +203,32 @@ body.com-folha { overflow: hidden; }
   .folha, .folha-fundo, .carta.parou, .carta.girando .carta-toque, .jogo.dentro, .na-partida-fichas > span, .sortear .rolando { animation: none; }
   .arrastando .carta { transition: none; }
 }
+
+/* ------------------------------------------------ jogadores na sala (quem dirige tira quem caiu ou foi embora) */
+.sala-lista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.sala-lista li { display: flex; align-items: center; gap: 10px; min-height: 58px; padding: 7px 8px 7px 10px; border-radius: 14px; background: rgba(0,0,0,.26); }
+.sala-lista li.caiu { box-shadow: inset 0 0 0 2px var(--ouro); }
+.sala-lista li.saiu, .sala-lista li.tirado { opacity: .7; }
+.sala-lista .avatar { flex: none; border-width: 2px; box-shadow: none; }
+.sala-lista .na-sala-vazio { flex: none; width: 42px; height: 42px; }
+.sala-nome { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.25; }
+.sala-nome b { font-size: 17px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sala-nome small { font-size: 13px; opacity: .85; }
+.sala-tirar { flex: none; min-width: 72px; min-height: 44px; padding: 6px 12px; border: 0; border-radius: 12px; background: rgba(255,255,255,.16); font-size: 15px; font-weight: 800; }
+.sala-tirar.perigo { background: var(--vermelho); }
+.sala-dica { margin: 0; font-size: 14px; opacity: .8; text-align: center; }
+.barra-diretor .abre-sala { position: relative; flex: 0 0 48px; }
+.barra-diretor .abre-sala i { position: absolute; top: -5px; right: -3px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 999px; background: var(--ouro); color: #3a2400; font: 900 13px/20px var(--fonte-forte); }
+.na-sala small { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 26px; }
+.na-sala-tirar { border: 0; border-radius: 999px; min-height: 36px; padding: 4px 14px; background: rgba(255,255,255,.16); font-size: 14px; font-weight: 800; }
+.na-sala li.caiu { opacity: .5; }
+.fora-partida { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px; }
+.fora-partida p { margin: 0; }
+@media (min-width: 1000px) { .folha-sala { max-width: 520px; } }
+
+/* TV: "Ana saiu da partida" */
+.aviso-sala { position: absolute; right: 30px; top: 104px; z-index: 22; display: flex; flex-direction: column; gap: 10px; align-items: flex-end; animation: aviso-sala .35s ease-out; }
+.aviso-sala > div { display: flex; align-items: center; gap: 14px; max-width: 760px; padding: 8px 24px 8px 10px; border-radius: 999px; background: #1b0a3c; box-shadow: 0 0 0 3px rgba(255,255,255,.25), 0 8px 24px rgba(0,0,0,.45); font-size: 28px; }
+.aviso-sala > div.voltou { box-shadow: 0 0 0 3px var(--verde), 0 8px 24px rgba(0,0,0,.45); }
+@keyframes aviso-sala { from { transform: translateX(60px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .aviso-sala { animation: none; } }

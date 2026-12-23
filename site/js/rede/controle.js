@@ -27,7 +27,7 @@ export function idDoAparelho(sufixo = '') {
 
 /**
  * @param {string} codigo  código da sala (4 letras)
- * @param {{id:string, nome:()=>string, aoVista:(v:object)=>void, aoStatus:(s:'conectando'|'conectado'|'sem-sala'|'sem-servidor'|'sem-caminho'|'recusado', detalhe?:string)=>void}} h
+ * @param {{id:string, nome:()=>string, aoVista:(v:object)=>void, aoStatus:(s:'conectando'|'conectado'|'sem-sala'|'sem-servidor'|'sem-caminho'|'recusado'|'tirado', detalhe?:string)=>void}} h
  */
 export function conectar(codigo, h) {
   let peer = null;
@@ -37,6 +37,7 @@ export function conectar(codigo, h) {
   let tentativa = 0;
   let timerReconexao = null;
   let falhou = false; // já avisou o motivo: a nova tentativa não apaga o aviso
+  let pediuVolta = false; // quem dirige tirou, e a pessoa tocou em "Voltar para a partida"
 
   const ligado = () => Boolean(conn && conn.open);
   function avisarFalha(s) {
@@ -101,19 +102,20 @@ export function conectar(codigo, h) {
       tentativa = 0;
       falhou = false;
       ultimoPong = Date.now();
-      c.send({ t: 'ola', id: h.id, nome: h.nome(), aparelho: aparelho() });
+      c.send({ t: 'ola', id: h.id, nome: h.nome(), aparelho: aparelho(), ...(pediuVolta ? { voltar: true } : {}) });
       h.aoStatus('conectado');
     });
     c.on('data', (msg) => {
       if (!msg || c !== conn) return;
       if (msg.t === 'pong') ultimoPong = Date.now();
-      else if (msg.t === 'vista') { ultimoPong = Date.now(); h.aoVista(msg.vista); }
+      else if (msg.t === 'vista') { ultimoPong = Date.now(); pediuVolta = false; h.aoVista(msg.vista); }
       else if (msg.t === 'vistas') h.aoVistas?.(msg.ids);
       else if (msg.t === 'som') h.aoSom?.(msg.nome);
       else if (msg.t === 'musica') h.aoMusica?.(msg.nome);
       else if (msg.t === 'reacao') h.aoReacao?.(msg);
       else if (msg.t === 'espelho') { h.aoEspelho?.(msg.estado); ultimoPong = Date.now(); } // depois: o espelho acerta o relógio
       else if (msg.t === 'recusado') { encerrado = true; h.aoStatus('recusado', msg.motivo); }
+      else if (msg.t === 'tirado') { encerrado = true; conn = null; h.aoStatus('tirado'); }
     });
     c.on('close', () => { if (c === conn) { conn = null; agendarReconexao(); } });
     c.on('error', () => { if (c === conn) { if (c.open) { conn = null; agendarReconexao(); } else semCaminho(c); } });
@@ -128,16 +130,24 @@ export function conectar(codigo, h) {
     agendarReconexao();
   }
 
+  // o ping diz também se o jogo está na tela: no bolso ou em outro app a conexão pode continuar viva
+  function pingar() {
+    try { conn.send(document.visibilityState === 'hidden' ? { t: 'ping', oculto: true } : { t: 'ping' }); } catch { /* ignora */ }
+  }
   const batimento = setInterval(() => {
     if (conn && conn.open) {
-      try { conn.send({ t: 'ping' }); } catch { /* ignora */ }
+      pingar();
       if (Date.now() - ultimoPong > SEM_RESPOSTA_MS) { try { conn.close(); } catch { /* ignora */ } conn = null; agendarReconexao(); }
     }
   }, PING_MS);
 
   document.addEventListener('visibilitychange', () => {
+    if (ligado()) pingar();
     if (document.visibilityState === 'visible' && !ligado()) { tentativa = 0; abrir(); }
   });
+
+  // fechou a aba: a TV fica sabendo na hora, sem esperar o silêncio
+  globalThis.addEventListener?.('pagehide', () => { try { conn?.close(); } catch { /* ignora */ } });
 
   prepararRede(); // sem esperar: se a primeira ligação falhar, a próxima já tem a retransmissão
   abrir();
@@ -146,6 +156,14 @@ export function conectar(codigo, h) {
     acao(acao, dados = {}) {
       if (conn && conn.open) { conn.send({ t: 'acao', acao, ...dados }); return true; }
       return false;
+    },
+    /** Quem dirige tirou, mas a pessoa quer continuar: entra de novo com os pontos que tinha. */
+    voltar() {
+      if (!encerrado) return;
+      encerrado = false;
+      pediuVolta = true;
+      tentativa = 0;
+      abrir();
     },
     encerrar() { encerrado = true; clearInterval(batimento); if (peer) peer.destroy(); },
   };

@@ -52,6 +52,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     sequencias: new Map(),
     apagados: null,
     destaque: null,
+    avisoSala: null, // quem acabou de sair da partida ou de voltar
   };
   // sequência de acertos já mostrada (para saber quando acende e quando apaga o fogo)
   const seqAntes = new Map();
@@ -1415,10 +1416,28 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     },
   };
 
+  /** Quem saiu da partida ou voltou: um aviso curto na TV, sem parar o jogo. */
+  let timerAviso = null;
+  function avisarSala(avisos) {
+    if (!avisos.length) return;
+    clearTimeout(timerAviso);
+    const grupo = (tipo) => avisos.filter((a) => a.tipo === tipo);
+    const nomes = (l) => l.map((a) => a.nome).join(', ').replace(/, ([^,]*)$/, ' e $1');
+    const saiu = grupo('saiu');
+    const voltou = grupo('voltou');
+    const linhas = [
+      saiu.length ? { tipo: 'saiu', personagem: saiu[0].personagem, nomes: nomes(saiu), texto: saiu.length > 1 ? 'saíram da partida' : 'saiu da partida' } : null,
+      voltou.length ? { tipo: 'voltou', personagem: voltou[0].personagem, nomes: nomes(voltou), texto: voltou.length > 1 ? 'voltaram!' : 'voltou!' } : null,
+    ].filter(Boolean);
+    mudarCena({ avisoSala: { linhas, k: (cena.avisoSala?.k ?? 0) + 1 } });
+    timerAviso = setTimeout(() => mudarCena({ avisoSala: { linhas: [], k: cena.avisoSala.k } }), 4500);
+  }
+
   /** Chamar a cada ~100 ms: dispara o roteiro quando a fase muda. */
   function verificar() {
-    // no Quem Escreveu? a mesma fase repete para cada resposta (votação e revelação)
-    const c = `${partida.fase}|${partida.rodadaIdx}|${partida.numeroPergunta}|${partida.qe ? partida.qe.item : ''}`;
+    // no Quem Escreveu? a mesma fase repete para cada resposta (votação e revelação); no X1 um desafio
+    // pode vir logo depois do outro, quando quem ia desafiar cai
+    const c = `${partida.fase}|${partida.rodadaIdx}|${partida.numeroPergunta}|${partida.qe ? partida.qe.item : ''}|${partida.x1?.vez ?? ''}`;
     if (c === chave) return;
     chave = c;
     token += 1;
@@ -1427,5 +1446,5 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     if (roteiro) roteiro(t).catch((e) => { if (!(e instanceof Cancelado)) console.error(e); });
   }
 
-  return { cena, verificar, trocarComVinheta };
+  return { cena, verificar, trocarComVinheta, avisarSala };
 }

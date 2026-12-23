@@ -1,13 +1,16 @@
 // Lado da TV: abre a sala no PeerJS e conversa com cada celular por WebRTC.
 // Protocolo (JSON):
-//   celular → TV: {t:'ola', id, nome, aparelho} na conexão; depois {t:'acao', acao, ...dados}; {t:'ping'}
-//   TV → celular: {t:'vista', vista}; {t:'pong'}; {t:'recusado', motivo}
+//   celular → TV: {t:'ola', id, nome, aparelho, voltar} na conexão; depois {t:'acao', acao, ...dados}; {t:'ping', oculto}
+//   TV → celular: {t:'vista', vista}; {t:'pong'}; {t:'recusado', motivo}; {t:'tirado'} (quem dirige tirou)
 /* global Peer */
 import { configRede, prepararRede } from './ice.js';
 
 export const PREFIXO_SALA = 'qss-';
 const LETRAS = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
 const SILENCIO_MAX_MS = 9000;
+// celular com o jogo fora da tela (bolso, outro app): em muitos aparelhos a conexão continua viva,
+// mas a pessoa não está jogando. Depois deste tempo conta como quem caiu, até a tela voltar.
+const OCULTO_MAX_MS = 15000;
 const RENOVAR_REDE_MS = 6 * 3600 * 1000; // a senha da retransmissão vence
 
 function gerarCodigo() {
@@ -17,11 +20,12 @@ function gerarCodigo() {
 }
 
 /**
- * @param {{aoAbrir:(codigo:string)=>void, aoOla:(id:string,nome:string,aparelho?:string)=>boolean|string,
- *          aoAcao:(id:string,msg:object)=>void, aoSair:(id:string)=>void, aoErro:(texto:string)=>void}} h
+ * @param {{aoAbrir:(codigo:string)=>void, aoOla:(id:string,nome:string,aparelho?:string,voltar?:boolean)=>boolean|string,
+ *          aoAcao:(id:string,msg:object)=>void, aoSair:(id:string)=>void, aoVoltar?:(id:string)=>boolean, aoErro:(texto:string)=>void}} h
+ * `aoOla` devolve true (entrou), 'tirado' (quem dirige tirou e a pessoa ainda não pediu para voltar) ou o motivo da recusa.
  */
 export function abrirSala(h) {
-  const conexoes = new Map(); // id do jogador -> {conn, visto}
+  const conexoes = new Map(); // id do jogador -> {conn, visto, ocultoDesde, ausente}
   let peer = null;
   let codigo = null;
   let tentativas = 0;
@@ -42,26 +46,40 @@ export function abrirSala(h) {
     });
   }
 
+  const fecharLogo = (conn) => setTimeout(() => { try { conn.close(); } catch { /* já fechada */ } }, 500);
+
+  /** O celular avisa se o jogo está na tela. Voltou para a tela: volta para o jogo. */
+  function marcarTela(id, c, oculto) {
+    if (oculto) { c.ocultoDesde ??= Date.now(); return; }
+    c.ocultoDesde = null;
+    if (!c.ausente) return;
+    c.ausente = false;
+    // a partida já não conhece mais este jogador: fecha, e o celular entra de novo sozinho
+    if (h.aoVoltar?.(id) === false) c.conn.close();
+  }
+
   function receber(conn) {
     let id = null;
     conn.on('data', (msg) => {
       if (!msg || typeof msg !== 'object') return;
       if (!id) {
         if (msg.t !== 'ola' || typeof msg.id !== 'string') return;
-        const resposta = h.aoOla(msg.id, msg.nome, typeof msg.aparelho === 'string' ? msg.aparelho.slice(0, 80) : '');
-        if (resposta !== true) { conn.send({ t: 'recusado', motivo: resposta || 'recusado' }); setTimeout(() => conn.close(), 500); return; }
+        const resposta = h.aoOla(msg.id, msg.nome, typeof msg.aparelho === 'string' ? msg.aparelho.slice(0, 80) : '', msg.voltar === true);
+        if (resposta !== true) { conn.send(resposta === 'tirado' ? { t: 'tirado' } : { t: 'recusado', motivo: resposta || 'recusado' }); fecharLogo(conn); return; }
         id = msg.id;
         const antiga = conexoes.get(id);
         // registra a nova ANTES de fechar a antiga: o 'close' dela pode disparar na hora
-        conexoes.set(id, { conn, visto: Date.now() });
+        conexoes.set(id, { conn, visto: Date.now(), ocultoDesde: null, ausente: false });
         if (antiga && antiga.conn !== conn) { try { antiga.conn.close(); } catch { /* já fechada */ } }
         return;
       }
       const c = conexoes.get(id);
       if (!c || c.conn !== conn) return;
       c.visto = Date.now();
-      if (msg.t === 'ping') conn.send({ t: 'pong' });
-      else if (msg.t === 'acao') h.aoAcao(id, msg);
+      if (msg.t === 'ping') {
+        conn.send({ t: 'pong' });
+        marcarTela(id, c, Boolean(msg.oculto));
+      } else if (msg.t === 'acao') h.aoAcao(id, msg);
     });
     conn.on('close', () => {
       if (id && conexoes.get(id)?.conn === conn) { conexoes.delete(id); h.aoSair(id); }
@@ -75,6 +93,9 @@ export function abrirSala(h) {
       if (agora - c.visto > SILENCIO_MAX_MS) {
         conexoes.delete(id);
         try { c.conn.close(); } catch { /* ignora */ }
+        h.aoSair(id);
+      } else if (!c.ausente && c.ocultoDesde != null && agora - c.ocultoDesde > OCULTO_MAX_MS) {
+        c.ausente = true;
         h.aoSair(id);
       }
     }
@@ -90,6 +111,14 @@ export function abrirSala(h) {
     enviar(id, msg) {
       const c = conexoes.get(id);
       if (c && c.conn.open) { try { c.conn.send(msg); } catch { /* conexão caindo */ } }
+    },
+    /** Quem dirige tirou: avisa o celular (que para de tentar entrar) e fecha a conexão. */
+    tirar(id) {
+      const c = conexoes.get(id);
+      if (!c) return;
+      conexoes.delete(id);
+      try { c.conn.send({ t: 'tirado' }); } catch { /* conexão caindo */ }
+      fecharLogo(c.conn);
     },
     fechar() { clearInterval(vigia); clearInterval(renovar); if (peer) peer.destroy(); },
   };

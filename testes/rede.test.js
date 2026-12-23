@@ -120,3 +120,111 @@ test('retransmissão: entra na configuração que o PeerJS já recebeu; resposta
   assert.equal(peers[0].op.config.iceServers.at(-1).username, 'u');
   assert.equal(configRede.iceServers.length, 2);
 });
+
+// ------------------------------------------------------------------ quem caiu, sumiu ou foi tirado
+
+/** TV com um celular ligado de verdade nela: devolve a conexão e o que a TV ouviu. */
+function tvComCelular(h = {}) {
+  const ouviu = [];
+  sala = abrirSala({
+    aoAbrir() {}, aoAcao() {}, aoErro() {},
+    aoOla: (id, nome, aparelho, voltar) => { ouviu.push(voltar ? 'ola-voltar' : 'ola'); return h.ola?.(voltar) ?? true; },
+    aoSair: () => ouviu.push('saiu'),
+    aoVoltar: () => { ouviu.push('voltou'); return h.voltar?.() ?? true; },
+  });
+  peers[0].abrir();
+  const ligar = (ola = {}) => {
+    const c = new ConexaoFalsa();
+    peers[0].emit('connection', c);
+    c.abrir();
+    c.emit('data', { t: 'ola', id: 'x', nome: 'Ana', ...ola });
+    return c;
+  };
+  return { ouviu, ligar };
+}
+/** O celular manda ping de 3 em 3 s, com o jogo na tela ou não. */
+function pings(c, ms, oculto) {
+  for (let t = 0; t < ms; t += 3000) { c.emit('data', { t: 'ping', ...(oculto ? { oculto } : {}) }); mock.timers.tick(3000); }
+}
+
+test('TV: celular no bolso continua ligado, mas depois de 15 s conta como quem caiu; volta com a tela', () => {
+  const { ouviu, ligar } = tvComCelular();
+  const c = ligar();
+  pings(c, 12000, true);
+  assert.deepEqual(ouviu, ['ola']);
+  pings(c, 9000, true);
+  assert.deepEqual(ouviu, ['ola', 'saiu']);
+  pings(c, 30000, true);
+  assert.deepEqual(ouviu, ['ola', 'saiu'], 'avisa uma vez só');
+  c.emit('data', { t: 'ping' });
+  assert.deepEqual(ouviu, ['ola', 'saiu', 'voltou']);
+  assert.equal(c.fechada, false);
+});
+
+test('TV: olhar outro app por pouco tempo não conta como queda', () => {
+  const { ouviu, ligar } = tvComCelular();
+  const c = ligar();
+  for (let i = 0; i < 4; i += 1) { pings(c, 9000, true); pings(c, 3000, false); }
+  assert.deepEqual(ouviu, ['ola']);
+});
+
+test('TV: a tela voltou, mas a partida já não conhece o celular → fecha para ele entrar de novo', () => {
+  const { ligar } = tvComCelular({ voltar: () => false });
+  const c = ligar();
+  pings(c, 21000, true);
+  c.emit('data', { t: 'ping' });
+  assert.equal(c.fechada, true);
+});
+
+test('TV: quem dirige tirou → avisa o celular e fecha, sem contar como queda', () => {
+  const { ouviu, ligar } = tvComCelular();
+  const c = ligar();
+  sala.tirar('x');
+  assert.deepEqual(c.enviados.at(-1), { t: 'tirado' });
+  mock.timers.tick(600);
+  assert.equal(c.fechada, true);
+  assert.deepEqual(ouviu, ['ola']);
+});
+
+test('TV: quem foi tirado só entra de novo se pedir para voltar', () => {
+  const { ouviu, ligar } = tvComCelular({ ola: (voltar) => (voltar ? true : 'tirado') });
+  const c = ligar();
+  assert.deepEqual(c.enviados, [{ t: 'tirado' }]);
+  mock.timers.tick(600);
+  assert.equal(c.fechada, true);
+  const d = ligar({ voltar: true });
+  assert.equal(d.enviados.length, 0);
+  assert.deepEqual(ouviu, ['ola', 'ola-voltar']);
+});
+
+test('celular: foi tirado → para de tentar sozinho, e "Voltar para a partida" entra de novo', () => {
+  const status = celular();
+  peers[0].abrir();
+  const c = peers[0].conexoes[0];
+  c.abrir();
+  assert.equal(c.enviados[0].voltar, undefined);
+  c.emit('data', { t: 'tirado' });
+  c.close();
+  mock.timers.tick(60000);
+  assert.equal(status.at(-1), 'tirado');
+  assert.equal(peers[0].conexoes.length, 1);
+  controle.voltar();
+  if (!peers.at(-1).open) peers.at(-1).abrir();
+  const d = peers.at(-1).conexoes.at(-1);
+  assert.notEqual(d, c);
+  d.abrir();
+  assert.equal(d.enviados[0].voltar, true);
+  assert.equal(status.at(-1), 'conectado');
+});
+
+test('celular: o ping conta para a TV se o jogo está na tela', () => {
+  celular();
+  peers[0].abrir();
+  const c = peers[0].conexoes[0];
+  c.abrir();
+  mock.timers.tick(3000);
+  assert.deepEqual(c.enviados.at(-1), { t: 'ping' });
+  document.visibilityState = 'hidden';
+  mock.timers.tick(3000);
+  assert.deepEqual(c.enviados.at(-1), { t: 'ping', oculto: true });
+});

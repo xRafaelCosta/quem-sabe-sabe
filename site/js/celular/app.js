@@ -16,6 +16,7 @@ import {
 import { coresQuadro, LogoQuadro } from '../comum/quadros.js';
 import { LIMITES } from '../core/conteudo.js';
 import { MenuPartida, PartidaEscolhida, folhaAcabouDeFechar } from './menu.js';
+import { FolhaJogadores } from './jogadores.js';
 import { MapaCel } from './mapa-cel.js';
 import { MapaTV } from '../tv/mapa-tv.js';
 import { geometria } from '../core/mapa.js';
@@ -248,8 +249,9 @@ function Lobby({ v }) {
         ${meu ? html`<button class="botao fino" onClick=${() => setCriando(true)}>Editar</button>` : ''}
         <button class="botao fino" onClick=${() => setTrocar(true)}>Trocar</button></div></div>
     </div>`;
-  const naSala = html`<div class="na-sala"><small>Na sala (${v.lobby.jogadores.length})</small>
-      <ul>${v.lobby.jogadores.map((j) => html`<li>${j.personagem ? html`<${Avatar} id=${j.personagem} tamanho="30px" />` : html`<span class="na-sala-vazio">?</span>`}<span>${j.nome}</span></li>`)}</ul>
+  const naSala = html`<div class="na-sala"><small>Na sala (${v.lobby.jogadores.length})
+        ${v.sala?.some((j) => !j.eu) ? html`<button type="button" class="na-sala-tirar" onClick=${v.abrirSala}>Tirar alguém</button>` : ''}</small>
+      <ul>${v.lobby.jogadores.map((j) => html`<li class=${j.caiu ? 'caiu' : ''}>${j.personagem ? html`<${Avatar} id=${j.personagem} tamanho="30px" />` : html`<span class="na-sala-vazio">?</span>`}<span>${j.nome}</span></li>`)}</ul>
     </div>`;
   const explicar = (tipo) => comoJogar(tipo, v.longe);
   const n = v.lobby.jogadores.length;
@@ -1889,6 +1891,7 @@ function Diretor({ v }) {
   if (v.fase === 'podio') {
     return html`<div class="barra-diretor"><button class="botao" onClick=${() => acao('novaPartida')}>Nova partida</button></div>`;
   }
+  const caidos = v.sala?.filter((j) => j.estado === 'caiu').length ?? 0;
   return html`<div class="barra-diretor">
     ${v.pausado
       ? html`<button class="botao" onClick=${() => acao('continuar')}>▶ Continuar</button>`
@@ -1896,6 +1899,7 @@ function Diretor({ v }) {
     <button class="botao" onClick=${() => acao('pular')}>⏭ Pular</button>
     <button class=${`botao ${confirmar ? 'perigo' : ''}`} onClick=${() => (confirmar ? acao('encerrar') : setConfirmar(true))}>
       ${confirmar ? 'Toque de novo' : '⏹ Encerrar'}</button>
+    <button class=${`botao abre-sala ${caidos ? 'tem-caido' : ''}`} aria-label=${caidos ? `Jogadores: ${caidos} sem conexão` : 'Jogadores'} title="Jogadores" onClick=${v.abrirSala}>👥${caidos ? html`<i>${caidos}</i>` : ''}</button>
   </div>`;
 }
 
@@ -1918,7 +1922,9 @@ function baixarAntes(lista = []) {
   }
 }
 
-function Jogo({ v }) {
+function Jogo({ v: vista }) {
+  const [salaAberta, setSalaAberta] = useState(false);
+  const v = { ...vista, abrirSala: () => setSalaAberta(true) };
   baixarAntes(v.baixar);
   useEffect(() => { window.scrollTo(0, 0); }, [v.fase, v.pergunta?.n]);
   let corpo;
@@ -2073,6 +2079,8 @@ function Jogo({ v }) {
       <${Diretor} v=${v} />
     </footer>
     ${v.pausado ? html`<div class="cel-pausa">Jogo pausado</div>` : ''}
+    ${salaAberta && v.sala ? html`<${FolhaJogadores} sala=${v.sala} aoFechar=${() => setSalaAberta(false)}
+      tirar=${(nome) => { vibrar(40); acao('tirar', { nome }); }} />` : ''}
   </div>`;
 }
 
@@ -2105,6 +2113,16 @@ const MENSAGENS = {
   'sem-caminho': 'Achamos a TV, mas o Wi-Fi não deixa este celular falar com ela. Desligue o Wi-Fi e use os dados móveis. Tentando de novo…',
   recusado: 'A TV recusou a entrada.',
 };
+
+/** Quem dirige tirou esta pessoa: o celular para de tentar entrar até ela querer voltar. */
+function ForaDaPartida({ aoVoltar }) {
+  return html`<div class="aviso-cel fora-partida">
+    <div class="olho">👋</div>
+    <b>Quem dirige tirou você da partida</b>
+    <p>Seus pontos ficam guardados até esta partida acabar.</p>
+    <button class="botao grande" onClick=${aoVoltar}>Voltar para a partida</button>
+  </div>`;
+}
 
 // a tela do celular não apaga no meio do jogo; o navegador solta a trava quando o
 // celular troca de app, então pede de novo na volta
@@ -2311,6 +2329,8 @@ function App({ codigoInicial }) {
       },
       aoStatus: (s, detalhe) => {
         setStatus({ s, detalhe });
+        // fora da partida a TV não manda mais nada: a tela, a voz e a música param aqui
+        if (s === 'tirado') { setVista(null); calarCelular(); musicaDaTv = null; aplicarMusica(); }
         // a TV precisa saber quem joga longe (no Rabisco, o desenho vai para o celular)
         if (s === 'conectado' && lerLonge()) acao('longe', { longe: true });
         if (s === 'conectado' && lerPc()) acao('pc', { pc: true });
@@ -2321,6 +2341,7 @@ function App({ codigoInicial }) {
   };
 
   if (!entrou) return html`<${Entrada} codigoInicial=${codigoInicial} aoEntrar=${entrar} />`;
+  if (status?.s === 'tirado') return html`<${ForaDaPartida} aoVoltar=${() => { vibrar(); setStatus({ s: 'conectando' }); rede.voltar(); }} />`;
   const faixa = status && status.s !== 'conectado'
     ? html`<div class=${`faixa-status ${status.s}`}>${status.detalhe || MENSAGENS[status.s]}
         ${status.s === 'recusado' || status.s === 'sem-sala' ? html` <button class="botao fino" onClick=${() => { sessionStorage.removeItem(CHAVE_SALA); location.assign(location.pathname); }}>Voltar</button>` : ''}</div>`
