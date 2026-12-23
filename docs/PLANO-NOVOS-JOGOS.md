@@ -88,8 +88,7 @@ Regras do código: `site/js/core/times.js` e `partida.js` (iniciarTimes até rev
 
 ## 7. Jogo da Memória (rodada)
 
-Pedido pelo Rafa, aprovado e publicado em 23/12/2026 (com os desenhos). As fotos reais, na próxima versão, ainda
-esperam a aprovação dele.
+Pedido pelo Rafa, aprovado e publicado em 23/12/2026: primeiro com os desenhos e, no mesmo dia, com as fotos reais.
 
 Pedido: mostrar uma imagem por 5 s, depois fazer uma pergunta sobre ela com alternativas; a mesma
 imagem pode voltar com perguntas diferentes.
@@ -98,7 +97,7 @@ Regras: 6 perguntas por rodada (2 a 15), 15 s para responder, pontos
 da múltipla escolha; a cada 6 perguntas são 4 imagens, e 2 delas voltam com uma pergunta mais difícil, nunca
 em seguida; a imagem volta na revelação com a resposta marcada; entra no sorteio das partidas prontas.
 
-**Fotos reais** (escolha do Rafa em 23/12/2026: "Desenhos e fotos juntos"; programado, falta aprovar e publicar):
+**Fotos reais** (escolha do Rafa em 23/12/2026: "Desenhos e fotos juntos"; fotos, perguntas e mistura aprovadas por ele no mesmo dia):
 23 fotos livres que o jogo já tinha no Onde Fica Isso? e 186 perguntas, escritas e conferidas olhando cada foto.
 O crédito aparece na TV e no celular de quem está longe. Em cada rodada, metade das imagens é desenho e metade
 é foto, alternadas. O nome do lugar não aparece, porque a mesma foto pode sair no Onde Fica Isso?.
