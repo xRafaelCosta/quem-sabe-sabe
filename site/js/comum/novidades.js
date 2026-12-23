@@ -10,7 +10,7 @@ export const NOVIDADES = [
       {
         titulo: '✨ Novidades',
         itens: [
-          'Jogo da Memória: a TV mostra uma imagem por 5 segundos, ela some e vem uma pergunta sobre o que estava lá. A mesma imagem pode voltar com outra pergunta, então decore tudo! No Estou longe, a imagem aparece no seu celular',
+          'Jogo da Memória: decore a imagem em 5 segundos e responda o que estava lá',
         ],
       },
     ],
