@@ -4,7 +4,7 @@
 import { frasesParaVoz } from '../core/leitura.js';
 
 let ctx = null;
-let volumeBase = 0.16; // volume da música (o celular de quem joga longe usa um mais baixo)
+let volumeBase = 0.16; // volume da música (o celular usa um mais baixo)
 let mestre;
 let canalMusica;
 let canalEfeitos;
@@ -25,7 +25,7 @@ export function iniciarAudio() {
   iniciarEfeitos();
 }
 
-/** Só o som dos efeitos (sem a voz do sistema): é o que o celular de quem joga longe usa. */
+/** Só o som dos efeitos (sem a voz do sistema): é o que o celular usa. */
 export function iniciarEfeitos() {
   if (ctx) { ctx.resume(); return; }
   const AC = window.AudioContext || window.webkitAudioContext;
@@ -412,7 +412,7 @@ function varrida(t, dur, de, ate, vol) {
   s.stop(t + dur + 0.1);
 }
 
-// quem quiser saber de cada efeito que toca (a TV repassa aos celulares de quem está longe)
+// quem quiser saber de cada efeito que toca (a TV repassa aos celulares com o som ligado)
 let ouvinteEfeito = null;
 export function ouvirEfeitos(fn) { ouvinteEfeito = fn; }
 
@@ -529,7 +529,7 @@ function agendarPasso(m, passo, t, dur) {
   }
 }
 
-// quem quiser saber da música que muda (a TV repassa aos celulares de quem está longe)
+// quem quiser saber da música que muda (a TV repassa aos celulares com o som ligado)
 let ouvinteMusica = null;
 export function ouvirMusica(fn) { ouvinteMusica = fn; }
 export const musicaAtual = () => tocando ?? null;

@@ -1604,67 +1604,79 @@ body.modo-celular {
   opacity: .25;
 }
 
-/* criar o próprio personagem */
-
-.criar-convite, .criar-guardado {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 10px 12px;
-  border-radius: 16px;
-  background: rgba(255,210,63,.14);
-  border: 2px dashed var(--ouro);
-  text-align: left;
+.caminhos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
 }
 
-.criar-guardado {
-  border-style: solid;
-  background: rgba(0,0,0,.25);
-}
-
-.criar-guardado b {
-  flex: 1;
+.caminhos button {
   min-width: 0;
-  font-size: 17px;
-  overflow-wrap: anywhere;
+  min-height: 132px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  padding: 12px 6px 10px;
+  border: 2px solid var(--ouro);
+  border-radius: 18px;
+  background: rgba(255,210,63,.14);
+  text-align: center;
+  line-height: 1.2;
 }
 
-.criar-guardado .botao {
-  padding: 10px 14px;
+.caminhos button:active {
+  background: rgba(255,210,63,.3);
+}
+
+.caminhos b {
   font-size: 16px;
 }
 
-.criar-convite i {
-  flex: none;
-  width: 46px;
-  height: 46px;
+.caminhos small {
+  max-width: 100%;
+  font-size: 13px;
+  opacity: .8;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.caminhos i {
+  width: 58px;
+  height: 58px;
   display: grid;
   place-items: center;
   border-radius: 50%;
   background: var(--ouro);
   color: #3a2400;
   font-style: normal;
-  font-size: 30px;
+  font-size: 36px;
   font-weight: 900;
   line-height: 1;
 }
 
-.criar-convite span {
+.caminho-rostos {
   display: flex;
-  flex-direction: column;
-  gap: 2px;
+  margin: auto 0 6px;
 }
 
-.criar-convite small {
-  opacity: .8;
+.caminho-rostos .avatar + .avatar {
+  margin-left: -14px;
 }
 
-.ou-pronto {
-  margin: 12px 0 8px;
-  font-size: 15px;
-  opacity: .8;
+.escolher > .botao {
+  margin-top: 10px;
 }
+
+.prontos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+  gap: 10px 4px;
+}
+
+/* criar o próprio personagem */
 
 /* o editor ocupa a tela toda e não rola: só a grade de opções rola por dentro, se precisar */
 
@@ -3730,7 +3742,7 @@ body.criando {
   text-align: center;
 }
 
-/* ------------------------------------------------------------ longe da TV (celular) */
+/* ------------------------------------------------------------ o jogo inteiro no celular */
 
 .lobby-longe {
   margin: 0;
@@ -3744,7 +3756,7 @@ body.criando {
   color: var(--ouro);
 }
 
-.onde-estou {
+.som-e-convite {
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -3753,17 +3765,17 @@ body.criando {
   padding: 12px;
 }
 
-.onde-estou .segmentos {
+.som-e-convite .segmentos {
   grid-template-columns: 1fr 1fr;
 }
 
-.onde-estou small {
+.som-e-convite small {
   text-align: center;
   opacity: .8;
   font-size: 14px;
 }
 
-.onde-estou .aviso-link {
+.som-e-convite .aviso-link {
   opacity: 1;
   color: var(--ouro);
   word-break: break-all;
@@ -4193,7 +4205,7 @@ body.criando {
   width: 100%;
 }
 
-/* ---- quem joga só pelo celular (longe da TV) ---- */
+/* ---- a fala do Zé e as reações no celular ---- */
 
 .fala-ze {
   position: fixed;
@@ -4244,7 +4256,7 @@ body.criando {
   }
 }
 
-/* emotes e frases dos outros jogadores, subindo na tela de quem joga longe da TV */
+/* emotes e frases dos outros jogadores, subindo na tela do celular */
 
 .reacoes-voo {
   position: fixed;
@@ -4954,7 +4966,7 @@ body.criando {
   }
 }
 
-/* dancinha no celular de quem joga longe da TV */
+/* dancinha no celular */
 
 .danca-cel {
   position: relative;
@@ -10319,7 +10331,7 @@ body.criando {
   grid-template-columns: auto 190px 1fr auto;
 }
 
-/* aviso de espera que não ocupa meia tela: quem joga longe lê logo abaixo o que a TV mostra */
+/* aviso de espera que não ocupa meia tela: logo abaixo vem o que a TV mostra */
 
 .aviso-cel.compacto {
   flex: none;
@@ -14485,7 +14497,7 @@ body.com-folha {
   animation: none;
 }
 
-/* celular de quem joga longe */
+/* celular */
 
 .cena-cel {
   flex: 1;
@@ -15134,10 +15146,6 @@ body.com-folha {
   gap: 8px 22px;
 }
 
-.\[gap\:8px_4px\] {
-  gap: 8px 4px;
-}
-
 .\[gap\:min\(2vw\2c 8\.8px\)\] {
   gap: min(2vw, 8.8px);
 }
@@ -15164,10 +15172,6 @@ body.com-folha {
 
 .\[grid-template-columns\:minmax\(0\2c _62fr\)_minmax\(0\2c _38fr\)\] {
   grid-template-columns: minmax(0, 62fr) minmax(0, 38fr);
-}
-
-.\[grid-template-columns\:repeat\(auto-fill\2c minmax\(64px\2c 1fr\)\)\] {
-  grid-template-columns: repeat(auto-fill,minmax(64px,1fr));
 }
 
 .\[grid-template-rows\:1fr_1fr\] {

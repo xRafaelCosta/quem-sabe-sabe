@@ -38,7 +38,7 @@ let fechouEm = -1e9;
 export const folhaAcabouDeFechar = () => performance.now() - fechouEm < 450;
 
 /** Folha que sobe por cima da tela. Fecha no ✕, tocando fora ou com Esc. */
-function Folha({ rotulo, classe = '', estilo = '', aoFechar, children }) {
+export function Folha({ rotulo, classe = '', estilo = '', aoFechar, children }) {
   const fundo = useRef(null);
   useEffect(() => {
     document.body.classList.add('com-folha');
@@ -61,7 +61,7 @@ function Folha({ rotulo, classe = '', estilo = '', aoFechar, children }) {
   </div>`;
 }
 
-const Fechar = ({ aoFechar }) => html`<button type="button" class="folha-x" aria-label="Fechar" onClick=${aoFechar}>✕</button>`;
+export const Fechar = ({ aoFechar }) => html`<button type="button" class="folha-x" aria-label="Fechar" onClick=${aoFechar}>✕</button>`;
 
 /** O miolo da carta de uma rodada: ícone, nome, quantidade e os selos. */
 function MioloCarta({ r, num, dobra, faltam }) {

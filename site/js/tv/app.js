@@ -256,7 +256,7 @@ function Lobby() {
       <${QR} grande />
       <p class="lobby-instrucao">Aponte a câmera do celular para o código<br />
         ou entre em <b>${urlCurta}</b> e digite <b class="codigo">${codigo ?? '····'}</b></p>
-      <p class="lobby-longe">Tem gente longe? No celular, toque em <b>Convidar quem está longe</b>: eles jogam vendo tudo no celular.</p>
+      <p class="lobby-longe">O jogo inteiro aparece no celular. Tem gente em outro lugar? Toque em <b>Convidar quem está longe</b>, no seu celular.</p>
       ${som.estadoSom() === 'travado'
         ? html`<p class="lobby-voz travado">🔇 A TV segurou o som: aperte OK no controle</p>` : ''}
     </div>
@@ -2147,12 +2147,17 @@ function Destaque() {
   </div>`;
 }
 
-/** Emote ou frase de alguém: quem joga longe da TV vê também no celular (a TV mostra no palco). */
-function avisarLonge(quem, reacao) {
+/** Quem está conectado e acompanha pelo celular (no computador a tela da TV já está ao lado). */
+const nosCelulares = () => sala.conectados().filter((id) => { const j = partida.jogador(id); return j && !j.pc; });
+/** Os celulares com o som ligado: tocam o Zé, os efeitos e a música do jogo. */
+const comSom = () => sala.conectados().filter((id) => partida.jogador(id)?.som);
+
+/** Emote ou frase de alguém: aparece também nos celulares (a TV mostra no palco). */
+function avisarCelulares(quem, reacao) {
   const j = partida.jogador(quem);
   if (!j) return;
   const msg = { t: 'reacao', nome: j.nome, personagem: j.personagem, de: quem, ...reacao };
-  for (const id of sala.conectados()) if (partida.jogador(id)?.longe) sala.enviar(id, msg);
+  for (const id of nosCelulares()) sala.enviar(id, msg);
 }
 
 function tratarAcao(id, m) {
@@ -2178,21 +2183,31 @@ function tratarAcao(id, m) {
     case 'responder': partida.responder(id, m.valor, agora); break;
     case 'apertar': partida.apertar(id, agora); break;
     case 'pino': partida.marcarPino(id, m.valor); break;
-    case 'rabisco': partida.rabiscar(id, m.dados); break;
-    case 'trocarPalavra': partida.trocarPalavra(id); break;
-    case 'longe':
-      partida.marcarLonge(id, m.longe);
-      // quem passou a jogar longe ouve já a música que está tocando
-      if (m.longe) sala.enviar(id, { t: 'musica', nome: som.musicaAtual() });
+    case 'rabisco':
+      // só o pedaço novo vai para os celulares: o desenho inteiro, várias vezes por segundo e para
+      // a sala toda, pesaria demais na TV (ele vai completo na vista)
+      if (partida.rabiscar(id, m.dados).mudou) {
+        const msg = { t: 'desenho', acao: m.dados, geracao: partida.rabisco.geracao };
+        for (const x of nosCelulares()) if (x !== id) sala.enviar(x, msg);
+      }
       break;
+    case 'trocarPalavra': partida.trocarPalavra(id); break;
+    case 'som': {
+      const j = partida.jogador(id);
+      if (!j) break;
+      j.som = Boolean(m.ligado);
+      // quem ligou o som ouve já a música que está tocando
+      if (j.som) sala.enviar(id, { t: 'musica', nome: som.musicaAtual() });
+      break;
+    }
     // reações do palco: não mudam a partida, só a TV
     case 'reagir': {
       const r = palco.emote(id, m.emoji, infoPalco(id));
-      if (r) { som.efeito(r === 'combo' ? 'plateia' : 'pop'); avisarLonge(id, { emoji: m.emoji }); redesenhar(); }
+      if (r) { som.efeito(r === 'combo' ? 'plateia' : 'pop'); avisarCelulares(id, { emoji: m.emoji }); redesenhar(); }
       break;
     }
     case 'frase':
-      if (palco.frase(id, m.i, infoPalco(id))) { som.efeito('pop'); avisarLonge(id, { frase: m.i }); redesenhar(); }
+      if (palco.frase(id, m.i, infoPalco(id))) { som.efeito('pop'); avisarCelulares(id, { frase: m.i }); redesenhar(); }
       break;
     case 'dancar':
       if (['ranking', 'fimRodada'].includes(partida.fase) && palco.dancar(id)) redesenhar();
@@ -2213,7 +2228,7 @@ function tratarAcao(id, m) {
     // jogador no computador: passa a receber o espelho da tela da TV
     // o celular manda as perguntas que já viu em outras partidas (outra TV, outro navegador)
     case 'vistas': if (historicoTV) juntarVistas(historicoTV, (m.ids ?? []).slice(-2000)); break;
-    case 'pc': { const j = partida.jogador(id); if (j) { j.pc = Boolean(m.pc); espelhoEnviado = ''; } break; }
+    case 'pc': partida.marcarPc(id, m.pc); espelhoEnviado = ''; break;
     case 'apostar': partida.apostar(id, m.valor); break;
     case 'pausar': partida.pausar(id, agora); break;
     case 'continuar': partida.retomar(id, agora); break;
@@ -2252,7 +2267,8 @@ function retratoRegistro(situacao, agora) {
       id: j.id,
       nome: j.nome,
       aparelho: aparelhos.get(j.id) ?? '',
-      jeito: j.pc ? 'computador' : j.longe ? 'longe da TV' : 'na sala',
+      // na sala quem toca é a TV; o som ligado no celular é de quem joga de outro lugar
+      jeito: j.pc ? 'computador' : j.som ? 'longe da TV' : 'na sala',
       pontos: j.pontos,
       posicao: rank.indexOf(j) + 1 || '',
     })),
@@ -2339,13 +2355,13 @@ export async function iniciarTV(raiz) {
     aoErro: (e) => { erroRede = e; redesenhar(); },
   });
 
-  // quem joga longe da TV ouve no celular os mesmos efeitos de som que a TV toca
+  // o celular com o som ligado toca os mesmos efeitos e a mesma música que a TV
   som.ouvirEfeitos((nome) => {
-    for (const id of sala.conectados()) if (partida.jogador(id)?.longe) sala.enviar(id, { t: 'som', nome });
+    for (const id of comSom()) sala.enviar(id, { t: 'som', nome });
   });
 
   som.ouvirMusica((nome) => {
-    for (const id of sala.conectados()) if (partida.jogador(id)?.longe) sala.enviar(id, { t: 'musica', nome });
+    for (const id of comSom()) sala.enviar(id, { t: 'musica', nome });
   });
 
   raiz.innerHTML = '';
@@ -2385,8 +2401,8 @@ export async function iniciarTV(raiz) {
       som.pausarSom(pausado);
     }
     // o celular só mostra acerto e colocação quando a TV revela (não estraga o suspense)
-    // a fala do Zé vai junto: quem joga longe lê no celular o que ele diz na TV
-    // e a fala que está tocando (chave do mp3): quem joga longe ouve o Zé no celular
+    // a fala do Zé vai junto, para ler no celular o que ele diz na TV,
+    // e a chave do mp3 que está tocando, para o celular com o som ligado tocar a mesma voz
     const vz = roteiro.cena.voz;
     // o humor e a boca do Zé vão junto: no celular ele reage como na TV
     const humor = partida.pausa ? 'piscando' : roteiro.cena.humor;
@@ -2399,13 +2415,7 @@ export async function iniciarTV(raiz) {
       for (const id of sala.conectados()) sala.enviar(id, { t: 'vista', vista: { ...vistaCelular(partida, id, agora), tv } });
       redesenhar();
     } else if (partida.fase === 'respondendo') {
-      // Rabisco: o desenho novo só vai para quem joga longe da TV
       const desenhou = partida.versaoDesenho !== desenhoEnviado;
-      if (desenhou) {
-        for (const id of sala.conectados()) {
-          if (partida.jogador(id)?.longe) sala.enviar(id, { t: 'vista', vista: { ...vistaCelular(partida, id, agora), tv } });
-        }
-      }
       // redesenha só quando muda o segundo do relógio, o desenho ou (no balão, que cresce) a cada 200 ms;
       // redesenhar tudo 10 vezes por segundo travava a TV fraca
       const seg = partida.prazo == null ? null : Math.ceil((partida.prazo - agora) / 1000);

@@ -811,7 +811,7 @@
 .qe-chutes { width: min(1150px, 100%); }
 .qe-chute { grid-template-columns: auto 190px 1fr auto; }
 
-/* aviso de espera que não ocupa meia tela: quem joga longe lê logo abaixo o que a TV mostra */
+/* aviso de espera que não ocupa meia tela: logo abaixo vem o que a TV mostra */
 .aviso-cel.compacto { flex: none; min-height: 0; padding: 8px 12px; font-size: 18px; gap: 6px; }
 .aviso-cel.compacto .olho { font-size: 40px; }
 

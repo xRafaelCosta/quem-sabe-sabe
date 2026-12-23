@@ -234,7 +234,7 @@ export class Partida {
       conectado: true,
       ativo: this.fase === 'lobby',
       posicaoAntes: null,
-      longe: false,
+      pc: false,
     });
     this.ordem.push(id);
     this.mudou();
@@ -268,11 +268,11 @@ export class Partida {
     }
   }
 
-  /** O celular avisa se está longe da TV (aí recebe o desenho do Rabisco, que a TV mostra). */
-  marcarLonge(id, longe) {
+  /** Quem joga pelo computador vê a tela da TV espelhada; todos os outros veem o jogo no celular. */
+  marcarPc(id, pc) {
     const j = this.jogadores.get(id);
-    if (!j || j.longe === Boolean(longe)) return;
-    j.longe = Boolean(longe);
+    if (!j || j.pc === Boolean(pc)) return;
+    j.pc = Boolean(pc);
     this.mudou();
   }
 
@@ -402,12 +402,13 @@ export class Partida {
     const R = this.rabisco;
     if (!R || id !== R.desenhista || this.fase !== 'respondendo' || this.pausa) return { ok: false, erro: 'fora-de-hora' };
     const novo = aplicarAcao(R.tracos, acao);
-    if (novo !== R.tracos) {
+    const mudou = novo !== R.tracos;
+    if (mudou) {
       R.tracos = novo;
       if (acao?.op !== 'traco') R.geracao += 1;
       this.versaoDesenho += 1;
     }
-    return { ok: true };
+    return { ok: true, mudou };
   }
 
   /** Rabisco: o desenhista pode trocar a palavra uma vez (o desenho recomeça). */

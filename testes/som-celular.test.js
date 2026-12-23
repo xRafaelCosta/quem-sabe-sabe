@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { efeito, ouvirEfeitos, musica, ouvirMusica } from '../site/js/tv/som.js';
 
-// a TV avisa cada efeito e cada troca de música para o celular de quem joga longe
+// a TV avisa cada efeito e cada troca de música para os celulares com o som ligado
 test('efeitos: o ouvinte recebe o nome, mesmo sem áudio na TV', () => {
   const vistos = [];
   ouvirEfeitos((nome) => vistos.push(nome));

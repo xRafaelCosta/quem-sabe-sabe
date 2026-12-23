@@ -4,6 +4,21 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-23j',
+    titulo: 'O jogo inteiro na tela do celular',
+    secoes: [
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Agora dá para jogar olhando só para o celular: perguntas, respostas, imagens, desenhos, falas do Zé e placar aparecem sempre nele, mesmo para quem está na frente da TV',
+          'Não precisa mais escolher entre "Estou vendo a TV" e "Estou longe"',
+          'Entrada mais limpa: escolha um personagem pronto ou crie o seu em dois botões, sem a lista inteira na tela',
+          'Som no celular: na sala, ele começa desligado e só a TV toca. Quem entra pelo convite de longe começa ouvindo o Zé, os efeitos e a música. O botão 🔊 liga e desliga quando quiser',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23i',
     titulo: 'Fotos reais no Jogo da Memória',
     secoes: [

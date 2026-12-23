@@ -65,7 +65,7 @@ test('placar secreto: o celular não recebe pontos, posição nem placar', () =>
   assert.equal(antes.secreto, false);
   assert.ok(antes.eu.pontos > 0);
   assert.equal(antes.eu.posicao, 1);
-  assert.ok(antes.placar.length, 'quem está longe vê o placar no fim da 1ª rodada');
+  assert.ok(antes.placar.length, 'o celular mostra o placar no fim da 1ª rodada');
   p.avancar();
   p.avancar();
   jogarRodada(p);
