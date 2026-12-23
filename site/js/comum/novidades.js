@@ -4,6 +4,21 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-23j',
+    titulo: 'Respostas sem sobreposição no celular',
+    secoes: [
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Lorota: no celular, as respostas não ficam mais umas por cima das outras, mesmo com a sala cheia e textos compridos',
+          'O mesmo acerto em Quem é Mais Provável?, Ladrão de Pontos, Vem pro X1 e nas perguntas de colocar em ordem, com o celular em pé ou deitado',
+          'Berlinda, Mão na Campainha e Duelo Surpresa: quem só acompanha a pergunta vê as alternativas mais para cima na tela',
+          'Duelo Surpresa e Derruba o Líder: a faixa que explica o mini-game não aparece mais vazia no celular',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23i',
     titulo: 'Fotos reais no Jogo da Memória',
     secoes: [

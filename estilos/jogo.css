@@ -688,7 +688,7 @@ body.criando { overflow: hidden; }
 /* Mão na Campainha */
 .campainha-cel { flex: none; align-self: center; width: min(64vw, 31vh); aspect-ratio: 1; margin: 2px 0 12px; border: 0; border-radius: 50%; color: #fff;
   background: radial-gradient(circle at 38% 30%, #ffd08a, #ff9f1c 40%, #c25e00); box-shadow: 0 14px 0 #7a3a00, 0 20px 40px rgba(0,0,0,.45), inset 0 -10px 0 rgba(0,0,0,.18);
-  font-family: var(--fonte-forte); font-size: min(11vw, 48.4px); text-shadow: 0 4px 0 rgba(0,0,0,.3); animation: campainha-chama 1.1s ease-in-out infinite; }
+  font-family: var(--fonte-forte); font-size: min(11vw, 5.4vh, 48.4px); text-shadow: 0 4px 0 rgba(0,0,0,.3); animation: campainha-chama 1.1s ease-in-out infinite; }
 .campainha-cel:active { transform: translateY(10px); box-shadow: 0 4px 0 #7a3a00, 0 8px 20px rgba(0,0,0,.45); animation: none; }
 @keyframes campainha-chama { 50% { box-shadow: 0 14px 0 #7a3a00, 0 20px 40px rgba(0,0,0,.45), 0 0 0 14px rgba(255,159,28,.25); } }
 .campainha-vez { text-align: center; font-size: 18px; margin: 0; }
