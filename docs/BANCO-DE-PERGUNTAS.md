@@ -140,7 +140,9 @@ resolve; difícil = precisa de cena.
 **cena** (Jogo da Memória) — `cena` (nome da imagem em `site/img/memoria/`), `pergunta`,
 `alternativas` (4) e `correta` como na múltipla, e `marcas`: os retângulos (`[x, y, largura, altura]`,
 em % da imagem) que recebem o anel na revelação. Cada imagem tem pelo menos 8 perguntas. **Não se escreve à
-mão**: sai de `ferramentas/gerar-cenas.mjs` junto com a imagem, para a resposta sempre bater com o desenho.
+mão**: os desenhos (`cena-gerais.json`) saem de `ferramentas/gerar-cenas.mjs` junto com a imagem, para a resposta
+sempre bater com o desenho; as fotos (`cena-brasil.json` e `cena-mundo.json`) saem de `ferramentas/cenas/fotos.json`
+por `ferramentas/gerar-fotos-memoria.py` e levam também `foto`: `{autor, licenca}`, o crédito que aparece na tela.
 
 ```json
 {"id":"me-gerais-001","tipo":"cena","categoria":"gerais","dificuldade":"facil","cena":"sala-1",

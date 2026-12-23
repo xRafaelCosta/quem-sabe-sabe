@@ -113,12 +113,22 @@ crédito "Foto: autor · licença · Wikimedia Commons"; a lista completa fica e
 
 ### Imagens do Jogo da Memória
 
-São **42 imagens** (14 cenários, 3 versões de cada) e **515 perguntas**, todas criadas para o jogo por
+São 42 desenhos e 23 fotos reais. Em cada rodada elas se alternam, metade de cada, começando por um dos dois
+no sorteio, e nunca saem duas versões do mesmo lugar.
+
+**Desenhos**: 42 imagens (14 cenários, 3 versões de cada) e 515 perguntas, todas criadas para o jogo por
 `ferramentas/gerar-cenas.mjs`: ele sorteia os objetos, as cores e as quantidades de cada cenário,
 desenha a imagem e escreve as perguntas a partir do que desenhou, então a resposta sempre bate com a
 imagem. Ficam em `site/img/memoria/` (WebP grande para a TV e pequeno para o celular). Os
 desenhos prontos são do Fluent Emoji, da Microsoft (licença MIT; ver `docs/CREDITOS-IMAGENS.md`). Rodar o gerador
 de novo pode mudar textos de perguntas: nesse caso, apagar os áudios `me-gerais-*` e gravar outra vez.
+
+**Fotos reais**: 23 fotos livres do Onde Fica Isso?, recortadas em 16:9, com 186 perguntas escritas e conferidas
+olhando cada foto. A lista, o recorte e as perguntas ficam em `ferramentas/cenas/fotos.json`; quem gera as imagens,
+o banco (`cena-brasil.json` e `cena-mundo.json`) e os créditos é `ferramentas/gerar-fotos-memoria.py`. A opção
+`--conferir pasta` grava cada foto com as respostas marcadas, para conferir a olho. O crédito (autor e licença)
+aparece no canto da foto, na TV e no celular de quem joga longe. Mudou o texto de uma pergunta, ou a ordem delas:
+apagar os áudios `me-brasil-*` e `me-mundo-*` afetados e gravar outra vez.
 
 ### Mini-games (surpresas dentro das rodadas)
 

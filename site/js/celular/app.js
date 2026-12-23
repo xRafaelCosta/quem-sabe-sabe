@@ -402,10 +402,10 @@ function Memorizar({ v }) {
 
 /** Jogo da Memória: a hora de olhar. Quem está longe vê a imagem aqui; os outros, na TV. */
 function OlharImagem({ v }) {
-  const { etapa, resta, repetida, src } = v.pergunta.imagem;
+  const { etapa, resta, repetida, src, credito } = v.pergunta.imagem;
   const mostrando = etapa === 'mostrando';
   if (mostrando && v.longe && !v.pausado) {
-    return html`<div class="cena-cel"><p>Decore a imagem! <b>${resta}</b></p><${ImagemCel} src=${src} key=${v.pergunta.n} /></div>`;
+    return html`<div class="cena-cel"><p>Decore a imagem! <b>${resta}</b></p><${ImagemCel} src=${src} credito=${credito} key=${v.pergunta.n} /></div>`;
   }
   return html`<div class="aviso-cel olhe">
     <small>Pergunta ${v.rodada?.pergunta} de ${v.rodada?.perguntas}</small>
@@ -417,12 +417,13 @@ function OlharImagem({ v }) {
 }
 
 /** A imagem do Jogo da Memória no celular; na revelação, com a resposta destacada. */
-function ImagemCel({ src, marcas = [], estavam = false }) {
+function ImagemCel({ src, marcas = [], estavam = false, credito = null }) {
   const [erro, setErro] = useState(false);
   if (!src) return null;
   if (erro) return html`<div class="cena-quadro cena-erro">🖼️ A imagem não carregou</div>`;
   return html`<div class="cena-quadro"><img src=${src} alt="" onError=${() => setErro(true)} />
-    ${marcas.map(([x, y, w, h]) => html`<i class=${`cena-marca ${estavam ? 'estava' : ''}`} style=${`left:${x}%;top:${y}%;width:${w}%;height:${h}%`}></i>`)}</div>`;
+    ${marcas.map(([x, y, w, h]) => html`<i class=${`cena-marca ${estavam ? 'estava' : ''}`} style=${`left:${x}%;top:${y}%;width:${w}%;height:${h}%`}></i>`)}
+    ${credito ? html`<small class="cena-credito">${credito}</small>` : ''}</div>`;
 }
 
 /** Placar inteiro, em ordem, com você em destaque. */
@@ -1803,7 +1804,7 @@ function Resultado({ v }) {
     <div class="[font-size:19px]">${linha}</div>
     ${v.longe && v.pergunta?.texto && !r.bomba ? html`<p class="[margin:0] [font-size:15px] [opacity:.8]">${v.pergunta.texto}</p>` : ''}
     ${v.longe && r.extra ? html`<p class="[margin:0] [font-size:16px] [background:rgba(0,0,0,.25)] [border-radius:12px] [padding:8px_12px]">${r.extra}</p>` : ''}
-  </div>${r.cena ? html`<${ImagemCel} src=${r.cena.src} marcas=${r.cena.marcas} estavam=${/NÃO/.test(v.pergunta?.texto ?? '')} />` : ''}${r.mapa ? html`<${MapaResultadoCel} mapa=${r.mapa} />` : ''}${v.longe ? html`<${RespostasDeTodos} r=${r} />` : ''}`;
+  </div>${r.cena ? html`<${ImagemCel} src=${r.cena.src} marcas=${r.cena.marcas} credito=${r.cena.credito} estavam=${/NÃO/.test(v.pergunta?.texto ?? '')} />` : ''}${r.mapa ? html`<${MapaResultadoCel} mapa=${r.mapa} />` : ''}${v.longe ? html`<${RespostasDeTodos} r=${r} />` : ''}`;
 }
 
 /** Emotes e frases prontas que aparecem saindo do seu personagem na TV. */

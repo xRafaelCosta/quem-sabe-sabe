@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { Partida } from '../site/js/core/partida.js';
 import { criarRng } from '../site/js/core/aleatorio.js';
-import { vistaCelular } from '../site/js/core/vista.js';
+import { vistaCelular, creditoFoto } from '../site/js/core/vista.js';
 import { trechosDaPergunta } from '../site/js/core/leitura.js';
 import { configDoPacote, sortearRodadas, qtdPadrao, tempoRespostaMs, TEMPO_IMAGEM } from '../site/js/core/config.js';
 import { RODADAS } from '../site/js/core/conteudo.js';
@@ -13,7 +13,10 @@ import { montarRodadas } from '../site/js/core/selecao.js';
 import { FALAS } from '../site/js/tv/falas.js';
 
 const raiz = new URL('../site/', import.meta.url);
-const CENAS = JSON.parse(readFileSync(new URL('dados/perguntas/cena-gerais.json', raiz), 'utf8'));
+const cenasDe = (c) => JSON.parse(readFileSync(new URL(`dados/perguntas/cena-${c}.json`, raiz), 'utf8'));
+const DESENHOS = cenasDe('gerais');
+const FOTOS = [...cenasDe('brasil'), ...cenasDe('mundo')];
+const CENAS = [...DESENHOS, ...FOTOS];
 const MULTIPLAS = Array.from({ length: 12 }, (_, i) => ({
   id: `mc-brasil-${i}`, tipo: 'multipla', categoria: 'brasil', dificuldade: 'facil', pergunta: `P ${i}?`, alternativas: ['a', 'b', 'c', 'd'], correta: 1,
 }));
@@ -68,8 +71,42 @@ test('rodada: a imagem repete com outra pergunta, sem repetir pergunta na partid
   }
 });
 
+test('metade das imagens é desenho e metade é foto, misturadas; se só há um tipo, a rodada sai inteira', () => {
+  const rodada = (n, banco, s) => montarRodadas({ rodadas: [{ tipo: 'jogodamemoria', perguntas: n }], categorias: ['esportes'] }, banco, new Set(), criarRng(s), 4).rodadas[0].perguntas;
+  const comecos = new Set();
+  for (let s = 1; s <= 30; s += 1) {
+    for (const n of [2, 6, 15]) {
+      const vistas = new Map(rodada(n, CENAS, s).map((q) => [q.cena, Boolean(q.foto)]));
+      const ordem = [...vistas.values()];
+      assert.equal(ordem.length, imagensNaRodada(n));
+      assert.ok(ordem.every((foto, i) => !i || foto !== ordem[i - 1]), `alternadas: ${ordem}`);
+      comecos.add(ordem[0]);
+    }
+  }
+  assert.equal(comecos.size, 2, 'ora começa por foto, ora por desenho');
+  for (const banco of [DESENHOS, FOTOS]) assert.equal(rodada(6, banco, 1).length, 6);
+});
+
+test('o crédito da foto aparece para quem está longe, com a imagem e na revelação; desenho não tem', () => {
+  const vistos = new Set();
+  const p = partidaCom([{ tipo: 'jogodamemoria', perguntas: 6 }], { longe: ['b'] });
+  for (let i = 0; i < 6; i += 1) {
+    const q = p.pergunta;
+    const credito = q.foto ? `Foto: ${q.foto.autor} · ${q.foto.licenca} · Wikimedia Commons` : null;
+    vistos.add(Boolean(q.foto));
+    p.mostrarImagem();
+    assert.equal(vistaCelular(p, 'b', 0).pergunta.imagem.credito, credito);
+    p.esconderImagem();
+    p.abrirRespostas(0);
+    for (const id of ['a', 'b', 'c']) p.responder(id, 0, 1000);
+    assert.equal(vistaCelular(p, 'b').resultado.cena.credito, credito);
+    if (i < 5) while (p.fase !== 'lendo') p.avancar();
+  }
+  assert.equal(vistos.size, 2);
+});
+
 test('o histórico evita perguntas e imagens já vistas', () => {
-  const vistas = new Set(CENAS.filter((q) => !/^(praia|mar|festa|rua|natal)-1$/.test(q.cena)).map((q) => q.id));
+  const vistas = new Set(CENAS.filter((q) => !/^(praia|mar|festa|avenida|canal|porto)-1$/.test(q.cena)).map((q) => q.id));
   const { rodadas } = montarRodadas({ rodadas: [{ tipo: 'jogodamemoria', perguntas: 6 }], categorias: ['gerais'] }, CENAS, vistas, criarRng(3), 4);
   assert.ok(rodadas[0].perguntas.every((q) => !vistas.has(q.id)));
 });
@@ -121,7 +158,7 @@ test('pontos como na múltipla escolha, 15 segundos; na revelação a imagem vol
   const r = p.resultado.porJogador;
   assert.ok(r.a.pontos > r.b.pontos && r.b.pontos >= 500);
   assert.equal(r.c.pontos, 0);
-  assert.deepEqual(vistaCelular(p, 'b').resultado.cena, { src: imagemDaCena(q).cel, marcas: q.marcas });
+  assert.deepEqual(vistaCelular(p, 'b').resultado.cena, { src: imagemDaCena(q).cel, marcas: q.marcas, credito: q.foto ? creditoFoto(q.foto) : null });
   assert.equal(vistaCelular(p, 'a').resultado.cena, undefined);
   // próxima pergunta: tudo escondido de novo
   while (p.fase !== 'lendo') p.avancar();
@@ -157,12 +194,13 @@ test('voz: grava a pergunta e a resposta com a letra', () => {
   ]);
 });
 
-test('banco: cada imagem existe nos dois tamanhos e tem pelo menos 10 perguntas diferentes', () => {
+test('banco: cada imagem existe nos dois tamanhos e tem perguntas de sobra (10 nos desenhos, 8 nas fotos)', () => {
   const porCena = Map.groupBy ? Map.groupBy(CENAS, (q) => q.cena) : CENAS.reduce((m, q) => m.set(q.cena, [...(m.get(q.cena) ?? []), q]), new Map());
-  assert.ok(porCena.size >= 42);
+  assert.ok(porCena.size >= 65);
+  for (const q of CENAS) assert.equal(Boolean(q.foto), q.categoria !== 'gerais', `${q.id}: só as fotos levam crédito`);
   assert.equal(new Set(CENAS.map((q) => q.id)).size, CENAS.length);
   for (const [cena, qs] of porCena) {
-    assert.ok(qs.length >= 10, `${cena}: ${qs.length}`);
+    assert.ok(qs.length >= (qs[0].foto ? 8 : 10), `${cena}: ${qs.length}`);
     assert.equal(new Set(qs.map((q) => q.pergunta)).size, qs.length, cena);
     for (const src of Object.values(imagemDaCena(qs[0]))) assert.ok(existsSync(new URL(src, raiz)), src);
   }

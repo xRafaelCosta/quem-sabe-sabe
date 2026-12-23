@@ -4,6 +4,24 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-23i',
+    titulo: 'Fotos reais no Jogo da Memória',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Jogo da Memória: agora também tem fotos reais do Brasil e do mundo, misturadas com os desenhos',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Na TV, as respostas compridas não ficam mais espremidas nem passam por cima dos jogadores',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23h',
     titulo: 'Time contra Time, Jogo da Memória, votação no X1 e menu novo',
     secoes: [
