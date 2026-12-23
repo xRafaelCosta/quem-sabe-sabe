@@ -35,7 +35,8 @@ cenário ou apresentador real**: tudo é original.
   celular mostra o que a TV mostra: pergunta, alternativas no próprio botão, sequência da
   memória, pistas do duelo, resposta certa com a curiosidade, placar e pódio. Dá para trocar
   a qualquer hora pelo botão 📺/📱 no topo. A conexão passa pela internet (PeerJS, com
-  servidor de retransmissão quando a rede bloqueia a ligação direta).
+  servidor de retransmissão quando a rede bloqueia a ligação direta, se ele estiver ligado:
+  ver `ferramentas/registro-partidas.gs`).
 - Ponto = acerto + **velocidade**. O cronômetro começa **depois que o apresentador termina
   de ler**.
 - Na revelação, a TV mostra **o que cada jogador respondeu** ao lado da resposta certa.

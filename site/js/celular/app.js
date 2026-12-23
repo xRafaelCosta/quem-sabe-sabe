@@ -2100,6 +2100,8 @@ function TelaEspelho({ estado }) {
 const MENSAGENS = {
   conectando: 'Conectando na TV…',
   'sem-sala': 'Sala não encontrada. Confira o código na TV.',
+  'sem-servidor': 'Este celular não alcançou o servidor do jogo. Confira a internet ou troque o Wi-Fi pelos dados móveis. Tentando de novo…',
+  'sem-caminho': 'Achamos a TV, mas o Wi-Fi não deixa este celular falar com ela. Desligue o Wi-Fi e use os dados móveis. Tentando de novo…',
   recusado: 'A TV recusou a entrada.',
 };
 

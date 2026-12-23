@@ -3,10 +3,12 @@
 //   celular → TV: {t:'ola', id, nome, aparelho} na conexão; depois {t:'acao', acao, ...dados}; {t:'ping'}
 //   TV → celular: {t:'vista', vista}; {t:'pong'}; {t:'recusado', motivo}
 /* global Peer */
+import { configRede, prepararRede } from './ice.js';
 
 export const PREFIXO_SALA = 'qss-';
 const LETRAS = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
 const SILENCIO_MAX_MS = 9000;
+const RENOVAR_REDE_MS = 6 * 3600 * 1000; // a senha da retransmissão vence
 
 function gerarCodigo() {
   let s = '';
@@ -23,20 +25,20 @@ export function abrirSala(h) {
   let peer = null;
   let codigo = null;
   let tentativas = 0;
+  let abriu = false; // o código já está na tela: não pode mais mudar
 
   function iniciar() {
-    codigo = gerarCodigo();
-    peer = new Peer(PREFIXO_SALA + codigo, { debug: 0 });
-    peer.on('open', () => { tentativas = 0; h.aoAbrir(codigo); });
-    peer.on('connection', receber);
-    peer.on('disconnected', () => { if (!peer.destroyed) setTimeout(() => peer.reconnect(), 1500); });
-    peer.on('error', (e) => {
-      if (e.type === 'unavailable-id' && tentativas < 5) { tentativas += 1; peer.destroy(); iniciar(); return; }
+    if (!abriu) codigo = gerarCodigo();
+    const p = new Peer(PREFIXO_SALA + codigo, { debug: 0, config: configRede });
+    peer = p;
+    p.on('open', () => { tentativas = 0; abriu = true; h.aoAbrir(codigo); });
+    p.on('connection', receber);
+    // o PeerJS avisa 'disconnected' em toda queda do servidor, até nas de erro
+    p.on('disconnected', () => setTimeout(() => { if (!p.destroyed && p.disconnected) p.reconnect(); }, 1500));
+    p.on('error', (e) => {
+      if (e.type === 'unavailable-id' && !abriu && tentativas < 5) { tentativas += 1; peer.destroy(); iniciar(); return; }
       if (e.type === 'peer-unavailable') return;
       h.aoErro(e.type || String(e));
-      if (['network', 'server-error', 'socket-error', 'socket-closed'].includes(e.type)) {
-        setTimeout(() => { if (!peer.destroyed && peer.disconnected) peer.reconnect(); }, 3000);
-      }
     });
   }
 
@@ -78,6 +80,8 @@ export function abrirSala(h) {
     }
   }, 2000);
 
+  prepararRede();
+  const renovar = setInterval(prepararRede, RENOVAR_REDE_MS);
   iniciar();
 
   return {
@@ -87,6 +91,6 @@ export function abrirSala(h) {
       const c = conexoes.get(id);
       if (c && c.conn.open) { try { c.conn.send(msg); } catch { /* conexão caindo */ } }
     },
-    fechar() { clearInterval(vigia); if (peer) peer.destroy(); },
+    fechar() { clearInterval(vigia); clearInterval(renovar); if (peer) peer.destroy(); },
   };
 }

@@ -41,6 +41,8 @@ export const NOVIDADES = [
           'Celular deitado: os botões dos mini-games relâmpago e do Genius cabem inteiros na tela',
           'Estou longe: em celular pequeno e com a sala cheia, as alternativas não ficam mais uma em cima da outra',
           'Fuja da Maioria e Code BOOM: o Zé agora diz os pontos certos',
+          'Quando o Wi-Fi não deixa o celular falar com a TV, o celular agora explica o motivo e o que fazer',
+          'Uma queda rápida da internet não troca mais o código da sala nem derruba quem já estava jogando',
         ],
       },
     ],
