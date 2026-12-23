@@ -1698,7 +1698,7 @@ export class Partida {
   iniciarBoom() {
     const ids = this.ativos().filter((id) => this.jogadores.get(id).conectado);
     this.boom = {
-      ids, codigos: {}, vivos: ids.slice(), fila: [], alvo: null, turno: 0,
+      ids, codigos: {}, escolhaFechada: false, vivos: ids.slice(), fila: [], alvo: null, turno: 0,
       maxTurnos: this.rodada.turnos ?? 6, chutes: {}, atuais: {}, destruidos: [], sobreviventes: null,
     };
     for (const id of ids) this.boom.chutes[id] = [];
@@ -1709,7 +1709,8 @@ export class Partida {
   }
 
   abrirCodigos(agora) {
-    if (this.fase !== 'escolhendoCodigo' || this.prazo != null || this.todosEscolheramBoom()) return false;
+    if (this.fase !== 'escolhendoCodigo' || this.prazo != null) return false;
+    if (this.todosEscolheramBoom()) { this.boom.escolhaFechada = true; return false; }
     this.duracao = segundosMs(TEMPO_CODIGO_BOOM, this.config.tempo);
     this.prazo = agora + this.duracao;
     this.mudou();
@@ -1729,7 +1730,7 @@ export class Partida {
     const c = codigoValido(codigo);
     if (!c) return { ok: false, erro: 'invalido' };
     b.codigos[id] = c;
-    if (this.todosEscolheramBoom()) { this.prazo = null; this.duracao = null; }
+    if (this.todosEscolheramBoom()) { b.escolhaFechada = true; this.prazo = null; this.duracao = null; }
     this.mudou();
     return { ok: true };
   }
@@ -3368,7 +3369,8 @@ export class Partida {
         this.carregar(this.rodada.perguntas[this.perguntaIdx]);
         break;
       case 'escolhendoCodigo':
-        if (!this.todosEscolheramBoom()) return false;
+        // depois de fechada, quem estava fora e voltou nesse instante também ganha um código sorteado
+        if (!this.boom.escolhaFechada && !this.todosEscolheramBoom()) return false;
         this.sortearCodigosQueFaltam();
         this.proximoAlvoBoom();
         break;

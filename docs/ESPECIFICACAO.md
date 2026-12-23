@@ -19,6 +19,19 @@ cenário ou apresentador real**: tudo é original.
 - Até **16 jogadores**.
 - O **1º celular a entrar é o diretor**: configura, inicia, pausa e pula. Se ele cair, o
   próximo assume.
+- **Quem cai ou sai (23/12/2026):** em **5 s** (`GRACA_MS`) o jogo para de esperar por quem caiu e em
+  **30 s** (`SAIR_MS`) a pessoa **sai da partida**: some do placar, do pódio, dos sorteios e das listas.
+  Os pontos ficam guardados; se voltar, joga a partir da próxima pergunta. Durante a partida, **15 s**
+  com o jogo fora da tela do celular (bolso, outro app) também contam como queda.
+  - Quem dirige **tira alguém** pelo botão 👥 da barra (ou "Tirar alguém" no início), com dois toques.
+    O celular da pessoa mostra o aviso e o botão **"Voltar para a partida"**.
+  - A TV avisa quem saiu e quem voltou, no canto de cima, sem parar o jogo.
+  - Se **todos** caem juntos (internet da TV), ninguém é tirado. A pausa não conta tempo. No pódio
+    ninguém é tirado.
+  - Vem pro X1: quem ia desafiar caiu, a vez passa; um dos dois saiu antes do duelo, não tem duelo e quem
+    ficou volta para a fila; saiu no meio, quem ficou leva. Ladrão de Pontos: o ladrão saiu, ninguém é
+    roubado. Último de Pé e Genius: quem saiu não volta naquela rodada. Impostor e Quem Escreveu?: com
+    menos de 3 pessoas a rodada acaba. Code BOOM: quem caiu sem esconder o código ganha um sorteado.
 - Quem chega no meio entra **entre rodadas**, com zero pontos.
 
 ## 2. Jeito de jogar (Kahoot)

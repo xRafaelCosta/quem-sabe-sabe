@@ -21,7 +21,8 @@ function gerarCodigo() {
 
 /**
  * @param {{aoAbrir:(codigo:string)=>void, aoOla:(id:string,nome:string,aparelho?:string,voltar?:boolean)=>boolean|string,
- *          aoAcao:(id:string,msg:object)=>void, aoSair:(id:string)=>void, aoVoltar?:(id:string)=>boolean, aoErro:(texto:string)=>void}} h
+ *          aoAcao:(id:string,msg:object)=>void, aoSair:(id:string)=>void, aoVoltar?:(id:string)=>boolean, contaOculto?:()=>boolean, aoErro:(texto:string)=>void}} h
+ * `contaOculto` devolve false enquanto sair da tela do jogo não atrapalha ninguém (antes de começar a partida).
  * `aoOla` devolve true (entrou), 'tirado' (quem dirige tirou e a pessoa ainda não pediu para voltar) ou o motivo da recusa.
  */
 export function abrirSala(h) {
@@ -94,7 +95,7 @@ export function abrirSala(h) {
         conexoes.delete(id);
         try { c.conn.close(); } catch { /* ignora */ }
         h.aoSair(id);
-      } else if (!c.ausente && c.ocultoDesde != null && agora - c.ocultoDesde > OCULTO_MAX_MS) {
+      } else if (!c.ausente && c.ocultoDesde != null && agora - c.ocultoDesde > OCULTO_MAX_MS && h.contaOculto?.() !== false) {
         c.ausente = true;
         h.aoSair(id);
       }

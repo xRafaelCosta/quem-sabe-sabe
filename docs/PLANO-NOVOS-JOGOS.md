@@ -105,3 +105,10 @@ O crédito aparece na TV e no celular de quem está longe. Em cada rodada, metad
 Código: `site/js/core/cenas.js`, `partida.js` (mostrarImagem, esconderImagem), `estilos/jogo-da-memoria.css`.
 Desenhos: `ferramentas/gerar-cenas.mjs` (rodar com `npm i --no-save @iconify-json/fluent-emoji`).
 Fotos: `ferramentas/cenas/fotos.json` (escolha, recorte e perguntas) e `ferramentas/gerar-fotos-memoria.py`.
+
+## 8. Quem caiu sai da partida
+
+Pedido pelo Rafa em 23/12/2026: gente que caía ou saía continuava na partida e atrapalhava. As regras (5 s para
+parar de esperar, 30 s para sair, 15 s com o jogo fora da tela) foram propostas por nós e esperam o ok dele.
+Tudo em `docs/ESPECIFICACAO.md`, "Quem cai ou sai". Código: `partida.js` (retirar, tirarQuemCaiu, esperados),
+`rede/sala.js`, `celular/jogadores.js`. Testes: `testes/sair-da-partida.test.js`.

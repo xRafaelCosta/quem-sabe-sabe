@@ -27,9 +27,9 @@ export function FolhaJogadores({ sala, tirar, aoFechar }) {
   };
   const linha = (j) => html`<li class=${j.estado} key=${j.nome}>
     ${j.personagem ? html`<${Avatar} id=${j.personagem} tamanho="42px" />` : html`<span class="na-sala-vazio">?</span>`}
-    <span class="sala-nome"><b>${j.nome}</b><small>${j.eu ? 'Você, quem dirige 👑' : SITUACAO[j.estado]}</small></span>
+    <span class="sala-nome"><b>${j.nome}</b><small>${j.eu ? 'Você, quem dirige 👑' : certeza === j.nome ? 'Toque de novo' : SITUACAO[j.estado]}</small></span>
     ${!j.eu && (j.estado === 'dentro' || j.estado === 'caiu') ? html`<button type="button" class=${`sala-tirar ${certeza === j.nome ? 'perigo' : ''}`}
-      aria-label=${`Tirar ${j.nome} da partida`} onClick=${() => tocar(j.nome)}>${certeza === j.nome ? 'Toque de novo' : 'Tirar'}</button>` : ''}
+      aria-label=${certeza === j.nome ? `Toque de novo para tirar ${j.nome}` : `Tirar ${j.nome} da partida`} onClick=${() => tocar(j.nome)}>${certeza === j.nome ? 'Tirar?' : 'Tirar'}</button>` : ''}
   </li>`;
   return html`<${Folha} rotulo="Jogadores" classe="folha-sala" aoFechar=${aoFechar}>
     <header><h2>Jogadores <em>${dentro.length}</em></h2><${Fechar} aoFechar=${aoFechar} /></header>

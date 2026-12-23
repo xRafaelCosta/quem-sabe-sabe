@@ -4,6 +4,33 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-23j',
+    titulo: 'Quem caiu não atrapalha mais a partida',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Quem dirige pode tirar alguém da partida: toque em 👥 na barra de baixo do celular, ou em Tirar alguém antes de começar',
+          'A TV avisa quando alguém sai da partida e quando volta',
+        ],
+      },
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Quem cai ou fecha o jogo não segura mais a partida: em 5 segundos ninguém espera por essa pessoa, e em 30 segundos ela sai sozinha',
+          'Durante a partida, ficar 15 segundos com o jogo fora da tela do celular conta como ter caído',
+          'Quem volta continua com os pontos que tinha e joga a partir da próxima pergunta',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Code BOOM: o jogo não trava mais quando alguém cai antes de esconder o código',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23i',
     titulo: 'Fotos reais no Jogo da Memória',
     secoes: [

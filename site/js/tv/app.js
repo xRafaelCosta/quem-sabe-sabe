@@ -2351,6 +2351,8 @@ export async function iniciarTV(raiz) {
     },
     aoAcao: tratarAcao,
     aoSair: (id) => partida.desconectar(id),
+    // no início do jogo a pessoa pode sair para mandar o convite: só conta depois que a partida começa
+    contaOculto: () => partida.fase !== 'lobby',
     aoVoltar: (id) => Boolean(partida.jogador(id)) && partida.entrar(id).ok,
     aoErro: (e) => { erroRede = e; redesenhar(); },
   });

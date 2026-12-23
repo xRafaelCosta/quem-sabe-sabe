@@ -1435,9 +1435,10 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
 
   /** Chamar a cada ~100 ms: dispara o roteiro quando a fase muda. */
   function verificar() {
-    // no Quem Escreveu? a mesma fase repete para cada resposta (votação e revelação); no X1 um desafio
-    // pode vir logo depois do outro, quando quem ia desafiar cai
-    const c = `${partida.fase}|${partida.rodadaIdx}|${partida.numeroPergunta}|${partida.qe ? partida.qe.item : ''}|${partida.x1?.vez ?? ''}`;
+    // no Quem Escreveu? a mesma fase repete para cada resposta (votação e revelação); no X1 e no Code
+    // BOOM um desafio (ou um alvo) pode vir logo depois do outro, quando a pessoa da vez sai da partida
+    const { qe, x1, boom } = partida;
+    const c = [partida.fase, partida.rodadaIdx, partida.numeroPergunta, qe?.item, x1?.vez, boom?.turno, boom?.alvo].join('|');
     if (c === chave) return;
     chave = c;
     token += 1;

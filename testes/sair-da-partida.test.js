@@ -257,6 +257,19 @@ test('Code BOOM: quem caiu sem esconder o código ganha um, e o jogo não trava 
   assert.ok(p.chutar('a', [3, 4]));
 });
 
+test('Code BOOM: quem estava fora voltou logo depois que a escolha fechou → o jogo segue', () => {
+  const p = partida(BOOM);
+  ate(p, 'escolhendoCodigo');
+  p.abrirCodigos(1000);
+  assert.equal(p.avancar(), false, 'ainda falta gente escolher');
+  p.desconectar('d', 1100);
+  for (const l of 'abc') p.definirCodigo(l, [1, 2]);
+  p.entrar('d', 'D');
+  p.avancar();
+  assert.equal(p.fase, 'chutandoBoom');
+  assert.equal(p.boom.codigos.d.length, 2);
+});
+
 test('Code BOOM: o alvo da vez foi tirado → os chutes fecham e ele não volta a ser alvo', () => {
   const p = partida(BOOM);
   ate(p, 'escolhendoCodigo');

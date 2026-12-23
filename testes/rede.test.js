@@ -131,6 +131,7 @@ function tvComCelular(h = {}) {
     aoOla: (id, nome, aparelho, voltar) => { ouviu.push(voltar ? 'ola-voltar' : 'ola'); return h.ola?.(voltar) ?? true; },
     aoSair: () => ouviu.push('saiu'),
     aoVoltar: () => { ouviu.push('voltou'); return h.voltar?.() ?? true; },
+    contaOculto: h.contaOculto,
   });
   peers[0].abrir();
   const ligar = (ola = {}) => {
@@ -166,6 +167,17 @@ test('TV: olhar outro app por pouco tempo não conta como queda', () => {
   const c = ligar();
   for (let i = 0; i < 4; i += 1) { pings(c, 9000, true); pings(c, 3000, false); }
   assert.deepEqual(ouviu, ['ola']);
+});
+
+test('TV: antes de a partida começar, sair do jogo para mandar o convite não conta como queda', () => {
+  let comecou = false;
+  const { ouviu, ligar } = tvComCelular({ contaOculto: () => comecou });
+  const c = ligar();
+  pings(c, 60000, true);
+  assert.deepEqual(ouviu, ['ola']);
+  comecou = true;
+  pings(c, 3000, true);
+  assert.deepEqual(ouviu, ['ola', 'saiu']);
 });
 
 test('TV: a tela voltou, mas a partida já não conhece o celular → fecha para ele entrar de novo', () => {
