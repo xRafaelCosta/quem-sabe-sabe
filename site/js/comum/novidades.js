@@ -15,6 +15,13 @@ export const NOVIDADES = [
           'Cada um começa com um presente uma vez. Quem ficar com a bomba perde 500 pontos, a não ser que tenha um Escudo',
         ],
       },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Com o celular deitado, a explicação de como jogar agora cabe na tela no começo das rodadas',
+          'Múltipla Escolha: as letras A, B, C e D não aparecem mais espremidas no celular no começo da rodada',
+        ],
+      },
     ],
   },
   {

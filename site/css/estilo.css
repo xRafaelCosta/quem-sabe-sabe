@@ -12214,6 +12214,11 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
   height: clamp(52px, 10dvh, 84px);
 }
 
+.tela-fixa .cel-rodada .lq-icone.ic-abcd {
+  width: 210px;
+  height: 52px;
+}
+
 /* listas de gente para escolher (votar, roubar, chamar pro X1): grade que cabe na tela,
    com 2, 3 ou 4 colunas conforme o tanto de gente (--cols vem do jogo) */
 
@@ -12622,6 +12627,14 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
 
   .tela-fixa .cel-rodada .lq-linha {
     font-size: 34px;
+  }
+
+  /* deitado, o ícone fica ao lado do nome: sobra altura para o como jogar inteiro */
+
+  .tela-fixa .cel-rodada .logo-quadro {
+    flex-direction: row;
+    gap: 16px;
+    margin: 2px 0;
   }
 
   .tela-fixa .resultado {
