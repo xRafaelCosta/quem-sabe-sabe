@@ -411,6 +411,10 @@
 .podio-cel { position: relative; display: flex; flex-direction: column; align-items: center; gap: 12px; }
 .podio-cel > .confete { position: fixed; z-index: 7; }
 .podio-cel h1 { margin: 0; font-family: var(--fonte-forte); font-weight: 900; font-size: 34px; color: var(--ouro); }
+/* o letreiro vem no tamanho da TV: no celular ele encolhe para o pódio caber embaixo */
+.podio-cel .logo-quadro { gap: 6px; }
+.podio-cel .lq-icone { width: 48px; height: 48px; filter: drop-shadow(0 3px 0 var(--q1)); }
+.podio-cel .lq-linha { font-size: clamp(32px, 11vw, 46px); text-shadow: 0 3px 0 var(--q1), 0 5px 0 rgba(0, 0, 0, .35); }
 .pod-degraus { width: 100%; max-width: 420px; display: flex; align-items: flex-end; justify-content: center; gap: 8px; min-height: 268px; }
 .pod-j { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 3px; font-weight: 900; }
 .pod-j > span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 15px; }
@@ -434,6 +438,21 @@
 .pod-resto span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .pod-resto em { font-style: normal; color: var(--ouro); }
 .pod-aviso { margin: 0; font-size: 20px; font-weight: 800; animation: rufar-pisca .5s ease-in-out infinite alternate; }
+
+/* celular deitado: letreiro e classificação de um lado, pódio do outro */
+@media (orientation: landscape) and (max-height: 480px) {
+  .podio-cel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: center; justify-items: center; gap: 6px 14px; }
+  .podio-cel > * { grid-column: 1; }
+  .podio-cel > .pod-degraus { grid-column: 2; grid-row: 1 / span 4; align-self: start; min-height: 208px; }
+  .podio-cel .lq-linha { font-size: 34px; }
+  .podio-cel h1 { font-size: 28px; }
+  .pod-j.aberto .avatar { margin-top: 6px; }
+  .pod-j.p1.aberto .pod-degrau { height: 78px; }
+  .pod-j.aberto .pod-degrau { height: 60px; }
+  .pod-j.p3.aberto .pod-degrau { height: 48px; }
+  .pod-degrau b { font-size: 24px; }
+  .pod-meu { font-size: 16px; padding: 4px 10px; }
+}
 
 /* ------------------------------------------------------------ Rabisca */
 .rab-cel { flex: none; display: flex; flex-direction: column; gap: 6px; }
