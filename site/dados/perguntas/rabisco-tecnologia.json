@@ -20,7 +20,7 @@
  {"id": "rb-tecnologia-019", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Pen drive", "aceitas": ["pendrive"]},
  {"id": "rb-tecnologia-020", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Micro-ondas", "aceitas": ["microondas"]},
  {"id": "rb-tecnologia-021", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Liquidificador", "aceitas": []},
- {"id": "rb-tecnologia-022", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Secador de cabelo", "aceitas": ["secador"]},
+ {"id": "rb-tecnologia-022", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Secador", "aceitas": ["secador de cabelo"]},
  {"id": "rb-tecnologia-023", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Selfie", "aceitas": []},
  {"id": "rb-tecnologia-024", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Código QR", "aceitas": ["qr code", "qrcode"]},
  {"id": "rb-tecnologia-025", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "facil", "palavra": "Disco voador", "aceitas": ["ovni"]},

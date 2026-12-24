@@ -171,8 +171,8 @@
  {"id": "rb-gerais-170", "tipo": "rabisco", "categoria": "gerais", "dificuldade": "facil", "palavra": "Pirâmide", "aceitas": []},
  {"id": "rb-gerais-171", "tipo": "rabisco", "categoria": "gerais", "dificuldade": "facil", "palavra": "Torre Eiffel", "aceitas": []},
  {"id": "rb-gerais-172", "tipo": "rabisco", "categoria": "gerais", "dificuldade": "facil", "palavra": "Cristo Redentor", "aceitas": []},
- {"id": "rb-gerais-173", "tipo": "rabisco", "categoria": "gerais", "dificuldade": "media", "palavra": "Estátua da Liberdade", "aceitas": []},
- {"id": "rb-gerais-174", "tipo": "rabisco", "categoria": "gerais", "dificuldade": "facil", "palavra": "Posto de gasolina", "aceitas": []},
+ {"id": "rb-gerais-173", "tipo": "rabisco", "categoria": "gerais", "dificuldade": "media", "palavra": "Torre de Pisa", "aceitas": ["torre inclinada"]},
+ {"id": "rb-gerais-174", "tipo": "rabisco", "categoria": "gerais", "dificuldade": "facil", "palavra": "Caminhão-pipa", "aceitas": ["caminhao pipa", "carro-pipa"]},
  {"id": "rb-gerais-175", "tipo": "rabisco", "categoria": "gerais", "dificuldade": "facil", "palavra": "Táxi", "aceitas": []},
  {"id": "rb-gerais-176", "tipo": "rabisco", "categoria": "gerais", "dificuldade": "facil", "palavra": "Moto", "aceitas": ["motocicleta"]},
  {"id": "rb-gerais-177", "tipo": "rabisco", "categoria": "gerais", "dificuldade": "facil", "palavra": "Patinete", "aceitas": []},
@@ -194,5 +194,5 @@
  {"id": "rb-gerais-193", "tipo": "rabisco", "categoria": "gerais", "dificuldade": "facil", "palavra": "Espantalho", "aceitas": []},
  {"id": "rb-gerais-194", "tipo": "rabisco", "categoria": "gerais", "dificuldade": "dificil", "palavra": "Saudade", "aceitas": []},
  {"id": "rb-gerais-195", "tipo": "rabisco", "categoria": "gerais", "dificuldade": "dificil", "palavra": "Fofoca", "aceitas": []},
- {"id": "rb-gerais-196", "tipo": "rabisco", "categoria": "gerais", "dificuldade": "dificil", "palavra": "Primeiro encontro", "aceitas": ["encontro"]}
+ {"id": "rb-gerais-196", "tipo": "rabisco", "categoria": "gerais", "dificuldade": "dificil", "palavra": "Jantar a dois", "aceitas": ["jantar romantico"]}
 ]

@@ -122,3 +122,28 @@ Código: `core/guardar.js` (salvar e refazer), `tv/guardada.js` (onde fica guard
 continuarVolta), `rede/sala.js` (mesmo código), `tv/app.js` (EsperaVolta). Testes: `testes/volta-da-tv.test.js`.
 Ao criar uma rodada nova: o que ela guarda em `Partida` volta sozinho; se ela mostra algo para decorar ou medir reação,
 colocar em `recomecarEtapa`.
+
+## 10. Mais perguntas para os jogos que tinham poucas
+
+Pedido pelo Rafa em 23/12/2026: "veja mais perguntas para os jogos que estão com poucas". Feito em 24/12/2026, aguardando
+a aprovação dele para publicar. Foram 1.318 perguntas novas em 10 jogos. A conta abaixo é de quantas rodadas seguidas do
+mesmo jogo, com 6 pessoas na mesma TV, saem antes de alguma pergunta voltar.
+
+| jogo | perguntas | rodadas sem repetir |
+|---|---|---|
+| Antes ou Depois (linhas do tempo) | 116 para 262 | 2 para 27 |
+| Balão-Bomba | 250 para 433 | 39 para 68 |
+| Complete o Ditado | 200 para 304 | 41 para 61 |
+| Pensou Igual | 250 para 348 | 51 para 70 |
+| Emojinário | 250 para 403 | 51 para 81 |
+| Fuja da Maioria | 250 para 360 | 51 para 73 |
+| Quem é Mais Provável? | 250 para 360 | 51 para 73 |
+| Onde Fica? | 250 para 378 | 51 para 76 |
+| Rabisco | 300 para 467 | 51 para 78 |
+| Quem Escreveu? | 136 para 255 | 69 para 128 |
+
+Os outros jogos já aguentavam bem mais que isso. O Jogo da Memória tem muitas perguntas (701), mas só 65 imagens:
+quem jogar muito vê a mesma imagem de novo com outra pergunta. Se repetir demais, o caminho é criar mais imagens.
+
+Mudança de sorteio (escolha nossa, avisada ao Rafa): o Antes ou Depois usa todas as linhas do tempo antes de voltar a
+uma delas; antes, os mesmos quatro itens podiam voltar já na rodada seguinte. Código: `escolherAntesDepois` em `core/selecao.js`.

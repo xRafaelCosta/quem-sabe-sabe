@@ -4,6 +4,25 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-24a',
+    titulo: 'Mais de 1.300 perguntas novas',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Mais de 1.300 perguntas novas nos jogos que repetiam mais cedo: Antes ou Depois, Balão-Bomba, Complete o Ditado, Pensou Igual, Emojinário, Fuja da Maioria, Quem é Mais Provável?, Onde Fica?, Rabisco e Quem Escreveu?',
+          'Raciocínio também ganhou muitas perguntas novas de colocar em ordem',
+        ],
+      },
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Antes ou Depois: os mesmos acontecimentos demoram muito mais para voltar. Antes, eles podiam aparecer de novo já na rodada seguinte',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23m',
     titulo: 'O jogo inteiro no celular, e a partida não se perde mais',
     secoes: [

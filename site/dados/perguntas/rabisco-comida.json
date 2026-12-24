@@ -58,7 +58,7 @@
  {"id": "rb-comida-057", "tipo": "rabisco", "categoria": "comida", "dificuldade": "facil", "palavra": "Coxinha", "aceitas": []},
  {"id": "rb-comida-058", "tipo": "rabisco", "categoria": "comida", "dificuldade": "facil", "palavra": "Suco de laranja", "aceitas": ["suco"]},
  {"id": "rb-comida-059", "tipo": "rabisco", "categoria": "comida", "dificuldade": "facil", "palavra": "Café", "aceitas": ["xicara de cafe"]},
- {"id": "rb-comida-060", "tipo": "rabisco", "categoria": "comida", "dificuldade": "facil", "palavra": "Bolo de aniversário", "aceitas": ["bolo"]},
+ {"id": "rb-comida-060", "tipo": "rabisco", "categoria": "comida", "dificuldade": "facil", "palavra": "Bolo de festa", "aceitas": ["bolo de aniversario", "bolo"]},
  {"id": "rb-comida-061", "tipo": "rabisco", "categoria": "comida", "dificuldade": "media", "palavra": "Lasanha", "aceitas": []},
  {"id": "rb-comida-062", "tipo": "rabisco", "categoria": "comida", "dificuldade": "facil", "palavra": "Omelete", "aceitas": []},
  {"id": "rb-comida-063", "tipo": "rabisco", "categoria": "comida", "dificuldade": "facil", "palavra": "Taco", "aceitas": []},
