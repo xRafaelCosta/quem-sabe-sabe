@@ -220,12 +220,12 @@ duelos".
 
 ## 15. Presente de Grego (rodada)
 
-Desenhado pelo Rafa em 24/12/2026, depois de recusar as outras ideias de galera; regras aprovadas por ele às 15h54. Feito,
-esperando a aprovação da nota e das telas para publicar. Regra completa em `docs/ESPECIFICACAO.md`, "Presente de Grego".
+Desenhado pelo Rafa em 24/12/2026, depois de recusar as outras ideias de galera; regras aprovadas por ele às 15h54.
+Telas e nota aprovadas às 16h46 e publicado em seguida (PR 33). Regra completa em `docs/ESPECIFICACAO.md`, "Presente de Grego".
 
 - Aprovado por ele: a 1ª pessoa vê o que tem dentro e é obrigada a passar; a 2ª fica ou passa, e pode devolver; a 3ª é
   obrigada a ficar. Vale sempre 500, metade é bomba, um presente por pessoa, mínimo 3 jogadores, 15 s para escolher.
-- Definido por nós, avisar o Rafa: o Escudo segura a bomba; quem cai antes de escolher conta como tempo esgotado; se quem
+- Definido por nós, avisado ao Rafa: o Escudo segura a bomba; quem cai antes de escolher conta como tempo esgotado; se quem
   está escolhendo sai da partida, vem o próximo presente; com menos de 3 pessoas a rodada acaba.
 - Ele recusou: presente rodando entre várias pessoas e valor que cresce.
 - 25 falas novas do Zé, com voz gravada.
