@@ -1,0 +1,48 @@
+/* =================================================================== jogos de enganar na TV
+   Revelação do Quem Escreveu?, do Impostor e da Lorota: quem acertou, quem caiu e em quem,
+   com o rosto e o nome de cada um, grande o bastante para ler do sofá. */
+
+/* ------------------------------------------------------------ quem acertou | quem caiu */
+.qc { box-sizing: border-box; width: calc(100% - 400px); margin-left: 400px; display: flex; flex-direction: column; gap: 10px; }
+.qc-lados { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
+.qc.so .qc-lados { grid-template-columns: 1fr; }
+.qc-lado { min-width: 0; padding: 10px 18px 14px; border-radius: 26px; background: rgba(0, 0, 0, .5); box-shadow: inset 0 0 0 5px var(--verde); animation: carimbo-ok .45s cubic-bezier(.2, 1.4, .4, 1) both; }
+.qc-lado.caiu { box-shadow: inset 0 0 0 5px var(--vermelho); }
+.qc-lado h3 { margin: 0 0 6px; display: flex; align-items: center; gap: 12px; font-size: 36px; font-weight: 900; line-height: 1.2; }
+.qc-lado h3 > i { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--verde); color: #05260f; font-style: normal; font-size: 28px; }
+.qc-lado.caiu h3 > i { background: var(--vermelho); color: #fff; }
+.qc-lado h3 small { font-size: 28px; opacity: .8; }
+.qc-lado h3 .rel-mais { margin-left: auto; font-size: 28px; white-space: nowrap; }
+.qc-lado.vazio { padding: 12px 18px; text-align: center; font-size: 32px; opacity: .85; }
+.qc-gente { display: grid; grid-template-columns: repeat(var(--cols, 1), minmax(0, 1fr)); gap: 4px 16px; }
+.qc-j { min-width: 0; display: flex; align-items: center; gap: 14px; animation: carimbo-ok .4s cubic-bezier(.2, 1.4, .4, 1) both; }
+.qc-j > .avatar { flex: none; margin-top: 10px; }
+.qc-j > span { flex: 1; min-width: 0; line-height: 1.1; }
+.qc-j > span > * { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qc-j > span > b { font-size: 30px; font-weight: 900; }
+.qc-j > span > small { font-size: 23px; font-weight: 700; color: #ffb3b8; }
+.qc-j .rel-mais { flex: none; font-size: 24px; }
+.qc > p { margin: 0; text-align: center; font-size: 26px; font-weight: 700; opacity: .85; }
+
+/* ------------------------------------------------------------ Lorota */
+.lr { display: flex; flex-direction: column; gap: 16px; }
+.lr.duas { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 20px; }
+.lr-op { min-width: 0; display: flex; align-items: center; gap: 18px; padding: 12px 22px; border-radius: 24px; background: var(--cor); box-shadow: 0 0 0 5px var(--rosa), 0 7px 0 rgba(0, 0, 0, .3); animation: carimbo-ok .45s cubic-bezier(.2, 1.4, .4, 1) backwards; animation-delay: calc(var(--i) * .1s); }
+.lr-op.verdadeira { background: #16a34a; box-shadow: 0 0 0 7px #fff, 0 0 60px 10px rgba(255, 255, 255, .5); }
+.lr-op .alt-letra { flex: none; }
+.lr-meio { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.lr-texto { font-size: 32px; font-weight: 800; line-height: 1.12; text-shadow: 0 2px 5px rgba(0, 0, 0, .4); }
+.lr-gente { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+.lr-autor, .lr-votos { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 4px 18px 4px 6px; border-radius: 26px; background: rgba(20, 5, 45, .72); font-size: 25px; font-weight: 700; }
+.lr-autor b { color: var(--ouro); }
+.lr-votos { padding-left: 18px; }
+.lr-votos > b { font-weight: 900; color: #ffc2d1; }
+.verdadeira .lr-votos > b { color: #b6ffd0; }
+.lr-j { display: inline-flex; align-items: center; gap: 7px; }
+.lr-gente .avatar { flex: none; border-width: 2px; }
+.lr.duas .lr-op { padding: 8px 16px; gap: 14px; }
+.lr.duas .alt-letra { width: 54px; height: 54px; font-size: 34px; }
+.lr.duas .lr-texto { font-size: 25px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.lr.duas :is(.lr-autor, .lr-votos) { font-size: 21px; }
+.lr.duas .lr-gente .avatar { width: 32px !important; height: 32px !important; }
+.lr-resto { margin: 0; text-align: center; font-size: 25px; font-weight: 700; opacity: .85; }

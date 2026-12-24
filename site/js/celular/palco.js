@@ -28,12 +28,16 @@ export function ZeNoPalco({ v }) {
     const el = ref.current;
     const raiz = el?.closest('.cel-jogo');
     if (!raiz) return undefined;
-    const medir = () => { raiz.dataset.ze = el.clientHeight >= ALTURA_DO_ZE ? 'cabe' : 'nao'; };
+    // o balão inteiro precisa caber: uma fala comprida num canto baixinho sairia cortada
+    const medir = () => {
+      const balao = el.querySelector('.zp-balao')?.offsetHeight ?? 0;
+      raiz.dataset.ze = el.clientHeight >= Math.max(ALTURA_DO_ZE, balao) ? 'cabe' : 'nao';
+    };
     medir();
     const olho = typeof ResizeObserver === 'function' ? new ResizeObserver(medir) : null;
     olho?.observe(el);
     return () => { olho?.disconnect(); delete raiz.dataset.ze; };
-  }, []);
+  }, [t]);
   return html`<div class="ze-palco" ref=${ref}>
     <div class="zp-ze"><${Apresentador} humor=${v.tv?.humor ?? 'feliz'} falando=${Boolean(v.tv?.falando)} /></div>
     ${t ? html`<p class="zp-balao" key=${t}>${t}</p>` : ''}

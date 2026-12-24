@@ -8727,19 +8727,6 @@ body.criando {
   flex: 1;
 }
 
-.lorota-op.mentira, .lorota-op.casa {
-  opacity: .5;
-  filter: grayscale(.5);
-  transform: scale(.97);
-}
-
-.lorota-op.colou {
-  opacity: 1;
-  filter: none;
-  transform: none;
-  box-shadow: 0 0 0 5px var(--rosa), 0 7px 0 rgba(0,0,0,.3);
-}
-
 .revelado .lorota-palavra {
   padding: 6px 40px 10px;
 }
@@ -8750,36 +8737,6 @@ body.criando {
 
 .revelado .lorota-palavra b {
   font-size: 62px;
-}
-
-.lorota-opcoes.revelado {
-  gap: 14px 20px;
-}
-
-.lorota-opcoes.revelado .lorota-op {
-  min-height: 80px;
-  padding: 8px 18px;
-  font-size: 25px;
-}
-
-.lorota-op.verdadeira {
-  transform: scale(1.03);
-  box-shadow: 0 0 0 7px #fff, 0 0 60px 10px rgba(255,255,255,.55);
-  z-index: 1;
-}
-
-.lorota-quem {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 6px;
-  flex: none;
-  max-width: 46%;
-}
-
-.lorota-quem > .avatar {
-  margin-left: -10px;
 }
 
 .lorota-selo {
@@ -8798,21 +8755,6 @@ body.criando {
   background: rgba(0,0,0,.45);
   text-transform: none;
   font-size: 18px;
-}
-
-.lorota-caiu {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  font-size: 17px;
-  font-weight: 800;
-  background: rgba(0,0,0,.35);
-  border-radius: 999px;
-  padding: 2px 8px 2px 12px;
-}
-
-.lorota-caiu .avatar {
-  border-width: 2px;
 }
 
 .faixa-resp.enganou {
@@ -9997,7 +9939,7 @@ body.criando {
 }
 
 .imp-resultado {
-  width: min(1500px, 100%);
+  width: 100%;
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -10026,19 +9968,6 @@ body.criando {
 }
 
 .imp-resultado.revelado .imp-frase {
-  font-size: 26px;
-}
-
-.imp-resultado.revelado .imp-voto .imp-nome {
-  font-size: 26px;
-}
-
-.imp-resultado.revelado .imp-barra {
-  height: 36px;
-}
-
-.imp-resultado.revelado .imp-barra b {
-  line-height: 36px;
   font-size: 26px;
 }
 
@@ -10136,10 +10065,6 @@ body.criando {
 
 /* a lista de votos começa depois do Zé e do balão dele (canto esquerdo) */
 
-.tela-impostor.f-impostorResultado .imp-resultado {
-  width: 100%;
-}
-
 .tela-impostor.f-impostorResultado .imp-votos {
   width: calc(100% - 390px);
   margin-left: 390px;
@@ -10154,11 +10079,6 @@ body.criando {
   border-radius: 20px;
   padding: 2px 18px;
   animation: surgir .35s ease-out backwards;
-}
-
-.imp-voto.impostor {
-  background: linear-gradient(90deg, rgba(230, 57, 70, .7), rgba(0, 0, 0, .38));
-  box-shadow: 0 0 0 4px var(--ouro);
 }
 
 .imp-voto .imp-nome {
@@ -10364,59 +10284,6 @@ body.criando {
   font-size: 44px;
 }
 
-.qe-chutes {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  width: 100%;
-}
-
-.qe-chutes.duas {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 6px 18px;
-}
-
-.qe-chute {
-  display: grid;
-  grid-template-columns: auto 230px 1fr auto;
-  align-items: center;
-  gap: 14px;
-  padding: 2px 18px;
-  border-radius: 18px;
-  background: rgba(0, 0, 0, .38);
-  animation: carimbo-ok .4s cubic-bezier(.2, 1.4, .4, 1) both;
-}
-
-.qe-chute.certo {
-  box-shadow: 0 0 0 4px var(--verde);
-}
-
-.qe-chute.errado {
-  box-shadow: 0 0 0 4px var(--vermelho);
-}
-
-.qe-chute .qe-nome {
-  font-size: 28px;
-}
-
-.qe-alvo {
-  font-size: 28px;
-  font-weight: 800;
-}
-
-.qe-chute.certo .qe-alvo {
-  color: var(--verde);
-}
-
-.qe-chute.errado .qe-alvo {
-  color: #ff9aa2;
-}
-
-.qe-chute.sem {
-  opacity: .55;
-}
-
 .qe-vazio {
   display: flex;
   flex-direction: column;
@@ -10445,15 +10312,7 @@ body.criando {
 }
 
 .qe-veredito {
-  width: min(1200px, 100%);
-}
-
-.qe-chutes {
-  width: min(1150px, 100%);
-}
-
-.qe-chute {
-  grid-template-columns: auto 190px 1fr auto;
+  width: 100%;
 }
 
 /* aviso de espera que não ocupa meia tela: logo abaixo vem o que a TV mostra */
@@ -15040,6 +14899,281 @@ body.com-folha {
   }
 }
 
+/* =================================================================== jogos de enganar na TV
+   Revelação do Quem Escreveu?, do Impostor e da Lorota: quem acertou, quem caiu e em quem,
+   com o rosto e o nome de cada um, grande o bastante para ler do sofá. */
+
+/* ------------------------------------------------------------ quem acertou | quem caiu */
+
+.qc {
+  box-sizing: border-box;
+  width: calc(100% - 400px);
+  margin-left: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.qc-lados {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.qc.so .qc-lados {
+  grid-template-columns: 1fr;
+}
+
+.qc-lado {
+  min-width: 0;
+  padding: 10px 18px 14px;
+  border-radius: 26px;
+  background: rgba(0, 0, 0, .5);
+  box-shadow: inset 0 0 0 5px var(--verde);
+  animation: carimbo-ok .45s cubic-bezier(.2, 1.4, .4, 1) both;
+}
+
+.qc-lado.caiu {
+  box-shadow: inset 0 0 0 5px var(--vermelho);
+}
+
+.qc-lado h3 {
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.qc-lado h3 > i {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--verde);
+  color: #05260f;
+  font-style: normal;
+  font-size: 28px;
+}
+
+.qc-lado.caiu h3 > i {
+  background: var(--vermelho);
+  color: #fff;
+}
+
+.qc-lado h3 small {
+  font-size: 28px;
+  opacity: .8;
+}
+
+.qc-lado h3 .rel-mais {
+  margin-left: auto;
+  font-size: 28px;
+  white-space: nowrap;
+}
+
+.qc-lado.vazio {
+  padding: 12px 18px;
+  text-align: center;
+  font-size: 32px;
+  opacity: .85;
+}
+
+.qc-gente {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 1), minmax(0, 1fr));
+  gap: 4px 16px;
+}
+
+.qc-j {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  animation: carimbo-ok .4s cubic-bezier(.2, 1.4, .4, 1) both;
+}
+
+.qc-j > .avatar {
+  flex: none;
+  margin-top: 10px;
+}
+
+.qc-j > span {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.1;
+}
+
+.qc-j > span > * {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.qc-j > span > b {
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.qc-j > span > small {
+  font-size: 23px;
+  font-weight: 700;
+  color: #ffb3b8;
+}
+
+.qc-j .rel-mais {
+  flex: none;
+  font-size: 24px;
+}
+
+.qc > p {
+  margin: 0;
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  opacity: .85;
+}
+
+/* ------------------------------------------------------------ Lorota */
+
+.lr {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lr.duas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 20px;
+}
+
+.lr-op {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 12px 22px;
+  border-radius: 24px;
+  background: var(--cor);
+  box-shadow: 0 0 0 5px var(--rosa), 0 7px 0 rgba(0, 0, 0, .3);
+  animation: carimbo-ok .45s cubic-bezier(.2, 1.4, .4, 1) backwards;
+  animation-delay: calc(var(--i) * .1s);
+}
+
+.lr-op.verdadeira {
+  background: #16a34a;
+  box-shadow: 0 0 0 7px #fff, 0 0 60px 10px rgba(255, 255, 255, .5);
+}
+
+.lr-op .alt-letra {
+  flex: none;
+}
+
+.lr-meio {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lr-texto {
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.12;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, .4);
+}
+
+.lr-gente {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+}
+
+.lr-autor, .lr-votos {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  padding: 4px 18px 4px 6px;
+  border-radius: 26px;
+  background: rgba(20, 5, 45, .72);
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.lr-autor b {
+  color: var(--ouro);
+}
+
+.lr-votos {
+  padding-left: 18px;
+}
+
+.lr-votos > b {
+  font-weight: 900;
+  color: #ffc2d1;
+}
+
+.verdadeira .lr-votos > b {
+  color: #b6ffd0;
+}
+
+.lr-j {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.lr-gente .avatar {
+  flex: none;
+  border-width: 2px;
+}
+
+.lr.duas .lr-op {
+  padding: 8px 16px;
+  gap: 14px;
+}
+
+.lr.duas .alt-letra {
+  width: 54px;
+  height: 54px;
+  font-size: 34px;
+}
+
+.lr.duas .lr-texto {
+  font-size: 25px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.lr.duas :is(.lr-autor, .lr-votos) {
+  font-size: 21px;
+}
+
+.lr.duas .lr-gente .avatar {
+  width: 32px !important;
+  height: 32px !important;
+}
+
+.lr-resto {
+  margin: 0;
+  text-align: center;
+  font-size: 25px;
+  font-weight: 700;
+  opacity: .85;
+}
+
 /* =================================================================== o palco no celular
    Quem joga olhando só para o celular vê a mesma cena da TV: o cenário do quadro no fundo,
    o Zé em pé com o balão, os personagens reagindo e a resposta certa acendendo no lugar.
@@ -15266,6 +15400,13 @@ body.com-folha {
 
 .fc-j .avatar.figura::before {
   border-width: 2px;
+}
+
+/* a fileira que não coube vai para uma coluna fora da vista: longe da borda, para não aparecer nem um risco */
+
+.tela-fixa .cel-corpo > :is(.quem-resp, .rev-fila) {
+  -moz-column-gap: 40px;
+       column-gap: 40px;
 }
 
 .fc-j > b {
@@ -16021,6 +16162,21 @@ body.com-folha {
   width: 50px;
 }
 
+.rev-enganei.muitos {
+  flex-direction: column;
+  gap: 3px;
+}
+
+.rev-enganei.muitos .rostos {
+  width: 100%;
+}
+
+.rev-enganei.muitos .rostos > span:not(.rostos-mais) {
+  width: auto;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
 .rev-resposta {
   flex: none;
   display: flex;
@@ -16338,7 +16494,7 @@ body.com-folha {
 
 .eng-grupo > b {
   flex: none;
-  width: 86px;
+  width: 92px;
   font-weight: 900;
   line-height: 1.15;
 }
@@ -16355,6 +16511,39 @@ body.com-folha {
 .eng-grupo > small {
   opacity: .8;
   font-weight: 700;
+}
+
+/* sala cheia: o título em cima e os rostos na largura toda */
+
+.eng-grupos.cheia .eng-grupo {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 2px;
+  padding: 5px 8px 6px;
+}
+
+.eng-grupos.cheia .eng-grupo > b {
+  width: auto;
+}
+
+.eng-grupos.cheia .rostos {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 2px;
+}
+
+.eng-grupos.cheia .rostos > span {
+  width: auto;
+}
+
+.eng-grupos.cheia .rostos .avatar {
+  width: 32px !important;
+  height: 32px !important;
+}
+
+.eng-grupos.cheia .rostos > span > b {
+  font-size: 11.5px;
+  line-height: 1.2;
 }
 
 .eng-hist {
@@ -16504,9 +16693,8 @@ body.com-folha {
 
 .imp-tabela.duas {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-auto-rows: minmax(min-content, 1fr);
-  gap: 6px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(4px, .8dvh, 7px);
 }
 
 .imp-tabela.duas .imp-cel-cab {
@@ -16518,8 +16706,13 @@ body.com-folha {
   max-height: none;
 }
 
+.imp-frase:has(+ .imp-tabela.duas) > span {
+  display: none;
+}
+
 .imp-tabela.duas .imp-cel-linha {
   max-height: none;
+  min-height: 40px;
   display: flex;
   flex-wrap: wrap;
   align-content: center;
@@ -16538,7 +16731,7 @@ body.com-folha {
 }
 
 .imp-tabela.duas .imp-cel-pal {
-  font-size: 14px;
+  font-size: clamp(12.5px, 3.8vw, 15px);
 }
 
 .imp-tabela.duas .imp-cel-pal + .imp-cel-pal::before {
@@ -16747,16 +16940,20 @@ body.com-folha {
   gap: 10px;
 }
 
+.pp-topo > * {
+  white-space: nowrap;
+}
+
 .pp-topo h3 {
   margin: 0;
   font-family: var(--fonte-forte);
   font-weight: 900;
-  font-size: clamp(20px, 6vw, 28px);
+  font-size: clamp(18px, 5.6vw, 28px);
   color: #fff;
 }
 
 .pp-topo span {
-  font-size: 15px;
+  font-size: clamp(13px, 3.8vw, 16px);
   font-weight: 700;
 }
 
@@ -17096,7 +17293,193 @@ body.com-folha {
   animation: rufar-pisca .5s ease-in-out infinite alternate;
 }
 
-/* barra do Rabisca em telas estreitas: as cores e os botões quebram a linha em vez de sair da tela */
+/* ------------------------------------------------------------ Rabisca */
+
+.rab-cel {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rab-lado {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rab-quem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: clamp(15px, 4.4vw, 19px);
+}
+
+.rab-quem .avatar {
+  border-width: 2px;
+}
+
+/* o quadro cede altura para o campo de chute caber sem rolar */
+
+.rab-cel .rabisco-cel-quadro {
+  align-self: center;
+  margin: 0;
+  width: min(100%, calc((100dvh - 330px) * 4 / 3));
+  min-width: 200px;
+}
+
+.rab-mascara {
+  text-align: center;
+  font-family: var(--fonte-forte);
+  font-weight: 900;
+  font-size: clamp(20px, 6.2vw, 28px);
+  line-height: 1.2;
+  letter-spacing: .08em;
+  white-space: pre-wrap;
+}
+
+.rab-mascara.longa {
+  font-size: clamp(14px, 4.3vw, 21px);
+  letter-spacing: .04em;
+}
+
+.rab-chute {
+  flex-direction: row;
+  gap: 8px;
+  margin: 0;
+}
+
+.rab-chute input {
+  flex: 1;
+  min-width: 0;
+  padding: 11px 12px;
+  font-size: 18px;
+}
+
+.rab-chute .botao {
+  flex: none;
+  width: auto;
+  padding: 0 16px;
+  font-size: 18px;
+}
+
+.rab-dica {
+  text-align: center;
+  opacity: .75;
+  font-size: 14px;
+}
+
+.rab-cel .chutes-cel {
+  margin: 0;
+}
+
+.rab-cel .chutes-cel li {
+  padding: 2px 10px;
+  font-size: 15px;
+}
+
+.rab-avisos {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.prancheta {
+  flex: none;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.prancheta .rabisco-canvas {
+  align-self: center;
+  width: min(100%, calc((100dvh - 404px) * 4 / 3));
+  min-width: 220px;
+}
+
+.prancheta .rabisco-palavra {
+  font-size: 15px;
+  line-height: 1.1;
+}
+
+.prancheta .rabisco-palavra strong {
+  font-weight: 900;
+  font-size: clamp(24px, 7.6vw, 36px);
+}
+
+.prancheta .rabisco-palavra.longa strong {
+  font-size: clamp(17px, 5.6vw, 28px);
+}
+
+.pr-cores {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.pr-ferramentas {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pr-pinceis {
+  display: flex;
+  gap: 6px;
+}
+
+/* telas estreitas: a barra encolhe em vez de sair pela borda direita */
+
+.rabisco-cor {
+  min-width: 0;
+}
+
+.rabisco-botao {
+  min-width: 0;
+  padding: 0 4px;
+  white-space: nowrap;
+}
+
+@media (max-width: 380px) {
+  .rabisco-cor {
+    border-width: 2px;
+  }
+
+  .rabisco-tamanho {
+    width: 42px;
+    height: 44px;
+  }
+
+  .rabisco-botao {
+    height: 44px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 340px) {
+  .rabisco-tamanho {
+    width: 36px;
+  }
+
+  .rabisco-botao {
+    font-size: 13px;
+  }
+}
+
+.lendo-dica {
+  margin: 0;
+  text-align: center;
+  font-size: 18px;
+  opacity: .85;
+}
 
 /* ------------------------------------------------------------ celular deitado ou baixinho */
 
@@ -17117,6 +17500,73 @@ body.com-folha {
   .rostos .avatar {
     width: 34px !important;
     height: 34px !important;
+  }
+
+  .eng {
+    gap: 6px;
+  }
+
+  .eng-carta {
+    padding: 5px 10px;
+  }
+
+  .eng-carta.impostor .eng-autor .avatar {
+    width: 46px !important;
+    height: 46px !important;
+  }
+
+  .eng-carta.impostor .eng-autor b {
+    font-size: 22px;
+  }
+
+  .eng-carta.impostor > p {
+    margin-top: 2px;
+    font-size: 14.5px;
+  }
+
+  .eng-autor {
+    margin-top: 4px;
+    padding-top: 4px;
+  }
+
+  .eng-autor .avatar {
+    width: 34px !important;
+    height: 34px !important;
+  }
+
+  .eng-grupos.cheia .rostos .avatar {
+    width: 27px !important;
+    height: 27px !important;
+  }
+
+  .imp-tabela.duas .imp-cel-linha {
+    padding: 1px 7px;
+  }
+
+  .imp-tabela.duas .imp-cel-quem .avatar {
+    width: 18px !important;
+    height: 18px !important;
+  }
+
+  .tela-fixa[data-fase^="qe"] .grade-gente {
+    gap: 3px 4px;
+  }
+
+  .tela-fixa[data-fase^="qe"] .qe-cel-pergunta {
+    padding: 4px 10px;
+  }
+
+  .pp ol {
+    gap: 4px;
+  }
+
+  .lendo-dica {
+    font-size: 15px;
+    line-height: 1.2;
+  }
+
+  .danca-linha .danca-cel {
+    margin-top: 4px;
   }
 }
 
@@ -17160,6 +17610,46 @@ body.com-folha {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-content: start;
+  }
+
+  .rab-cel {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .rab-cel .rabisco-cel-quadro {
+    flex: none;
+    width: calc((100dvh - 150px) * 4 / 3);
+  }
+
+  .rab-lado {
+    flex: 1;
+    max-width: 420px;
+  }
+
+  .prancheta {
+    max-width: none;
+    display: grid;
+    grid-template-columns: auto minmax(0, 420px);
+    grid-template-rows: auto auto auto 1fr;
+    justify-content: center;
+    gap: 8px 14px;
+  }
+
+  .prancheta .rabisco-canvas {
+    grid-column: 1;
+    grid-row: 1 / span 4;
+    width: calc((100dvh - 186px) * 4 / 3);
+  }
+
+  .prancheta > :not(.rabisco-canvas) {
+    grid-column: 2;
+  }
+
+  .tela-fixa .cel-corpo > .rab-cel ~ .quem-resp > .fila-cel, .tela-fixa .cel-corpo > .prancheta ~ .quem-resp {
+    display: none;
   }
 
   .imp-tabela {
@@ -17496,10 +17986,6 @@ body.com-folha {
   box-shadow: 0 3px 0 rgba(0,0,0,.4);
 }
 
-.\[box-sizing\:border-box\] {
-  box-sizing: border-box;
-}
-
 .\[clip-path\:polygon\(40\%_0\2c _60\%_0\2c _100\%_100\%\2c _0_100\%\)\] {
   clip-path: polygon(40% 0, 60% 0, 100% 100%, 0 100%);
 }
@@ -17656,14 +18142,6 @@ body.com-folha {
   font-size: min(15vw, 66px);
 }
 
-.\[font-size\:min\(4\.6vw\2c 20\.2px\)\] {
-  font-size: min(4.6vw, 20.2px);
-}
-
-.\[font-size\:min\(6\.5vw\2c 28\.6px\)\] {
-  font-size: min(6.5vw, 28.6px);
-}
-
 .\[font-style\:normal\] {
   font-style: normal;
 }
@@ -17756,14 +18234,6 @@ body.com-folha {
   gap: 8px 22px;
 }
 
-.\[gap\:min\(2vw\2c 8\.8px\)\] {
-  gap: min(2vw, 8.8px);
-}
-
-.\[gap\:min\(3vw\2c 13\.2px\)\] {
-  gap: min(3vw, 13.2px);
-}
-
 .\[grid-template-columns\:1fr_1fr\] {
   grid-template-columns: 1fr 1fr;
 }
@@ -17840,10 +18310,6 @@ body.com-folha {
   letter-spacing: .06em;
 }
 
-.\[letter-spacing\:\.08em\] {
-  letter-spacing: .08em;
-}
-
 .\[letter-spacing\:2px\] {
   letter-spacing: 2px;
 }
@@ -17858,10 +18324,6 @@ body.com-folha {
 
 .\[margin-bottom\:8px\] {
   margin-bottom: 8px;
-}
-
-.\[margin-bottom\:min\(2vw\2c 8\.8px\)\] {
-  margin-bottom: min(2vw, 8.8px);
 }
 
 .\[margin-left\:-260px\] {
@@ -17884,20 +18346,12 @@ body.com-folha {
   margin-top: auto;
 }
 
-.\[margin-top\:min\(2vw\2c 8\.8px\)\] {
-  margin-top: min(2vw, 8.8px);
-}
-
 .\[margin\:-8px_0_0\] {
   margin: -8px 0 0;
 }
 
 .\[margin\:0\] {
   margin: 0;
-}
-
-.\[margin\:0_auto\] {
-  margin: 0 auto;
 }
 
 .\[margin\:10px_4px_8px\] {
@@ -17910,10 +18364,6 @@ body.com-folha {
 
 .\[margin\:6px_0\] {
   margin: 6px 0;
-}
-
-.\[margin\:min\(2vw\2c 8\.8px\)_0\] {
-  margin: min(2vw, 8.8px) 0;
 }
 
 .\[max-height\:720px\] {
@@ -17934,10 +18384,6 @@ body.com-folha {
 
 .\[max-width\:380px\] {
   max-width: 380px;
-}
-
-.\[max-width\:560px\] {
-  max-width: 560px;
 }
 
 .\[max-width\:900px\] {
@@ -18068,10 +18514,6 @@ body.com-folha {
   padding: 6px 12px;
 }
 
-.\[padding\:8px\] {
-  padding: 8px;
-}
-
 .\[padding\:8px_12px\] {
   padding: 8px 12px;
 }
@@ -18130,10 +18572,6 @@ body.com-folha {
 
 .\[vertical-align\:middle\] {
   vertical-align: middle;
-}
-
-.\[white-space\:pre-wrap\] {
-  white-space: pre-wrap;
 }
 
 .\[width\:0\] {

@@ -438,7 +438,7 @@ function PlacarCel({ v, titulo }) {
 /** Grade de gente para escolher (votar, roubar, chamar pro X1): colunas pelo tanto de gente,
  *  para caber na tela sem rolar. Em pé: 2, 3 ou 4 colunas; deitado: até 4 por linha. */
 function estiloGrade(n) {
-  const cols = n <= 1 ? 1 : n <= 4 ? 2 : n <= 9 ? 3 : 4;
+  const cols = n <= 1 ? 1 : n <= 4 ? 2 : n <= 9 ? 3 : n <= 12 ? 4 : 5;
   const deitado = n <= 4 ? Math.max(n, 1) : n <= 6 ? 3 : 4;
   const linhas = Math.ceil(n / cols);
   const av = linhas <= 2 ? 'min(16vw, 9dvh, 72px)' : linhas <= 3 ? 'min(13vw, 7dvh, 56px)' : 'min(10vw, 4.7dvh, 44px)';
@@ -932,7 +932,7 @@ function ImpostorCel({ v }) {
     }
     // a votação pela tabela precisa saber quem é quem; sem isso (TV numa versão antiga), a grade de rostos
     if (v.longe && m.voltas?.[0]?.some((j) => j.voto >= 0)) {
-      return html`${cabecalho}<p class="imp-frase forte"><b>Quem é o impostor?</b> Toque em quem você acha</p><${PalavrasImpostor} voltas=${m.voltas} votar=${votar} />`;
+      return html`${cabecalho}<p class="imp-frase forte"><b>Quem é o impostor?</b> <span>Toque em quem você acha</span></p><${PalavrasImpostor} voltas=${m.voltas} votar=${votar} />`;
     }
     return html`${cabecalho}<div class="votar-cel"><small><b>Quem é o impostor?</b></small><${GradeGente} gente=${m.candidatos ?? []} aoEscolher=${votar} /></div>`;
   }
@@ -1362,16 +1362,16 @@ function RabiscoCel({ v }) {
   useEffect(() => { setTxt(''); ref.current?.focus(); }, [p.n, p.meusChutes?.length]);
   if (p.souDesenhista) {
     return html`<${Prancheta} key=${`${p.n}-${p.palavra}`} palavra=${p.palavra} aoAcao=${(dados) => acao('rabisco', { dados })} />
-      <div class="tw-flex tw-flex-col tw-items-center [gap:min(2vw,8.8px)] [margin-top:min(2vw,8.8px)]">
+      <div class="rab-avisos">
         ${p.podeTrocar ? html`<button class="botao fino" onClick=${() => { if (acao('trocarPalavra')) vibrar(20); }}>🔄 Trocar a palavra (1 vez)</button>` : ''}
         <small>${p.acertaram ? `${p.acertaram} já ${p.acertaram === 1 ? 'acertou' : 'acertaram'}!` : 'Não escreva letras: só desenho!'}</small>
       </div>`;
   }
-  const quem = p.desenhista ? html`<div class="tw-flex tw-items-center tw-justify-center [gap:min(3vw,13.2px)] [font-size:min(4.6vw,20.2px)] [margin-bottom:min(2vw,8.8px)]"><${Avatar} id=${p.desenhista.personagem} tamanho="12vw" /><span><b>${p.desenhista.nome}</b> está desenhando</span></div>` : '';
+  const quem = p.desenhista ? html`<div class="rab-quem"><${Avatar} id=${p.desenhista.personagem} tamanho="40px" /><span><b>${p.desenhista.nome}</b> está desenhando</span></div>` : '';
   const desenho = p.tracos ? html`<div class="rabisco-cel-quadro"><${QuadroDesenho} key=${p.n} tracos=${p.tracos} geracao=${p.geracao} /></div>` : '';
-  const mascara = html`<div class="tw-text-center [font-family:var(--fonte-forte)] [font-size:min(6.5vw,28.6px)] [letter-spacing:.08em] [white-space:pre-wrap] [margin:min(2vw,8.8px)_0]">${p.mascara}</div>`;
+  const mascara = html`<div class=${`rab-mascara ${(p.mascara?.length ?? 0) > 22 ? 'longa' : ''}`}>${p.mascara}</div>`;
   if (p.acertei) {
-    return html`${quem}${desenho}<div class="enviado"><div class="check">✔</div><b>Acertou!</b><small>Quanto mais cedo, mais pontos.</small></div>`;
+    return html`<div class="rab-cel">${desenho}<div class="rab-lado">${quem}<div class="enviado"><div class="check">✔</div><b>Acertou!</b><small>Quanto mais cedo, mais pontos.</small></div></div></div>`;
   }
   const enviar = (e) => {
     e.preventDefault();
@@ -1379,13 +1379,14 @@ function RabiscoCel({ v }) {
     if (t && acao('responder', { valor: t })) vibrar(30);
   };
   const erros = p.meusChutes?.length ? html`<ul class="chutes-cel">${p.meusChutes.map((c) => html`<li>✖ ${c}</li>`)}</ul>` : '';
-  return html`${quem}${desenho}${mascara}
-    <form class="digitar" onSubmit=${enviar}>
+  // o quadro e o campo ficam juntos: com o teclado aberto dá para ver o desenho enquanto escreve
+  return html`<div class="rab-cel">${desenho}<div class="rab-lado">${quem}${mascara}
+    <form class="digitar rab-chute" onSubmit=${enviar}>
       <input ref=${ref} value=${txt} maxlength="40" autocomplete="off" autocorrect="off" spellcheck="false"
         onInput=${(e) => setTxt(e.target.value)} placeholder="O que é o desenho?" />
-      <button class="botao grande" type="submit" disabled=${!txt.trim()}>Chutar</button>
-      <small>Pode chutar quantas vezes quiser.${p.tracos ? '' : ' Olhe o desenho na TV!'}</small>
-    </form>${erros}`;
+      <button class="botao" type="submit" disabled=${!txt.trim()}>Chutar</button>
+    </form>${erros}
+    <small class="rab-dica">Pode chutar quantas vezes quiser.${p.tracos ? '' : ' Olhe o desenho na TV!'}</small></div></div>`;
 }
 
 /** Quem é Mais Provável?: um botão para cada pessoa da sala (pode votar em si mesmo). */
@@ -2088,7 +2089,7 @@ function Jogo({ v: vista }) {
           ${v.aposta?.souSorteado ? html`<b>Você está na berlinda!</b>` : ''}
           <${MinhaAposta} v=${v} />
           ${v.pergunta?.tipo === 'memoria' ? html`<${Memorizar} v=${v} />` : html`<${CartaoPergunta} v=${v} />`}
-          <p class="[margin:0] tw-text-center [font-size:18px] [opacity:.85]">${decorandoCegas(v.pergunta) ? 'Decore bem: daqui a pouco elas somem!' : v.rodada?.tipo === 'campainha' && !v.longe ? 'Prepare o dedo: já vai valer!' : 'Prepare-se: já vai valer!'}</p>
+          <p class="lendo-dica">${decorandoCegas(v.pergunta) ? 'Decore bem: daqui a pouco elas somem!' : v.rodada?.tipo === 'campainha' && !v.longe ? 'Prepare o dedo: já vai valer!' : 'Prepare-se: já vai valer!'}</p>
         </div>`;
         break;
       }

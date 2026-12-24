@@ -146,7 +146,7 @@ export function Revelacao({ v, ver, confete = null, mapa = null, imagem = null }
         ${ver.selos.length ? html`<div class="rev-selos">${ver.selos.map((s) => html`<span key=${s}>${s}</span>`)}</div>` : ''}</div>
       ${r.pontos && !v.secreto ? html`<b class=${`rev-pontos ${r.pontos < 0 ? 'perda' : ''}`}>${r.pontos > 0 ? '+' : '−'}${pontos(Math.abs(r.pontos))}</b>` : ''}
     </div>
-    ${lo?.enganados?.length ? html`<div class="rev-enganei"><b>🤥 Você enganou ${lo.enganados.length === 1 ? '1 pessoa' : `${lo.enganados.length} pessoas`}!</b><${Rostos} gente=${lo.enganados} max=${6} tamanho="40px" /></div>` : ''}
+    ${lo?.enganados?.length ? html`<div class=${`rev-enganei ${lo.enganados.length > 3 ? 'muitos' : ''}`}><b>🤥 Você enganou ${lo.enganados.length === 1 ? '1 pessoa' : `${lo.enganados.length} pessoas`}!</b><${Rostos} gente=${lo.enganados} max=${6} tamanho="40px" /></div>` : ''}
     ${pergunta ? html`<p class="rev-pergunta">${pergunta}</p>` : ''}
     ${imagem}
     <${Quadro} v=${v} r=${r} mapa=${mapa} />

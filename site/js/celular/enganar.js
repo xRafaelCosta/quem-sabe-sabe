@@ -14,10 +14,10 @@ function Veredito({ v, bom, neutro = false, titulo, children, pts }) {
 }
 
 /** "Caíram (3)" com os rostos e os nomes. */
-function Grupo({ tipo, titulo, gente, vazio }) {
+function Grupo({ tipo, titulo, gente, vazio, cheia }) {
   if (!gente.length && !vazio) return null;
   return html`<div class=${`eng-grupo ${tipo}`}><b>${titulo}${gente.length ? ` (${gente.length})` : ''}</b>
-    ${gente.length ? html`<${Rostos} gente=${gente} max=${8} tamanho="42px" />` : html`<small>${vazio}</small>`}</div>`;
+    ${gente.length ? html`<${Rostos} gente=${gente} max=${cheia ? 12 : 8} tamanho="42px" />` : html`<small>${vazio}</small>`}</div>`;
 }
 
 const SINAL = { acertou: '✔', errou: '✖', minha: '✎', nada: '–' };
@@ -36,6 +36,7 @@ export function ResultadoQE({ v, r, pergunta, resposta }) {
   // TV aberta numa versão antiga não manda em quem votei nem os nomes de quem caiu
   const enganados = Array.isArray(r.enganados) ? r.enganados : [];
   const acertaram = Array.isArray(r.acertaram) ? r.acertaram : [];
+  const cheia = Math.max(enganados.length, acertaram.length) > 4;
   const titulo = r.souAutor
     ? (r.enganei ? `Você enganou ${r.enganei === 1 ? '1 pessoa' : `${r.enganei} pessoas`}!` : enganados.length + acertaram.length ? 'Todo mundo te descobriu!' : 'Ninguém votou na sua')
     : r.acertei ? '✔ Acertou!' : r.votei ? '✖ Errou!' : 'Você não votou';
@@ -46,9 +47,9 @@ export function ResultadoQE({ v, r, pergunta, resposta }) {
     <//>
     <div class="eng-carta"><small>${pergunta}</small><q>${resposta.texto}</q>
       <div class="eng-autor"><${Avatar} id=${r.autor.personagem} tamanho="46px" /><span>Quem escreveu:<b>${r.souAutor ? 'você!' : r.autor.nome}</b></span></div></div>
-    <div class="eng-grupos">
-      <${Grupo} tipo="caiu" titulo=${r.souAutor ? 'Caíram na sua' : 'Erraram'} gente=${enganados} vazio=${r.souAutor ? 'Ninguém caiu' : 'Ninguém errou'} />
-      <${Grupo} tipo="viu" titulo=${r.souAutor ? 'Te descobriram' : 'Acertaram'} gente=${acertaram} vazio=${r.souAutor ? 'Ninguém descobriu' : 'Ninguém acertou'} />
+    <div class=${`eng-grupos ${cheia ? 'cheia' : ''}`}>
+      <${Grupo} cheia=${cheia} tipo="caiu" titulo=${r.souAutor ? 'Caíram na sua' : 'Erraram'} gente=${enganados} vazio=${r.souAutor ? 'Ninguém caiu' : 'Ninguém errou'} />
+      <${Grupo} cheia=${cheia} tipo="viu" titulo=${r.souAutor ? 'Te descobriram' : 'Acertaram'} gente=${acertaram} vazio=${r.souAutor ? 'Ninguém descobriu' : 'Ninguém acertou'} />
     </div>
     <${Historico} lista=${r.historico} />
   </div>`;
@@ -57,6 +58,7 @@ export function ResultadoQE({ v, r, pergunta, resposta }) {
 export function ResultadoImpostor({ v, r }) {
   const enganados = Array.isArray(r.enganados) ? r.enganados : [];
   const acertaram = Array.isArray(r.acertaram) ? r.acertaram : [];
+  const cheia = Math.max(enganados.length, acertaram.length) > 4;
   const titulo = r.souImpostor ? (r.descoberto ? 'Você foi pego!' : 'Você escapou!')
     : r.acertei ? 'Você descobriu o impostor!' : r.meuVoto ? 'Errou o voto!' : 'Você não votou';
   return html`<div class="eng">
@@ -69,9 +71,9 @@ export function ResultadoImpostor({ v, r }) {
         <span>O impostor era<b>${r.souImpostor ? 'você!' : r.impostor.nome}</b><small>${r.descoberto ? 'A turma pegou' : 'Escapou da turma'}</small></span></div>
       <p>A palavra era <b>${r.palavra}</b> <small>(${r.tema})</small></p>
     </div>
-    <div class="eng-grupos">
-      <${Grupo} tipo="caiu" titulo=${r.souImpostor ? 'Você enganou' : 'O impostor enganou'} gente=${enganados} vazio="Ninguém foi enganado" />
-      <${Grupo} tipo="viu" titulo=${r.souImpostor ? 'Te descobriram' : 'Descobriram'} gente=${acertaram} vazio="Ninguém descobriu" />
+    <div class=${`eng-grupos ${cheia ? 'cheia' : ''}`}>
+      <${Grupo} cheia=${cheia} tipo="caiu" titulo=${r.souImpostor ? 'Você enganou' : 'O impostor enganou'} gente=${enganados} vazio="Ninguém foi enganado" />
+      <${Grupo} cheia=${cheia} tipo="viu" titulo=${r.souImpostor ? 'Te descobriram' : 'Descobriram'} gente=${acertaram} vazio="Ninguém descobriu" />
     </div>
   </div>`;
 }
