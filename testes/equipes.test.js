@@ -10,6 +10,7 @@ import { normalizarConfig, configDoPacote, comModo, sortearRodadas, ajustarAoGru
 import { mesmaConfig, jogosDoModo } from '../site/js/core/menu.js';
 import { vistaCelular } from '../site/js/core/vista.js';
 import { guardarPartida, restaurarPartida } from '../site/js/core/guardar.js';
+import { retratoPartida, desempacotar } from '../site/js/comum/espelho.js';
 import {
   faltamParaEquipes, avisoEquipes, limparNomeEquipe, nomeDaEquipe, intercalar, equipeNaFrente, TAMANHO_NOME_EQUIPE, TEMPO_NOME_EQUIPE,
 } from '../site/js/core/equipes.js';
@@ -468,6 +469,8 @@ function noJogo(tipo, perguntas, n = 6, semente = 7) {
   p.avancar();
   return p;
 }
+/** A partida como a tela do computador recebe. */
+const noComputador = (p) => Object.assign(Object.create(Partida.prototype), desempacotar(JSON.parse(JSON.stringify(retratoPartida(p)))));
 const rivais = (p, id) => p.equipes.ids[1 - p.ladoDe(id)];
 const aliados = (p, id) => p.equipes.ids[p.ladoDe(id)].filter((x) => x !== id);
 
@@ -478,6 +481,7 @@ test('equipes: no Impostor só a rival vota, e só em gente da equipe dele', () 
   const chute = () => { p.abrirImpostor(1000); I.ids.forEach((id, i) => p.responderImpostor(id, `dica${i}v${I.volta}`)); };
   chute();
   for (const id of I.ids) assert.ok(!('lados' in vistaCelular(p, id, 1).impostor), 'antes da votação ninguém sabe de que equipe ele é');
+  assert.ok(!/"lado/.test(JSON.stringify(noComputador(p).impostor)), 'nem a tela do computador recebe');
   p.avancar();
   chute();
   p.avancar();
@@ -489,6 +493,8 @@ test('equipes: no Impostor só a rival vota, e só em gente da equipe dele', () 
   assert.equal(vista.lados.voto, true);
   assert.equal(vista.lados.dele.nome, nomeDaEquipe(p.equipes, p.ladoDe(impostor)));
   assert.equal(vistaCelular(p, amigo, 1).impostor.lados.voto, false);
+  assert.equal(noComputador(p).impostor.impostor, undefined);
+  assert.equal(noComputador(p).ladoDoImpostor(), p.ladoDe(impostor), 'na votação o computador sabe só a equipe');
   p.abrirImpostor(5000);
   assert.deepEqual(vistaCelular(p, votam[0], 5000).impostor.candidatos.map((c) => c.nome).sort(), p.equipes.ids[p.ladoDe(impostor)].map((x) => x.toUpperCase()).sort());
   assert.equal(vistaCelular(p, amigo, 5000).impostor.candidatos, null);
@@ -516,6 +522,8 @@ test('equipes: no Quem Escreveu? só a rival do autor vota', () => {
     p.abrirQE(2000 + k);
     const autor = p.qe.autores[p.qe.item];
     const [amigo, outroAmigo] = aliados(p, autor);
+    assert.deepEqual(noComputador(p).qe.autores, []);
+    assert.equal(noComputador(p).ladoDoAutor(), p.ladoDe(autor));
     assert.equal(p.responderQE(amigo, autor).ok, false, 'aliado do autor não vota');
     assert.equal(vistaCelular(p, amigo, 1).qe.candidatos, null);
     assert.equal(vistaCelular(p, amigo, 1).qe.total, 3);

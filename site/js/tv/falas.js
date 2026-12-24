@@ -500,7 +500,7 @@ export const FALAS = {
     'Rodada Lorota! Eu mostro uma palavra difícil e vocês inventam o significado. Depois, todo mundo tenta achar a verdadeira. Quem enganar alguém da equipe rival ganha pontos. Enganar aliado não vale nada!',
   ],
   rabiscoEquipes: [
-    'Rodada Rabisco! Um desenha a palavra secreta, e só a equipe dele adivinha, no celular. A equipe rival assiste e espera a vez. Valendo!',
+    'Rodada Rabisco! Um desenha a palavra secreta, e só a própria equipe adivinha, no celular. A equipe rival assiste e espera a vez. Valendo!',
   ],
   rabiscoAzul: [
     'Vez da equipe azul! Quem desenha já sabe a palavra. Equipe azul, chutem no celular!',

@@ -54,7 +54,8 @@ export function PresenteCel({ v, escolher, grade, vibrar }) {
     texto = m.souDono ? '🛡️ Seu escudo segurou: você não perdeu nada.' : `🛡️ O escudo de ${dono.nome} segurou.`;
   } else {
     titulo = m.bomba ? 'Era uma bomba!' : 'Eram pontos!';
-    const quem = m.souDono ? 'Você' : dono.nome;
+    const time = v.equipes?.times.find((t) => t.membros.some((x) => x.nome === dono.nome)); // em equipes os pontos são dela
+    const quem = time ? `${time.icone} ${time.nome}` : m.souDono ? 'Você' : dono.nome;
     texto = !m.bomba ? `${quem} ganhou ${pontos(m.valor)} pontos.` : r.pontos === 0 ? `${quem} não tinha pontos para perder.` : `${quem} perdeu ${pontos(r.pontos == null ? m.valor : -r.pontos)} pontos.`;
   }
   // quem viu o conteúdo tem um motivo para falar: convencer a 2ª pessoa

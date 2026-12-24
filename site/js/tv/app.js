@@ -909,20 +909,20 @@ function TelaImpostor() {
   const subtitulo = fase === 'impostorVotando' ? 'hora de votar' : fase === 'impostorResultado' ? 'a revelação' : `volta ${I.volta} de 2`;
   // em equipes, na hora do voto se sabe de que equipe ele é, e só a rival vota
   const E = partida.equipes;
-  const dele = partida.ladoDe(I.impostor);
+  const dele = E && ['impostorVotando', 'impostorResultado'].includes(fase) ? partida.ladoDoImpostor() : null;
   const dicas = {
     impostorEscrevendo: I.etapa === 'espera'
       ? 'Olhem o celular! Todo mundo tem a palavra secreta… menos um impostor.'
       : I.volta === 1 ? 'Escreva UMA palavra ligada à palavra secreta. Sem entregar demais!' : 'Mais uma palavra! As da volta 1 estão aí para ajudar.',
     impostorMostrando: 'Analisem as palavras: quem está disfarçando?',
-    impostorVotando: E ? html`<span>O impostor é de ${nomeEquipe(dele)}. Quem vota: ${nomeEquipe(1 - dele)}</span>` : I.etapa === 'espera' ? 'Hora de votar! Quem é o impostor?' : 'Quem é o impostor? Votem no celular!',
+    impostorVotando: dele != null ? html`<span>O impostor é de ${nomeEquipe(dele)}. Quem vota: ${nomeEquipe(1 - dele)}</span>` : I.etapa === 'espera' ? 'Hora de votar! Quem é o impostor?' : 'Quem é o impostor? Votem no celular!',
   };
   let palco;
   if (fase === 'impostorResultado') {
     const r = partida.resultado.impostor;
     const revelado = I.revelado;
     const rosto = (id) => ({ nome: partida.jogador(id).nome, personagem: partida.jogador(id).personagem });
-    const ordem = sala.slice().sort((a, b) => (r.contagem[b] ?? 0) - (r.contagem[a] ?? 0));
+    const ordem = sala.filter((id) => dele == null || partida.ladoDe(id) === dele).sort((a, b) => (r.contagem[b] ?? 0) - (r.contagem[a] ?? 0));
     const quem = revelado ? partida.jogador(r.impostor) : null;
     const paraEquipe = E ? ' para a equipe' : '';
     palco = html`<div class=${`imp-resultado ${revelado ? 'revelado' : ''}`}>
@@ -935,7 +935,7 @@ function TelaImpostor() {
       </div>` : html`<div class="imp-suspense"><span>🕵️</span><b>Quem será o impostor?</b></div>`}
       <${Suspeitos} linhas=${ordem.map((id) => ({ id, ...rosto(id), palavras: I.palavras.map((m) => m[id] ?? null), eleitores: sala.filter((x) => r.votos[x] === id).map((x) => ({ id: x, ...rosto(x) })) }))}
         impostor=${revelado ? { id: r.impostor, pego: r.descoberto, ptsVoto: secreto ? 0 : PONTOS.impostorAcerto * r.mult } : null}
-        sem=${(E ? partida.contra(r.impostor, sala) : sala).filter((id) => !r.votos[id] && !(revelado && id === r.impostor)).map((id) => partida.jogador(id).nome)} />
+        sem=${sala.filter((id) => dele == null || partida.ladoDe(id) !== dele).filter((id) => !r.votos[id] && !(revelado && id === r.impostor)).map((id) => partida.jogador(id).nome)} />
     </div>`;
   } else {
     const votando = fase === 'impostorVotando';
@@ -994,14 +994,15 @@ function TelaQE() {
   const secreto = partida.placarSecreto;
   const item = Q.itens[Q.item];
   const subtitulo = fase === 'qeEscrevendo' ? 'respondam no celular' : fase === 'qeRevelando' ? 'a revelação' : fase === 'qeVazio' ? 'poucas respostas' : `resposta ${Q.item + 1} de ${Q.itens.length}`;
+  // em equipes se sabe de que equipe é a resposta, e só a rival vota
+  const E = partida.equipes;
+  const dele = E && item && ['qeVotando', 'qeRevelando'].includes(fase) ? partida.ladoDoAutor() : null;
+  const votam = dele == null ? null : sala.filter((id) => partida.ladoDe(id) !== dele);
   const dicas = {
     qeEscrevendo: Q.etapa === 'espera' ? 'Olhem a pergunta! Vocês vão responder no celular.' : `Respondam no celular. Vale imitar o jeito de ${E ? 'um aliado' : 'outro jogador'}!`,
-    qeVotando: votam ? html`<span>Resposta de ${nomeEquipe(partida.ladoDe(autorDaVez))}. Quem vota: ${nomeEquipe(1 - partida.ladoDe(autorDaVez))}</span>` : Q.etapa === 'espera' ? 'Quem escreveu esta resposta?' : 'Quem escreveu? Votem no celular!',
+    qeVotando: votam ? html`<span>Resposta de ${nomeEquipe(dele)}. Quem vota: ${nomeEquipe(1 - dele)}</span>` : Q.etapa === 'espera' ? 'Quem escreveu esta resposta?' : 'Quem escreveu? Votem no celular!',
   };
   const quantos = fase === 'qeEscrevendo' ? Object.keys(Q.respostas).length : Object.keys(Q.votos).length;
-  const E = partida.equipes;
-  const autorDaVez = Q.autores?.[Q.item];
-  const votam = E && item ? partida.contra(autorDaVez, sala) : null; // em equipes, só a rival de quem escreveu
   const totalVotantes = votam ? votam.length : Math.max(0, sala.length - 1);
   let palco;
   if (fase === 'qeEscrevendo') {

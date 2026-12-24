@@ -229,3 +229,24 @@ Telas e nota aprovadas às 16h46 e publicado em seguida (PR 33). Regra completa 
   está escolhendo sai da partida, vem o próximo presente; com menos de 3 pessoas a rodada acaba.
 - Ele recusou: presente rodando entre várias pessoas e valor que cresce.
 - 25 falas novas do Zé, com voz gravada.
+
+## 16. Modo Equipes (partida inteira)
+
+Pedido pelo Rafa em 24/12/2026, por voz: não é uma rodada, é um **modo** para a partida inteira, ao lado do modo de sempre.
+Mesmos jogos e mesma escolha de rodadas; os pontos de cada um vão para a equipe, e vence a equipe que somar mais. Às 17h31 ele
+liberou publicar assim que terminasse. Regra completa em `docs/ESPECIFICACAO.md`, "Modo Equipes".
+
+- Decidido por ele: os nomes "Individual" e "Equipes"; um líder sorteado em cada equipe só para escrever o nome dela, que
+  aparece na tela; só com número **par** de pessoas; ninguém joga contra o próprio aliado; nos duelos ninguém vota, quem está
+  de fora só torce.
+- Seis jogos mudam dentro do modo, para ninguém atacar o aliado (lista enviada a ele em 24/12): Impostor, Quem Escreveu?,
+  Lorota, Rabisco, Presente de Grego e Cassino.
+- Definido por nós, avisado ao Rafa: mínimo de 4 pessoas; 30 s para o nome (sem nome, fica "Equipe Azul" ou "Equipe
+  Laranja"), até 16 letras e diferente do da rival; quem dirige pode sortear de novo; o Time contra Time e o Derruba o Líder
+  ficam de fora; o Ladrão rouba direto da equipe rival; o Coringa vai para alguém da equipe que está atrás; quem chega no meio
+  completa a equipe menor ou espera mais uma pessoa; se alguém cair, o jogo segue; empate no fim vai para uma pergunta de
+  desempate, e se ninguém responder as duas são campeãs; o impostor reveza de equipe a cada jogo.
+- Falas novas do Zé: 44, com voz gravada. O nome escolhido pela equipe não tem voz (é livre): o Zé fala a cor.
+- Ajustados junto, no Individual também: Code BOOM na TV (o relógio cobria o título e os chutes não cabiam com muita gente) e
+  a mensagem do Cassino no celular de quem abriu quando ninguém topa.
+- **Jogo novo daqui para a frente**: ponto só entra por `somar` e se consulta por `saldo`; quem pode ser alvo sai de `contra`.

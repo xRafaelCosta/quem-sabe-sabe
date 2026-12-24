@@ -780,7 +780,7 @@ export function vistaImpostor(p, id, agora) {
     v.resultado = {
       revelado: I.revelado,
       fim: r.fim,
-      votos: I.ids.map((i) => ({ ...pessoa(i), n: r.contagem[i] ?? 0, eleitores: I.ids.filter((x) => r.votos[x] === i && p.jogador(x)).map(pessoa) })),
+      votos: I.ids.map((i) => ({ ...pessoa(i), ...(p.equipes ? { aliado: p.ladoDe(i) !== p.ladoDoImpostor() } : {}), n: r.contagem[i] ?? 0, eleitores: I.ids.filter((x) => r.votos[x] === i && p.jogador(x)).map(pessoa) })),
     };
     if (I.revelado) {
       const meu = p.resultado.porJogador[id];

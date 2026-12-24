@@ -20276,7 +20276,8 @@ body.com-folha {
 }
 
 .rabisco-tv-artista .na-equipe {
-  max-width: 190px;
+  max-width: 280px;
+  font-size: 21px;
   font-size: inherit;
 }
 
@@ -20286,6 +20287,14 @@ body.com-folha {
 
 .eng-hist i.aliado {
   background: transparent;
+}
+
+.eq-frase {
+  white-space: nowrap;
+}
+
+.imp-cel-linha.aliado {
+  opacity: .45;
 }
 
 .tw-pointer-events-none {

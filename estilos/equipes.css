@@ -117,6 +117,8 @@
 /* os jogos de enganar em equipes: o nome da equipe no meio da frase, e a rival (que vota) com as palavras apagadas */
 .na-equipe { display: inline-block; max-width: 460px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: bottom; padding: 0 .45em .05em; border-radius: .5em; background: #1f62d0; color: #fff; }
 .na-equipe.t1 { background: #c95a00; }
-.rabisco-tv-artista .na-equipe { max-width: 190px; font-size: inherit; }
+.rabisco-tv-artista .na-equipe { max-width: 280px; font-size: 21px; font-size: inherit; }
 .imp-linha.so-vota .imp-pal { opacity: .3; }
 .eng-hist i.aliado { background: transparent; }
+.eq-frase { white-space: nowrap; }
+.imp-cel-linha.aliado { opacity: .45; }

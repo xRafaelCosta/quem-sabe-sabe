@@ -70,7 +70,7 @@ export function SuspeitosCel({ r, voltas = [] }) {
   const mostra = linhas.filter((s) => s.eleitores.length || s.i === era);
   // lista comprida: o impostor vai para o topo, para não ficar escondido embaixo
   if (mostra.length > 6) mostra.sort((a, b) => (b.i === era) - (a.i === era));
-  const resto = linhas.filter((s) => !mostra.includes(s));
+  const resto = linhas.filter((s) => !mostra.includes(s) && !s.aliado); // `aliado`: em equipes, não podia receber voto
   return html`<div class=${`sus-cel ${mostra.length > 6 ? 'duas' : mostra.length > 4 ? 'justa' : ''} ${mostra.length > 10 ? 'lotada' : ''} ${r.revelado ? 'revelado' : ''}`}>
     ${mostra.map((s) => html`<div class=${`sus-cj ${s.i === era ? 'era' : ''} ${s.eu ? 'eu' : ''}`} key=${s.i}>
       <${Avatar} id=${s.personagem} tamanho="42px" humor=${s.i === era ? (r.descoberto ? 'errou' : 'acertou') : null} />

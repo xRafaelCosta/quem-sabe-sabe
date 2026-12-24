@@ -2358,6 +2358,9 @@ export class Partida {
     return this.equipes ? this.contra(I.impostor, I.ids) : I.ids.slice();
   }
 
+  /** De que equipe é o impostor. (No espelho do computador o nome dele é segredo e só vem o `lado`.) */
+  ladoDoImpostor() { return this.impostor.lado ?? this.ladoDe(this.impostor.impostor); }
+
   /** Quem os outros podem acusar (na ordem da sala, sem mim): o celular vota pelo número. Em equipes, a equipe do impostor. */
   candidatosImpostor(id) {
     const I = this.impostor;
@@ -2764,6 +2767,9 @@ export class Partida {
     const autor = Q.autores[Q.item];
     return Q.ids.filter((x) => x !== id && (!this.equipes || this.ladoDe(x) === this.ladoDe(autor)));
   }
+
+  /** De que equipe é quem escreveu a resposta da vez. (No espelho do computador só vem o `lado`.) */
+  ladoDoAutor() { return this.qe.lado ?? this.ladoDe(this.qe.autores[this.qe.item]); }
 
   /** Quem vota na resposta atual: a sala toda, menos o autor dela (em equipes, só a rival do autor). */
   votantesQE() {

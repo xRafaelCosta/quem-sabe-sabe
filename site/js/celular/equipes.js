@@ -14,6 +14,9 @@ export function marcaEquipe(v, nome) {
   return time ? `${time.icone} ` : '';
 }
 
+/** O nome da equipe no meio de uma frase: a cor e o nome não se separam na quebra de linha. */
+export const nomeEquipe = (time) => html`<b class="eq-frase">${time.icone} ${time.nome}</b>`;
+
 /** As duas equipes lado a lado, com a gente de cada uma. `extra(lado)`: o que vai embaixo do nome. */
 function Quadros({ E, extra = () => '', classe = () => '' }) {
   return html`<div class="times-cel-quadros">${E.times.map((t, k) => html`<section class=${`t${k} ${classe(k)}`} key=${k}>

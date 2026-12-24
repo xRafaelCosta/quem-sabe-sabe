@@ -27,7 +27,7 @@ import { MapaTV } from '../tv/mapa-tv.js';
 import { geometria } from '../core/mapa.js';
 import { Prancheta } from './prancheta.js';
 import { QuadroDesenho } from '../tv/quadro-desenho.js';
-import { marcaEquipe, suspenseDoPodio, EquipesCel, EsperaEquipe, PlacarEquipesCel, PodioEquipesCel, RouboEquipesCel } from './equipes.js';
+import { marcaEquipe, nomeEquipe, suspenseDoPodio, EquipesCel, EsperaEquipe, PlacarEquipesCel, PodioEquipesCel, RouboEquipesCel } from './equipes.js';
 import { CenarioCel, ZeNoPalco, QuemRespondeu, FilaDaRevelacao } from './palco.js';
 import { Revelacao, COM_PALPITES } from './revelacao.js';
 import { ResultadoQE, ResultadoImpostor, SuspeitosCel } from './enganar.js';
@@ -866,7 +866,8 @@ function GeniusRodadaCel({ v }) {
 }
 
 /** As palavras de cada volta (as mesmas que a TV mostra). */
-function PalavrasImpostor({ voltas, votar = null, meuVoto = null }) {
+/** `soRival`: em equipes, só a gente da equipe do impostor pode receber voto (as linhas dos aliados apagam). */
+function PalavrasImpostor({ voltas, votar = null, meuVoto = null, soRival = false }) {
   if (!voltas?.length) return null;
   const jaVotei = meuVoto != null;
   const linha = (j, i) => {
@@ -876,7 +877,7 @@ function PalavrasImpostor({ voltas, votar = null, meuVoto = null }) {
     if ((votar || jaVotei) && !j.eu && j.voto >= 0) {
       return html`<button class=${`imp-cel-linha votavel ${jaVotei ? (meuVoto === j.voto ? 'marcada' : 'apagada') : ''}`} disabled=${jaVotei} key=${i} onClick=${() => votar?.(j.voto)}>${conteudo}</button>`;
     }
-    return html`<div class=${`imp-cel-linha ${j.eu ? 'eu' : ''}`} key=${i}>${conteudo}</div>`;
+    return html`<div class=${`imp-cel-linha ${j.eu ? 'eu' : ''} ${soRival && (votar || jaVotei) ? 'aliado' : ''}`} key=${i}>${conteudo}</div>`;
   };
   return html`<div class=${`imp-tabela ${voltas[0].length > 7 ? 'duas' : ''} v${voltas.length}`}>
     <div class="imp-cel-cab"><span></span>${voltas.map((_, k) => html`<span>Volta ${k + 1}</span>`)}</div>
@@ -934,21 +935,21 @@ function ImpostorCel({ v }) {
   if (v.fase === 'impostorVotando') {
     const votar = (i) => { if (acao('impostor', { valor: i })) vibrar(30); };
     if (L && !L.voto) {
-      return html`${cabecalho}<p class="imp-frase"><b>O impostor é da sua equipe${m.souImpostor ? ': é você!' : '!'}</b> Quem vota é ${L.rival.icone} <b>${L.rival.nome}</b>. ${m.souImpostor ? 'Disfarce!' : 'Confunda a rival!'}${m.etapa === 'votando' ? html`<br />${m.prontos} de ${m.total} já votaram` : ''}</p>${tabela}`;
+      return html`${cabecalho}<p class="imp-frase"><b>O impostor é da sua equipe${m.souImpostor ? ': é você!' : '!'}</b> Quem vota é ${nomeEquipe(L.rival)}. ${m.souImpostor ? 'Disfarce!' : 'Confunda a rival!'}${m.etapa === 'votando' ? html`<br />${m.prontos} de ${m.total} já votaram` : ''}</p>${tabela}`;
     }
     if (m.etapa === 'espera') {
-      if (L) return html`${cabecalho}<p class="imp-frase">🗳️ <b>O impostor é de ${L.dele.icone} ${L.dele.nome}!</b> Só a sua equipe vota.</p>${tabela}`;
+      if (L) return html`${cabecalho}<p class="imp-frase">🗳️ <b>O impostor é de ${nomeEquipe(L.dele)}!</b> Só a sua equipe vota.</p>${tabela}`;
       return html`${cabecalho}<p class="imp-frase">🗳️ <b>Prepare-se para votar!</b> Quem é o impostor?</p>${tabela}`;
     }
     if (m.votei) {
       return html`${cabecalho}<p class="imp-frase">✔ <b>Você votou em ${m.candidatos?.[m.meuVoto]?.nome ?? ''}</b> · ${m.prontos} de ${m.total} já votaram</p>
-        ${v.longe ? html`<${PalavrasImpostor} voltas=${m.voltas} meuVoto=${m.meuVoto} />` : ''}`;
+        ${v.longe ? html`<${PalavrasImpostor} voltas=${m.voltas} meuVoto=${m.meuVoto} soRival=${Boolean(L)} />` : ''}`;
     }
     // a votação pela tabela precisa saber quem é quem; sem isso (TV numa versão antiga), a grade de rostos
     if (v.longe && m.voltas?.[0]?.some((j) => j.voto >= 0)) {
-      return html`${cabecalho}<p class="imp-frase forte"><b>Quem é o impostor?</b> <span>${L ? html`Ele é de ${L.dele.icone} ${L.dele.nome}` : 'Toque em quem você acha'}</span></p><${PalavrasImpostor} voltas=${m.voltas} votar=${votar} />`;
+      return html`${cabecalho}<p class="imp-frase forte"><b>Quem é o impostor?</b> <span>${L ? html`Toque em alguém de ${nomeEquipe(L.dele)}` : 'Toque em quem você acha'}</span></p><${PalavrasImpostor} voltas=${m.voltas} votar=${votar} soRival=${Boolean(L)} />`;
     }
-    return html`${cabecalho}<div class="votar-cel"><small><b>Quem é o impostor?</b>${L ? html` Ele é de ${L.dele.icone} ${L.dele.nome}` : ''}</small><${GradeGente} gente=${m.candidatos ?? []} aoEscolher=${votar} /></div>`;
+    return html`${cabecalho}<div class="votar-cel"><small><b>Quem é o impostor?</b>${L ? html` Ele é de ${nomeEquipe(L.dele)}` : ''}</small><${GradeGente} gente=${m.candidatos ?? []} aoEscolher=${votar} /></div>`;
   }
   // revelação
   const r = m.resultado;
@@ -1011,16 +1012,16 @@ function QuemEscreveuCel({ v }) {
   if (v.fase === 'qeVotando') {
     const L = m.lados; // modo Equipes: de que equipe é a resposta e quem vota
     if (L && !L.voto && !m.souAutor) {
-      return html`${cabecalho}${pergunta}${resposta}<div class="aviso-cel olhe compacto"><div class="olho">🤫</div><b>É de um aliado seu!</b>Quem vota é ${L.rival.icone} ${L.rival.nome}. Não entregue!${m.etapa === 'votando' ? html`<small>${m.prontos} de ${m.total} já votaram</small>` : ''}</div>`;
+      return html`${cabecalho}${pergunta}${resposta}<div class="aviso-cel olhe compacto"><div class="olho">🤫</div><b>É de um aliado seu!</b>Quem vota é ${nomeEquipe(L.rival)}. Não entregue!${m.etapa === 'votando' ? html`<small>${m.prontos} de ${m.total} já votaram</small>` : ''}</div>`;
     }
     if (m.etapa === 'espera') {
-      return html`${cabecalho}${pergunta}${resposta}<div class="aviso-cel olhe compacto"><div class="olho">🗳️</div><b>${L && !m.souAutor ? `É de ${L.dele.icone} ${L.dele.nome}!` : 'Prepare-se para votar!'}</b>${L && m.souAutor ? 'A equipe rival vota.' : 'Quem escreveu?'}</div>`;
+      return html`${cabecalho}${pergunta}${resposta}<div class="aviso-cel olhe compacto"><div class="olho">🗳️</div><b>${L && !m.souAutor ? html`É de ${nomeEquipe(L.dele)}!` : 'Prepare-se para votar!'}</b>${L && m.souAutor ? 'A equipe rival vota.' : 'Quem escreveu?'}</div>`;
     }
     if (m.souAutor) {
       return html`${cabecalho}${pergunta}${resposta}<div class="enviado"><div class="check">🤫</div><b>Esta resposta é sua!</b><small>Disfarce a cara e veja ${L ? 'a equipe rival' : 'a turma'} chutar… (${m.prontos} de ${m.total} já votaram)</small></div>`;
     }
     return html`${cabecalho}${pergunta}${resposta}
-      <div class="votar-cel"><small>${m.votei ? html`✔ <b>Voto enviado!</b> ${m.prontos} de ${m.total} já votaram` : html`<b>Quem escreveu esta resposta?</b>${L ? ` É de ${L.dele.icone} ${L.dele.nome}` : ''}`}</small>
+      <div class="votar-cel"><small>${m.votei ? html`✔ <b>Voto enviado!</b> ${m.prontos} de ${m.total} já votaram` : html`<b>Quem escreveu esta resposta?</b>${L ? html` É de ${nomeEquipe(L.dele)}` : ''}`}</small>
         <${GradeGente} gente=${m.candidatos ?? []} marcado=${m.votei ? m.meuVoto : null} aoEscolher=${(i) => { if (acao('quemescreveu', { valor: i })) vibrar(30); }} /></div>`;
   }
   // revelação
