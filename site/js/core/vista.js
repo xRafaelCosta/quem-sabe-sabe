@@ -273,6 +273,8 @@ export function vistaCelular(p, id, agora = 0) {
   if (p.genius && p.modo === 'genius') v.genius = vistaGenius(p, id, agora);
   // Jogo do Impostor: a palavra (ou, só para o impostor, o tema) e as palavras já escritas
   if (p.impostor && p.modo === 'impostor') v.impostor = vistaImpostor(p, id, agora);
+  // Presente de Grego: com quem está o presente (e o que tem dentro, só para quem recebeu primeiro)
+  if (p.grego && p.modo === 'presente') v.presente = vistaPresente(p, id, agora);
   // Quem Escreveu?: a pergunta, a minha resposta, a resposta da vez (sem autor) e o meu voto
   if (p.qe && p.modo === 'quemescreveu') v.qe = vistaQE(p, id, agora);
   // Cassino: o pote, o tema (e a pergunta, sem alternativas, na segunda fase) e a decisão de cada um
@@ -502,7 +504,7 @@ export function vistaCelular(p, id, agora = 0) {
     }
   }
   // o placar (o celular só mostra depois que a TV revela)
-  if ((!secreto && ['revelando', 'roubando', 'ranking', 'fimRodada', 'relampago', 'geniusResultado'].includes(p.fase)) || p.fase === 'podio' || (p.fase === 'impostorResultado' && !secreto && p.impostor?.revelado) || (p.fase === 'qeRevelando' && !secreto && p.qe?.revelado) || (p.fase === 'timesResultado' && !secreto && p.times?.revelado)) {
+  if ((!secreto && ['revelando', 'roubando', 'ranking', 'fimRodada', 'relampago', 'geniusResultado'].includes(p.fase)) || p.fase === 'podio' || (p.fase === 'impostorResultado' && !secreto && p.impostor?.revelado) || (p.fase === 'qeRevelando' && !secreto && p.qe?.revelado) || (p.fase === 'timesResultado' && !secreto && p.times?.revelado) || (p.fase === 'presenteAbrindo' && !secreto && p.grego?.revelado)) {
     // `antes`: a posição antes dos últimos pontos, para a linha subir ou descer como na TV
     v.placar = rank.map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos, eu: x.id === id, antes: x.posicaoAntes ?? null }));
   }
@@ -717,6 +719,36 @@ export function vistaImpostor(p, id, agora) {
       });
     }
   }
+  return v;
+}
+
+/**
+ * Presente de Grego visto por um jogador. O que tem dentro vai só para o celular de quem recebeu
+ * primeiro; para os outros, só depois que o presente abre na TV (`revelarPresente`).
+ */
+export function vistaPresente(p, id, agora) {
+  const P = p.grego;
+  const pessoa = (i) => ({ nome: p.jogador(i)?.nome ?? '', personagem: p.jogador(i)?.personagem, eu: i === id });
+  const escolhe = p.quemEscolhePresente;
+  const r = p.resultado?.presente;
+  const v = {
+    n: P.n,
+    total: p.totalPresentes,
+    valor: PONTOS.presente * (p.rodada?.dobro ? 2 : 1),
+    caminho: P.caminho.map(pessoa),
+    souPrimeiro: P.caminho[0] === id,
+    souDono: P.caminho.at(-1) === id,
+    escolho: escolhe === id,
+    decisao: P.decisao,
+    automatico: P.automatico,
+    // o número de cada um é o lugar na lista; quem caiu continua nela, mas não pode receber
+    alvos: escolhe === id ? P.alvos.map((i) => ({ ...pessoa(i), fora: !p.podeReceberPresente(i), devolve: p.fase === 'presenteDecidindo' && i === P.caminho[0] })) : null,
+    restanteMs: escolhe && p.prazo != null ? Math.max(0, p.prazo - agora) : null,
+    revelado: P.revelado,
+  };
+  if (P.caminho[0] === id || P.revelado) v.bomba = P.bomba;
+  // placar secreto: a perda pode ser menor que o valor do presente e entregaria os pontos de quem ficou
+  if (P.revelado && r) v.resultado = { pontos: p.placarSecreto ? null : r.pontos, escudo: r.escudo };
   return v;
 }
 

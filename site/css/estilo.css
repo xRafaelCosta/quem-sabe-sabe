@@ -15654,6 +15654,565 @@ body.com-folha {
   opacity: .85;
 }
 
+/* =================================================================== Presente de Grego
+   A cena é a mesma na TV e no celular: três lugares e o presente por cima de quem está com ele.
+   Tudo em `em`; a letra de .gr-cena dá o tamanho. `--gr-nome` é o tamanho do nome das pessoas. */
+
+.gr-cena {
+  --lado: 38em;
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, var(--lado));
+  justify-content: center;
+  width: calc(var(--lado) * 3);
+  margin: 0 auto;
+}
+
+.gr-lugar {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 32em;
+  transition: opacity .4s;
+}
+
+.gr-lugar > .avatar {
+  flex: none;
+}
+
+.gr-lugar.com-ele > .avatar {
+  filter: drop-shadow(0 0 1.6em color-mix(in srgb, var(--qa) 80%, transparent));
+}
+
+.gr-vaga {
+  flex: none;
+  box-sizing: border-box;
+  width: 20em;
+  height: 20em;
+  display: grid;
+  place-items: center;
+  border: .5em dashed rgba(255, 255, 255, .4);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, .25);
+}
+
+.gr-vaga i {
+  font-size: 10em;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 1;
+  color: rgba(255, 255, 255, .5);
+}
+
+.gr-lugar.sem {
+  opacity: .22;
+}
+
+.gr-nome {
+  max-width: 96%;
+  margin-top: .3em;
+  min-height: 1.25em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: var(--gr-nome, 34px);
+  font-weight: 900;
+  line-height: 1.25;
+}
+
+.gr-nome.longo {
+  font-size: calc(var(--gr-nome, 34px) * .82);
+}
+
+.gr-pontos {
+  font-size: calc(var(--gr-nome, 34px) * .76);
+  font-weight: 900;
+  line-height: 1.2;
+  color: var(--ouro);
+}
+
+.gr-lugar > small {
+  margin-top: .4em;
+  padding: .1em .7em .2em;
+  border-radius: 99px;
+  background: rgba(0, 0, 0, .45);
+  font-size: calc(var(--gr-nome, 34px) * .68);
+  font-weight: 800;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.gr-lugar.com-ele > small {
+  background: var(--qa);
+  color: #3a1400;
+}
+
+.gr-lugar > small.pisca {
+  animation: gr-pisca .7s ease-in-out infinite alternate;
+}
+
+@keyframes gr-pisca {
+  to {
+    transform: scale(1.08);
+    background: #fff;
+  }
+}
+
+/* o presente: desliza até a pessoa e, no caminho, faz um arco */
+
+.gr-voo {
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  top: 0;
+  width: var(--lado);
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+  transform: translateX(calc(var(--onde) * 100%));
+  transition: transform .8s cubic-bezier(.45, .05, .35, 1);
+}
+
+.gr-pulo {
+  position: relative;
+  width: 25em;
+  animation: gr-pulo .8s ease-in-out;
+}
+
+@keyframes gr-pulo {
+  0% {
+    transform: none;
+  }
+
+  45% {
+    transform: translateY(-6em) rotate(10deg) scale(1.08);
+  }
+
+  85% {
+    transform: translateY(.8em) rotate(-3deg);
+  }
+
+  100% {
+    transform: none;
+  }
+}
+
+.gr-caixa {
+  display: block;
+  width: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 .8em .5em rgba(0, 0, 0, .45));
+  animation: gr-respira 1.6s ease-in-out infinite alternate;
+  transform-origin: 50% 100%;
+}
+
+@keyframes gr-respira {
+  to {
+    transform: scale(1.04, .97);
+  }
+}
+
+.gr-corpo {
+  fill: var(--q2);
+}
+
+.gr-corpo.claro {
+  fill: color-mix(in srgb, var(--q2) 82%, #fff);
+}
+
+.gr-fita {
+  fill: var(--qa);
+}
+
+.gr-fundo {
+  fill: #3a0716;
+}
+
+.abrindo .gr-caixa {
+  animation: gr-treme .12s linear infinite alternate;
+}
+
+.abrindo .gr-voo {
+  z-index: 3;
+}
+
+.abrindo .gr-tampa {
+  animation: gr-levanta .24s ease-in-out infinite alternate;
+}
+
+@keyframes gr-treme {
+  from {
+    transform: rotate(-3deg) scale(1.06);
+  }
+
+  to {
+    transform: rotate(3deg) scale(1.1);
+  }
+}
+
+@keyframes gr-levanta {
+  to {
+    transform: translateY(-7px);
+  }
+}
+
+.aberto .gr-caixa {
+  animation: none;
+}
+
+.gr-tampa {
+  transform-box: fill-box;
+  transform-origin: 100% 100%;
+}
+
+.aberto .gr-tampa {
+  animation: gr-tampa .7s cubic-bezier(.2, .7, .4, 1) both;
+}
+
+@keyframes gr-tampa {
+  to {
+    transform: translate(78px, -40px) rotate(64deg);
+    opacity: 0;
+  }
+}
+
+.gr-dentro {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: gr-sai .55s cubic-bezier(.2, 1.6, .4, 1) both;
+}
+
+@keyframes gr-sai {
+  from {
+    transform: translateY(70px) scale(.3);
+  }
+
+  to {
+    transform: none;
+  }
+}
+
+.gr-faisca {
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+  animation: gr-faisca .18s linear infinite alternate;
+}
+
+@keyframes gr-faisca {
+  from {
+    transform: scale(.7) rotate(-12deg);
+  }
+
+  to {
+    transform: scale(1.25) rotate(12deg);
+  }
+}
+
+.gr-raios {
+  position: absolute;
+  left: 50%;
+  top: 32%;
+  width: 40em;
+  height: 40em;
+  margin: -20em 0 0 -20em;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--qa) 85%, transparent), transparent 66%);
+  animation: gr-raios .9s ease-out both;
+}
+
+.bum .gr-raios {
+  background: radial-gradient(circle, #fff 0, #ffb703 22%, #ef4444 44%, transparent 68%);
+}
+
+@keyframes gr-raios {
+  from {
+    transform: scale(.1);
+    opacity: 1;
+  }
+
+  60% {
+    transform: scale(1.25);
+    opacity: .9;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: .35;
+  }
+}
+
+.gr-conta {
+  position: absolute;
+  z-index: 4;
+  top: 27em;
+}
+
+.gr-conta b {
+  display: block;
+  padding: .02em .5em .06em;
+  border-radius: 99px;
+  background: var(--verde);
+  color: #fff;
+  font-size: calc(var(--gr-nome, 34px) * 1.5);
+  font-weight: 900;
+  line-height: 1.25;
+  white-space: nowrap;
+  box-shadow: 0 .12em 0 rgba(0, 0, 0, .35);
+  animation: carimbo-ok .45s .35s cubic-bezier(.2, 1.4, .4, 1) both;
+}
+
+.bum .gr-conta b {
+  background: var(--vermelho);
+}
+
+/* TV */
+
+.tela-grego {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 30px;
+}
+
+.tela-grego .titulo {
+  margin: 56px 0 0;
+}
+
+.tela-grego .titulo b {
+  color: var(--qa);
+}
+
+.tela-grego .gr-cena {
+  --gr-nome: 36px;
+  flex: none;
+  margin: auto;
+  font-size: 10px;
+}
+
+.tela-grego .roubo-dica {
+  margin: 0 0 14px;
+}
+
+.tela-grego.bum .gr-cena {
+  animation: treme .5s ease-in-out 2;
+}
+
+.leve .gr-caixa, .leve .gr-lugar > small.pisca {
+  animation: none;
+}
+
+/* celular */
+
+.gr-cel {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(4px, 1dvh, 12px);
+  text-align: center;
+}
+
+.com-ze .gr-cel {
+  flex: none;
+}
+
+.gr-cel .gr-cena {
+  --gr-nome: clamp(13px, 3.9vw, 17px);
+  flex: none;
+  margin: 0;
+  font-size: min(calc((100vw - 28px) / 116), .52dvh, 4.4px);
+}
+
+.gr-cel .gr-lugar > small {
+  font-size: clamp(11px, 3vw, 13px);
+}
+
+.gr-cel .avatar.figura::before {
+  border-width: 2px;
+}
+
+.gr-titulo {
+  margin: 0;
+  font-size: clamp(18px, min(5.4vw, 3.2dvh), 25px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.gr-titulo b {
+  color: var(--qa, var(--ouro));
+}
+
+.gr-texto {
+  margin: 0;
+  font-size: clamp(15px, min(4.3vw, 2.5dvh), 19px);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.gr-cel.meu.bum .gr-texto {
+  color: #ffb3b8;
+}
+
+.gr-cel.meu.bom .gr-texto {
+  color: #b6f7cd;
+}
+
+/* o conteúdo tem sempre a mesma cor: quem está do lado não descobre pela tela de longe */
+
+.gr-segredo {
+  flex: none;
+  align-self: stretch;
+  padding: clamp(6px, 1.2dvh, 12px) 12px;
+  border-radius: 18px;
+  background: #fff;
+  color: #3d0a2e;
+  text-align: center;
+  font-weight: 700;
+}
+
+.gr-segredo p {
+  margin: 0;
+  font-size: clamp(22px, min(7vw, 4.2dvh), 32px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.gr-segredo small {
+  display: block;
+  font-size: clamp(12px, 3.5vw, 15px);
+  line-height: 1.3;
+}
+
+.gr-segredo.mini {
+  align-self: center;
+  padding: 4px 18px 6px;
+  border-radius: 14px;
+}
+
+.gr-segredo.mini p {
+  font-size: clamp(17px, 5vw, 21px);
+}
+
+.gr-pergunta {
+  flex: none;
+  margin: 0;
+  text-align: center;
+  font-size: clamp(17px, min(5vw, 2.9dvh), 23px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.gr-pergunta b {
+  color: var(--qa, var(--ouro));
+}
+
+.gr-ou {
+  flex: none;
+  margin: 0;
+  text-align: center;
+  font-size: clamp(14px, 3.9vw, 17px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.alvo.gr-ficar {
+  flex: none;
+  justify-content: center;
+  padding: clamp(10px, 1.9dvh, 18px) 10px;
+  background: var(--qa);
+  color: #3a1400;
+  font-size: clamp(19px, min(5.6vw, 3.2dvh), 25px);
+  font-weight: 900;
+  text-align: center;
+}
+
+.alvos-roubo.grade-gente .alvo span > small {
+  display: block;
+  font-size: .72em;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--ouro);
+}
+
+.alvos-roubo.grade-gente .alvo:disabled:not(.marcada) {
+  opacity: .45;
+}
+
+@media (orientation: landscape) and (max-height: 560px) {
+  .gr-cel {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-auto-rows: min-content;
+    align-content: center;
+    gap: 6px 18px;
+  }
+
+  .gr-cel .gr-cena {
+    grid-column: 1;
+    grid-row: 1 / span 4;
+    font-size: min(calc(52vw / 116), .78dvh);
+    --gr-nome: 14px;
+  }
+
+  .gr-cel > :not(.gr-cena) {
+    grid-column: 2;
+  }
+
+  .gr-segredo:not(.mini) {
+    padding: 4px 10px;
+  }
+
+  .gr-segredo:not(.mini) > * {
+    display: inline;
+    margin: 0 4px;
+  }
+
+  .gr-segredo:not(.mini) p {
+    font-size: 19px;
+  }
+
+  .alvo.gr-ficar {
+    padding: 6px 10px;
+    font-size: 18px;
+  }
+
+  .rel-cel-topo:has(~ .gr-ficar) {
+    display: none;
+  }
+
+  /* escolhendo entre muita gente: os emotes dão lugar aos rostos (voltam quando o presente sai) */
+
+  .cel-jogo:has(.gr-pergunta) .emotes-cel {
+    display: none;
+  }
+
+  .tela-fixa .gr-pergunta ~ .alvos-roubo.grade-gente .alvo {
+    padding: 2px 8px;
+  }
+
+  .tela-fixa .gr-pergunta ~ .alvos-roubo.grade-gente .alvo .avatar {
+    width: 36px !important;
+    height: 36px !important;
+  }
+}
+
+@media (max-width: 340px) and (max-height: 600px) {
+  .rel-cel-topo:has(~ .gr-ficar) {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gr-caixa, .gr-pulo, .gr-lugar > small.pisca, .tela-grego.bum .gr-cena {
+    animation: none !important;
+  }
+}
+
 /* =================================================================== o palco no celular
    Quem joga olhando só para o celular vê a mesma cena da TV: o cenário do quadro no fundo,
    o Zé em pé com o balão, os personagens reagindo e a resposta certa acendendo no lugar.

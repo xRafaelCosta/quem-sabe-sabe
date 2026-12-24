@@ -50,6 +50,8 @@ export const RODADAS = {
   cassino: { nome: 'Cassino', tipos: ['multipla'] },
   // Time contra Time: dois times sorteados; o de maior aproveitamento leva o bônus para todos os seus
   times: { nome: 'Time contra Time', tipos: ['multipla'] },
+  // Presente de Grego: bomba ou pontos? A 1ª pessoa vê e passa, a 2ª fica ou passa, a 3ª fica (sem perguntas)
+  presente: { nome: 'Presente de Grego', tipos: [] },
   // Jogo da Memória: uma imagem por alguns segundos e, depois que ela some, uma pergunta sobre ela
   jogodamemoria: { nome: 'Jogo da Memória', tipos: ['cena'] },
 };
