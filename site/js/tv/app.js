@@ -2546,9 +2546,9 @@ export async function iniciarTV(raiz, guardada = null) {
     const vz = roteiro.cena.voz;
     // o humor e a boca do Zé vão junto: no celular ele reage como na TV
     const humor = partida.pausa ? 'piscando' : roteiro.cena.humor;
-    const tv = { revelado: Boolean(roteiro.cena.detalhe), podioRevelado: roteiro.cena.podioPasso >= 3, memoria: roteiro.cena.memoria, bolha: roteiro.cena.bolha ?? null,
+    const tv = { revelado: Boolean(roteiro.cena.detalhe), podioRevelado: roteiro.cena.podioPasso >= 3, podioPasso: roteiro.cena.podioPasso ?? 0, memoria: roteiro.cena.memoria, bolha: roteiro.cena.bolha ?? null,
       voz: vz ? { chave: vz.chave, texto: vz.texto, k: vz.k } : null, humor, falando: Boolean(roteiro.cena.falando && !partida.pausa) };
-    const estado = `${tv.revelado}|${tv.podioRevelado}|${tv.memoria}|${tv.bolha}|${vz?.k ?? ''}|${humor}|${tv.falando}`;
+    const estado = `${tv.revelado}|${tv.podioPasso}|${tv.memoria}|${tv.bolha}|${vz?.k ?? ''}|${humor}|${tv.falando}`;
     if (partida.versao !== versaoEnviada || estado !== palcoEnviado) {
       versaoEnviada = partida.versao;
       palcoEnviado = estado;

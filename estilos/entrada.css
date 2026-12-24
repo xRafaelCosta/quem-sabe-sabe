@@ -8,5 +8,6 @@
 @import "./telas.css";
 @import "./menu.css";
 @import "./jogo-da-memoria.css";
+@import "./palco-celular.css";
 
 @tailwind utilities;

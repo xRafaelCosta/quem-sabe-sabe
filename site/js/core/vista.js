@@ -17,6 +17,9 @@ import { PONTOS } from './pontuacao.js';
  */
 const veNoCelular = (j) => !j?.pc;
 
+const LETRAS_LOROTA = 'ABCDEFGHI';
+const COM_ALTERNATIVAS = ['multipla', 'logica', 'memoria', 'ditado'];
+
 /** O texto que a TV mostra como pergunta (todos leem no celular). */
 function textoNaTela(q) {
   switch (q.tipo) {
@@ -55,8 +58,10 @@ function controles(p, id, agora) {
     ouro: Boolean(q.ouro) && q.tipo === 'vf',
     mini: vistaMini(p, id, agora),
   };
-  if (['multipla', 'logica', 'memoria', 'ditado'].includes(q.tipo)) c.alternativas = q.alternativas.slice();
+  if (COM_ALTERNATIVAS.includes(q.tipo)) c.alternativas = q.alternativas.slice();
   if (q.tipo === 'maioria') c.alternativas = q.opcoes.slice();
+  // a própria resposta continua marcada nos botões (mesmo se o celular recarregar)
+  if (c.respondi && [...COM_ALTERNATIVAS, 'maioria', 'vf', 'antesdepois'].includes(q.tipo)) c.minha = p.respostas.get(id).valor;
   // Às Cegas: primeiro só as alternativas; depois a pergunta, com os botões sem texto
   if (c.mini?.tipo === 'cegas' && p.fase !== 'revelando') {
     if (c.mini.etapa === 'alternativas') c.texto = null;
@@ -322,7 +327,8 @@ export function vistaCelular(p, id, agora = 0) {
   const semPerguntaCassino = p.fase === 'revelando' && Boolean(p.resultado?.cassino?.semPergunta);
   if (p.pergunta && fasePergunta && !semPerguntaCassino) v.pergunta = controles(p, id, agora);
   // quem já respondeu (o que a TV mostra com o ✔ embaixo de cada personagem)
-  if (p.pergunta && p.fase === 'respondendo' && !p.bomba && !p.duelo && !p.campainha) {
+  // (na leitura todos já aparecem no palco, ainda sem o ✔)
+  if (p.pergunta && ['lendo', 'respondendo'].includes(p.fase) && !p.bomba && !p.duelo && !p.campainha) {
     const q = p.pergunta;
     const L = q.tipo === 'lorota' ? p.lorota : null;
     const desenhista = q.tipo === 'rabisco' ? p.rabisco?.desenhista : null;
@@ -409,14 +415,22 @@ export function vistaCelular(p, id, agora = 0) {
         }).filter(Boolean),
       };
     }
-    // o que cada um respondeu (na TV aparece embaixo de cada personagem)
-    if (!rb && !p.resultado.rabisco && !p.resultado.lorota && !p.resultado.provavel && !p.duelo && !b && !p.resultado.cassino) {
-      v.resultado.todos = Object.entries(p.resultado.porJogador).map(([x, r]) => {
+    // o palco da revelação: todo mundo da pergunta, o que respondeu e quanto ganhou
+    if (!rb && !p.resultado.cassino) {
+      const lr = p.resultado.lorota;
+      const gente = Object.keys(p.resultado.porJogador).filter((x) => p.jogador(x));
+      v.resultado.todos = gente.map((x) => {
         const jx = p.jogador(x);
-        if (!jx) return null;
-        const valor = !r.respondeu ? null : q.tipo === 'local' ? textoValor(q, { km: r.km }) : pensou ? String(r.valor ?? '') : textoValor(q, r.valor);
-        return { nome: jx.nome, personagem: jx.personagem, eu: x === id, valor, acertou: Boolean(r.acertou), pontos: secreto ? null : r.pontos ?? 0 };
-      }).filter(Boolean);
+        const r = p.resultado.porJogador[x];
+        const valor = r.desenhista ? 'desenhou' : !r.respondeu ? null
+          : r.apostador ? (r.valor ? 'vai acertar' : 'vai errar')
+            : q.tipo === 'local' ? textoValor(q, { km: r.km })
+              : q.tipo === 'provavel' ? p.jogador(r.valor)?.nome ?? ''
+                : lr ? LETRAS_LOROTA[r.valor] ?? ''
+                  : pensou ? String(r.valor ?? '') : textoValor(q, r.valor);
+        return { nome: jx.nome, personagem: jx.personagem, eu: x === id, valor, acertou: Boolean(r.acertou), pontos: secreto ? null : r.pontos ?? 0, total: secreto ? null : jx.pontos };
+      });
+      v.resultado.quadro = quadroDaRevelacao(p, id, gente);
     }
     // Cassino: o pote, quem levou e o que cada um ganhou ou perdeu (verde e vermelho)
     if (p.resultado.cassino) {
@@ -449,6 +463,8 @@ export function vistaCelular(p, id, agora = 0) {
         minhaMentira: meu.minha != null ? lr.opcoes[meu.minha]?.texto ?? null : null,
         caiNaCasa: meu.valor != null && Boolean(lr.opcoes[meu.valor]?.casa),
         autoresDoMeuVoto: meu.valor != null ? lr.opcoes[meu.valor].autores.map((x) => p.jogador(x)?.nome ?? '') : [],
+        // quem caiu na minha
+        enganados: meu.minha != null ? lr.opcoes[meu.minha].eleitores.filter((x) => p.jogador(x)).map((x) => ({ nome: p.jogador(x).nome, personagem: p.jogador(x).personagem })) : [],
       };
     }
     // Rabisco: quem desenhou e quantos acertaram
@@ -485,12 +501,59 @@ export function vistaCelular(p, id, agora = 0) {
   }
   // o placar (o celular só mostra depois que a TV revela)
   if ((!secreto && ['revelando', 'roubando', 'ranking', 'fimRodada', 'relampago', 'geniusResultado'].includes(p.fase)) || p.fase === 'podio' || (p.fase === 'impostorResultado' && !secreto && p.impostor?.revelado) || (p.fase === 'qeRevelando' && !secreto && p.qe?.revelado) || (p.fase === 'timesResultado' && !secreto && p.times?.revelado)) {
-    v.placar = rank.map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos, eu: x.id === id }));
+    // `antes`: a posição antes dos últimos pontos, para a linha subir ou descer como na TV
+    v.placar = rank.map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos, eu: x.id === id, antes: x.posicaoAntes ?? null }));
   }
   if (p.fase === 'podio') v.podio = rank.slice(0, 3).map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos }));
   return v;
 }
 
+
+/**
+ * O que a TV põe no palco na revelação, para o celular montar a mesma cena: as opções com quem
+ * marcou cada uma, os grupos, os votos ou as lorotas. As pessoas vão pelo lugar em `gente`
+ * (a mesma ordem de `resultado.todos`).
+ */
+function quadroDaRevelacao(p, id, gente) {
+  const q = p.pergunta;
+  const r = p.resultado;
+  const lugar = (x) => gente.indexOf(x);
+  // na Berlinda, quem apostou não marcou alternativa nenhuma
+  const marcaram = (valor) => gente.filter((x) => { const y = r.porJogador[x]; return y.respondeu && !y.apostador && !y.palpiteiro && y.valor === valor; }).map(lugar);
+  const meu = r.porJogador[id];
+  const minha = (valor) => Boolean(meu?.respondeu && !meu.apostador && !meu.palpiteiro && meu.valor === valor);
+  if (COM_ALTERNATIVAS.includes(q.tipo)) {
+    return { tipo: 'opcoes', itens: q.alternativas.map((texto, i) => ({ texto, certa: i === q.correta, minha: minha(i), quem: marcaram(i) })) };
+  }
+  switch (q.tipo) {
+    case 'maioria':
+      return { tipo: 'opcoes', contar: true, itens: q.opcoes.map((texto, i) => ({ texto, certa: Boolean(r.fuja?.vencedoras.includes(i)), minha: minha(i), quem: marcaram(i) })) };
+    case 'vf':
+      return { tipo: 'vf', itens: [true, false].map((x) => ({ texto: x ? 'Verdadeiro' : 'Falso', certa: q.verdadeiro === x, minha: minha(x), quem: marcaram(x) })) };
+    case 'antesdepois':
+      return { tipo: 'cartas', itens: q.opcoes.map((texto, i) => ({ texto, detalhe: String(q.anos[i]), certa: i === q.correta, minha: minha(i), quem: marcaram(i) })) };
+    case 'ordenar': {
+      const ordem = meu?.respondeu ? meu.valor : null;
+      return { tipo: 'ordem', itens: q.itens.map((texto, i) => ({ texto, detalhe: q.valores?.[i] != null ? String(q.valores[i]) : '', minha: ordem ? ordem.indexOf(i) + 1 : null })) };
+    }
+    case 'pensou':
+      return { tipo: 'grupos', itens: (r.grupos ?? []).map((g) => ({ texto: g.rotulo, minha: g.ids.includes(id), quem: g.ids.filter((x) => gente.includes(x)).map(lugar) })) };
+    case 'provavel':
+      return { tipo: 'votos', itens: r.provavel.votos.map((x) => ({
+        texto: p.jogador(x.id)?.nome ?? '', personagem: p.jogador(x.id)?.personagem, eu: x.id === id, certa: r.provavel.maisVotados.includes(x.id), minha: minha(x.id), quem: marcaram(x.id),
+      })) };
+    case 'lorota':
+      return { tipo: 'lorota', itens: r.lorota.opcoes.map((o, i) => ({
+        texto: o.texto, certa: Boolean(o.verdadeira), casa: Boolean(o.casa), minha: minha(i),
+        autores: o.autores.filter((x) => p.jogador(x)).map((x) => ({ nome: p.jogador(x).nome, personagem: p.jogador(x).personagem, eu: x === id })),
+        quem: (o.eleitores ?? []).filter((x) => gente.includes(x)).map(lugar),
+      })) };
+    case 'emoji': return { tipo: 'emoji', emojis: q.emojis, resposta: q.resposta };
+    case 'local': return { tipo: 'mapa' };
+    case 'rabisco': return { tipo: 'desenho', resposta: q.palavra };
+    default: return { tipo: 'resposta', resposta: textoResposta(q) };
+  }
+}
 
 /**
  * Mini-game relâmpago visto por um jogador. O celular recebe também o que a TV mostra
@@ -620,7 +683,8 @@ export function vistaImpostor(p, id, agora) {
     prontos: sala.filter((i) => (votando ? i in I.votos : i in mapa)).length,
     total: sala.length,
     // as palavras de cada volta já encerrada (o que a TV mostra), na ordem da sala
-    voltas: [1, 2].filter(fechada).map((k) => I.ids.map((i) => ({ ...pessoa(i), texto: I.palavras[k - 1][i] ?? null }))),
+    // (na votação, `voto` diz qual candidato é cada linha: dá para votar tocando nela)
+    voltas: [1, 2].filter(fechada).map((k) => I.ids.map((i) => ({ ...pessoa(i), texto: I.palavras[k - 1][i] ?? null, ...(votando ? { voto: candidatos.indexOf(i) } : {}) }))),
     candidatos: votando && participo ? candidatos.map((i) => ({ nome: p.jogador(i)?.nome ?? '', personagem: p.jogador(i)?.personagem })) : null,
     meuVoto: meuAlvo ? candidatos.indexOf(meuAlvo) : null,
     votei: id in I.votos,
@@ -645,6 +709,9 @@ export function vistaImpostor(p, id, agora) {
         pontos: p.placarSecreto ? null : meu?.pontos ?? 0,
         acertaram: r.acertaram.map(pessoa),
         pontosImpostor: r.pontosImpostor,
+        meuVoto: r.votos[id] ? pessoa(r.votos[id]) : null,
+        // quem não votou no impostor foi enganado por ele
+        enganados: I.ids.filter((i) => i !== r.impostor && !r.acertaram.includes(i) && p.jogador(i)).map(pessoa),
       });
     }
   }
@@ -697,8 +764,15 @@ export function vistaQE(p, id, agora) {
         votei: Boolean(meu?.respondeu),
         enganei: r.autor === id ? r.enganados.length : 0,
         pontos: p.placarSecreto ? null : meu?.pontos ?? 0,
+        meuVoto: r.votos[id] ? pessoa(r.votos[id]) : null,
         acertaram: r.acertaram.map(pessoa),
-        enganados: r.enganados.map(pessoa),
+        // quem caiu e em quem votou
+        enganados: r.enganados.map((i) => ({ ...pessoa(i), votou: p.jogador(r.votos[i])?.nome ?? '' })),
+        // como fui em cada resposta desta pergunta já revelada (a última é a da vez)
+        historico: participo ? Q.autores.slice(0, r.item + 1).map((autor, k) => {
+          const voto = Q.todosVotos[k]?.[id];
+          return autor === id ? 'minha' : !voto ? 'nada' : voto === autor ? 'acertou' : 'errou';
+        }) : [],
       });
     }
   }
