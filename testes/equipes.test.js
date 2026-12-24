@@ -20,6 +20,10 @@ const banco = Array.from({ length: 80 }, (_, i) => ({
   id: `pi-gerais-${i}`, tipo: 'pistas', categoria: 'gerais', dificuldade: 'facil', tema: 'Coisa', pistas: ['1', '2', '3'], resposta: `resposta ${i}`, aceitas: [],
 })), Array.from({ length: 10 }, (_, i) => ({
   id: `es-gerais-${i}`, tipo: 'estimativa', categoria: 'gerais', dificuldade: 'facil', enunciado: `Q${i}`, resposta: 100, unidade: 'm',
+})), Array.from({ length: 6 }, (_, i) => ({
+  id: `lo-gerais-${i}`, tipo: 'lorota', categoria: 'gerais', dificuldade: 'facil', palavra: `Palavra${i}`, definicao: `sentido verdadeiro ${i}`, falsas: ['mentira da casa um', 'mentira da casa dois', 'mentira da casa três'],
+})), Array.from({ length: 12 }, (_, i) => ({
+  id: `ra-gerais-${i}`, tipo: 'rabisco', categoria: 'gerais', dificuldade: 'facil', palavra: `coisa${'abcdefghijkl'[i]}`, aceitas: [],
 })));
 
 /** Partida no modo Equipes, parada no sorteio. */
@@ -411,26 +415,6 @@ test('equipes: no motor, todo ponto passa por somar (jogo novo que some direto q
   assert.deepEqual(diretos.map((l) => l.trim()), ['if (!this.equipes) { this.jogadores.get(id).pontos += pontos; return; }']);
 });
 
-test('equipes: o voto certo no duelo paga a equipe de quem votou', () => {
-  const p = ateRodada(nova({ n: 6, rodadas: [{ tipo: 'pistas', perguntas: 1 }, { tipo: 'multipla', perguntas: 2 }] }));
-  p.avancar();
-  assert.equal(p.fase, 'pistasVotando');
-  const [x, y] = p.duelo.ids;
-  const doX = p.votantesDuelo().filter((id) => p.ladoDe(id) === p.ladoDe(x));
-  const doY = p.votantesDuelo().filter((id) => p.ladoDe(id) === p.ladoDe(y));
-  assert.equal(doX.length, 2);
-  assert.equal(doY.length, 2);
-  p.abrirVotosDuelo(1000);
-  for (const id of [...doX, doY[0]]) p.votarDuelo(id, 0); // votam em quem começa
-  p.votarDuelo(doY[1], 1);
-  p.avancar();
-  p.abrirRespostas(100000);
-  p.responder(x, p.pergunta.resposta, 101000);
-  assert.equal(p.fase, 'revelando');
-  assert.equal(p.equipes.pontos[p.ladoDe(x)], p.resultado.porJogador[x].pontos + 2 * PONTOS.votoDuelo);
-  assert.equal(p.equipes.pontos[p.ladoDe(y)], PONTOS.votoDuelo);
-});
-
 test('equipes: o celular recebe as equipes, os pontos da equipe e, para o líder, a hora do nome', () => {
   const p = nova({ n: 4 });
   const [minha] = [p.ladoDe('a')];
@@ -474,4 +458,192 @@ test('equipes: na última rodada o placar das equipes também é secreto', () =>
   assert.equal(v.equipes.ordem, null);
   assert.equal(v.eu.posicao, null);
   assert.equal(v.eu.pontos, null);
+});
+
+// ------------------------------------------------------------ ninguém contra o próprio aliado
+
+/** Uma rodada só do jogo, já depois da abertura. */
+function noJogo(tipo, perguntas, n = 6, semente = 7) {
+  const p = ateRodada(nova({ n, rodadas: [{ tipo, perguntas }, { tipo: 'multipla', perguntas: 2 }], semente }));
+  p.avancar();
+  return p;
+}
+const rivais = (p, id) => p.equipes.ids[1 - p.ladoDe(id)];
+const aliados = (p, id) => p.equipes.ids[p.ladoDe(id)].filter((x) => x !== id);
+
+test('equipes: no Impostor só a rival vota, e só em gente da equipe dele', () => {
+  const p = noJogo('impostor', 2);
+  const I = p.impostor;
+  const antes = p.ladoDe(I.impostor);
+  const chute = () => { p.abrirImpostor(1000); I.ids.forEach((id, i) => p.responderImpostor(id, `dica${i}v${I.volta}`)); };
+  chute();
+  for (const id of I.ids) assert.ok(!('lados' in vistaCelular(p, id, 1).impostor), 'antes da votação ninguém sabe de que equipe ele é');
+  p.avancar();
+  chute();
+  p.avancar();
+  assert.equal(p.fase, 'impostorVotando');
+  const { impostor } = I;
+  const [amigo] = aliados(p, impostor);
+  const votam = rivais(p, impostor);
+  const vista = vistaCelular(p, votam[0], 1).impostor;
+  assert.equal(vista.lados.voto, true);
+  assert.equal(vista.lados.dele.nome, nomeDaEquipe(p.equipes, p.ladoDe(impostor)));
+  assert.equal(vistaCelular(p, amigo, 1).impostor.lados.voto, false);
+  p.abrirImpostor(5000);
+  assert.deepEqual(vistaCelular(p, votam[0], 5000).impostor.candidatos.map((c) => c.nome).sort(), p.equipes.ids[p.ladoDe(impostor)].map((x) => x.toUpperCase()).sort());
+  assert.equal(vistaCelular(p, amigo, 5000).impostor.candidatos, null);
+  assert.equal(p.responderImpostor(amigo, impostor).ok, false, 'aliado do impostor não vota');
+  assert.equal(p.responderImpostor(impostor, amigo).ok, false);
+  assert.equal(p.responderImpostor(votam[0], votam[1]).ok, false, 'e ninguém acusa o próprio aliado');
+  assert.equal(vistaCelular(p, votam[0], 5000).impostor.total, 3);
+  votam.forEach((id) => assert.ok(p.responderImpostor(id, impostor).ok));
+  assert.equal(p.fase, 'impostorResultado', 'fechou só com os votos da rival');
+  p.revelarImpostor();
+  assert.equal(p.equipes.pontos[p.ladoDe(impostor)], 0);
+  assert.equal(p.equipes.pontos[1 - p.ladoDe(impostor)], 3 * PONTOS.impostorAcerto);
+  p.avancar();
+  assert.equal(p.ladoDe(I.impostor), 1 - antes, 'no jogo seguinte o impostor é da outra equipe');
+});
+
+test('equipes: no Quem Escreveu? só a rival do autor vota', () => {
+  const p = noJogo('quemescreveu', 1);
+  p.abrirQE(1000);
+  p.qe.ids.forEach((id) => assert.ok(p.responderQE(id, `resp-${id}`).ok));
+  const lados = p.qe.autores.map((id) => p.ladoDe(id));
+  assert.deepEqual(lados, lados.map((_, i) => (i % 2 ? 1 - lados[0] : lados[0])), 'as respostas se revezam entre as equipes');
+  let k = 0;
+  while (p.fase === 'qeVotando' && k < 20) {
+    p.abrirQE(2000 + k);
+    const autor = p.qe.autores[p.qe.item];
+    const [amigo, outroAmigo] = aliados(p, autor);
+    assert.equal(p.responderQE(amigo, autor).ok, false, 'aliado do autor não vota');
+    assert.equal(vistaCelular(p, amigo, 1).qe.candidatos, null);
+    assert.equal(vistaCelular(p, amigo, 1).qe.total, 3);
+    // a rival: um acerta e dois caem
+    const [x, y, z] = rivais(p, autor);
+    assert.equal(p.responderQE(x, y).ok, false, 'o autor é da outra equipe: não dá para votar no aliado');
+    assert.ok(p.responderQE(x, autor).ok);
+    assert.ok(p.responderQE(y, amigo).ok);
+    assert.ok(p.responderQE(z, outroAmigo).ok);
+    k += 1;
+  }
+  assert.equal(p.fase, 'qeRevelando');
+  const autor = p.qe.autores[0];
+  p.revelarQE();
+  assert.equal(p.equipes.pontos[p.ladoDe(autor)], 2 * PONTOS.quemEscreveuEnganou);
+  assert.equal(p.equipes.pontos[1 - p.ladoDe(autor)], PONTOS.quemEscreveuAcerto);
+  assert.deepEqual(vistaCelular(p, aliados(p, autor)[0], 1).qe.resultado.historico, ['aliado']);
+});
+
+test('equipes: na Lorota, enganar um aliado não vale ponto', () => {
+  const p = noJogo('lorota', 1);
+  p.abrirRespostas(1000);
+  const ids = p.participantes();
+  const mentiras = ['bicho de sete patas', 'panela de ferro antiga', 'dança do interior', 'vento frio da serra', 'pão doce de milho', 'barco de pesca'];
+  ids.forEach((id, i) => assert.ok(p.responder(id, mentiras[i], 1100).ok));
+  assert.equal(p.lorota.etapa, 'votar');
+  const autor = ids[0];
+  const dele = p.lorota.opcoes.findIndex((o) => o.autores.includes(autor));
+  const casa = p.lorota.opcoes.findIndex((o) => !o.verdadeira && o.casa);
+  const deOutro = (id) => p.lorota.opcoes.findIndex((o, i) => i !== dele && !o.verdadeira && !o.autores.includes(id));
+  const [rival] = rivais(p, autor);
+  const [amigo] = aliados(p, autor);
+  for (const id of ids) if (id !== rival && id !== amigo) assert.ok(p.responder(id, casa >= 0 ? casa : deOutro(id), 2000).ok);
+  p.responder(rival, dele, 2000);
+  p.responder(amigo, dele, 2000);
+  assert.equal(p.fase, 'revelando');
+  assert.equal(p.resultado.porJogador[autor].enganou, 1);
+  assert.equal(p.resultado.porJogador[autor].pontos, PONTOS.lorotaEngano);
+  assert.deepEqual(vistaCelular(p, autor, 1).resultado.lorota.enganados.map((x) => x.nome), [rival.toUpperCase()]);
+});
+
+test('equipes: no Rabisco só a equipe de quem desenha adivinha, e as equipes se revezam', () => {
+  const p = noJogo('rabisco', 6);
+  const vez = [];
+  while (p.rabisco && vez.length < 6) {
+    const d = p.rabisco.desenhista;
+    vez.push(p.ladoDe(d));
+    relogio += 60000;
+    p.abrirRespostas(relogio);
+    const [amigo, outroAmigo] = aliados(p, d);
+    const [rival] = rivais(p, d);
+    assert.equal(p.responder(rival, p.pergunta.palavra, relogio + 100).ok, false, 'a rival não chuta');
+    const v = vistaCelular(p, rival, relogio + 100).pergunta;
+    assert.equal(v.assisto, true);
+    assert.equal(v.palavra, undefined, 'e não vê a palavra');
+    assert.ok(p.responder(amigo, p.pergunta.palavra, relogio + 1000).ok);
+    assert.ok(p.responder(outroAmigo, p.pergunta.palavra, relogio + 1000).ok);
+    assert.equal(p.fase, 'revelando', 'fechou sem esperar a rival');
+    assert.equal(p.resultado.porJogador[rival], undefined);
+    assert.equal(vistaCelular(p, rival, relogio + 2000).resultado.rabisco.assisti, true);
+    p.avancar();
+    if (p.fase === 'ranking') p.avancar();
+  }
+  assert.deepEqual(vez, vez.map((_, i) => (i % 2 ? 1 - vez[0] : vez[0])));
+  assert.equal(p.equipes.pontos[0], p.equipes.pontos[1], 'cada equipe teve as mesmas chances');
+});
+
+test('equipes: o Presente de Grego só passa para a rival', () => {
+  const p = noJogo('presente', 1);
+  let k = 0;
+  while (p.fase === 'presenteEntregando' && k < 20) {
+    const [a] = p.grego.caminho;
+    assert.deepEqual(p.grego.alvos.slice().sort(), rivais(p, a).slice().sort());
+    assert.equal(vistaCelular(p, aliados(p, a)[0], 1).presente.podeSerMeu, false);
+    assert.equal(vistaCelular(p, rivais(p, a)[0], 1).presente.podeSerMeu, true);
+    p.responderPresente(a, 0);
+    p.avancar();
+    const b = p.grego.caminho[1];
+    assert.deepEqual(p.grego.alvos.slice().sort(), rivais(p, b).slice().sort(), 'a segunda devolve ou passa para a equipe de quem mandou');
+    p.responderPresente(b, 'ficar');
+    p.avancar();
+    p.equipes.pontos = [800, 800];
+    const { bomba } = p.grego;
+    p.revelarPresente();
+    assert.equal(p.equipes.pontos[p.ladoDe(b)], bomba ? 800 - PONTOS.presente : 800 + PONTOS.presente);
+    assert.equal(p.equipes.pontos[p.ladoDe(a)], 800);
+    assert.deepEqual(p.equipes.antes, [800, 800], 'o placar de antes serve para o celular não adiantar o resultado');
+    p.avancar();
+    k += 1;
+  }
+  assert.equal(k, 6);
+});
+
+test('equipes: no Cassino, sem rival na mesa a mão acaba', () => {
+  const mao = (semente) => { const p = noJogo('cassino', 3, 6, semente); p.equipes.pontos = [2000, 2000]; return p; };
+  const decidir = (p, escolha) => { p.abrirCassino(1000); for (const id of p.quemDecideCassino().slice()) p.decidirCassino(id, escolha(id)); p.avancar(); };
+  // só a equipe de quem abriu quis ir: ninguém perde nada
+  let p = mao(7);
+  let { abre } = p.cassino;
+  decidir(p, () => 100);
+  if (p.fase === 'cassinoMinima') p.avancar();
+  assert.equal(p.fase, 'cassinoIr');
+  decidir(p, (id) => (p.ladoDe(id) === p.ladoDe(abre) ? 'ir' : 'fora'));
+  assert.equal(p.fase, 'revelando');
+  assert.equal(p.resultado.cassino.motivo, 'ninguemFoi');
+  assert.deepEqual(p.equipes.pontos, [2000, 2000]);
+  // os dois lados foram, mas a rival inteira correu: o pote fica com quem apostou a mesa
+  p = mao(9);
+  ({ abre } = p.cassino);
+  const meu = p.ladoDe(abre);
+  decidir(p, () => 100);
+  decidir(p, () => 'ir');
+  assert.equal(p.fase, 'cassinoAposta');
+  const [forte] = aliados(p, abre);
+  decidir(p, (id) => (id === forte ? 500 : 50));
+  assert.equal(p.fase, 'cassinoPaga');
+  decidir(p, (id) => (p.ladoDe(id) === meu ? 'pagar' : 'correr'));
+  assert.equal(p.fase, 'revelando');
+  assert.equal(p.resultado.cassino.motivo, 'sozinho');
+  assert.deepEqual(p.resultado.cassino.ganhadores, [forte]);
+  assert.equal(p.equipes.pontos[meu], 2300, 'a equipe só ganha o que a rival pôs');
+  assert.equal(p.equipes.pontos[1 - meu], 1700);
+});
+
+test('equipes: nos duelos ninguém vota', () => {
+  const p = ateRodada(nova({ n: 6, rodadas: [{ tipo: 'pistas', perguntas: 1 }, { tipo: 'multipla', perguntas: 2 }] }));
+  p.avancar();
+  assert.equal(p.fase, 'lendo', 'vai direto para o duelo');
+  assert.deepEqual(p.votantesDuelo(), []);
+  assert.equal(vistaCelular(p, p.ordem.find((id) => !p.duelo.ids.includes(id)), 1).votacao, undefined);
 });

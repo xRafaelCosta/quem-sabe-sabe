@@ -4,6 +4,7 @@ import { html } from '../../vendor/preact-htm.js';
 import { pontos } from '../comum/visual.js';
 import { CenaPresente } from '../comum/presente.js';
 import { PONTOS } from '../core/pontuacao.js';
+import { TIMES } from '../core/times.js';
 
 export function TelaPresente({ partida, relogio }) {
   const P = partida.grego;
@@ -11,7 +12,9 @@ export function TelaPresente({ partida, relogio }) {
   const secreto = partida.placarSecreto;
   const pessoa = (id) => {
     const j = partida.jogador(id);
-    return { nome: j?.nome ?? '', personagem: j?.personagem, pontos: secreto ? null : j?.pontos ?? 0 };
+    // em equipes o total é da equipe: no lugar dos pontos, a cor dela na frente do nome
+    const lado = partida.ladoDe(id);
+    return { nome: `${lado == null ? '' : `${TIMES[lado].icone} `}${j?.nome ?? ''}`, personagem: j?.personagem, pontos: secreto || partida.equipes ? null : j?.pontos ?? 0 };
   };
   const caminho = P.caminho.map(pessoa);
   const [a, b] = caminho;

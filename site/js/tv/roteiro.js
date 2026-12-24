@@ -65,6 +65,8 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
 
   /** A fala do grupo; no modo Equipes, a versão que fala das equipes (quando existe). */
   const fala = (grupo) => falaDoGrupo((partida.equipes && FALAS_EM_EQUIPES[grupo]) || grupo);
+  /** Em equipes, a fala que diz a cor da equipe de `id` (o nome livre dela não tem voz gravada). */
+  const falaDaEquipe = (grupo, id, noIndividual = grupo) => fala(partida.equipes ? grupo + (partida.ladoDe(id) === 0 ? 'Azul' : 'Laranja') : noIndividual);
 
   const mudarCena = (m) => { Object.assign(cena, m); aoCena(); };
   const vivo = (t) => { if (t !== token) throw new Cancelado(); };
@@ -516,13 +518,15 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ detalhe: true, humor: 'feliz' });
       await esperar(t, 700);
       if (fase === 'cassinoIr') {
-        if (C.foram.length < 2) { mudarCena({ humor: 'decepcionado' }); await falar(t, fala('cassinoNinguemFoi')); }
+        // ninguém foi (ou só uma equipe): a mão acaba, e o Zé conta logo em seguida, com a mesa desfeita
+        if (C.foram.length < 2 || partida.soUmaEquipe(C.foram)) mudarCena({ humor: 'decepcionado' });
         else if (!C.recusaram.length) await falar(t, fala('cassinoTodosForam'));
       } else if (fase === 'cassinoAposta') {
         await falar(t, fala(C.decidem.length ? 'cassinoMesa' : 'cassinoMesaIgual'));
       } else if (fase === 'cassinoPaga') {
         mudarCena({ humor: C.correram.length ? 'zoando' : 'comemorando' });
-        await falar(t, fala(C.correram.length ? 'cassinoCorreram' : 'cassinoTodosPagaram'));
+        // em equipes, a rival inteira correu: a frase disso vem logo em seguida, com o pote
+        if (!(partida.soUmaEquipe(C.ficaram) && C.correram.length)) await falar(t, fala(C.correram.length ? 'cassinoCorreram' : 'cassinoTodosPagaram'));
       }
       await esperar(t, 1800);
       partida.avancar();
@@ -552,7 +556,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ detalhe: true, flash: cena.flash + 1, humor: rc.semPergunta ? (rc.motivo === 'sozinho' ? 'comemorando' : 'feliz') : humorDoResultado(acertos, rc.ficaram.length) });
       if (rc.semPergunta) {
         som.efeito(rc.motivo === 'sozinho' ? 'vitoria' : 'revela');
-        await falar(t, fala(rc.motivo === 'sozinho' ? 'cassinoSozinho' : 'cassinoNinguemFoi'));
+        await falar(t, fala(rc.motivo === 'sozinho' ? 'cassinoSozinho' : partida.cassino.foram.length > 1 ? 'cassinoSoUmaEquipe' : 'cassinoNinguemFoi'));
       } else {
         som.efeito(acertos ? 'acerto' : 'erro');
         await falar(t, trecho(q, 'r', textoRevelacao(q)), { semVozMs: 1200 });
@@ -726,7 +730,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       }
       // Emojinário: os emojis não se leem; o Zé só chama a charada (no Rabisco, a palavra é segredo)
       if (q.tipo === 'emoji' || q.tipo === 'rabisco') {
-        await falar(t, { ...fala(q.tipo === 'emoji' ? 'emojiLeitura' : 'rabiscoLeitura'), bolha: false });
+        await falar(t, { ...(q.tipo === 'emoji' ? fala('emojiLeitura') : falaDaEquipe('rabisco', partida.rabisco?.desenhista, 'rabiscoLeitura')), bolha: false });
         // Emojinário: o tipo da charada (filme, ditado…) já vem na leitura
         const tipoEmoji = q.tipo === 'emoji' ? falaDicaEmoji(q.dica) : null;
         if (tipoEmoji) await falar(t, { ...tipoEmoji, bolha: false }).catch(() => {});
@@ -1254,7 +1258,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ detalhe: false, humor: 'suspense', flash: cena.flash + 1 });
       if (I.etapa === 'espera') {
         som.efeito('zap');
-        await falar(t, fala('impostorVotem'), { enquanto: () => I.etapa === 'espera' });
+        await falar(t, falaDaEquipe('impostorVotem', I.impostor), { enquanto: () => I.etapa === 'espera' });
         partida.abrirImpostor(Date.now());
       }
       som.musica(musicaDoQuadro());
@@ -1372,7 +1376,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       if (Q.etapa === 'espera') {
         som.efeito('revela');
         const enquanto = () => Q.etapa === 'espera'; // "Pular" abre a votação na hora
-        await falar(t, fala(Q.item === 0 ? 'quemescreveuVotem' : 'quemescreveuProxima'), { enquanto });
+        await falar(t, falaDaEquipe(Q.item === 0 ? 'quemescreveuVotem' : 'quemescreveuProxima', Q.autores[Q.item]), { enquanto });
         await esperar(t, 700, enquanto);
         partida.abrirQE(Date.now());
       }

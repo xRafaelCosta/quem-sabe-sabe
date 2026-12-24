@@ -116,6 +116,8 @@ function controles(p, id, agora) {
     const des = R.desenhista ? p.jogador(R.desenhista) : null;
     c.desenhista = des ? { nome: des.nome, personagem: des.personagem } : null;
     c.souDesenhista = R.desenhista === id;
+    // em equipes só a equipe de quem desenha adivinha: a rival acompanha
+    c.assisto = Boolean(p.equipes) && p.ladoDe(R.desenhista) !== p.ladoDe(id);
     if (c.souDesenhista) {
       c.palavra = q.palavra;
       c.podeTrocar = !R.trocou;
@@ -497,7 +499,7 @@ export function vistaCelular(p, id, agora = 0) {
         caiNaCasa: meu.valor != null && Boolean(lr.opcoes[meu.valor]?.casa),
         autoresDoMeuVoto: meu.valor != null ? lr.opcoes[meu.valor].autores.map((x) => p.jogador(x)?.nome ?? '') : [],
         // quem caiu na minha
-        enganados: meu.minha != null ? lr.opcoes[meu.minha].eleitores.filter((x) => p.jogador(x)).map((x) => ({ nome: p.jogador(x).nome, personagem: p.jogador(x).personagem })) : [],
+        enganados: meu.minha != null ? lr.opcoes[meu.minha].eleitores.filter((x) => p.jogador(x) && (!p.equipes || p.ladoDe(x) !== p.ladoDe(id))).map((x) => ({ nome: p.jogador(x).nome, personagem: p.jogador(x).personagem })) : [],
       };
     }
     // Rabisco: quem desenhou e quantos acertaram
@@ -506,6 +508,7 @@ export function vistaCelular(p, id, agora = 0) {
       v.resultado.rabisco = {
         desenhista: p.jogador(rr.desenhista)?.nome ?? '',
         souDesenhista: rr.desenhista === id,
+        assisti: Boolean(p.equipes) && p.ladoDe(rr.desenhista) !== p.ladoDe(id),
         acertaram: rr.acertaram,
         posicao: rr.ordem.indexOf(id) + 1,
       };
@@ -742,10 +745,13 @@ export function vistaImpostor(p, id, agora) {
   const mapa = I.palavras[I.volta - 1] ?? {};
   const minha = mapa[id] ?? null;
   const fechada = (k) => k < I.volta || (k === I.volta && ['impostorMostrando', 'impostorVotando', 'impostorResultado'].includes(p.fase));
+  const votando = I.etapa === 'votando';
+  const naVotacao = p.fase === 'impostorVotando';
+  // em equipes só a rival da equipe do impostor vota; a equipe dele só se conta a partir da votação
+  const voto = participo && ['impostorVotando', 'impostorResultado'].includes(p.fase) && p.votantesImpostor().includes(id);
   const candidatos = participo ? p.candidatosImpostor(id) : [];
   const meuAlvo = I.votos[id] ?? null;
-  const sala = I.ids.filter((i) => p.jogador(i)?.conectado);
-  const votando = I.etapa === 'votando';
+  const sala = (naVotacao ? p.votantesImpostor() : I.ids).filter((i) => p.jogador(i)?.conectado);
   const v = {
     jogo: I.jogo,
     totalJogos: I.totalJogos,
@@ -762,11 +768,12 @@ export function vistaImpostor(p, id, agora) {
     total: sala.length,
     // as palavras de cada volta já encerrada (o que a TV mostra), na ordem da sala
     // (na votação, `voto` diz qual candidato é cada linha: dá para votar tocando nela)
-    voltas: [1, 2].filter(fechada).map((k) => I.ids.map((i) => ({ ...pessoa(i), texto: I.palavras[k - 1][i] ?? null, ...(votando ? { voto: candidatos.indexOf(i) } : {}) }))),
-    candidatos: votando && participo ? candidatos.map((i) => ({ nome: p.jogador(i)?.nome ?? '', personagem: p.jogador(i)?.personagem })) : null,
+    voltas: [1, 2].filter(fechada).map((k) => I.ids.map((i) => ({ ...pessoa(i), texto: I.palavras[k - 1][i] ?? null, ...(votando && voto ? { voto: candidatos.indexOf(i) } : {}) }))),
+    candidatos: votando && voto ? candidatos.map((i) => ({ nome: p.jogador(i)?.nome ?? '', personagem: p.jogador(i)?.personagem })) : null,
     meuVoto: meuAlvo ? candidatos.indexOf(meuAlvo) : null,
     votei: id in I.votos,
   };
+  if (p.equipes && ['impostorVotando', 'impostorResultado'].includes(p.fase)) v.lados = ladosDaVotacao(p, id, I.impostor, voto);
   const r = p.resultado?.impostor;
   if (p.fase === 'impostorResultado' && r) {
     // antes da revelação só vai quem votou em quem (que a TV também mostra); nada sobre quem era
@@ -797,6 +804,16 @@ export function vistaImpostor(p, id, agora) {
 }
 
 /**
+ * Jogos de enganar no modo Equipes: de que equipe é `dono` (o impostor, quem escreveu ou quem inventou),
+ * qual é a rival, que vota, e de que lado eu estou.
+ */
+function ladosDaVotacao(p, id, dono, voto) {
+  const lado = p.ladoDe(dono);
+  const time = (k) => ({ icone: TIMES[k].icone, nome: nomeDaEquipe(p.equipes, k) });
+  return { dele: time(lado), rival: time(1 - lado), voto, souDaEquipeDele: p.ladoDe(id) === lado };
+}
+
+/**
  * Presente de Grego visto por um jogador. O que tem dentro vai só para o celular de quem recebeu
  * primeiro; para os outros, só depois que o presente abre na TV (`revelarPresente`).
  */
@@ -812,6 +829,7 @@ export function vistaPresente(p, id, agora) {
     caminho: P.caminho.map(pessoa),
     souPrimeiro: P.caminho[0] === id,
     souDono: P.caminho.at(-1) === id,
+    podeSerMeu: p.contra(P.caminho[0], [id]).length > 0, // em equipes, só a rival de quem manda recebe
     escolho: escolhe === id,
     decisao: P.decisao,
     automatico: P.automatico,
@@ -840,6 +858,8 @@ export function vistaQE(p, id, agora) {
   const sala = Q.ids.filter((i) => p.jogador(i)?.conectado);
   const comItem = ['qeVotando', 'qeRevelando'].includes(p.fase) && Q.itens[Q.item];
   const souAutor = Boolean(comItem) && participo && Q.autores[Q.item] === id;
+  // em equipes só a rival do autor vota
+  const voto = Boolean(comItem) && participo && !souAutor && (!p.equipes || p.ladoDe(id) !== p.ladoDe(Q.autores[Q.item]));
   const candidatos = participo ? p.candidatosQE(id) : [];
   const meuAlvo = Q.votos[id] ?? null;
   const v = {
@@ -852,13 +872,14 @@ export function vistaQE(p, id, agora) {
     recusada: escrevendo && !(id in Q.respostas) && Q.recusadas.has(id),
     restanteMs: ['escrevendo', 'votando'].includes(Q.etapa) && p.prazo != null ? Math.max(0, p.prazo - agora) : null,
     prontos: escrevendo ? sala.filter((i) => i in Q.respostas).length : sala.filter((i) => i in Q.votos).length,
-    total: escrevendo ? sala.length : p.votantesQE().length,
+    total: escrevendo ? sala.length : comItem ? p.votantesQE().length : 0,
     item: comItem ? { n: Q.item + 1, de: Q.itens.length, texto: Q.itens[Q.item].texto } : null,
     souAutor,
-    candidatos: votando && Q.etapa === 'votando' && participo && !souAutor ? candidatos.map((i) => ({ nome: p.jogador(i)?.nome ?? '', personagem: p.jogador(i)?.personagem })) : null,
+    candidatos: votando && Q.etapa === 'votando' && voto ? candidatos.map((i) => ({ nome: p.jogador(i)?.nome ?? '', personagem: p.jogador(i)?.personagem })) : null,
     votei: id in Q.votos,
     meuVoto: meuAlvo ? candidatos.indexOf(meuAlvo) : null,
   };
+  if (p.equipes && comItem) v.lados = ladosDaVotacao(p, id, Q.autores[Q.item], voto);
   const r = p.resultado?.qe;
   if (p.fase === 'qeRevelando' && r) {
     v.resultado = { revelado: Q.revelado, fim: r.fim, ultimoItem: r.ultimoItem };
@@ -879,7 +900,9 @@ export function vistaQE(p, id, agora) {
         // como fui em cada resposta desta pergunta já revelada (a última é a da vez)
         historico: participo ? Q.autores.slice(0, r.item + 1).map((autor, k) => {
           const voto = Q.todosVotos[k]?.[id];
-          return autor === id ? 'minha' : !voto ? 'nada' : voto === autor ? 'acertou' : 'errou';
+          if (autor === id) return 'minha';
+          if (p.equipes && p.ladoDe(autor) === p.ladoDe(id)) return 'aliado'; // de um aliado: quem votou foi a rival
+          return !voto ? 'nada' : voto === autor ? 'acertou' : 'errou';
         }) : [],
       });
     }
@@ -1040,7 +1063,7 @@ export function vistaMini(p, id, agora) {
       duelistas: m.ids.map(pessoa),
       souDuelista: m.ids.includes(id),
       meuPalpite: m.palpites[id] ? m.ids.indexOf(m.palpites[id]) : null,
-      podePalpitar: !m.ids.includes(id) && !m.palpites[id] && ['lendo', 'respondendo'].includes(p.fase) && Boolean(p.jogador(id)?.ativo),
+      podePalpitar: !p.equipes && !m.ids.includes(id) && !m.palpites[id] && ['lendo', 'respondendo'].includes(p.fase) && Boolean(p.jogador(id)?.ativo),
       palpites: Object.keys(m.palpites).length,
       vencedor: r ? (r.vencedor ? nome(r.vencedor) : '') : null,
     };

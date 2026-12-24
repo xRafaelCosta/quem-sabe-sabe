@@ -465,6 +465,58 @@ export const FALAS = {
   boomAlvoEquipes: [
     'Atenção! A equipe rival mira no próximo alvo. Olhem os chutes que já deram e mandem o seu!',
   ],
+  miniDueloEquipes: [
+    'Duelo Surpresa, um de cada equipe! Só esses dois respondem. O resto, torce!',
+  ],
+  miniDueloVenceuEquipes: [
+    'Temos um vencedor no duelo! E os pontos vão para a equipe!',
+  ],
+  // jogos em que um atacaria o aliado: em equipes é sempre contra a rival
+  impostorEquipes: [
+    'Jogo do Impostor! No celular, todo mundo recebe a mesma palavra secreta, menos um: o impostor, que só descobre o tema. Cada um escreve uma palavra que combine, duas vezes. Depois eu conto de qual equipe é o impostor, e só a equipe rival vota. Se ele escapar, leva mil pontos para a equipe. E quem votar nele leva quinhentos!',
+  ],
+  impostorVotemAzul: [
+    'O impostor é da equipe azul! Equipe laranja, quem é ele? Votem no celular!',
+  ],
+  impostorVotemLaranja: [
+    'O impostor é da equipe laranja! Equipe azul, quem é ele? Votem no celular!',
+  ],
+  quemescreveuEquipes: [
+    'Quem Escreveu? Eu faço uma pergunta pessoal e todo mundo responde escondido no celular. Depois as respostas aparecem sem nome, e a equipe rival tenta adivinhar quem escreveu cada uma. Acertou o autor, leva duzentos e cinquenta! E vale imitar o jeito de um aliado!',
+  ],
+  quemescreveuVotemAzul: [
+    'Respostas na mesa! A primeira é de alguém da equipe azul. Equipe laranja, quem escreveu?',
+  ],
+  quemescreveuVotemLaranja: [
+    'Respostas na mesa! A primeira é de alguém da equipe laranja. Equipe azul, quem escreveu?',
+  ],
+  quemescreveuProximaAzul: [
+    'Esta é da equipe azul! Equipe laranja, quem escreveu?',
+  ],
+  quemescreveuProximaLaranja: [
+    'Esta é da equipe laranja! Equipe azul, quem escreveu?',
+  ],
+  lorotaEquipes: [
+    'Rodada Lorota! Eu mostro uma palavra difícil e vocês inventam o significado. Depois, todo mundo tenta achar a verdadeira. Quem enganar alguém da equipe rival ganha pontos. Enganar aliado não vale nada!',
+  ],
+  rabiscoEquipes: [
+    'Rodada Rabisco! Um desenha a palavra secreta, e só a equipe dele adivinha, no celular. A equipe rival assiste e espera a vez. Valendo!',
+  ],
+  rabiscoAzul: [
+    'Vez da equipe azul! Quem desenha já sabe a palavra. Equipe azul, chutem no celular!',
+  ],
+  rabiscoLaranja: [
+    'Vez da equipe laranja! Quem desenha já sabe a palavra. Equipe laranja, chutem no celular!',
+  ],
+  presenteEquipes: [
+    'Presente de Grego! Um de vocês recebe um presente e só essa pessoa vê o que tem dentro: quinhentos pontos ou uma bomba. Ela é obrigada a passar para alguém da equipe rival. Quem receber escolhe: fica, ou passa de volta para a outra equipe? Se passar, quem pegar é obrigado a ficar!',
+  ],
+  cassinoSoUmaEquipe: [
+    'Só uma equipe quis ir! Sem rival na mesa não tem aposta. Quem pôs, recupera!',
+  ],
+  cassinoRivalCorreu: [
+    'A equipe rival correu! O pote fica com quem sobrou na mesa, sem nem precisar responder!',
+  ],
   coringaEquipes: [
     'Coringa! Alguém da equipe que está atrás escolhe o tema da próxima pergunta!',
   ],
@@ -993,6 +1045,14 @@ export const FALAS_EM_EQUIPES = {
   codeboom: 'codeboomEquipes',
   boomAlvo: 'boomAlvoEquipes',
   miniCoringa: 'coringaEquipes',
+  miniDuelo: 'miniDueloEquipes',
+  miniDueloVenceu: 'miniDueloVenceuEquipes',
+  impostor: 'impostorEquipes',
+  quemescreveu: 'quemescreveuEquipes',
+  lorota: 'lorotaEquipes',
+  rabisco: 'rabiscoEquipes',
+  presente: 'presenteEquipes',
+  cassinoSozinho: 'cassinoRivalCorreu',
   desempate: 'desempateEquipes',
   fimUltimaRodada: 'fimUltimaRodadaEquipes',
   podio: 'podioEquipes',

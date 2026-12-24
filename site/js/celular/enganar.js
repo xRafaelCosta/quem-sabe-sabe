@@ -20,29 +20,32 @@ function Grupo({ tipo, titulo, gente, vazio, cheia }) {
     ${gente.length ? html`<${Rostos} gente=${gente} max=${cheia ? 12 : 8} tamanho="42px" />` : html`<small>${vazio}</small>`}</div>`;
 }
 
-const SINAL = { acertou: '✔', errou: '✖', minha: '✎', nada: '–' };
-const ROTULO = { acertou: 'acertou', errou: 'errou', minha: 'era a sua', nada: 'não votou' };
+const SINAL = { acertou: '✔', errou: '✖', minha: '✎', nada: '–', aliado: '🤝' };
+const ROTULO = { acertou: 'acertou', errou: 'errou', minha: 'era a sua', nada: 'não votou', aliado: 'de um aliado' };
 
 /** Quem Escreveu?: como fui em cada resposta da pergunta. */
 function Historico({ lista }) {
   if (!lista || lista.length < 2) return null;
   const certas = lista.filter((x) => x === 'acertou').length;
-  const valiam = lista.filter((x) => x !== 'minha').length;
+  const valiam = lista.filter((x) => x !== 'minha' && x !== 'aliado').length;
+  if (!valiam) return null;
   return html`<div class="eng-hist"><small>Nesta pergunta você acertou <b>${certas} de ${valiam}</b></small>
     <div>${lista.map((x, i) => html`<i class=${x} key=${i} title=${`Resposta ${i + 1}: ${ROTULO[x]}`}>${SINAL[x]}</i>`)}</div></div>`;
 }
 
-export function ResultadoQE({ v, r, pergunta, resposta }) {
+export function ResultadoQE({ v, r, pergunta, resposta, lados = null }) {
+  const doAliado = Boolean(lados?.souDaEquipeDele) && !r.souAutor; // modo Equipes: quem votou foi a rival
   // TV aberta numa versão antiga não manda em quem votei nem os nomes de quem caiu
   const enganados = Array.isArray(r.enganados) ? r.enganados : [];
   const acertaram = Array.isArray(r.acertaram) ? r.acertaram : [];
   const cheia = Math.max(enganados.length, acertaram.length) > 4;
   const titulo = r.souAutor
-    ? (r.enganei ? `Você enganou ${r.enganei === 1 ? '1 pessoa' : `${r.enganei} pessoas`}!` : enganados.length + acertaram.length ? 'Todo mundo te descobriu!' : 'Ninguém votou na sua')
+    ? (r.enganei ? `Você enganou ${r.enganei === 1 ? '1 pessoa' : `${r.enganei} pessoas`}!` : enganados.length + acertaram.length ? (lados ? 'A rival te descobriu!' : 'Todo mundo te descobriu!') : 'Ninguém votou na sua')
+    : doAliado ? (enganados.length ? 'Seu aliado enganou a rival!' : acertaram.length ? 'A rival descobriu!' : 'Ninguém votou nessa')
     : r.acertei ? '✔ Acertou!' : r.votei ? '✖ Errou!' : 'Você não votou';
   const voto = r.meuVoto ? html`<p>Seu voto: <b>${r.meuVoto.nome}</b> ${r.acertei ? '✔' : '✖'}</p>` : '';
   return html`<div class="eng">
-    <${Veredito} v=${v} bom=${r.souAutor ? r.enganei > 0 : r.acertei} neutro=${!r.souAutor && !r.votei} titulo=${titulo} pts=${v.secreto ? 0 : r.pontos}>
+    <${Veredito} v=${v} bom=${r.souAutor ? r.enganei > 0 : doAliado ? enganados.length > 0 : r.acertei} neutro=${doAliado ? !enganados.length : !r.souAutor && !r.votei} titulo=${titulo} pts=${v.secreto ? 0 : r.pontos}>
       ${r.souAutor ? html`<p>Esta resposta era sua</p>` : voto}
     <//>
     <div class="eng-carta"><small>${pergunta}</small><q>${resposta.texto}</q>
@@ -81,19 +84,21 @@ export function SuspeitosCel({ r, voltas = [] }) {
 }
 
 /** Impostor: se eu descobri, quem era, a palavra e quem votou em quem. */
-export function ResultadoImpostor({ v, r, voltas }) {
+export function ResultadoImpostor({ v, r, voltas, lados = null }) {
+  const doAliado = Boolean(lados?.souDaEquipeDele) && !r.souImpostor; // modo Equipes: quem votou foi a rival
   const enganados = Array.isArray(r.enganados) ? r.enganados : [];
   const titulo = r.souImpostor ? (r.descoberto ? 'Você foi pego!' : 'Você escapou!')
+    : doAliado ? (r.descoberto ? 'Pegaram o seu aliado!' : 'Seu aliado escapou!')
     : r.acertei ? 'Você descobriu o impostor!' : r.meuVoto ? 'Errou o voto!' : 'Você não votou';
   const enganei = enganados.length > 3 ? `${enganados.length} pessoas` : enganados.map((j) => j.nome).join(enganados.length === 2 ? ' e ' : ', ');
   return html`<div class="eng eng-imp">
-    <${Veredito} v=${v} bom=${r.souImpostor ? !r.descoberto : r.acertei} neutro=${!r.souImpostor && !r.acertei && !r.meuVoto} titulo=${titulo} pts=${v.secreto ? 0 : r.pontos}>
+    <${Veredito} v=${v} bom=${r.souImpostor || doAliado ? !r.descoberto : r.acertei} neutro=${!r.souImpostor && !doAliado && !r.acertei && !r.meuVoto} titulo=${titulo} pts=${v.secreto ? 0 : r.pontos}>
       ${r.meuVoto && !r.souImpostor ? html`<p>Seu voto: <b>${r.meuVoto.nome}</b> ${r.acertei ? '✔' : '✖'}</p>` : ''}
       ${r.souImpostor ? html`<p>${enganados.length ? html`Você enganou <b>${enganei}</b>` : 'Ninguém foi enganado'}</p>` : ''}
     <//>
     <div class="eng-carta impostor">
       <div class="eng-autor"><${Avatar} id=${r.impostor.personagem} tamanho="54px" figura humor=${r.descoberto ? 'errou' : 'acertou'} />
-        <span>O impostor era<b class=${!r.souImpostor && r.impostor.nome.length > 9 ? 'longa' : ''}>${r.souImpostor ? 'você!' : r.impostor.nome}</b><small>${r.descoberto ? 'A turma pegou' : 'Escapou da turma'}</small></span></div>
+        <span>O impostor era<b class=${!r.souImpostor && r.impostor.nome.length > 9 ? 'longa' : ''}>${r.souImpostor ? 'você!' : r.impostor.nome}</b><small>${lados ? (r.descoberto ? 'A equipe rival pegou' : 'Escapou da rival') : r.descoberto ? 'A turma pegou' : 'Escapou da turma'}</small></span></div>
       <div class="eng-palavra">A palavra era<b class=${r.palavra.length > 9 ? 'longa' : ''}>${r.palavra}</b><small>${r.tema}</small></div>
     </div>
     ${v.longe ? html`<${SuspeitosCel} r=${r} voltas=${voltas} />` : ''}

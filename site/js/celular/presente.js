@@ -3,12 +3,13 @@
 import { html, useEffect } from '../../vendor/preact-htm.js';
 import { pontos } from '../comum/visual.js';
 import { CenaPresente } from '../comum/presente.js';
+import { marcaEquipe } from './equipes.js';
 
 const conteudo = (m) => (m.bomba ? html`💣 uma <b>BOMBA</b>` : html`⭐ <b>${pontos(m.valor)} PONTOS</b>`);
 
 /** `escolher(valor)`: o número da pessoa, ou "ficar". `grade(gente, aoEscolher)`: os rostos para tocar. */
 export function PresenteCel({ v, escolher, grade, vibrar }) {
-  const m = v.presente;
+  const m = v.equipes ? { ...v.presente, caminho: v.presente.caminho.map((x) => ({ ...x, cena: x.eu ? null : marcaEquipe(v, x.nome) + x.nome })) } : v.presente;
   const r = m.resultado;
   const dono = m.caminho.at(-1);
   const [a, b] = m.caminho;
@@ -39,7 +40,7 @@ export function PresenteCel({ v, escolher, grade, vibrar }) {
   let texto = null;
   if (v.fase === 'presenteEntregando') {
     titulo = !m.decisao ? html`<b>${a.nome}</b> está escolhendo para quem vai…` : m.souDono ? (m.automatico ? 'O presente vai para você!' : html`<b>${a.nome}</b> mandou o presente para você!`) : html`O presente vai para <b>${dono.nome}</b>!`;
-    texto = !m.decisao ? 'Pode ser você!' : m.automatico ? `${a.eu ? 'Você' : a.nome} demorou, e o Zé sorteou.` : null;
+    texto = !m.decisao ? (m.podeSerMeu === false ? `${a.nome} é da sua equipe: o presente vai para a rival.` : 'Pode ser você!') : m.automatico ? `${a.eu ? 'Você' : a.nome} demorou, e o Zé sorteou.` : null;
   } else if (v.fase === 'presenteDecidindo') {
     if (!m.decisao) titulo = html`<b>${b.nome}</b> vai ficar ou passar?`;
     else if (m.decisao === 'ficou') titulo = m.souDono ? 'Você ficou com o presente!' : html`<b>${b.nome}</b> ficou com o presente!`;
@@ -58,7 +59,7 @@ export function PresenteCel({ v, escolher, grade, vibrar }) {
   }
   // quem viu o conteúdo tem um motivo para falar: convencer a 2ª pessoa
   const segredo = m.souPrimeiro && !m.revelado && !(m.souDono && v.fase === 'presenteEntregando')
-    ? html`<div class="gr-segredo mini"><small>Só você sabe: tem</small><p>${conteudo(m)}</p>${v.fase === 'presenteDecidindo' && !m.decisao ? html`<small>${m.bomba ? `Convença ${b.nome} a ficar!` : `Convença ${b.nome} a devolver para você!`}</small>` : ''}</div>` : '';
+    ? html`<div class="gr-segredo mini"><small>Só você sabe: tem</small><p>${conteudo(m)}</p>${v.fase === 'presenteDecidindo' && !m.decisao ? html`<small>${m.bomba ? `Convença ${b.nome} a ficar!` : `Convença ${b.nome} a ${v.equipes ? 'passar de volta' : 'devolver para você'}!`}</small>` : ''}</div>` : '';
   return html`${topo}<div class=${`gr-cel ${estado === 'aberto' ? (m.bomba && !r.escudo ? 'bum' : 'bom') : ''} ${m.souDono ? 'meu' : ''}`}>
     <p class="gr-titulo">${titulo}</p>${cena}${texto ? html`<p class="gr-texto">${texto}</p>` : ''}${segredo}</div>`;
 }

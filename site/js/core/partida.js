@@ -2593,11 +2593,7 @@ export class Partida {
     if (this.fase !== 'presenteAbrindo' || !P || P.revelado) return false;
     const dono = P.caminho.at(-1);
     const j = this.jogadores.get(dono);
-    const rank = this.ranking().map((x) => x.id);
-    for (const x of this.jogadores.values()) {
-      const i = rank.indexOf(x.id);
-      x.posicaoAntes = i === -1 ? null : i;
-    }
+    this.guardarPosicoes();
     let pontos = PONTOS.presente * (this.rodada?.dobro ? 2 : 1);
     let escudo = false;
     if (P.bomba) {
@@ -3114,7 +3110,8 @@ export class Partida {
   finalizarCassinoSemPergunta(motivo) {
     const C = this.cassino;
     this.guardarPosicoes();
-    const vencedor = motivo === 'sozinho' ? C.ficaram[0] : null;
+    // em equipes pode sobrar mais de um aliado: leva quem apostou a mesa
+    const vencedor = motivo === 'sozinho' ? C.ficaram.find((id) => C.apostas[id] === C.mesa) ?? C.ficaram[0] : null;
     const pote = vencedor ? this.poteCassino() : 0;
     const porJogador = {};
     for (const id of this.ordemDosPontos(C.ids, (x) => x === vencedor)) {
