@@ -122,3 +122,10 @@ Código: `core/guardar.js` (salvar e refazer), `tv/guardada.js` (onde fica guard
 continuarVolta), `rede/sala.js` (mesmo código), `tv/app.js` (EsperaVolta). Testes: `testes/volta-da-tv.test.js`.
 Ao criar uma rodada nova: o que ela guarda em `Partida` volta sozinho; se ela mostra algo para decorar ou medir reação,
 colocar em `recomecarEtapa`.
+
+## 10. O celular como palco
+
+Pedido pelo Rafa em 23/12/2026: difícil ver algumas respostas no celular, imersão bem menor que a da TV, não dava para saber
+se acertou no Quem Escreveu? nem quem caiu nos jogos de enganar. Nenhuma regra ou pontuação mudou e não há fala nova do Zé.
+Tudo em `docs/ESPECIFICACAO.md`, "Palco no celular". Feito em cima das correções dos mini-games.
+Ao criar uma rodada nova: dar a ela um formato em `quadroDaRevelacao` (core/vista.js) para a resposta acender no lugar.

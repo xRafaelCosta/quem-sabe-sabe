@@ -4,6 +4,40 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-24b',
+    titulo: 'O celular virou palco',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'No celular, a resposta certa agora acende no lugar dela, com o rosto de quem marcou cada opção',
+          'O Zé fica em pé no palco do celular, com o cenário de cada jogo no fundo',
+          'Os personagens da sala aparecem no celular: comemoram quando acertam e lamentam quando erram',
+        ],
+      },
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Quem Escreveu?: aparece bem grande se você acertou ou errou, em quem você votou e quem mais acertou',
+          'Lorota e Impostor: o celular mostra o nome e o rosto de quem você enganou',
+          'Na TV, Quem Escreveu? e Impostor separam quem acertou de quem errou, e a Lorota mostra o nome de quem inventou e de quem caiu',
+          'Votação do Impostor: toque direto na linha com as palavras da pessoa',
+          'A resposta que você marcou continua acesa enquanto os outros respondem',
+          'O resultado e o placar cabem na tela do celular, quase sempre sem precisar rolar',
+          'Rabisco: o desenho e o campo para chutar ficam juntos na tela, também com o celular deitado',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Rabisco: em celular pequeno, as cores e o botão Limpar não saem mais da tela',
+          'Quem Escreveu?: com a sala cheia, o resultado não fica mais por cima da pergunta na TV',
+          'Code BOOM: os números do teclado ficaram maiores no celular',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-24a',
     titulo: 'Mini-games mais justos',
     secoes: [
