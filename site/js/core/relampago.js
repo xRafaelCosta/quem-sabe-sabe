@@ -29,6 +29,10 @@ export const INFO_RELAMPAGO = {
 // ------------------------------------------------------------ limites e tempos
 
 export const MIN_REACAO_MS = 90; // menos que isso, chutou antes do sinal
+/** Toque sem querer: a tela acabou de aparecer ou foi só um esbarrão. O celular ignora e deixa tentar de novo. */
+export const FOLGA_SINAL_MS = 500; // Sinal Verde: o vermelho acabou de aparecer embaixo do dedo
+export const MIN_SEGURA_MS = 300; // Segura o Tempo: encostou e soltou
+export const MIN_TINTA_MS = 120; // Cor da Tinta: ninguém lê e escolhe tão rápido
 /** Segura o Tempo: o tempo a acertar é sorteado a cada vez, em segundos inteiros. */
 export const ALVOS_SEGURA_S = [3, 4, 5, 6, 7, 8, 9];
 export const LIMITE_SEGURA_MS = 12000; // o celular solta sozinho aqui (dá para segurar bem mais que o maior alvo)
@@ -178,7 +182,7 @@ export function validarResultado(tipo, dados, bruto, decorridoMs = Infinity) {
     case 'segura': {
       if (!inteiro(bruto.ms)) return null;
       const ms = Number(bruto.ms);
-      return ms >= 100 && ms <= dados.jogarMs && ms <= decorridoMs + folga ? { ms } : null;
+      return ms >= MIN_SEGURA_MS && ms <= dados.jogarMs && ms <= decorridoMs + folga ? { ms } : null;
     }
     case 'bolinhas': {
       if (!inteiro(bruto.palpite)) return null;
@@ -190,7 +194,7 @@ export function validarResultado(tipo, dados, bruto, decorridoMs = Infinity) {
       const opcao = Number(bruto.opcao);
       const ms = Number(bruto.ms);
       if (opcao < 0 || opcao >= dados.opcoes.length) return null;
-      if (ms < 120 || ms > dados.jogarMs + 1000 || ms > decorridoMs + folga) return null;
+      if (ms < MIN_TINTA_MS || ms > dados.jogarMs + 1000 || ms > decorridoMs + folga) return null;
       return { opcao, ms, acertou: dados.opcoes[opcao] === dados.tinta };
     }
     case 'genius': {
@@ -207,7 +211,8 @@ const seg = (ms) => `${(ms / 1000).toFixed(2).replace('.', ',')} s`;
 
 /**
  * Quem ganhou e a classificação. Empate: todos os empatados ganham.
- * @returns {{ ids: string[], ordem: Array<{id:string, rotulo:string, fora:boolean}> }}
+ * @returns {{ ids: string[], ordem: Array<{id:string, rotulo:string, fora:boolean, lugar:number|null}> }}
+ *   `lugar`: 1 para quem ganhou (empatados têm o mesmo); null para quem ficou de fora
  */
 export function resolverRelampago(tipo, dados, resultados, ids = Object.keys(resultados)) {
   // cada um vira { chave: número, menor é melhor } ou "fora" (queimou, errou, não respondeu)
@@ -231,6 +236,8 @@ export function resolverRelampago(tipo, dados, resultados, ids = Object.keys(res
   const melhor = dentro[0]?.chave;
   return {
     ids: dentro.filter((x) => x.chave === melhor).map((x) => x.id),
-    ordem: [...dentro, ...fora].map((x) => ({ id: x.id, rotulo: x.rotulo, fora: Boolean(x.fora) })),
+    ordem: [...dentro, ...fora].map((x) => ({
+      id: x.id, rotulo: x.rotulo, fora: Boolean(x.fora), lugar: x.fora ? null : dentro.findIndex((y) => y.chave === x.chave) + 1,
+    })),
   };
 }

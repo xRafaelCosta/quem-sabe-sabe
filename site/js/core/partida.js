@@ -143,7 +143,6 @@ export class Partida {
     // mini-game relâmpago entre as rodadas: o que está no ar e depois de qual rodada o último saiu
     this.relampago = null;
     this.relampagoFeito = -1;
-    this.escudoSalvou = null;
     // o desenho muda muitas vezes por segundo: conta à parte para não reenviar tudo a todos
     this.versaoDesenho = 0;
     this.versao = 0;
@@ -713,8 +712,9 @@ export class Partida {
     const b = this.bomba;
     const q = this.perguntaBomba;
     const dono = b.dono ? this.jogadores.get(b.dono) : null;
-    const salvo = comPerda && dono ? this.usarEscudo(dono.id) : false;
-    const perda = comPerda && dono && !salvo ? perdaEstouro(dono.pontos, this.rodada?.dobro) : 0;
+    const risco = comPerda && dono ? perdaEstouro(dono.pontos, this.rodada?.dobro) : 0;
+    const salvo = dono ? this.usarEscudo(dono.id, risco) : false;
+    const perda = salvo ? 0 : risco;
     if (dono) dono.pontos -= perda;
     const porJogador = {};
     for (const p of b.passes) {
@@ -726,6 +726,7 @@ export class Partida {
       const r = porJogador[dono.id] ?? (porJogador[dono.id] = { respondeu: b.chutes.length > 0, acertou: false, pontos: 0, passes: 0 });
       r.pontos -= perda;
       r.estourou = comPerda;
+      r.escudo = salvo;
       r.valor = b.chutes.length ? b.chutes[b.chutes.length - 1].valor : null;
     }
     this.resultado = {
@@ -1067,12 +1068,14 @@ export class Partida {
     for (const id of this.participantes()) {
       const j = this.jogadores.get(id);
       const t = c.tentativas.find((x) => x.id === id);
+      const risco = t && !t.acertou ? perdaLimitada(PONTOS.campainhaErro, j.pontos, dobro) : 0;
+      const escudo = this.usarEscudo(id, risco);
       let pontos = 0;
       if (t?.acertou) pontos = PONTOS.campainhaAcerto * (dobro ? 2 : 1);
-      else if (t) pontos = this.usarEscudo(id) ? 0 : -perdaLimitada(PONTOS.campainhaErro, j.pontos, dobro) || 0; // sem "−0"
+      else if (risco && !escudo) pontos = -risco;
       j.pontos += pontos;
       porJogador[id] = {
-        respondeu: t?.valor != null, valor: t?.valor ?? null, acertou: Boolean(t?.acertou), pontos, apertou: Boolean(t), sequencia: j.sequencia,
+        respondeu: t?.valor != null, valor: t?.valor ?? null, acertou: Boolean(t?.acertou), pontos, apertou: Boolean(t), sequencia: j.sequencia, escudo,
       };
     }
     // quem apertou e errou (ou deixou o tempo acabar) não aperta na próxima pergunta da campainha
@@ -1117,8 +1120,9 @@ export class Partida {
   executarRoubo(vitima) {
     const r = this.resultado.roubo;
     const v = this.jogadores.get(vitima);
-    const escudo = this.usarEscudo(vitima);
-    const valor = escudo ? 0 : perdaLimitada(PONTOS.roubo, v.pontos, this.rodada?.dobro);
+    const risco = perdaLimitada(PONTOS.roubo, v.pontos, this.rodada?.dobro);
+    const escudo = this.usarEscudo(vitima, risco);
+    const valor = escudo ? 0 : risco;
     v.pontos -= valor;
     r.escudo = escudo;
     this.jogadores.get(r.ladrao).pontos += valor;
@@ -1440,12 +1444,14 @@ export class Partida {
     return { ok: true };
   }
 
-  /** Escudo: na próxima perda de pontos, quem tem o escudo não perde (e o escudo acaba). */
-  usarEscudo(id) {
+  /**
+   * Escudo: na próxima perda de pontos, quem tem o escudo não perde (e o escudo acaba).
+   * Sem nada a perder (`perda` zero, placar zerado) ele não se gasta.
+   */
+  usarEscudo(id, perda) {
     const j = this.jogadores.get(id);
-    if (!j?.escudo) return false;
+    if (!j?.escudo || !(perda > 0)) return false;
     j.escudo = false;
-    this.escudoSalvou = { id, numero: this.numeroPergunta };
     return true;
   }
 
@@ -1628,7 +1634,9 @@ export class Partida {
     } else {
       this.duracao = d.jogarMs;
     }
-    this.prazo = agora + this.duracao + GRACA_MS;
+    // Segura o Tempo: quem apertou no último instante ainda precisa segurar até o fim
+    const segurando = r.tipo === 'segura' ? d.alvoMs : 0;
+    this.prazo = agora + this.duracao + segurando + GRACA_MS;
   }
 
   /**
@@ -1913,14 +1921,14 @@ export class Partida {
     return true;
   }
 
-  /** Quem está de pé e na sala já mandou a volta? */
-  todosGeniusResponderam() {
+  /** Quem está de pé já mandou a volta? Quem acabou de cair ainda é esperado: ele volta e reenvia os toques. */
+  todosGeniusResponderam(agora = Infinity) {
     const g = this.genius;
-    return g.vivos.filter((id) => this.jogadores.get(id)?.conectado).every((id) => g.toques[id]);
+    return g.vivos.filter((id) => this.presente(id, agora)).every((id) => g.toques[id]);
   }
 
   /** O celular manda os toques (até errar, completar ou o tempo acabar); a TV confere no fim da volta. */
-  responderGenius(id, toques) {
+  responderGenius(id, toques, agora) {
     const g = this.genius;
     if (this.fase !== 'geniusJogando' || this.pausa || !g || g.etapa !== 'repetindo') return { ok: false, erro: 'fora-de-hora' };
     if (!g.vivos.includes(id) || !this.jogadores.get(id)?.conectado) return { ok: false, erro: 'nao-participa' };
@@ -1928,7 +1936,7 @@ export class Partida {
     const lista = toquesGeniusValidos(toques, g.sequencia.length + 2);
     if (!lista) return { ok: false, erro: 'invalido' };
     g.toques[id] = lista;
-    if (this.todosGeniusResponderam()) this.fecharVoltaGenius();
+    if (this.todosGeniusResponderam(agora)) this.fecharVoltaGenius();
     else this.mudou();
     return { ok: true };
   }
@@ -1983,7 +1991,7 @@ export class Partida {
     if (!g || this.prazo == null) return false;
     if (g.etapa === 'mostrando' && agora >= this.prazo) return this.comecarRepetirGenius(agora);
     if (g.etapa !== 'repetindo') return false;
-    if (agora >= this.prazo || this.todosGeniusResponderam()) return this.fecharVoltaGenius();
+    if (agora >= this.prazo || this.todosGeniusResponderam(agora)) return this.fecharVoltaGenius();
     return false;
   }
 
@@ -3038,10 +3046,13 @@ export class Partida {
       const r = this.respostas.get(id);
       const { acertou, base, km } = this.avaliar(r);
       let pontos = 0;
+      let escudo = false;
       if (this.desempate || this.x1?.duelo) {
         pontos = 0; // no X1 os pontos vêm só no fim do duelo (abaixo)
       } else if (primeiroLeva) {
-        j.sequencia = id === vencedorPrimeiro ? j.sequencia + 1 : 0;
+        // o primeiro acerto fechou a pergunta: quem ainda não tinha respondido não errou, e mantém a sequência
+        if (id === vencedorPrimeiro) j.sequencia += 1;
+        else if (r || !vencedorPrimeiro) j.sequencia = 0;
         pontos = id === vencedorPrimeiro ? (q.tipo === 'emoji' ? PONTOS.emojiRelampago : PONTOS.primeiroLeva) : 0;
       } else if (mini?.tipo === 'sumindo') {
         j.sequencia = acertou ? j.sequencia + 1 : 0;
@@ -3053,7 +3064,8 @@ export class Partida {
         pontos = id === maisRapidoCerto ? PONTOS.dueloSurpresa : 0;
       } else if (modo === 'aposta') {
         pontos = resultadoAposta(this.apostas.get(id) ?? 0, acertou, j.pontos);
-        if (pontos < 0 && this.usarEscudo(id)) pontos = 0;
+        escudo = this.usarEscudo(id, -pontos);
+        if (escudo) pontos = 0;
       } else if (modo === 'berlinda') {
         pontos = acertou ? PONTOS.berlindaSorteado : 0;
       } else if (modo === 'ultimo') {
@@ -3087,6 +3099,7 @@ export class Partida {
         maisPerto: maisPerto.includes(id),
         sequencia: q.tipo === 'vf' || q.tipo === 'antesdepois' ? j.sequenciaVF : j.sequencia,
         aposta: modo === 'aposta' ? (this.apostas.get(id) ?? 0) : null,
+        escudo,
       };
     }
 
@@ -3688,7 +3701,7 @@ export class Partida {
       desempate: null, pausa: null, volta: null, numeroPergunta: 0,
       apostas: new Map(), sorteado: null, filaBerlinda: [], ultimoSorteado: null, duracao: null,
       duelo: null, ordemDuelo: [], bomba: null, ordemBomba: [], vezBomba: 0,
-      campainha: null, x1: null, boom: null, genius: null, impostor: null, qe: null, cassino: null, ordemCassino: [], times: null, mini: null, coringa: null, relampago: null, relampagoFeito: -1, escudoSalvou: null, vivos: null, inicioUltimo: 0, ultimaVitima: null,
+      campainha: null, x1: null, boom: null, genius: null, impostor: null, qe: null, cassino: null, ordemCassino: [], times: null, mini: null, coringa: null, relampago: null, relampagoFeito: -1, vivos: null, inicioUltimo: 0, ultimaVitima: null,
     });
     this.mudou();
     return { ok: true };
