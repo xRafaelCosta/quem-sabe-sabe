@@ -8,7 +8,7 @@ import { html, render, useState, useEffect, useLayoutEffect, useRef } from '../.
 import { Partida, MAX_JOGADORES } from '../core/partida.js';
 import { vistaCelular, creditoFoto } from '../core/vista.js';
 import { RODADAS, CATEGORIAS, TEMAS as TEMAS_TV } from '../core/conteudo.js';
-import { PACOTES, rotuloQtd, FATORES_TEMPO } from '../core/config.js';
+import { PACOTES, FATORES_TEMPO } from '../core/config.js';
 import { PONTOS } from '../core/pontuacao.js';
 import { formatarNumero, textoValor } from '../core/leitura.js';
 import { PERSONAGENS } from '../core/personagens.js';
@@ -30,6 +30,7 @@ import * as palco from './palco.js';
 import {
   Avatar, Apresentador, Logo, CORES_RESPOSTA, LETRAS, CORES_9, LETRAS_9, pontos, ordinal, precarregar, srcPersonagem, movimento,
 } from '../comum/visual.js';
+import { Cartazes } from './cartazes.js';
 import { QUADROS, quadroDaTela, coresQuadro, cenarioDoQuadro, LogoQuadro, IconeQuadro } from '../comum/quadros.js';
 import { retratoPartida, empacotar, desempacotar } from '../comum/espelho.js';
 import { registrar, novoIdPartida, perguntasVistasPor } from '../comum/registro.js';
@@ -251,7 +252,7 @@ function Lobby() {
   const cfg = partida.config;
   const pacote = PACOTES[cfg.pacote];
   // sala cheia: os personagens encolhem para caber as quatro fileiras
-  const tam = jogadores.length <= 4 ? 168 : jogadores.length <= 8 ? 132 : jogadores.length <= 12 ? 100 : 76;
+  const tam = jogadores.length <= 3 ? 176 : jogadores.length <= 4 ? 154 : jogadores.length <= 8 ? 132 : jogadores.length <= 12 ? 96 : 76;
   return html`<div class="lobby">
     <div class="lobby-esq">
       <${Logo} classe="grande" />
@@ -263,22 +264,24 @@ function Lobby() {
         ? html`<p class="lobby-voz travado">🔇 A TV segurou o som: aperte OK no controle</p>` : ''}
     </div>
     <div class="lobby-dir">
-      <h2>Jogadores <small>${jogadores.length} de ${MAX_JOGADORES}</small></h2>
-      <div class=${`lobby-jogadores ${jogadores.length > 12 ? 'lotado' : jogadores.length > 8 ? 'cheio' : ''}`}>
-        ${jogadores.map((j, k) => html`<div class=${`cartao-jogador ${movimento(j.personagem)} ${j.conectado ? '' : 'fora'}`} key=${j.id} style=${defasagem(k)} data-jogador=${j.id}>
-          <i class="foco-chegada"></i>
-          <${Avatar} id=${j.personagem} tamanho=${`${tam}px`} figura />
-          <span class="nome">${j.nome}</span>
-          ${j.id === partida.diretor ? html`<i class="coroa" title="Diretor do jogo">👑</i>` : ''}
-        </div>`)}
-        ${jogadores.length === 0 ? html`<p class="vazio">Ninguém ainda. Quem vai ser o primeiro?</p>` : ''}
-      </div>
-      <div class="painel-config">
-        <h3>${pacote ? `Partida ${pacote.nome} · cerca de ${pacote.minutos} min` : 'Partida personalizada'}</h3>
-        <div class="tw-flex tw-flex-wrap [gap:10px] [font-size:24px]">${cfg.rodadas.map((r, i) => html`<span class="chip chip-quadro" style=${coresQuadro(r.tipo)}>${i + 1}. ${RODADAS[r.tipo].nome} · ${r.tipo === 'berlinda' || r.tipo === 'impostor' || r.tipo === 'quemescreveu' || r.tipo === 'cassino' ? rotuloQtd(r) : r.perguntas}</span>`)}</div>
+      <header class="lobby-partida">
+        <h2>${pacote ? html`Partida ${pacote.nome} <small>cerca de ${pacote.minutos} min</small>` : 'Partida personalizada'}</h2>
         <p>${diretor
-          ? html`👑 <b>${diretor.nome}</b> é quem dirige: escolhe o jogo e aperta <b>Começar</b> no celular.`
-          : 'Quem entrar primeiro dirige o jogo pelo celular.'}</p>
+          ? html`👑 <b>${diretor.nome}</b> escolhe os jogos<br />e aperta <b>Começar</b> no celular`
+          : html`Quem entrar primeiro<br />escolhe os jogos no celular`}</p>
+      </header>
+      <${Cartazes} rodadas=${cfg.rodadas} />
+      <div class="lobby-palco">
+        <h2>Jogadores <small>${jogadores.length} de ${MAX_JOGADORES}</small></h2>
+        <div class=${`lobby-jogadores ${jogadores.length > 12 ? 'lotado' : jogadores.length > 8 ? 'cheio' : ''}`}>
+          ${jogadores.map((j, k) => html`<div class=${`cartao-jogador ${movimento(j.personagem)} ${j.conectado ? '' : 'fora'}`} key=${j.id} style=${defasagem(k)} data-jogador=${j.id}>
+            <i class="foco-chegada"></i>
+            <${Avatar} id=${j.personagem} tamanho=${`${tam}px`} figura />
+            <span class="nome">${j.nome}</span>
+            ${j.id === partida.diretor ? html`<i class="coroa" title="Diretor do jogo">👑</i>` : ''}
+          </div>`)}
+          ${jogadores.length === 0 ? html`<p class="vazio">Ninguém ainda. Quem vai ser o primeiro?</p>` : ''}
+        </div>
       </div>
     </div>
   </div>`;

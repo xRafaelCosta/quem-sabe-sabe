@@ -125,8 +125,8 @@ colocar em `recomecarEtapa`.
 
 ## 10. Mais perguntas para os jogos que tinham poucas
 
-Pedido pelo Rafa em 23/12/2026: "veja mais perguntas para os jogos que estão com poucas". Feito em 24/12/2026, aguardando
-a aprovação dele para publicar. Foram 1.318 perguntas novas em 10 jogos. A conta abaixo é de quantas rodadas seguidas do
+Pedido pelo Rafa em 23/12/2026: "veja mais perguntas para os jogos que estão com poucas". Feito e aprovado por ele
+em 24/12/2026. Foram 1.318 perguntas novas em 10 jogos. A conta abaixo é de quantas rodadas seguidas do
 mesmo jogo, com 6 pessoas na mesma TV, saem antes de alguma pergunta voltar.
 
 | jogo | perguntas | rodadas sem repetir |
@@ -147,3 +147,11 @@ quem jogar muito vê a mesma imagem de novo com outra pergunta. Se repetir demai
 
 Mudança de sorteio (escolha nossa, avisada ao Rafa): o Antes ou Depois usa todas as linhas do tempo antes de voltar a
 uma delas; antes, os mesmos quatro itens podiam voltar já na rodada seguinte. Código: `escolherAntesDepois` em `core/selecao.js`.
+
+## 11. Os jogos em cartazes na TV
+
+Pedido pelo Rafa em 23/12/2026: na sala de espera a TV só mostrava o nome dos jogos. Agora cada rodada é um cartaz com o ícone
+e as cores do quadro, igual à carta do menu do celular; um por vez vai para a frente, e a legenda mostra o slogan dele.
+Até 6 jogos ficam numa fileira, com mais ficam em duas. Os jogadores ficam embaixo, ao lado do Zé.
+Código: `tv/cartazes.js`, `tv/app.js` (Lobby), `core/menu.js` (fileirasDeCartazes), `estilos/cartazes.css`.
+Jogo novo aparece sozinho, com o ícone, as cores e o slogan de `comum/quadros.js`; conferir se o nome cabe no cartaz.

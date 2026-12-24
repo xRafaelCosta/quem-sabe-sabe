@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { RODADAS, TEMAS } from '../site/js/core/conteudo.js';
 import { configDoPacote, normalizarConfig, PACOTES } from '../site/js/core/config.js';
 import {
-  GRUPOS, gruposDeJogos, quantosFaltam, saiSemGente, chavesDasRodadas, moverRodada, ultimaDobra, resumoAjustes, mesmaConfig,
+  GRUPOS, gruposDeJogos, quantosFaltam, saiSemGente, chavesDasRodadas, moverRodada, ultimaDobra, fileirasDeCartazes, resumoAjustes, mesmaConfig,
 } from '../site/js/core/menu.js';
 
 const rod = (...tipos) => tipos.map((tipo) => ({ tipo, perguntas: 5 }));
@@ -65,4 +65,8 @@ test('menu: mudar tempo, mini-games ou temas não desfaz a partida pronta', () =
     assert.ok(mesmaConfig(cfg, naTv), 'a TV devolve a mesma partida que o celular mandou');
   }
   assert.equal(mesmaConfig(configDoPacote('normal'), { ...configDoPacote('normal'), tempo: 'curto' }), false);
+});
+
+test('menu: na TV os cartazes ficam numa fileira até 6 rodadas e em duas com mais', () => {
+  assert.deepEqual([1, 5, 6, 7, 8, 10].map((n) => Object.values(fileirasDeCartazes(n))), [[1, 1], [1, 5], [1, 6], [2, 4], [2, 4], [2, 5]]);
 });

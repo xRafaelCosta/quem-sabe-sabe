@@ -18,6 +18,8 @@ export const NOVIDADES = [
         titulo: '⚖️ Melhorias',
         itens: [
           'Antes ou Depois: os mesmos acontecimentos demoram muito mais para voltar. Antes, eles podiam aparecer de novo já na rodada seguinte',
+          'Na sala de espera, a TV mostra cada jogo da partida em um cartaz com o desenho e as cores dele, no lugar da lista de nomes',
+          'Um cartaz por vez vai para a frente, com uma frase que conta como é o jogo',
           'Quem acertar primeiro leva: quem não teve tempo de responder não perde mais a sequência de acertos',
           'Quantas Bolinhas?: se o tempo acabar com um número já digitado, ele vale como chute',
           'Escudo: não se gasta mais com quem está com zero pontos, e a TV e o celular mostram quando ele segura uma perda',
