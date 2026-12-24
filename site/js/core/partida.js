@@ -73,6 +73,7 @@ import {
 import {
   VALORES_CASSINO, FASES_CASSINO, CASSINO_MIN_JOGADORES, quemAbreCassino, mesaDasApostas, liquidoCassino, dividirPote,
 } from './cassino.js';
+import { PRESENTE_MIN_JOGADORES, TEMPO_PRESENTE, CHANCE_BOMBA_PRESENTE, FICAR } from './presente.js';
 import { TIMES_MIN_JOGADORES, dividirTimes, mesmaDivisao, timesVencedores } from './times.js';
 import { criarRelampago, validarResultado, resolverRelampago, temFaseMostrar, GRACA_MS, INFO_RELAMPAGO } from './relampago.js';
 
@@ -138,6 +139,7 @@ export class Partida {
     this.cassino = null;
     this.ordemCassino = [];
     this.times = null;
+    this.grego = null;
     this.mini = null;
     this.coringa = null;
     this.imagem = null;
@@ -320,6 +322,8 @@ export class Partida {
       x.alvos = x.alvos.filter((a) => a !== id);
       if (x.desafiante === id || !x.alvos.length) this.proximoX1();
     }
+    // Presente de Grego: era a vez dela de escolher; esse presente vai embora e vem o próximo
+    if (this.quemEscolhePresente === id) this.novoPresente();
     this.avisosSala.push({ tipo: 'saiu', nome: j.nome, personagem: j.personagem });
     this.mudou();
     return true;
@@ -2209,6 +2213,146 @@ export class Partida {
     return this.fase === 'impostorEscrevendo' ? this.fecharEscritaImpostor() : this.fecharVotacaoImpostor();
   }
 
+  // ------------------------------------------------------------ Presente de Grego (rodada)
+
+  /** Começo da rodada: cada um da sala começa com um presente uma vez, em ordem sorteada. */
+  iniciarPresente() {
+    const ids = this.ativos().filter((id) => this.jogadores.get(id).conectado);
+    if (ids.length < PRESENTE_MIN_JOGADORES) {
+      this.fase = 'fimRodada';
+      return;
+    }
+    // `caminho`: por quem o presente já passou (o último está com ele). `bomba` é segredo até a revelação:
+    // só o celular da 1ª pessoa sabe.
+    this.grego = { fila: embaralhar(ids, this.rng), n: 0, caminho: [], alvos: [], bomba: null, decisao: null, automatico: false, revelado: false };
+    this.novoPresente();
+  }
+
+  /** Um presente novo, para o próximo da fila. Todos já começaram uma vez (ou saiu gente demais): a rodada acaba. */
+  novoPresente() {
+    const P = this.grego;
+    this.reativar();
+    const naPartida = (id) => this.jogadores.get(id)?.ativo;
+    // quem caiu deixa a vez para os outros e começa depois, se voltar
+    const primeiro = P.fila.find((id) => naPartida(id) && this.jogadores.get(id).conectado) ?? P.fila.find(naPartida);
+    if (!primeiro || this.ativos().length < PRESENTE_MIN_JOGADORES) { this.semGente(); return; }
+    P.fila = P.fila.filter((id) => id !== primeiro);
+    P.n += 1;
+    P.caminho = [primeiro];
+    P.bomba = this.rng() < CHANCE_BOMBA_PRESENTE;
+    P.revelado = false;
+    this.resultado = null;
+    this.esperarEscolhaPresente('presenteEntregando');
+  }
+
+  /** Quem está com o presente vai escolher; a TV só liga o relógio depois da fala do Zé. */
+  esperarEscolhaPresente(fase) {
+    const P = this.grego;
+    // a lista fica fixa durante a escolha: o celular manda o número da pessoa
+    P.alvos = this.ativos().filter((id) => id !== P.caminho.at(-1));
+    P.decisao = null;
+    P.automatico = false;
+    this.prazo = null;
+    this.duracao = null;
+    this.fase = fase;
+  }
+
+  /** De quem é a escolha agora (null: ninguém está escolhendo). */
+  get quemEscolhePresente() {
+    const P = this.grego;
+    if (!P || P.decisao || !['presenteEntregando', 'presenteDecidindo'].includes(this.fase)) return null;
+    return P.caminho.at(-1);
+  }
+
+  /** Quantos presentes a rodada vai ter, contando os que já saíram. */
+  get totalPresentes() {
+    const P = this.grego;
+    return P ? P.n + P.fila.filter((id) => this.jogadores.get(id)?.ativo).length : 0;
+  }
+
+  /** Dá para passar o presente para esta pessoa? (quem caiu ou saiu depois que a lista foi montada, não) */
+  podeReceberPresente(id) {
+    const j = this.jogadores.get(id);
+    return Boolean(j?.ativo && j.conectado);
+  }
+
+  abrirPresente(agora) {
+    if (!this.quemEscolhePresente || this.prazo != null) return false;
+    this.duracao = segundosMs(TEMPO_PRESENTE, this.config.tempo);
+    this.prazo = agora + this.duracao;
+    this.mudou();
+    return true;
+  }
+
+  /** O celular manda o número de quem vai receber; a 2ª pessoa também pode mandar "ficar". */
+  responderPresente(id, valor) {
+    const P = this.grego;
+    if (this.pausa || !this.quemEscolhePresente) return { ok: false, erro: 'fora-de-hora' };
+    if (id !== this.quemEscolhePresente) return { ok: false, erro: 'nao-e-sua-vez' };
+    if (valor === FICAR) {
+      if (this.fase !== 'presenteDecidindo') return { ok: false, erro: 'obrigado-a-passar' };
+      this.decidirPresente(null);
+      return { ok: true };
+    }
+    const quem = Number.isInteger(valor) ? P.alvos[valor] : null;
+    if (!quem || !this.podeReceberPresente(quem)) return { ok: false, erro: 'invalido' };
+    this.decidirPresente(quem);
+    return { ok: true };
+  }
+
+  /** Passa para `quem`; sem ninguém, fica com o presente. */
+  decidirPresente(quem) {
+    const P = this.grego;
+    P.decisao = quem ? 'passou' : 'ficou';
+    if (quem) P.caminho.push(quem);
+    this.prazo = null;
+    this.duracao = null;
+    this.mudou();
+  }
+
+  /** Demorou, caiu ou o diretor pulou: a 1ª pessoa passa para alguém sorteado; a 2ª fica com o presente. */
+  presenteSozinho() {
+    const P = this.grego;
+    if (!this.quemEscolhePresente) return false;
+    let quem = null;
+    if (this.fase === 'presenteEntregando') {
+      const naSala = P.alvos.filter((id) => this.podeReceberPresente(id));
+      quem = sortear(naSala.length ? naSala : P.alvos, this.rng);
+    }
+    P.automatico = true;
+    this.decidirPresente(quem);
+    return true;
+  }
+
+  /** O presente abre na mão de quem ficou: só agora se sabe o que tinha dentro e os pontos entram. */
+  revelarPresente() {
+    const P = this.grego;
+    if (this.fase !== 'presenteAbrindo' || !P || P.revelado) return false;
+    const dono = P.caminho.at(-1);
+    const j = this.jogadores.get(dono);
+    const rank = this.ranking().map((x) => x.id);
+    for (const x of this.jogadores.values()) {
+      const i = rank.indexOf(x.id);
+      x.posicaoAntes = i === -1 ? null : i;
+    }
+    let pontos = PONTOS.presente * (this.rodada?.dobro ? 2 : 1);
+    let escudo = false;
+    if (P.bomba) {
+      const risco = perdaLimitada(PONTOS.presente, j.pontos, this.rodada?.dobro);
+      escudo = !j.saiu && this.usarEscudo(dono, risco);
+      pontos = risco && !escudo ? -risco : 0;
+    }
+    if (j.saiu) pontos = 0; // saiu da partida com o presente na mão
+    j.pontos += pontos;
+    this.resultado = {
+      porJogador: { [dono]: { respondeu: true, acertou: !P.bomba, pontos, escudo } },
+      presente: { dono, bomba: P.bomba, pontos, escudo },
+    };
+    P.revelado = true;
+    this.mudou();
+    return true;
+  }
+
   // ------------------------------------------------------------ Time contra Time (rodada)
 
   /** Começo da rodada: sorteia os dois times. Com menos de 4 na sala a rodada é pulada. */
@@ -2800,6 +2944,7 @@ export class Partida {
       case 'desafiando': return x1.escolhido ? null : [x1.desafiante];
       case 'x1Votando': case 'pistasVotando': return this.votosDuelo.fechado ? null
         : faltam(this.ativos().filter((id) => !this.duplaDoDuelo().includes(id)), this.votosDuelo.palpites);
+      case 'presenteEntregando': case 'presenteDecidindo': return this.quemEscolhePresente ? [this.quemEscolhePresente] : null;
       case 'escolhendoCodigo': return faltam(boom.ids, boom.codigos);
       case 'chutandoBoom': return faltam(boom.ids.filter((id) => id !== boom.alvo), boom.atuais);
       case 'impostorEscrevendo': return faltam(I.ids, I.palavras[I.volta - 1]);
@@ -2842,6 +2987,7 @@ export class Partida {
       // quem ia desafiar caiu: a vez passa para o próximo (ele ainda pode duelar se voltar)
       case 'desafiando': this.proximoX1(); this.mudou(); return true;
       case 'x1Votando': case 'pistasVotando': return this.fecharVotosDuelo();
+      case 'presenteEntregando': case 'presenteDecidindo': return this.presenteSozinho();
       case 'escolhendoCodigo': return this.codigosSozinhos();
       case 'chutandoBoom': return this.fecharChutes();
       case 'impostorEscrevendo': return this.fecharEscritaImpostor();
@@ -2888,6 +3034,10 @@ export class Partida {
     if (FASES_VOTO_DUELO.includes(this.fase)) {
       if (this.prazo == null || agora < this.prazo) return false;
       return this.fecharVotosDuelo();
+    }
+    if (this.fase === 'presenteEntregando' || this.fase === 'presenteDecidindo') {
+      if (this.prazo == null || agora < this.prazo) return false;
+      return this.presenteSozinho();
     }
     if (this.fase === 'escolhendoCodigo') {
       if (this.prazo == null || agora < this.prazo) return false;
@@ -3340,6 +3490,11 @@ export class Partida {
           this.iniciarImpostor();
           break;
         }
+        if (this.rodada.tipo === 'presente') {
+          this.perguntaIdx = 0;
+          this.iniciarPresente();
+          break;
+        }
         if (this.rodada.tipo === 'genius') {
           this.perguntaIdx = 0;
           this.iniciarGenius();
@@ -3449,6 +3604,22 @@ export class Partida {
         if (this.resultado?.impostor?.fim) this.fase = 'fimRodada';
         else this.novoJogoImpostor();
         break;
+      case 'presenteEntregando':
+        if (!this.grego?.decisao) return false;
+        // quem ia receber saiu enquanto o presente estava a caminho: vem o próximo
+        if (this.jogadores.get(this.grego.caminho.at(-1))?.saiu) this.novoPresente();
+        else this.esperarEscolhaPresente('presenteDecidindo');
+        break;
+      case 'presenteDecidindo':
+        if (!this.grego?.decisao) return false;
+        if (this.jogadores.get(this.grego.caminho.at(-1))?.saiu) this.novoPresente();
+        else this.fase = 'presenteAbrindo';
+        break;
+      case 'presenteAbrindo':
+        // pulou a revelação: ela acontece agora (os pontos só entram nela)
+        this.revelarPresente();
+        this.novoPresente();
+        break;
       case 'timesSorteio':
         // um time inteiro caiu antes de começar: não tem disputa
         if (this.timeVazio()) this.fecharTimes();
@@ -3507,6 +3678,7 @@ export class Partida {
     this.cassino = null;
     this.ordemCassino = [];
     this.times = null;
+    this.grego = null;
     this.relampago = null;
     this.ativarTodos();
     this.fase = 'aberturaRodada';
@@ -3557,6 +3729,7 @@ export class Partida {
     if (this.fase === 'roubando' && !this.resultado?.roubo?.feito) return { ok: this.roubarSozinho() };
     if (this.fase === 'desafiando' && !this.x1?.escolhido) return { ok: this.desafiarSozinho() };
     if (FASES_VOTO_DUELO.includes(this.fase)) return { ok: this.fecharVotosDuelo() };
+    if (this.quemEscolhePresente) return { ok: this.presenteSozinho() };
     if (this.fase === 'escolhendoCodigo' && !this.todosEscolheramBoom()) return { ok: this.codigosSozinhos() };
     if (this.fase === 'coringa' && !this.coringa?.escolhido) return { ok: this.coringaSozinho() };
     if (this.fase === 'chutandoBoom') return { ok: this.fecharChutes() };
@@ -3725,7 +3898,7 @@ export class Partida {
       desempate: null, pausa: null, volta: null, numeroPergunta: 0,
       apostas: new Map(), sorteado: null, filaBerlinda: [], ultimoSorteado: null, duracao: null,
       duelo: null, ordemDuelo: [], bomba: null, ordemBomba: [], vezBomba: 0,
-      campainha: null, x1: null, boom: null, genius: null, impostor: null, qe: null, cassino: null, ordemCassino: [], times: null, mini: null, coringa: null, relampago: null, relampagoFeito: -1, vivos: null, inicioUltimo: 0, ultimaVitima: null,
+      campainha: null, x1: null, boom: null, genius: null, impostor: null, qe: null, cassino: null, ordemCassino: [], times: null, grego: null, mini: null, coringa: null, relampago: null, relampagoFeito: -1, vivos: null, inicioUltimo: 0, ultimaVitima: null,
     });
     this.mudou();
     return { ok: true };

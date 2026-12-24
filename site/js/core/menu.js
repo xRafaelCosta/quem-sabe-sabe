@@ -6,7 +6,7 @@ import { MIN_JOGADORES, SEM_DOBRO, ajustarAoGrupo } from './config.js';
 export const GRUPOS = [
   { id: 'perguntas', nome: 'Perguntas', icone: '🧠', tipos: ['multipla', 'pistas', 'emoji', 'ditado', 'fotos', 'ondefica'] },
   { id: 'rapidos', nome: 'Rapidez', icone: '⚡', tipos: ['vf', 'antesdepois', 'campainha', 'bomba'] },
-  { id: 'turma', nome: 'A turma', icone: '🎭', tipos: ['impostor', 'quemescreveu', 'lorota', 'rabisco', 'provavel', 'pensou', 'fuja'] },
+  { id: 'turma', nome: 'A turma', icone: '🎭', tipos: ['impostor', 'presente', 'quemescreveu', 'lorota', 'rabisco', 'provavel', 'pensou', 'fuja'] },
   { id: 'disputa', nome: 'Disputa', icone: '⚔️', tipos: ['x1', 'times', 'cassino', 'aposta', 'berlinda', 'ladrao', 'ultimo'] },
   { id: 'memoria', nome: 'Memória e lógica', icone: '🧩', tipos: ['genius', 'jogodamemoria', 'codeboom', 'raciocinio'] },
 ];

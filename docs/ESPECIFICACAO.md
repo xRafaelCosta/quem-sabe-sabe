@@ -118,6 +118,7 @@ cenário ou apresentador real**: tudo é original.
 | **Quem Escreveu?** | A TV faz uma pergunta pessoal e todos respondem escondido no celular (texto curto). As respostas aparecem **uma a uma**, embaralhadas e sem nome, e todos escolhem no celular quem escreveu (não vale votar em si; o autor não vota na dele). **Os autores só são revelados depois de todas as respostas votadas** (assim ninguém acerta as últimas por eliminação). Acertou o autor: **+250**. O autor leva **+150** por cada pessoa que chutou outra. Precisa de **3 jogadores ou mais**. Detalhes na seção "Quem Escreveu? (rodada)" no fim. |
 | **Time contra Time** | O jogo **sorteia dois times**, Azul e Laranja (com número ímpar, um fica com uma pessoa a mais; quem dirige pode **sortear de novo** só antes da 1ª pergunta). Todos respondem às mesmas perguntas de múltipla escolha (5, de 3 a 10) e ganham os próprios pontos. No fim, o time com o maior **aproveitamento** (acertos ÷ respostas possíveis) leva **+500 para cada jogador conectado** (dobra na última rodada). Empate paga os dois times; se ninguém acertou nada, ninguém leva. Quem cai continua no time e as perguntas que perdeu não contam; se um time inteiro cair, a rodada acaba depois da pergunta atual, sem bônus. Sem mini-games dentro da rodada. Precisa de **4 jogadores ou mais**. |
 | **Jogo da Memória** | A TV mostra uma **imagem por 5 s**, ela some e só então aparece uma pergunta sobre ela, com 4 alternativas (15 s; pontua como a múltipla escolha). São 6 perguntas (2 a 15) sobre 4 imagens: **a mesma imagem pode voltar** com outra pergunta, mais difícil, e nunca duas vezes seguidas. Na revelação a imagem volta com um **anel em volta da resposta**. A imagem aparece também no celular de cada um, pelos mesmos 5 s. A pergunta e as alternativas só vão para o celular depois que a imagem some, e pausar esconde a imagem. |
+| **Presente de Grego** | Um de cada vez **recebe um presente**, vê no celular se tem **500 pontos ou uma bomba** e é **obrigado a passar** para alguém. Quem recebe não sabe o que tem dentro e escolhe: **ficar ou passar** (pode até devolver). Se passar, a terceira pessoa é **obrigada a ficar**, e o presente abre na mão dela: +500 ou −500. Cada um começa com um presente uma vez (15 s por escolha). Só com 3 ou mais jogadores. |
 | **Rabisco** | Cada um desenha uma vez (a rodada tem uma vez por pessoa). Quem desenha vê a palavra no celular e desenha com o dedo (cores, espessuras, desfazer, limpar; pode trocar a palavra uma vez). Os outros chutam no celular quantas vezes quiserem (70 s); o chute errado passa na TV. Na metade do tempo aparece a primeira letra. Acertar vale 500, 250 ou 100, conforme o terço do tempo; quem desenhou ganha +250 por acerto. Quem chuta vê o desenho também no celular (cada traço novo vai sozinho, em mensagem `desenho`). Precisa de 2 jogadores ou mais. |
 
 **Partidas prontas** (Rápida, Normal, Festa, Longa) fixam só o número de rodadas; os quadros
@@ -194,7 +195,7 @@ No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game
 - **Erro não tira ponto**, com exceções combinadas: na **Aposta** quem erra perde o que
   apostou; no **Balão-Bomba** quem está com o balão quando ele estoura perde 500; na **Mão na
   Campainha** quem aperta e erra perde 250; no **Ladrão de Pontos** a vítima perde o que foi
-  roubado. Em nenhum caso o placar fica negativo.
+  roubado; no **Presente de Grego** quem fica com a bomba perde 500. Em nenhum caso o placar fica negativo.
 - **"Pegando fogo"**: do 2º acerto seguido em diante, **+100** por acerto (pequeno, de propósito;
   no Verdadeiro ou Falso a sequência é o multiplicador).
 - **Última rodada vale o dobro.**
@@ -460,6 +461,24 @@ padrão 12; "até N voltas").
 - **Código**: `core/impostor.js` (regras puras), `core/partida.js` (`iniciarImpostor`, `responderImpostor`,
   `fecharVotacaoImpostor`, `revelarImpostor`…), `tv/roteiro.js`, `TelaImpostor` em `tv/app.js`,
   `ImpostorCel` em `celular/app.js`; falas `impostor*` em `tv/falas.js`. Testes: `testes/impostor.test.js`.
+
+## Presente de Grego (rodada) (24/12/2026)
+
+- **Tipo** `presente`. A rodada é uma só: um presente por pessoa da sala, em ordem sorteada. Só com **3+ jogadores**.
+- **Regras** (desenhadas pelo Rafa): a 1ª pessoa vê o conteúdo e é obrigada a passar; a 2ª não vê e escolhe ficar ou
+  passar (vale devolver para a 1ª); se passar, quem recebe é obrigado a ficar. O presente nunca anda mais que isso, e o
+  valor não muda: 500 (1.000 na última rodada), metade das vezes é bomba (`CHANCE_BOMBA_PRESENTE`).
+- **Fases**: `presenteEntregando` (a 1ª escolhe) → `presenteDecidindo` (a 2ª fica ou passa) → `presenteAbrindo` →
+  próximo presente ou `fimRodada`. Dá para escolher já durante a fala do Zé; os 15 s só correm depois dela.
+- **Tempo esgotado**, celular que caiu ou "pular" de quem dirige: a 1ª tem o destino sorteado; a 2ª fica com o presente.
+  Se quem está escolhendo sai da partida, esse presente vai embora e vem o próximo. Com menos de 3 pessoas a rodada acaba.
+- **Pontos** (`PONTOS.presente`): só entram em `revelarPresente()`, chamado pela TV quando a caixa abre. O Escudo segura
+  a bomba e ninguém fica abaixo de zero. No placar secreto, a tela mostra o valor cheio e não o que a pessoa tinha.
+- **Sigilo**: `vistaPresente` manda `bomba` só para a 1ª pessoa até a revelação; `retratoPartida` tira do computador.
+  O cartão do segredo tem sempre a mesma cor, para quem está do lado não descobrir de longe.
+- **Código**: `core/presente.js`, `core/partida.js` (estado em `grego`), `comum/presente.js` (a cena que a TV e o
+  celular desenham igual), `tv/presente-tv.js`, `celular/presente.js`, `estilos/presente.css`; falas `presente*`.
+  Testes: `testes/presente.test.js`.
 
 ## Quem Escreveu? (rodada) (20/12/2026)
 

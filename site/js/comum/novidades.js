@@ -4,6 +4,27 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-24g',
+    titulo: 'Chegou o Presente de Grego',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Presente de Grego, jogo novo de blefe para a turma, a partir de 3 pessoas: quem recebe o presente vê no celular se tem 500 pontos ou uma bomba, e é obrigado a passar para alguém',
+          'Quem recebe não sabe o que tem dentro e escolhe: ficar ou passar. Dá até para devolver! Se passar, a próxima pessoa é obrigada a ficar, e o presente abre na mão dela',
+          'Cada um começa com um presente uma vez. Quem ficar com a bomba perde 500 pontos, a não ser que tenha um Escudo',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Com o celular deitado, a explicação de como jogar agora cabe na tela no começo das rodadas',
+          'Múltipla Escolha: as letras A, B, C e D não aparecem mais espremidas no celular no começo da rodada',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-24f',
     titulo: 'Todo mundo joga no Três Pistas',
     secoes: [

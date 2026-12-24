@@ -299,6 +299,12 @@ const EFEITOS = {
     [3, 1, 2, 0].forEach((c, i) => EFEITOS[`genius${c}`](t + 0.8 + i * 0.12));
     bumbo(t + 1.3, canalEfeitos, 0.8);
   },
+  'jingle-presente': (t) => {
+    arpejo(['G5', 'E5', 'G5', 'C6'], t, 0.11, { tipo: 'triangle', vol: 0.24 }); // caixinha de presente
+    nota(900, t + 0.55, 0.45, { tipo: 'sine', vol: 0.14, deslize: 220 }); // e algo caindo lá dentro
+    bumbo(t + 1.02, canalEfeitos, 1);
+    chiado(t + 1.02, 0.35, { vol: 0.18, freq: 700 });
+  },
   'jingle-impostor': (t) => {
     arpejo(['A3', 'C4', 'E4', 'A4'], t, 0.14, { tipo: 'triangle', vol: 0.24 });
     nota(hz(midi('F4')), t + 0.62, 0.5, { tipo: 'square', vol: 0.1, deslize: hz(midi('E4')) });

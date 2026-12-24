@@ -60,6 +60,7 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) { overscroll-behavi
 .tela-fixa .lorota-votar.cheia .lorota-op-cel b { font-size: clamp(18px, 2.8dvh, 24px); }
 .tela-fixa .resultado .reacao { max-height: 30dvh; width: auto; }
 .tela-fixa .cel-rodada .lq-icone { width: clamp(52px, 10dvh, 84px); height: clamp(52px, 10dvh, 84px); }
+.tela-fixa .cel-rodada .lq-icone.ic-abcd { width: 210px; height: 52px; }
 
 /* listas de gente para escolher (votar, roubar, chamar pro X1): grade que cabe na tela,
    com 2, 3 ou 4 colunas conforme o tanto de gente (--cols vem do jogo) */
@@ -153,6 +154,8 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) { overscroll-behavi
   .tela-fixa .cel-rodada { gap: 4px; }
   .tela-fixa .cel-rodada p { margin: 4px 0; font-size: 15px; line-height: 1.3; }
   .tela-fixa .cel-rodada .lq-linha { font-size: 34px; }
+  /* deitado, o ícone fica ao lado do nome: sobra altura para o como jogar inteiro */
+  .tela-fixa .cel-rodada .logo-quadro { flex-direction: row; gap: 16px; margin: 2px 0; }
   .tela-fixa .resultado { flex-direction: row; flex-wrap: wrap; gap: 6px 18px; padding: 10px; }
   .tela-fixa .resultado .reacao { max-height: 46dvh; }
   .tela-fixa .res-titulo { font-size: 30px; }

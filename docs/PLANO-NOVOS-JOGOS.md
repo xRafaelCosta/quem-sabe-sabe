@@ -205,7 +205,7 @@ empresas, Anos 80, 90 e 2000, Livros e arte, Mitologia. Com 18 temas, os Ajustes
 ## 14. Votação no Três Pistas
 
 Pedido pelo Rafa em 24/12/2026: "quem estiver fora do duelo pode votar em quem vai ganhar e ganhar 250, assim como no jogo
-do Vem pro X1". Feito, esperando a aprovação dele para publicar. Regra completa em `docs/ESPECIFICACAO.md`, "Votação nos
+do Vem pro X1". Aprovado por ele e publicado em 24/12/2026, às 16h22. Regra completa em `docs/ESPECIFICACAO.md`, "Votação nos
 duelos".
 
 - Iguais ao X1: 10 s para votar, 250 pontos (500 na rodada que vale dobro), sem vencedor ninguém recebe.
@@ -217,3 +217,15 @@ duelos".
 - Falas novas do Zé: `dueloVotar` (2) e `dueloVotarDeNovo` (3).
 - Consertado na tela de votação da TV, que também valia para o X1 já publicado: os personagens não apareciam enquanto o
   voto estava aberto, e o relógio ficava em cima do título (também no Ladrão de Pontos, no Coringa e no desafio do X1).
+
+## 15. Presente de Grego (rodada)
+
+Desenhado pelo Rafa em 24/12/2026, depois de recusar as outras ideias de galera; regras aprovadas por ele às 15h54.
+Telas e nota aprovadas às 16h46 e publicado em seguida (PR 33). Regra completa em `docs/ESPECIFICACAO.md`, "Presente de Grego".
+
+- Aprovado por ele: a 1ª pessoa vê o que tem dentro e é obrigada a passar; a 2ª fica ou passa, e pode devolver; a 3ª é
+  obrigada a ficar. Vale sempre 500, metade é bomba, um presente por pessoa, mínimo 3 jogadores, 15 s para escolher.
+- Definido por nós, avisado ao Rafa: o Escudo segura a bomba; quem cai antes de escolher conta como tempo esgotado; se quem
+  está escolhendo sai da partida, vem o próximo presente; com menos de 3 pessoas a rodada acaba.
+- Ele recusou: presente rodando entre várias pessoas e valor que cresce.
+- 25 falas novas do Zé, com voz gravada.
