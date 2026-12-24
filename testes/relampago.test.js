@@ -10,7 +10,7 @@ import { quadroDepoisDoFimRodada, quadroDaTela } from '../site/js/comum/quadros.
 import { todasAsFalas } from '../site/js/tv/falas.js';
 import {
   MINIS_RELAMPAGO, sortearRelampagos, criarRelampago, validarResultado, resolverRelampago, espalharBolinhas,
-  CORES_TINTA, TAMANHO_GENIUS, ALVOS_SEGURA_S, comoRelampago, textoSegundos,
+  CORES_TINTA, TAMANHO_GENIUS, ALVOS_SEGURA_S, comoRelampago, textoSegundos, MIN_SEGURA_MS, FOLGA_SINAL_MS,
 } from '../site/js/core/relampago.js';
 
 const rodadasFalsas = (n) => Array.from({ length: n }, () => ({ tipo: 'multipla', perguntas: [{}] }));
@@ -454,6 +454,33 @@ test('pular (diretor): abre, fecha e passa o relâmpago', () => {
   assert.equal(p.relampago.etapa, 'resultado');
   assert.ok(p.pular('a', 200).ok);
   assert.equal(p.fase, 'aberturaRodada');
+});
+
+test('segura o tempo: quem aperta no último instante ainda pode segurar até o fim', () => {
+  const p = noFimDaPrimeira('segura');
+  p.avancar();
+  p.relampago.dados.alvoMs = 9000;
+  p.abrirRelampago(0);
+  p.responderRelampago('a', { ms: 8000 }, 9000);
+  p.responderRelampago('b', { semResposta: true }, 15000);
+  assert.equal(p.tique(23900), false, 'c apertou aos 14,9 s e ainda está segurando');
+  assert.ok(p.responderRelampago('c', { ms: 9000 }, 24000).ok);
+  assert.deepEqual(p.relampago.ganhadores, ['c']);
+});
+
+test('segura o tempo: um esbarrão não vale como jogada (o celular deixa tentar de novo)', () => {
+  const seg = criarRelampago('segura', criarRng(1));
+  assert.equal(validarResultado('segura', seg, { ms: MIN_SEGURA_MS - 1 }, 9000), null);
+  assert.deepEqual(validarResultado('segura', seg, { ms: MIN_SEGURA_MS }, 9000), { ms: MIN_SEGURA_MS });
+});
+
+test('sinal verde: a folga do toque sem querer acaba bem antes do primeiro verde possível', () => {
+  assert.ok(FOLGA_SINAL_MS + 1000 <= criarRelampago('sinal', criarRng(1)).esperaMin);
+});
+
+test('resultado: a lista traz o lugar de cada um; empatados dividem o lugar e quem não jogou fica sem', () => {
+  const { ordem } = resolverRelampago('dedo', {}, { a: { toques: 30 }, b: { toques: 41 }, c: { toques: 41 }, d: { toques: 0 } }, ['a', 'b', 'c', 'd', 'e']);
+  assert.deepEqual(ordem.map((o) => [o.id, o.lugar]), [['b', 1], ['c', 1], ['a', 3], ['d', null], ['e', null]]);
 });
 
 test('falas novas do Zé existem para todos os mini-games e resultados', () => {

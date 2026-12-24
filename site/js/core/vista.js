@@ -257,6 +257,7 @@ export function vistaCelular(p, id, agora = 0) {
       vitima: vit ? { nome: vit.nome, personagem: vit.personagem } : null,
       souVitima: rb.vitima === id,
       valor: rb.valor,
+      escudo: Boolean(rb.escudo),
       automatico: Boolean(rb.automatico),
       restanteMs: p.prazo != null ? Math.max(0, p.prazo - agora) : null,
     };
@@ -371,6 +372,7 @@ export function vistaCelular(p, id, agora = 0) {
           : q.tipo === 'ditado' ? q.significado ?? null
             : q.tipo === 'emoji' ? q.emojis : (q.curiosidade || q.explicacao || null),
       bonus: meu.bonus ?? 0,
+      escudo: Boolean(meu.escudo),
       eliminado: Boolean(p.resultado.ultimo?.eliminados.includes(id)),
       campeaoUltimo: Boolean(p.resultado.ultimo?.campeoes.includes(id)),
       apertou: Boolean(meu.apertou),
@@ -529,7 +531,7 @@ function vistaRelampago(p, id, agora) {
   }
   if (r.etapa === 'resultado') {
     v.ganhei = r.ganhadores.includes(id);
-    v.ordem = r.ordem.map((o) => ({ ...pessoa(o.id), rotulo: o.rotulo, fora: o.fora, eu: o.id === id, ganhou: r.ganhadores.includes(o.id) }));
+    v.ordem = r.ordem.map((o) => ({ ...pessoa(o.id), rotulo: o.rotulo, fora: o.fora, lugar: o.lugar, eu: o.id === id, ganhou: r.ganhadores.includes(o.id) }));
     if (r.tipo === 'bolinhas') v.certo = `${d.n} bolinhas`;
     if (r.tipo === 'segura') v.certo = `O tempo era ${textoSegundos(d.alvoMs)}`;
     if (r.tipo === 'tinta') v.certo = `A tinta era ${corTinta(d.tinta).nome.toLowerCase()}`;

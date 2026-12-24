@@ -38,7 +38,7 @@ async function rodar(montar, { segue, aCada = () => {}, maximo = 90_000 }) {
       roteiro.verificar();
       for (const [id, x] of [...fila]) if (x.em <= agora) { fila.delete(id); x.f(); }
       await new Promise((r) => { real.setImmediate(r); });
-      aCada(p, agora);
+      aCada(p, agora, roteiro);
     }
     return { fase: p.fase, erros };
   } finally {
@@ -50,8 +50,9 @@ async function rodar(montar, { segue, aCada = () => {}, maximo = 90_000 }) {
   }
 }
 
-function jogar(tipo) {
-  return rodar(() => {
+/** Partida parada na explicação do mini-game `tipo`. */
+function noRelampago(tipo) {
+  return () => {
     const p = new Partida({ rng: criarRng(7) });
     p.entrar('a', 'Ana');
     p.entrar('b', 'Beto');
@@ -61,14 +62,75 @@ function jogar(tipo) {
     p.avancar();
     assert.equal(p.fase, 'relampago');
     return p;
-  }, { segue: (p) => p.fase === 'relampago' });
+  };
 }
+const jogar = (tipo) => rodar(noRelampago(tipo), { segue: (p) => p.fase === 'relampago' });
 
 for (const tipo of MINIS_RELAMPAGO) {
   test(`roteiro: o mini-game ${tipo} segue sozinho para a rodada seguinte`, async () => {
     assert.deepEqual(await jogar(tipo), { fase: 'aberturaRodada', erros: [] });
   });
 }
+
+test('roteiro: "Pular" na explicação cala o Zé e o mini-game já começa', async () => {
+  for (const tipo of MINIS_RELAMPAGO) {
+    let puladoEm = null;
+    let caladoEm = null;
+    let voz = null;
+    const inicio = 1_000_000;
+    await rodar(noRelampago(tipo), {
+      segue: (p) => caladoEm == null && p.relampago?.etapa !== 'resultado',
+      aCada(p, agora, roteiro) {
+        if (puladoEm == null && agora - inicio >= 1000) {
+          assert.ok(roteiro.cena.bolha, 'o Zé estava explicando');
+          assert.ok(p.pular('a', agora).ok);
+          puladoEm = agora;
+        } else if (puladoEm != null && !roteiro.cena.bolha && roteiro.cena.humor === 'suspense') { caladoEm = agora; voz = roteiro.cena.voz; }
+      },
+    });
+    assert.ok(caladoEm - puladoEm <= 300, `${tipo}: calou ${caladoEm - puladoEm} ms depois`);
+    assert.equal(voz.chave, null, 'os celulares que tocam a mesma voz também se calam');
+  }
+});
+
+test('roteiro: "Pular" na espera do Genius acende a sequência sem o Zé falando por cima', async () => {
+  let puladoEm = null;
+  let falouDepois = false;
+  await rodar(() => {
+    const p = new Partida({ rng: criarRng(7) });
+    p.entrar('a', 'Ana');
+    p.entrar('b', 'Beto');
+    p.configurar('a', { pacote: 'personalizado', rodadas: [{ tipo: 'genius', perguntas: 5 }, { tipo: 'genius', perguntas: 5 }], miniGames: false });
+    assert.ok(p.iniciar('a').ok);
+    p.avancar();
+    assert.equal(p.fase, 'geniusJogando');
+    return p;
+  }, {
+    segue: (p) => p.fase === 'geniusJogando' && p.genius.etapa !== 'repetindo',
+    aCada(p, agora, roteiro) {
+      if (puladoEm == null && agora >= 1_001_000) { assert.ok(p.pular('a', agora).ok); puladoEm = agora; }
+      else if (puladoEm != null && agora - puladoEm > 300 && roteiro.cena.bolha) falouDepois = true;
+    },
+  });
+  assert.ok(puladoEm);
+  assert.equal(falouDepois, false);
+});
+
+test('roteiro: a coroa vai para o novo líder quando os 250 do mini-game viram o placar', async () => {
+  let lider = null;
+  await rodar(() => {
+    const p = noRelampago('dedo')();
+    p.jogador('a').pontos = 100;
+    return p;
+  }, {
+    segue: (p) => p.fase === 'relampago',
+    aCada(p, agora, roteiro) {
+      if (p.relampago?.etapa === 'jogando') { p.responderRelampago('a', { toques: 5 }, agora); p.responderRelampago('b', { toques: 50 }, agora); }
+      lider = roteiro.cena.lider;
+    },
+  });
+  assert.equal(lider, 'b');
+});
 
 test('roteiro: Code BOOM segue quando cada alvo sai da partida antes de a TV mostrar a vez dele', async () => {
   const tirados = [];
