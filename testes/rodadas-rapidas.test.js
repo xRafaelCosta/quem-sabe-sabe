@@ -520,26 +520,26 @@ test('X1: quem está de fora vota antes do duelo; só quem votou no vencedor lev
   const p = partidaX1(); // d (900) desafia
   chamarX1(p, 0); // d x b
   assert.equal(p.fase, 'x1Votando');
-  assert.deepEqual(p.votantesX1(), ['a', 'c', 'e'], 'os dois do duelo não votam');
-  assert.equal(p.votarX1('d', 0).erro, 'nao-participa');
-  assert.equal(p.votarX1('b', 1).erro, 'nao-participa');
-  assert.equal(p.votarX1('a', 5).erro, 'invalido');
+  assert.deepEqual(p.votantesDuelo(), ['a', 'c', 'e'], 'os dois do duelo não votam');
+  assert.equal(p.votarDuelo('d', 0).erro, 'nao-participa');
+  assert.equal(p.votarDuelo('b', 1).erro, 'nao-participa');
+  assert.equal(p.votarDuelo('a', 5).erro, 'invalido');
   // a vista do celular de quem vota e de quem duela
-  p.abrirVotosX1(1000);
+  p.abrirVotosDuelo(1000);
   assert.equal(vistaCelular(p, 'a', 2000).x1.votacao.souVotante, true);
   assert.equal(vistaCelular(p, 'a', 2000).x1.votacao.premio, 250);
   assert.equal(vistaCelular(p, 'd', 2000).x1.votacao.souVotante, false);
   assert.equal(vistaCelular(p, 'a', 2000).x1.restanteMs, 10000 - 1000);
-  assert.ok(p.votarX1('a', 0).ok); // vota no d
-  assert.equal(p.votarX1('a', 1).erro, 'ja-respondeu', 'só um voto por pessoa');
+  assert.ok(p.votarDuelo('a', 0).ok); // vota no d
+  assert.equal(p.votarDuelo('a', 1).erro, 'ja-respondeu', 'só um voto por pessoa');
   assert.equal(vistaCelular(p, 'a', 2000).x1.votacao.meuVoto, 0);
   assert.equal(vistaCelular(p, 'c', 2000).x1.votacao.meuVoto, null);
-  assert.ok(p.votarX1('c', 1).ok); // vota no b
+  assert.ok(p.votarDuelo('c', 1).ok); // vota no b
   assert.equal(p.avancar(), false, 'falta o e votar');
   // o e não vota: acaba o tempo e o duelo começa sem o voto dele
   assert.equal(p.tique(1000 + 9999), false);
   assert.equal(p.tique(1000 + 10001), true);
-  assert.equal(p.votarX1('e', 0).erro, 'fora-de-hora', 'depois de fechar, ninguém mais vota');
+  assert.equal(p.votarDuelo('e', 0).erro, 'fora-de-hora', 'depois de fechar, ninguém mais vota');
   assert.ok(p.avancar());
   assert.equal(p.fase, 'lendo');
   assert.equal(vistaCelular(p, 'a', 0).x1.meuVoto.nome, vistaCelular(p, 'a', 0).x1.duelo[0].nome, 'o voto segue na tela durante o duelo');
@@ -553,11 +553,10 @@ test('X1: quem está de fora vota antes do duelo; só quem votou no vencedor lev
   assert.equal(p.jogador('e').pontos, antes.e, 'não votou: nada');
   assert.equal(p.ganhoNaPergunta('a'), 250);
   assert.equal(p.ganhoNaPergunta('d'), 500, 'o vencedor segue levando 500');
-  assert.equal(vistaCelular(p, 'a', 7000).resultado.x1.palpite.acertou, true);
-  assert.equal(vistaCelular(p, 'a', 7000).resultado.x1.palpite.pontos, 250);
-  assert.equal(vistaCelular(p, 'c', 7000).resultado.x1.palpite.acertou, false);
-  assert.equal(vistaCelular(p, 'e', 7000).resultado.x1.palpite, null);
-  assert.equal(vistaCelular(p, 'a', 7000).resultado.x1.acertaramVoto, 1);
+  assert.equal(vistaCelular(p, 'a', 7000).resultado.voto.acertou, true);
+  assert.equal(vistaCelular(p, 'a', 7000).resultado.voto.pontos, 250);
+  assert.equal(vistaCelular(p, 'c', 7000).resultado.voto.acertou, false);
+  assert.equal(vistaCelular(p, 'e', 7000).resultado.voto, null);
   // os votos não valem de novo no duelo seguinte
   p.avancar();
   assert.equal(p.x1.votos, null);
@@ -567,8 +566,8 @@ test('X1: o voto só paga no fim do duelo; empate no duelo = ninguém leva', () 
   const p = partidaX1(['a', 'b', 'c'], true);
   chamarX1(p, 0); // b (líder) desafia... c é o terceiro
   assert.equal(p.fase, 'x1Votando');
-  const votante = p.votantesX1()[0];
-  assert.ok(p.votarX1(votante, 0).ok);
+  const votante = p.votantesDuelo()[0];
+  assert.ok(p.votarDuelo(votante, 0).ok);
   assert.equal(p.fase, 'x1Votando');
   assert.equal(p.x1.votos.fechado, true, 'todo mundo votou: fecha na hora');
   assert.ok(p.avancar());
@@ -588,9 +587,9 @@ test('X1: o voto só paga no fim do duelo; empate no duelo = ninguém leva', () 
 test('X1: na rodada dobrada o voto certo vale 500; sem ninguém de fora, não há votação', () => {
   const p = partidaX1(['a', 'b', 'c'], true);
   chamarX1(p, 0);
-  const votante = p.votantesX1()[0];
+  const votante = p.votantesDuelo()[0];
   const alvo = p.x1.desafiante; // vota no desafiante
-  p.votarX1(votante, 0);
+  p.votarDuelo(votante, 0);
   assert.equal(vistaCelular(p, votante, 0).x1.votacao.premio, 500);
   p.avancar();
   const pts = p.jogador(votante).pontos;

@@ -8,6 +8,7 @@
 // apostam se o sorteado vai acertar).
 // Três Pistas é um duelo: dois jogadores por pergunta, uma pista e uma chance por vez.
 // Errou (ou o tempo acabou), a próxima pista vai para o outro: 1ª pista A, 2ª B, 3ª A.
+// Antes de cada duelo ("pistasVotando"; no Vem pro X1, "x1Votando"), quem está de fora vota em quem vai ganhar.
 // Balão-Bomba: cada "pergunta" da rodada é um balão com uma fila de perguntas de número.
 // Quem está com o balão chuta até acertar o valor exato (o jogo diz "mais" ou "menos");
 // acertou, o balão passa para o próximo com outra pergunta. O pavio é sorteado e secreto:
@@ -44,7 +45,7 @@
 import { IDS_PERSONAGENS, lerCriado } from './personagens.js';
 import {
   configDoPacote, normalizarConfig, tempoRespostaMs, tempoApostaMs, pavioMs, segundosMs, ajustarAoGrupo,
-  TEMPO_CAMPAINHA, TEMPO_VEZ_CAMPAINHA, TEMPO_ROUBO, TEMPO_VOTO_X1, TEMPO_RELAMPAGO, PASSO_SUMINDO, TEMPO_CORINGA, TEMPO_CODIGO_BOOM, TEMPO_CHUTE_BOOM, DICA_EMOJI, CHANCES_EMOJI,
+  TEMPO_CAMPAINHA, TEMPO_VEZ_CAMPAINHA, TEMPO_ROUBO, TEMPO_VOTO_DUELO, FASES_VOTO_DUELO, TEMPO_RELAMPAGO, PASSO_SUMINDO, TEMPO_CORINGA, TEMPO_CODIGO_BOOM, TEMPO_CHUTE_BOOM, DICA_EMOJI, CHANCES_EMOJI,
   TEMPO_VOTO_LOROTA, DICA_RABISCO, FATORES_TEMPO, TEMPO_IMAGEM,
 } from './config.js';
 import { montarRodadas, perguntaDesempate, prepararPergunta, MAX_PERGUNTAS_X1, MAX_SEM_PONTO_X1 } from './selecao.js';
@@ -179,9 +180,10 @@ export class Partida {
     return this.ordem.filter((id) => this.jogadores.get(id).ativo);
   }
 
-  /** Pontos que alguém ganhou na pergunta que está sendo revelada (quem votou no X1 também entra). */
+  /** Pontos que alguém ganhou na pergunta que está sendo revelada (quem votou no duelo também entra). */
   ganhoNaPergunta(id) {
-    return (this.resultado?.porJogador?.[id]?.pontos ?? 0) + (this.resultado?.x1?.palpites?.[id]?.pontos ?? 0);
+    const r = this.resultado;
+    return (r?.porJogador?.[id]?.pontos ?? 0) + ((r?.x1 ?? r?.duelo)?.palpites?.[id]?.pontos ?? 0);
   }
 
   /** Quem joga a pergunta atual (na Berlinda, só o sorteado; nas Três Pistas, os dois do duelo). */
@@ -461,6 +463,8 @@ export class Partida {
     // Jogo da Memória: a pergunta só aparece (na TV e nos celulares) depois que a imagem some
     this.imagem = pergunta.cena ? { etapa: 'antes', resta: TEMPO_IMAGEM, repetida: Boolean(pergunta.imagemRepetida) } : null;
     if (this.modo === 'cassino') { this.abrirMesaCassino(); return; }
+    // Três Pistas: quem está fora do duelo vota antes da 1ª pista
+    if (this.duelo && this.iniciarVotosDuelo('pistasVotando')) return;
     const aposta = this.modo === 'aposta' || (this.modo === 'berlinda' && this.sorteado);
     this.fase = aposta && this.apostadores().length ? 'apostando' : 'lendo';
   }
@@ -1235,63 +1239,6 @@ export class Partida {
     return true;
   }
 
-  /** Quem vota no duelo: todo mundo que está na sala, menos os dois que vão duelar. */
-  votantesX1() {
-    const x = this.x1;
-    if (!x?.escolhido) return [];
-    return this.ativos().filter((id) => this.jogadores.get(id).conectado && id !== x.desafiante && id !== x.escolhido);
-  }
-
-  /** Depois que alguém foi chamado, quem está de fora vota em quem vai levar o duelo. Sem votantes, o duelo começa direto. */
-  iniciarVotosX1() {
-    const x = this.x1;
-    if (!this.votantesX1().length) return false;
-    x.votos = { palpites: {}, fechado: false };
-    this.resultado = null;
-    this.prazo = null;
-    this.duracao = null;
-    this.fase = 'x1Votando';
-    return true;
-  }
-
-  /** A TV abre a contagem de tempo dos votos. */
-  abrirVotosX1(agora) {
-    if (this.fase !== 'x1Votando' || this.prazo != null || !this.x1?.votos || this.x1.votos.fechado) return false;
-    this.duracao = segundosMs(TEMPO_VOTO_X1, this.config.tempo);
-    this.prazo = agora + this.duracao;
-    this.mudou();
-    return true;
-  }
-
-  /** Voto de quem está de fora: `alvo` é a posição na dupla (0 ou 1). */
-  votarX1(id, alvo) {
-    const v = this.x1?.votos;
-    if (this.fase !== 'x1Votando' || this.pausa || !v || v.fechado) return { ok: false, erro: 'fora-de-hora' };
-    if (!this.votantesX1().includes(id)) return { ok: false, erro: 'nao-participa' };
-    if (v.palpites[id]) return { ok: false, erro: 'ja-respondeu' };
-    const quem = [this.x1.desafiante, this.x1.escolhido][alvo];
-    if (!quem) return { ok: false, erro: 'invalido' };
-    v.palpites[id] = quem;
-    if (this.votantesX1().every((i) => v.palpites[i])) { // todo mundo votou: não precisa esperar
-      v.fechado = true;
-      this.prazo = null;
-      this.duracao = null;
-    }
-    this.mudou();
-    return { ok: true };
-  }
-
-  /** Acabou o tempo (ou o diretor pulou): os votos que faltam ficam sem voto. */
-  fecharVotosX1() {
-    const v = this.x1?.votos;
-    if (this.fase !== 'x1Votando' || !v || v.fechado) return false;
-    v.fechado = true;
-    this.prazo = null;
-    this.duracao = null;
-    this.mudou();
-    return true;
-  }
-
   /**
    * Começa o duelo escolhido (a TV chama depois de mostrar quem foi chamado). Se um dos dois saiu da
    * partida antes de começar, não tem duelo: quem ficou volta para a fila e vem o próximo desafio.
@@ -1341,17 +1288,7 @@ export class Partida {
       this.jogadores.get(d.vencedor).pontos += bonus;
       if (porJogador[d.vencedor]) { porJogador[d.vencedor].pontos += bonus; porJogador[d.vencedor].bonus = bonus; }
     }
-    // quem votou no vencedor do duelo leva o prêmio do voto (duelo sem vencedor: ninguém leva)
-    if (fim && !d.palpitesPagos) {
-      d.palpitesPagos = true;
-      const premio = PONTOS.palpiteX1 * (this.rodada?.dobro ? 2 : 1);
-      d.palpites = {};
-      for (const [votante, alvo] of Object.entries(this.x1.votos?.palpites ?? {})) {
-        const certo = Boolean(d.vencedor) && alvo === d.vencedor;
-        if (certo) this.jogadores.get(votante).pontos += premio;
-        d.palpites[votante] = { alvo, acertou: certo, pontos: certo ? premio : 0 };
-      }
-    }
+    if (fim && !d.palpites) d.palpites = this.pagarVotosDuelo(d.vencedor);
     if (fim) this.x1.resultados.push({ ids: d.ids.slice(), vencedor: d.vencedor });
     return {
       ids: d.ids.slice(), placar: { ...d.placar }, ponto, fim, vencedor: d.vencedor, n: d.n,
@@ -1365,6 +1302,89 @@ export class Partida {
     if (!d || d.vencedor) return;
     const [a, b] = d.ids;
     if (d.placar[a] !== d.placar[b]) d.vencedor = d.placar[a] > d.placar[b] ? a : b;
+  }
+
+  // ------------------------------------------------------------ votação de quem está fora do duelo
+  // Vem pro X1 e Três Pistas: antes do duelo, a turma vota em quem vai ganhar.
+
+  /** A dupla do duelo da vez (null: ainda não tem dupla, ou sobrou um só). */
+  duplaDoDuelo() {
+    if (this.duelo) return this.duelo.ids.length === 2 ? this.duelo.ids : null;
+    return this.x1?.escolhido ? [this.x1.desafiante, this.x1.escolhido] : null;
+  }
+
+  /** Os votos no duelo da vez: {palpites: {quem votou: em quem}, fechado}. */
+  get votosDuelo() { return (this.duelo ?? this.x1)?.votos ?? null; }
+
+  /** Quanto vale votar em quem vencer o duelo. */
+  get premioVoto() { return PONTOS.votoDuelo * (this.rodada?.dobro ? 2 : 1); }
+
+  /** Quem vota: todo mundo que está na sala, menos os dois que vão duelar. */
+  votantesDuelo() {
+    const dupla = this.duplaDoDuelo();
+    if (!dupla) return [];
+    return this.ativos().filter((id) => this.jogadores.get(id).conectado && !dupla.includes(id));
+  }
+
+  /** Abre a votação do duelo da vez (`fase`: a tela dela). Sem ninguém de fora, o duelo começa direto. */
+  iniciarVotosDuelo(fase) {
+    if (!this.votantesDuelo().length) return false;
+    (this.duelo ?? this.x1).votos = { palpites: {}, fechado: false };
+    this.resultado = null;
+    this.prazo = null;
+    this.duracao = null;
+    this.fase = fase;
+    return true;
+  }
+
+  /** A TV abre a contagem de tempo dos votos. */
+  abrirVotosDuelo(agora) {
+    if (!FASES_VOTO_DUELO.includes(this.fase) || this.prazo != null || !this.votosDuelo || this.votosDuelo.fechado) return false;
+    this.duracao = segundosMs(TEMPO_VOTO_DUELO, this.config.tempo);
+    this.prazo = agora + this.duracao;
+    this.mudou();
+    return true;
+  }
+
+  /** Voto de quem está de fora: `alvo` é a posição na dupla (0 ou 1). */
+  votarDuelo(id, alvo) {
+    const v = this.votosDuelo;
+    if (!FASES_VOTO_DUELO.includes(this.fase) || this.pausa || !v || v.fechado) return { ok: false, erro: 'fora-de-hora' };
+    if (!this.votantesDuelo().includes(id)) return { ok: false, erro: 'nao-participa' };
+    if (v.palpites[id]) return { ok: false, erro: 'ja-respondeu' };
+    const quem = this.duplaDoDuelo()[alvo];
+    if (!quem) return { ok: false, erro: 'invalido' };
+    v.palpites[id] = quem;
+    if (this.votantesDuelo().every((i) => v.palpites[i])) { // todo mundo votou: não precisa esperar
+      v.fechado = true;
+      this.prazo = null;
+      this.duracao = null;
+    }
+    this.mudou();
+    return { ok: true };
+  }
+
+  /** Acabou o tempo (ou o diretor pulou): os votos que faltam ficam sem voto. */
+  fecharVotosDuelo() {
+    const v = this.votosDuelo;
+    if (!FASES_VOTO_DUELO.includes(this.fase) || !v || v.fechado) return false;
+    v.fechado = true;
+    this.prazo = null;
+    this.duracao = null;
+    this.mudou();
+    return true;
+  }
+
+  /** Acabou o duelo: quem votou no vencedor leva o prêmio do voto (duelo sem vencedor: ninguém leva). */
+  pagarVotosDuelo(vencedor) {
+    const palpites = {};
+    for (const [votante, alvo] of Object.entries(this.votosDuelo?.palpites ?? {})) {
+      const acertou = Boolean(vencedor) && alvo === vencedor;
+      const pontos = acertou ? this.premioVoto : 0;
+      this.jogadores.get(votante).pontos += pontos;
+      palpites[votante] = { alvo, acertou, pontos };
+    }
+    return palpites;
   }
 
   // ------------------------------------------------------------ mini-games
@@ -2778,8 +2798,8 @@ export class Partida {
       case 'roubando': return this.resultado?.roubo && !this.resultado.roubo.feito ? [this.resultado.roubo.ladrao] : null;
       case 'coringa': return this.coringa?.escolhido ? null : [this.coringa.quem];
       case 'desafiando': return x1.escolhido ? null : [x1.desafiante];
-      case 'x1Votando': return x1.votos.fechado ? null
-        : faltam(this.ativos().filter((id) => id !== x1.desafiante && id !== x1.escolhido), x1.votos.palpites);
+      case 'x1Votando': case 'pistasVotando': return this.votosDuelo.fechado ? null
+        : faltam(this.ativos().filter((id) => !this.duplaDoDuelo().includes(id)), this.votosDuelo.palpites);
       case 'escolhendoCodigo': return faltam(boom.ids, boom.codigos);
       case 'chutandoBoom': return faltam(boom.ids.filter((id) => id !== boom.alvo), boom.atuais);
       case 'impostorEscrevendo': return faltam(I.ids, I.palavras[I.volta - 1]);
@@ -2821,7 +2841,7 @@ export class Partida {
       case 'coringa': return this.coringaSozinho();
       // quem ia desafiar caiu: a vez passa para o próximo (ele ainda pode duelar se voltar)
       case 'desafiando': this.proximoX1(); this.mudou(); return true;
-      case 'x1Votando': return this.fecharVotosX1();
+      case 'x1Votando': case 'pistasVotando': return this.fecharVotosDuelo();
       case 'escolhendoCodigo': return this.codigosSozinhos();
       case 'chutandoBoom': return this.fecharChutes();
       case 'impostorEscrevendo': return this.fecharEscritaImpostor();
@@ -2865,9 +2885,9 @@ export class Partida {
       if (this.prazo == null || agora < this.prazo) return false;
       return this.desafiarSozinho();
     }
-    if (this.fase === 'x1Votando') {
+    if (FASES_VOTO_DUELO.includes(this.fase)) {
       if (this.prazo == null || agora < this.prazo) return false;
-      return this.fecharVotosX1();
+      return this.fecharVotosDuelo();
     }
     if (this.fase === 'escolhendoCodigo') {
       if (this.prazo == null || agora < this.prazo) return false;
@@ -3263,7 +3283,7 @@ export class Partida {
     return true;
   }
 
-  /** Três Pistas: só quem acertou pontua, e vale pela pista em que acertou. */
+  /** Três Pistas: só quem acertou pontua (vale pela pista em que acertou), e quem votou nele. */
   fecharDuelo() {
     const d = this.duelo;
     const certa = d.tentativas.find((t) => t.acertou) ?? null;
@@ -3288,7 +3308,7 @@ export class Partida {
     }
     this.resultado = {
       porJogador, distribuicao: null, maisPerto: [], berlinda: null,
-      duelo: { ids: d.ids.slice(), tentativas: d.tentativas.map((t) => ({ ...t })), vencedor: certa?.id ?? null, pista: certa?.pista ?? null },
+      duelo: { ids: d.ids.slice(), tentativas: d.tentativas.map((t) => ({ ...t })), vencedor: certa?.id ?? null, pista: certa?.pista ?? null, palpites: this.pagarVotosDuelo(certa?.id ?? null) },
     };
     this.prazo = null;
     this.duracao = null;
@@ -3376,12 +3396,16 @@ export class Partida {
         break;
       case 'desafiando':
         if (!this.x1?.escolhido) return false;
-        if (this.iniciarVotosX1()) break;
+        if (this.iniciarVotosDuelo('x1Votando')) break;
         this.comecarDueloX1();
         break;
       case 'x1Votando':
-        if (!this.x1?.votos?.fechado) return false;
+        if (!this.votosDuelo?.fechado) return false;
         this.comecarDueloX1();
+        break;
+      case 'pistasVotando':
+        if (!this.votosDuelo?.fechado) return false;
+        this.fase = 'lendo';
         break;
       case 'coringa':
         if (!this.coringa?.escolhido) return false;
@@ -3532,7 +3556,7 @@ export class Partida {
     if (this.fase === 'apostando') return { ok: this.fecharApostas() };
     if (this.fase === 'roubando' && !this.resultado?.roubo?.feito) return { ok: this.roubarSozinho() };
     if (this.fase === 'desafiando' && !this.x1?.escolhido) return { ok: this.desafiarSozinho() };
-    if (this.fase === 'x1Votando') return { ok: this.fecharVotosX1() };
+    if (FASES_VOTO_DUELO.includes(this.fase)) return { ok: this.fecharVotosDuelo() };
     if (this.fase === 'escolhendoCodigo' && !this.todosEscolheramBoom()) return { ok: this.codigosSozinhos() };
     if (this.fase === 'coringa' && !this.coringa?.escolhido) return { ok: this.coringaSozinho() };
     if (this.fase === 'chutandoBoom') return { ok: this.fecharChutes() };

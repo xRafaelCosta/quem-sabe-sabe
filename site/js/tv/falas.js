@@ -26,6 +26,16 @@ export const FALAS = {
     'Rodada das três pistas, no duelo! Dois de cada vez: a primeira pista é de um. Errou, a próxima vai para o outro!',
     'Três pistas, mano a mano! Cada pista é de um só, com uma chance. Acertou cedo, leva mais ponto!',
   ],
+  // Três Pistas: quem está fora do duelo vota (a explicação só no primeiro duelo da rodada)
+  dueloVotar: [
+    'Quem está de fora, vote no celular! Quem vai matar a charada? Acertou o vencedor, ganha pontos!',
+    'Hora do palpite! Quem leva este duelo das pistas? Quem votar no vencedor ganha pontos!',
+  ],
+  dueloVotarDeNovo: [
+    'Dupla nova! Em quem você vota?',
+    'E neste duelo, quem leva? Vote!',
+    'Mais um duelo! Quem vai matar essa?',
+  ],
   dueloErrou: [
     'Errou! A próxima pista é do adversário.',
     'Não é isso! Passa a vez.',

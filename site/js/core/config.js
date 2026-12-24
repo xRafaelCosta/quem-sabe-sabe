@@ -59,8 +59,10 @@ export const TEMPO_VEZ_CAMPAINHA = 8;
 
 /** Ladrão de Pontos: segundos para escolher de quem roubar. */
 export const TEMPO_ROUBO = 12;
-/** Vem pro X1: tempo para quem está de fora votar em quem vai ganhar o duelo. */
-export const TEMPO_VOTO_X1 = 10;
+/** Vem pro X1 e Três Pistas: tempo para quem está de fora votar em quem vai ganhar o duelo. */
+export const TEMPO_VOTO_DUELO = 10;
+/** As fases dessa votação, uma para cada jogo. */
+export const FASES_VOTO_DUELO = ['x1Votando', 'pistasVotando'];
 
 /** Mini-games: Pergunta Relâmpago, Às Cegas (alternativas antes), Alternativas Sumindo e o Coringa. */
 export const TEMPO_RELAMPAGO = 5;
