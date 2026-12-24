@@ -1,0 +1,47 @@
+/* =================================================================== cartazes da partida (TV)
+   Na sala de espera, cada rodada é um cartaz com as cores do quadro (--q1 escura, --q2 viva), cortado
+   na diagonal como a carta do celular. Até 6 ficam numa fileira; com mais, duas fileiras. */
+
+.cartazes { display: flex; flex-direction: column; gap: 14px; }
+.cartazes-fila { list-style: none; margin: 0; padding: 0; height: 290px; display: grid; grid-template-columns: repeat(var(--colunas), minmax(0, 262px)); grid-auto-rows: minmax(0, 1fr); gap: 14px; }
+.cartaz { position: relative; display: flex; flex-direction: column; align-items: center; min-width: 0; padding: 18px 8px 10px; border-radius: 20px;
+  background: linear-gradient(170deg, var(--q2) 0 50%, transparent 50.4%), var(--q1); box-shadow: inset 0 0 0 4px var(--q2), 0 8px 0 rgba(0,0,0,.4);
+  transition: transform .35s cubic-bezier(.2, 1.5, .4, 1), box-shadow .35s; animation: cartaz-vira .5s cubic-bezier(.2, 1.3, .4, 1) backwards; animation-delay: calc(var(--i) * 70ms); }
+@keyframes cartaz-vira { from { opacity: 0; transform: perspective(900px) rotateY(-95deg); } 40% { opacity: 1; } }
+.cartaz.na-frente { z-index: 1; transform: translateY(-6px) scale(1.05); box-shadow: inset 0 0 0 4px #fff, 0 14px 26px rgba(0,0,0,.55); }
+.cartaz .ic-quadro { width: 104px; height: 104px; color: var(--q1); }
+.cartaz .ic-abcd { flex-wrap: wrap; align-content: center; gap: 6%; font-size: 40px; }
+.cartaz .ic-abcd i { width: 46%; height: 46%; line-height: 1; }
+.cartaz-num { position: absolute; left: 14px; top: 10px; font: 900 34px/1 var(--fonte-forte); color: var(--q1); }
+.cartaz-dobro { position: absolute; right: -8px; top: -13px; z-index: 1; padding: 5px 11px; border-radius: 10px; background: var(--ouro); color: #3a2400; font: 900 20px/1.1 var(--fonte); text-transform: uppercase; box-shadow: 0 4px 0 rgba(0,0,0,.4); transform: rotate(4deg); }
+.cartaz-nome { flex: 1; min-height: 0; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding-top: 24px; text-align: center; }
+.cartaz-nome b { max-width: 100%; font: 900 27px/1.08 var(--fonte-forte); text-shadow: 0 2px 3px rgba(0,0,0,.6); }
+.cartaz-nome small { font-size: 23px; line-height: 1.1; opacity: .9; }
+.estreita .cartaz { padding-left: 5px; padding-right: 5px; }
+.estreita .cartaz .ic-quadro { width: 92px; height: 92px; margin-top: 6px; }
+.estreita .cartaz .ic-abcd { font-size: 35px; }
+.estreita .cartaz-nome b { font-size: 23px; }
+.estreita .cartaz-nome small { font-size: 22px; }
+
+/* 7 a 10 rodadas: cartazes baixos, com a quantidade só na legenda */
+.duas .cartaz { padding: 10px 8px 6px; border-radius: 16px; }
+.duas .cartaz .ic-quadro { width: 50px; height: 50px; }
+.duas .cartaz .ic-abcd { font-size: 19px; }
+.duas .cartaz-num { left: 12px; top: 9px; font-size: 28px; }
+.duas .cartaz-dobro { top: -10px; padding: 4px 9px; font-size: 18px; }
+.duas .cartaz-nome { padding-top: 12px; }
+.duas .cartaz-nome b { font-size: 23px; }
+
+.cartazes-pe { height: 70px; padding-right: 380px; /* o balão do Zé */ }
+.cartazes-legenda { width: max-content; max-width: 100%; margin: 0; display: flex; align-items: center; gap: 14px; min-height: 46px; padding: 4px 22px; border-radius: 26px; background: var(--q1); box-shadow: inset 0 0 0 3px var(--q2); font-size: 24px; font-weight: 700; line-height: 1.15; text-wrap: balance; animation: legenda-entra .35s ease-out; }
+.cartazes-legenda b { flex: none; margin-left: -10px; padding: 3px 12px; border-radius: 999px; background: var(--q2); color: var(--q1); font-weight: 900; }
+@keyframes legenda-entra { from { opacity: 0; transform: translateX(-24px); } }
+
+/* o que vai em volta: o nome da partida em cima, os jogadores no palco ao lado do Zé */
+.lobby-partida { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 60px; }
+.lobby-partida h2 { white-space: nowrap; }
+.lobby-partida p { margin: 0; font-size: 24px; line-height: 1.25; text-align: right; }
+.lobby-palco h2 { font-size: 36px; }
+.lobby-palco h2 small { font-size: 26px; }
+.lobby-palco { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 10px; padding-right: 380px; /* canto do Zé */ }
+@media (prefers-reduced-motion: reduce) { .cartaz, .cartazes-legenda { animation: none; transition: none; } }

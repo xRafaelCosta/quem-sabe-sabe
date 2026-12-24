@@ -195,7 +195,6 @@
 .foco-chegada { position: absolute; left: 50%; top: -70px; width: 220px; height: 280px; margin-left: -110px; pointer-events: none; opacity: 0;
   background: radial-gradient(ellipse 50% 100% at 50% 0%, rgba(255, 240, 190, .5), transparent 75%); animation: foco-chegada 1.8s ease-out; }
 @keyframes foco-chegada { 0% { opacity: 0; } 20% { opacity: 1; } 100% { opacity: 0; } }
-.chip-quadro { background: var(--q1); border: 2px solid var(--q2); }
 
 /* =================================================================== abertura do quadro */
 .abertura { position: relative; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 22px; padding-bottom: 300px; box-sizing: border-box; }

@@ -122,3 +122,11 @@ Código: `core/guardar.js` (salvar e refazer), `tv/guardada.js` (onde fica guard
 continuarVolta), `rede/sala.js` (mesmo código), `tv/app.js` (EsperaVolta). Testes: `testes/volta-da-tv.test.js`.
 Ao criar uma rodada nova: o que ela guarda em `Partida` volta sozinho; se ela mostra algo para decorar ou medir reação,
 colocar em `recomecarEtapa`.
+
+## 10. Os jogos em cartazes na TV
+
+Pedido pelo Rafa em 23/12/2026: na sala de espera a TV só mostrava o nome dos jogos. Agora cada rodada é um cartaz com o ícone
+e as cores do quadro, igual à carta do menu do celular; um por vez vai para a frente, e a legenda mostra o slogan dele.
+Até 6 jogos ficam numa fileira, com mais ficam em duas. Os jogadores ficam embaixo, ao lado do Zé.
+Código: `tv/cartazes.js`, `tv/app.js` (Lobby), `core/menu.js` (fileirasDeCartazes), `estilos/cartazes.css`.
+Jogo novo aparece sozinho, com o ícone, as cores e o slogan de `comum/quadros.js`; conferir se o nome cabe no cartaz.

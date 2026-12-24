@@ -4,6 +4,19 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-23t',
+    titulo: 'Os jogos da partida em cartazes na TV',
+    secoes: [
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Na sala de espera, a TV mostra cada jogo da partida em um cartaz com o desenho e as cores dele, no lugar da lista de nomes',
+          'Um cartaz por vez vai para a frente, com uma frase que conta como é o jogo',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23m',
     titulo: 'O jogo inteiro no celular, e a partida não se perde mais',
     secoes: [
