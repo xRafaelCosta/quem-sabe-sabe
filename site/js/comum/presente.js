@@ -36,9 +36,9 @@ const PAPEL_2 = { ficou: 'ficou com ele', passou: 'passou adiante', devolveu: 'd
 /**
  * `caminho`: as pessoas por quem o presente passou ({ nome, personagem, pontos?, eu? }); a última está com
  * ele. `estado`: 'fechado', 'abrindo' ou 'aberto' (só aí se sabe da `bomba`). `conta`: o que a pessoa
- * ganhou ou perdeu, já escrito.
+ * ganhou ou perdeu, já escrito. `salvo`: era bomba, mas o escudo segurou.
  */
-export function CenaPresente({ caminho, decisao = null, estado = 'fechado', bomba = false, valor, conta = null, decidindo = false }) {
+export function CenaPresente({ caminho, decisao = null, estado = 'fechado', bomba = false, valor, conta = null, salvo = false, decidindo = false }) {
   const voltou = devolvido(caminho);
   const onde = voltou ? 0 : caminho.length - 1;
   const aberto = estado === 'aberto';
@@ -49,7 +49,7 @@ export function CenaPresente({ caminho, decisao = null, estado = 'fechado', bomb
     caminho.length < 2 ? 'fica ou passa' : voltou ? PAPEL_2.devolveu : caminho.length === 3 ? PAPEL_2.passou : decisao === 'ficou' || estado !== 'fechado' ? PAPEL_2.ficou : 'fica ou passa?',
     'tem que ficar',
   ];
-  return html`<div class=${`gr-cena ${estado} ${aberto ? (bomba ? 'bum' : 'bom') : ''}`}>
+  return html`<div class=${`gr-cena ${estado} ${aberto ? (bomba ? 'bum' : 'bom') : ''} ${salvo ? 'salvo' : ''}`}>
     <div class="gr-voo" style=${`--onde:${onde}`}><div class="gr-pulo" key=${caminho.length}>
       ${aberto ? html`<i class="gr-raios"></i>` : ''}
       <${Caixa} aberta=${aberto} bomba=${bomba} valor=${valor} />
@@ -58,7 +58,7 @@ export function CenaPresente({ caminho, decisao = null, estado = 'fechado', bomb
       const j = i === 2 && voltou ? null : caminho[i];
       const comEle = i === onde;
       return html`<div class=${`gr-lugar ${j ? '' : 'livre'} ${comEle ? 'com-ele' : ''} ${i === 2 && semTerceira ? 'sem' : ''}`} key=${i}>
-        ${j ? html`<${Avatar} id=${j.personagem} tamanho="20em" figura humor=${aberto && comEle ? (bomba ? 'errou' : 'acertou') : null} />` : html`<span class="gr-vaga"><i>?</i></span>`}
+        ${j ? html`<${Avatar} id=${j.personagem} tamanho="20em" figura humor=${aberto && comEle ? (bomba && !salvo ? 'errou' : 'acertou') : null} />` : html`<span class="gr-vaga"><i>?</i></span>`}
         ${aberto && comEle && conta ? html`<span class="gr-conta"><b>${conta}</b></span>` : ''}
         <b class=${`gr-nome ${(j?.nome ?? '').length > 10 ? 'longo' : ''}`}>${j ? (j.eu ? 'Você' : j.nome) : ''}</b>
         ${j?.pontos != null ? html`<span class="gr-pontos">${pontos(j.pontos)}</span>` : ''}

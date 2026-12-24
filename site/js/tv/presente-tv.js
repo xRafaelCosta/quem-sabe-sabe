@@ -25,7 +25,7 @@ export function TelaPresente({ partida, relogio }) {
   let dica;
   if (partida.fase === 'presenteEntregando') {
     titulo = P.decisao ? html`O presente vai para <b>${dono.nome}</b>!` : html`<b>${a.nome}</b>, para quem vai o presente?`;
-    dica = P.automatico ? 'Demorou? O Zé sorteou para quem vai.' : `Só ${a.nome} sabe o que tem dentro: ${pontos(valor)} pontos ou uma bomba.`;
+    dica = P.automatico ? `${a.nome} demorou, e o Zé sorteou para quem vai.` : `Só ${a.nome} sabe o que tem dentro: ${pontos(valor)} pontos ou uma bomba.`;
   } else if (partida.fase === 'presenteDecidindo') {
     titulo = !P.decisao ? html`<b>${b.nome}</b>, vai ficar ou passar?`
       : P.decisao === 'ficou' ? html`<b>${b.nome}</b> ficou com o presente!`
@@ -39,12 +39,12 @@ export function TelaPresente({ partida, relogio }) {
     dica = voltou && r.bomba ? 'A bomba voltou para quem mandou!' : `${a.nome} já sabia de tudo!`;
   }
   // placar secreto: o que saiu de verdade entregaria os pontos de quem ficou
-  const conta = !aberto || r.escudo ? null : r.bomba ? (secreto ? `−${pontos(valor)}` : r.pontos ? `−${pontos(-r.pontos)}` : '0') : `+${pontos(valor)}`;
+  const conta = !aberto ? null : r.escudo ? '🛡️' : r.bomba ? (secreto ? `−${pontos(valor)}` : r.pontos ? `−${pontos(-r.pontos)}` : '0') : `+${pontos(valor)}`;
   return html`<div class=${`tela-grego ${aberto ? (r.bomba ? 'bum' : 'bom') : ''}`}>
     ${relogio}
     <h1 class="titulo">${titulo}</h1>
     <${CenaPresente} caminho=${caminho} decisao=${P.decisao} estado=${aberto ? 'aberto' : abrindo ? 'abrindo' : 'fechado'}
-      bomba=${aberto && r.bomba} valor=${valor} conta=${conta} decidindo=${partida.fase === 'presenteDecidindo' && !P.decisao} />
+      bomba=${aberto && r.bomba} valor=${valor} conta=${conta} salvo=${aberto && r.escudo} decidindo=${partida.fase === 'presenteDecidindo' && !P.decisao} />
     <p class="roubo-dica">${dica}</p>
   </div>`;
 }

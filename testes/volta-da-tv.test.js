@@ -40,6 +40,7 @@ function robo(p, id, k, rng, agora) {
     case 'cassinoMinima': case 'cassinoAposta': p.decidirCassino(id, 50); break;
     case 'cassinoIr': p.decidirCassino(id, 'ir'); break;
     case 'cassinoPaga': p.decidirCassino(id, 'pagar'); break;
+    case 'presenteEntregando': case 'presenteDecidindo': p.responderPresente(id, rng() < 0.3 ? 'ficar' : um(p.grego.alvos.length || 1)); break;
     case 'relampago': p.responderRelampago(id, { toques: 10 + k, ms: 900 + k, palpite: 5 + k, queimou: false, acertos: k, erros: 0 }, agora); break;
     case 'respondendo': {
       if (p.campainha && !p.campainha.vez) { if (rng() < 0.3) p.apertar(id, agora); break; }
@@ -61,6 +62,7 @@ function robo(p, id, k, rng, agora) {
 /** Em que passo o jogo está: a TV recarrega uma vez em cada um. */
 const passo = (p) => [p.fase, p.rodadaIdx, p.modo, p.mini?.tipo, p.mini?.etapa, p.imagem?.etapa, p.lorota?.etapa, p.genius?.etapa, p.relampago?.tipo, p.relampago?.etapa,
   p.cassino?.etapa, p.impostor?.etapa, p.impostor?.revelado, p.qe?.etapa, p.qe?.revelado, p.times?.revelado, p.x1?.repescagem, p.x1?.votos?.fechado, p.duelo?.vez, p.resultado?.roubo?.feito,
+  p.grego?.n, p.grego?.caminho.length, p.grego?.revelado,
   p.campainha?.tentativas.length, p.bomba?.qIdx > 0, p.respostas.size > 0, p.prazo != null, p.desempate != null].join('|');
 
 const placar = (p) => Object.fromEntries([...p.jogadores.values()].map((j) => [j.id, j.pontos]));

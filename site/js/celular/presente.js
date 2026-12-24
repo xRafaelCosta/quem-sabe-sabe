@@ -33,13 +33,13 @@ export function PresenteCel({ v, escolher, grade, vibrar }) {
 
   const estado = v.fase !== 'presenteAbrindo' ? 'fechado' : m.revelado && r ? 'aberto' : 'abrindo';
   const cena = html`<${CenaPresente} caminho=${m.caminho} decisao=${m.decisao} estado=${estado} bomba=${Boolean(m.revelado && m.bomba)} valor=${m.valor}
-    conta=${estado !== 'aberto' || r.escudo ? null : !m.bomba ? `+${pontos(m.valor)}` : r.pontos === 0 ? '0' : `−${pontos(r.pontos == null ? m.valor : -r.pontos)}`}
+    salvo=${Boolean(r?.escudo)} conta=${estado !== 'aberto' ? null : r.escudo ? '🛡️' : !m.bomba ? `+${pontos(m.valor)}` : r.pontos === 0 ? '0' : `−${pontos(r.pontos == null ? m.valor : -r.pontos)}`}
     decidindo=${v.fase === 'presenteDecidindo' && !m.decisao} />`;
   let titulo;
   let texto = null;
   if (v.fase === 'presenteEntregando') {
-    titulo = !m.decisao ? html`<b>${a.nome}</b> está escolhendo para quem vai…` : m.souDono ? html`<b>${a.nome}</b> mandou o presente para você!` : html`O presente vai para <b>${dono.nome}</b>!`;
-    texto = !m.decisao ? 'Pode ser você!' : m.automatico ? 'Demorou? O Zé sorteou.' : null;
+    titulo = !m.decisao ? html`<b>${a.nome}</b> está escolhendo para quem vai…` : m.souDono ? (m.automatico ? 'O presente vai para você!' : html`<b>${a.nome}</b> mandou o presente para você!`) : html`O presente vai para <b>${dono.nome}</b>!`;
+    texto = !m.decisao ? 'Pode ser você!' : m.automatico ? `${a.eu ? 'Você' : a.nome} demorou, e o Zé sorteou.` : null;
   } else if (v.fase === 'presenteDecidindo') {
     if (!m.decisao) titulo = html`<b>${b.nome}</b> vai ficar ou passar?`;
     else if (m.decisao === 'ficou') titulo = m.souDono ? 'Você ficou com o presente!' : html`<b>${b.nome}</b> ficou com o presente!`;

@@ -15963,7 +15963,7 @@ body.com-folha {
   animation: carimbo-ok .45s .35s cubic-bezier(.2, 1.4, .4, 1) both;
 }
 
-.bum .gr-conta b {
+.bum:not(.salvo) .gr-conta b {
   background: var(--vermelho);
 }
 

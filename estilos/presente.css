@@ -44,7 +44,7 @@
 @keyframes gr-raios { from { transform: scale(.1); opacity: 1; } 60% { transform: scale(1.25); opacity: .9; } to { transform: scale(1); opacity: .35; } }
 .gr-conta { position: absolute; z-index: 4; top: 27em; }
 .gr-conta b { display: block; padding: .02em .5em .06em; border-radius: 99px; background: var(--verde); color: #fff; font-size: calc(var(--gr-nome, 34px) * 1.5); font-weight: 900; line-height: 1.25; white-space: nowrap; box-shadow: 0 .12em 0 rgba(0, 0, 0, .35); animation: carimbo-ok .45s .35s cubic-bezier(.2, 1.4, .4, 1) both; }
-.bum .gr-conta b { background: var(--vermelho); }
+.bum:not(.salvo) .gr-conta b { background: var(--vermelho); }
 
 /* TV */
 .tela-grego { height: 100%; display: flex; flex-direction: column; align-items: center; padding-top: 30px; }
