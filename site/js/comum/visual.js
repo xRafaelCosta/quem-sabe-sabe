@@ -139,7 +139,7 @@ export function ordinal(n) {
 
 export const COMO_JOGAR = {
   multipla: 'Leia a pergunta na TV e toque a letra certa no celular. Acertou, +500, e quem responde rápido ganha um bônus (até +250).',
-  pistas: 'Duelo de dois por pergunta. A 1ª pista é de um: errou, a 2ª vai para o outro, e a 3ª volta. Quem acerta com menos pistas ganha mais.',
+  pistas: 'Duelo de dois por pergunta. A 1ª pista é de um: errou, a 2ª vai para o outro, e a 3ª volta. Quem acerta com menos pistas ganha mais. Antes de cada duelo, quem está de fora vota em quem vai ganhar: acertou, +250.',
   raciocinio: 'Ordenar, memória, conta, estimativa e lógica. Cada pergunta diz como responder.',
   vf: 'Cinco segundos por frase: verdadeiro ou falso? Acertos seguidos multiplicam os pontos.',
   pensou: 'A TV mostra um tema e você digita o que a maioria vai escrever. Quanto mais gente escrever igual a você, mais pontos.',

@@ -159,6 +159,7 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) { overscroll-behavi
   .tela-fixa .res-pontos { font-size: 28px; }
   .tela-fixa .pos-num { font-size: 56px; }
   .tela-fixa .aviso-cel { min-height: min-content; font-size: 18px; padding: 8px; }
+  .tela-fixa .duelo-cel { gap: 5px; }
   .tela-fixa .enviado { gap: 4px; font-size: 18px; }
   .tela-fixa .enviado .check { width: 56px; height: 56px; font-size: 32px; }
   .tela-fixa .campainha-cel { width: min(40vw, 46dvh); font-size: 8dvh; }

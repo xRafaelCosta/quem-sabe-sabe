@@ -171,7 +171,7 @@ Ao criar uma rodada nova: dar a ela um formato em `quadroDaRevelacao` (core/vist
 ## 13. Mais perguntas em todos os jogos e sete temas novos
 
 Pedido pelo Rafa em 24/12/2026: "adicionar mais perguntas a todos os jogos" e "novos temas que não estão na lista".
-Feito, esperando a aprovação dele para publicar. O banco foi de 15.860 para 18.055 perguntas; com o Quem Escreveu? e o
+Aprovado por ele e publicado em 24/12/2026, às 15h14. O banco foi de 15.860 para 18.055 perguntas; com o Quem Escreveu? e o
 Impostor são 2.575 itens novos. A última coluna é de quantas rodadas seguidas do mesmo jogo, com 6 pessoas na mesma TV,
 saem antes de alguma pergunta voltar.
 
@@ -201,3 +201,19 @@ empresas, Anos 80, 90 e 2000, Livros e arte, Mitologia. Com 18 temas, os Ajustes
 - Desenhos novos: escola, oficina, circo, selva, aeroporto e show (`ferramentas/cenas/cenas-lugares.mjs`), 3 versões cada.
 - "Onde Fica Isso?" (fotos) não cresceu: o ambiente da nuvem não alcança o Wikimedia, de onde vêm as fotos livres.
 - Fontes e programas de montagem ficam na pasta do projeto (`mais-perguntas-2`). Depois de gravar a voz, a ordem não muda.
+
+## 14. Votação no Três Pistas
+
+Pedido pelo Rafa em 24/12/2026: "quem estiver fora do duelo pode votar em quem vai ganhar e ganhar 250, assim como no jogo
+do Vem pro X1". Feito, esperando a aprovação dele para publicar. Regra completa em `docs/ESPECIFICACAO.md`, "Votação nos
+duelos".
+
+- Iguais ao X1: 10 s para votar, 250 pontos (500 na rodada que vale dobro), sem vencedor ninguém recebe.
+- Definido por nós, avisar o Rafa: a votação acontece antes de cada duelo, já com o tema e com quem começa à vista (as
+  pistas não); fecha antes se todos votaram; com duas pessoas não há votação; o Zé explica só no 1º duelo da rodada e nos
+  outros faz uma chamada curta.
+- Um código só para os dois jogos (`votosDuelo` em `core/partida.js`; fases `x1Votando` e `pistasVotando`, em
+  `FASES_VOTO_DUELO`). Um duelo novo com votação entra por ali.
+- Falas novas do Zé: `dueloVotar` (2) e `dueloVotarDeNovo` (3).
+- Consertado na tela de votação da TV, que também valia para o X1 já publicado: os personagens não apareciam enquanto o
+  voto estava aberto, e o relógio ficava em cima do título (também no Ladrão de Pontos, no Coringa e no desafio do X1).

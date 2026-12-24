@@ -8,7 +8,7 @@ import { html, render, useState, useEffect, useLayoutEffect, useRef } from '../.
 import { Partida, MAX_JOGADORES } from '../core/partida.js';
 import { vistaCelular, creditoFoto } from '../core/vista.js';
 import { RODADAS, CATEGORIAS, TEMAS as TEMAS_TV } from '../core/conteudo.js';
-import { PACOTES, FATORES_TEMPO } from '../core/config.js';
+import { PACOTES, FATORES_TEMPO, FASES_VOTO_DUELO } from '../core/config.js';
 import { PONTOS } from '../core/pontuacao.js';
 import { formatarNumero, numeroDaPergunta, textoValor } from '../core/leitura.js';
 import { PERSONAGENS } from '../core/personagens.js';
@@ -184,7 +184,7 @@ function plano() {
   switch (partida.fase) {
     case 'aberturaRodada': return 'abertura';
     case 'apostando': case 'lendo': case 'cassinoMinima': case 'cassinoIr': case 'cassinoAposta': case 'cassinoPaga': return 'leitura';
-    case 'respondendo': case 'roubando': case 'desafiando': case 'x1Votando': case 'coringa': case 'escolhendoCodigo': case 'chutandoBoom': case 'relampago': case 'geniusJogando': case 'impostorEscrevendo': case 'impostorVotando': case 'qeEscrevendo': case 'qeVotando': return 'resposta';
+    case 'respondendo': case 'roubando': case 'desafiando': case 'x1Votando': case 'pistasVotando': case 'coringa': case 'escolhendoCodigo': case 'chutandoBoom': case 'relampago': case 'geniusJogando': case 'impostorEscrevendo': case 'impostorVotando': case 'qeEscrevendo': case 'qeVotando': return 'resposta';
     case 'impostorMostrando': case 'qeVazio': case 'timesSorteio': return 'leitura';
     case 'timesResultado': return partida.times?.revelado ? 'revela' : 'suspense';
     case 'qeRevelando': return partida.qe?.revelado ? 'revela' : 'suspense';
@@ -203,7 +203,7 @@ function Topo({ q }) {
   const r = partida.rodada;
   const mostrarRodada = r && !['lobby', 'podio'].includes(partida.fase);
   // "Pergunta 2 de 5" fica aqui em cima: a linha de baixo é do placar ao vivo
-  const naPergunta = ['apostando', 'lendo', 'respondendo', 'revelando', 'cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(partida.fase) && !partida.desempate && r;
+  const naPergunta = ['apostando', 'pistasVotando', 'lendo', 'respondendo', 'revelando', 'cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(partida.fase) && !partida.desempate && r;
   const numeroPergunta = naPergunta ? `${partida.bomba ? 'Balão' : 'Pergunta'} ${partida.perguntaIdx + 1} de ${r.perguntas.length}` : null;
   return html`<header class="topo">
     <${Logo} classe="pequeno" />
@@ -306,7 +306,7 @@ function AberturaRodada() {
 // ------------------------------------------------------------ pergunta
 
 function Cronometro() {
-  if (!['respondendo', 'apostando', 'roubando', 'desafiando', 'x1Votando', 'coringa', 'escolhendoCodigo', 'chutandoBoom', 'cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(partida.fase) || partida.prazo == null) return html`<div class="cronometro parado"></div>`;
+  if (!['respondendo', 'apostando', 'roubando', 'desafiando', ...FASES_VOTO_DUELO, 'coringa', 'escolhendoCodigo', 'chutandoBoom', 'cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(partida.fase) || partida.prazo == null) return html`<div class="cronometro parado"></div>`;
   const agora = partida.pausa ? partida.pausa.inicio : Date.now();
   const resta = Math.max(0, partida.prazo - agora);
   const seg = Math.ceil(resta / 1000);
@@ -636,6 +636,7 @@ function PainelDuelo() {
       <span class="pd-nome">${j.nome}</span>
       ${vez === id ? html`<span class="pd-vez">Sua vez!</span>` : ''}
       ${revelado ? html`<b class=${`faixa-pts ${r?.pontos ? '' : 'perda'}`}>${comSinal(r?.pontos)}</b>` : ''}
+      <${Torcida} lado=${id} pagou=${revelado && r?.acertou} />
     </div>`;
   })}</div>`;
 }
@@ -1114,40 +1115,48 @@ function PainelX1() {
       <span class="pd-nome">${j.nome}</span>
       <span class="x1-placar">${[0, 1].map((i) => html`<i class=${i < placar(id) ? 'cheio' : ''}></i>`)}</span>
       ${venceu ? html`<b class="faixa-pts">${comSinal(partida.resultado.porJogador[id]?.pontos)}</b>` : ''}
-      ${votantesDoLado(id).length ? html`<span class="tw-flex tw-flex-wrap tw-justify-center [gap:6px] [max-width:300px]">${votantesDoLado(id).map((v) => html`<${Avatar} id=${partida.jogador(v).personagem} tamanho="40px" figura key=${v} />`)}</span>` : ''}
-      ${venceu && rx?.palpites && votantesDoLado(id).length ? html`<span class="[font-size:26px] tw-font-extrabold [color:#7CFF9B] tw-text-center">${comSinal(PONTOS.palpiteX1 * (partida.rodada?.dobro ? 2 : 1))} pra quem votou</span>` : ''}
+      <${Torcida} lado=${id} pagou=${venceu} />
     </div>`;
   })}</div>`;
 }
 
 /** Quem votou em cada lado do duelo (a TV só mostra de que lado depois que a votação fecha). */
 function votantesDoLado(lado) {
-  const pal = partida.x1?.votos?.palpites ?? {};
+  const pal = partida.votosDuelo?.palpites ?? {};
   return Object.keys(pal).filter((id) => pal[id] === lado);
 }
 
-/** Vem pro X1: antes do duelo, quem está de fora vota no celular em quem vai ganhar. */
-function TelaVotoX1() {
-  const x = partida.x1;
-  const dupla = [x.desafiante, x.escolhido].map((id) => partida.jogador(id));
-  const votos = x.votos?.palpites ?? {};
-  const fechado = Boolean(x.votos?.fechado);
-  const total = partida.votantesX1().length;
-  const premio = PONTOS.palpiteX1 * (partida.rodada?.dobro ? 2 : 1);
-  return html`<div class=${`tela-roubo tela-x1 ${fechado ? 'feito' : ''}`}>
+/** Durante o duelo, os rostos de quem votou neste lado e, se ele venceu, o prêmio do voto. */
+function Torcida({ lado, pagou }) {
+  const quem = votantesDoLado(lado);
+  if (!quem.length) return null;
+  return html`<span class="tw-flex tw-flex-wrap tw-justify-center [gap:6px] [max-width:300px]">${quem.map((v) => html`<${Avatar} id=${partida.jogador(v).personagem} tamanho="40px" figura key=${v} />`)}</span>
+    ${pagou ? html`<span class="[font-size:26px] tw-font-extrabold [color:#7CFF9B] tw-text-center">${comSinal(partida.premioVoto)} pra quem votou</span>` : ''}`;
+}
+
+/** Vem pro X1 e Três Pistas: antes do duelo, quem está de fora vota no celular em quem vai ganhar. */
+function TelaVotoDuelo() {
+  const pistas = partida.fase === 'pistasVotando';
+  const dupla = partida.duplaDoDuelo().map((id) => partida.jogador(id));
+  const { palpites, fechado } = partida.votosDuelo;
+  const total = partida.votantesDuelo().length;
+  const premio = partida.premioVoto;
+  return html`<div class=${`tela-roubo ${fechado ? 'feito' : ''}`}>
     <${Cronometro} />
-    <h1 class="titulo">${fechado ? html`Votos fechados! <b>${dupla[0].nome}</b> × <b>${dupla[1].nome}</b>` : html`Quem leva o X1? <b>Vote no celular!</b>`}</h1>
+    <h1 class="titulo">${fechado ? html`Votos fechados! <b>${dupla[0].nome}</b> × <b>${dupla[1].nome}</b>` : html`${pistas ? 'Quem mata a charada?' : 'Quem leva o X1?'} <b>Vote no celular!</b>`}</h1>
+    ${pistas ? html`<div class="tema-pistas">O tema é <b>${partida.pergunta.tema}</b></div>` : ''}
     <div class="[flex:1] [width:100%] tw-flex tw-items-center tw-justify-center [gap:160px]">
       ${dupla.map((j, k) => html`<div class="roubo-ladrao" key=${j.id}>
-        <${Avatar} id=${j.personagem} tamanho="230px" figura humor=${fechado ? null : 'piscando'} />
+        <${Avatar} id=${j.personagem} tamanho="230px" figura />
         <span class="roubo-nome">${j.nome}</span>
+        ${pistas ? html`<span class="[font-size:26px] tw-font-bold [opacity:.85]">${k ? 'fica com a 2ª pista' : 'começa com a 1ª pista'}</span>` : ''}
         <div class="tw-flex tw-flex-wrap tw-justify-center [gap:8px] [max-width:380px] [min-height:64px]">${fechado
           ? votantesDoLado(j.id).map((id) => html`<${Avatar} id=${partida.jogador(id).personagem} tamanho="56px" figura key=${id} />`)
           : ''}</div>
         ${fechado ? html`<span class="[font-size:30px] tw-font-extrabold [color:var(--ouro)]">${votantesDoLado(j.id).length} ${votantesDoLado(j.id).length === 1 ? 'voto' : 'votos'}</span>` : ''}
       </div>`)}
     </div>
-    <p class="roubo-dica">${fechado ? `Quem votou em quem vencer a melhor de 3 leva ${premio} pontos!` : `Votaram: ${Object.keys(votos).length} de ${total}. Acertou o vencedor do duelo? Leva ${premio} pontos!`}</p>
+    <p class="roubo-dica">${fechado ? `Quem votou em quem ${pistas ? 'matar a charada' : 'vencer a melhor de 3'} leva ${premio} pontos!` : `Votaram: ${Object.keys(palpites).length} de ${total}. Acertou o vencedor do duelo? Leva ${premio} pontos!`}</p>
   </div>`;
 }
 
@@ -2000,7 +2009,8 @@ function Tela() {
       return html`<${TelaQE} key=${`qe-${partida.rodadaIdx}`} />`;
     case 'timesSorteio': case 'timesResultado': return html`<${TelaTimes} key=${`times-${partida.rodadaIdx}-${partida.fase}`} />`;
     case 'desafiando': return html`<${TelaDesafio} key=${`x1-${partida.x1?.usados.length}`} />`;
-    case 'x1Votando': return html`<${TelaVotoX1} key=${`x1v-${partida.x1?.usados.length}`} />`;
+    case 'x1Votando': return html`<${TelaVotoDuelo} key=${`x1v-${partida.x1?.usados.length}`} />`;
+    case 'pistasVotando': return html`<${TelaVotoDuelo} key=${`pv-${partida.numeroPergunta}`} />`;
     case 'escolhendoCodigo': case 'chutandoBoom': case 'revelandoBoom': case 'boomFinal':
       return html`<${TelaBoom} key=${`boom-${partida.fase === 'escolhendoCodigo' ? 'cod' : partida.fase === 'boomFinal' ? 'fim' : `${partida.boom?.turno}-${partida.boom?.alvo}`}`} />`;
     case 'ranking': return html`<${TelaRanking} key=${`r-${partida.numeroPergunta}`} />`;
@@ -2249,7 +2259,7 @@ function tratarAcao(id, m) {
       break;
     case 'roubar': partida.roubar(id, m.alvo); break;
     case 'desafiar': partida.desafiar(id, m.alvo); break;
-    case 'votarX1': partida.votarX1(id, m.alvo); break;
+    case 'votarDuelo': partida.votarDuelo(id, m.alvo); break;
     case 'codigoBoom': partida.definirCodigo(id, m.codigo); break;
     case 'genius': partida.responderGenius(id, m.toques, agora); break;
     case 'impostor': partida.responderImpostor(id, m.valor); break;

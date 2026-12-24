@@ -4,6 +4,32 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-24f',
+    titulo: 'Todo mundo joga no Três Pistas',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Três Pistas: quem está fora do duelo vota no celular em quem vai matar a charada. Acertou o vencedor, ganha 250 pontos (500 na rodada que vale dobro)',
+        ],
+      },
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Três Pistas: a TV mostra quem está torcendo para cada lado, e o celular lembra o seu voto durante o duelo',
+          'Quem acerta o voto no Três Pistas ou no Vem pro X1 agora comemora com a tela verde e confete',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Vem pro X1: os personagens da dupla agora aparecem na TV durante a votação',
+          'O relógio não fica mais em cima do título na votação e na escolha do Vem pro X1, no Ladrão de Pontos e no Coringa',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-24e',
     titulo: 'Sete temas novos',
     secoes: [

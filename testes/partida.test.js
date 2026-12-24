@@ -283,6 +283,106 @@ test('três pistas: duelo, uma pista por vez; errou passa para o outro; erro de 
   assert.deepEqual(p.resultado.porJogador[x].tentativas, ['zzzz', p.pergunta.resposta.toUpperCase().replace('RESPOSTA', 'RESPSOTA')]);
 });
 
+/** Quem está de fora não vota: quem dirige pula a votação e o duelo começa. */
+function semVotar(p) {
+  assert.equal(p.fase, 'pistasVotando');
+  assert.ok(p.pular(p.diretor, 0).ok);
+  assert.ok(p.avancar());
+  assert.equal(p.fase, 'lendo');
+}
+
+/** Rodada das pistas com a votação aberta. `ultima`: a rodada vale o dobro. */
+function comVotacao(ids, { ultima = false } = {}) {
+  const p = novaPartida(11);
+  for (const id of ids) p.entrar(id, id.toUpperCase());
+  const rodadas = [{ tipo: 'pistas', perguntas: 1 }, { tipo: 'multipla', perguntas: 2 }];
+  p.configurar(ids[0], { rodadas: ultima ? rodadas.reverse() : rodadas, tempo: 'normal', categorias: ['gerais'] });
+  p.iniciar(ids[0]);
+  if (ultima) p.proximaRodada();
+  p.avancar();
+  const [x, y] = p.duelo.ids;
+  return { p, x, y, fora: ids.filter((id) => id !== x && id !== y) };
+}
+
+test('três pistas: quem está fora do duelo vota antes; só quem votou em quem matou a charada leva 250', () => {
+  const { p, x, y, fora: [f, g, h] } = comVotacao(['a', 'b', 'c', 'd', 'e']);
+  assert.equal(p.fase, 'pistasVotando');
+  assert.equal(p.abrirRespostas(0), false, 'a 1ª pista espera a votação');
+  assert.equal(p.avancar(), false, 'não começa antes de fechar os votos');
+  p.abrirVotosDuelo(1000);
+  assert.equal(p.votarDuelo(x, 0).erro, 'nao-participa');
+  assert.equal(p.votarDuelo(f, 2).erro, 'invalido');
+  // no celular: quem vota vê a dupla, o tema e o prêmio; as pistas ainda não
+  const v = vistaCelular(p, f, 2000).duelo;
+  assert.deepEqual(v.votacao.dupla.map((j) => j.nome), [x.toUpperCase(), y.toUpperCase()]);
+  assert.equal(v.votacao.souVotante, true);
+  assert.equal(v.votacao.premio, 250);
+  assert.equal(v.restanteMs, 9000);
+  assert.equal(v.tema, 'Coisa');
+  assert.deepEqual(v.pistas, []);
+  assert.equal(vistaCelular(p, f, 2000).pergunta, undefined);
+  assert.equal(vistaCelular(p, x, 2000).duelo.votacao.souVotante, false);
+  assert.ok(p.votarDuelo(f, 1).ok);
+  assert.equal(p.votarDuelo(f, 0).erro, 'ja-respondeu', 'um voto por pessoa');
+  assert.ok(p.votarDuelo(g, 0).ok);
+  // o h não vota: acaba o tempo
+  assert.equal(p.tique(10999), false);
+  assert.equal(p.tique(11001), true);
+  assert.equal(p.votarDuelo(h, 0).erro, 'fora-de-hora');
+  assert.ok(p.avancar());
+  assert.equal(p.fase, 'lendo');
+  assert.deepEqual(vistaCelular(p, f, 0).duelo.meuVoto, { nome: y.toUpperCase(), premio: 250 });
+  assert.equal(vistaCelular(p, h, 0).duelo.meuVoto, null);
+  p.abrirRespostas(20000);
+  p.responder(x, 'zzzz', 20100);
+  p.responder(y, p.pergunta.resposta, 20200);
+  assert.equal(p.jogador(y).pontos, 500, 'quem matou a charada na 2ª pista leva o de sempre');
+  assert.equal(p.jogador(f).pontos, 250, 'votou em quem ganhou');
+  assert.equal(p.jogador(g).pontos, 0, 'votou no outro');
+  assert.equal(p.jogador(h).pontos, 0, 'não votou');
+  assert.equal(p.ganhoNaPergunta(f), 250);
+  assert.deepEqual(vistaCelular(p, f, 20300).resultado.voto, { nome: y.toUpperCase(), acertou: true, pontos: 250 });
+  assert.equal(vistaCelular(p, g, 20300).resultado.voto.acertou, false);
+  assert.equal(vistaCelular(p, h, 20300).resultado.voto, null);
+  assert.equal(vistaCelular(p, h, 20300).resultado.duelo.vencedor, y.toUpperCase());
+  // no duelo seguinte a votação recomeça vazia
+  p.avancar();
+  assert.equal(p.fase, 'pistasVotando');
+  assert.deepEqual(p.votosDuelo, { palpites: {}, fechado: false });
+});
+
+test('três pistas: ninguém matou a charada, o voto não paga; na rodada dobrada ele vale 500', () => {
+  const { p, fora } = comVotacao(['a', 'b', 'c']);
+  p.votarDuelo(fora[0], 0);
+  assert.equal(p.votosDuelo.fechado, true, 'todo mundo votou: fecha na hora');
+  p.avancar();
+  p.abrirRespostas(0);
+  for (let i = 0; i < 4; i += 1) p.responder(p.daVez, `errado ${i}`, 100 + i);
+  assert.equal(p.fase, 'revelando');
+  assert.equal(p.resultado.duelo.vencedor, null);
+  assert.equal(p.jogador(fora[0]).pontos, 0);
+  assert.equal(p.resultado.duelo.palpites[fora[0]].acertou, false);
+
+  const d = comVotacao(['a', 'b', 'c'], { ultima: true });
+  assert.equal(vistaCelular(d.p, d.fora[0], 0).duelo.votacao.premio, 500);
+  d.p.votarDuelo(d.fora[0], 0);
+  d.p.avancar();
+  d.p.abrirRespostas(0);
+  d.p.responder(d.x, d.p.pergunta.resposta, 100);
+  assert.equal(d.p.jogador(d.fora[0]).pontos, 500);
+});
+
+test('três pistas: só dois na sala não tem votação, e quem cai não segura os votos', () => {
+  assert.equal(comVotacao(['a', 'b']).p.fase, 'lendo');
+  const { p, fora: [f, g] } = comVotacao(['a', 'b', 'c', 'd']);
+  p.abrirVotosDuelo(0);
+  p.votarDuelo(f, 0);
+  p.desconectar(g, 100);
+  assert.equal(p.tique(1000), false, 'a conexão pode só ter piscado');
+  assert.equal(p.tique(5200), true);
+  assert.equal(p.votosDuelo.fechado, true);
+});
+
 test('três pistas: cada um começa o mesmo número de vezes e o adversário gira', () => {
   const p = novaPartida(9);
   for (const id of ['a', 'b', 'c']) p.entrar(id, id.toUpperCase());
@@ -294,6 +394,7 @@ test('três pistas: cada um começa o mesmo número de vezes e o adversário gir
   let t = 0;
   for (let i = 0; i < 6; i += 1) {
     duelos.push(p.duelo.ids.join(''));
+    semVotar(p);
     p.abrirRespostas(t);
     p.responder(p.daVez, p.pergunta.resposta, t + 10);
     assert.equal(p.resultado.porJogador[p.duelo.ids[0]].pontos, 750, 'acertou na 1ª pista');
@@ -315,6 +416,7 @@ test('três pistas: quatro erros (a última chance inclusa) e ninguém pontua; q
   p.configurar('a', { rodadas: [{ tipo: 'pistas', perguntas: 1 }, { tipo: 'multipla', perguntas: 2 }], tempo: 'normal', categorias: ['gerais'] });
   p.iniciar('a');
   p.avancar();
+  semVotar(p);
   p.abrirRespostas(0);
   const fora = ['a', 'b', 'c'].find((id) => !p.duelo.ids.includes(id));
   assert.equal(p.responder(fora, p.pergunta.resposta, 10).erro, 'nao-participa');
