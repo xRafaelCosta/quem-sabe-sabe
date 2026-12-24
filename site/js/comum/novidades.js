@@ -19,8 +19,9 @@ export const NOVIDADES = [
         titulo: '⚖️ Melhorias',
         itens: [
           'Quem Escreveu?: aparece bem grande se você acertou ou errou, em quem você votou e quem mais acertou',
-          'Lorota e Impostor: o celular mostra o nome e o rosto de quem você enganou',
-          'Na TV, Quem Escreveu? e Impostor separam quem acertou de quem errou, e a Lorota mostra o nome de quem inventou e de quem caiu',
+          'Lorota: o celular mostra o nome e o rosto de quem você enganou',
+          'Na TV, Quem Escreveu? separa quem acertou de quem errou, e a Lorota mostra o nome de quem inventou e de quem caiu',
+          'Impostor: o resultado mostra quem votou em quem e as palavras de cada suspeito, na TV e no celular',
           'Votação do Impostor: toque direto na linha com as palavras da pessoa',
           'A resposta que você marcou continua acesa enquanto os outros respondem',
           'O resultado e o placar cabem na tela do celular, quase sempre sem precisar rolar',

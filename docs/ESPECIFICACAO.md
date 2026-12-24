@@ -342,7 +342,10 @@ Quem joga olhando só para o celular vê a mesma cena da TV (no computador, que 
 - **Revelação**: a pergunta e as opções ficam no lugar, a certa acende e cada opção mostra quem marcou. A TV manda isso em
   `resultado.quadro` e `resultado.todos`, só na revelação. TV aberta numa versão antiga: o celular usa o resultado antigo.
 - **Jogos de enganar**: veredito grande (acertou, errou), em quem a pessoa votou e os nomes de quem caiu e de quem acertou.
-  Na TV, `tv/enganar-tv.js` faz os dois quadros do Quem Escreveu? e do Impostor e a lista da Lorota.
+  Na TV, `tv/enganar-tv.js` faz os dois quadros do Quem Escreveu?, a lista da Lorota e a do Impostor.
+- **Impostor**: a mesma lista de suspeitos na TV (`Suspeitos`) e no celular (`SuspeitosCel`), com as palavras e quem votou em
+  cada um. Ela já aparece no suspense, sem dizer nada; na revelação a linha do impostor acende e os votos ficam verdes
+  (descobriu) ou vermelhos (caiu). Quem não recebeu voto vira uma linha só. No computador só a TV mostra a lista.
 - **A tela não rola**: quem cede espaço some inteiro (fileira de personagens), nunca cortado. Exceções: telas com campo de texto
   e sala muito cheia em celular pequeno.
 

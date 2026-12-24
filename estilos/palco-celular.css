@@ -259,6 +259,11 @@
 .sus-cel.revelado .era .sus-cv > span .avatar { border-color: #22c55e; }
 .sus-cj.era { background: linear-gradient(90deg, #a3122a, rgba(40, 6, 40, .92) 75%); box-shadow: 0 0 0 3px var(--ouro), 0 0 18px rgba(255, 210, 63, .45); animation: carimbo-ok .5s cubic-bezier(.2, 1.4, .4, 1) both; }
 .sus-cj em { font-style: normal; font-size: 14.5px; font-weight: 800; opacity: .9; }
+@media (min-width: 380px) and (orientation: portrait) {
+  .sus-cn { flex-basis: 97px; }
+  .sus-cv { column-gap: 2px; }
+  .sus-cv > span { width: 45px; }
+}
 .sus-cel > p { margin: 1px 0 0; text-align: center; font-size: 13.5px; font-weight: 700; opacity: .85; }
 .sus-cel.duas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .sus-cel.duas > p { grid-column: 1 / -1; }
@@ -465,11 +470,28 @@
 @media (max-width: 340px) { .rabisco-tamanho { width: 36px; } .rabisco-botao { font-size: 13px; } }
 .lendo-dica { margin: 0; text-align: center; font-size: 18px; opacity: .85; }
 
+/* cinco ou seis suspeitos em celular baixo: cada um numa faixa fina, com o nome ao lado do rosto */
+@media (max-height: 700px) {
+  .sus-cel.justa { gap: 4px; }
+  .sus-cel.justa .sus-cj { min-height: 38px; padding-block: 1px; }
+  .sus-cel.justa .sus-cj > .avatar { width: 32px !important; height: 32px !important; }
+  .sus-cel.justa .sus-cn { flex-basis: 118px; }
+  .sus-cel.justa .sus-cn > :is(b, i) { display: inline-block; max-width: 100%; vertical-align: middle; font-size: 14.5px; }
+  .sus-cel.justa .sus-cn > i { margin-left: 5px; padding: 0 6px; font-size: 11px; }
+  .sus-cel.justa .sus-cn > b.longo { max-width: 66px; font-size: 12.5px; white-space: nowrap; }
+  .sus-cel.justa .sus-cp { font-size: 12px; white-space: nowrap; }
+  .sus-cel.justa .sus-cv { flex-wrap: nowrap; gap: 5px; }
+  .sus-cel.justa .sus-cv > span { width: auto; min-width: 0; flex-direction: row; gap: 3px; }
+  .sus-cel.justa .sus-cv .avatar { flex: none; width: 27px !important; height: 27px !important; }
+  .sus-cel.justa .varios b { display: none; }
+}
+
 /* ------------------------------------------------------------ celular deitado ou baixinho */
 @media (orientation: portrait) and (max-height: 600px) {
   .rev-veredito, .eng-ver { min-height: 54px; }
   .rev-veredito > .avatar, .eng-ver > .avatar { width: 50px !important; height: 50px !important; }
   .rev-extra { -webkit-line-clamp: 2; }
+  .no-palco .imp-quem-cel .ze-suspense { width: 76px; height: 74px; }
   .rostos .avatar { width: 34px !important; height: 34px !important; }
   .eng { gap: 6px; }
   .eng-carta { padding: 5px 10px; }
@@ -526,7 +548,7 @@
   .sus-cel.duas { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3px 6px; }
   .sus-cel .sus-cj { min-height: 44px; padding: 1px 8px; }
   .sus-cel.duas .sus-cj { min-height: 32px; }
-  .no-palco .imp-quem-cel .ze-suspense { width: 70px; height: 66px; }
+  .no-palco .imp-quem-cel .ze-suspense { width: 56px; height: 50px; }
   .no-palco .imp-quem-cel b { max-width: none; }
   .eng-grupos { flex-direction: row; }
   .eng-grupo { flex: 1; min-height: 0; padding: 4px 10px; }

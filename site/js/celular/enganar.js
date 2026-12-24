@@ -55,10 +55,8 @@ export function ResultadoQE({ v, r, pergunta, resposta }) {
   </div>`;
 }
 
-const COM_PALAVRAS = true; // as palavras de cada suspeito ao lado dos votos (Rafa ainda vai escolher)
-
 /**
- * Impostor: a mesma lista de suspeitos da TV, com o rosto de quem votou em cada um. Antes da
+ * Impostor: a mesma lista de suspeitos da TV, com as palavras e quem votou em cada um. Antes da
  * revelação (`revelado` falso) nada diz quem era; depois, a linha do impostor acende.
  */
 export function SuspeitosCel({ r, voltas = [] }) {
@@ -70,12 +68,12 @@ export function SuspeitosCel({ r, voltas = [] }) {
   // lista comprida: o impostor vai para o topo, para não ficar escondido embaixo
   if (mostra.length > 6) mostra.sort((a, b) => (b.i === era) - (a.i === era));
   const resto = linhas.filter((s) => !mostra.includes(s));
-  return html`<div class=${`sus-cel ${mostra.length > 6 ? 'duas' : ''} ${mostra.length > 10 ? 'lotada' : ''} ${r.revelado ? 'revelado' : ''}`}>
+  return html`<div class=${`sus-cel ${mostra.length > 6 ? 'duas' : mostra.length > 4 ? 'justa' : ''} ${mostra.length > 10 ? 'lotada' : ''} ${r.revelado ? 'revelado' : ''}`}>
     ${mostra.map((s) => html`<div class=${`sus-cj ${s.i === era ? 'era' : ''} ${s.eu ? 'eu' : ''}`} key=${s.i}>
       <${Avatar} id=${s.personagem} tamanho="42px" humor=${s.i === era ? (r.descoberto ? 'errou' : 'acertou') : null} />
-      <span class="sus-cn"><b class=${!s.eu && s.nome.length > 9 ? 'longo' : ''}>${s.eu ? 'Você' : s.nome}</b>${s.i === era ? html`<i>impostor</i>` : COM_PALAVRAS ? '' : html`<small>${s.n} ${s.n === 1 ? 'voto' : 'votos'}</small>`}
-        ${COM_PALAVRAS ? html`<small class="sus-cp">${voltas.map((x) => x[s.i]?.texto ?? '—').join(' · ')}</small>` : ''}</span>
-      ${s.eleitores.length ? html`<span class=${`sus-cv ${s.eleitores.length > 4 ? 'muitos' : ''}`}>${s.eleitores.map((e, k) => html`<span class=${`${e.eu ? 'eu' : ''} ${e.nome === r.impostor?.nome ? 'neutro' : ''}`} key=${k}><${Avatar} id=${e.personagem} tamanho="34px" /><b>${e.eu ? 'Você' : e.nome}</b></span>`)}</span>`
+      <span class="sus-cn"><b class=${!s.eu && s.nome.length > 9 ? 'longo' : ''}>${s.eu ? 'Você' : s.nome}</b>${s.i === era ? html`<i>impostor</i>` : ''}
+        <small class="sus-cp">${voltas.map((x) => (x[s.i]?.texto ?? '—').replaceAll(' ', '\u00a0')).join('\u00a0· ')}</small></span>
+      ${s.eleitores.length ? html`<span class=${`sus-cv ${s.eleitores.length > 4 ? 'muitos' : s.eleitores.length > 2 ? 'varios' : ''}`}>${s.eleitores.map((e, k) => html`<span class=${`${e.eu ? 'eu' : ''} ${e.nome === r.impostor?.nome ? 'neutro' : ''}`} key=${k}><${Avatar} id=${e.personagem} tamanho="34px" /><b>${e.eu ? 'Você' : e.nome}</b></span>`)}</span>`
       : html`<em>ninguém votou aqui!</em>`}
     </div>`)}
     ${resto.length ? html`<p>Sem nenhum voto: ${resto.length > 6 ? `${resto.length} pessoas` : resto.map((s) => (s.eu ? 'você' : s.nome)).join(', ')}</p>` : ''}

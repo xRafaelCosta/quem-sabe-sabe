@@ -72,28 +72,26 @@ export function LorotaRevelada({ opcoes, jogador, cores, cheia = false }) {
   ${resto.length && !cheia ? html`<p class="lr-resto">Ninguém caiu ${resto.length > 1 ? 'nas lorotas' : 'na lorota'} de ${juntarNomes(resto)}</p>` : ''}`;
 }
 
-const COM_PALAVRAS = true; // as palavras de cada suspeito ao lado dos votos (Rafa ainda vai escolher)
-
 /**
- * Impostor: uma linha por suspeito, com o rosto e o nome de quem votou nele. Antes da revelação as
+ * Impostor: uma linha por suspeito, com as palavras que escreveu e quem votou nele. Antes da revelação as
  * linhas são todas iguais; depois, a do impostor acende e cada voto vira certo ou errado.
  * `linhas`: [{ id, nome, personagem, palavras, eleitores: [{ id, nome, personagem }] }], na ordem
- * dos votos; `impostor`: { id, pego, pts, ptsVoto }, só depois de revelado.
+ * dos votos; `impostor`: { id, pego, ptsVoto }, só depois de revelado.
  */
 export function Suspeitos({ linhas, impostor = null, sem = [] }) {
   const mostra = linhas.filter((s) => s.eleitores.length || s.id === impostor?.id);
   const resto = linhas.filter((s) => !mostra.includes(s)).map((s) => s.nome);
   const quais = (l) => (l.length > 6 ? `${l.length} pessoas` : juntarNomes(l));
   const muitos = mostra.length > 6;
-  return html`<div class=${`sus ${muitos ? 'duas' : ''} ${mostra.length <= 4 ? 'folga' : ''} ${COM_PALAVRAS ? 'com-palavras' : ''} ${impostor ? 'revelado' : ''}`}>
+  return html`<div class=${`sus ${muitos ? 'duas' : ''} ${mostra.length <= 4 ? 'folga' : ''} ${impostor ? 'revelado' : ''}`}>
     ${mostra.map((s, k) => {
     const era = s.id === impostor?.id;
     const n = s.eleitores.length;
-    const soRostos = n > (muitos ? 2 : mostra.length <= 4 ? 9 : COM_PALAVRAS ? 3 : 5);
+    const soRostos = n > (muitos ? 2 : mostra.length <= 4 ? 9 : 3);
     return html`<div class=${`sus-j ${era ? 'era' : ''}`} key=${s.id} style=${`animation-delay:${k * 0.08}s`}>
       <${Avatar} id=${s.personagem} tamanho=${muitos ? '58px' : '78px'} figura humor=${era ? (impostor.pego ? 'errou' : 'acertou') : null} />
       <span class="sus-nome"><b class=${s.nome.length > 9 ? 'longo' : ''}>${s.nome}</b>${era ? html`<i>🕵️ impostor</i>` : html`<small>${n} ${n === 1 ? 'voto' : 'votos'}</small>`}</span>
-      ${COM_PALAVRAS ? html`<span class="sus-palavras">${s.palavras.map((p) => html`<b class=${!p ? 'vazia' : p.length > 11 ? 'longa' : ''}>${p ?? '—'}</b>`)}</span>` : ''}
+      <span class="sus-palavras">${s.palavras.map((p) => html`<b class=${!p ? 'vazia' : p.length > 11 ? 'longa' : ''}>${p ?? '—'}</b>`)}</span>
       <span class=${`sus-votos ${n > 5 && !soRostos ? 'mini' : ''}`}>${n ? s.eleitores.map((e) => html`<span class=${`sus-v ${e.id === impostor?.id ? 'neutro' : ''}`} key=${e.id}><${Avatar} id=${e.personagem} tamanho=${muitos ? '40px' : '48px'} />${soRostos ? '' : html`<b>${e.nome}</b>`}</span>`)
       : html`<em>ninguém votou aqui!</em>`}</span>
       ${era ? html`<span class="sus-fim">${n && impostor.ptsVoto ? html`<b class="rel-mais">+${pontos(impostor.ptsVoto)}${n > 1 ? ' cada' : ''}</b>` : ''}</span>` : ''}

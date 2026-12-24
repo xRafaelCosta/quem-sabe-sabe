@@ -5480,26 +5480,6 @@ body.criando {
   text-align: center;
 }
 
-.imp-voto-bt {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 8px 16px;
-  border-radius: 18px;
-  border: 0;
-  background: rgba(255, 255, 255, .16);
-  color: #fff;
-  font: inherit;
-  font-size: 22px;
-  font-weight: 800;
-  text-align: left;
-}
-
-.imp-voto-bt:active {
-  background: var(--qa, var(--ouro));
-  color: #2b0f54;
-}
-
 .imp-cel-cab, .imp-cel-linha {
   display: grid;
   grid-template-columns: 1.3fr 1fr 1fr;
@@ -5546,20 +5526,6 @@ body.criando {
 
 .imp-cel-pal.vazia {
   opacity: .4;
-}
-
-.imp-cel-contagem {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 14px;
-  justify-content: center;
-  margin-top: 10px;
-  font-size: 17px;
-  opacity: .9;
-}
-
-.imp-cel-contagem .eu {
-  font-weight: 900;
 }
 
 /* Quem Escreveu? (celular) */
@@ -10051,66 +10017,6 @@ body.criando {
 
 .imp-veredito.escapou .imp-frase {
   color: #ff9aa2;
-}
-
-.imp-votos {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  width: 100%;
-}
-
-.imp-votos.duas {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 6px 18px;
-}
-
-/* a lista de votos começa depois do Zé e do balão dele (canto esquerdo) */
-
-.tela-impostor.f-impostorResultado .imp-votos {
-  width: calc(100% - 390px);
-  margin-left: 390px;
-}
-
-.imp-voto {
-  display: grid;
-  grid-template-columns: auto 240px 1fr auto auto;
-  align-items: center;
-  gap: 14px;
-  background: rgba(0, 0, 0, .38);
-  border-radius: 20px;
-  padding: 2px 18px;
-  animation: surgir .35s ease-out backwards;
-}
-
-.imp-voto .imp-nome {
-  font-size: 30px;
-}
-
-.imp-barra {
-  position: relative;
-  height: 44px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, .14);
-  overflow: hidden;
-}
-
-.imp-barra i {
-  position: absolute;
-  inset: 0 auto 0 0;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--q2), var(--qa));
-  animation: barra-cresce .8s ease-out backwards;
-}
-
-.imp-barra b {
-  position: relative;
-  display: block;
-  padding: 0 20px;
-  line-height: 44px;
-  font-size: 30px;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, .5);
 }
 
 /* Quem Escreveu? (TV) */
@@ -15096,7 +15002,7 @@ body.com-folha {
 
 .sus-nome {
   flex: none;
-  width: 210px;
+  width: 180px;
   min-width: 0;
   line-height: 1.1;
 }
@@ -15238,10 +15144,6 @@ body.com-folha {
   letter-spacing: -.03em;
 }
 
-.sus.com-palavras .sus-nome {
-  width: 180px;
-}
-
 /* poucos suspeitos: tudo maior */
 
 .sus.folga {
@@ -15280,10 +15182,6 @@ body.com-folha {
 
 .sus.folga .sus-v > b {
   font-size: 33px;
-}
-
-.sus.folga:not(.com-palavras) .sus-nome {
-  width: 240px;
 }
 
 .sus .mini {
@@ -17005,6 +16903,21 @@ body.com-folha {
   opacity: .9;
 }
 
+@media (min-width: 380px) and (orientation: portrait) {
+  .sus-cn {
+    flex-basis: 97px;
+  }
+
+  .sus-cv {
+    -moz-column-gap: 2px;
+         column-gap: 2px;
+  }
+
+  .sus-cv > span {
+    width: 45px;
+  }
+}
+
 .sus-cel > p {
   margin: 1px 0 0;
   text-align: center;
@@ -18123,6 +18036,74 @@ body.com-folha {
   opacity: .85;
 }
 
+/* cinco ou seis suspeitos em celular baixo: cada um numa faixa fina, com o nome ao lado do rosto */
+
+@media (max-height: 700px) {
+  .sus-cel.justa {
+    gap: 4px;
+  }
+
+  .sus-cel.justa .sus-cj {
+    min-height: 38px;
+    padding-block: 1px;
+  }
+
+  .sus-cel.justa .sus-cj > .avatar {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
+  .sus-cel.justa .sus-cn {
+    flex-basis: 118px;
+  }
+
+  .sus-cel.justa .sus-cn > :is(b, i) {
+    display: inline-block;
+    max-width: 100%;
+    vertical-align: middle;
+    font-size: 14.5px;
+  }
+
+  .sus-cel.justa .sus-cn > i {
+    margin-left: 5px;
+    padding: 0 6px;
+    font-size: 11px;
+  }
+
+  .sus-cel.justa .sus-cn > b.longo {
+    max-width: 66px;
+    font-size: 12.5px;
+    white-space: nowrap;
+  }
+
+  .sus-cel.justa .sus-cp {
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .sus-cel.justa .sus-cv {
+    flex-wrap: nowrap;
+    gap: 5px;
+  }
+
+  .sus-cel.justa .sus-cv > span {
+    width: auto;
+    min-width: 0;
+    flex-direction: row;
+    gap: 3px;
+  }
+
+  .sus-cel.justa .sus-cv .avatar {
+    flex: none;
+    width: 27px !important;
+    height: 27px !important;
+  }
+
+  .sus-cel.justa .varios b {
+    display: none;
+  }
+}
+
 /* ------------------------------------------------------------ celular deitado ou baixinho */
 
 @media (orientation: portrait) and (max-height: 600px) {
@@ -18137,6 +18118,11 @@ body.com-folha {
 
   .rev-extra {
     -webkit-line-clamp: 2;
+  }
+
+  .no-palco .imp-quem-cel .ze-suspense {
+    width: 76px;
+    height: 74px;
   }
 
   .rostos .avatar {
@@ -18388,8 +18374,8 @@ body.com-folha {
   }
 
   .no-palco .imp-quem-cel .ze-suspense {
-    width: 70px;
-    height: 66px;
+    width: 56px;
+    height: 50px;
   }
 
   .no-palco .imp-quem-cel b {

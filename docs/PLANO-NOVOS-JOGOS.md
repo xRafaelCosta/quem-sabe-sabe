@@ -131,5 +131,5 @@ Tudo em `docs/ESPECIFICACAO.md`, "Palco no celular". Feito em cima das correçõ
 
 Em 24/12 o Rafa gostou das telas, menos do resultado do Impostor (os dois quadros). Refeito como lista de
 suspeitos, com quem votou em cada um (`Suspeitos` em `tv/enganar-tv.js`, `SuspeitosCel` em
-`celular/enganar.js`). Falta ele escolher: só os votos, votos e palavras (`COM_PALAVRAS`) ou como era antes.
+`celular/enganar.js`). Ele escolheu, por cartão, a versão com os votos e as palavras de cada suspeito.
 Ao criar uma rodada nova: dar a ela um formato em `quadroDaRevelacao` (core/vista.js) para a resposta acender no lugar.
