@@ -355,7 +355,8 @@ function Alternativas({ q, revelado }) {
   const m = partida.desempate ? null : partida.mini;
   // Às Cegas: primeiro só as alternativas (com texto); depois só as letras
   const cegas = m?.tipo === 'cegas' && !revelado ? m.etapa : null;
-  const escondidas = partida.fase === 'lendo' && cegas !== 'alternativas';
+  // pausado na hora de decorar: elas somem, senão dava para decorar com calma
+  const escondidas = (partida.fase === 'lendo' && cegas !== 'alternativas') || (cegas === 'alternativas' && Boolean(partida.pausa));
   const sumidas = partida.sumidas(Date.now());
   return html`<div class=${`alternativas ${escondidas ? 'escondidas' : ''} ${cegas === 'pergunta' ? 'sem-texto' : ''}`} aria-hidden=${escondidas ? 'true' : null}>
     ${q.alternativas.map((a, i) => html`<div class=${`alt ${revelado ? (i === q.correta ? 'certa' : 'errada') : ''} ${clicavel() && !sumidas.includes(i) ? 'clicavel' : ''} ${sumidas.includes(i) ? 'sumiu' : ''}`} style=${`--cor:${CORES_RESPOSTA[i]};--i:${i}`}
@@ -652,20 +653,21 @@ function FaixaMini({ q, revelado }) {
   if (partida.desempate) return null;
   const nome = (id) => partida.jogador(id)?.nome ?? '';
   const res = revelado ? partida.resultado : null;
+  const vale = (pts) => pontos(pts * (partida.rodada?.dobro ? 2 : 1)); // na última rodada tudo vale o dobro
   if (q.primeiroLeva) {
-    const valor = q.tipo === 'emoji' ? PONTOS.emojiRelampago : PONTOS.primeiroLeva;
+    const valor = vale(q.tipo === 'emoji' ? PONTOS.emojiRelampago : PONTOS.primeiroLeva);
     return html`<div class="faixa-mini">⚡ ${q.tipo === 'emoji' ? 'Emoji Relâmpago: ' : ''}Quem acertar primeiro leva ${valor}!${res?.primeiroLeva ? html` <b>${nome(res.primeiroLeva.vencedor) || 'Ninguém acertou'}</b>` : ''}</div>`;
   }
-  if (q.ouro && q.tipo === 'vf') return html`<div class="faixa-mini ouro">✨ Frase de Ouro: vale 500!</div>`;
+  if (q.ouro && q.tipo === 'vf') return html`<div class="faixa-mini ouro">✨ Frase de Ouro: vale ${vale(PONTOS.ouro)}!</div>`;
   const m = partida.mini;
   if (!m) return null;
   const rm = res?.mini;
   switch (m.tipo) {
-    case 'sumindo': return html`<div class="faixa-mini">👻 Sumindo: ${PONTOS.sumindo.join(' · ')}</div>`;
-    case 'relampago': return html`<div class="faixa-mini">⚡ Relâmpago: 5 segundos, vale ${PONTOS.relampago}</div>`;
+    case 'sumindo': return html`<div class="faixa-mini">👻 Sumindo: ${PONTOS.sumindo.map(vale).join(' · ')}</div>`;
+    case 'relampago': return html`<div class="faixa-mini">⚡ Relâmpago: 5 segundos, vale ${vale(PONTOS.relampago)}</div>`;
     case 'cegas': return html`<div class="faixa-mini">🙈 Às Cegas: ${m.etapa === 'alternativas' ? 'decore as respostas!' : 'lembra qual era qual?'}</div>`;
-    case 'equipes': return html`<div class="faixa-mini equipes">🤝 Todos ou Ninguém: ${m.equipes.map((eq, k) => html`${k ? html` <i>×</i> ` : ''}<span class=${`equipe e${k} ${rm ? (rm.equipes[k].acertou ? 'ok' : 'nao') : ''}`}>${k ? '🟠' : '🔵'} ${eq.map(nome).join(', ')}${rm?.equipes[k].acertou ? ` +${PONTOS.equipe}` : ''}</span>`)}</div>`;
-    case 'derruba': return html`<div class="faixa-mini">🎯 Derruba o Líder: <b>${nome(m.lider)}</b>${rm ? (rm.liderAcertou ? ' +250!' : ' errou!') : ''}</div>`;
+    case 'equipes': return html`<div class="faixa-mini equipes">🤝 Todos ou Ninguém: ${m.equipes.map((eq, k) => html`${k ? html` <i>×</i> ` : ''}<span class=${`equipe e${k} ${rm ? (rm.equipes[k].acertou ? 'ok' : 'nao') : ''}`}>${k ? '🟠' : '🔵'} ${eq.map(nome).join(', ')}${rm?.equipes[k].acertou ? ` +${vale(PONTOS.equipe)}` : ''}</span>`)}</div>`;
+    case 'derruba': return html`<div class="faixa-mini">🎯 Derruba o Líder: <b>${nome(m.lider)}</b>${rm ? (rm.liderAcertou ? ` +${vale(PONTOS.derruba)}!` : ' errou!') : ''}</div>`;
     case 'escudo': return html`<div class="faixa-mini">🛡️ Vale escudo${rm ? html`: <b>${nome(rm.ganhou) || 'ninguém ganhou'}</b>` : ''}</div>`;
     case 'dueloSurpresa': return html`<div class="faixa-mini">⚔️ Duelo Surpresa: <b>${nome(m.ids[0])}</b> × <b>${nome(m.ids[1])}</b>. ${rm ? (rm.vencedor ? html`Venceu <b>${nome(rm.vencedor)}</b>!` : 'Ninguém acertou!') : `Palpites: ${Object.keys(m.palpites).length}`}</div>`;
     case 'coringa': return html`<div class="faixa-mini">🃏 Tema escolhido por <b>${nome(m.quem)}</b>${m.tema ? `: ${TEMAS_TV[m.tema] ?? m.tema}` : ''}</div>`;
@@ -765,8 +767,12 @@ function TelaRelampago() {
   const resta = r.etapa === 'jogando' && r.t0 != null && r.tipo !== 'sinal' ? Math.max(0, r.t0 + d.jogarMs - agora) : null;
   const segundos = resta == null ? null : Math.ceil(resta / 1000);
   const fim = r.etapa === 'resultado';
+  // pausado, o que é para ver depressa some: senão dava para contar as bolinhas ou ler a cor com calma
+  const espiando = partida.pausa && (r.etapa === 'mostrando' || (r.tipo === 'tinta' && r.etapa === 'jogando'));
   let palco = null;
-  if (r.etapa === 'explicando') {
+  if (espiando) {
+    palco = null;
+  } else if (r.etapa === 'explicando') {
     palco = html`<div class="rel-explica"><div class="rel-icone">${info.icone}</div><p>${comoRelampago(r.tipo, d)}</p>
       ${r.tipo === 'segura' ? html`<div class="rel-numero">${d.alvoMs / 1000}</div>` : ''}</div>`;
   } else if (fim) {
@@ -775,12 +781,12 @@ function TelaRelampago() {
       ${r.tipo === 'segura' ? html`<div class="rel-certo">O tempo era <b>${textoSegundos(d.alvoMs)}</b>!</div>` : ''}
       ${r.tipo === 'tinta' ? html`<div class="rel-certo">A tinta era <b style=${`color:${corTinta(d.tinta).css}`}>${corTinta(d.tinta).nome.toLowerCase()}</b>!</div>` : ''}
       ${r.tipo === 'genius' ? html`<${SequenciaGenius} sequencia=${d.sequencia} />` : ''}
-      <div class="rel-ordem">${r.ordem.map((o, i) => {
+      <div class=${`rel-ordem ${r.ordem.length > 6 ? 'duas' : ''}`}>${r.ordem.map((o, i) => {
         const j = partida.jogador(o.id);
         const ganhou = r.ganhadores.includes(o.id);
         return html`<div class=${`rel-linha ${ganhou ? 'ganhou' : ''} ${o.fora ? 'fora' : ''}`} key=${o.id} style=${`animation-delay:${i * 0.12}s`}>
-          <${Avatar} id=${j.personagem} tamanho="76px" figura humor=${ganhou ? 'acertou' : o.fora ? 'errou' : null} />
-          <span class="rel-nome">${j.nome}</span>
+          <${Avatar} id=${j.personagem} tamanho=${r.ordem.length > 6 ? '50px' : '76px'} figura humor=${ganhou ? 'acertou' : o.fora ? 'errou' : null} />
+          <span class="rel-nome">${o.lugar ? `${o.lugar}º ` : ''}${j.nome}</span>
           <span class="rel-rotulo">${o.rotulo}</span>
           ${ganhou ? html`<b class="rel-mais">+${r.pontos}</b>` : ''}
         </div>`;
@@ -1340,7 +1346,7 @@ function Faixa() {
         ${revelado && u?.campeoes.includes(id) ? html`<i class="faixa-coroa">${COROA}</i>` : ''}
         <span class="[font-size:24px] tw-font-bold [max-width:calc(var(--tam,_104px)_+_28px)] tw-overflow-hidden tw-text-ellipsis tw-whitespace-nowrap">${j.nome}</span>
         ${partida.modo === 'aposta' && partida.apostas.has(id) ? html`<span class="[font-size:19px] tw-font-black [color:var(--qa,_var(--ouro))] tw-whitespace-nowrap">🪙 ${pontos(partida.apostas.get(id))}</span>` : ''}
-        ${revelado && r && !partida.desempate ? html`<span class=${`faixa-pts ${r.pontos < 0 ? 'perda' : ''}`}>${comSinal(r.pontos)}</span>` : ''}
+        ${revelado && r && !partida.desempate ? html`<span class=${`faixa-pts ${r.pontos < 0 ? 'perda' : ''}`}>${r.escudo ? '🛡️ ' : ''}${comSinal(r.pontos)}</span>` : ''}
         ${revelado && !caiu ? html`<${RespostaJogador} q=${partida.pergunta} r=${r} id=${id} />` : ''}
       </div>`;
     })}
@@ -1369,24 +1375,24 @@ function TelaRoubo() {
   const ladrao = partida.jogador(r.ladrao);
   return html`<div class=${`tela-roubo ${r.feito ? 'feito' : ''}`}>
     <${Cronometro} />
-    <h1 class="titulo">${r.feito ? 'Roubado!' : html`<b>${ladrao.nome}</b> vai roubar!`}</h1>
+    <h1 class="titulo">${r.escudo ? '🛡️ O escudo segurou!' : r.feito ? 'Roubado!' : html`<b>${ladrao.nome}</b> vai roubar!`}</h1>
     <div class="[flex:1] [width:100%] tw-flex tw-items-center tw-justify-center [gap:220px]">
       <div class="roubo-ladrao">
         <${Avatar} id=${ladrao.personagem} tamanho="230px" figura humor=${r.feito ? 'acertou' : null} />
         <span class="roubo-saco"><${IconeQuadro} q="ladrao" /></span>
         <span class="roubo-nome">${ladrao.nome}</span>
-        ${r.feito ? html`<span class="roubo-valor ganho">${comSinal(r.valor)}</span>` : ''}
+        ${r.feito && !r.escudo ? html`<span class="roubo-valor ganho">${comSinal(r.valor)}</span>` : ''}
       </div>
       <div class="tw-flex tw-flex-wrap [gap:30px_40px] [max-width:980px] tw-justify-center">
         ${r.alvos.map((id, k) => {
           const j = partida.jogador(id);
           const vitima = r.vitima === id;
           return html`<div class=${`roubo-alvo ${r.feito ? (vitima ? 'vitima' : 'salvo') : ''}`} key=${id} style=${defasagem(k)}>
-            <${Avatar} id=${j.personagem} tamanho="120px" figura humor=${vitima ? 'errou' : null} />
+            <${Avatar} id=${j.personagem} tamanho="120px" figura humor=${vitima ? (r.escudo ? 'acertou' : 'errou') : null} />
             <span class="roubo-nome">${j.nome}</span>
             ${partida.placarSecreto ? '' : html`<span class="[font-size:26px] tw-font-black [color:var(--ouro)]">${pontos(j.pontos)}</span>`}
-            ${vitima ? html`<span class="roubo-valor perda">${comSinal(-r.valor)}</span>` : ''}
-            ${vitima ? [0, 1, 2, 3, 4].map((i) => html`<i class="moeda" style=${`--m:${i}`}></i>`) : ''}
+            ${vitima ? (r.escudo ? html`<span class="roubo-valor ganho">🛡️</span>` : html`<span class="roubo-valor perda">${comSinal(-r.valor)}</span>`) : ''}
+            ${vitima && !r.escudo ? [0, 1, 2, 3, 4].map((i) => html`<i class="moeda" style=${`--m:${i}`}></i>`) : ''}
           </div>`;
         })}
       </div>
@@ -1745,6 +1751,7 @@ function CenaBalao({ b, dono, cheio, tensao, revelado, estourou, rb }) {
     ${dono ? html`<div class=${`dono-balao ${estourou ? 'perdeu' : ''}`} key=${`${b.dono}-${b.qIdx}`}>
         <${Avatar} id=${dono.personagem} tamanho="250px" figura humor=${revelado ? (estourou ? 'errou' : 'acertou') : null} />
         ${revelado && rb?.perda ? html`<b class="faixa-pts perda">${comSinal(-rb.perda)}</b>` : ''}
+        ${revelado && partida.resultado.porJogador[b.dono]?.escudo ? html`<b class="faixa-pts">🛡️ escudo!</b>` : ''}
         <span class="pd-nome">${dono.nome}</span>
         <small>${estourou ? 'estourou na mão!' : revelado ? 'escapou!' : 'está com o balão!'}</small>
       </div>` : ''}
@@ -2091,6 +2098,7 @@ export function iniciarEspelho(caixa, { id, responder }) {
   roteiro = { cena: { vinheta: { estado: 'fora', tipo: 'corte', quadro: 'lobby' }, sequencias: new Map() } };
   let montado = false;
   let vozTocada = null;
+  let vozNoAr = null;
   som.carregarManifesto();
   new ResizeObserver(() => { medirEscala(); redesenhar(); }).observe(caixa);
   return (estado) => {
@@ -2098,7 +2106,10 @@ export function iniciarEspelho(caixa, { id, responder }) {
     roteiro = { cena: desempacotar(estado.cena) };
     // a voz do Zé: só a fala nova (a que já estava no ar quando o espelho abriu não toca)
     const v = roteiro.cena.voz;
-    if (v && vozTocada !== null && v.k !== vozTocada && comVoz()) som.voz(v.chave, v.texto);
+    if (v && vozTocada !== null && v.k !== vozTocada) {
+      if (!v.chave && !v.texto) vozNoAr?.parar(); // a TV cortou a fala no meio
+      else if (comVoz()) vozNoAr = som.voz(v.chave, v.texto);
+    }
     if (v) vozTocada = v.k;
     else if (vozTocada === null) vozTocada = 0;
     codigo = estado.codigo ?? null;
@@ -2260,7 +2271,7 @@ function tratarAcao(id, m) {
     case 'desafiar': partida.desafiar(id, m.alvo); break;
     case 'votarX1': partida.votarX1(id, m.alvo); break;
     case 'codigoBoom': partida.definirCodigo(id, m.codigo); break;
-    case 'genius': partida.responderGenius(id, m.toques); break;
+    case 'genius': partida.responderGenius(id, m.toques, agora); break;
     case 'impostor': partida.responderImpostor(id, m.valor); break;
     case 'quemescreveu': partida.responderQE(id, m.valor); break;
     case 'cassino': partida.decidirCassino(id, m.valor); break;

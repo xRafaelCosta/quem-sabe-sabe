@@ -4,6 +4,34 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-24a',
+    titulo: 'Mini-games mais justos',
+    secoes: [
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Quem acertar primeiro leva: quem não teve tempo de responder não perde mais a sequência de acertos',
+          'Quantas Bolinhas?: se o tempo acabar com um número já digitado, ele vale como chute',
+          'Escudo: não se gasta mais com quem está com zero pontos, e a TV e o celular mostram quando ele segura uma perda',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Pausar no meio de um mini-game não tira mais o tempo de quem está jogando, e toque durante a pausa não conta',
+          'Na pausa, as bolinhas, a Cor da Tinta e as respostas do Às Cegas somem da tela, para ninguém contar ou decorar com calma',
+          'Segura o Tempo: encostar sem querer não gasta mais a sua vez, e quem começa no finalzinho consegue segurar até o fim',
+          'Sinal Verde: um toque bem na hora em que a tela vermelha aparece não queima mais a largada',
+          'Genius: se a conexão piscar no último toque, você não cai mais da rodada',
+          'Perguntas e apostas: se a conexão piscar na hora do toque, o celular manda a resposta de novo sozinho',
+          'Pular durante a explicação começa o jogo na hora, sem o Zé falando por cima',
+          'Com a sala cheia, o resultado dos mini-games aparece inteiro na TV, com o lugar de cada um',
+          'Na última rodada, as faixas dos mini-games já mostram os pontos em dobro',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-23m',
     titulo: 'O jogo inteiro no celular, e a partida não se perde mais',
     secoes: [

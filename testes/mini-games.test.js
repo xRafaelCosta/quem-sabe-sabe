@@ -196,3 +196,67 @@ test('Emoji Relâmpago: o primeiro acerto encerra e leva 500', () => {
   assert.equal(p.resultado.porJogador.b.pontos, PONTOS.emojiRelampago * 2);
   assert.equal(p.resultado.porJogador.a.pontos, 0);
 });
+
+test('Quem acertar primeiro leva: quem não teve tempo de responder mantém os acertos seguidos', () => {
+  const p = comMini('primeiroLeva');
+  for (const id of ['a', 'b', 'c', 'd']) p.jogador(id).sequencia = 4;
+  p.abrirRespostas(0);
+  p.responder('a', 0, 100); // errou
+  assert.equal(p.responder('b', 2, 200).fechou, true); // acertou primeiro: fecha para todos
+  assert.deepEqual(['a', 'b', 'c', 'd'].map((id) => p.jogador(id).sequencia), [0, 5, 4, 4]);
+  // ninguém acertou até o fim do tempo: aí, sim, todos perdem a sequência
+  const q = comMini('primeiroLeva');
+  for (const id of ['a', 'b', 'c', 'd']) q.jogador(id).sequencia = 4;
+  q.abrirRespostas(0);
+  q.responder('a', 0, 100);
+  q.fecharRespostas(20000);
+  assert.deepEqual(['a', 'b', 'c', 'd'].map((id) => q.jogador(id).sequencia), [0, 0, 0, 0]);
+});
+
+/** Pula as perguntas de múltipla (sem ninguém pontuar) até a rodada de `tipo`. */
+function ateARodada(p, tipo) {
+  for (let i = 0; i < 20 && !(p.fase === 'lendo' && p.modo === tipo) && p.fase !== 'apostando'; i += 1) {
+    if (p.fase === 'lendo') { p.abrirRespostas(500); p.fecharRespostas(600); } else p.avancar();
+  }
+  assert.equal(p.modo, tipo);
+}
+
+test('Escudo: não se gasta com quem está zerado e não tem o que perder', () => {
+  const p = comMini(null, ['a', 'b'], [{ tipo: 'multipla', perguntas: 1 }, { tipo: 'campainha', perguntas: 2 }]);
+  p.jogador('b').escudo = true;
+  ateARodada(p, 'campainha');
+  p.abrirRespostas(1000);
+  assert.ok(p.apertar('b', 1100).ok);
+  p.responder('b', 0, 1200);
+  assert.equal(p.jogador('b').pontos, 0);
+  assert.equal(p.jogador('b').escudo, true, 'estava com zero: o escudo fica para quando fizer falta');
+  assert.equal(p.resultado.porJogador.b.escudo, false);
+});
+
+test('Escudo: quando segura uma perda, o celular fica sabendo', () => {
+  const p = comMini(null, ['a', 'b'], [{ tipo: 'multipla', perguntas: 1 }, { tipo: 'campainha', perguntas: 2 }], { b: 1000 });
+  p.jogador('b').escudo = true;
+  ateARodada(p, 'campainha');
+  p.abrirRespostas(1000);
+  p.apertar('b', 1100);
+  p.responder('b', 0, 1200);
+  assert.equal(p.jogador('b').pontos, 1000);
+  assert.equal(vistaCelular(p, 'b', 1300).resultado.escudo, true);
+  assert.equal(vistaCelular(p, 'a', 1300).resultado.escudo, false);
+});
+
+test('Escudo: o ladrão que ataca quem tem escudo sai de mãos vazias, e a tela diz por quê', () => {
+  const p = comMini(null, ['a', 'b'], [{ tipo: 'multipla', perguntas: 1 }, { tipo: 'ladrao', perguntas: 2 }], { b: 1000 });
+  p.jogador('b').escudo = true;
+  ateARodada(p, 'ladrao');
+  p.abrirRespostas(1000);
+  p.responder('a', 2, 1100);
+  p.responder('b', 0, 1200);
+  p.avancar();
+  assert.equal(p.fase, 'roubando');
+  p.abrirRoubo(2000);
+  assert.ok(p.roubar('a', 0).ok);
+  assert.equal(p.jogador('b').pontos, 1000);
+  const r = vistaCelular(p, 'b', 2100).roubo;
+  assert.deepEqual([r.escudo, r.souVitima, r.valor], [true, true, 0]);
+});
