@@ -283,5 +283,233 @@
    "1969",
    "1990"
   ]
+ },
+ {
+  "id": "or-tecnologia-016",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "enunciado": "Da empresa mais antiga para a mais recente, pela fundação.",
+  "itens": [
+   "Intel",
+   "Microsoft",
+   "Nvidia",
+   "SpaceX"
+  ],
+  "valores": [
+   "1968",
+   "1975",
+   "1993",
+   "2002"
+  ]
+ },
+ {
+  "id": "or-tecnologia-017",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "enunciado": "Da empresa mais antiga para a mais recente, pela fundação.",
+  "itens": [
+   "IBM",
+   "HP",
+   "Dell",
+   "Xiaomi"
+  ],
+  "valores": [
+   "1911",
+   "1939",
+   "1984",
+   "2010"
+  ]
+ },
+ {
+  "id": "or-tecnologia-018",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "enunciado": "Da empresa mais antiga para a mais recente, pela fundação.",
+  "itens": [
+   "Nokia",
+   "Nintendo",
+   "Samsung",
+   "Sony"
+  ],
+  "valores": [
+   "1865",
+   "1889",
+   "1938",
+   "1946"
+  ]
+ },
+ {
+  "id": "or-tecnologia-019",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "ICQ",
+   "MSN Messenger",
+   "Orkut",
+   "WhatsApp"
+  ],
+  "valores": [
+   "1996",
+   "1999",
+   "2004",
+   "2009"
+  ]
+ },
+ {
+  "id": "or-tecnologia-020",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "LinkedIn",
+   "Twitter",
+   "Snapchat",
+   "TikTok"
+  ],
+  "valores": [
+   "2003",
+   "2006",
+   "2011",
+   "2016"
+  ]
+ },
+ {
+  "id": "or-tecnologia-021",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "enunciado": "Do serviço mais antigo para o mais recente, pela estreia.",
+  "itens": [
+   "YouTube",
+   "Spotify",
+   "Netflix no Brasil",
+   "Disney+"
+  ],
+  "valores": [
+   "2005",
+   "2008",
+   "2011",
+   "2019"
+  ]
+ },
+ {
+  "id": "or-tecnologia-022",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "facil",
+  "enunciado": "Do iPhone mais antigo para o mais recente.",
+  "itens": [
+   "iPhone 3G",
+   "iPhone 5",
+   "iPhone X",
+   "iPhone 15"
+  ],
+  "valores": [
+   "2008",
+   "2012",
+   "2017",
+   "2023"
+  ]
+ },
+ {
+  "id": "or-tecnologia-023",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Fita cassete",
+   "Disquete",
+   "CD",
+   "Pen drive"
+  ],
+  "valores": [
+   "1963",
+   "1971",
+   "1982",
+   "2000"
+  ]
+ },
+ {
+  "id": "or-tecnologia-024",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Disco de vinil LP",
+   "Fita VHS",
+   "DVD",
+   "Blu-ray"
+  ],
+  "valores": [
+   "1948",
+   "1976",
+   "1996",
+   "2006"
+  ]
+ },
+ {
+  "id": "or-tecnologia-025",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Primeira ligação de um celular",
+   "Primeira mensagem SMS",
+   "Primeiro BlackBerry",
+   "Primeiro celular com Android"
+  ],
+  "valores": [
+   "1973",
+   "1992",
+   "1999",
+   "2008"
+  ]
+ },
+ {
+  "id": "or-tecnologia-026",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "dificil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Computador IBM PC",
+   "Windows 1.0",
+   "Linux",
+   "Ubuntu"
+  ],
+  "valores": [
+   "1981",
+   "1985",
+   "1991",
+   "2004"
+  ]
+ },
+ {
+  "id": "or-tecnologia-027",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "enunciado": "Do programa mais antigo para o mais recente.",
+  "itens": [
+   "Microsoft Word",
+   "PowerPoint",
+   "Photoshop",
+   "Google Docs"
+  ],
+  "valores": [
+   "1983",
+   "1987",
+   "1990",
+   "2006"
+  ]
  }
 ]

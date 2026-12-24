@@ -13,5 +13,13 @@
  {"id": "rb-musica-012", "tipo": "rabisco", "categoria": "musica", "dificuldade": "facil", "palavra": "Violão", "aceitas": []},
  {"id": "rb-musica-013", "tipo": "rabisco", "categoria": "musica", "dificuldade": "dificil", "palavra": "Serenata", "aceitas": []},
  {"id": "rb-musica-014", "tipo": "rabisco", "categoria": "musica", "dificuldade": "facil", "palavra": "Flauta", "aceitas": []},
- {"id": "rb-musica-015", "tipo": "rabisco", "categoria": "musica", "dificuldade": "dificil", "palavra": "Coro", "aceitas": ["coral"]}
+ {"id": "rb-musica-015", "tipo": "rabisco", "categoria": "musica", "dificuldade": "dificil", "palavra": "Coro", "aceitas": ["coral"]},
+ {"id": "rb-musica-016", "tipo": "rabisco", "categoria": "musica", "dificuldade": "facil", "palavra": "Pandeiro", "aceitas": []},
+ {"id": "rb-musica-017", "tipo": "rabisco", "categoria": "musica", "dificuldade": "facil", "palavra": "Berimbau", "aceitas": []},
+ {"id": "rb-musica-018", "tipo": "rabisco", "categoria": "musica", "dificuldade": "media", "palavra": "Saxofone", "aceitas": ["sax"]},
+ {"id": "rb-musica-019", "tipo": "rabisco", "categoria": "musica", "dificuldade": "facil", "palavra": "Chocalho", "aceitas": []},
+ {"id": "rb-musica-020", "tipo": "rabisco", "categoria": "musica", "dificuldade": "media", "palavra": "Disco de vinil", "aceitas": ["disco", "vinil"]},
+ {"id": "rb-musica-021", "tipo": "rabisco", "categoria": "musica", "dificuldade": "facil", "palavra": "Nota musical", "aceitas": ["nota"]},
+ {"id": "rb-musica-022", "tipo": "rabisco", "categoria": "musica", "dificuldade": "media", "palavra": "Karaokê", "aceitas": []},
+ {"id": "rb-musica-023", "tipo": "rabisco", "categoria": "musica", "dificuldade": "media", "palavra": "Banda de rock", "aceitas": ["banda"]}
 ]

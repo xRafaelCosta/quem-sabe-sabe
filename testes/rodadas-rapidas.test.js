@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { Partida } from '../site/js/core/partida.js';
 import { criarRng } from '../site/js/core/aleatorio.js';
 import { vistaCelular } from '../site/js/core/vista.js';
-import { paresAntesDepois } from '../site/js/core/selecao.js';
+import { montarRodadas, paresAntesDepois } from '../site/js/core/selecao.js';
 import { textoValor, textoAnos } from '../site/js/core/leitura.js';
 
 const DIFS = ['facil', 'media', 'dificil'];
@@ -126,6 +126,27 @@ test('Antes ou Depois: pares só de linha do tempo, com 5 anos ou mais de distâ
   assert.ok(pares.every((q) => q.origem !== 'or-gerais-tamanho'), 'Ordenar que não é linha do tempo fica de fora');
   assert.ok(pares.every((q) => Math.abs(q.anos[1] - q.anos[0]) >= 5), '1900 x 1903 fica de fora');
   assert.equal(pares.length, 8 * 5);
+});
+
+test('Antes ou Depois: a mesma linha do tempo só volta depois que todas saíram', () => {
+  const b = banco();
+  const historico = new Set();
+  const origem = (id) => /^ad-(.+)-\d\d$/.exec(id)[1];
+  const rodada = (semente) => {
+    const config = { categorias: ['gerais'], rodadas: [{ tipo: 'antesdepois', perguntas: 4 }], miniGames: false };
+    const { usadas } = montarRodadas(config, b, historico, criarRng(semente), 4);
+    const origens = usadas.filter((id) => id.startsWith('ad-')).map(origem);
+    usadas.forEach((id) => { historico.delete(id); historico.add(id); });
+    return origens;
+  };
+  for (let semente = 1; semente <= 20; semente += 1) {
+    historico.clear();
+    const primeira = rodada(semente);
+    const segunda = rodada(semente + 100);
+    assert.equal(new Set([...primeira, ...segunda]).size, 8, 'as 8 linhas do tempo saem antes de repetir');
+    const terceira = rodada(semente + 200);
+    assert.ok(terceira.filter((o) => primeira.includes(o)).length >= 3, 'depois voltam as que saíram há mais tempo');
+  }
 });
 
 test('Antes ou Depois: relâmpago com sequência multiplicando, como o V ou F', () => {

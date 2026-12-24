@@ -229,5 +229,78 @@
    "a queda de jerico",
    "queda das muralhas de jerico"
   ]
+ },
+ {
+  "id": "em-biblia-018",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "emojis": "👑⚖️👶",
+  "dica": "Personagem",
+  "resposta": "Rei Salomão",
+  "aceitas": [
+   "salomao"
+  ]
+ },
+ {
+  "id": "em-biblia-019",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "facil",
+  "emojis": "👼💬👩",
+  "dica": "Personagem",
+  "resposta": "Anjo Gabriel",
+  "aceitas": [
+   "gabriel",
+   "o anjo gabriel"
+  ]
+ },
+ {
+  "id": "em-biblia-020",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "emojis": "🌳👨👀",
+  "dica": "Personagem",
+  "resposta": "Zaqueu",
+  "aceitas": []
+ },
+ {
+  "id": "em-biblia-021",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "emojis": "🐟💰🌊👨",
+  "dica": "Personagem",
+  "resposta": "Pedro",
+  "aceitas": [
+   "sao pedro",
+   "simao pedro",
+   "pedro o pescador"
+  ]
+ },
+ {
+  "id": "em-biblia-022",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "emojis": "👨🐖🏠🤗",
+  "dica": "Personagem",
+  "resposta": "O filho pródigo",
+  "aceitas": [
+   "filho prodigo"
+  ]
+ },
+ {
+  "id": "em-biblia-023",
+  "tipo": "emoji",
+  "categoria": "biblia",
+  "dificuldade": "media",
+  "emojis": "💋💰🌳",
+  "dica": "Personagem",
+  "resposta": "Judas",
+  "aceitas": [
+   "judas iscariotes"
+  ]
  }
 ]

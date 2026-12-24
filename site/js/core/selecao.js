@@ -154,26 +154,55 @@ export function paresAntesDepois(banco) {
   return pares;
 }
 
-/** Sorteia n pares (um por pergunta de origem, se der) e embaralha a ordem de cada dupla. */
+/**
+ * Linhas do tempo que já apareceram, na ordem em que saíram (a mais recente por último).
+ * O histórico guarda os pares (`ad-<origem>-ij`), e cada linha do tempo rende até 6 deles.
+ */
+function origensVistas(...listasDeIds) {
+  const vistas = new Set();
+  for (const id of listasDeIds.flatMap((ids) => [...ids])) {
+    const origem = /^ad-(.+)-\d\d$/.exec(id)?.[1];
+    if (origem) { vistas.delete(origem); vistas.add(origem); }
+  }
+  return vistas;
+}
+
+/**
+ * Sorteia n pares (um por pergunta de origem, se der) e embaralha a ordem de cada dupla.
+ * Primeiro saem as linhas do tempo que nunca apareceram; depois, as que apareceram há mais
+ * tempo. Assim os mesmos quatro itens não voltam logo na rodada seguinte, em outra dupla.
+ */
 function escolherAntesDepois(n, pares, categorias, historico, usadasAgora, rng) {
+  const vistas = origensVistas(historico, usadasAgora);
   const origens = new Set();
   const escolhidos = [];
-  const livres = () => pares.filter((q) => !usadasAgora.has(q.id));
+  const noTema = (q) => categorias.has(temaDe(q.categoria));
   const filtros = [
-    (q) => categorias.has(temaDe(q.categoria)) && !historico.has(q.id) && !origens.has(q.origem),
+    (q) => noTema(q) && !historico.has(q.id) && !origens.has(q.origem),
     (q) => !historico.has(q.id) && !origens.has(q.origem),
     (q) => !origens.has(q.origem),
     () => true,
   ];
   while (escolhidos.length < n) {
-    const pool = filtros.map((f) => livres().filter(f)).find((t) => t.length);
+    const livres = pares.filter((q) => !usadasAgora.has(q.id));
+    const pool = filtros.map((f) => livres.filter(f)).find((t) => t.length);
     if (!pool) break;
-    const q = sortear(pool, rng);
+    const novas = pool.filter((q) => !vistas.has(q.origem));
+    const q = sortear(novas.length ? novas : daLinhaMaisAntiga(pool, vistas), rng);
     usadasAgora.add(q.id);
     origens.add(q.origem);
+    vistas.delete(q.origem);
+    vistas.add(q.origem);
     escolhidos.push(rng() < 0.5 ? q : { ...q, opcoes: [q.opcoes[1], q.opcoes[0]], anos: [q.anos[1], q.anos[0]], correta: 1 });
   }
   return escolhidos;
+}
+
+/** Os pares das linhas do tempo que apareceram há mais tempo. */
+function daLinhaMaisAntiga(pares, vistas) {
+  const linhas = [...new Set(pares.map((q) => q.origem))].map((id) => ({ id }));
+  const antigas = new Set(maisAntigas(linhas, vistas).map((l) => l.id));
+  return pares.filter((q) => antigas.has(q.origem));
 }
 
 /**

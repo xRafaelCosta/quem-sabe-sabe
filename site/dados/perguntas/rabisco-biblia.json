@@ -13,5 +13,10 @@
  {"id": "rb-biblia-012", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "facil", "palavra": "Harpa", "aceitas": []},
  {"id": "rb-biblia-013", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "facil", "palavra": "Estrela de Belém", "aceitas": ["estrela guia", "estrela de belem"]},
  {"id": "rb-biblia-014", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "media", "palavra": "Escada de Jacó", "aceitas": []},
- {"id": "rb-biblia-015", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "facil", "palavra": "Arca de Noé", "aceitas": ["arca", "arca de noe"]}
+ {"id": "rb-biblia-015", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "facil", "palavra": "Arca de Noé", "aceitas": ["arca", "arca de noe"]},
+ {"id": "rb-biblia-016", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "facil", "palavra": "Jonas e a baleia", "aceitas": ["jonas", "baleia"]},
+ {"id": "rb-biblia-017", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "media", "palavra": "Davi e Golias", "aceitas": []},
+ {"id": "rb-biblia-018", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "media", "palavra": "Tábuas da lei", "aceitas": ["dez mandamentos"]},
+ {"id": "rb-biblia-019", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "facil", "palavra": "Os três reis magos", "aceitas": ["reis magos", "tres reis magos"]},
+ {"id": "rb-biblia-020", "tipo": "rabisco", "categoria": "biblia", "dificuldade": "media", "palavra": "Torre de Babel", "aceitas": []}
 ]

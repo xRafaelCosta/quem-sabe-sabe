@@ -23,5 +23,19 @@
  {"id": "rb-esportes-022", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "dificil", "palavra": "Torcida", "aceitas": ["torcedor"]},
  {"id": "rb-esportes-023", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "facil", "palavra": "Patins", "aceitas": []},
  {"id": "rb-esportes-024", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Mergulho", "aceitas": ["mergulhar"]},
- {"id": "rb-esportes-025", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "facil", "palavra": "Basquete", "aceitas": ["basquetebol"]}
+ {"id": "rb-esportes-025", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "facil", "palavra": "Basquete", "aceitas": ["basquetebol"]},
+ {"id": "rb-esportes-026", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "facil", "palavra": "Tênis", "aceitas": []},
+ {"id": "rb-esportes-027", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "facil", "palavra": "Boxe", "aceitas": ["luta"]},
+ {"id": "rb-esportes-028", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "facil", "palavra": "Corrida", "aceitas": ["correr"]},
+ {"id": "rb-esportes-029", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Trampolim", "aceitas": []},
+ {"id": "rb-esportes-030", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Cabo de guerra", "aceitas": ["cabo-de-guerra"]},
+ {"id": "rb-esportes-031", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Arco e flecha", "aceitas": []},
+ {"id": "rb-esportes-032", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Salto em altura", "aceitas": []},
+ {"id": "rb-esportes-033", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "facil", "palavra": "Bandeirinha", "aceitas": []},
+ {"id": "rb-esportes-034", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Goleiro", "aceitas": []},
+ {"id": "rb-esportes-035", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Pênalti", "aceitas": []},
+ {"id": "rb-esportes-036", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Paraquedas", "aceitas": []},
+ {"id": "rb-esportes-037", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Asa-delta", "aceitas": ["asa delta"]},
+ {"id": "rb-esportes-038", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "dificil", "palavra": "Impedimento", "aceitas": []},
+ {"id": "rb-esportes-039", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Maratona", "aceitas": []}
 ]

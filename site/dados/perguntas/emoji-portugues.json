@@ -607,5 +607,305 @@
    "gato por lebre",
    "vender gato por lebre"
   ]
+ },
+ {
+  "id": "em-portugues-051",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🐘🧠",
+  "dica": "Expressão",
+  "resposta": "Memória de elefante",
+  "aceitas": [
+   "ter memoria de elefante"
+  ]
+ },
+ {
+  "id": "em-portugues-052",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🐂🌳💤",
+  "dica": "Expressão",
+  "resposta": "Conversa para boi dormir",
+  "aceitas": [
+   "conversa pra boi dormir"
+  ]
+ },
+ {
+  "id": "em-portugues-053",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🦶🐇🍀",
+  "dica": "Expressão",
+  "resposta": "Pé de coelho",
+  "aceitas": []
+ },
+ {
+  "id": "em-portugues-054",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🌙🌎🧑🚀",
+  "dica": "Expressão",
+  "resposta": "Viver no mundo da lua",
+  "aceitas": [
+   "no mundo da lua",
+   "mundo da lua"
+  ]
+ },
+ {
+  "id": "em-portugues-055",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🍕🔚",
+  "dica": "Expressão",
+  "resposta": "Acabar em pizza",
+  "aceitas": [
+   "terminar em pizza",
+   "tudo acaba em pizza"
+  ]
+ },
+ {
+  "id": "em-portugues-056",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🔥👋",
+  "dica": "Expressão",
+  "resposta": "Botar a mão no fogo",
+  "aceitas": [
+   "colocar a mao no fogo",
+   "por a mao no fogo",
+   "mao no fogo"
+  ]
+ },
+ {
+  "id": "em-portugues-057",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "👂🧱",
+  "dica": "Ditado",
+  "resposta": "As paredes têm ouvidos",
+  "aceitas": [
+   "paredes tem ouvidos",
+   "parede tem ouvido"
+  ]
+ },
+ {
+  "id": "em-portugues-058",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🐍👅",
+  "dica": "Expressão",
+  "resposta": "Língua de cobra",
+  "aceitas": []
+ },
+ {
+  "id": "em-portugues-059",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "💰🍌",
+  "dica": "Expressão",
+  "resposta": "A preço de banana",
+  "aceitas": [
+   "preco de banana"
+  ]
+ },
+ {
+  "id": "em-portugues-060",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🐊😭",
+  "dica": "Expressão",
+  "resposta": "Lágrimas de crocodilo",
+  "aceitas": [
+   "lagrima de crocodilo",
+   "choro de crocodilo",
+   "lagrimas de jacare"
+  ]
+ },
+ {
+  "id": "em-portugues-061",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🦢🎶",
+  "dica": "Expressão",
+  "resposta": "Canto do cisne",
+  "aceitas": [
+   "o canto do cisne"
+  ]
+ },
+ {
+  "id": "em-portugues-062",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🔍🧵🌾",
+  "dica": "Expressão",
+  "resposta": "Procurar agulha no palheiro",
+  "aceitas": [
+   "agulha no palheiro",
+   "achar agulha no palheiro"
+  ]
+ },
+ {
+  "id": "em-portugues-063",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "☁️🏰",
+  "dica": "Expressão",
+  "resposta": "Construir castelos no ar",
+  "aceitas": [
+   "castelo no ar",
+   "castelos no ar",
+   "castelo nas nuvens"
+  ]
+ },
+ {
+  "id": "em-portugues-064",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🐟🚫💧",
+  "dica": "Expressão",
+  "resposta": "Peixe fora d'água",
+  "aceitas": [
+   "peixe fora da agua",
+   "como um peixe fora d'agua"
+  ]
+ },
+ {
+  "id": "em-portugues-065",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🐑🐑🐑💤",
+  "dica": "Expressão",
+  "resposta": "Contar carneirinhos",
+  "aceitas": [
+   "contar ovelhas",
+   "contar carneiros"
+  ]
+ },
+ {
+  "id": "em-portugues-066",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🐺🐑👕",
+  "dica": "Expressão",
+  "resposta": "Lobo em pele de cordeiro",
+  "aceitas": [
+   "lobo em pele de ovelha"
+  ]
+ },
+ {
+  "id": "em-portugues-067",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "💣⏰",
+  "dica": "Expressão",
+  "resposta": "Bomba-relógio",
+  "aceitas": []
+ },
+ {
+  "id": "em-portugues-068",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🐌🏃",
+  "dica": "Expressão",
+  "resposta": "A passo de tartaruga",
+  "aceitas": [
+   "passo de tartaruga",
+   "devagar como lesma",
+   "passo de lesma"
+  ]
+ },
+ {
+  "id": "em-portugues-069",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🐔🥚🥇",
+  "dica": "Expressão",
+  "resposta": "Galinha dos ovos de ouro",
+  "aceitas": [
+   "a galinha dos ovos de ouro"
+  ]
+ },
+ {
+  "id": "em-portugues-070",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🔥⛽",
+  "dica": "Expressão",
+  "resposta": "Jogar gasolina no fogo",
+  "aceitas": [
+   "botar lenha na fogueira",
+   "por lenha na fogueira",
+   "colocar lenha na fogueira"
+  ]
+ },
+ {
+  "id": "em-portugues-071",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🎩🐇",
+  "dica": "Expressão",
+  "resposta": "Tirar um coelho da cartola",
+  "aceitas": [
+   "tirar coelho da cartola",
+   "coelho da cartola"
+  ]
+ },
+ {
+  "id": "em-portugues-072",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🍒🎂",
+  "dica": "Expressão",
+  "resposta": "A cereja do bolo",
+  "aceitas": [
+   "cereja do bolo"
+  ]
+ },
+ {
+  "id": "em-portugues-073",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "emojis": "🧊⛰️👇",
+  "dica": "Expressão",
+  "resposta": "A ponta do iceberg",
+  "aceitas": [
+   "ponta do iceberg"
+  ]
+ },
+ {
+  "id": "em-portugues-074",
+  "tipo": "emoji",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "emojis": "🌈💰",
+  "dica": "Expressão",
+  "resposta": "Pote de ouro no fim do arco-íris",
+  "aceitas": [
+   "pote de ouro",
+   "ouro no fim do arco-iris"
+  ]
  }
 ]

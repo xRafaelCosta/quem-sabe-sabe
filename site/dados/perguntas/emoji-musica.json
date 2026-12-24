@@ -301,5 +301,201 @@
    "bohemian rapsody",
    "rapsodia boemia"
   ]
+ },
+ {
+  "id": "em-musica-026",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "🏠🚫🧱😂",
+  "dica": "Música",
+  "resposta": "A Casa",
+  "aceitas": [
+   "a casa muito engracada",
+   "casa muito engracada"
+  ]
+ },
+ {
+  "id": "em-musica-027",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "emojis": "🐘🐘🕸️",
+  "dica": "Música",
+  "resposta": "Um Elefante Incomoda Muita Gente",
+  "aceitas": [
+   "elefante incomoda muita gente"
+  ]
+ },
+ {
+  "id": "em-musica-028",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "emojis": "🚣🐟🌊⛵",
+  "dica": "Música",
+  "resposta": "A Canoa Virou",
+  "aceitas": [
+   "canoa virou"
+  ]
+ },
+ {
+  "id": "em-musica-029",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "emojis": "🕷️🌧️☀️🧱",
+  "dica": "Música",
+  "resposta": "A Dona Aranha",
+  "aceitas": [
+   "dona aranha"
+  ]
+ },
+ {
+  "id": "em-musica-030",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "emojis": "🚌🎶🔄",
+  "dica": "Música",
+  "resposta": "A Roda do Ônibus",
+  "aceitas": [
+   "roda do onibus"
+  ]
+ },
+ {
+  "id": "em-musica-031",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "emojis": "🐥🟡✋",
+  "dica": "Música",
+  "resposta": "Meu Pintinho Amarelinho",
+  "aceitas": [
+   "pintinho amarelinho"
+  ]
+ },
+ {
+  "id": "em-musica-032",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "emojis": "🌹⚔️🌷",
+  "dica": "Música",
+  "resposta": "O Cravo Brigou com a Rosa",
+  "aceitas": [
+   "cravo e a rosa",
+   "o cravo e a rosa"
+  ]
+ },
+ {
+  "id": "em-musica-033",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "💍💍👩💃",
+  "dica": "Música",
+  "resposta": "Single Ladies",
+  "aceitas": [
+   "single ladies beyonce"
+  ]
+ },
+ {
+  "id": "em-musica-034",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "☂️🌧️🎤",
+  "dica": "Música",
+  "resposta": "Umbrella",
+  "aceitas": []
+ },
+ {
+  "id": "em-musica-035",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "🐴🕺😎🎶",
+  "dica": "Música",
+  "resposta": "Gangnam Style",
+  "aceitas": [
+   "gangnan style"
+  ]
+ },
+ {
+  "id": "em-musica-036",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "💎💎☁️",
+  "dica": "Música",
+  "resposta": "Lucy in the Sky with Diamonds",
+  "aceitas": [
+   "lucy in the sky"
+  ]
+ },
+ {
+  "id": "em-musica-037",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "🎆🎇🎤👩",
+  "dica": "Música",
+  "resposta": "Firework",
+  "aceitas": [
+   "fireworks"
+  ]
+ },
+ {
+  "id": "em-musica-038",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "emojis": "🏨🌴🎸",
+  "dica": "Música",
+  "resposta": "Hotel California",
+  "aceitas": []
+ },
+ {
+  "id": "em-musica-039",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "dificil",
+  "emojis": "🟣🌧️",
+  "dica": "Música",
+  "resposta": "Purple Rain",
+  "aceitas": []
+ },
+ {
+  "id": "em-musica-040",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "🚀👨🎹",
+  "dica": "Música",
+  "resposta": "Rocket Man",
+  "aceitas": [
+   "rocketman"
+  ]
+ },
+ {
+  "id": "em-musica-041",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "⛵🧊💔🎤",
+  "dica": "Música",
+  "resposta": "My Heart Will Go On",
+  "aceitas": []
+ },
+ {
+  "id": "em-musica-042",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "facil",
+  "emojis": "🦈👶🎵",
+  "dica": "Música",
+  "resposta": "Baby Shark",
+  "aceitas": []
  }
 ]

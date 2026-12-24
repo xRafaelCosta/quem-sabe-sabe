@@ -568,5 +568,195 @@
    "1973",
    "2010"
   ]
+ },
+ {
+  "id": "or-mundo-031",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Da construção mais antiga para a mais recente.",
+  "itens": [
+   "Big Ben",
+   "Estátua da Liberdade",
+   "Ponte Golden Gate",
+   "Torre CN, em Toronto"
+  ],
+  "valores": [
+   "1859",
+   "1886",
+   "1937",
+   "1976"
+  ]
+ },
+ {
+  "id": "or-mundo-032",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Da construção mais antiga para a mais recente, pela inauguração.",
+  "itens": [
+   "Empire State",
+   "Space Needle, em Seattle",
+   "Torres Petronas",
+   "Burj Khalifa"
+  ],
+  "valores": [
+   "1931",
+   "1962",
+   "1999",
+   "2010"
+  ]
+ },
+ {
+  "id": "or-mundo-033",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Da construção mais antiga para a mais recente.",
+  "itens": [
+   "Canal de Suez",
+   "Canal do Panamá",
+   "Eurotúnel",
+   "Roda-gigante London Eye"
+  ],
+  "valores": [
+   "1869",
+   "1914",
+   "1994",
+   "2000"
+  ]
+ },
+ {
+  "id": "or-mundo-034",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Vasco da Gama chega à Índia",
+   "Fim da viagem de Magalhães",
+   "Chegada ao Polo Sul",
+   "Topo do Everest"
+  ],
+  "valores": [
+   "1498",
+   "1522",
+   "1911",
+   "1953"
+  ]
+ },
+ {
+  "id": "or-mundo-035",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Da independência mais antiga para a mais recente.",
+  "itens": [
+   "Estados Unidos",
+   "Haiti",
+   "Argentina",
+   "Índia"
+  ],
+  "valores": [
+   "1776",
+   "1804",
+   "1816",
+   "1947"
+  ]
+ },
+ {
+  "id": "or-mundo-036",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Da independência mais antiga para a mais recente.",
+  "itens": [
+   "Peru",
+   "Cuba",
+   "Angola",
+   "Timor-Leste"
+  ],
+  "valores": [
+   "1821",
+   "1902",
+   "1975",
+   "2002"
+  ]
+ },
+ {
+  "id": "or-mundo-037",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Do metrô mais antigo para o mais recente.",
+  "itens": [
+   "Metrô de Londres",
+   "Metrô de Paris",
+   "Metrô de Buenos Aires",
+   "Metrô de São Paulo"
+  ],
+  "valores": [
+   "1863",
+   "1900",
+   "1913",
+   "1974"
+  ]
+ },
+ {
+  "id": "or-mundo-038",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Da marca de carro mais antiga para a mais recente, pela fundação.",
+  "itens": [
+   "Ford",
+   "Chevrolet",
+   "Toyota",
+   "Hyundai"
+  ],
+  "valores": [
+   "1903",
+   "1911",
+   "1937",
+   "1967"
+  ]
+ },
+ {
+  "id": "or-mundo-039",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Da marca mais antiga para a mais recente, pela fundação.",
+  "itens": [
+   "Harley-Davidson",
+   "BMW",
+   "Honda",
+   "Lamborghini"
+  ],
+  "valores": [
+   "1903",
+   "1916",
+   "1948",
+   "1963"
+  ]
+ },
+ {
+  "id": "or-mundo-040",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Voo dos irmãos Wright",
+   "Primeiro voo a jato comercial",
+   "Voos comerciais do Concorde",
+   "Voos comerciais do Airbus A380"
+  ],
+  "valores": [
+   "1903",
+   "1952",
+   "1976",
+   "2007"
+  ]
  }
 ]

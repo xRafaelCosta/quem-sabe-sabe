@@ -283,5 +283,271 @@
       "1983",
       "1991"
     ]
+  },
+  {
+    "id": "or-musica-016",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Da música mais antiga para a mais recente.",
+    "itens": [
+      "Garota de Ipanema",
+      "Imagine",
+      "Like a Virgin",
+      "Shape of You"
+    ],
+    "valores": [
+      "1962",
+      "1971",
+      "1984",
+      "2017"
+    ]
+  },
+  {
+    "id": "or-musica-017",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Da música mais antiga para a mais recente.",
+    "itens": [
+      "Stairway to Heaven",
+      "Sweet Child o' Mine",
+      "Wonderwall",
+      "Rolling in the Deep"
+    ],
+    "valores": [
+      "1971",
+      "1987",
+      "1995",
+      "2010"
+    ]
+  },
+  {
+    "id": "or-musica-018",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Da música mais antiga para a mais recente.",
+    "itens": [
+      "Every Breath You Take",
+      "Vogue",
+      "Baby One More Time",
+      "Bad Romance"
+    ],
+    "valores": [
+      "1983",
+      "1990",
+      "1998",
+      "2009"
+    ]
+  },
+  {
+    "id": "or-musica-019",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "facil",
+    "enunciado": "Da música mais antiga para a mais recente.",
+    "itens": [
+      "Crazy in Love",
+      "Umbrella",
+      "Gangnam Style",
+      "Despacito"
+    ],
+    "valores": [
+      "2003",
+      "2007",
+      "2012",
+      "2017"
+    ]
+  },
+  {
+    "id": "or-musica-020",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Da banda mais antiga para a mais recente, pela formação.",
+    "itens": [
+      "Black Sabbath",
+      "Iron Maiden",
+      "Metallica",
+      "Linkin Park"
+    ],
+    "valores": [
+      "1968",
+      "1975",
+      "1981",
+      "1996"
+    ]
+  },
+  {
+    "id": "or-musica-021",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Da banda mais antiga para a mais recente, pela formação.",
+    "itens": [
+      "Led Zeppelin",
+      "AC/DC",
+      "Guns N' Roses",
+      "Coldplay"
+    ],
+    "valores": [
+      "1968",
+      "1973",
+      "1985",
+      "1997"
+    ]
+  },
+  {
+    "id": "or-musica-022",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Da música brasileira mais antiga para a mais recente.",
+    "itens": [
+      "Aquarela do Brasil",
+      "Chega de Saudade",
+      "Detalhes",
+      "Evidências, com Chitãozinho"
+    ],
+    "valores": [
+      "1939",
+      "1958",
+      "1971",
+      "1990"
+    ]
+  },
+  {
+    "id": "or-musica-023",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Da música brasileira mais antiga para a mais recente.",
+    "itens": [
+      "Asa Branca",
+      "Construção",
+      "Pais e Filhos",
+      "Ai Se Eu Te Pego, do Michel Teló"
+    ],
+    "valores": [
+      "1947",
+      "1971",
+      "1989",
+      "2011"
+    ]
+  },
+  {
+    "id": "or-musica-024",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Da música brasileira mais antiga para a mais recente.",
+    "itens": [
+      "Tempo Perdido",
+      "Garota Nacional",
+      "Anna Júlia",
+      "Bang, da Anitta"
+    ],
+    "valores": [
+      "1986",
+      "1996",
+      "1999",
+      "2015"
+    ]
+  },
+  {
+    "id": "or-musica-025",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "dificil",
+    "enunciado": "Do mais antigo para o mais recente.",
+    "itens": [
+      "Saxofone",
+      "Guitarra Stratocaster",
+      "Sintetizador Moog",
+      "iPod"
+    ],
+    "valores": [
+      "1846",
+      "1954",
+      "1964",
+      "2001"
+    ]
+  },
+  {
+    "id": "or-musica-026",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Do álbum mais antigo para o mais recente.",
+    "itens": [
+      "Abbey Road, dos Beatles",
+      "Back in Black, do AC/DC",
+      "The Joshua Tree, do U2",
+      "21, da Adele"
+    ],
+    "valores": [
+      "1969",
+      "1980",
+      "1987",
+      "2011"
+    ]
+  },
+  {
+    "id": "or-musica-027",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "dificil",
+    "enunciado": "Do compositor mais antigo para o mais recente, pelo nascimento.",
+    "itens": [
+      "Bach",
+      "Mozart",
+      "Beethoven",
+      "Villa-Lobos"
+    ],
+    "valores": [
+      "1685",
+      "1756",
+      "1770",
+      "1887"
+    ]
+  },
+  {
+    "id": "or-musica-028",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Do grupo de k-pop mais antigo para o mais recente, pela estreia.",
+    "itens": [
+      "Girls' Generation",
+      "BTS",
+      "Blackpink",
+      "NewJeans"
+    ],
+    "valores": [
+      "2007",
+      "2013",
+      "2016",
+      "2022"
+    ]
+  },
+  {
+    "id": "or-musica-029",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "dificil",
+    "enunciado": "Da obra mais antiga para a mais recente.",
+    "itens": [
+      "As Quatro Estações, de Vivaldi",
+      "Nona Sinfonia de Beethoven",
+      "O Lago dos Cisnes",
+      "Bolero de Ravel"
+    ],
+    "valores": [
+      "1725",
+      "1824",
+      "1877",
+      "1928"
+    ]
   }
 ]

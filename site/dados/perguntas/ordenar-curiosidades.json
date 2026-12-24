@@ -283,5 +283,81 @@
    "26 letras",
    "33 letras"
   ]
+ },
+ {
+  "id": "or-curiosidades-016",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Da publicação mais antiga para a mais recente.",
+  "itens": [
+   "Revista National Geographic",
+   "Revista Time",
+   "Livro dos Recordes",
+   "Revista Veja"
+  ],
+  "valores": [
+   "1888",
+   "1923",
+   "1955",
+   "1968"
+  ]
+ },
+ {
+  "id": "or-curiosidades-017",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Cartão Diners Club",
+   "Caixa eletrônico",
+   "Código de barras no mercado",
+   "PayPal"
+  ],
+  "valores": [
+   "1950",
+   "1967",
+   "1974",
+   "1998"
+  ]
+ },
+ {
+  "id": "or-curiosidades-018",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "media",
+  "enunciado": "Da pintura mais antiga para a mais recente.",
+  "itens": [
+   "A Última Ceia, de Da Vinci",
+   "Moça com Brinco de Pérola",
+   "A Noite Estrelada",
+   "Abaporu"
+  ],
+  "valores": [
+   "1498",
+   "1665",
+   "1889",
+   "1928"
+  ]
+ },
+ {
+  "id": "or-curiosidades-019",
+  "tipo": "ordenar",
+  "categoria": "curiosidades",
+  "dificuldade": "dificil",
+  "enunciado": "Da obra de arte mais antiga para a mais recente.",
+  "itens": [
+   "Davi, de Michelangelo",
+   "O Grito",
+   "O Beijo, de Klimt",
+   "Guernica"
+  ],
+  "valores": [
+   "1504",
+   "1893",
+   "1908",
+   "1937"
+  ]
  }
 ]

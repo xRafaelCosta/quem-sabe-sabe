@@ -283,5 +283,271 @@
    "1992",
    "2016"
   ]
+ },
+ {
+  "id": "or-cultura-pop-016",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Do filme mais antigo para o mais recente.",
+  "itens": [
+   "E o Vento Levou",
+   "Psicose",
+   "O Poderoso Chefão",
+   "Forrest Gump"
+  ],
+  "valores": [
+   "1939",
+   "1960",
+   "1972",
+   "1994"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-017",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Do filme mais antigo para o mais recente.",
+  "itens": [
+   "Rocky, um Lutador",
+   "Os Caça-Fantasmas",
+   "Ghost",
+   "Gladiador"
+  ],
+  "valores": [
+   "1976",
+   "1984",
+   "1990",
+   "2000"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-018",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Do filme mais antigo para o mais recente.",
+  "itens": [
+   "Grease",
+   "Dirty Dancing",
+   "Uma Linda Mulher",
+   "La La Land"
+  ],
+  "valores": [
+   "1978",
+   "1987",
+   "1990",
+   "2016"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-019",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Do musical mais antigo para o mais recente.",
+  "itens": [
+   "Cantando na Chuva",
+   "Mary Poppins",
+   "Moulin Rouge",
+   "Mamma Mia!"
+  ],
+  "valores": [
+   "1952",
+   "1964",
+   "2001",
+   "2008"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-020",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Do filme mais antigo para o mais recente.",
+  "itens": [
+   "Os Caçadores da Arca Perdida",
+   "Duro de Matar",
+   "Missão: Impossível",
+   "Velozes e Furiosos"
+  ],
+  "valores": [
+   "1981",
+   "1988",
+   "1996",
+   "2001"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-021",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Da série mais antiga para a mais recente, pela estreia.",
+  "itens": [
+   "I Love Lucy",
+   "Friends",
+   "Lost",
+   "Game of Thrones"
+  ],
+  "valores": [
+   "1951",
+   "1994",
+   "2004",
+   "2011"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-022",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Da série mais antiga para a mais recente, pela estreia.",
+  "itens": [
+   "Os Simpsons",
+   "Arquivo X",
+   "Grey's Anatomy",
+   "La Casa de Papel"
+  ],
+  "valores": [
+   "1989",
+   "1993",
+   "2005",
+   "2017"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-023",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Da série mais antiga para a mais recente, pela estreia.",
+  "itens": [
+   "Um Maluco no Pedaço",
+   "Eu, a Patroa e as Crianças",
+   "Breaking Bad",
+   "Round 6"
+  ],
+  "valores": [
+   "1990",
+   "2001",
+   "2008",
+   "2021"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-024",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Do prêmio mais antigo para o mais recente, pela primeira edição.",
+  "itens": [
+   "Prêmio Nobel",
+   "Oscar",
+   "Emmy",
+   "Grammy"
+  ],
+  "valores": [
+   "1901",
+   "1929",
+   "1949",
+   "1959"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-025",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Do programa de TV mais antigo para o mais recente.",
+  "itens": [
+   "Programa Silvio Santos",
+   "Globo Repórter",
+   "Domingão do Faustão",
+   "Big Brother Brasil"
+  ],
+  "valores": [
+   "1963",
+   "1973",
+   "1989",
+   "2002"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-026",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Da novela mais antiga para a mais recente.",
+  "itens": [
+   "Dancin' Days",
+   "Roque Santeiro",
+   "O Rei do Gado",
+   "Senhora do Destino"
+  ],
+  "valores": [
+   "1978",
+   "1985",
+   "1996",
+   "2004"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-027",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Da novela mais antiga para a mais recente.",
+  "itens": [
+   "Tieta",
+   "A Próxima Vítima",
+   "Chocolate com Pimenta",
+   "A Força do Querer"
+  ],
+  "valores": [
+   "1989",
+   "1995",
+   "2003",
+   "2017"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-028",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "dificil",
+  "enunciado": "Do filme brasileiro mais antigo para o mais recente.",
+  "itens": [
+   "O Pagador de Promessas",
+   "Carlota Joaquina",
+   "O Auto da Compadecida",
+   "Bacurau"
+  ],
+  "valores": [
+   "1962",
+   "1995",
+   "2000",
+   "2019"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-029",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Do filme brasileiro mais antigo para o mais recente.",
+  "itens": [
+   "Lisbela e o Prisioneiro",
+   "Se Eu Fosse Você",
+   "De Pernas pro Ar",
+   "Ainda Estou Aqui"
+  ],
+  "valores": [
+   "2003",
+   "2006",
+   "2010",
+   "2024"
+  ]
  }
 ]

@@ -222,5 +222,173 @@
   "aceitas": [
    "donkeykong"
   ]
+ },
+ {
+  "id": "em-jogos-019",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "emojis": "🌻🧟🏡",
+  "dica": "Jogo",
+  "resposta": "Plants vs. Zombies",
+  "aceitas": [
+   "plantas contra zumbis"
+  ]
+ },
+ {
+  "id": "em-jogos-020",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "👨🚀🔪🚀",
+  "dica": "Jogo",
+  "resposta": "Among Us",
+  "aceitas": [
+   "amongus"
+  ]
+ },
+ {
+  "id": "em-jogos-021",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "emojis": "🧱⬇️🎵",
+  "dica": "Jogo",
+  "resposta": "Tetris",
+  "aceitas": []
+ },
+ {
+  "id": "em-jogos-022",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🚗🔫🌆💵",
+  "dica": "Jogo",
+  "resposta": "GTA",
+  "aceitas": [
+   "grand theft auto",
+   "gta v",
+   "gta 5"
+  ]
+ },
+ {
+  "id": "em-jogos-023",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🐍🍎📱",
+  "dica": "Jogo",
+  "resposta": "Jogo da Cobrinha",
+  "aceitas": [
+   "cobrinha",
+   "snake",
+   "jogo da cobra"
+  ]
+ },
+ {
+  "id": "em-jogos-024",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "✊✋✌️",
+  "dica": "Jogo",
+  "resposta": "Pedra, Papel e Tesoura",
+  "aceitas": [
+   "joquempo",
+   "jokenpo",
+   "pedra papel tesoura"
+  ]
+ },
+ {
+  "id": "em-jogos-025",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🥚🏃🥄",
+  "dica": "Jogo",
+  "resposta": "Corrida do ovo na colher",
+  "aceitas": [
+   "ovo na colher",
+   "corrida do ovo"
+  ]
+ },
+ {
+  "id": "em-jogos-026",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🔤❓😵",
+  "dica": "Jogo",
+  "resposta": "Forca",
+  "aceitas": [
+   "jogo da forca"
+  ]
+ },
+ {
+  "id": "em-jogos-027",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "💃🪑🎶",
+  "dica": "Jogo",
+  "resposta": "Dança das cadeiras",
+  "aceitas": [
+   "danca da cadeira"
+  ]
+ },
+ {
+  "id": "em-jogos-028",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "emojis": "👑⚔️🃏📱",
+  "dica": "Jogo",
+  "resposta": "Clash Royale",
+  "aceitas": []
+ },
+ {
+  "id": "em-jogos-029",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🚢🌊💣🎯",
+  "dica": "Jogo",
+  "resposta": "Batalha Naval",
+  "aceitas": []
+ },
+ {
+  "id": "em-jogos-030",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🏃🖐️😝",
+  "dica": "Jogo",
+  "resposta": "Pega-pega",
+  "aceitas": [
+   "pique",
+   "pique pega"
+  ]
+ },
+ {
+  "id": "em-jogos-031",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🥔🔥⏰",
+  "dica": "Jogo",
+  "resposta": "Batata quente",
+  "aceitas": []
+ },
+ {
+  "id": "em-jogos-032",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "emojis": "🧠🃏🃏",
+  "dica": "Jogo",
+  "resposta": "Jogo da Memória",
+  "aceitas": [
+   "memoria"
+  ]
  }
 ]

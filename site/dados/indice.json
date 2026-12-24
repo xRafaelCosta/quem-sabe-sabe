@@ -1,9 +1,9 @@
 {
-  "total": 14661,
+  "total": 15860,
   "arquivos": [
     {
       "nome": "bomba-gerais.json",
-      "quantidade": 250
+      "quantidade": 433
     },
     {
       "nome": "cena-brasil.json",
@@ -19,35 +19,35 @@
     },
     {
       "nome": "ditado-portugues.json",
-      "quantidade": 200
+      "quantidade": 304
     },
     {
       "nome": "emoji-biblia.json",
-      "quantidade": 17
+      "quantidade": 23
     },
     {
       "nome": "emoji-comida.json",
-      "quantidade": 25
+      "quantidade": 45
     },
     {
       "nome": "emoji-cultura-pop.json",
-      "quantidade": 90
+      "quantidade": 147
     },
     {
       "nome": "emoji-jogos.json",
-      "quantidade": 18
+      "quantidade": 32
     },
     {
       "nome": "emoji-mundo.json",
-      "quantidade": 25
+      "quantidade": 40
     },
     {
       "nome": "emoji-musica.json",
-      "quantidade": 25
+      "quantidade": 42
     },
     {
       "nome": "emoji-portugues.json",
-      "quantidade": 50
+      "quantidade": 74
     },
     {
       "nome": "estimativa-animais.json",
@@ -135,11 +135,11 @@
     },
     {
       "nome": "local-brasil.json",
-      "quantidade": 141
+      "quantidade": 193
     },
     {
       "nome": "local-mundo.json",
-      "quantidade": 109
+      "quantidade": 185
     },
     {
       "nome": "logica-gerais.json",
@@ -151,7 +151,7 @@
     },
     {
       "nome": "maioria-gerais.json",
-      "quantidade": 250
+      "quantidade": 360
     },
     {
       "nome": "multipla-animais.json",
@@ -251,15 +251,15 @@
     },
     {
       "nome": "ordenar-brasil.json",
-      "quantidade": 30
+      "quantidade": 47
     },
     {
       "nome": "ordenar-ciencia.json",
-      "quantidade": 30
+      "quantidade": 38
     },
     {
       "nome": "ordenar-comida.json",
-      "quantidade": 15
+      "quantidade": 21
     },
     {
       "nome": "ordenar-corpo.json",
@@ -267,15 +267,15 @@
     },
     {
       "nome": "ordenar-cultura-pop.json",
-      "quantidade": 15
+      "quantidade": 29
     },
     {
       "nome": "ordenar-curiosidades.json",
-      "quantidade": 15
+      "quantidade": 19
     },
     {
       "nome": "ordenar-esportes.json",
-      "quantidade": 15
+      "quantidade": 28
     },
     {
       "nome": "ordenar-fitness.json",
@@ -287,39 +287,39 @@
     },
     {
       "nome": "ordenar-gerais.json",
-      "quantidade": 15
+      "quantidade": 18
     },
     {
       "nome": "ordenar-historia.json",
-      "quantidade": 15
+      "quantidade": 28
     },
     {
       "nome": "ordenar-infantil.json",
-      "quantidade": 15
+      "quantidade": 29
     },
     {
       "nome": "ordenar-jogos.json",
-      "quantidade": 15
+      "quantidade": 24
     },
     {
       "nome": "ordenar-mundo.json",
-      "quantidade": 30
+      "quantidade": 40
     },
     {
       "nome": "ordenar-musica.json",
-      "quantidade": 15
+      "quantidade": 29
     },
     {
       "nome": "ordenar-nerd.json",
-      "quantidade": 15
+      "quantidade": 24
     },
     {
       "nome": "ordenar-tecnologia.json",
-      "quantidade": 15
+      "quantidade": 27
     },
     {
       "nome": "pensou-gerais.json",
-      "quantidade": 250
+      "quantidade": 348
     },
     {
       "nome": "pistas-animais.json",
@@ -403,35 +403,35 @@
     },
     {
       "nome": "provavel-gerais.json",
-      "quantidade": 250
+      "quantidade": 360
     },
     {
       "nome": "rabisco-biblia.json",
-      "quantidade": 15
+      "quantidade": 20
     },
     {
       "nome": "rabisco-ciencia.json",
-      "quantidade": 60
+      "quantidade": 92
     },
     {
       "nome": "rabisco-comida.json",
-      "quantidade": 50
+      "quantidade": 71
     },
     {
       "nome": "rabisco-esportes.json",
-      "quantidade": 25
+      "quantidade": 39
     },
     {
       "nome": "rabisco-gerais.json",
-      "quantidade": 120
+      "quantidade": 196
     },
     {
       "nome": "rabisco-musica.json",
-      "quantidade": 15
+      "quantidade": 23
     },
     {
       "nome": "rabisco-tecnologia.json",
-      "quantidade": 15
+      "quantidade": 26
     },
     {
       "nome": "vf-animais.json",
