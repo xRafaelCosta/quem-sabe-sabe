@@ -4838,8 +4838,11 @@ body.criando {
 }
 
 .boom-fileira button {
-  font: 900 24px inherit;
-  padding: 10px 0;
+  font: inherit;
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 1.2;
+  padding: 7px 0;
   border-radius: 10px;
   border: 3px solid transparent;
   background: rgba(255,255,255,.16);
@@ -17581,6 +17584,43 @@ body.com-folha {
     line-height: 1.2;
   }
 
+  .no-palco .cel-rodada {
+    gap: 6px;
+  }
+
+  .no-palco .boom-cel {
+    gap: 5px;
+    padding: 0 2px 6px;
+  }
+
+  .no-palco .boom-meu {
+    padding: 2px 10px;
+  }
+
+  .no-palco .boom-meu .boom-cod-cel i {
+    width: 28px;
+    height: 30px;
+    font-size: 19px;
+  }
+
+  .no-palco .boom-fileira small {
+    margin-bottom: 1px;
+  }
+
+  .no-palco .boom-fileira div {
+    gap: 5px;
+  }
+
+  .no-palco .boom-fileira button {
+    padding: 3px 0;
+    font-size: 21px;
+  }
+
+  .no-palco .cel-rodada p {
+    font-size: 14.5px;
+    line-height: 1.25;
+  }
+
   .danca-linha .danca-cel {
     margin-top: 4px;
   }
@@ -17779,6 +17819,78 @@ body.com-folha {
     height: 30px !important;
   }
 
+  /* escrever e enviar na mesma linha: com o teclado aberto sobra pouca altura */
+
+  .no-palco .digitar {
+    flex-flow: row wrap;
+    gap: 8px;
+    margin-top: 4px;
+  }
+
+  .no-palco .digitar > :not(input, .botao) {
+    width: 100%;
+  }
+
+  .no-palco .digitar > input {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+    padding: 9px 14px;
+    font-size: 19px;
+  }
+
+  .no-palco .digitar > .botao {
+    flex: none;
+    width: auto;
+    padding: 8px 20px;
+    font-size: 18px;
+  }
+
+  .no-palco .digitar > :has(> input) {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+  }
+
+  .no-palco .digitar > :has(> input) > input {
+    padding: 5px 12px;
+    font-size: 24px;
+  }
+
+  .no-palco .digitar > textarea {
+    height: 68px;
+    padding: 8px 12px;
+  }
+
+  .no-palco .digitar > textarea ~ .botao {
+    margin-left: auto;
+  }
+
+  .no-palco .boom-cel {
+    gap: 5px;
+    padding: 0 2px 6px;
+  }
+
+  .no-palco .boom-fileira div {
+    grid-template-columns: repeat(10, 1fr);
+  }
+
+  .no-palco .boom-fileira button {
+    padding: 3px 0;
+    font-size: 21px;
+  }
+
+  .no-palco .suspense {
+    min-height: 0;
+    flex: none;
+    gap: 2px;
+    padding: 4px;
+  }
+
+  .no-palco .suspense .olho, .no-palco .suspense .ze-suspense {
+    max-height: 34dvh;
+  }
+
   /* foto à esquerda, respostas à direita */
 
   .tela-fixa .cel-corpo:has(> .cel-pergunta .foto-cel):has(> .botoes-resposta) {
@@ -17883,11 +17995,34 @@ body.com-folha {
   .pp ol {
     grid-auto-flow: column;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: repeat(calc((var(--linhas) + 1) / 2), minmax(30px, 40px));
+    grid-template-rows: repeat(calc(var(--linhas) / 2), minmax(30px, 38px));
   }
 
   .pp ol.duas {
     grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: repeat(calc(var(--linhas) / 2), minmax(30px, 36px));
+  }
+
+  .pp {
+    gap: 5px;
+  }
+
+  .no-palco .danca-linha .danca-cel {
+    margin: 6px 0 0 6px;
+  }
+
+  .no-palco .danca-linha .avatar {
+    width: 34px !important;
+    height: 34px !important;
+  }
+
+  .no-palco .danca-linha .botao-dancar {
+    padding: 5px 14px;
+    font-size: 18px;
+  }
+
+  .no-palco .danca-linha .botao-dancar small {
+    display: none;
   }
 }
 

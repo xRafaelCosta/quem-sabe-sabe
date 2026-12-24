@@ -828,7 +828,7 @@ body.criando { overflow: hidden; }
 .boom-cod-cel i.vermelho { background: #ef476f; color: #fff; }
 .boom-fileira small { display: block; text-align: left; font-weight: 800; margin-bottom: 4px; }
 .boom-fileira div { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
-.boom-fileira button { font: 900 24px inherit; padding: 10px 0; border-radius: 10px; border: 3px solid transparent; background: rgba(255,255,255,.16); color: #fff; }
+.boom-fileira button { font: inherit; font-weight: 900; font-size: 24px; line-height: 1.2; padding: 7px 0; border-radius: 10px; border: 3px solid transparent; background: rgba(255,255,255,.16); color: #fff; }
 .boom-fileira button.verde { background: #06d6a0; color: #053; }
 .boom-fileira button.vermelho { background: rgba(239,71,111,.3); color: rgba(255,255,255,.5); text-decoration: line-through; }
 .boom-fileira button.marcado { border-color: var(--ouro, #ffd23f); transform: scale(1.08); box-shadow: 0 0 12px var(--ouro, #ffd23f); text-decoration: none; color: #fff; }
