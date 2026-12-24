@@ -5,12 +5,19 @@ import { Avatar, pontos } from '../comum/visual.js';
 import { LogoQuadro } from '../comum/quadros.js';
 import { TAMANHO_NOME_EQUIPE, limparNomeEquipe } from '../core/equipes.js';
 
-const longo = (nome) => (nome.length > 11 ? 'longo' : '');
+/** Um dos dois nomes é comprido? A letra encolhe nos dois, para ficarem do mesmo tamanho. */
+const longo = (E) => (E.times.some((t) => t.nome.length > 14) ? 'longo' : '');
+
+/** A bolinha da cor da equipe de alguém, para pôr antes do nome (nada no modo Individual). */
+export function marcaEquipe(v, nome) {
+  const time = v.equipes?.times.find((t) => t.membros.some((x) => x.nome === nome));
+  return time ? `${time.icone} ` : '';
+}
 
 /** As duas equipes lado a lado, com a gente de cada uma. `extra(lado)`: o que vai embaixo do nome. */
 function Quadros({ E, extra = () => '', classe = () => '' }) {
   return html`<div class="times-cel-quadros">${E.times.map((t, k) => html`<section class=${`t${k} ${classe(k)}`} key=${k}>
-    <h3 class=${longo(t.nome)}>${t.icone} ${t.nome}</h3>
+    <h3 class=${longo(E)}>${t.icone} ${t.nome}</h3>
     ${extra(k)}
     <ul>${t.membros.map((x, i) => html`<li class=${`${x.eu ? 'eu' : ''} ${x.fora ? 'fora' : ''}`} key=${i}><${Avatar} id=${x.personagem} tamanho="min(8vw, 4.2dvh, 34px)" /><span>${x.eu ? 'Você' : x.nome}</span></li>`)}</ul>
   </section>`)}</div>`;
@@ -43,7 +50,7 @@ export function EquipesCel({ v, acao, vibrar }) {
   const cor = E.minha == null ? '' : `t${E.minha}`;
   if (v.fase === 'equipesNome' && n?.escrevo) {
     return html`<div class="times-cel eq-cel">
-      <div class=${`times-cel-titulo ${cor}`}>Você é o líder sorteado!</div>
+      <div class=${`times-cel-titulo ${cor}`}>Você é líder da equipe!</div>
       <p class="eq-explica">Escreva o nome da sua equipe. Pode pedir ideias para a turma.</p>
       <${EscreverNome} E=${E} acao=${acao} vibrar=${vibrar} />
     </div>`;
@@ -88,7 +95,7 @@ export function PlacarEquipesCel({ v, titulo = null, antes = false }) {
       const t = E.times[k];
       const ganho = (t.pontos ?? 0) - (t.antes ?? 0);
       return html`<section class=${`t${k} ${k === E.minha ? 'minha' : ''} ${frente === k ? 'na-frente' : ''}`} key=${k} style=${`--p:${v.secreto ? 0 : valores[k] / topo}`}>
-        <div class="eq-pl-topo"><span class=${`eq-pl-nome ${longo(t.nome)}`}>${t.icone} ${t.nome}${k === E.minha ? html` <small>sua equipe</small>` : ''}</span>
+        <div class="eq-pl-topo"><span class=${`eq-pl-nome ${longo(E)}`}>${t.icone} ${t.nome}${k === E.minha ? html`<small>sua equipe</small>` : ''}</span>
           <b>${v.secreto ? '🔒' : pontos(valores[k])}</b></div>
         <div class="eq-pl-gente">${t.membros.map((x, i) => html`<span class=${`${x.eu ? 'eu' : ''} ${x.fora ? 'fora' : ''}`} key=${i} title=${x.nome}><${Avatar} id=${x.personagem} tamanho="30px" /></span>`)}
           ${!v.secreto && !antes && ganho ? html`<em class=${ganho < 0 ? 'perda' : ''}>${ganho > 0 ? '+' : '−'}${pontos(Math.abs(ganho))}</em>` : ''}</div>
@@ -98,10 +105,13 @@ export function PlacarEquipesCel({ v, titulo = null, antes = false }) {
   </div>`;
 }
 
+/** O pódio das equipes começou, mas a TV ainda não disse quem venceu. */
+export const suspenseDoPodio = (v) => Boolean(v.equipes && v.fase === 'podio' && v.tv && !v.tv.podioRevelado && (v.tv.podioPasso ?? 0) < 3);
+
 /** O pódio das equipes, junto com a TV: primeiro o suspense, depois a campeã. */
 export function PodioEquipesCel({ v, confete }) {
   const E = v.equipes;
-  const fim = !v.tv || v.tv.podioRevelado || (v.tv.podioPasso ?? 0) >= 3;
+  const fim = !suspenseDoPodio(v);
   const [campea] = E.ordem ?? [0];
   const ganhei = E.empate || E.minha === campea;
   const titulo = !fim ? 'E a equipe campeã é…' : E.empate ? 'Empate! As duas são campeãs!'

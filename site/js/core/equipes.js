@@ -29,12 +29,28 @@ export function avisoEquipes(n) {
   return `As equipes precisam de número par: são ${n} pessoas, falta 1.`;
 }
 
-export function limparNomeEquipe(nome) {
-  return String(nome ?? '').replace(/\s+/g, ' ').trim().slice(0, TAMANHO_NOME_EQUIPE).trim();
+/** O mesmo aviso, curto, para a TV. */
+export function avisoCurtoEquipes(n) {
+  const faltam = faltamParaEquipes(n);
+  if (!faltam) return null;
+  return n < EQUIPES_MIN_JOGADORES ? (faltam === 1 ? 'Falta 1 pessoa' : `Faltam ${faltam} pessoas`) : 'Falta 1 pessoa para dar par';
 }
+
+export function limparNomeEquipe(nome) {
+  // o corte no meio de um emoji deixaria meio símbolo no fim
+  return String(nome ?? '').replace(/\s+/g, ' ').trim().slice(0, TAMANHO_NOME_EQUIPE).replace(/[\uD800-\uDBFF]$/, '').trim();
+}
+
+const semAcento = (nome) => nome.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+/** "Os Feras" e "os férás" são o mesmo nome. */
+export const mesmoNomeEquipe = (a, b) => semAcento(a) === semAcento(b);
 
 /** O nome que aparece: o que o líder escreveu ou a cor da equipe. */
 export const nomeDaEquipe = (equipes, lado) => equipes?.nomes[lado] || `Equipe ${TIMES[lado].nome}`;
+
+/** Um dos dois nomes é comprido? A letra encolhe nas duas equipes, para ficarem do mesmo tamanho. */
+export const nomesCompridos = (equipes) => [0, 1].some((lado) => nomeDaEquipe(equipes, lado).length > 14);
 
 /** De que lado está cada um: 0, 1 ou null (chegou no meio e ainda espera). */
 export function ladoNasEquipes(equipes, id) {

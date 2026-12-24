@@ -4,7 +4,7 @@ import { html } from '../../vendor/preact-htm.js';
 import { Avatar, pontos } from '../comum/visual.js';
 import { IconeQuadro } from '../comum/quadros.js';
 import { TIMES } from '../core/times.js';
-import { nomeDaEquipe } from '../core/equipes.js';
+import { nomeDaEquipe, nomesCompridos } from '../core/equipes.js';
 
 const CORES = [['#2f80ff', '#9cc7ff'], ['#ff8a1f', '#ffd0a0']];
 
@@ -17,12 +17,12 @@ function Confete({ lados }) {
 /** O nome da equipe numa faixa da cor dela; nome comprido encolhe a letra. */
 function NomeEquipe({ partida, lado, classe = '' }) {
   const nome = nomeDaEquipe(partida.equipes, lado);
-  return html`<h2 class=${`eq-nome ${classe} ${nome.length > 11 ? 'longo' : ''}`} key=${nome}><i>${TIMES[lado].icone}</i> ${nome}</h2>`;
+  return html`<h2 class=${`eq-nome ${classe} ${nomesCompridos(partida.equipes) ? 'longo' : ''}`} key=${nome}><i>${TIMES[lado].icone}</i> ${nome}</h2>`;
 }
 
 /** A gente de uma equipe, com o nome embaixo de cada personagem. */
 function Gente({ partida, ids, tam, humor = null, lider = null }) {
-  return html`<div class="times-gente">${ids.map((id, i) => {
+  return html`<div class=${`times-gente ${ids.length <= 3 ? 'poucos' : ''}`}>${ids.map((id, i) => {
     const j = partida.jogador(id);
     return html`<div class=${`times-j ${j?.conectado ? '' : 'fora'} ${id === lider ? 'eq-lider' : ''}`} key=${id} style=${`--i:${i}`} data-jogador=${id}>
       <${Avatar} id=${j?.personagem} tamanho=${`${id === lider ? Math.round(tam * 1.3) : tam}px`} figura humor=${humor} />
@@ -30,7 +30,7 @@ function Gente({ partida, ids, tam, humor = null, lider = null }) {
   })}</div>`;
 }
 
-const tamanhoDaGente = (maior) => (maior <= 2 ? 170 : maior <= 4 ? 130 : maior <= 6 ? 104 : 84);
+const tamanhoDaGente = (maior) => (maior <= 2 ? 180 : maior <= 3 ? 156 : maior <= 4 ? 130 : maior <= 6 ? 104 : 84);
 
 /** Antes da primeira rodada: o sorteio, os líderes escrevendo os nomes e o confronto. */
 export function TelaEquipes({ partida, cronometro }) {

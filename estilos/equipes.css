@@ -22,7 +22,8 @@
 .tela-equipes .cronometro { left: 400px; }
 .tela-equipes .times-quadro { min-height: 420px; }
 .times-j.eq-lider span { color: var(--ouro); }
-.times-j.eq-lider { width: 200px; animation: surgir .35s ease-out backwards; }
+.tela-equipes .times-gente.poucos .times-j { width: 176px; }
+.tela-equipes .times-j.eq-lider { width: 210px; animation: surgir .35s ease-out backwards; }
 .eq-escrevendo { margin: 0; font-size: 30px; font-weight: 700; text-align: center; }
 .eq-escrevendo i { font-style: normal; animation: eq-pisca 1.1s steps(2, jump-none) infinite; }
 @keyframes eq-pisca { from { opacity: 0; } to { opacity: 1; } }
@@ -74,8 +75,9 @@
 /* ---------------------------------------------------------------- celular */
 .topo-equipe { display: block; margin-top: -3px; font-size: 13px; font-weight: 700; opacity: .9; overflow: hidden; text-overflow: ellipsis; }
 .eq-espera { background: rgba(0,0,0,.45); white-space: normal; }
-.eq-cel .times-cel-quadros h3 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.eq-cel .times-cel-quadros h3.longo { font-size: 15px; }
+.eq-cel .times-cel-quadros h3 { font-size: clamp(14px, 4.3vw, 18px); line-height: 1.15; overflow-wrap: anywhere; text-wrap: balance; }
+.eq-cel .times-cel-quadros h3.longo { font-size: clamp(14px, 3.9vw, 16px); }
+.eq-cel .times-cel-titulo { overflow-wrap: anywhere; text-wrap: balance; }
 .eq-cel .times-cel-titulo.t0 { background: #1f62d0; }
 .eq-cel .times-cel-titulo.t1 { background: #b85200; }
 .eq-explica { margin: 0; font-size: 17px; line-height: 1.35; }
@@ -95,12 +97,16 @@
 .eq-pl-topo b { flex: none; font: 900 clamp(26px, 5dvh, 38px)/1 var(--fonte-forte); }
 .eq-pl-nome { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 21px; font-weight: 900; }
 .eq-pl-nome.longo { font-size: 17px; }
-.eq-pl-nome small { font-size: 13px; font-weight: 700; opacity: .9; }
+.eq-pl-nome small { display: block; font-size: 13px; line-height: 1.2; font-weight: 700; opacity: .9; }
 .eq-pl-gente { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
 .eq-pl-gente .fora { opacity: .4; }
 .eq-pl-gente .eu .avatar { box-shadow: 0 0 0 3px var(--ouro); }
 .eq-pl-gente em { margin-left: auto; padding: 1px 10px; border-radius: 999px; background: #0b7a3b; font-style: normal; font-weight: 800; font-size: 16px; }
 .eq-pl-gente em.perda { background: #b3123a; }
+.eq-podio .logo-quadro { align-self: center; gap: 6px; }
+.eq-podio .lq-icone { width: 48px; height: 48px; filter: drop-shadow(0 3px 0 var(--q1)); }
+.eq-podio .lq-linha { font-size: clamp(32px, 11vw, 46px); text-shadow: 0 3px 0 var(--q1), 0 5px 0 rgba(0, 0, 0, .35); }
+@media (max-height: 640px) { .eq-podio .logo-quadro { display: none; } }
 .eq-podio .times-cel-pct b { animation: carimbo-ok .5s cubic-bezier(.2,1.4,.4,1); }
 @media (orientation: landscape) and (max-height: 520px) {
   .eq-placar-cel { flex-flow: row wrap; }

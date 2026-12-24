@@ -27,7 +27,7 @@ import { MapaTV } from '../tv/mapa-tv.js';
 import { geometria } from '../core/mapa.js';
 import { Prancheta } from './prancheta.js';
 import { QuadroDesenho } from '../tv/quadro-desenho.js';
-import { EquipesCel, EsperaEquipe, PlacarEquipesCel, PodioEquipesCel, RouboEquipesCel } from './equipes.js';
+import { marcaEquipe, suspenseDoPodio, EquipesCel, EsperaEquipe, PlacarEquipesCel, PodioEquipesCel, RouboEquipesCel } from './equipes.js';
 import { CenarioCel, ZeNoPalco, QuemRespondeu, FilaDaRevelacao } from './palco.js';
 import { Revelacao, COM_PALPITES } from './revelacao.js';
 import { ResultadoQE, ResultadoImpostor, SuspeitosCel } from './enganar.js';
@@ -545,7 +545,7 @@ function PalpiteCel({ v }) {
   const m = v.pergunta.mini;
   return html`<div class="palpite-cel"><p><b>Quem acerta primeiro?</b> ${m.meuPalpite != null ? 'Palpite enviado!' : m.podePalpitar ? 'Toque em um dos dois' : 'Só os dois respondem'}</p>
     <div class="palpite-duelo">${m.duelistas.map((d, i) => html`<button class=${m.meuPalpite === i ? 'marcado' : m.meuPalpite != null ? 'outro' : ''} disabled=${!m.podePalpitar}
-      onClick=${() => { if (acao('palpitar', { alvo: i })) vibrar(40); }}><${Avatar} id=${d.personagem} tamanho="52px" figura /><span>${d.nome}</span></button>`)}</div></div>`;
+      onClick=${() => { if (acao('palpitar', { alvo: i })) vibrar(40); }}><${Avatar} id=${d.personagem} tamanho="52px" figura /><span>${marcaEquipe(v, d.nome)}${d.nome}</span></button>`)}</div></div>`;
 }
 
 /** Coringa do Lanterna: o último colocado escolhe o tema da próxima pergunta. */
@@ -1237,7 +1237,7 @@ function VotoDueloCel({ v }) {
   return html`<div class="aviso-cel olhe"><b>${a.nome} × ${b.nome}</b>${tema}
     <small>${pistas ? `${a.nome} começa. Quem mata a charada? Vote: +${vo.premio} se a sua escolha ganhar o duelo.` : `Quem leva o X1? Vote: +${vo.premio} se a sua escolha vencer a melhor de 3.`}</small>
     <div class="palpite-duelo">${vo.dupla.map((d, i) => html`<button class=${vo.meuVoto === i ? 'marcado' : ''} disabled=${vo.meuVoto != null}
-      onClick=${() => { if (acao('votarDuelo', { alvo: i })) vibrar(40); }}><${Avatar} id=${d.personagem} tamanho="16vw" />${d.nome}</button>`)}</div>
+      onClick=${() => { if (acao('votarDuelo', { alvo: i })) vibrar(40); }}><${Avatar} id=${d.personagem} tamanho="16vw" />${marcaEquipe(v, d.nome)}${d.nome}</button>`)}</div>
     ${vo.meuVoto != null ? html`<small>Voto enviado! Votos: ${vo.votos} de ${vo.total}</small>` : ''}</div>`;
 }
 
@@ -1429,11 +1429,11 @@ function Texto({ aoResponder, pistaIdx, pensou = false }) {
 }
 
 /** Três Pistas: a dupla do duelo, com destaque para quem está na vez. */
-function Dupla({ d }) {
+function Dupla({ v, d }) {
   return html`<div class=${`dupla-cel ${d.vez != null ? 'tem-vez' : ''}`}>${d.jogadores.map((j, i) => html`
     ${i === 1 ? html`<b class="vs">×</b>` : ''}
     <span class=${`${d.vez === i ? 'na-vez' : ''} ${j.id === 'eu' ? 'eu' : ''}`}>
-      <${Avatar} id=${j.personagem} tamanho="18vw" /><small>${j.id === 'eu' ? 'Você' : j.nome}</small>
+      <${Avatar} id=${j.personagem} tamanho="18vw" /><small>${marcaEquipe(v, j.nome)}${j.id === 'eu' ? 'Você' : j.nome}</small>
     </span>`)}</div>`;
 }
 
@@ -1451,13 +1451,13 @@ function DueloCel({ v, aoResponder }) {
     ${d.tema ? html`<p class="duelo-tema">Tema: <b>${d.tema}</b></p>` : ''}
     <ol class="pistas-cel">${d.pistas.map((t, i) => html`<li class=${i === idx ? 'atual' : ''}>${t}</li>`)}</ol>` : '';
   if (!d.euJogo) {
-    return html`<div class="duelo-cel"><p class="[font-size:26px] tw-font-black [color:var(--ouro)]">Duelo das pistas</p><${Dupla} d=${d} />
+    return html`<div class="duelo-cel"><p class="[font-size:26px] tw-font-black [color:var(--ouro)]">Duelo das pistas</p><${Dupla} v=${v} d=${d} />
       ${d.meuVoto ? html`<p>Seu voto: <b>${d.meuVoto.nome}</b> (+${d.meuVoto.premio} se ganhar)</p>` : ''}
       ${acompanhar || html`<p>Assista na TV! Na próxima pergunta pode ser você.</p>`}<${ErrosDuelo} d=${d} /></div>`;
   }
   if (!d.minhaVez) {
     const outro = d.jogadores[d.vez]?.nome ?? 'O outro';
-    return html`<div class="duelo-cel"><${Dupla} d=${d} />
+    return html`<div class="duelo-cel"><${Dupla} v=${v} d=${d} />
       <p><b>Vez de ${outro}.</b>${idx < 2 ? ' Se errar, a próxima pista é sua!' : d.ultimaChance ? ' É a última chance.' : ' Se errar, você tem uma última chance!'}</p>${acompanhar}<${ErrosDuelo} d=${d} /></div>`;
   }
   return html`<div class="duelo-cel minha-vez">
@@ -1522,7 +1522,7 @@ function CassinoCel({ v }) {
   const cabeca = html`<div class="tw-flex tw-justify-between tw-items-center [gap:8px] [font-size:14px] [opacity:.95]">
     <span>Mão ${c.n} de ${c.total}</span>
     <b class="[font-size:20px] [color:var(--ouro)]">🪙 Pote ${pontos(c.pote)}</b>
-    <span class="tw-font-bold">Você: ${pontos(c.saldo)}</span>
+    <span class="tw-font-bold">${v.equipes ? 'Equipe' : 'Você'}: ${pontos(c.saldo)}</span>
   </div>
   ${c.tema ? html`<p class="apostar-tema">Tema: <b>${c.tema}</b></p>` : ''}
   ${c.enunciado ? html`<div class="[background:rgba(0,0,0,.35)] [border-radius:14px] [padding:12px_14px] [font-size:20px] tw-font-bold tw-text-center">${c.enunciado}</div>` : ''}`;
@@ -2095,7 +2095,7 @@ function Jogo({ v: vista }) {
         corpo = html`<div class="aviso-cel olhe duelo-cel">
           <small>Pergunta ${v.rodada?.pergunta}</small>
           <p class="[font-size:26px] tw-font-black [color:var(--ouro)]">${d.euJogo ? 'Você está no duelo!' : 'Duelo das pistas'}</p>
-          <${Dupla} d=${d} />
+          <${Dupla} v=${v} d=${d} />
           ${v.longe && d.tema ? html`<p class="duelo-tema">Tema: <b>${d.tema}</b></p>` : ''}
           <p>${d.euJogo ? (d.souPrimeiro ? 'Você começa: a 1ª pista é sua.' : `${d.jogadores[0].nome} começa. Se errar, a 2ª pista é sua.`)
             : d.meuVoto ? html`Seu voto: <b>${d.meuVoto.nome}</b> (+${d.meuVoto.premio} se ganhar)` : v.longe ? 'Acompanhe as pistas aqui.' : 'Olhe para a TV'}</p>
@@ -2190,7 +2190,7 @@ function Jogo({ v: vista }) {
     <header class="cel-topo">
       <${Avatar} id=${v.eu?.personagem} tamanho="min(10vw, 40px)" />
       <span class="[flex:1] tw-font-extrabold [font-size:18px] tw-overflow-hidden tw-text-ellipsis tw-whitespace-nowrap">${v.eu?.nome}${v.souDiretor ? ' 👑' : ''}${minhaEquipe ? html`<small class="topo-equipe">${minhaEquipe.icone} ${minhaEquipe.nome}</small>` : ''}</span>
-      <b class="[color:var(--ouro)] [font-size:20px]">${v.secreto ? html`<span title="Placar secreto até o pódio">🔒</span>` : pontos(ptsTopo)}${mostraPos ? html`<small class="[margin-left:8px] [padding:1px_8px] [border-radius:999px] [background:rgba(255,255,255,.15)] [color:#fff] [font-size:15px]">${ordinal(v.eu.posicao)}</small>` : ''}</b>
+      <b class="[color:var(--ouro)] [font-size:20px]">${v.secreto || suspenseDoPodio(v) ? html`<span title="Placar secreto até o pódio">🔒</span>` : pontos(ptsTopo)}${mostraPos ? html`<small class="[margin-left:8px] [padding:1px_8px] [border-radius:999px] [background:rgba(255,255,255,.15)] [color:#fff] [font-size:15px]">${ordinal(v.eu.posicao)}</small>` : ''}</b>
       ${v.fase !== 'lobby' && !v.pc ? html`<button class="cel-onde" title=${v.somCel ? 'Desligar a voz e o som do jogo' : 'Ligar a voz e o som do jogo'}
         onClick=${() => v.mudarSomCel(!v.somCel)}>${v.somCel ? '🔊' : '🔇'}</button>` : ''}
       ${window.innerWidth >= 1000 ? html`<button class="cel-onde" title=${v.pc ? 'Voltar para a tela de celular' : 'Ver a tela da TV aqui no computador'}

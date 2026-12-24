@@ -9221,8 +9221,15 @@ body.criando {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 100px 60px 34px 400px;
+  padding: 132px 60px 34px 400px;
   gap: 16px;
+}
+
+.tela-boom > .cronometro {
+  position: absolute;
+  top: 96px;
+  left: 400px;
+  right: 70px;
 }
 
 .tela-boom .titulo b {
@@ -9274,16 +9281,96 @@ body.criando {
 .boom-linha {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
   background: rgba(0,0,0,.45);
   border-radius: 18px;
   padding: 8px 18px;
 }
 
+.boom-nome {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 30px;
+  font-weight: 800;
+}
+
 .boom-linha .boom-dig {
-  width: 66px;
-  height: 76px;
-  font-size: 48px;
+  width: 54px;
+  height: 62px;
+  border-width: 3px;
+  border-radius: 14px;
+  font-size: 40px;
+}
+
+/* muitos chutes: a linha encolhe; de 9 em diante ficam só o rosto e os números, em duas colunas */
+
+.boom-chutes h2 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 32px;
+}
+
+.boom-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.boom-lista.densa {
+  gap: 6px;
+}
+
+.boom-lista.duas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 10px;
+}
+
+.boom-lista:is(.densa, .duas) .boom-linha {
+  gap: 10px;
+  padding: 4px 12px;
+  border-radius: 14px;
+}
+
+.boom-lista:is(.densa, .duas) .boom-dig {
+  width: 40px;
+  height: 44px;
+  border-width: 2px;
+  border-radius: 10px;
+  font-size: 30px;
+}
+
+.boom-lista.densa .boom-nome {
+  font-size: 28px;
+}
+
+.boom-lista.duas .boom-linha {
+  justify-content: center;
+}
+
+.boom-lista.duas .boom-nome {
+  display: none;
+}
+
+.boom-turma {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: auto;
+}
+
+.boom-turma.cheia {
+  gap: 10px 22px;
+}
+
+.boom-turma.cheia .boom-j {
+  font-size: 24px;
+  gap: 2px;
 }
 
 .boom-linha.novo {
@@ -19107,8 +19194,12 @@ body.com-folha {
   color: var(--ouro);
 }
 
-.times-j.eq-lider {
-  width: 200px;
+.tela-equipes .times-gente.poucos .times-j {
+  width: 176px;
+}
+
+.tela-equipes .times-j.eq-lider {
+  width: 210px;
   animation: surgir .35s ease-out backwards;
 }
 
@@ -19378,13 +19469,19 @@ body.com-folha {
 }
 
 .eq-cel .times-cel-quadros h3 {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  font-size: clamp(14px, 4.3vw, 18px);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
 }
 
 .eq-cel .times-cel-quadros h3.longo {
-  font-size: 15px;
+  font-size: clamp(14px, 3.9vw, 16px);
+}
+
+.eq-cel .times-cel-titulo {
+  overflow-wrap: anywhere;
+  text-wrap: balance;
 }
 
 .eq-cel .times-cel-titulo.t0 {
@@ -19511,7 +19608,9 @@ body.com-folha {
 }
 
 .eq-pl-nome small {
+  display: block;
   font-size: 13px;
+  line-height: 1.2;
   font-weight: 700;
   opacity: .9;
 }
@@ -19543,6 +19642,28 @@ body.com-folha {
 
 .eq-pl-gente em.perda {
   background: #b3123a;
+}
+
+.eq-podio .logo-quadro {
+  align-self: center;
+  gap: 6px;
+}
+
+.eq-podio .lq-icone {
+  width: 48px;
+  height: 48px;
+  filter: drop-shadow(0 3px 0 var(--q1));
+}
+
+.eq-podio .lq-linha {
+  font-size: clamp(32px, 11vw, 46px);
+  text-shadow: 0 3px 0 var(--q1), 0 5px 0 rgba(0, 0, 0, .35);
+}
+
+@media (max-height: 640px) {
+  .eq-podio .logo-quadro {
+    display: none;
+  }
 }
 
 .eq-podio .times-cel-pct b {
@@ -20085,10 +20206,6 @@ body.com-folha {
   gap: 30px 40px;
 }
 
-.\[gap\:40px\] {
-  gap: 40px;
-}
-
 .\[gap\:6px\] {
   gap: 6px;
 }
@@ -20113,8 +20230,8 @@ body.com-folha {
   grid-template-columns: 1fr auto 1fr;
 }
 
-.\[grid-template-columns\:300px_1fr_640px\] {
-  grid-template-columns: 300px 1fr 640px;
+.\[grid-template-columns\:220px_minmax\(0\2c 1fr\)_640px\] {
+  grid-template-columns: 220px minmax(0,1fr) 640px;
 }
 
 .\[grid-template-columns\:minmax\(0\2c _1fr\)_440px\] {
@@ -20211,10 +20328,6 @@ body.com-folha {
 
 .\[margin-top\:18px\] {
   margin-top: 18px;
-}
-
-.\[margin-top\:auto\] {
-  margin-top: auto;
 }
 
 .\[margin\:-8px_0_0\] {

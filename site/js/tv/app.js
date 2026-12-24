@@ -18,7 +18,7 @@ import { imagemDaCena } from '../core/cenas.js';
 import { INFO_RELAMPAGO, corTinta, comoRelampago, textoSegundos } from '../core/relampago.js';
 import { COR_GENIUS, corAcesaGenius } from '../core/genius.js';
 import { TIMES, textosAproveitamento } from '../core/times.js';
-import { faltamParaEquipes, avisoEquipes } from '../core/equipes.js';
+import { faltamParaEquipes, avisoCurtoEquipes } from '../core/equipes.js';
 import { MapaTV } from './mapa-tv.js';
 import { QuadroDesenho } from './quadro-desenho.js';
 import { QuemCaiu, LorotaRevelada, Suspeitos } from './enganar-tv.js';
@@ -276,7 +276,7 @@ function Lobby() {
       </header>
       <${Cartazes} rodadas=${cfg.rodadas} />
       <div class="lobby-palco">
-        <h2>Jogadores <small>${jogadores.length} de ${MAX_JOGADORES}</small>${cfg.equipes ? html`<span class="lobby-equipes"><b>👥 Modo Equipes</b> ${avisoEquipes(jogadores.filter((j) => j.conectado).length) ?? 'Os pontos vão para a equipe!'}</span>` : ''}</h2>
+        <h2>Jogadores <small>${jogadores.length} de ${MAX_JOGADORES}</small>${cfg.equipes ? html`<span class="lobby-equipes"><b>👥 Modo Equipes</b> ${avisoCurtoEquipes(jogadores.filter((j) => j.conectado).length) ?? ''}</span>` : ''}</h2>
         <div class=${`lobby-jogadores ${jogadores.length > 12 ? 'lotado' : jogadores.length > 8 ? 'cheio' : ''}`}>
           ${jogadores.map((j, k) => html`<div class=${`cartao-jogador ${movimento(j.personagem)} ${j.conectado ? '' : 'fora'}`} key=${j.id} style=${defasagem(k)} data-jogador=${j.id}>
             <i class="foco-chegada"></i>
@@ -1053,6 +1053,9 @@ function TelaBoom() {
   const chutes = (b.alvo ? b.chutes[b.alvo] : []).filter((c) => revelado || !desta(c));
   const novos = { has: (c) => revelado && desta(c) };
   const pos = possibilidades(chutes);
+  // com a turma embaixo em duas filas, sobra lugar para menos chutes
+  const cheia = b.ids.length > 11;
+  const lista = chutes.length > (cheia ? 5 : 8) ? 'duas' : chutes.length > 4 ? 'densa' : '';
   const destruido = (id) => b.destruidos.find((d) => d.id === id);
   let titulo;
   if (fase === 'escolhendoCodigo') titulo = 'Escondam seus códigos!';
@@ -1063,7 +1066,7 @@ function TelaBoom() {
     <${Cronometro} />
     <h1 class="titulo">${titulo}</h1>
     ${fase !== 'escolhendoCodigo' && fase !== 'boomFinal' ? html`<p class="[margin:-8px_0_0] [font-size:34px] tw-font-extrabold [opacity:.9]">Turno ${b.turno} de ${b.maxTurnos}</p>` : ''}
-    ${alvo && fase !== 'boomFinal' ? html`<div class="tw-grid [grid-template-columns:300px_1fr_640px] [gap:40px] [width:100%] [align-items:start]">
+    ${alvo && fase !== 'boomFinal' ? html`<div class="tw-grid [grid-template-columns:220px_minmax(0,1fr)_640px] [gap:30px] [width:100%] [align-items:start]">
       <div class="boom-alvo">
         <${Avatar} id=${alvo.personagem} tamanho="200px" figura humor=${revelado ? (res.destruido ? 'errou' : 'acertou') : null} />
         <span class="tw-flex [gap:12px]">${(revelado && res.destruido ? res.codigo : pos.map((p) => p.certo)).map((d) => html`<${DigitoBoom} d=${d} cor=${d != null ? 'v' : null} />`)}</span>
@@ -1071,10 +1074,10 @@ function TelaBoom() {
       </div>
       <div class="boom-chutes">
         <h2>Chutes contra ${alvo.nome}</h2>
-        ${chutes.length ? html`<div class="tw-flex tw-flex-col [gap:10px]">${chutes.slice(-12).map((c) => {
+        ${chutes.length ? html`<div class=${`boom-lista ${lista}`}>${chutes.slice(cheia ? -10 : -16).map((c) => {
           const j = partida.jogador(c.por);
           return html`<div class=${`boom-linha ${novos.has(c) ? 'novo' : ''}`}>
-            <${Avatar} id=${j.personagem} tamanho="64px" /><span class="[flex:1] [font-size:36px] tw-font-extrabold">${j.nome}</span>
+            <${Avatar} id=${j.personagem} tamanho=${lista ? '42px' : '56px'} /><span class="boom-nome">${j.nome}</span>
             ${c.codigo.map((d, i) => html`<${DigitoBoom} d=${d} cor=${c.cores[i]} novo=${novos.has(c)} />`)}
           </div>`;
         })}</div>` : html`<p class="[font-size:34px] [opacity:.8] [margin:0]">Ninguém chutou nele ainda.</p>`}
@@ -1084,13 +1087,13 @@ function TelaBoom() {
         ${pos.map((p, i) => html`<div class="boom-pos"><small>${i + 1}º</small>${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((d) => html`<span class=${`boom-mini ${p.certo === d ? 'verde' : p.certo != null || p.fora.includes(d) ? 'vermelho' : ''}`}>${d}</span>`)}</div>`)}
       </div>
     </div>` : ''}
-    <div class="tw-flex tw-flex-wrap tw-justify-center [gap:30px] [margin-top:auto]">${porEquipe(b.ids).filter((id) => !partida.jogador(id)?.saiu).map((id) => {
+    <div class=${`boom-turma ${b.ids.length > 7 ? 'cheia' : ''}`}>${porEquipe(b.ids).filter((id) => !partida.jogador(id)?.saiu).map((id) => {
       const j = partida.jogador(id);
       const d = destruido(id);
       const pronto = fase === 'escolhendoCodigo' ? Boolean(b.codigos[id]) : fase === 'chutandoBoom' ? Boolean(b.atuais[id]) : false;
       const codigo = d?.codigo ?? (fase === 'boomFinal' ? b.codigos[id] : null);
       return html`<div class=${`boom-j ${d ? 'destruido' : ''} ${id === b.alvo ? 'alvo' : ''} ${pronto ? 'pronto' : ''}`} key=${id}>
-        <${Avatar} id=${j.personagem} tamanho="110px" humor=${d ? 'errou' : fase === 'boomFinal' ? 'acertou' : null} />
+        <${Avatar} id=${j.personagem} tamanho=${b.ids.length > 7 ? '72px' : '110px'} humor=${d ? 'errou' : fase === 'boomFinal' ? 'acertou' : null} />
         <span>${marca(id)}${j.nome}</span>
         ${codigo ? html`<b class="[font-size:36px] [letter-spacing:6px] [color:var(--qa,_#ef476f)]">${codigo.join(' ')}</b>` : pronto ? html`<b class="tw-absolute [top:-6px] [right:-10px] [background:#06d6a0] [color:#053] [border-radius:50%] [width:44px] [height:44px] tw-grid [place-items:center] [font-size:28px]">✓</b>` : ''}
       </div>`;

@@ -79,7 +79,7 @@ import {
 } from './cassino.js';
 import { TIMES_MIN_JOGADORES, dividirTimes, mesmaDivisao, timesVencedores } from './times.js';
 import {
-  EQUIPES_MIN_JOGADORES, TEMPO_NOME_EQUIPE, faltamParaEquipes, limparNomeEquipe, nomeDaEquipe, ladoNasEquipes, intercalar, equipeNaFrente,
+  EQUIPES_MIN_JOGADORES, TEMPO_NOME_EQUIPE, faltamParaEquipes, limparNomeEquipe, mesmoNomeEquipe, nomeDaEquipe, ladoNasEquipes, intercalar, equipeNaFrente,
 } from './equipes.js';
 import { criarRelampago, validarResultado, resolverRelampago, temFaseMostrar, GRACA_MS, INFO_RELAMPAGO } from './relampago.js';
 
@@ -544,7 +544,7 @@ export class Partida {
     if (E.nomes[lado]) return { ok: false, erro: 'ja-escreveu' };
     const nome = limparNomeEquipe(texto);
     if (!nome) return { ok: false, erro: 'invalido' };
-    if (nome.toLowerCase() === nomeDaEquipe(E, 1 - lado).toLowerCase()) {
+    if (mesmoNomeEquipe(nome, nomeDaEquipe(E, 1 - lado))) {
       E.repetido[lado] = true;
       this.mudou();
       return { ok: false, erro: 'repetido' };
