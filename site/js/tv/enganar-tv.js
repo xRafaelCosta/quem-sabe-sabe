@@ -33,7 +33,7 @@ export function QuemCaiu({ certos, errados, sem = [], titulos, vazios, secreto =
   if (!certos.length && !errados.length) return null;
   const so = !certos.length || !errados.length;
   const colunas = (n) => (so ? (n > 8 ? 3 : n > 1 ? 2 : 1) : n > 4 ? 2 : 1);
-  return html`<div class=${`qc ${so ? 'so' : ''}`}>
+  return html`<div class=${`qc ${so ? 'so' : ''} ${Math.max(certos.length, errados.length) <= 4 ? 'folga' : ''}`}>
     <div class="qc-lados">
       <${Lado} tipo="viu" titulo=${titulos[0]} vazio=${vazios[0]} gente=${certos} colunas=${colunas(certos.length)} secreto=${secreto} />
       <${Lado} tipo="caiu" titulo=${titulos[1]} vazio=${vazios[1]} gente=${errados} colunas=${colunas(errados.length)} secreto=${secreto} />

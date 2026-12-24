@@ -15032,6 +15032,22 @@ body.com-folha {
   font-size: 24px;
 }
 
+/* pouca gente: tudo maior */
+
+.qc.folga .qc-j > .avatar {
+  width: 76px !important;
+  height: 76px !important;
+  margin-top: 14px;
+}
+
+.qc.folga .qc-j > span > b {
+  font-size: 40px;
+}
+
+.qc.folga .qc-j > span > small {
+  font-size: 28px;
+}
+
 .qc > p {
   margin: 0;
   text-align: center;
@@ -17578,11 +17594,14 @@ body.com-folha {
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
     grid-auto-rows: min-content;
     align-content: start;
-    gap: 7px 12px;
+    gap: 0 12px;
   }
+
+  /* o espaço vai na margem: o quadro da direita atravessa linhas vazias, e o vão de cada uma somaria altura */
 
   .rev > * {
     grid-column: 1;
+    margin-bottom: 6px;
   }
 
   .rev > .confete {
@@ -17606,10 +17625,196 @@ body.com-folha {
     height: 46dvh;
   }
 
+  .rev-veredito, .eng-ver {
+    min-height: 52px;
+    padding: 3px 12px 3px 6px;
+  }
+
+  .rev-veredito > .avatar, .eng-ver > .avatar {
+    width: 46px !important;
+    height: 46px !important;
+  }
+
+  .rev-titulo, .eng-titulo {
+    font-size: 21px;
+  }
+
+  .rev-titulo.longo, .eng-titulo.longo {
+    font-size: 17px;
+  }
+
+  .rev-pontos {
+    font-size: 22px;
+  }
+
+  .rev-ver-txt > p, .eng-txt > p {
+    font-size: 13.5px;
+  }
+
+  .rev-pergunta {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  .rev-resposta b {
+    font-size: 24px;
+  }
+
+  .rev-palpites {
+    align-content: start;
+    grid-auto-rows: min-content;
+  }
+
+  /* mapa grande à direita; os palpites cabem embaixo do meu resultado */
+
+  .rev > .mapa-resultado-cel {
+    grid-column: 2;
+    grid-row: 1 / span 12;
+    justify-self: center;
+    height: calc(100dvh - 150px);
+  }
+
+  .rev:has(> .mapa-resultado-cel) > .rev-palpites {
+    grid-column: 1;
+    grid-row: auto;
+    gap: 4px;
+  }
+
+  .rev:has(> .mapa-resultado-cel) > .rev-palpites .avatar {
+    width: 24px !important;
+    height: 24px !important;
+  }
+
+  .rev:has(> .mapa-resultado-cel) > .rev-palpites .rev-txt b {
+    font-size: 13px;
+  }
+
+  .rev-enganei .rostos .avatar {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
   .eng {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-content: start;
+    gap: 7px 10px;
+  }
+
+  .eng-grupos, .eng-hist {
+    grid-column: 1 / -1;
+  }
+
+  .eng-grupos {
+    flex-direction: row;
+  }
+
+  .eng-grupo {
+    flex: 1;
+    min-height: 0;
+    padding: 4px 10px;
+  }
+
+  .eng-carta {
+    padding: 5px 12px;
+  }
+
+  .eng-carta q {
+    font-size: 19px;
+  }
+
+  .eng-autor {
+    margin-top: 3px;
+    padding-top: 3px;
+  }
+
+  .eng-autor .avatar {
+    width: 34px !important;
+    height: 34px !important;
+  }
+
+  .eng-carta.impostor .eng-autor .avatar {
+    width: 44px !important;
+    height: 44px !important;
+    margin-top: 4px;
+  }
+
+  .eng-carta.impostor .eng-autor b {
+    font-size: 21px;
+  }
+
+  .eng-carta.impostor > p {
+    margin: 0;
+    font-size: 14px;
+  }
+
+  .rostos .avatar, .eng-grupos.cheia .rostos .avatar {
+    width: 28px !important;
+    height: 28px !important;
+  }
+
+  .tela-fixa:is([data-fase="impostorVotando"], [data-fase="impostorResultado"], [data-fase="qeVotando"], [data-fase="qeRevelando"]) .rel-cel-topo {
+    display: none;
+  }
+
+  .tela-fixa[data-fase^="qe"] .qe-cel-pergunta {
+    padding: 4px 12px;
+    font-size: 15px;
+  }
+
+  .tela-fixa .qe-cel-resposta {
+    padding: 3px 12px 6px;
+  }
+
+  .tela-fixa .qe-cel-resposta q {
+    font-size: 18px;
+  }
+
+  .tela-fixa[data-fase^="qe"] .grade-gente .alvo {
+    padding: 2px 8px;
+  }
+
+  .tela-fixa[data-fase^="qe"] .grade-gente .alvo .avatar {
+    width: 30px !important;
+    height: 30px !important;
+  }
+
+  /* foto à esquerda, respostas à direita */
+
+  .tela-fixa .cel-corpo:has(> .cel-pergunta .foto-cel):has(> .botoes-resposta) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-auto-rows: min-content;
+    align-content: start;
+  }
+
+  .tela-fixa .cel-corpo:has(> .cel-pergunta .foto-cel):has(> .botoes-resposta) > :not(.cel-pergunta, .botoes-resposta) {
+    grid-column: 1 / -1;
+  }
+
+  .tela-fixa .cel-corpo:has(> .cel-pergunta .foto-cel) > .quem-resp > .fila-cel {
+    display: none;
+  }
+
+  .no-palco .cel-pergunta .foto-cel.pequena img {
+    max-height: 40dvh;
+  }
+
+  .no-palco .cel-pergunta .cel-alts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .no-palco .cel-lendo {
+    gap: 5px;
+  }
+
+  .no-palco .cel-lendo > small, .no-palco .cel-lendo > .lendo-dica {
+    display: none;
+  }
+
+  .no-palco .cel-pergunta .foto-cel figcaption {
+    max-width: 100%;
   }
 
   .rab-cel {

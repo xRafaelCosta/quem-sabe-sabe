@@ -1816,7 +1816,7 @@ function Resultado({ v }) {
   } else if (r.lorota) {
     const lo = r.lorota;
     titulo = r.acertou && lo.enganou ? 'Acertou e ainda enganou!' : r.acertou ? 'Achou a verdadeira!' : lo.enganou ? 'Sua lorota colou!' : !r.respondeu ? 'Não votou' : 'Caiu na lorota!';
-    linha = html`${lo.enganou ? html`Caíram na sua lorota: <b>${lo.enganou} ${lo.enganou === 1 ? 'pessoa' : 'pessoas'}</b><br />` : ''}${!r.acertou && r.respondeu
+    linha = html`${lo.enganou ? html`${lo.enganou === 1 ? 'Caiu' : 'Caíram'} na sua lorota: <b>${lo.enganados?.length ? lo.enganados.map((x) => x.nome).join(', ') : lo.enganou}</b><br />` : ''}${!r.acertou && r.respondeu
       ? html`Você caiu ${lo.caiNaCasa ? 'numa lorota da casa' : html`na lorota de <b>${lo.autoresDoMeuVoto.join(' e ')}</b>`}<br />` : ''}Verdade: <b>${r.certo}</b>`;
   } else if (r.rabisco) {
     const rb = r.rabisco;

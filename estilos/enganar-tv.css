@@ -22,6 +22,10 @@
 .qc-j > span > b { font-size: 30px; font-weight: 900; }
 .qc-j > span > small { font-size: 23px; font-weight: 700; color: #ffb3b8; }
 .qc-j .rel-mais { flex: none; font-size: 24px; }
+/* pouca gente: tudo maior */
+.qc.folga .qc-j > .avatar { width: 76px !important; height: 76px !important; margin-top: 14px; }
+.qc.folga .qc-j > span > b { font-size: 40px; }
+.qc.folga .qc-j > span > small { font-size: 28px; }
 .qc > p { margin: 0; text-align: center; font-size: 26px; font-weight: 700; opacity: .85; }
 
 /* ------------------------------------------------------------ Lorota */

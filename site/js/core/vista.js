@@ -712,8 +712,8 @@ export function vistaImpostor(p, id, agora) {
         acertaram: r.acertaram.map(pessoa),
         pontosImpostor: r.pontosImpostor,
         meuVoto: r.votos[id] ? pessoa(r.votos[id]) : null,
-        // quem não votou no impostor foi enganado por ele
-        enganados: I.ids.filter((i) => i !== r.impostor && !r.acertaram.includes(i) && p.jogador(i)).map(pessoa),
+        // quem votou em outra pessoa foi enganado pelo impostor
+        enganados: I.ids.filter((i) => i !== r.impostor && r.votos[i] && !r.acertaram.includes(i) && p.jogador(i)).map(pessoa),
       });
     }
   }
