@@ -176,28 +176,33 @@ por `ferramentas/gerar-fotos-memoria.py` e levam também `foto`: `{autor, licenc
 12. **Pistas — `aceitas`** só com outras formas de dizer a **mesma** resposta (sinônimo,
     apelido, sem acento, plural). Nunca uma coisa vizinha (padeiro ≠ padaria).
 
-## Metas por arquivo (banco completo; os tipos menores cresceram em 14/12 e em 24/12/2026 porque repetiam)
+## Metas por arquivo (banco completo; cresceu em 14/12 e duas vezes em 24/12/2026)
 
 | tipo | por arquivo |
 |---|---|
-| multipla | 125 em cada uma das 11 categorias |
-| vf | 60 em cada uma das 11 categorias |
-| pistas | comida 50, ciencia 50, mundo 45, cultura-pop 55, brasil 40, esportes 30, musica 30, tecnologia 20, curiosidades 20, gerais 10 |
-| ordenar | brasil 47, mundo 40, ciencia 38, cultura-pop 29, musica 29, infantil 29, esportes 28, historia 28, tecnologia 27, jogos 24, nerd 24, comida 21, curiosidades 19, gerais 18 (262 são linhas do tempo, que alimentam o Antes ou Depois) |
-| estimativa | brasil 25, mundo 30, ciencia 35, curiosidades 30, esportes 15, comida 15 |
-| logica | gerais 300, portugues 35, curiosidades 35 |
-| temas novos (dez/2026) | nerd, jogos, biblia, fitness, infantil, historia, animais, folclore e corpo: multipla 100, vf 50, pistas 30, ordenar 15, estimativa 10 cada (folclore tem só 3 estimativas: o tema quase não tem número estável que valha chute) |
-| pensou | gerais 348 |
-| bomba | gerais 433 |
-| emoji | cultura-pop 147, portugues 74, comida 45, musica 42, mundo 40, jogos 32, biblia 23 |
-| maioria | gerais 360 |
-| ditado | portugues 304 |
-| provavel | gerais 360 |
-| lorota | portugues 300 |
-| local | brasil 193 (todos os estados), mundo 185 |
-| cena | gerais 515 (42 imagens) |
-| rabisco | gerais 196, ciencia 92, comida 71, esportes 39, tecnologia 26, musica 23, biblia 20 |
-| Quem Escreveu? (`dados/quemescreveu.js`) | 255 |
+| multipla | de 254 a 347 nas categorias grandes; animais, folclore e historia 229; temas de 24/12 na linha própria |
+| vf | de 128 a 195 em cada categoria antiga |
+| pistas | cultura-pop 70, ciencia 50, comida 50, brasil 50, musica 50, mundo 45, esportes 45, tecnologia 40, curiosidades 40, gerais 40, as outras antigas 30 |
+| ordenar | brasil 51, mundo 44, ciencia 40, cultura-pop 31, musica 31, esportes 30, historia 30, infantil 30, tecnologia 28, jogos 25, nerd 24, comida 22, gerais 21, curiosidades 19, animais 18, corpo 16, as outras antigas 15 (as que têm ano ou data em ordem alimentam o Antes ou Depois) |
+| estimativa | brasil 50, ciencia 48, mundo 48, gerais 41, curiosidades 39, comida 33, esportes 29, tecnologia 29, cultura-pop 23, animais 19, corpo 13, historia 12, as outras antigas 10 (folclore tem só 3: o tema quase não tem número estável que valha chute) |
+| temas de 24/12/2026 | novelas, carros, marcas, nostalgia, artes, mitologia e festas: multipla 62 a 83, vf 35 a 45, pistas 12 a 23, ordenar 3 a 8, emoji até 6 |
+| logica | gerais 345 |
+| pensou | gerais 413 |
+| bomba | gerais 527 |
+| emoji | cultura-pop 171, portugues 93, comida 53, mundo 49, jogos 45, musica 43, biblia 23, temas novos 23 |
+| maioria | gerais 458 |
+| ditado | portugues 356 |
+| provavel | gerais 460 |
+| lorota | portugues 357 |
+| local | brasil 248 (todos os estados), mundo 244 |
+| cena | gerais 770 (60 desenhos), brasil 58 e mundo 128 (23 fotos) |
+| rabisco | gerais 284, ciencia 120, comida 91, esportes 53, tecnologia 32, musica 27, biblia 20 (até 16 letras) |
+| Quem Escreveu? (`dados/quemescreveu.js`) | 320 |
+| Impostor (`dados/impostor.js`) | 605 palavras em 36 temas (até 20 letras, sem repetir palavra) |
+
+Nos temas de 24/12 há pouco conteúdo ainda para uma noite inteira de um tema só: o sorteio completa com outros temas
+quando faltar (Emojinário, Antes ou Depois e Raciocínio, principalmente). Em **marcas** e **carros**, nada de opinião nem
+de "o melhor"; em **mitologia**, só as versões mais conhecidas; em **novelas**, papel e ator consagrados.
 
 Em **Desenhos e infância** a mistura é mais fácil (~50% fácil), porque criança joga junto.
 No **Corpo humano**, nada de conselho de saúde, remédio ou doença grave.

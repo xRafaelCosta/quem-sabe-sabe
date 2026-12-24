@@ -475,5 +475,97 @@
   "aceitas": [
    "san francisco"
   ]
+ },
+ {
+  "id": "em-mundo-041",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🐘🏝️🌶️🍵",
+  "dica": "Lugar",
+  "resposta": "Sri Lanka",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-042",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🐑🏉🥝🌿",
+  "dica": "Lugar",
+  "resposta": "Nova Zelândia",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-043",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🌋❄️🐟🌌",
+  "dica": "Lugar",
+  "resposta": "Islândia",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-044",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🍝🛵🏛️",
+  "dica": "Lugar",
+  "resposta": "Itália",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-045",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🐼🥢🧱🏮",
+  "dica": "Lugar",
+  "resposta": "China",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-046",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🪆🐻❄️🚀",
+  "dica": "Lugar",
+  "resposta": "Rússia",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-047",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🎶🥥⛱️🥁",
+  "dica": "Lugar",
+  "resposta": "Salvador",
+  "aceitas": [
+   "bahia"
+  ]
+ },
+ {
+  "id": "em-mundo-048",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🍇❄️🎄🍫",
+  "dica": "Lugar",
+  "resposta": "Gramado",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-049",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🏛️✈️🦅📐",
+  "dica": "Lugar",
+  "resposta": "Brasília",
+  "aceitas": []
  }
 ]

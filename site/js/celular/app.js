@@ -15,6 +15,7 @@ import {
 } from '../comum/visual.js';
 import { coresQuadro, LogoQuadro } from '../comum/quadros.js';
 import { LIMITES } from '../core/conteudo.js';
+import { numeroDaPergunta } from '../core/leitura.js';
 import { aplicarAcao } from '../comum/rabisco.js';
 import { MenuPartida, PartidaEscolhida, Folha, Fechar, folhaAcabouDeFechar } from './menu.js';
 import { FolhaJogadores } from './jogadores.js';
@@ -1462,13 +1463,13 @@ function BombaCel({ v }) {
   const ultimo = b.chutes[b.chutes.length - 1];
   useEffect(() => { if (b.souDono) { vibrar(ultimo ? 40 : [60, 40, 60]); ref.current?.focus(); } }, [b.souDono, b.chutes.length]);
   const lista = html`<div class="chutes-cel">${b.chutes.slice(-6).map((c) => html`
-    <span class=${`chute-cel ${c.dica}`}>${pontos(c.valor)} ${c.dica === 'mais' ? '▲' : '▼'}</span>`)}</div>`;
+    <span class=${`chute-cel ${c.dica}`}>${numeroDaPergunta(b.pergunta, c.valor)} ${c.dica === 'mais' ? '▲' : '▼'}</span>`)}</div>`;
   if (!b.souDono) {
     return html`<div class="bomba-cel">
       ${b.souProximo ? html`<p class="bomba-aviso">Você é o próximo! Prepare-se…</p>` : ''}
       ${b.dono ? html`<div class="tw-flex tw-items-center tw-justify-center [gap:12px] [font-size:20px] [background:rgba(0,0,0,.25)] [border-radius:16px] [padding:10px]"><${Avatar} id=${b.dono.personagem} tamanho="16vw" /><span>O balão está com <b>${b.dono.nome}</b></span></div>` : ''}
       <p class="[font-size:21px] tw-font-extrabold [background:rgba(255,255,255,.95)] [color:#24104f] [border-radius:16px] [padding:12px_14px]">${b.pergunta.enunciado}</p>
-      <p class="bomba-faixa">Entre <b>${pontos(b.faixa[0])}</b> e <b>${pontos(b.faixa[1])}</b></p>
+      <p class="bomba-faixa">Entre <b>${numeroDaPergunta(b.pergunta, b.faixa[0])}</b> e <b>${numeroDaPergunta(b.pergunta, b.faixa[1])}</b></p>
       ${lista}
     </div>`;
   }
@@ -1482,8 +1483,8 @@ function BombaCel({ v }) {
   return html`<div class="bomba-cel minha">
     <p class="bomba-aviso">🎈 O balão está com você!</p>
     <p class="[font-size:21px] tw-font-extrabold [background:rgba(255,255,255,.95)] [color:#24104f] [border-radius:16px] [padding:12px_14px]">${b.pergunta.enunciado}</p>
-    ${ultimo ? html`<div class=${`dica-bomba ${ultimo.dica}`} key=${b.chutes.length}>${pontos(ultimo.valor)}? <b>${ultimo.dica === 'mais' ? '▲ MAIS' : '▼ MENOS'}</b></div>` : ''}
-    <p class="bomba-faixa">Entre <b>${pontos(b.faixa[0])}</b> e <b>${pontos(b.faixa[1])}</b>${b.pergunta.unidade ? ` ${b.pergunta.unidade}` : ''}</p>
+    ${ultimo ? html`<div class=${`dica-bomba ${ultimo.dica}`} key=${b.chutes.length}>${numeroDaPergunta(b.pergunta, ultimo.valor)}? <b>${ultimo.dica === 'mais' ? '▲ MAIS' : '▼ MENOS'}</b></div>` : ''}
+    <p class="bomba-faixa">Entre <b>${numeroDaPergunta(b.pergunta, b.faixa[0])}</b> e <b>${numeroDaPergunta(b.pergunta, b.faixa[1])}</b>${b.pergunta.unidade ? ` ${b.pergunta.unidade}` : ''}</p>
     <form class="digitar" onSubmit=${enviar}>
       <div class="numero-linha">
         <input ref=${ref} value=${txt} inputmode="numeric" maxlength="9" autocomplete="off"

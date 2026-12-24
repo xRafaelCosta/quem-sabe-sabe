@@ -4498,5 +4498,680 @@
   ],
   "correta": 3,
   "explicacao": "Caio não pode ser verdadeiro. Com dois mentirosos, Ari e Caio, só Beto acerta."
+ },
+ {
+  "id": "lg-gerais-301",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Qual número vem a seguir? 4, 8, 16, 32, ...",
+  "alternativas": [
+   "64",
+   "48",
+   "60",
+   "128"
+  ],
+  "correta": 0,
+  "explicacao": "Cada número é o dobro do anterior."
+ },
+ {
+  "id": "lg-gerais-302",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Qual número vem a seguir? 100, 92, 84, 76, ...",
+  "alternativas": [
+   "70",
+   "66",
+   "68",
+   "72"
+  ],
+  "correta": 2,
+  "explicacao": "Tira-se 8 a cada passo."
+ },
+ {
+  "id": "lg-gerais-303",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Qual número vem a seguir? 7, 14, 28, 56, ...",
+  "alternativas": [
+   "120",
+   "84",
+   "112",
+   "98"
+  ],
+  "correta": 2,
+  "explicacao": "Cada número é o dobro do anterior."
+ },
+ {
+  "id": "lg-gerais-304",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Qual número vem a seguir? 3, 4, 6, 9, 13, ...",
+  "alternativas": [
+   "18",
+   "17",
+   "16",
+   "19"
+  ],
+  "correta": 0,
+  "explicacao": "Somam-se 1, 2, 3, 4 e agora 5."
+ },
+ {
+  "id": "lg-gerais-305",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Qual número vem a seguir? 1, 2, 6, 24, 120, ...",
+  "alternativas": [
+   "720",
+   "600",
+   "480",
+   "240"
+  ],
+  "correta": 0,
+  "explicacao": "Multiplica-se por 2, 3, 4, 5 e agora por 6."
+ },
+ {
+  "id": "lg-gerais-306",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Qual número vem a seguir? 81, 27, 9, 3, ...",
+  "alternativas": [
+   "6",
+   "0",
+   "2",
+   "1"
+  ],
+  "correta": 3,
+  "explicacao": "Cada número é o anterior dividido por 3."
+ },
+ {
+  "id": "lg-gerais-307",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Qual número vem a seguir? 11, 22, 33, 44, ...",
+  "alternativas": [
+   "54",
+   "55",
+   "66",
+   "50"
+  ],
+  "correta": 1,
+  "explicacao": "São os múltiplos de 11."
+ },
+ {
+  "id": "lg-gerais-308",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Qual número vem a seguir? 5, 11, 23, 47, ...",
+  "alternativas": [
+   "96",
+   "71",
+   "94",
+   "95"
+  ],
+  "correta": 3,
+  "explicacao": "Dobra-se o número e soma-se 1."
+ },
+ {
+  "id": "lg-gerais-309",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Qual número vem a seguir? 60, 30, 32, 16, 18, ...",
+  "alternativas": [
+   "10",
+   "8",
+   "20",
+   "9"
+  ],
+  "correta": 3,
+  "explicacao": "Divide por 2, soma 2, divide por 2 e assim por diante."
+ },
+ {
+  "id": "lg-gerais-310",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "enunciado": "Qual letra vem a seguir? A, C, E, G, ...",
+  "alternativas": [
+   "J",
+   "H",
+   "I",
+   "K"
+  ],
+  "correta": 2,
+  "explicacao": "Pula-se uma letra de cada vez."
+ },
+ {
+  "id": "lg-gerais-311",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Qual letra vem a seguir? Z, X, V, T, ...",
+  "alternativas": [
+   "S",
+   "Q",
+   "R",
+   "P"
+  ],
+  "correta": 2,
+  "explicacao": "Anda-se de trás para a frente, pulando uma letra."
+ },
+ {
+  "id": "lg-gerais-312",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Qual letra vem a seguir? J, F, M, A, M, J, J, ...",
+  "alternativas": [
+   "A",
+   "J",
+   "M",
+   "S"
+  ],
+  "correta": 0,
+  "explicacao": "São as iniciais dos meses. Depois de julho vem agosto."
+ },
+ {
+  "id": "lg-gerais-313",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "enunciado": "Qual destes é o intruso? Cenoura, beterraba, batata, alface.",
+  "alternativas": [
+   "Beterraba",
+   "Alface",
+   "Batata",
+   "Cenoura"
+  ],
+  "correta": 1,
+  "explicacao": "A alface é folha. As outras crescem debaixo da terra."
+ },
+ {
+  "id": "lg-gerais-314",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Qual destes é o intruso? Mercúrio, Vênus, Lua, Marte.",
+  "alternativas": [
+   "Vênus",
+   "Lua",
+   "Mercúrio",
+   "Marte"
+  ],
+  "correta": 1,
+  "explicacao": "A Lua é um satélite. Os outros são planetas."
+ },
+ {
+  "id": "lg-gerais-315",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Qual destes é o intruso? Paris, Roma, Madri, Barcelona.",
+  "alternativas": [
+   "Barcelona",
+   "Paris",
+   "Roma",
+   "Madri"
+  ],
+  "correta": 0,
+  "explicacao": "Barcelona não é capital de país."
+ },
+ {
+  "id": "lg-gerais-316",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Qual destes é o intruso? Triângulo, quadrado, círculo, pentágono.",
+  "alternativas": [
+   "Pentágono",
+   "Círculo",
+   "Triângulo",
+   "Quadrado"
+  ],
+  "correta": 1,
+  "explicacao": "O círculo não tem lados retos."
+ },
+ {
+  "id": "lg-gerais-317",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Pássaro está para ninho assim como abelha está para...",
+  "alternativas": [
+   "Colmeia",
+   "Mel",
+   "Ferrão",
+   "Flor"
+  ],
+  "correta": 0,
+  "explicacao": "É a casa de cada um."
+ },
+ {
+  "id": "lg-gerais-318",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "enunciado": "Luva está para mão assim como meia está para...",
+  "alternativas": [
+   "Braço",
+   "Pé",
+   "Sapato",
+   "Perna"
+  ],
+  "correta": 1,
+  "explicacao": "É a parte do corpo que cada peça veste."
+ },
+ {
+  "id": "lg-gerais-319",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Médico está para hospital assim como professor está para...",
+  "alternativas": [
+   "Escola",
+   "Aluno",
+   "Lousa",
+   "Livro"
+  ],
+  "correta": 0,
+  "explicacao": "É o lugar onde cada um trabalha."
+ },
+ {
+  "id": "lg-gerais-320",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Relógio está para tempo assim como termômetro está para...",
+  "alternativas": [
+   "Remédio",
+   "Temperatura",
+   "Febre",
+   "Calor"
+  ],
+  "correta": 1,
+  "explicacao": "É o que cada instrumento mede."
+ },
+ {
+  "id": "lg-gerais-321",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Um pai tem 40 anos e o filho tem 10. Em quantos anos o pai terá o dobro da idade do filho?",
+  "alternativas": [
+   "30",
+   "10",
+   "20",
+   "15"
+  ],
+  "correta": 2,
+  "explicacao": "Daqui a 20 anos eles terão 60 e 30."
+ },
+ {
+  "id": "lg-gerais-322",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Um tijolo pesa 1 quilo mais meio tijolo. Quanto pesa o tijolo inteiro?",
+  "alternativas": [
+   "2 quilos",
+   "1 quilo",
+   "1 quilo e meio",
+   "3 quilos"
+  ],
+  "correta": 0,
+  "explicacao": "Se meio tijolo pesa 1 quilo, o inteiro pesa 2."
+ },
+ {
+  "id": "lg-gerais-323",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Um caramujo sobe 3 metros de dia e escorrega 2 à noite. Em que dia ele sai de um poço de 5 metros?",
+  "alternativas": [
+   "No terceiro dia",
+   "No quarto dia",
+   "No quinto dia",
+   "No segundo dia"
+  ],
+  "correta": 0,
+  "explicacao": "Ele começa o terceiro dia em 2 metros, sobe 3 e sai."
+ },
+ {
+  "id": "lg-gerais-324",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Três gatos pegam três ratos em três minutos. Quantos gatos pegam 100 ratos em 100 minutos?",
+  "alternativas": [
+   "33",
+   "3",
+   "100",
+   "30"
+  ],
+  "correta": 1,
+  "explicacao": "Os mesmos três gatos pegam um rato por minuto."
+ },
+ {
+  "id": "lg-gerais-325",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantas vezes se usa o algarismo 1 para escrever de 1 a 20?",
+  "alternativas": [
+   "10",
+   "13",
+   "12",
+   "11"
+  ],
+  "correta": 2,
+  "explicacao": "Está em 1, 10, 11 duas vezes e de 12 a 19."
+ },
+ {
+  "id": "lg-gerais-326",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Uma vela acesa dura 6 horas. Quanto duram três velas iguais, acesas ao mesmo tempo?",
+  "alternativas": [
+   "18 horas",
+   "6 horas",
+   "3 horas",
+   "2 horas"
+  ],
+  "correta": 1,
+  "explicacao": "Todas queimam juntas."
+ },
+ {
+  "id": "lg-gerais-327",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos bichos de cada espécie Moisés levou na arca?",
+  "alternativas": [
+   "Sete",
+   "Nenhum",
+   "Um",
+   "Dois"
+  ],
+  "correta": 1,
+  "explicacao": "Quem levou os bichos na arca foi Noé."
+ },
+ {
+  "id": "lg-gerais-328",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "enunciado": "O que quanto mais se tira, maior fica?",
+  "alternativas": [
+   "Buraco",
+   "Conta",
+   "Bolo",
+   "Balão"
+  ],
+  "correta": 0,
+  "explicacao": "Tirando terra, o buraco cresce."
+ },
+ {
+  "id": "lg-gerais-329",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "enunciado": "O que tem dentes, mas não morde?",
+  "alternativas": [
+   "Pente",
+   "Boca",
+   "Cachorro",
+   "Garfo de bebê"
+  ],
+  "correta": 0,
+  "explicacao": "Os dentes do pente só arrumam o cabelo."
+ },
+ {
+  "id": "lg-gerais-330",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "O que sobe e desce, mas não sai do lugar?",
+  "alternativas": [
+   "Balão",
+   "Avião",
+   "Elevador",
+   "Escada"
+  ],
+  "correta": 3,
+  "explicacao": "A escada fica parada, quem se move é a pessoa."
+ },
+ {
+  "id": "lg-gerais-331",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "O que é seu, mas os outros usam mais do que você?",
+  "alternativas": [
+   "Seu nome",
+   "Seu dinheiro",
+   "Sua casa",
+   "Seu celular"
+  ],
+  "correta": 0,
+  "explicacao": "São os outros que chamam você pelo nome."
+ },
+ {
+  "id": "lg-gerais-332",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "O que passa pelo vidro e não quebra?",
+  "alternativas": [
+   "A chuva",
+   "A luz",
+   "O vento",
+   "A pedra"
+  ],
+  "correta": 1,
+  "explicacao": "A luz atravessa o vidro."
+ },
+ {
+  "id": "lg-gerais-333",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "O que anda com os pés na cabeça?",
+  "alternativas": [
+   "Chapéu",
+   "Piolho",
+   "Bailarina",
+   "Aranha"
+  ],
+  "correta": 1,
+  "explicacao": "O piolho anda sobre a cabeça das pessoas."
+ },
+ {
+  "id": "lg-gerais-334",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Cai em pé e corre deitada. O que é?",
+  "alternativas": [
+   "Bola",
+   "Folha",
+   "Chuva",
+   "Cobra"
+  ],
+  "correta": 2,
+  "explicacao": "Ela cai do céu e escorre pelo chão."
+ },
+ {
+  "id": "lg-gerais-335",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "O que tem cidades, rios e estradas, mas não tem gente nem água?",
+  "alternativas": [
+   "Mapa",
+   "Deserto",
+   "Lua",
+   "Maquete viva"
+  ],
+  "correta": 0,
+  "explicacao": "No mapa tudo está só desenhado."
+ },
+ {
+  "id": "lg-gerais-336",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Se anteontem foi domingo, que dia será depois de amanhã?",
+  "alternativas": [
+   "Quinta",
+   "Terça",
+   "Sexta",
+   "Quarta"
+  ],
+  "correta": 0,
+  "explicacao": "Hoje é terça. Depois de amanhã é quinta."
+ },
+ {
+  "id": "lg-gerais-337",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Um livro e um marcador custam 11 reais. O livro custa 10 a mais que o marcador. Quanto custa o marcador?",
+  "alternativas": [
+   "2 reais",
+   "1 real",
+   "50 centavos",
+   "10 centavos"
+  ],
+  "correta": 2,
+  "explicacao": "O livro custa 10,50 e o marcador 0,50. A diferença é 10."
+ },
+ {
+  "id": "lg-gerais-338",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Um lago dobra de algas todo dia e enche em 30 dias. Em que dia estava pela metade?",
+  "alternativas": [
+   "20",
+   "29",
+   "15",
+   "25"
+  ],
+  "correta": 1,
+  "explicacao": "No dia anterior ao último ele tinha a metade."
+ },
+ {
+  "id": "lg-gerais-339",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Ana é mais alta que Bia. Bia é mais alta que Cris. Quem é a mais baixa?",
+  "alternativas": [
+   "Bia",
+   "Cris",
+   "Ana",
+   "Não dá para saber"
+  ],
+  "correta": 1,
+  "explicacao": "Cris fica abaixo de Bia, que fica abaixo de Ana."
+ },
+ {
+  "id": "lg-gerais-340",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Hoje é terça. Que dia será daqui a 10 dias?",
+  "alternativas": [
+   "Segunda",
+   "Sexta",
+   "Quinta",
+   "Sábado"
+  ],
+  "correta": 1,
+  "explicacao": "Sete dias depois é terça, e mais três é sexta."
+ },
+ {
+  "id": "lg-gerais-341",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Se todas as rosas são flores, e algumas flores murcham rápido, o que é certo?",
+  "alternativas": [
+   "Toda rosa é uma flor",
+   "Nenhuma rosa murcha",
+   "Toda rosa murcha rápido",
+   "Toda flor é uma rosa"
+  ],
+  "correta": 0,
+  "explicacao": "Só isso é garantido pelas frases."
+ },
+ {
+  "id": "lg-gerais-342",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "dificil",
+  "enunciado": "Com 3 e 5 litros, você quer 4 litros. O que faz primeiro no caminho mais curto?",
+  "alternativas": [
+   "Encher a de 5",
+   "Jogar tudo fora",
+   "Encher as duas",
+   "Encher a de 3"
+  ],
+  "correta": 0,
+  "explicacao": "Enche a de 5, passa 3 para a outra e sobram 2. Depois repete até fazer 4."
+ },
+ {
+  "id": "lg-gerais-343",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Uma pizza é cortada com 3 cortes retos que passam pelo meio. Quantos pedaços ela tem?",
+  "alternativas": [
+   "8",
+   "4",
+   "3",
+   "6"
+  ],
+  "correta": 3,
+  "explicacao": "Cada corte pelo centro cria dois pedaços."
+ },
+ {
+  "id": "lg-gerais-344",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Em uma sala há 4 cantos, e em cada canto um gato. Cada gato vê três gatos. Quantos gatos há?",
+  "alternativas": [
+   "7",
+   "12",
+   "4",
+   "16"
+  ],
+  "correta": 2,
+  "explicacao": "São só os quatro gatos, um em cada canto."
+ },
+ {
+  "id": "lg-gerais-345",
+  "tipo": "logica",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos minutos faltam para as 11 horas se faz 10 minutos que eram 10h30?",
+  "alternativas": [
+   "40",
+   "30",
+   "10",
+   "20"
+  ],
+  "correta": 3,
+  "explicacao": "Agora são 10h40, e faltam 20 minutos."
  }
 ]

@@ -14108,6 +14108,12 @@ body.com-folha {
   min-height: 32px;
 }
 
+.temas-dica {
+  margin: 0 0 8px;
+  font-size: 15px;
+  opacity: .85;
+}
+
 .folha-ajustes .temas {
   gap: 8px;
 }

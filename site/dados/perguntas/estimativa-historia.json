@@ -8,5 +8,7 @@
 {"id":"es-historia-007","tipo":"estimativa","categoria":"historia","dificuldade":"dificil","enunciado":"Quantos metros de altura tem o Arco do Triunfo, em Paris?","resposta":50,"unidade":"metros"},
 {"id":"es-historia-008","tipo":"estimativa","categoria":"historia","dificuldade":"dificil","enunciado":"Quantos metros de altura têm as torres da Catedral de Notre-Dame, em Paris?","resposta":69,"unidade":"metros"},
 {"id":"es-historia-009","tipo":"estimativa","categoria":"historia","dificuldade":"dificil","enunciado":"Quantos metros de altura tem a Pirâmide do Sol, em Teotihuacán, no México?","resposta":65,"unidade":"metros"},
-{"id":"es-historia-010","tipo":"estimativa","categoria":"historia","dificuldade":"media","enunciado":"Quantos quilômetros teve o voo de Lindbergh entre Nova York e Paris, em 1927?","resposta":5800,"unidade":"km"}
+{"id":"es-historia-010","tipo":"estimativa","categoria":"historia","dificuldade":"media","enunciado":"Quantos quilômetros teve o voo de Lindbergh entre Nova York e Paris, em 1927?","resposta":5800,"unidade":"km"},
+{"id":"es-historia-011","tipo":"estimativa","categoria":"historia","dificuldade":"media","enunciado":"Quantos meses durou a construção do Cristo Redentor, mais ou menos?","resposta":60,"unidade":"meses"},
+{"id":"es-historia-012","tipo":"estimativa","categoria":"historia","dificuldade":"dificil","enunciado":"Quantas horas durou a viagem da Apollo 11, da partida até a volta ao mar?","resposta":195,"unidade":"horas"}
 ]

@@ -394,5 +394,41 @@
   "enunciado": "Quantos quilômetros quadrados tem a Islândia?",
   "resposta": 103000,
   "unidade": "km²"
+ },
+ {
+  "id": "es-mundo-045",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos degraus tem a Torre de Pisa, mais ou menos?",
+  "resposta": 290,
+  "unidade": "degraus"
+ },
+ {
+  "id": "es-mundo-046",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantas ilhas tem a Indonésia, mais ou menos?",
+  "resposta": 17000,
+  "unidade": "ilhas"
+ },
+ {
+  "id": "es-mundo-047",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros separam São Paulo de Lisboa em linha reta, mais ou menos?",
+  "resposta": 7900,
+  "unidade": "quilômetros"
+ },
+ {
+  "id": "es-mundo-048",
+  "tipo": "estimativa",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Quantos quilômetros quadrados tem Portugal, mais ou menos?",
+  "resposta": 92000,
+  "unidade": "quilômetros quadrados"
  }
 ]

@@ -720,5 +720,43 @@
    "1990",
    "1998"
   ]
+ },
+ {
+  "id": "or-ciencia-039",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do que derrete com menos calor ao que precisa de mais.",
+  "itens": [
+   "Gelo",
+   "Chumbo",
+   "Ouro",
+   "Ferro"
+  ],
+  "valores": [
+   "0 grau",
+   "327 graus",
+   "1.064 graus",
+   "1.538 graus"
+  ]
+ },
+ {
+  "id": "or-ciencia-040",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do menor para o maior.",
+  "itens": [
+   "Vírus",
+   "Célula",
+   "Formiga",
+   "Rato"
+  ],
+  "valores": [
+   "nem dá para ver",
+   "só no microscópio",
+   "milímetros",
+   "centímetros"
+  ]
  }
 ]

@@ -250,5 +250,122 @@
   "enunciado": "Quantos anos viveu a cientista Marie Curie?",
   "resposta": 66,
   "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-029",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos dias tem um ano no calendário islâmico, mais ou menos?",
+  "resposta": 354,
+  "unidade": "dias"
+ },
+ {
+  "id": "es-gerais-030",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos viveu o cantor Elvis Presley?",
+  "resposta": 42,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-031",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos viveu a princesa Diana?",
+  "resposta": 36,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-032",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos viveu o cantor Michael Jackson?",
+  "resposta": 50,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-033",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos viveu a pintora Frida Kahlo?",
+  "resposta": 47,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-034",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos viveu o pintor Van Gogh?",
+  "resposta": 37,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-035",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos viveu o piloto Ayrton Senna?",
+  "resposta": 34,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-036",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos viveu a cantora Carmen Miranda?",
+  "resposta": 46,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-037",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos viveu Pelé?",
+  "resposta": 82,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-038",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos viveu o apresentador Silvio Santos?",
+  "resposta": 93,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-039",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos viveu o arquiteto Oscar Niemeyer?",
+  "resposta": 104,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-040",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos viveu o presidente Getúlio Vargas?",
+  "resposta": 72,
+  "unidade": "anos"
+ },
+ {
+  "id": "es-gerais-041",
+  "tipo": "estimativa",
+  "categoria": "gerais",
+  "dificuldade": "media",
+  "enunciado": "Quantos anos viveu a escritora Clarice Lispector?",
+  "resposta": 56,
+  "unidade": "anos"
  }
 ]

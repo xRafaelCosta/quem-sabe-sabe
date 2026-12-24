@@ -497,5 +497,15 @@
   "dica": "Música",
   "resposta": "Baby Shark",
   "aceitas": []
+ },
+ {
+  "id": "em-musica-043",
+  "tipo": "emoji",
+  "categoria": "musica",
+  "dificuldade": "media",
+  "emojis": "🎵🚕👧",
+  "dica": "Música",
+  "resposta": "Vou de Táxi",
+  "aceitas": []
  }
 ]

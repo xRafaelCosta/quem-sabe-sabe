@@ -250,5 +250,50 @@
   "enunciado": "Quantos mililitros tem uma xícara de chá nas receitas brasileiras?",
   "resposta": 240,
   "unidade": "mililitros"
+ },
+ {
+  "id": "es-comida-029",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantos por cento da melancia é água, mais ou menos?",
+  "resposta": 92,
+  "unidade": "por cento"
+ },
+ {
+  "id": "es-comida-030",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantos gramas tem uma xícara de farinha de trigo, mais ou menos?",
+  "resposta": 120,
+  "unidade": "gramas"
+ },
+ {
+  "id": "es-comida-031",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantos gramas pesa um ovo de galinha com a casca, mais ou menos?",
+  "resposta": 55,
+  "unidade": "gramas"
+ },
+ {
+  "id": "es-comida-032",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantos gramas tem uma xícara de açúcar, mais ou menos?",
+  "resposta": 180,
+  "unidade": "gramas"
+ },
+ {
+  "id": "es-comida-033",
+  "tipo": "estimativa",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "enunciado": "Quantos gramas pesa um limão médio, mais ou menos?",
+  "resposta": 100,
+  "unidade": "gramas"
  }
 ]

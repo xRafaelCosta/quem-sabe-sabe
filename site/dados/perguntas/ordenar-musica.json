@@ -549,5 +549,43 @@
       "1877",
       "1928"
     ]
+  },
+  {
+    "id": "or-musica-030",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Do artista que nasceu primeiro para o que nasceu por último.",
+    "itens": [
+      "Elvis Presley",
+      "Roberto Carlos",
+      "Michael Jackson",
+      "Anitta"
+    ],
+    "valores": [
+      "1935",
+      "1941",
+      "1958",
+      "1993"
+    ]
+  },
+  {
+    "id": "or-musica-031",
+    "tipo": "ordenar",
+    "categoria": "musica",
+    "dificuldade": "media",
+    "enunciado": "Do instrumento com menos cordas para o com mais.",
+    "itens": [
+      "Berimbau",
+      "Cavaquinho",
+      "Violão",
+      "Harpa"
+    ],
+    "valores": [
+      "1 corda",
+      "4 cordas",
+      "6 cordas",
+      "47 cordas"
+    ]
   }
 ]

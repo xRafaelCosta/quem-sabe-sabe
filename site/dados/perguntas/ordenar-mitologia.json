@@ -1,0 +1,5 @@
+[
+ {"id": "or-mitologia-001", "tipo": "ordenar", "categoria": "mitologia", "dificuldade": "media", "enunciado": "Da menor para a maior quantidade de cabeças.", "itens": ["Centauro", "Cérbero", "Hidra de Lerna", "Dragão Ládon"], "valores": ["1 cabeça", "3 cabeças", "9 cabeças", "100 cabeças"]},
+ {"id": "or-mitologia-002", "tipo": "ordenar", "categoria": "mitologia", "dificuldade": "media", "enunciado": "Da menor para a maior quantidade.", "itens": ["Olhos do ciclope", "Cabeças de Cérbero", "Patas do cavalo de Odin", "Trabalhos de Hércules"], "valores": ["1", "3", "8", "12"]},
+ {"id": "or-mitologia-003", "tipo": "ordenar", "categoria": "mitologia", "dificuldade": "media", "enunciado": "Do deus mais velho para o mais novo da família.", "itens": ["Urano, o avô", "Cronos, o pai", "Zeus, o filho", "Hércules, o neto"], "valores": ["1ª geração", "2ª geração", "3ª geração", "4ª geração"]}
+]

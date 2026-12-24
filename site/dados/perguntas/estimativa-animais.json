@@ -8,5 +8,14 @@
  {"id":"es-animais-007","tipo":"estimativa","categoria":"animais","dificuldade":"media","enunciado":"Quantos ovos põe por ano uma galinha poedeira de granja?","resposta":300,"unidade":"ovos"},
  {"id":"es-animais-008","tipo":"estimativa","categoria":"animais","dificuldade":"media","enunciado":"Quantos quilômetros por hora chega a nadar uma orca?","resposta":56,"unidade":"km/h"},
  {"id":"es-animais-009","tipo":"estimativa","categoria":"animais","dificuldade":"media","enunciado":"Quantos quilos de plantas um elefante come por dia, em média?","resposta":150,"unidade":"quilos"},
- {"id":"es-animais-010","tipo":"estimativa","categoria":"animais","dificuldade":"media","enunciado":"Quantos quilos pesa um urso-polar macho adulto?","resposta":450,"unidade":"quilos"}
+ {"id":"es-animais-010","tipo":"estimativa","categoria":"animais","dificuldade":"media","enunciado":"Quantos quilos pesa um urso-polar macho adulto?","resposta":450,"unidade":"quilos"},
+ {"id": "es-animais-011", "tipo": "estimativa", "categoria": "animais", "dificuldade": "media", "enunciado": "Quantos dentes tem um crocodilo adulto, mais ou menos?", "resposta": 66, "unidade": "dentes"},
+ {"id": "es-animais-012", "tipo": "estimativa", "categoria": "animais", "dificuldade": "media", "enunciado": "Quantos quilômetros por hora um cavalo de corrida alcança?", "resposta": 70, "unidade": "quilômetros por hora"},
+ {"id": "es-animais-013", "tipo": "estimativa", "categoria": "animais", "dificuldade": "media", "enunciado": "Quantos dias uma avestruz leva para chocar os ovos?", "resposta": 42, "unidade": "dias"},
+ {"id": "es-animais-014", "tipo": "estimativa", "categoria": "animais", "dificuldade": "media", "enunciado": "Quantos dias dura a gestação de uma cadela?", "resposta": 63, "unidade": "dias"},
+ {"id": "es-animais-015", "tipo": "estimativa", "categoria": "animais", "dificuldade": "media", "enunciado": "Quantos dias dura a gestação de uma coelha?", "resposta": 31, "unidade": "dias"},
+ {"id": "es-animais-016", "tipo": "estimativa", "categoria": "animais", "dificuldade": "dificil", "enunciado": "Quantas batidas de asa por segundo dá um beija-flor comum?", "resposta": 80, "unidade": "batidas"},
+ {"id": "es-animais-017", "tipo": "estimativa", "categoria": "animais", "dificuldade": "media", "enunciado": "Quantos quilos pesa uma capivara adulta, mais ou menos?", "resposta": 50, "unidade": "quilos"},
+ {"id": "es-animais-018", "tipo": "estimativa", "categoria": "animais", "dificuldade": "media", "enunciado": "Quantos anos pode viver uma tartaruga gigante de Galápagos, mais ou menos?", "resposta": 150, "unidade": "anos"},
+ {"id": "es-animais-019", "tipo": "estimativa", "categoria": "animais", "dificuldade": "media", "enunciado": "Quantos quilômetros por hora um coelho alcança correndo, mais ou menos?", "resposta": 55, "unidade": "quilômetros por hora"}
 ]

@@ -1,0 +1,9 @@
+[
+ {"id": "or-marcas-001", "tipo": "ordenar", "categoria": "marcas", "dificuldade": "media", "enunciado": "Da marca mais antiga para a mais nova.", "itens": ["Levi's", "Coca-Cola", "Adidas", "Red Bull"], "valores": ["1853", "1886", "1949", "1987"]},
+ {"id": "or-marcas-002", "tipo": "ordenar", "categoria": "marcas", "dificuldade": "media", "enunciado": "Da marca mais antiga para a mais nova.", "itens": ["Nestlé", "Chanel", "IKEA", "Zara"], "valores": ["1866", "1910", "1943", "1975"]},
+ {"id": "or-marcas-003", "tipo": "ordenar", "categoria": "marcas", "dificuldade": "media", "enunciado": "Da empresa brasileira mais antiga para a mais nova.", "itens": ["Hering", "Petrobras", "Embraer", "Nubank"], "valores": ["1880", "1953", "1969", "2013"]},
+ {"id": "or-marcas-004", "tipo": "ordenar", "categoria": "marcas", "dificuldade": "dificil", "enunciado": "Da empresa brasileira mais antiga para a mais nova.", "itens": ["Alpargatas", "Garoto", "Bombril", "Natura"], "valores": ["1907", "1929", "1948", "1969"]},
+ {"id": "or-marcas-005", "tipo": "ordenar", "categoria": "marcas", "dificuldade": "media", "enunciado": "Do produto mais antigo para o mais novo.", "itens": ["Aspirina", "Band-Aid", "Bis", "Post-it"], "valores": ["1899", "1920", "1942", "1980"]},
+ {"id": "or-marcas-006", "tipo": "ordenar", "categoria": "marcas", "dificuldade": "media", "enunciado": "Do produto mais antigo para o mais novo.", "itens": ["Oreo", "KitKat", "Pringles", "Nespresso"], "valores": ["1912", "1935", "1968", "1986"]},
+ {"id": "or-marcas-007", "tipo": "ordenar", "categoria": "marcas", "dificuldade": "media", "enunciado": "Do mais antigo para o mais recente, pela fundação.", "itens": ["Nintendo", "Disney", "Sony", "Netflix"], "valores": ["1889", "1923", "1946", "1997"]}
+]

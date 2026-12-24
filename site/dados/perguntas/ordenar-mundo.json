@@ -758,5 +758,81 @@
    "1976",
    "2007"
   ]
+ },
+ {
+  "id": "or-mundo-041",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Da cidade mais ao norte para a mais ao sul.",
+  "itens": [
+   "Londres",
+   "Lisboa",
+   "Cairo",
+   "Buenos Aires"
+  ],
+  "valores": [
+   "51 graus norte",
+   "38 graus norte",
+   "30 graus norte",
+   "34 graus sul"
+  ]
+ },
+ {
+  "id": "or-mundo-042",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Do país menor para o maior, em área.",
+  "itens": [
+   "Portugal",
+   "Alemanha",
+   "Argentina",
+   "Canadá"
+  ],
+  "valores": [
+   "92 mil km²",
+   "357 mil km²",
+   "2,7 milhões km²",
+   "9,9 milhões km²"
+  ]
+ },
+ {
+  "id": "or-mundo-043",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Do monumento mais baixo para o mais alto.",
+  "itens": [
+   "Cristo Redentor",
+   "Big Ben",
+   "Torre Eiffel",
+   "Burj Khalifa"
+  ],
+  "valores": [
+   "38 metros",
+   "96 metros",
+   "330 metros",
+   "828 metros"
+  ]
+ },
+ {
+  "id": "or-mundo-044",
+  "tipo": "ordenar",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "enunciado": "Do lugar mais quente para o mais frio, em média.",
+  "itens": [
+   "Dubai",
+   "Rio de Janeiro",
+   "Paris",
+   "Polo Sul"
+  ],
+  "valores": [
+   "28 graus",
+   "24 graus",
+   "12 graus",
+   "49 graus negativos"
+  ]
  }
 ]

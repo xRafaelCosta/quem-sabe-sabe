@@ -4862,5 +4862,837 @@
   "correta": 1,
   "completo": "Quem nunca comeu melado, quando come se lambuza",
   "significado": "Quem não está acostumado exagera."
+ },
+ {
+  "id": "cd-portugues-305",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Quem tem pressa",
+  "alternativas": [
+   "dorme pouco",
+   "chega cansado",
+   "come cru",
+   "perde o trem"
+  ],
+  "correta": 2,
+  "completo": "Quem tem pressa come cru",
+  "significado": "A pressa faz as coisas saírem malfeitas."
+ },
+ {
+  "id": "cd-portugues-306",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Cavalo bom e homem valente",
+  "alternativas": [
+   "vivem na estrada",
+   "ninguém segura",
+   "só na chegada se conhece",
+   "não se empresta"
+  ],
+  "correta": 2,
+  "completo": "Cavalo bom e homem valente só na chegada se conhece",
+  "significado": "O valor aparece no resultado, não na promessa."
+ },
+ {
+  "id": "cd-portugues-307",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Pão, pão,",
+  "alternativas": [
+   "mesa posta",
+   "queijo, queijo",
+   "manteiga também",
+   "leite, leite"
+  ],
+  "correta": 1,
+  "completo": "Pão, pão, queijo, queijo",
+  "significado": "Falar as coisas do jeito que elas são."
+ },
+ {
+  "id": "cd-portugues-308",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Quem muito dorme",
+  "alternativas": [
+   "acorda tarde",
+   "engorda cedo",
+   "pouco aprende",
+   "sonha alto"
+  ],
+  "correta": 2,
+  "completo": "Quem muito dorme pouco aprende",
+  "significado": "Quem é preguiçoso perde oportunidades."
+ },
+ {
+  "id": "cd-portugues-309",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Boi sonso",
+  "alternativas": [
+   "leite pouco",
+   "sela de ouro",
+   "chifrada certa",
+   "pasto alheio"
+  ],
+  "correta": 2,
+  "completo": "Boi sonso chifrada certa",
+  "significado": "Cuidado com quem parece bonzinho demais."
+ },
+ {
+  "id": "cd-portugues-310",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "É melhor pingar",
+  "alternativas": [
+   "do que secar",
+   "do que chover",
+   "do que molhar",
+   "do que transbordar"
+  ],
+  "correta": 0,
+  "completo": "É melhor pingar do que secar",
+  "significado": "Um pouco sempre é melhor que nada."
+ },
+ {
+  "id": "cd-portugues-311",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Quem planta",
+  "alternativas": [
+   "chove",
+   "colhe",
+   "vende",
+   "espera"
+  ],
+  "correta": 1,
+  "completo": "Quem planta colhe",
+  "significado": "Todo esforço traz um resultado."
+ },
+ {
+  "id": "cd-portugues-312",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Mais perdido que",
+  "alternativas": [
+   "relógio parado",
+   "chave em bolso",
+   "cego em tiroteio",
+   "bola em jogo"
+  ],
+  "correta": 2,
+  "completo": "Mais perdido que cego em tiroteio",
+  "significado": "Comparação para quem não entende nada do que acontece."
+ },
+ {
+  "id": "cd-portugues-313",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Mais feliz que",
+  "alternativas": [
+   "galo na chuva",
+   "peixe na rede",
+   "pinto no lixo",
+   "gato no banho"
+  ],
+  "correta": 2,
+  "completo": "Mais feliz que pinto no lixo",
+  "significado": "Comparação para quem está muito contente."
+ },
+ {
+  "id": "cd-portugues-314",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Mais por fora que",
+  "alternativas": [
+   "umbigo de vedete",
+   "bola na trave",
+   "cadarço de bota",
+   "janela de trem"
+  ],
+  "correta": 0,
+  "completo": "Mais por fora que umbigo de vedete",
+  "significado": "Comparação para quem não sabe de nada."
+ },
+ {
+  "id": "cd-portugues-315",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Mais sujo que",
+  "alternativas": [
+   "sola de rei",
+   "mão de padre",
+   "pena de pato",
+   "pau de galinheiro"
+  ],
+  "correta": 3,
+  "completo": "Mais sujo que pau de galinheiro",
+  "significado": "Comparação para algo ou alguém muito sujo."
+ },
+ {
+  "id": "cd-portugues-316",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Liso que nem",
+  "alternativas": [
+   "quiabo",
+   "parede",
+   "gelo seco",
+   "tapete"
+  ],
+  "correta": 0,
+  "completo": "Liso que nem quiabo",
+  "significado": "Comparação para quem escapa de tudo."
+ },
+ {
+  "id": "cd-portugues-317",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Mais velho que",
+  "alternativas": [
+   "o tapete da sala",
+   "andar para a frente",
+   "a barba do rei",
+   "a serra do mar"
+  ],
+  "correta": 1,
+  "completo": "Mais velho que andar para a frente",
+  "significado": "Comparação para uma coisa muito antiga."
+ },
+ {
+  "id": "cd-portugues-318",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Tão certo como",
+  "alternativas": [
+   "o rio sobe a serra",
+   "o gato late",
+   "a noite tem sol",
+   "dois e dois são quatro"
+  ],
+  "correta": 3,
+  "completo": "Tão certo como dois e dois são quatro",
+  "significado": "Comparação para algo sem nenhuma dúvida."
+ },
+ {
+  "id": "cd-portugues-319",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Mais fácil que",
+  "alternativas": [
+   "tirar doce de criança",
+   "dormir em pé",
+   "subir a montanha",
+   "vender areia"
+  ],
+  "correta": 0,
+  "completo": "Mais fácil que tirar doce de criança",
+  "significado": "Comparação para uma tarefa muito simples."
+ },
+ {
+  "id": "cd-portugues-320",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Sair de fininho,",
+  "alternativas": [
+   "à italiana",
+   "à paulista",
+   "à inglesa",
+   "à francesa"
+  ],
+  "correta": 3,
+  "completo": "Sair de fininho, à francesa",
+  "significado": "Sair da festa sem se despedir de ninguém."
+ },
+ {
+  "id": "cd-portugues-321",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "media",
+  "inicio": "Ficar a ver",
+  "alternativas": [
+   "a banda",
+   "estrelas",
+   "o trem",
+   "navios"
+  ],
+  "correta": 3,
+  "completo": "Ficar a ver navios",
+  "significado": "Ficar esperando por algo que não vem."
+ },
+ {
+  "id": "cd-portugues-322",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Trocar seis",
+  "alternativas": [
+   "por oito",
+   "por meia dúzia",
+   "por nada",
+   "por sete"
+  ],
+  "correta": 1,
+  "completo": "Trocar seis por meia dúzia",
+  "significado": "Fazer uma troca que não muda nada."
+ },
+ {
+  "id": "cd-portugues-323",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Colocar o carro",
+  "alternativas": [
+   "na frente dos bois",
+   "no meio da rua",
+   "na porta de casa",
+   "na sombra da igreja"
+  ],
+  "correta": 0,
+  "completo": "Colocar o carro na frente dos bois",
+  "significado": "Fazer as coisas na ordem errada."
+ },
+ {
+  "id": "cd-portugues-324",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Procurar chifre",
+  "alternativas": [
+   "em pé de cabra",
+   "em pasto seco",
+   "em casa de vaca",
+   "em cabeça de cavalo"
+  ],
+  "correta": 3,
+  "completo": "Procurar chifre em cabeça de cavalo",
+  "significado": "Inventar problema onde não existe."
+ },
+ {
+  "id": "cd-portugues-325",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Fazer das tripas",
+  "alternativas": [
+   "linguiça",
+   "barriga",
+   "coração",
+   "corda"
+  ],
+  "correta": 2,
+  "completo": "Fazer das tripas coração",
+  "significado": "Fazer um esforço enorme para conseguir algo."
+ },
+ {
+  "id": "cd-portugues-326",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Matar a cobra",
+  "alternativas": [
+   "e mostrar o pau",
+   "e correr dela",
+   "e vender o couro",
+   "e pedir perdão"
+  ],
+  "correta": 0,
+  "completo": "Matar a cobra e mostrar o pau",
+  "significado": "Fazer e provar o que fez."
+ },
+ {
+  "id": "cd-portugues-327",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Dar nó",
+  "alternativas": [
+   "em fio de vento",
+   "em rabo de peixe",
+   "em perna de mesa",
+   "em pingo d'água"
+  ],
+  "correta": 3,
+  "completo": "Dar nó em pingo d'água",
+  "significado": "Ser esperto a ponto de fazer o impossível."
+ },
+ {
+  "id": "cd-portugues-328",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Enxugar",
+  "alternativas": [
+   "areia",
+   "gelo",
+   "chuva",
+   "pano"
+  ],
+  "correta": 1,
+  "completo": "Enxugar gelo",
+  "significado": "Fazer um esforço que não leva a nada."
+ },
+ {
+  "id": "cd-portugues-329",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Tirar o cavalinho",
+  "alternativas": [
+   "do pasto",
+   "da festa",
+   "da chuva",
+   "da cerca"
+  ],
+  "correta": 2,
+  "completo": "Tirar o cavalinho da chuva",
+  "significado": "Desistir de esperar por alguma coisa."
+ },
+ {
+  "id": "cd-portugues-330",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Comer o pão",
+  "alternativas": [
+   "antes do almoço",
+   "que a vizinha fez",
+   "que o diabo amassou",
+   "sem manteiga"
+  ],
+  "correta": 2,
+  "completo": "Comer o pão que o diabo amassou",
+  "significado": "Passar por muitas dificuldades."
+ },
+ {
+  "id": "cd-portugues-331",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Dar com a língua",
+  "alternativas": [
+   "nos dentes",
+   "no sorvete",
+   "na parede",
+   "no céu da boca"
+  ],
+  "correta": 0,
+  "completo": "Dar com a língua nos dentes",
+  "significado": "Contar um segredo sem querer."
+ },
+ {
+  "id": "cd-portugues-332",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Falar pelos",
+  "alternativas": [
+   "cotovelos",
+   "ouvidos",
+   "joelhos",
+   "cabelos"
+  ],
+  "correta": 0,
+  "completo": "Falar pelos cotovelos",
+  "significado": "Falar demais."
+ },
+ {
+  "id": "cd-portugues-333",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Custar os olhos",
+  "alternativas": [
+   "do rosto alheio",
+   "do boi",
+   "do vizinho",
+   "da cara"
+  ],
+  "correta": 3,
+  "completo": "Custar os olhos da cara",
+  "significado": "Ser muito caro."
+ },
+ {
+  "id": "cd-portugues-334",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Botar lenha",
+  "alternativas": [
+   "no telhado",
+   "na fogueira",
+   "na rua",
+   "na geladeira"
+  ],
+  "correta": 1,
+  "completo": "Botar lenha na fogueira",
+  "significado": "Aumentar uma briga que já existe."
+ },
+ {
+  "id": "cd-portugues-335",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Fazer vista",
+  "alternativas": [
+   "grossa",
+   "curta",
+   "longa",
+   "bonita"
+  ],
+  "correta": 0,
+  "completo": "Fazer vista grossa",
+  "significado": "Fingir que não viu alguma coisa errada."
+ },
+ {
+  "id": "cd-portugues-336",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Meter os pés",
+  "alternativas": [
+   "na parede",
+   "no sofá",
+   "na lama",
+   "pelas mãos"
+  ],
+  "correta": 3,
+  "completo": "Meter os pés pelas mãos",
+  "significado": "Atrapalhar-se e fazer tudo errado."
+ },
+ {
+  "id": "cd-portugues-337",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Estar com a corda",
+  "alternativas": [
+   "no pescoço",
+   "no poço",
+   "no varal",
+   "na mão"
+  ],
+  "correta": 0,
+  "completo": "Estar com a corda no pescoço",
+  "significado": "Estar em situação muito apertada."
+ },
+ {
+  "id": "cd-portugues-338",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Entrar por um ouvido",
+  "alternativas": [
+   "e doer no dente",
+   "e sair pelo outro",
+   "e virar música",
+   "e ficar na cabeça"
+  ],
+  "correta": 1,
+  "completo": "Entrar por um ouvido e sair pelo outro",
+  "significado": "Ouvir e não dar atenção."
+ },
+ {
+  "id": "cd-portugues-339",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Pôr as cartas",
+  "alternativas": [
+   "na mesa",
+   "no correio",
+   "no baralho",
+   "no bolso"
+  ],
+  "correta": 0,
+  "completo": "Pôr as cartas na mesa",
+  "significado": "Falar tudo com clareza, sem esconder nada."
+ },
+ {
+  "id": "cd-portugues-340",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Pensar na morte",
+  "alternativas": [
+   "do vizinho",
+   "da bezerra",
+   "do papagaio",
+   "da galinha"
+  ],
+  "correta": 1,
+  "completo": "Pensar na morte da bezerra",
+  "significado": "Ficar distraído, com o pensamento longe."
+ },
+ {
+  "id": "cd-portugues-341",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Onde Judas",
+  "alternativas": [
+   "comprou o pão",
+   "perdeu as botas",
+   "achou a moeda",
+   "lavou os pés"
+  ],
+  "correta": 1,
+  "completo": "Onde Judas perdeu as botas",
+  "significado": "Um lugar muito, muito longe."
+ },
+ {
+  "id": "cd-portugues-342",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Tirar o pai",
+  "alternativas": [
+   "da cadeia",
+   "da forca",
+   "do sofá",
+   "da rua"
+  ],
+  "correta": 1,
+  "completo": "Tirar o pai da forca",
+  "significado": "Estar com muita pressa."
+ },
+ {
+  "id": "cd-portugues-343",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Estar com a pulga",
+  "alternativas": [
+   "no pelo do gato",
+   "em cima da cama",
+   "dentro do sapato",
+   "atrás da orelha"
+  ],
+  "correta": 3,
+  "completo": "Estar com a pulga atrás da orelha",
+  "significado": "Estar desconfiado de alguma coisa."
+ },
+ {
+  "id": "cd-portugues-344",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Pôr minhocas",
+  "alternativas": [
+   "na cabeça",
+   "no prato",
+   "no jardim",
+   "no anzol do outro"
+  ],
+  "correta": 0,
+  "completo": "Pôr minhocas na cabeça",
+  "significado": "Ficar imaginando problemas."
+ },
+ {
+  "id": "cd-portugues-345",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Chutar o pau",
+  "alternativas": [
+   "da barraca",
+   "da goiabeira",
+   "da rede",
+   "do galinheiro"
+  ],
+  "correta": 0,
+  "completo": "Chutar o pau da barraca",
+  "significado": "Perder a paciência e largar tudo."
+ },
+ {
+  "id": "cd-portugues-346",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Chutar o",
+  "alternativas": [
+   "vento",
+   "sofá",
+   "balde",
+   "muro"
+  ],
+  "correta": 2,
+  "completo": "Chutar o balde",
+  "significado": "Desistir e deixar de se controlar."
+ },
+ {
+  "id": "cd-portugues-347",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Encher",
+  "alternativas": [
+   "linguiça",
+   "balaio",
+   "panela",
+   "bexiga furada"
+  ],
+  "correta": 0,
+  "completo": "Encher linguiça",
+  "significado": "Enrolar, falar sem dizer nada de útil."
+ },
+ {
+  "id": "cd-portugues-348",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Dar o braço",
+  "alternativas": [
+   "a quem pede",
+   "ao vizinho",
+   "para pintar",
+   "a torcer"
+  ],
+  "correta": 3,
+  "completo": "Dar o braço a torcer",
+  "significado": "Admitir que estava errado."
+ },
+ {
+  "id": "cd-portugues-349",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Ir com muita sede",
+  "alternativas": [
+   "ao pote",
+   "ao mar",
+   "ao rio",
+   "à festa"
+  ],
+  "correta": 0,
+  "completo": "Ir com muita sede ao pote",
+  "significado": "Querer tudo rápido demais e com exagero."
+ },
+ {
+  "id": "cd-portugues-350",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Virar a",
+  "alternativas": [
+   "mesa nova",
+   "página velha",
+   "camisa suja",
+   "casaca"
+  ],
+  "correta": 3,
+  "completo": "Virar a casaca",
+  "significado": "Trocar de time ou de lado."
+ },
+ {
+  "id": "cd-portugues-351",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Nadar, nadar",
+  "alternativas": [
+   "e chegar cansado",
+   "e virar peixe",
+   "e morrer na praia",
+   "e beber água"
+  ],
+  "correta": 2,
+  "completo": "Nadar, nadar e morrer na praia",
+  "significado": "Esforçar-se muito e falhar bem no final."
+ },
+ {
+  "id": "cd-portugues-352",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Rodar a",
+  "alternativas": [
+   "roleta",
+   "saia da noiva",
+   "chave",
+   "baiana"
+  ],
+  "correta": 3,
+  "completo": "Rodar a baiana",
+  "significado": "Armar um escândalo."
+ },
+ {
+  "id": "cd-portugues-353",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Tomar chá",
+  "alternativas": [
+   "de vento",
+   "de sumiço",
+   "de gripe",
+   "de domingo"
+  ],
+  "correta": 1,
+  "completo": "Tomar chá de sumiço",
+  "significado": "Desaparecer por um tempo."
+ },
+ {
+  "id": "cd-portugues-354",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Nem oito,",
+  "alternativas": [
+   "nem dez",
+   "nem oitenta",
+   "nem cem",
+   "nem dezoito"
+  ],
+  "correta": 1,
+  "completo": "Nem oito, nem oitenta",
+  "significado": "É melhor buscar o equilíbrio, sem exagero."
+ },
+ {
+  "id": "cd-portugues-355",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Entre mortos e feridos,",
+  "alternativas": [
+   "sobrou um",
+   "salvaram-se todos",
+   "ninguém dormiu",
+   "fugiu o cavalo"
+  ],
+  "correta": 1,
+  "completo": "Entre mortos e feridos, salvaram-se todos",
+  "significado": "Apesar da confusão, tudo terminou bem."
+ },
+ {
+  "id": "cd-portugues-356",
+  "tipo": "ditado",
+  "categoria": "portugues",
+  "dificuldade": "facil",
+  "inicio": "Entre a cruz",
+  "alternativas": [
+   "e a espada",
+   "e o mar",
+   "e a porta",
+   "e o altar"
+  ],
+  "correta": 0,
+  "completo": "Entre a cruz e a espada",
+  "significado": "Ter que escolher entre duas coisas ruins."
  }
 ]

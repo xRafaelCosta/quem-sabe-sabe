@@ -1,0 +1,7 @@
+[
+ {"id": "em-novelas-001", "tipo": "emoji", "categoria": "novelas", "dificuldade": "media", "emojis": "🧛🎸🦇", "dica": "Novela", "resposta": "Vamp", "aceitas": []},
+ {"id": "em-novelas-002", "tipo": "emoji", "categoria": "novelas", "dificuldade": "media", "emojis": "🍞🎂👑", "dica": "Novela", "resposta": "A Dona do Pedaço", "aceitas": ["dona do pedaco"]},
+ {"id": "em-novelas-003", "tipo": "emoji", "categoria": "novelas", "dificuldade": "media", "emojis": "🌍🙂👍", "dica": "Novela", "resposta": "Êta Mundo Bom!", "aceitas": []},
+ {"id": "em-novelas-004", "tipo": "emoji", "categoria": "novelas", "dificuldade": "media", "emojis": "🐘🛤️🌶️", "dica": "Novela", "resposta": "Caminho das Índias", "aceitas": ["caminho da india"]},
+ {"id": "em-novelas-005", "tipo": "emoji", "categoria": "novelas", "dificuldade": "media", "emojis": "👩🧹🎤", "dica": "Novela", "resposta": "Cheias de Charme", "aceitas": ["empreguetes"]}
+]

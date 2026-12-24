@@ -2,6 +2,7 @@
 // número da versão. As perguntas usam o que acabou de ser desenhado, nunca um valor digitado à parte.
 import { CORES, CORES_VIVAS, COR_PLURAL, nomeDe, NOMES } from './desenho.mjs';
 import * as o from './objetos.mjs';
+import { CENAS_LUGARES } from './cenas-lugares.mjs';
 
 const muitos = (ic) => NOMES[ic][1];
 /** "Quantas vacas", "Quantos gatos": o gênero vem do nome. */
@@ -767,4 +768,6 @@ export const CENAS = [
   { id: 'natal', versoes: 3, montar: natal },
   { id: 'varal', versoes: 3, montar: varal },
   { id: 'mesa', versoes: 3, montar: mesa },
+  // as novas vão sempre no fim: assim as perguntas antigas não mudam de número (nem de áudio)
+  ...CENAS_LUGARES,
 ];

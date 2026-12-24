@@ -21,5 +21,9 @@
  {"id": "rb-musica-020", "tipo": "rabisco", "categoria": "musica", "dificuldade": "media", "palavra": "Disco de vinil", "aceitas": ["disco", "vinil"]},
  {"id": "rb-musica-021", "tipo": "rabisco", "categoria": "musica", "dificuldade": "facil", "palavra": "Nota musical", "aceitas": ["nota"]},
  {"id": "rb-musica-022", "tipo": "rabisco", "categoria": "musica", "dificuldade": "media", "palavra": "Karaokê", "aceitas": []},
- {"id": "rb-musica-023", "tipo": "rabisco", "categoria": "musica", "dificuldade": "media", "palavra": "Banda de rock", "aceitas": ["banda"]}
+ {"id": "rb-musica-023", "tipo": "rabisco", "categoria": "musica", "dificuldade": "media", "palavra": "Banda de rock", "aceitas": ["banda"]},
+ {"id": "rb-musica-024", "tipo": "rabisco", "categoria": "musica", "dificuldade": "media", "palavra": "Cavaquinho", "aceitas": []},
+ {"id": "rb-musica-025", "tipo": "rabisco", "categoria": "musica", "dificuldade": "media", "palavra": "Triângulo", "aceitas": []},
+ {"id": "rb-musica-026", "tipo": "rabisco", "categoria": "musica", "dificuldade": "media", "palavra": "Trio elétrico", "aceitas": []},
+ {"id": "rb-musica-027", "tipo": "rabisco", "categoria": "musica", "dificuldade": "media", "palavra": "Fita cassete", "aceitas": []}
 ]

@@ -4,6 +4,34 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-24e',
+    titulo: 'Sete temas novos',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Sete temas novos para escolher: Novelas e TV brasileira, Festas e tradições, Carros e motos, Marcas e empresas, Anos 80, 90 e 2000, Livros e arte e Mitologia',
+          'Mais de 2.500 perguntas e palavras novas, em quase todos os jogos',
+          'Jogo da Memória: seis lugares novos para decorar, com 18 desenhos: escola, oficina, circo, selva, aeroporto e show',
+          'Impostor: mais que o dobro de palavras secretas, com temas novos como peça do carro, marca famosa e coisa de viagem',
+          'Emojinário, Rabisco, Onde Fica?, Quem Escreveu? e Balão-Bomba demoram bem mais para repetir',
+        ],
+      },
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Nos ajustes da partida, o botão "Desmarcar todos" ajuda a jogar só com os temas que você quiser',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Balão-Bomba: quando a pergunta é sobre um ano, ele aparece sem ponto (1969, e não 1.969)',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-24d',
     titulo: 'O celular virou palco',
     secoes: [

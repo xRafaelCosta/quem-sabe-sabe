@@ -10,7 +10,7 @@ import { vistaCelular, creditoFoto } from '../core/vista.js';
 import { RODADAS, CATEGORIAS, TEMAS as TEMAS_TV } from '../core/conteudo.js';
 import { PACOTES, FATORES_TEMPO } from '../core/config.js';
 import { PONTOS } from '../core/pontuacao.js';
-import { formatarNumero, textoValor } from '../core/leitura.js';
+import { formatarNumero, numeroDaPergunta, textoValor } from '../core/leitura.js';
 import { PERSONAGENS } from '../core/personagens.js';
 import { mascaraPalavra, dicaLetras } from '../core/leitura.js';
 import { possibilidades } from '../core/codeboom.js';
@@ -1781,19 +1781,19 @@ function TelaBomba() {
       <div class="cartao-bomba">
         <${Enunciado} texto=${(resposta ?? q).enunciado} />
         <div class="tw-flex tw-items-center [gap:18px] [font-size:34px] tw-font-black">
-          <span>${formatarNumero(q.min)}</span>
+          <span>${numeroDaPergunta(q, q.min)}</span>
           <div class="tw-relative [flex:1] [height:34px] [border-radius:999px] [background:rgba(255,255,255,.15)]">
             <div class="janela" style=${`left:${pct(lo)};width:calc(${pct(hi)} - ${pct(lo)})`}></div>
             ${b.chutes.map((c, k) => html`<i class=${`marca ${c.dica}`} key=${k} style=${`left:${pct(c.valor)}`}></i>`)}
           </div>
-          <span>${formatarNumero(q.max)}</span>
+          <span>${numeroDaPergunta(q, q.max)}</span>
         </div>
         ${revelado && resposta
-          ? html`<div class="resposta-grande">${formatarNumero(resposta.resposta)}${resposta.unidade ? html` <small>${resposta.unidade}</small>` : ''}</div>`
+          ? html`<div class="resposta-grande">${numeroDaPergunta(resposta, resposta.resposta)}${resposta.unidade ? html` <small>${resposta.unidade}</small>` : ''}</div>`
           : html`<div class="chutes-bomba">${b.chutes.length
             ? b.chutes.slice(-8).map((c, k, l) => html`<span class=${`chute ${c.dica} ${k === l.length - 1 ? 'ultimo' : ''}`} key=${b.chutes.length - l.length + k}>
-                ${formatarNumero(c.valor)} <b>${c.dica === 'mais' ? '▲ mais' : '▼ menos'}</b></span>`)
-            : html`<span class="dica">${dono ? `${dono.nome}, chute um número entre ${formatarNumero(q.min)} e ${formatarNumero(q.max)}!` : ''}</span>`}</div>`}
+                ${numeroDaPergunta(q, c.valor)} <b>${c.dica === 'mais' ? '▲ mais' : '▼ menos'}</b></span>`)
+            : html`<span class="dica">${dono ? `${dono.nome}, chute um número entre ${numeroDaPergunta(q, q.min)} e ${numeroDaPergunta(q, q.max)}!` : ''}</span>`}</div>`}
         <div class="rastro-bomba">
           ${b.passes.map((p) => html`<span class="passou"><${Avatar} id=${partida.jogador(p.id)?.personagem} tamanho="44px" /> ${comSinal(p.pontos)}</span>`)}
           ${prox ? html`<span class="proximo">Próximo: <${Avatar} id=${prox.personagem} tamanho="44px" /> ${prox.nome}</span>` : ''}

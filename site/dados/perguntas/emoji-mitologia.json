@@ -1,0 +1,7 @@
+[
+ {"id": "em-mitologia-001", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "🐂🌀🧵", "dica": "Personagem", "resposta": "Minotauro", "aceitas": []},
+ {"id": "em-mitologia-002", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "👁️🐑🗿", "dica": "Personagem", "resposta": "Ciclope", "aceitas": ["polifemo"]},
+ {"id": "em-mitologia-003", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "🐍👩🪨", "dica": "Personagem", "resposta": "Medusa", "aceitas": []},
+ {"id": "em-mitologia-004", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "🔥🐦✨", "dica": "Personagem", "resposta": "Fênix", "aceitas": []},
+ {"id": "em-mitologia-005", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "⚔️🪨👑", "dica": "Personagem", "resposta": "Rei Artur", "aceitas": ["rei arthur", "artur"]}
+]

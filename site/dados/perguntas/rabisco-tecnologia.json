@@ -24,5 +24,11 @@
  {"id": "rb-tecnologia-023", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Selfie", "aceitas": []},
  {"id": "rb-tecnologia-024", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Código QR", "aceitas": ["qr code", "qrcode"]},
  {"id": "rb-tecnologia-025", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "facil", "palavra": "Disco voador", "aceitas": ["ovni"]},
- {"id": "rb-tecnologia-026", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "facil", "palavra": "Notebook", "aceitas": ["laptop"]}
+ {"id": "rb-tecnologia-026", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "facil", "palavra": "Notebook", "aceitas": ["laptop"]},
+ {"id": "rb-tecnologia-027", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Carregador", "aceitas": []},
+ {"id": "rb-tecnologia-028", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Mensagem", "aceitas": []},
+ {"id": "rb-tecnologia-029", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Antena", "aceitas": []},
+ {"id": "rb-tecnologia-030", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Senha", "aceitas": []},
+ {"id": "rb-tecnologia-031", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Curtida", "aceitas": ["like"]},
+ {"id": "rb-tecnologia-032", "tipo": "rabisco", "categoria": "tecnologia", "dificuldade": "media", "palavra": "Wi-Fi", "aceitas": ["wifi"]}
 ]

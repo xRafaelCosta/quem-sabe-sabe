@@ -397,5 +397,24 @@
       "1967",
       "2010"
     ]
+  },
+  {
+    "id": "or-comida-022",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "enunciado": "Do que cozinha mais rápido para o mais demorado.",
+    "itens": [
+      "Miojo",
+      "Ovo cozido",
+      "Arroz",
+      "Feijão"
+    ],
+    "valores": [
+      "3 minutos",
+      "10 minutos",
+      "20 minutos",
+      "mais de 30 minutos"
+    ]
   }
 ]

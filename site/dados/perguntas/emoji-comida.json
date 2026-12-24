@@ -525,5 +525,101 @@
   "dica": "Comida",
   "resposta": "Torta de maçã",
   "aceitas": []
+ },
+ {
+  "id": "em-comida-046",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🥑🍞🍳",
+  "dica": "Comida",
+  "resposta": "Torrada com abacate",
+  "aceitas": [
+   "avocado toast"
+  ]
+ },
+ {
+  "id": "em-comida-047",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🍅🌿🧀🍕",
+  "dica": "Comida",
+  "resposta": "Pizza margherita",
+  "aceitas": [
+   "pizza marguerita",
+   "pizza"
+  ]
+ },
+ {
+  "id": "em-comida-048",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🐔🥧",
+  "dica": "Comida",
+  "resposta": "Empadão de frango",
+  "aceitas": [
+   "torta de frango",
+   "empada de frango",
+   "empada"
+  ]
+ },
+ {
+  "id": "em-comida-049",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🌽🍲🧈",
+  "dica": "Comida",
+  "resposta": "Polenta",
+  "aceitas": [
+   "angu"
+  ]
+ },
+ {
+  "id": "em-comida-050",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🥖🧄🔥",
+  "dica": "Comida",
+  "resposta": "Pão de alho",
+  "aceitas": []
+ },
+ {
+  "id": "em-comida-051",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🍦☕",
+  "dica": "Comida",
+  "resposta": "Affogato",
+  "aceitas": [
+   "sorvete com cafe"
+  ]
+ },
+ {
+  "id": "em-comida-052",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🍇🍷",
+  "dica": "Comida",
+  "resposta": "Vinho",
+  "aceitas": []
+ },
+ {
+  "id": "em-comida-053",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🍋🧊🍹🌿",
+  "dica": "Comida",
+  "resposta": "Caipirinha",
+  "aceitas": [
+   "mojito",
+   "limonada"
+  ]
  }
 ]

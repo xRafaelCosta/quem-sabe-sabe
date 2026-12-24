@@ -1,0 +1,6 @@
+[
+ {"id": "or-festas-001", "tipo": "ordenar", "categoria": "festas", "dificuldade": "media", "enunciado": "Da festa que vem primeiro no ano para a última.", "itens": ["São Valentim", "São Patrício", "São João", "Halloween"], "valores": ["14 de fevereiro", "17 de março", "24 de junho", "31 de outubro"]},
+ {"id": "or-festas-002", "tipo": "ordenar", "categoria": "festas", "dificuldade": "media", "enunciado": "Na ordem em que acontecem.", "itens": ["Carnaval", "Quarta-feira de Cinzas", "Domingo de Ramos", "Páscoa"], "valores": ["terça", "dia seguinte", "uma semana antes da Páscoa", "domingo"]},
+ {"id": "or-festas-003", "tipo": "ordenar", "categoria": "festas", "dificuldade": "media", "enunciado": "Do santo junino que vem primeiro para o último, e uma festa de agosto.", "itens": ["Santo Antônio", "São João", "São Pedro", "São Roque"], "valores": ["13 de junho", "24 de junho", "29 de junho", "16 de agosto"]},
+ {"id": "or-festas-004", "tipo": "ordenar", "categoria": "festas", "dificuldade": "media", "enunciado": "Da data que vem primeiro no ano para a última.", "itens": ["Dia da Mentira", "Dia do Professor", "Consciência Negra", "Véspera de Natal"], "valores": ["1º de abril", "15 de outubro", "20 de novembro", "24 de dezembro"]}
+]

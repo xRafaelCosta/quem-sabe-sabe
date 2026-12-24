@@ -7,7 +7,8 @@ import { confereTexto, lerNumero, ordemCerta, limpar } from '../site/js/core/res
 import { normalizarConfig, configDoPacote, tempoRespostaMs } from '../site/js/core/config.js';
 import { gerarMemoria, gerarConta } from '../site/js/core/gerados.js';
 import { criarRng } from '../site/js/core/aleatorio.js';
-import { TEMAS } from '../site/js/core/conteudo.js';
+import { TEMAS, CATEGORIAS, TEMA_DA_CATEGORIA } from '../site/js/core/conteudo.js';
+import { numeroDaPergunta, textoResposta, textoValor } from '../site/js/core/leitura.js';
 
 test('velocidade: acerto 500 + bônus de rapidez (100 no 1º terço, 50 no 2º)', () => {
   assert.equal(pontosVelocidade(0, 30000), 600);
@@ -74,7 +75,7 @@ test('configuração do diretor é sempre corrigida para algo válido', () => {
   assert.equal(normalizarConfig({ rodadas: [], categorias: [] }).rodadas.length, configDoPacote().rodadas.length);
   assert.equal(normalizarConfig(null).categorias.length, Object.keys(TEMAS).length);
   assert.deepEqual(normalizarConfig({ categorias: ['infantil', 'nerd', 'anime', 'cultura-pop'] }).categorias, ['telas'], 'categorias antigas viram o tema que as junta');
-  assert.equal(Object.keys(TEMAS).length, 11);
+  assert.equal(Object.keys(TEMAS).length, 18);
 });
 
 test('tempos: V ou F não estica; nas pistas o tempo é de cada vez do duelo', () => {
@@ -104,4 +105,18 @@ test('memória e conta geradas são coerentes', () => {
     const c = gerarConta(dif, rng);
     assert.ok(Number.isInteger(c.resposta) && c.resposta > 0);
   }
+});
+
+test('ano aparece sem ponto; as outras contas continuam com ponto', () => {
+  const ano = { tipo: 'bomba', enunciado: 'Em que ano o homem pisou na Lua?', resposta: 1969, min: 1900, max: 2000, unidade: '' };
+  const metros = { tipo: 'estimativa', enunciado: 'Quantos metros tem uma milha?', resposta: 1609, unidade: 'metros' };
+  assert.equal(numeroDaPergunta(ano, 1900), '1900');
+  assert.equal(textoResposta(ano), '1969');
+  assert.equal(textoValor(ano, 1950), '1950');
+  assert.equal(textoResposta(metros), '1.609 metros');
+});
+
+test('toda categoria do banco pertence a um tema que dá para escolher', () => {
+  for (const c of Object.keys(CATEGORIAS)) assert.ok(TEMAS[TEMA_DA_CATEGORIA[c]], `categoria sem tema: ${c}`);
+  for (const t of Object.keys(TEMAS)) assert.ok(Object.values(TEMA_DA_CATEGORIA).includes(t), `tema sem categoria: ${t}`);
 });

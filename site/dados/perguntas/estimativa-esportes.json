@@ -250,5 +250,14 @@
   "enunciado": "Quantos centímetros de diâmetro tem a bola de basquete oficial?",
   "resposta": 24,
   "unidade": "centímetros"
+ },
+ {
+  "id": "es-esportes-029",
+  "tipo": "estimativa",
+  "categoria": "esportes",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos metros tem um campo de futebol americano, contando as zonas finais, arredondando?",
+  "resposta": 110,
+  "unidade": "metros"
  }
 ]

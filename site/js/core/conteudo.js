@@ -62,12 +62,19 @@ export const TEMAS = {
   'gerais': 'Conhecimentos gerais',
   'mundo': 'Brasil, mundo e história',
   'telas': 'Filmes, séries, desenhos e animes',
+  'novelas': 'Novelas e TV brasileira',
   'musica': 'Música',
   'jogos': 'Videogames e jogos de mesa',
   'esportes': 'Esportes',
   'comida': 'Comida e bebida',
+  'festas': 'Festas e tradições',
   'ciencia': 'Ciência e tecnologia',
   'natureza': 'Animais e natureza',
+  'carros': 'Carros e motos',
+  'marcas': 'Marcas e empresas',
+  'nostalgia': 'Anos 80, 90 e 2000',
+  'artes': 'Livros e arte',
+  'mitologia': 'Mitologia',
   'portugues': 'Língua portuguesa',
   'biblia': 'Bíblia',
 };
@@ -95,6 +102,13 @@ export const TEMA_DA_CATEGORIA = {
   'animais': 'natureza',
   'portugues': 'portugues',
   'biblia': 'biblia',
+  'novelas': 'novelas',
+  'carros': 'carros',
+  'marcas': 'marcas',
+  'nostalgia': 'nostalgia',
+  'artes': 'artes',
+  'mitologia': 'mitologia',
+  'festas': 'festas',
 };
 
 export const temaDe = (categoria) => TEMA_DA_CATEGORIA[categoria] ?? categoria;

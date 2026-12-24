@@ -213,6 +213,9 @@ function EscolherJogos({ rodadas, n, trocar = null, aoMudar, aoTrocar, aoFechar,
 function Ajustes({ cfg, mandar, aoFechar }) {
   const ligados = cfg.miniGames !== false;
   const todos = Object.keys(TEMAS);
+  // "Desmarcar todos" só vale na tela: a partida continua com todos até o primeiro toque em um tema
+  const [doZero, setDoZero] = useState(false);
+  const temas = (categorias) => { setDoZero(false); mandar({ ...cfg, categorias }); };
   const alternarMini = () => {
     const { miniGames, ...resto } = cfg;
     mandar(ligados ? { ...resto, miniGames: false } : resto);
@@ -226,12 +229,16 @@ function Ajustes({ cfg, mandar, aoFechar }) {
       <button type="button" class=${`chave ${ligados ? 'ligada' : ''}`} role="switch" aria-checked=${ligados} onClick=${alternarMini}>
         <span><b>Mini-games</b><small>Surpresas no meio das rodadas e desafios rápidos entre elas</small></span><i></i></button>
       <div class="temas-topo"><h3>Temas das perguntas</h3>
-        ${cfg.categorias.length < todos.length ? html`<button type="button" onClick=${() => mandar({ ...cfg, categorias: todos })}>Marcar todos</button>` : ''}</div>
+        ${doZero || cfg.categorias.length < todos.length
+          ? html`<button type="button" onClick=${() => temas(todos)}>Marcar todos</button>`
+          : html`<button type="button" onClick=${() => setDoZero(true)}>Desmarcar todos</button>`}</div>
+      ${doZero ? html`<p class="temas-dica" role="status">Toque nos temas que vão entrar.</p>` : ''}
       <div class="temas">${Object.entries(TEMAS).map(([k, nome]) => {
-        const sel = cfg.categorias.includes(k);
-        const unico = sel && cfg.categorias.length === 1; // sempre sobra pelo menos um tema
+        const marcados = doZero ? [] : cfg.categorias;
+        const sel = marcados.includes(k);
+        const unico = sel && marcados.length === 1; // sempre sobra pelo menos um tema
         return html`<button type="button" class=${`tema ${sel ? 'sel' : ''}`} aria-pressed=${sel} disabled=${unico}
-          onClick=${() => mandar({ ...cfg, categorias: sel ? cfg.categorias.filter((c) => c !== k) : [...cfg.categorias, k] })}>${nome}</button>`;
+          onClick=${() => temas(sel ? marcados.filter((c) => c !== k) : [...marcados, k])}>${nome}</button>`;
       })}</div>
     </div>
   <//>`;

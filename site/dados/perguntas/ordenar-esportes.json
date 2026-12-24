@@ -530,5 +530,43 @@
    "1960",
    "2010"
   ]
+ },
+ {
+  "id": "or-esportes-029",
+  "tipo": "ordenar",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Da Copa do Mundo mais antiga para a mais recente.",
+  "itens": [
+   "México, com Maradona",
+   "França, com Zidane",
+   "Alemanha no Maracanã",
+   "Argentina no Catar"
+  ],
+  "valores": [
+   "1986",
+   "1998",
+   "2014",
+   "2022"
+  ]
+ },
+ {
+  "id": "or-esportes-030",
+  "tipo": "ordenar",
+  "categoria": "esportes",
+  "dificuldade": "media",
+  "enunciado": "Da bola menor para a maior.",
+  "itens": [
+   "Tênis de mesa",
+   "Tênis",
+   "Vôlei",
+   "Basquete"
+  ],
+  "valores": [
+   "4 cm",
+   "6,7 cm",
+   "21 cm",
+   "24 cm"
+  ]
  }
 ]

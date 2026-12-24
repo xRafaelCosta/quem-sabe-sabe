@@ -385,5 +385,68 @@
   "enunciado": "Quantos quilômetros quadrados tem o estado do Rio Grande do Sul?",
   "resposta": 281707,
   "unidade": "km²"
+ },
+ {
+  "id": "es-brasil-044",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos municípios tem o estado do Rio de Janeiro?",
+  "resposta": 92,
+  "unidade": "municípios"
+ },
+ {
+  "id": "es-brasil-045",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos municípios tem o estado da Bahia?",
+  "resposta": 417,
+  "unidade": "municípios"
+ },
+ {
+  "id": "es-brasil-046",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos municípios tem o estado do Ceará?",
+  "resposta": 184,
+  "unidade": "municípios"
+ },
+ {
+  "id": "es-brasil-047",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos municípios tem o estado de Pernambuco, contando Fernando de Noronha?",
+  "resposta": 185,
+  "unidade": "municípios"
+ },
+ {
+  "id": "es-brasil-048",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos municípios tem o estado de São Paulo?",
+  "resposta": 645,
+  "unidade": "municípios"
+ },
+ {
+  "id": "es-brasil-049",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos municípios tem o estado de Minas Gerais?",
+  "resposta": 853,
+  "unidade": "municípios"
+ },
+ {
+  "id": "es-brasil-050",
+  "tipo": "estimativa",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Quantos municípios tem o estado do Paraná?",
+  "resposta": 399,
+  "unidade": "municípios"
  }
 ]
