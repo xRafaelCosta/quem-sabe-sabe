@@ -5,11 +5,14 @@
 export const NOVIDADES = [
   {
     id: '2026-12-24d',
-    titulo: 'Mais de 1.300 perguntas novas, cartazes na TV e mini-games mais justos',
+    titulo: 'O celular virou palco',
     secoes: [
       {
         titulo: '✨ Novidades',
         itens: [
+          'No celular, a resposta certa agora acende no lugar dela, com o rosto de quem marcou cada opção',
+          'O Zé fica em pé no palco do celular, com o cenário de cada jogo no fundo',
+          'Os personagens da sala aparecem no celular: comemoram quando acertam e lamentam quando erram',
           'Mais de 1.300 perguntas novas nos jogos que repetiam mais cedo: Antes ou Depois, Balão-Bomba, Complete o Ditado, Pensou Igual, Emojinário, Fuja da Maioria, Quem é Mais Provável?, Onde Fica?, Rabisco e Quem Escreveu?',
           'Raciocínio também ganhou muitas perguntas novas de colocar em ordem',
         ],
@@ -17,17 +20,28 @@ export const NOVIDADES = [
       {
         titulo: '⚖️ Melhorias',
         itens: [
-          'Antes ou Depois: os mesmos acontecimentos demoram muito mais para voltar. Antes, eles podiam aparecer de novo já na rodada seguinte',
-          'Na sala de espera, a TV mostra cada jogo da partida em um cartaz com o desenho e as cores dele, no lugar da lista de nomes',
-          'Um cartaz por vez vai para a frente, com uma frase que conta como é o jogo',
+          'Quem Escreveu?: aparece bem grande se você acertou ou errou, em quem você votou e quem mais acertou',
+          'Lorota: o celular mostra o nome e o rosto de quem você enganou',
+          'Na TV, Quem Escreveu? separa quem acertou de quem errou, e a Lorota mostra o nome de quem inventou e de quem caiu',
+          'Impostor: o resultado mostra quem votou em quem e as palavras de cada suspeito, na TV e no celular',
+          'Votação do Impostor: toque direto na linha com as palavras da pessoa',
+          'A resposta que você marcou continua acesa enquanto os outros respondem',
+          'O resultado e o placar cabem na tela do celular, quase sempre sem precisar rolar',
+          'Rabisco: o desenho e o campo para chutar ficam juntos na tela, também com o celular deitado',
           'Quem acertar primeiro leva: quem não teve tempo de responder não perde mais a sequência de acertos',
           'Quantas Bolinhas?: se o tempo acabar com um número já digitado, ele vale como chute',
           'Escudo: não se gasta mais com quem está com zero pontos, e a TV e o celular mostram quando ele segura uma perda',
+          'Antes ou Depois: os mesmos acontecimentos demoram muito mais para voltar. Antes, eles podiam aparecer de novo já na rodada seguinte',
+          'Na sala de espera, a TV mostra cada jogo da partida em um cartaz com o desenho e as cores dele, no lugar da lista de nomes',
+          'Um cartaz por vez vai para a frente, com uma frase que conta como é o jogo',
         ],
       },
       {
         titulo: '🔧 Ajustes',
         itens: [
+          'Rabisco: em celular pequeno, as cores e o botão Limpar não saem mais da tela',
+          'Quem Escreveu?: com a sala cheia, o resultado não fica mais por cima da pergunta na TV',
+          'Code BOOM: os números do teclado ficaram maiores no celular',
           'Pausar no meio de um mini-game não tira mais o tempo de quem está jogando, e toque durante a pausa não conta',
           'Na pausa, as bolinhas, a Cor da Tinta e as respostas do Às Cegas somem da tela, para ninguém contar ou decorar com calma',
           'Segura o Tempo: encostar sem querer não gasta mais a sua vez, e quem começa no finalzinho consegue segurar até o fim',

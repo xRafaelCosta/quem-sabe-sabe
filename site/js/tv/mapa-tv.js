@@ -54,7 +54,9 @@ export function MapaTV({ mapa, certo = null, pinos = [], escala = 1, folga = 0 }
   const itens = certo
     ? pinos.map((p, i) => {
         const pt = projetar(mapa, p.lat, p.lon);
-        const texto = `${p.nome ?? ''} · ${Math.round(p.km ?? 0).toLocaleString('pt-BR')} km`;
+        // sem nome, o pino fica sem etiqueta (no celular as distâncias vão embaixo do mapa)
+        if (!p.nome) return { p, i, pt, texto: null };
+        const texto = `${p.nome} · ${Math.round(p.km ?? 0).toLocaleString('pt-BR')} km`;
         const larg = texto.length * 11.5 * u + 18 * u;
         let ty = pt.y - 2 * r - 26 * u;
         for (let n = 0; n < 8 && colocadas.some((c) => Math.abs(c.x - pt.x) < (c.larg + larg) / 2 && Math.abs(c.y - ty) < 30 * u); n += 1) ty -= 32 * u;
@@ -73,10 +75,10 @@ export function MapaTV({ mapa, certo = null, pinos = [], escala = 1, folga = 0 }
         <path d=${`M0 0L${-9 * u} ${-2 * r + 4 * u}L${9 * u} ${-2 * r + 4 * u}Z`} fill="#fff" />
         <circle cx="0" cy=${-r - 8 * u} r=${r + 4 * u} fill="#fff" />
         ${t.p.src ? html`<image href=${t.p.src} x=${-r} y=${-2 * r - 8 * u} width=${2 * r} height=${2 * r} clip-path="url(#mapa-rosto)" preserveAspectRatio="xMidYMid slice" />` : null}
-        <g transform=${`translate(0 ${t.ty - t.pt.y})`}>
+        ${t.texto ? html`<g transform=${`translate(0 ${t.ty - t.pt.y})`}>
           <rect x=${-t.larg / 2} y=${-13 * u} width=${t.larg} height=${28 * u} rx=${14 * u} fill="#1b1030" opacity=".88" />
           <text class="[fill:#fff] [font-family:inherit] tw-font-extrabold" x="0" y=${8 * u} font-size=${21 * u} text-anchor="middle">${t.texto}</text>
-        </g>
+        </g>` : null}
       </g>
     </g>`)}
     ${alvo && html`<g transform=${`translate(${alvo.x.toFixed(1)} ${alvo.y.toFixed(1)})`}>

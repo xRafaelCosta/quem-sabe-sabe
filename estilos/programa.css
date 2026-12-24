@@ -525,21 +525,12 @@
 .lorota-op:nth-child(even) { --de: 110px; }
 .lorota-op .alt-letra { flex: none; }
 .lorota-op .alt-texto { flex: 1; }
-.lorota-op.mentira, .lorota-op.casa { opacity: .5; filter: grayscale(.5); transform: scale(.97); }
-.lorota-op.colou { opacity: 1; filter: none; transform: none; box-shadow: 0 0 0 5px var(--rosa), 0 7px 0 rgba(0,0,0,.3); }
 .revelado .lorota-palavra { padding: 6px 40px 10px; }
 .revelado .lorota-palavra small { display: none; }
 .revelado .lorota-palavra b { font-size: 62px; }
-.lorota-opcoes.revelado { gap: 14px 20px; }
-.lorota-opcoes.revelado .lorota-op { min-height: 80px; padding: 8px 18px; font-size: 25px; }
-.lorota-op.verdadeira { transform: scale(1.03); box-shadow: 0 0 0 7px #fff, 0 0 60px 10px rgba(255,255,255,.55); z-index: 1; }
-.lorota-quem { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 6px; flex: none; max-width: 46%; }
-.lorota-quem > .avatar { margin-left: -10px; }
 .lorota-selo { background: var(--verde); border-radius: 999px; padding: 2px 16px; font-style: normal; font-size: 22px; font-weight: 900; text-transform: uppercase; box-shadow: 0 3px 0 rgba(0,0,0,.3);
   animation: carimbo-ok .4s cubic-bezier(.2, 1.4, .4, 1) .3s backwards; }
 .lorota-selo.casa { background: rgba(0,0,0,.45); text-transform: none; font-size: 18px; }
-.lorota-caiu { display: flex; align-items: center; gap: 4px; font-size: 17px; font-weight: 800; background: rgba(0,0,0,.35); border-radius: 999px; padding: 2px 8px 2px 12px; }
-.lorota-caiu .avatar { border-width: 2px; }
 .faixa-resp.enganou { background: var(--rosa); border-color: #fff; font-size: 18px; margin-top: 4px; }
 
 /* Onde Fica? */
@@ -731,16 +722,13 @@
 .imp-pal.espera { background: rgba(255, 255, 255, .14); color: #fff; animation: none; }
 .imp-pal.espera.pronta { background: var(--verde); }
 .imp-pal.oculta { background: rgba(255, 255, 255, .06); animation: none; }
-.imp-resultado { width: min(1500px, 100%); display: flex; flex-direction: column; gap: 8px; align-items: center; }
+.imp-resultado { width: 100%; display: flex; flex-direction: column; gap: 8px; align-items: center; }
 .imp-resultado > * { flex-shrink: 0; }
 .imp-resultado.revelado .imp-quem b { font-size: 70px; }
 .imp-resultado.revelado .imp-quem small { font-size: 26px; }
 .imp-resultado.revelado .imp-palavra-final { font-size: 26px; padding: 0 30px 4px; }
 .imp-resultado.revelado .imp-palavra-final b { font-size: 50px; }
 .imp-resultado.revelado .imp-frase { font-size: 26px; }
-.imp-resultado.revelado .imp-voto .imp-nome { font-size: 26px; }
-.imp-resultado.revelado .imp-barra { height: 36px; }
-.imp-resultado.revelado .imp-barra b { line-height: 36px; font-size: 26px; }
 .imp-suspense { display: flex; flex-direction: column; align-items: center; font-size: 60px; font-weight: 900; animation: bob 1.4s ease-in-out infinite; }
 .imp-suspense span { font-size: 120px; }
 .imp-veredito { display: flex; flex-direction: column; align-items: center; gap: 6px; animation: carimbo-ok .5s cubic-bezier(.2, 1.4, .4, 1); }
@@ -753,17 +741,6 @@
 .imp-frase { margin: 0; font-size: 32px; font-weight: 800; text-align: center; }
 .imp-veredito.pegou .imp-frase { color: var(--verde); }
 .imp-veredito.escapou .imp-frase { color: #ff9aa2; }
-.imp-votos { display: flex; flex-direction: column; gap: 6px; width: 100%; }
-.imp-votos.duas { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; }
-/* a lista de votos começa depois do Zé e do balão dele (canto esquerdo) */
-.tela-impostor.f-impostorResultado .imp-resultado { width: 100%; }
-.tela-impostor.f-impostorResultado .imp-votos { width: calc(100% - 390px); margin-left: 390px; }
-.imp-voto { display: grid; grid-template-columns: auto 240px 1fr auto auto; align-items: center; gap: 14px; background: rgba(0, 0, 0, .38); border-radius: 20px; padding: 2px 18px; animation: surgir .35s ease-out backwards; }
-.imp-voto.impostor { background: linear-gradient(90deg, rgba(230, 57, 70, .7), rgba(0, 0, 0, .38)); box-shadow: 0 0 0 4px var(--ouro); }
-.imp-voto .imp-nome { font-size: 30px; }
-.imp-barra { position: relative; height: 44px; border-radius: 999px; background: rgba(255, 255, 255, .14); overflow: hidden; }
-.imp-barra i { position: absolute; inset: 0 auto 0 0; border-radius: 999px; background: linear-gradient(90deg, var(--q2), var(--qa)); animation: barra-cresce .8s ease-out backwards; }
-.imp-barra b { position: relative; display: block; padding: 0 20px; line-height: 44px; font-size: 30px; text-shadow: 0 2px 4px rgba(0, 0, 0, .5); }
 
 /* Quem Escreveu? (TV) */
 .palco[data-quadro="quemescreveu"] .cen-tinta { background: linear-gradient(rgba(6, 34, 56, .55), rgba(4, 18, 32, .9)); }
@@ -791,24 +768,12 @@
 .qe-autor small { display: block; font-size: 30px; font-weight: 700; opacity: .85; }
 .qe-autor b { font-family: var(--fonte-forte, inherit); font-size: 78px; line-height: 1; color: var(--ouro); }
 .qe-autor .rel-mais { font-size: 44px; }
-.qe-chutes { display: flex; flex-direction: column; gap: 6px; width: 100%; }
-.qe-chutes.duas { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; }
-.qe-chute { display: grid; grid-template-columns: auto 230px 1fr auto; align-items: center; gap: 14px; padding: 2px 18px; border-radius: 18px; background: rgba(0, 0, 0, .38); animation: carimbo-ok .4s cubic-bezier(.2, 1.4, .4, 1) both; }
-.qe-chute.certo { box-shadow: 0 0 0 4px var(--verde); }
-.qe-chute.errado { box-shadow: 0 0 0 4px var(--vermelho); }
-.qe-chute .qe-nome { font-size: 28px; }
-.qe-alvo { font-size: 28px; font-weight: 800; }
-.qe-chute.certo .qe-alvo { color: var(--verde); }
-.qe-chute.errado .qe-alvo { color: #ff9aa2; }
-.qe-chute.sem { opacity: .55; }
 .qe-vazio { display: flex; flex-direction: column; align-items: center; font-size: 56px; font-weight: 900; text-align: center; }
 .qe-vazio span { font-size: 120px; }
 .qe-palco > * { flex-shrink: 0; }
 .tela-qe.f-qeRevelando .titulo { font-size: 48px; }
 .tela-qe.f-qeRevelando .qe-pergunta { font-size: 40px; padding: 6px 30px; margin-bottom: 4px; }
-.qe-veredito { width: min(1200px, 100%); }
-.qe-chutes { width: min(1150px, 100%); }
-.qe-chute { grid-template-columns: auto 190px 1fr auto; }
+.qe-veredito { width: 100%; }
 
 /* aviso de espera que não ocupa meia tela: logo abaixo vem o que a TV mostra */
 .aviso-cel.compacto { flex: none; min-height: 0; padding: 8px 12px; font-size: 18px; gap: 6px; }

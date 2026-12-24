@@ -825,7 +825,7 @@ body.criando { overflow: hidden; }
 .boom-cod-cel i.vermelho { background: #ef476f; color: #fff; }
 .boom-fileira small { display: block; text-align: left; font-weight: 800; margin-bottom: 4px; }
 .boom-fileira div { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
-.boom-fileira button { font: 900 24px inherit; padding: 10px 0; border-radius: 10px; border: 3px solid transparent; background: rgba(255,255,255,.16); color: #fff; }
+.boom-fileira button { font: inherit; font-weight: 900; font-size: 24px; line-height: 1.2; padding: 7px 0; border-radius: 10px; border: 3px solid transparent; background: rgba(255,255,255,.16); color: #fff; }
 .boom-fileira button.verde { background: #06d6a0; color: #053; }
 .boom-fileira button.vermelho { background: rgba(239,71,111,.3); color: rgba(255,255,255,.5); text-decoration: line-through; }
 .boom-fileira button.marcado { border-color: var(--ouro, #ffd23f); transform: scale(1.08); box-shadow: 0 0 12px var(--ouro, #ffd23f); text-decoration: none; color: #fff; }
@@ -926,8 +926,6 @@ body.criando { overflow: hidden; }
 .imp-cartao.oculto { background: #3a2a63; color: #fff; padding: 22px; box-shadow: none; }
 .imp-cartao.oculto b { font-size: 22px; }
 .imp-form input { text-align: center; }
-.imp-voto-bt { display: flex; align-items: center; gap: 14px; padding: 8px 16px; border-radius: 18px; border: 0; background: rgba(255, 255, 255, .16); color: #fff; font: inherit; font-size: 22px; font-weight: 800; text-align: left; }
-.imp-voto-bt:active { background: var(--qa, var(--ouro)); color: #2b0f54; }
 .imp-cel-cab, .imp-cel-linha { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 6px; align-items: center; }
 .imp-cel-cab { font-size: 14px; opacity: .75; text-align: center; font-weight: 800; }
 .imp-cel-linha { background: rgba(0, 0, 0, .3); border-radius: 14px; padding: 4px 8px; }
@@ -936,8 +934,6 @@ body.criando { overflow: hidden; }
 .imp-cel-quem > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .imp-cel-pal { text-align: center; font-weight: 800; word-break: break-word; }
 .imp-cel-pal.vazia { opacity: .4; }
-.imp-cel-contagem { display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center; margin-top: 10px; font-size: 17px; opacity: .9; }
-.imp-cel-contagem .eu { font-weight: 900; }
 
 /* Quem Escreveu? (celular) */
 .qe-cel-resposta { text-align: center; margin: 8px 0; padding: 10px 14px 14px; border-radius: 20px; background: rgba(255, 255, 255, .96); color: #0a2a43; box-shadow: 0 5px 0 rgba(0, 0, 0, .28); }
