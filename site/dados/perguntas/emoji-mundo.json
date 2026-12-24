@@ -315,5 +315,165 @@
    "pisa",
    "a torre de pisa"
   ]
+ },
+ {
+  "id": "em-mundo-026",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "💃🐂🥘",
+  "dica": "Lugar",
+  "resposta": "Espanha",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-027",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🍷🥖🧀👨🎨",
+  "dica": "Lugar",
+  "resposta": "França",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-028",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "emojis": "🎭🚣🍝",
+  "dica": "Lugar",
+  "resposta": "Veneza",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-029",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🍁🏒❄️",
+  "dica": "Lugar",
+  "resposta": "Canadá",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-030",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🐘🕌🍛",
+  "dica": "Lugar",
+  "resposta": "Índia",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-031",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "emojis": "🥩💃⚽🐧",
+  "dica": "Lugar",
+  "resposta": "Argentina",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-032",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🏛️🏺🌊🐐",
+  "dica": "Lugar",
+  "resposta": "Grécia",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-033",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "emojis": "🏖️👙🎆🌊",
+  "dica": "Lugar",
+  "resposta": "Copacabana",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-034",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🦁🐘🦒🚙",
+  "dica": "Lugar",
+  "resposta": "África",
+  "aceitas": [
+   "safari"
+  ]
+ },
+ {
+  "id": "em-mundo-035",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🍺🥨🏰🚗",
+  "dica": "Lugar",
+  "resposta": "Alemanha",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-036",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🌵🐐☀️🏚️",
+  "dica": "Lugar",
+  "resposta": "Sertão",
+  "aceitas": [
+   "sertao nordestino",
+   "nordeste"
+  ]
+ },
+ {
+  "id": "em-mundo-037",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "facil",
+  "emojis": "🏜️🐪🐪☀️",
+  "dica": "Lugar",
+  "resposta": "Deserto do Saara",
+  "aceitas": [
+   "saara",
+   "deserto do sahara"
+  ]
+ },
+ {
+  "id": "em-mundo-038",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🏙️🏢🐪✨",
+  "dica": "Lugar",
+  "resposta": "Dubai",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-039",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "dificil",
+  "emojis": "🗿🗿🏝️🥚",
+  "dica": "Lugar",
+  "resposta": "Ilha de Páscoa",
+  "aceitas": []
+ },
+ {
+  "id": "em-mundo-040",
+  "tipo": "emoji",
+  "categoria": "mundo",
+  "dificuldade": "media",
+  "emojis": "🌉🌁🦀",
+  "dica": "Lugar",
+  "resposta": "São Francisco",
+  "aceitas": [
+   "san francisco"
+  ]
  }
 ]

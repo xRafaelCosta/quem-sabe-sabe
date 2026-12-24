@@ -283,5 +283,119 @@
       "5 kg",
       "25 kg"
     ]
+  },
+  {
+    "id": "or-comida-016",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "enunciado": "Da rede de lanchonetes mais antiga para a mais recente.",
+    "itens": [
+      "McDonald's",
+      "Pizza Hut",
+      "Subway",
+      "Starbucks"
+    ],
+    "valores": [
+      "1940",
+      "1958",
+      "1965",
+      "1971"
+    ]
+  },
+  {
+    "id": "or-comida-017",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "enunciado": "Do produto mais antigo para o mais recente.",
+    "itens": [
+      "Ketchup Heinz",
+      "Fanta",
+      "Nutella",
+      "Nespresso"
+    ],
+    "valores": [
+      "1876",
+      "1940",
+      "1964",
+      "1986"
+    ]
+  },
+  {
+    "id": "or-comida-018",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "enunciado": "Do doce mais antigo para o mais recente.",
+    "itens": [
+      "Toblerone",
+      "Oreo",
+      "KitKat",
+      "Kinder Ovo"
+    ],
+    "valores": [
+      "1908",
+      "1912",
+      "1935",
+      "1974"
+    ]
+  },
+  {
+    "id": "or-comida-019",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, no Brasil.",
+    "itens": [
+      "Guaraná Antarctica",
+      "Sonho de Valsa",
+      "Primeiro McDonald's no Brasil",
+      "Rede Habib's"
+    ],
+    "valores": [
+      "1921",
+      "1938",
+      "1979",
+      "1988"
+    ]
+  },
+  {
+    "id": "or-comida-020",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "dificil",
+    "enunciado": "Do produto mais antigo para o mais recente.",
+    "itens": [
+      "Cheetos",
+      "Macarrão instantâneo",
+      "Batata Pringles",
+      "Cup Noodles"
+    ],
+    "valores": [
+      "1948",
+      "1958",
+      "1968",
+      "1971"
+    ]
+  },
+  {
+    "id": "or-comida-021",
+    "tipo": "ordenar",
+    "categoria": "comida",
+    "dificuldade": "media",
+    "enunciado": "Do mais antigo para o mais recente, na cozinha.",
+    "itens": [
+      "Liquidificador",
+      "Potes Tupperware",
+      "Micro-ondas de bancada",
+      "Air fryer"
+    ],
+    "valores": [
+      "1922",
+      "1946",
+      "1967",
+      "2010"
+    ]
   }
 ]

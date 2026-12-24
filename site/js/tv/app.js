@@ -8,7 +8,7 @@ import { html, render, useState, useEffect, useLayoutEffect, useRef } from '../.
 import { Partida, MAX_JOGADORES } from '../core/partida.js';
 import { vistaCelular, creditoFoto } from '../core/vista.js';
 import { RODADAS, CATEGORIAS, TEMAS as TEMAS_TV } from '../core/conteudo.js';
-import { PACOTES, rotuloQtd, FATORES_TEMPO } from '../core/config.js';
+import { PACOTES, FATORES_TEMPO } from '../core/config.js';
 import { PONTOS } from '../core/pontuacao.js';
 import { formatarNumero, textoValor } from '../core/leitura.js';
 import { PERSONAGENS } from '../core/personagens.js';
@@ -20,6 +20,7 @@ import { COR_GENIUS, corAcesaGenius } from '../core/genius.js';
 import { TIMES, textosAproveitamento } from '../core/times.js';
 import { MapaTV } from './mapa-tv.js';
 import { QuadroDesenho } from './quadro-desenho.js';
+import { QuemCaiu, LorotaRevelada, Suspeitos } from './enganar-tv.js';
 import { abrirSala } from '../rede/sala.js';
 import { carregarBanco, lerHistorico, gravarHistorico, marcarUsadas, juntarVistas } from './banco.js';
 import { criarRoteiro } from './roteiro.js';
@@ -30,6 +31,7 @@ import * as palco from './palco.js';
 import {
   Avatar, Apresentador, Logo, CORES_RESPOSTA, LETRAS, CORES_9, LETRAS_9, pontos, ordinal, precarregar, srcPersonagem, movimento,
 } from '../comum/visual.js';
+import { Cartazes } from './cartazes.js';
 import { QUADROS, quadroDaTela, coresQuadro, cenarioDoQuadro, LogoQuadro, IconeQuadro } from '../comum/quadros.js';
 import { retratoPartida, empacotar, desempacotar } from '../comum/espelho.js';
 import { registrar, novoIdPartida, perguntasVistasPor } from '../comum/registro.js';
@@ -251,7 +253,7 @@ function Lobby() {
   const cfg = partida.config;
   const pacote = PACOTES[cfg.pacote];
   // sala cheia: os personagens encolhem para caber as quatro fileiras
-  const tam = jogadores.length <= 4 ? 168 : jogadores.length <= 8 ? 132 : jogadores.length <= 12 ? 100 : 76;
+  const tam = jogadores.length <= 3 ? 176 : jogadores.length <= 4 ? 154 : jogadores.length <= 8 ? 132 : jogadores.length <= 12 ? 96 : 76;
   return html`<div class="lobby">
     <div class="lobby-esq">
       <${Logo} classe="grande" />
@@ -263,22 +265,24 @@ function Lobby() {
         ? html`<p class="lobby-voz travado">🔇 A TV segurou o som: aperte OK no controle</p>` : ''}
     </div>
     <div class="lobby-dir">
-      <h2>Jogadores <small>${jogadores.length} de ${MAX_JOGADORES}</small></h2>
-      <div class=${`lobby-jogadores ${jogadores.length > 12 ? 'lotado' : jogadores.length > 8 ? 'cheio' : ''}`}>
-        ${jogadores.map((j, k) => html`<div class=${`cartao-jogador ${movimento(j.personagem)} ${j.conectado ? '' : 'fora'}`} key=${j.id} style=${defasagem(k)} data-jogador=${j.id}>
-          <i class="foco-chegada"></i>
-          <${Avatar} id=${j.personagem} tamanho=${`${tam}px`} figura />
-          <span class="nome">${j.nome}</span>
-          ${j.id === partida.diretor ? html`<i class="coroa" title="Diretor do jogo">👑</i>` : ''}
-        </div>`)}
-        ${jogadores.length === 0 ? html`<p class="vazio">Ninguém ainda. Quem vai ser o primeiro?</p>` : ''}
-      </div>
-      <div class="painel-config">
-        <h3>${pacote ? `Partida ${pacote.nome} · cerca de ${pacote.minutos} min` : 'Partida personalizada'}</h3>
-        <div class="tw-flex tw-flex-wrap [gap:10px] [font-size:24px]">${cfg.rodadas.map((r, i) => html`<span class="chip chip-quadro" style=${coresQuadro(r.tipo)}>${i + 1}. ${RODADAS[r.tipo].nome} · ${r.tipo === 'berlinda' || r.tipo === 'impostor' || r.tipo === 'quemescreveu' || r.tipo === 'cassino' ? rotuloQtd(r) : r.perguntas}</span>`)}</div>
+      <header class="lobby-partida">
+        <h2>${pacote ? html`Partida ${pacote.nome} <small>cerca de ${pacote.minutos} min</small>` : 'Partida personalizada'}</h2>
         <p>${diretor
-          ? html`👑 <b>${diretor.nome}</b> é quem dirige: escolhe o jogo e aperta <b>Começar</b> no celular.`
-          : 'Quem entrar primeiro dirige o jogo pelo celular.'}</p>
+          ? html`👑 <b>${diretor.nome}</b> escolhe os jogos<br />e aperta <b>Começar</b> no celular`
+          : html`Quem entrar primeiro<br />escolhe os jogos no celular`}</p>
+      </header>
+      <${Cartazes} rodadas=${cfg.rodadas} />
+      <div class="lobby-palco">
+        <h2>Jogadores <small>${jogadores.length} de ${MAX_JOGADORES}</small></h2>
+        <div class=${`lobby-jogadores ${jogadores.length > 12 ? 'lotado' : jogadores.length > 8 ? 'cheio' : ''}`}>
+          ${jogadores.map((j, k) => html`<div class=${`cartao-jogador ${movimento(j.personagem)} ${j.conectado ? '' : 'fora'}`} key=${j.id} style=${defasagem(k)} data-jogador=${j.id}>
+            <i class="foco-chegada"></i>
+            <${Avatar} id=${j.personagem} tamanho=${`${tam}px`} figura />
+            <span class="nome">${j.nome}</span>
+            ${j.id === partida.diretor ? html`<i class="coroa" title="Diretor do jogo">👑</i>` : ''}
+          </div>`)}
+          ${jogadores.length === 0 ? html`<p class="vazio">Ninguém ainda. Quem vai ser o primeiro?</p>` : ''}
+        </div>
       </div>
     </div>
   </div>`;
@@ -355,7 +359,8 @@ function Alternativas({ q, revelado }) {
   const m = partida.desempate ? null : partida.mini;
   // Às Cegas: primeiro só as alternativas (com texto); depois só as letras
   const cegas = m?.tipo === 'cegas' && !revelado ? m.etapa : null;
-  const escondidas = partida.fase === 'lendo' && cegas !== 'alternativas';
+  // pausado na hora de decorar: elas somem, senão dava para decorar com calma
+  const escondidas = (partida.fase === 'lendo' && cegas !== 'alternativas') || (cegas === 'alternativas' && Boolean(partida.pausa));
   const sumidas = partida.sumidas(Date.now());
   return html`<div class=${`alternativas ${escondidas ? 'escondidas' : ''} ${cegas === 'pergunta' ? 'sem-texto' : ''}`} aria-hidden=${escondidas ? 'true' : null}>
     ${q.alternativas.map((a, i) => html`<div class=${`alt ${revelado ? (i === q.correta ? 'certa' : 'errada') : ''} ${clicavel() && !sumidas.includes(i) ? 'clicavel' : ''} ${sumidas.includes(i) ? 'sumiu' : ''}`} style=${`--cor:${CORES_RESPOSTA[i]};--i:${i}`}
@@ -536,24 +541,12 @@ function Lorota({ q, revelado }) {
   if (!L || L.etapa === 'escrever' || !L.opcoes) {
     return html`${palavra}<div class="dica">Invente no celular um significado com <b>cara de verdade</b></div>`;
   }
-  const opcoes = revelado && lr ? lr.opcoes : L.opcoes;
-  const lista = html`<div class=${`lorota-opcoes n${opcoes.length} ${revelado ? 'revelado' : ''}`}>
-      ${opcoes.map((o, i) => {
-        const cls = revelado ? `${o.verdadeira ? 'verdadeira' : o.casa ? 'casa' : 'mentira'} ${!o.verdadeira && o.eleitores?.length ? 'colou' : ''}` : '';
-        return html`<div class=${`lorota-op ${cls}`} style=${`--cor:${CORES_9[i]};--i:${i}`} key=${i}>
-          <b class="alt-letra">${LETRAS_9[i]}</b>
-          <span class="alt-texto">${o.texto}</span>
-          ${revelado ? html`<span class="lorota-quem">
-            ${o.verdadeira ? html`<i class="lorota-selo">verdade!</i>`
-              : o.casa ? html`<i class="lorota-selo casa">lorota da casa</i>`
-                : o.autores.map((id) => html`<${Avatar} id=${partida.jogador(id)?.personagem} tamanho="46px" />`)}
-            ${o.eleitores?.length ? html`<span class="lorota-caiu">${o.verdadeira ? 'acertaram' : 'caíram'}: ${o.eleitores.map((id) => html`<${Avatar} id=${partida.jogador(id)?.personagem} tamanho="34px" />`)}</span>` : ''}
-          </span>` : ''}
-        </div>`;
-      })}
-    </div>`;
-  return html`${palavra}${lista}
-    ${!revelado ? html`<div class="dica">Vote no celular na definição <b>verdadeira</b></div>` : ''}`;
+  if (revelado && lr) return html`${palavra}<${LorotaRevelada} opcoes=${lr.opcoes} jogador=${(id) => partida.jogador(id)} cores=${CORES_9} cheia=${partida.participantes().length > 8} />`;
+  return html`${palavra}<div class=${`lorota-opcoes n${L.opcoes.length}`}>
+      ${L.opcoes.map((o, i) => html`<div class="lorota-op" style=${`--cor:${CORES_9[i]};--i:${i}`} key=${i}>
+          <b class="alt-letra">${LETRAS_9[i]}</b><span class="alt-texto">${o.texto}</span></div>`)}
+    </div>
+    <div class="dica">Vote no celular na definição <b>verdadeira</b></div>`;
 }
 
 /** Onde Fica?: o mapa vazio enquanto respondem; na revelação, a estrela e o pino de cada um. */
@@ -652,20 +645,21 @@ function FaixaMini({ q, revelado }) {
   if (partida.desempate) return null;
   const nome = (id) => partida.jogador(id)?.nome ?? '';
   const res = revelado ? partida.resultado : null;
+  const vale = (pts) => pontos(pts * (partida.rodada?.dobro ? 2 : 1)); // na última rodada tudo vale o dobro
   if (q.primeiroLeva) {
-    const valor = q.tipo === 'emoji' ? PONTOS.emojiRelampago : PONTOS.primeiroLeva;
+    const valor = vale(q.tipo === 'emoji' ? PONTOS.emojiRelampago : PONTOS.primeiroLeva);
     return html`<div class="faixa-mini">⚡ ${q.tipo === 'emoji' ? 'Emoji Relâmpago: ' : ''}Quem acertar primeiro leva ${valor}!${res?.primeiroLeva ? html` <b>${nome(res.primeiroLeva.vencedor) || 'Ninguém acertou'}</b>` : ''}</div>`;
   }
-  if (q.ouro && q.tipo === 'vf') return html`<div class="faixa-mini ouro">✨ Frase de Ouro: vale 500!</div>`;
+  if (q.ouro && q.tipo === 'vf') return html`<div class="faixa-mini ouro">✨ Frase de Ouro: vale ${vale(PONTOS.ouro)}!</div>`;
   const m = partida.mini;
   if (!m) return null;
   const rm = res?.mini;
   switch (m.tipo) {
-    case 'sumindo': return html`<div class="faixa-mini">👻 Sumindo: ${PONTOS.sumindo.join(' · ')}</div>`;
-    case 'relampago': return html`<div class="faixa-mini">⚡ Relâmpago: 5 segundos, vale ${PONTOS.relampago}</div>`;
+    case 'sumindo': return html`<div class="faixa-mini">👻 Sumindo: ${PONTOS.sumindo.map(vale).join(' · ')}</div>`;
+    case 'relampago': return html`<div class="faixa-mini">⚡ Relâmpago: 5 segundos, vale ${vale(PONTOS.relampago)}</div>`;
     case 'cegas': return html`<div class="faixa-mini">🙈 Às Cegas: ${m.etapa === 'alternativas' ? 'decore as respostas!' : 'lembra qual era qual?'}</div>`;
-    case 'equipes': return html`<div class="faixa-mini equipes">🤝 Todos ou Ninguém: ${m.equipes.map((eq, k) => html`${k ? html` <i>×</i> ` : ''}<span class=${`equipe e${k} ${rm ? (rm.equipes[k].acertou ? 'ok' : 'nao') : ''}`}>${k ? '🟠' : '🔵'} ${eq.map(nome).join(', ')}${rm?.equipes[k].acertou ? ` +${PONTOS.equipe}` : ''}</span>`)}</div>`;
-    case 'derruba': return html`<div class="faixa-mini">🎯 Derruba o Líder: <b>${nome(m.lider)}</b>${rm ? (rm.liderAcertou ? ' +250!' : ' errou!') : ''}</div>`;
+    case 'equipes': return html`<div class="faixa-mini equipes">🤝 Todos ou Ninguém: ${m.equipes.map((eq, k) => html`${k ? html` <i>×</i> ` : ''}<span class=${`equipe e${k} ${rm ? (rm.equipes[k].acertou ? 'ok' : 'nao') : ''}`}>${k ? '🟠' : '🔵'} ${eq.map(nome).join(', ')}${rm?.equipes[k].acertou ? ` +${vale(PONTOS.equipe)}` : ''}</span>`)}</div>`;
+    case 'derruba': return html`<div class="faixa-mini">🎯 Derruba o Líder: <b>${nome(m.lider)}</b>${rm ? (rm.liderAcertou ? ` +${vale(PONTOS.derruba)}!` : ' errou!') : ''}</div>`;
     case 'escudo': return html`<div class="faixa-mini">🛡️ Vale escudo${rm ? html`: <b>${nome(rm.ganhou) || 'ninguém ganhou'}</b>` : ''}</div>`;
     case 'dueloSurpresa': return html`<div class="faixa-mini">⚔️ Duelo Surpresa: <b>${nome(m.ids[0])}</b> × <b>${nome(m.ids[1])}</b>. ${rm ? (rm.vencedor ? html`Venceu <b>${nome(rm.vencedor)}</b>!` : 'Ninguém acertou!') : `Palpites: ${Object.keys(m.palpites).length}`}</div>`;
     case 'coringa': return html`<div class="faixa-mini">🃏 Tema escolhido por <b>${nome(m.quem)}</b>${m.tema ? `: ${TEMAS_TV[m.tema] ?? m.tema}` : ''}</div>`;
@@ -765,8 +759,12 @@ function TelaRelampago() {
   const resta = r.etapa === 'jogando' && r.t0 != null && r.tipo !== 'sinal' ? Math.max(0, r.t0 + d.jogarMs - agora) : null;
   const segundos = resta == null ? null : Math.ceil(resta / 1000);
   const fim = r.etapa === 'resultado';
+  // pausado, o que é para ver depressa some: senão dava para contar as bolinhas ou ler a cor com calma
+  const espiando = partida.pausa && (r.etapa === 'mostrando' || (r.tipo === 'tinta' && r.etapa === 'jogando'));
   let palco = null;
-  if (r.etapa === 'explicando') {
+  if (espiando) {
+    palco = null;
+  } else if (r.etapa === 'explicando') {
     palco = html`<div class="rel-explica"><div class="rel-icone">${info.icone}</div><p>${comoRelampago(r.tipo, d)}</p>
       ${r.tipo === 'segura' ? html`<div class="rel-numero">${d.alvoMs / 1000}</div>` : ''}</div>`;
   } else if (fim) {
@@ -775,12 +773,12 @@ function TelaRelampago() {
       ${r.tipo === 'segura' ? html`<div class="rel-certo">O tempo era <b>${textoSegundos(d.alvoMs)}</b>!</div>` : ''}
       ${r.tipo === 'tinta' ? html`<div class="rel-certo">A tinta era <b style=${`color:${corTinta(d.tinta).css}`}>${corTinta(d.tinta).nome.toLowerCase()}</b>!</div>` : ''}
       ${r.tipo === 'genius' ? html`<${SequenciaGenius} sequencia=${d.sequencia} />` : ''}
-      <div class="rel-ordem">${r.ordem.map((o, i) => {
+      <div class=${`rel-ordem ${r.ordem.length > 6 ? 'duas' : ''}`}>${r.ordem.map((o, i) => {
         const j = partida.jogador(o.id);
         const ganhou = r.ganhadores.includes(o.id);
         return html`<div class=${`rel-linha ${ganhou ? 'ganhou' : ''} ${o.fora ? 'fora' : ''}`} key=${o.id} style=${`animation-delay:${i * 0.12}s`}>
-          <${Avatar} id=${j.personagem} tamanho="76px" figura humor=${ganhou ? 'acertou' : o.fora ? 'errou' : null} />
-          <span class="rel-nome">${j.nome}</span>
+          <${Avatar} id=${j.personagem} tamanho=${r.ordem.length > 6 ? '50px' : '76px'} figura humor=${ganhou ? 'acertou' : o.fora ? 'errou' : null} />
+          <span class="rel-nome">${o.lugar ? `${o.lugar}º ` : ''}${j.nome}</span>
           <span class="rel-rotulo">${o.rotulo}</span>
           ${ganhou ? html`<b class="rel-mais">+${r.pontos}</b>` : ''}
         </div>`;
@@ -912,7 +910,7 @@ function TelaImpostor() {
   if (fase === 'impostorResultado') {
     const r = partida.resultado.impostor;
     const revelado = I.revelado;
-    const max = Math.max(1, ...Object.values(r.contagem));
+    const rosto = (id) => ({ nome: partida.jogador(id).nome, personagem: partida.jogador(id).personagem });
     const ordem = sala.slice().sort((a, b) => (r.contagem[b] ?? 0) - (r.contagem[a] ?? 0));
     const quem = revelado ? partida.jogador(r.impostor) : null;
     palco = html`<div class=${`imp-resultado ${revelado ? 'revelado' : ''}`}>
@@ -923,19 +921,9 @@ function TelaImpostor() {
         <p class="imp-frase">${r.descoberto ? `Pegaram o impostor! Pegou, perdeu: ele não ganha nada. Quem votou certo leva +${PONTOS.impostorAcerto * r.mult}.`
           : `O impostor escapou e leva +${PONTOS.impostorVenceu * r.mult}!${r.acertaram.length ? ` Quem votou nele leva +${PONTOS.impostorAcerto * r.mult}.` : ''}`}</p>
       </div>` : html`<div class="imp-suspense"><span>🕵️</span><b>Quem será o impostor?</b></div>`}
-      <div class=${`imp-votos ${sala.length > 6 ? 'duas' : ''}`}>${ordem.map((id, k) => {
-        const j = partida.jogador(id);
-        const n = r.contagem[id] ?? 0;
-        const eleitores = sala.filter((x) => r.votos[x] === id);
-        const pts = revelado ? partida.resultado.porJogador[id]?.pontos ?? 0 : 0;
-        return html`<div class=${`imp-voto ${revelado && id === r.impostor ? 'impostor' : ''}`} key=${id} style=${`animation-delay:${k * 0.08}s`}>
-          <${Avatar} id=${j.personagem} tamanho=${sala.length > 6 || revelado ? '52px' : '72px'} figura humor=${revelado && id === r.impostor ? (r.descoberto ? 'errou' : 'acertou') : null} />
-          <span class="imp-nome">${j.nome}${revelado && id === r.impostor ? ' 🕵️' : ''}</span>
-          <span class="imp-barra"><i style=${`width:${(n / max) * 100}%`}></i><b>${n}</b></span>
-          <span class="tw-flex [gap:2px]">${eleitores.map((e) => html`<${Avatar} id=${partida.jogador(e).personagem} tamanho="34px" figura />`)}</span>
-          ${pts && !secreto ? html`<b class="rel-mais">+${pontos(pts)}</b>` : ''}
-        </div>`;
-      })}</div>
+      <${Suspeitos} linhas=${ordem.map((id) => ({ id, ...rosto(id), palavras: I.palavras.map((m) => m[id] ?? null), eleitores: sala.filter((x) => r.votos[x] === id).map((x) => ({ id: x, ...rosto(x) })) }))}
+        impostor=${revelado ? { id: r.impostor, pego: r.descoberto, ptsVoto: secreto ? 0 : PONTOS.impostorAcerto * r.mult } : null}
+        sem=${sala.filter((id) => !r.votos[id] && !(revelado && id === r.impostor)).map((id) => partida.jogador(id).nome)} />
     </div>`;
   } else {
     const votando = fase === 'impostorVotando';
@@ -964,6 +952,14 @@ function TelaImpostor() {
     ${dicas[fase] ? html`<div class="tw-flex tw-items-center [gap:22px] [font-size:38px] tw-font-extrabold tw-text-center [margin:4px_0_12px] [max-width:1500px]">${dicas[fase]}${resta != null && ['escrevendo', 'votando'].includes(I.etapa) ? html`<b class=${`imp-tempo ${resta <= 5 ? 'urgente' : ''}`}>${resta}</b>` : ''}</div>` : ''}
     ${palco}
   </div>`;
+}
+
+/** Quem acertou ou caiu, para os quadros da revelação. Com `votos`, diz também em quem votou. */
+function fichasDe(ids, votos = null) {
+  return ids.map((id) => partida.jogador(id)).filter(Boolean).map((j) => ({
+    id: j.id, nome: j.nome, personagem: j.personagem, pts: partida.resultado?.porJogador[j.id]?.pontos ?? 0,
+    votouEm: votos ? partida.jogador(votos[j.id])?.nome : null,
+  }));
 }
 
 /**
@@ -1020,18 +1016,8 @@ function TelaQE() {
         <p class="[margin:0] [font-size:30px] tw-font-extrabold tw-text-center">${!r.acertaram.length && !r.enganados.length ? 'Ninguém votou nessa.'
           : r.enganados.length === 0 ? 'Todo mundo acertou!' : r.acertaram.length === 0 ? `Enganou todo mundo! +${PONTOS.quemEscreveuEnganou * r.mult} por cada um.`
             : `Quem acertou leva +${PONTOS.quemEscreveuAcerto * r.mult}; o autor leva +${PONTOS.quemEscreveuEnganou * r.mult} por cada enganado.`}</p>
-        <div class=${`qe-chutes ${sala.length > 6 ? 'duas' : ''}`}>${sala.filter((id) => id !== r.autor).map((id, k) => {
-          const j = partida.jogador(id);
-          const alvo = r.votos[id];
-          const certo = alvo === r.autor;
-          const pts = partida.resultado.porJogador[id]?.pontos ?? 0;
-          return html`<div class=${`qe-chute ${alvo ? (certo ? 'certo' : 'errado') : 'sem'}`} key=${id} style=${`animation-delay:${k * 0.08}s`}>
-            <${Avatar} id=${j.personagem} tamanho="52px" figura humor=${alvo ? (certo ? 'acertou' : 'errou') : null} />
-            <span class="qe-nome">${j.nome}</span>
-            <span class="qe-alvo">${alvo ? html`${certo ? '✔' : '✘'} ${nomeDe(alvo)}` : 'não votou'}</span>
-            ${pts && !secreto ? html`<b class="rel-mais">+${pontos(pts)}</b>` : ''}
-          </div>`;
-        })}</div>
+        <${QuemCaiu} titulos=${['Acertaram', 'Erraram']} vazios=${['Ninguém acertou!', 'Ninguém errou!']} secreto=${secreto}
+          certos=${fichasDe(r.acertaram)} errados=${fichasDe(r.enganados, r.votos)} sem=${sala.filter((id) => id !== r.autor && !r.votos[id]).map(nomeDe)} />
       </div>` : ''}
     </div>`;
   }
@@ -1255,7 +1241,7 @@ function RespostaJogador({ q, r, id }) {
   if (q.tipo === 'local') return html`<span class=${`faixa-resp ${certo} ${r.maisPerto ? 'perto' : ''}`}>${formatarNumero(r.km)} km</span>`;
   if (q.tipo === 'lorota') {
     return html`<span class=${`faixa-resp letra ${r.acertou ? 'certa' : 'errada'}`} style=${`--cor:${CORES_9[r.valor]}`}>${LETRAS_9[r.valor]}</span>
-      ${r.enganou ? html`<span class="faixa-resp enganou">enganou ${r.enganou}</span>` : ''}`;
+      ${r.enganou ? html`<span class="faixa-resp enganou">${partida.participantes().length > 8 ? '🤥' : 'enganou'} ${r.enganou}</span>` : ''}`;
   }
   if (q.tipo === 'rabisco') {
     if (r.desenhista) return html`<span class="faixa-resp desenhou">🎨 ${r.acertaram} ${r.acertaram === 1 ? 'acerto' : 'acertos'}</span>`;
@@ -1340,7 +1326,7 @@ function Faixa() {
         ${revelado && u?.campeoes.includes(id) ? html`<i class="faixa-coroa">${COROA}</i>` : ''}
         <span class="[font-size:24px] tw-font-bold [max-width:calc(var(--tam,_104px)_+_28px)] tw-overflow-hidden tw-text-ellipsis tw-whitespace-nowrap">${j.nome}</span>
         ${partida.modo === 'aposta' && partida.apostas.has(id) ? html`<span class="[font-size:19px] tw-font-black [color:var(--qa,_var(--ouro))] tw-whitespace-nowrap">🪙 ${pontos(partida.apostas.get(id))}</span>` : ''}
-        ${revelado && r && !partida.desempate ? html`<span class=${`faixa-pts ${r.pontos < 0 ? 'perda' : ''}`}>${comSinal(r.pontos)}</span>` : ''}
+        ${revelado && r && !partida.desempate ? html`<span class=${`faixa-pts ${r.pontos < 0 ? 'perda' : ''}`}>${r.escudo ? '🛡️ ' : ''}${comSinal(r.pontos)}</span>` : ''}
         ${revelado && !caiu ? html`<${RespostaJogador} q=${partida.pergunta} r=${r} id=${id} />` : ''}
       </div>`;
     })}
@@ -1369,24 +1355,24 @@ function TelaRoubo() {
   const ladrao = partida.jogador(r.ladrao);
   return html`<div class=${`tela-roubo ${r.feito ? 'feito' : ''}`}>
     <${Cronometro} />
-    <h1 class="titulo">${r.feito ? 'Roubado!' : html`<b>${ladrao.nome}</b> vai roubar!`}</h1>
+    <h1 class="titulo">${r.escudo ? '🛡️ O escudo segurou!' : r.feito ? 'Roubado!' : html`<b>${ladrao.nome}</b> vai roubar!`}</h1>
     <div class="[flex:1] [width:100%] tw-flex tw-items-center tw-justify-center [gap:220px]">
       <div class="roubo-ladrao">
         <${Avatar} id=${ladrao.personagem} tamanho="230px" figura humor=${r.feito ? 'acertou' : null} />
         <span class="roubo-saco"><${IconeQuadro} q="ladrao" /></span>
         <span class="roubo-nome">${ladrao.nome}</span>
-        ${r.feito ? html`<span class="roubo-valor ganho">${comSinal(r.valor)}</span>` : ''}
+        ${r.feito && !r.escudo ? html`<span class="roubo-valor ganho">${comSinal(r.valor)}</span>` : ''}
       </div>
       <div class="tw-flex tw-flex-wrap [gap:30px_40px] [max-width:980px] tw-justify-center">
         ${r.alvos.map((id, k) => {
           const j = partida.jogador(id);
           const vitima = r.vitima === id;
           return html`<div class=${`roubo-alvo ${r.feito ? (vitima ? 'vitima' : 'salvo') : ''}`} key=${id} style=${defasagem(k)}>
-            <${Avatar} id=${j.personagem} tamanho="120px" figura humor=${vitima ? 'errou' : null} />
+            <${Avatar} id=${j.personagem} tamanho="120px" figura humor=${vitima ? (r.escudo ? 'acertou' : 'errou') : null} />
             <span class="roubo-nome">${j.nome}</span>
             ${partida.placarSecreto ? '' : html`<span class="[font-size:26px] tw-font-black [color:var(--ouro)]">${pontos(j.pontos)}</span>`}
-            ${vitima ? html`<span class="roubo-valor perda">${comSinal(-r.valor)}</span>` : ''}
-            ${vitima ? [0, 1, 2, 3, 4].map((i) => html`<i class="moeda" style=${`--m:${i}`}></i>`) : ''}
+            ${vitima ? (r.escudo ? html`<span class="roubo-valor ganho">🛡️</span>` : html`<span class="roubo-valor perda">${comSinal(-r.valor)}</span>`) : ''}
+            ${vitima && !r.escudo ? [0, 1, 2, 3, 4].map((i) => html`<i class="moeda" style=${`--m:${i}`}></i>`) : ''}
           </div>`;
         })}
       </div>
@@ -1745,6 +1731,7 @@ function CenaBalao({ b, dono, cheio, tensao, revelado, estourou, rb }) {
     ${dono ? html`<div class=${`dono-balao ${estourou ? 'perdeu' : ''}`} key=${`${b.dono}-${b.qIdx}`}>
         <${Avatar} id=${dono.personagem} tamanho="250px" figura humor=${revelado ? (estourou ? 'errou' : 'acertou') : null} />
         ${revelado && rb?.perda ? html`<b class="faixa-pts perda">${comSinal(-rb.perda)}</b>` : ''}
+        ${revelado && partida.resultado.porJogador[b.dono]?.escudo ? html`<b class="faixa-pts">🛡️ escudo!</b>` : ''}
         <span class="pd-nome">${dono.nome}</span>
         <small>${estourou ? 'estourou na mão!' : revelado ? 'escapou!' : 'está com o balão!'}</small>
       </div>` : ''}
@@ -2091,6 +2078,7 @@ export function iniciarEspelho(caixa, { id, responder }) {
   roteiro = { cena: { vinheta: { estado: 'fora', tipo: 'corte', quadro: 'lobby' }, sequencias: new Map() } };
   let montado = false;
   let vozTocada = null;
+  let vozNoAr = null;
   som.carregarManifesto();
   new ResizeObserver(() => { medirEscala(); redesenhar(); }).observe(caixa);
   return (estado) => {
@@ -2098,7 +2086,10 @@ export function iniciarEspelho(caixa, { id, responder }) {
     roteiro = { cena: desempacotar(estado.cena) };
     // a voz do Zé: só a fala nova (a que já estava no ar quando o espelho abriu não toca)
     const v = roteiro.cena.voz;
-    if (v && vozTocada !== null && v.k !== vozTocada && comVoz()) som.voz(v.chave, v.texto);
+    if (v && vozTocada !== null && v.k !== vozTocada) {
+      if (!v.chave && !v.texto) vozNoAr?.parar(); // a TV cortou a fala no meio
+      else if (comVoz()) vozNoAr = som.voz(v.chave, v.texto);
+    }
     if (v) vozTocada = v.k;
     else if (vozTocada === null) vozTocada = 0;
     codigo = estado.codigo ?? null;
@@ -2260,7 +2251,7 @@ function tratarAcao(id, m) {
     case 'desafiar': partida.desafiar(id, m.alvo); break;
     case 'votarX1': partida.votarX1(id, m.alvo); break;
     case 'codigoBoom': partida.definirCodigo(id, m.codigo); break;
-    case 'genius': partida.responderGenius(id, m.toques); break;
+    case 'genius': partida.responderGenius(id, m.toques, agora); break;
     case 'impostor': partida.responderImpostor(id, m.valor); break;
     case 'quemescreveu': partida.responderQE(id, m.valor); break;
     case 'cassino': partida.decidirCassino(id, m.valor); break;
@@ -2546,9 +2537,9 @@ export async function iniciarTV(raiz, guardada = null) {
     const vz = roteiro.cena.voz;
     // o humor e a boca do Zé vão junto: no celular ele reage como na TV
     const humor = partida.pausa ? 'piscando' : roteiro.cena.humor;
-    const tv = { revelado: Boolean(roteiro.cena.detalhe), podioRevelado: roteiro.cena.podioPasso >= 3, memoria: roteiro.cena.memoria, bolha: roteiro.cena.bolha ?? null,
+    const tv = { revelado: Boolean(roteiro.cena.detalhe), podioRevelado: roteiro.cena.podioPasso >= 3, podioPasso: roteiro.cena.podioPasso ?? 0, memoria: roteiro.cena.memoria, bolha: roteiro.cena.bolha ?? null,
       voz: vz ? { chave: vz.chave, texto: vz.texto, k: vz.k } : null, humor, falando: Boolean(roteiro.cena.falando && !partida.pausa) };
-    const estado = `${tv.revelado}|${tv.podioRevelado}|${tv.memoria}|${tv.bolha}|${vz?.k ?? ''}|${humor}|${tv.falando}`;
+    const estado = `${tv.revelado}|${tv.podioPasso}|${tv.memoria}|${tv.bolha}|${vz?.k ?? ''}|${humor}|${tv.falando}`;
     if (partida.versao !== versaoEnviada || estado !== palcoEnviado) {
       versaoEnviada = partida.versao;
       palcoEnviado = estado;

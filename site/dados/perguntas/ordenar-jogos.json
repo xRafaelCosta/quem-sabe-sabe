@@ -283,5 +283,176 @@
       "2001",
       "2005"
     ]
+  },
+  {
+    "id": "or-jogos-016",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "enunciado": "Do jogo de mesa mais antigo para o mais recente.",
+    "itens": [
+      "Dungeons & Dragons",
+      "Magic: The Gathering",
+      "Catan",
+      "Dixit"
+    ],
+    "valores": [
+      "1974",
+      "1993",
+      "1995",
+      "2008"
+    ]
+  },
+  {
+    "id": "or-jogos-017",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "dificil",
+    "enunciado": "Do jogo de mesa mais antigo para o mais recente.",
+    "itens": [
+      "Detetive",
+      "Twister",
+      "Jenga",
+      "Ticket to Ride"
+    ],
+    "valores": [
+      "1949",
+      "1966",
+      "1983",
+      "2004"
+    ]
+  },
+  {
+    "id": "or-jogos-018",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "enunciado": "Do GTA mais antigo para o mais recente.",
+    "itens": [
+      "GTA III",
+      "GTA San Andreas",
+      "GTA IV",
+      "GTA V"
+    ],
+    "valores": [
+      "2001",
+      "2004",
+      "2008",
+      "2013"
+    ]
+  },
+  {
+    "id": "or-jogos-019",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "enunciado": "Do jogo mais antigo para o mais recente.",
+    "itens": [
+      "Counter-Strike",
+      "League of Legends",
+      "Overwatch",
+      "Valorant"
+    ],
+    "valores": [
+      "2000",
+      "2009",
+      "2016",
+      "2020"
+    ]
+  },
+  {
+    "id": "or-jogos-020",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "enunciado": "Do jogo mais antigo para o mais recente.",
+    "itens": [
+      "Mortal Kombat",
+      "Tekken",
+      "Super Smash Bros.",
+      "Street Fighter 6"
+    ],
+    "valores": [
+      "1992",
+      "1994",
+      "1999",
+      "2023"
+    ]
+  },
+  {
+    "id": "or-jogos-021",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "enunciado": "Do jogo mais antigo para o mais recente.",
+    "itens": [
+      "Crash Bandicoot",
+      "Guitar Hero",
+      "Just Dance",
+      "Fall Guys"
+    ],
+    "valores": [
+      "1996",
+      "2005",
+      "2009",
+      "2020"
+    ]
+  },
+  {
+    "id": "or-jogos-022",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "enunciado": "Do jogo mais antigo para o mais recente.",
+    "itens": [
+      "Resident Evil",
+      "God of War",
+      "The Last of Us",
+      "Elden Ring"
+    ],
+    "valores": [
+      "1996",
+      "2005",
+      "2013",
+      "2022"
+    ]
+  },
+  {
+    "id": "or-jogos-023",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "media",
+    "enunciado": "Do jogo mais antigo para o mais recente.",
+    "itens": [
+      "Paciência no Windows",
+      "Jogo da cobrinha no Nokia",
+      "FarmVille",
+      "Pokémon GO"
+    ],
+    "valores": [
+      "1990",
+      "1997",
+      "2009",
+      "2016"
+    ]
+  },
+  {
+    "id": "or-jogos-024",
+    "tipo": "ordenar",
+    "categoria": "jogos",
+    "dificuldade": "facil",
+    "enunciado": "Do jogo mais antigo para o mais recente.",
+    "itens": [
+      "Roblox",
+      "Plants vs. Zombies",
+      "Clash of Clans",
+      "Clash Royale"
+    ],
+    "valores": [
+      "2006",
+      "2009",
+      "2012",
+      "2016"
+    ]
   }
 ]

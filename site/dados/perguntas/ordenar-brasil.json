@@ -568,5 +568,328 @@
    "1995",
    "2020"
   ]
+ },
+ {
+  "id": "or-brasil-031",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Da cidade mais antiga para a mais nova, pela fundação.",
+  "itens": [
+   "Olinda",
+   "Natal",
+   "Manaus",
+   "Curitiba"
+  ],
+  "valores": [
+   "1535",
+   "1599",
+   "1669",
+   "1693"
+  ]
+ },
+ {
+  "id": "or-brasil-032",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Da cidade mais antiga para a mais nova, pela fundação.",
+  "itens": [
+   "Recife",
+   "Belém",
+   "Porto Alegre",
+   "Goiânia"
+  ],
+  "valores": [
+   "1537",
+   "1616",
+   "1772",
+   "1933"
+  ]
+ },
+ {
+  "id": "or-brasil-033",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Da cidade mais antiga para a mais nova, pela fundação.",
+  "itens": [
+   "João Pessoa",
+   "São Luís",
+   "Fortaleza",
+   "Aracaju"
+  ],
+  "valores": [
+   "1585",
+   "1612",
+   "1726",
+   "1855"
+  ]
+ },
+ {
+  "id": "or-brasil-034",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Da cidade mais antiga para a mais nova, pela fundação.",
+  "itens": [
+   "Vitória",
+   "Cuiabá",
+   "Maceió",
+   "Boa Vista"
+  ],
+  "valores": [
+   "1551",
+   "1719",
+   "1815",
+   "1890"
+  ]
+ },
+ {
+  "id": "or-brasil-035",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Da construção mais antiga para a mais recente, pela inauguração.",
+  "itens": [
+   "Theatro da Paz, em Belém",
+   "Teatro Amazonas",
+   "Theatro Municipal do Rio",
+   "Masp na Avenida Paulista"
+  ],
+  "valores": [
+   "1878",
+   "1896",
+   "1909",
+   "1968"
+  ]
+ },
+ {
+  "id": "or-brasil-036",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Da construção mais antiga para a mais recente.",
+  "itens": [
+   "Bondinho do Pão de Açúcar",
+   "Edifício Copan",
+   "Catedral de Brasília",
+   "Museu do Amanhã"
+  ],
+  "valores": [
+   "1912",
+   "1966",
+   "1970",
+   "2015"
+  ]
+ },
+ {
+  "id": "or-brasil-037",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Do livro mais antigo para o mais recente.",
+  "itens": [
+   "O Guarani",
+   "O Cortiço",
+   "Os Sertões",
+   "Capitães da Areia"
+  ],
+  "valores": [
+   "1857",
+   "1890",
+   "1902",
+   "1937"
+  ]
+ },
+ {
+  "id": "or-brasil-038",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Do livro mais antigo para o mais recente.",
+  "itens": [
+   "Iracema",
+   "Memórias Póstumas de Brás Cubas",
+   "O Quinze",
+   "A Hora da Estrela"
+  ],
+  "valores": [
+   "1865",
+   "1881",
+   "1930",
+   "1977"
+  ]
+ },
+ {
+  "id": "or-brasil-039",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Do livro mais antigo para o mais recente.",
+  "itens": [
+   "A Moreninha",
+   "Quincas Borba",
+   "Gabriela, Cravo e Canela",
+   "O Alquimista"
+  ],
+  "valores": [
+   "1844",
+   "1891",
+   "1958",
+   "1988"
+  ]
+ },
+ {
+  "id": "or-brasil-040",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Voto feminino",
+   "CLT, a lei do trabalho",
+   "Décimo terceiro salário",
+   "Código do Consumidor"
+  ],
+  "valores": [
+   "1932",
+   "1943",
+   "1962",
+   "1990"
+  ]
+ },
+ {
+  "id": "or-brasil-041",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "facil",
+  "enunciado": "Do carro mais antigo para o mais recente, pela fabricação no Brasil.",
+  "itens": [
+   "Fusca",
+   "Opala",
+   "Fiat 147",
+   "Gol"
+  ],
+  "valores": [
+   "1959",
+   "1968",
+   "1976",
+   "1980"
+  ]
+ },
+ {
+  "id": "or-brasil-042",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Da empresa mais antiga para a mais recente, pela fundação.",
+  "itens": [
+   "Banco do Brasil",
+   "Caixa Econômica",
+   "Petrobras",
+   "Embraer"
+  ],
+  "valores": [
+   "1808",
+   "1861",
+   "1953",
+   "1969"
+  ]
+ },
+ {
+  "id": "or-brasil-043",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Da marca brasileira mais antiga para a mais recente.",
+  "itens": [
+   "Hering",
+   "Havaianas",
+   "Natura",
+   "O Boticário"
+  ],
+  "valores": [
+   "1880",
+   "1962",
+   "1969",
+   "1977"
+  ]
+ },
+ {
+  "id": "or-brasil-044",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Do parque nacional mais antigo para o mais recente.",
+  "itens": [
+   "Itatiaia",
+   "Brasília",
+   "Chapada Diamantina",
+   "Fernando de Noronha"
+  ],
+  "valores": [
+   "1937",
+   "1961",
+   "1985",
+   "1988"
+  ]
+ },
+ {
+  "id": "or-brasil-045",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "dificil",
+  "enunciado": "Da universidade mais antiga para a mais recente.",
+  "itens": [
+   "UFRJ",
+   "USP",
+   "UnB",
+   "Unicamp"
+  ],
+  "valores": [
+   "1920",
+   "1934",
+   "1962",
+   "1966"
+  ]
+ },
+ {
+  "id": "or-brasil-046",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Invasão holandesa em Pernambuco",
+   "Inconfidência Mineira",
+   "Cabanagem",
+   "Revolta da Vacina"
+  ],
+  "valores": [
+   "1630",
+   "1789",
+   "1835",
+   "1904"
+  ]
+ },
+ {
+  "id": "or-brasil-047",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Cruzeiro vira a moeda do Brasil",
+   "Plano Cruzado",
+   "Plano Real",
+   "Lançamento do Pix"
+  ],
+  "valores": [
+   "1942",
+   "1986",
+   "1994",
+   "2020"
+  ]
  }
 ]

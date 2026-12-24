@@ -134,20 +134,20 @@ export function Prancheta({ palavra, aoAcao }) {
   };
 
   return html`
-    <div class="tw-flex tw-flex-col [gap:10px] [width:100%] [max-width:560px] [margin:0_auto] [padding:8px] [box-sizing:border-box]">
-      <div class="rabisco-palavra"><span>Desenhe:</span> <strong>${palavra}</strong></div>
+    <div class="prancheta">
+      <div class=${`rabisco-palavra ${palavra.length > 12 ? 'longa' : ''}`}><span>Desenhe:</span> <strong>${palavra}</strong></div>
       <canvas class="rabisco-canvas" ref=${ref}
         onPointerDown=${baixar} onPointerMove=${mover} onPointerUp=${soltar}
         onPointerCancel=${soltar} onLostPointerCapture=${soltar}></canvas>
-      <div class="tw-flex tw-justify-between [gap:6px]">
+      <div class="pr-cores">
         ${CORES.map((c, i) => html`
           <button type="button" key=${i} class=${`rabisco-cor${i === cor ? ' ativa' : ''}`}
             style=${`background:${c}`} aria-label=${i === CORES.length - 1 ? 'Borracha' : `Cor ${i + 1}`}
             onClick=${() => { setCor(i); if (i === CORES.length - 1) setEsp(2); }}>${i === CORES.length - 1 ? '🧽' : ''}</button>
         `)}
       </div>
-      <div class="tw-flex tw-items-center [gap:8px]">
-        <div class="tw-flex [gap:6px]">
+      <div class="pr-ferramentas">
+        <div class="pr-pinceis">
           ${ESPESSURAS.map((v, i) => html`
             <button type="button" key=${i} class=${`rabisco-tamanho${i === esp ? ' ativo' : ''}`}
               aria-label=${['Fino', 'Grosso', 'Largo'][i]} onClick=${() => setEsp(i)}>

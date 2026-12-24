@@ -45,6 +45,12 @@ export function ultimaDobra(rodadas) {
   return rodadas.length > 1 && !SEM_DOBRO.has(rodadas[rodadas.length - 1].tipo);
 }
 
+/** Na TV, até 6 cartazes cabem numa fileira; com mais, eles se dividem em duas. */
+export function fileirasDeCartazes(n) {
+  const fileiras = n > 6 ? 2 : 1;
+  return { fileiras, colunas: Math.ceil(n / fileiras) };
+}
+
 /** "Tempo normal · Mini-games ligados · Todos os temas" */
 export function resumoAjustes(cfg) {
   const tempo = { curto: 'Tempo curto', longo: 'Tempo longo' }[cfg.tempo] ?? 'Tempo normal';

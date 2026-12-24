@@ -283,5 +283,176 @@
    "1997",
    "2002"
   ]
+ },
+ {
+  "id": "or-nerd-016",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Do super-herói mais antigo para o mais recente, nos quadrinhos.",
+  "itens": [
+   "Superman",
+   "Homem-Aranha",
+   "Wolverine",
+   "Deadpool"
+  ],
+  "valores": [
+   "1938",
+   "1962",
+   "1974",
+   "1991"
+  ]
+ },
+ {
+  "id": "or-nerd-017",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "enunciado": "Do personagem mais antigo para o mais recente, nos quadrinhos.",
+  "itens": [
+   "Batman",
+   "Hulk",
+   "Venom",
+   "Miles Morales"
+  ],
+  "valores": [
+   "1939",
+   "1962",
+   "1988",
+   "2011"
+  ]
+ },
+ {
+  "id": "or-nerd-018",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "enunciado": "Dos quadrinhos mais antigos para os mais recentes.",
+  "itens": [
+   "Tintim",
+   "Asterix",
+   "Mafalda",
+   "Calvin e Haroldo"
+  ],
+  "valores": [
+   "1929",
+   "1959",
+   "1964",
+   "1985"
+  ]
+ },
+ {
+  "id": "or-nerd-019",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Do filme da Marvel mais antigo para o mais recente.",
+  "itens": [
+   "Homem de Ferro 2",
+   "Homem-Formiga",
+   "Pantera Negra",
+   "Eternos"
+  ],
+  "valores": [
+   "2010",
+   "2015",
+   "2018",
+   "2021"
+  ]
+ },
+ {
+  "id": "or-nerd-020",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Do filme mais antigo para o mais recente.",
+  "itens": [
+   "X-Men",
+   "Quarteto Fantástico",
+   "Logan",
+   "Deadpool & Wolverine"
+  ],
+  "valores": [
+   "2000",
+   "2005",
+   "2017",
+   "2024"
+  ]
+ },
+ {
+  "id": "or-nerd-021",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Do filme da DC mais antigo para o mais recente.",
+  "itens": [
+   "Superman: O Retorno",
+   "O Homem de Aço",
+   "Mulher-Maravilha",
+   "Coringa"
+  ],
+  "valores": [
+   "2006",
+   "2013",
+   "2017",
+   "2019"
+  ]
+ },
+ {
+  "id": "or-nerd-022",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
+  "itens": [
+   "A Vingança dos Sith",
+   "O Despertar da Força",
+   "The Mandalorian",
+   "Série Andor"
+  ],
+  "valores": [
+   "2005",
+   "2015",
+   "2019",
+   "2022"
+  ]
+ },
+ {
+  "id": "or-nerd-023",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "media",
+  "enunciado": "Da saga mais antiga para a mais recente, pelo primeiro livro.",
+  "itens": [
+   "O Hobbit",
+   "As Crônicas de Nárnia",
+   "Harry Potter",
+   "Percy Jackson"
+  ],
+  "valores": [
+   "1937",
+   "1950",
+   "1997",
+   "2005"
+  ]
+ },
+ {
+  "id": "or-nerd-024",
+  "tipo": "ordenar",
+  "categoria": "nerd",
+  "dificuldade": "dificil",
+  "enunciado": "Do filme do 007 mais antigo para o mais recente.",
+  "itens": [
+   "O Satânico Dr. No",
+   "007 contra GoldenEye",
+   "007: Cassino Royale",
+   "007: Operação Skyfall"
+  ],
+  "valores": [
+   "1962",
+   "1995",
+   "2006",
+   "2012"
+  ]
  }
 ]

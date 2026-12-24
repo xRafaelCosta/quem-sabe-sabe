@@ -13700,5 +13700,3975 @@
         "casal"
       ]
     ]
+  },
+  {
+    "id": "pi-gerais-251",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um sabor de pizza doce",
+    "grupos": [
+      [
+        "Chocolate"
+      ],
+      [
+        "Banana",
+        "banana com canela"
+      ],
+      [
+        "Romeu e Julieta",
+        "goiabada com queijo"
+      ],
+      [
+        "Prestígio",
+        "chocolate com coco"
+      ],
+      [
+        "Morango",
+        "chocolate com morango"
+      ],
+      [
+        "Brigadeiro"
+      ],
+      [
+        "Doce de leite"
+      ],
+      [
+        "Sorvete"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-252",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se coloca no cachorro-quente",
+    "grupos": [
+      [
+        "Salsicha"
+      ],
+      [
+        "Molho",
+        "molho de tomate"
+      ],
+      [
+        "Batata palha",
+        "batata"
+      ],
+      [
+        "Milho"
+      ],
+      [
+        "Ketchup",
+        "catchup"
+      ],
+      [
+        "Mostarda"
+      ],
+      [
+        "Maionese"
+      ],
+      [
+        "Queijo",
+        "queijo ralado"
+      ],
+      [
+        "Ervilha"
+      ],
+      [
+        "Purê",
+        "purê de batata"
+      ],
+      [
+        "Vinagrete"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-253",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se coloca no hambúrguer",
+    "grupos": [
+      [
+        "Queijo",
+        "cheddar",
+        "mussarela"
+      ],
+      [
+        "Alface"
+      ],
+      [
+        "Tomate"
+      ],
+      [
+        "Bacon"
+      ],
+      [
+        "Cebola",
+        "cebola caramelizada"
+      ],
+      [
+        "Ketchup",
+        "catchup"
+      ],
+      [
+        "Maionese"
+      ],
+      [
+        "Picles"
+      ],
+      [
+        "Ovo"
+      ],
+      [
+        "Carne"
+      ],
+      [
+        "Mostarda"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-254",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se passa no pão",
+    "grupos": [
+      [
+        "Manteiga"
+      ],
+      [
+        "Margarina"
+      ],
+      [
+        "Requeijão"
+      ],
+      [
+        "Geleia"
+      ],
+      [
+        "Nutella",
+        "creme de avelã"
+      ],
+      [
+        "Maionese"
+      ],
+      [
+        "Doce de leite"
+      ],
+      [
+        "Patê"
+      ],
+      [
+        "Mel"
+      ],
+      [
+        "Pasta de amendoim"
+      ],
+      [
+        "Cream cheese"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-255",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se põe no café",
+    "grupos": [
+      [
+        "Açúcar"
+      ],
+      [
+        "Leite"
+      ],
+      [
+        "Adoçante"
+      ],
+      [
+        "Chantilly"
+      ],
+      [
+        "Canela"
+      ],
+      [
+        "Chocolate"
+      ],
+      [
+        "Creme"
+      ],
+      [
+        "Mel"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-256",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se come com sorvete",
+    "grupos": [
+      [
+        "Casquinha"
+      ],
+      [
+        "Calda",
+        "calda de chocolate"
+      ],
+      [
+        "Chantilly"
+      ],
+      [
+        "Banana"
+      ],
+      [
+        "Morango"
+      ],
+      [
+        "Granulado"
+      ],
+      [
+        "Biscoito",
+        "wafer"
+      ],
+      [
+        "Brownie"
+      ],
+      [
+        "Petit gâteau"
+      ],
+      [
+        "Paçoca"
+      ],
+      [
+        "Confete"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-257",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se come na Páscoa",
+    "grupos": [
+      [
+        "Ovo de chocolate",
+        "ovo de páscoa",
+        "ovo",
+        "chocolate"
+      ],
+      [
+        "Bacalhau"
+      ],
+      [
+        "Peixe"
+      ],
+      [
+        "Colomba",
+        "colomba pascal"
+      ],
+      [
+        "Bombom"
+      ],
+      [
+        "Vinho"
+      ],
+      [
+        "Coelho de chocolate",
+        "coelho"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-258",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um peixe que se come",
+    "grupos": [
+      [
+        "Tilápia"
+      ],
+      [
+        "Salmão"
+      ],
+      [
+        "Sardinha"
+      ],
+      [
+        "Bacalhau"
+      ],
+      [
+        "Atum"
+      ],
+      [
+        "Merluza"
+      ],
+      [
+        "Pescada"
+      ],
+      [
+        "Tambaqui"
+      ],
+      [
+        "Cação"
+      ],
+      [
+        "Pintado"
+      ],
+      [
+        "Tucunaré"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-259",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Uma comida japonesa",
+    "grupos": [
+      [
+        "Sushi"
+      ],
+      [
+        "Sashimi"
+      ],
+      [
+        "Temaki"
+      ],
+      [
+        "Yakisoba",
+        "yakissoba"
+      ],
+      [
+        "Hot roll"
+      ],
+      [
+        "Tempurá"
+      ],
+      [
+        "Lámen",
+        "ramen"
+      ],
+      [
+        "Gyoza",
+        "guioza"
+      ],
+      [
+        "Missoshiru",
+        "missô"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-260",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Uma comida italiana",
+    "grupos": [
+      [
+        "Pizza"
+      ],
+      [
+        "Macarrão",
+        "espaguete",
+        "massa"
+      ],
+      [
+        "Lasanha"
+      ],
+      [
+        "Nhoque"
+      ],
+      [
+        "Ravióli"
+      ],
+      [
+        "Risoto"
+      ],
+      [
+        "Polenta"
+      ],
+      [
+        "Tiramisu"
+      ],
+      [
+        "Canelone"
+      ],
+      [
+        "Bruschetta"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-261",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Uma comida mexicana",
+    "grupos": [
+      [
+        "Taco",
+        "tacos"
+      ],
+      [
+        "Burrito"
+      ],
+      [
+        "Nachos",
+        "nacho"
+      ],
+      [
+        "Guacamole"
+      ],
+      [
+        "Tortilha",
+        "tortilla"
+      ],
+      [
+        "Quesadilla"
+      ],
+      [
+        "Chili",
+        "chili com carne"
+      ],
+      [
+        "Fajita"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-262",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Uma comida da Bahia",
+    "grupos": [
+      [
+        "Acarajé"
+      ],
+      [
+        "Vatapá"
+      ],
+      [
+        "Moqueca"
+      ],
+      [
+        "Caruru"
+      ],
+      [
+        "Abará"
+      ],
+      [
+        "Cocada"
+      ],
+      [
+        "Bobó de camarão",
+        "bobó"
+      ],
+      [
+        "Xinxim de galinha"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-263",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Uma comida de Minas Gerais",
+    "grupos": [
+      [
+        "Pão de queijo"
+      ],
+      [
+        "Tutu de feijão",
+        "tutu"
+      ],
+      [
+        "Feijão-tropeiro",
+        "tropeiro"
+      ],
+      [
+        "Frango com quiabo"
+      ],
+      [
+        "Queijo",
+        "queijo minas"
+      ],
+      [
+        "Doce de leite"
+      ],
+      [
+        "Torresmo"
+      ],
+      [
+        "Couve"
+      ],
+      [
+        "Galinhada"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-264",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que leva leite condensado",
+    "grupos": [
+      [
+        "Brigadeiro"
+      ],
+      [
+        "Pudim"
+      ],
+      [
+        "Beijinho"
+      ],
+      [
+        "Mousse",
+        "mousse de maracujá"
+      ],
+      [
+        "Pavê"
+      ],
+      [
+        "Bolo"
+      ],
+      [
+        "Doce de leite"
+      ],
+      [
+        "Cajuzinho"
+      ],
+      [
+        "Torta de limão"
+      ],
+      [
+        "Paçoca"
+      ],
+      [
+        "Salada de frutas"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-265",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que leva queijo",
+    "grupos": [
+      [
+        "Pizza"
+      ],
+      [
+        "Pão de queijo"
+      ],
+      [
+        "Lasanha"
+      ],
+      [
+        "Sanduíche",
+        "misto quente",
+        "x-burguer"
+      ],
+      [
+        "Macarrão"
+      ],
+      [
+        "Pastel"
+      ],
+      [
+        "Hambúrguer"
+      ],
+      [
+        "Coxinha"
+      ],
+      [
+        "Fondue"
+      ],
+      [
+        "Risoto"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-266",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um grão ou cereal",
+    "grupos": [
+      [
+        "Arroz"
+      ],
+      [
+        "Feijão"
+      ],
+      [
+        "Milho"
+      ],
+      [
+        "Aveia"
+      ],
+      [
+        "Trigo"
+      ],
+      [
+        "Lentilha"
+      ],
+      [
+        "Grão-de-bico"
+      ],
+      [
+        "Soja"
+      ],
+      [
+        "Ervilha"
+      ],
+      [
+        "Cevada"
+      ],
+      [
+        "Quinoa"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-267",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se come quando está doente",
+    "grupos": [
+      [
+        "Sopa"
+      ],
+      [
+        "Canja",
+        "canja de galinha"
+      ],
+      [
+        "Torrada"
+      ],
+      [
+        "Fruta"
+      ],
+      [
+        "Bolacha",
+        "bolacha de água e sal",
+        "biscoito"
+      ],
+      [
+        "Chá"
+      ],
+      [
+        "Maçã"
+      ],
+      [
+        "Gelatina"
+      ],
+      [
+        "Arroz",
+        "arroz branco"
+      ],
+      [
+        "Mingau"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-268",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Uma fruta que dá para fazer vitamina",
+    "grupos": [
+      [
+        "Banana"
+      ],
+      [
+        "Morango"
+      ],
+      [
+        "Mamão"
+      ],
+      [
+        "Abacate"
+      ],
+      [
+        "Maçã"
+      ],
+      [
+        "Manga"
+      ],
+      [
+        "Açaí"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-269",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Uma marca de refrigerante",
+    "grupos": [
+      [
+        "Coca-Cola",
+        "coca"
+      ],
+      [
+        "Guaraná",
+        "guaraná antarctica"
+      ],
+      [
+        "Fanta"
+      ],
+      [
+        "Pepsi"
+      ],
+      [
+        "Sprite"
+      ],
+      [
+        "Dolly"
+      ],
+      [
+        "Kuat"
+      ],
+      [
+        "Sukita"
+      ],
+      [
+        "Schweppes"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-270",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Uma marca de chocolate",
+    "grupos": [
+      [
+        "Nestlé"
+      ],
+      [
+        "Lacta"
+      ],
+      [
+        "Garoto"
+      ],
+      [
+        "Bis"
+      ],
+      [
+        "Cacau Show"
+      ],
+      [
+        "KitKat",
+        "kit kat"
+      ],
+      [
+        "Hershey's",
+        "hersheys"
+      ],
+      [
+        "Lindt"
+      ],
+      [
+        "Ferrero Rocher",
+        "ferrero"
+      ],
+      [
+        "Kopenhagen"
+      ],
+      [
+        "Milka"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-271",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Uma rede de fast-food",
+    "grupos": [
+      [
+        "McDonald's",
+        "mcdonalds",
+        "mc donalds",
+        "mc"
+      ],
+      [
+        "Burger King",
+        "bk"
+      ],
+      [
+        "Subway"
+      ],
+      [
+        "Bob's",
+        "bobs"
+      ],
+      [
+        "Habib's",
+        "habibs"
+      ],
+      [
+        "Pizza Hut"
+      ],
+      [
+        "KFC"
+      ],
+      [
+        "Giraffas"
+      ],
+      [
+        "Outback"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-272",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Uma loja que vende pela internet",
+    "grupos": [
+      [
+        "Amazon"
+      ],
+      [
+        "Mercado Livre"
+      ],
+      [
+        "Shopee"
+      ],
+      [
+        "Magazine Luiza",
+        "magalu"
+      ],
+      [
+        "Americanas"
+      ],
+      [
+        "Shein"
+      ],
+      [
+        "AliExpress",
+        "ali express"
+      ],
+      [
+        "Casas Bahia"
+      ],
+      [
+        "OLX"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-273",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Uma marca de tênis",
+    "grupos": [
+      [
+        "Nike"
+      ],
+      [
+        "Adidas"
+      ],
+      [
+        "Olympikus"
+      ],
+      [
+        "Puma"
+      ],
+      [
+        "Mizuno"
+      ],
+      [
+        "Asics"
+      ],
+      [
+        "All Star",
+        "converse"
+      ],
+      [
+        "Vans"
+      ],
+      [
+        "New Balance"
+      ],
+      [
+        "Fila"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-274",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Uma rede social",
+    "grupos": [
+      [
+        "Instagram",
+        "insta"
+      ],
+      [
+        "Facebook",
+        "face"
+      ],
+      [
+        "TikTok",
+        "tik tok"
+      ],
+      [
+        "Twitter",
+        "x"
+      ],
+      [
+        "WhatsApp",
+        "zap"
+      ],
+      [
+        "YouTube"
+      ],
+      [
+        "Snapchat"
+      ],
+      [
+        "LinkedIn"
+      ],
+      [
+        "Pinterest"
+      ],
+      [
+        "Telegram"
+      ],
+      [
+        "Orkut"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-275",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um supermercado conhecido",
+    "grupos": [
+      [
+        "Carrefour"
+      ],
+      [
+        "Assaí"
+      ],
+      [
+        "Atacadão"
+      ],
+      [
+        "Pão de Açúcar"
+      ],
+      [
+        "Extra"
+      ],
+      [
+        "Dia"
+      ],
+      [
+        "Walmart"
+      ],
+      [
+        "Big"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-276",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Um banco conhecido",
+    "grupos": [
+      [
+        "Nubank",
+        "nu bank"
+      ],
+      [
+        "Itaú"
+      ],
+      [
+        "Bradesco"
+      ],
+      [
+        "Caixa",
+        "caixa econômica"
+      ],
+      [
+        "Banco do Brasil",
+        "bb"
+      ],
+      [
+        "Santander"
+      ],
+      [
+        "Inter",
+        "banco inter"
+      ],
+      [
+        "C6",
+        "c6 bank"
+      ],
+      [
+        "PicPay"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-277",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Uma emissora de TV brasileira",
+    "grupos": [
+      [
+        "Globo",
+        "tv globo",
+        "rede globo"
+      ],
+      [
+        "SBT"
+      ],
+      [
+        "Record"
+      ],
+      [
+        "Band",
+        "bandeirantes"
+      ],
+      [
+        "RedeTV",
+        "rede tv"
+      ],
+      [
+        "Cultura",
+        "tv cultura"
+      ],
+      [
+        "Gazeta"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-278",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um apresentador de TV brasileiro",
+    "grupos": [
+      [
+        "Silvio Santos"
+      ],
+      [
+        "Faustão",
+        "fausto silva"
+      ],
+      [
+        "Luciano Huck",
+        "huck"
+      ],
+      [
+        "Rodrigo Faro"
+      ],
+      [
+        "Ratinho"
+      ],
+      [
+        "Celso Portiolli"
+      ],
+      [
+        "Gugu",
+        "gugu liberato"
+      ],
+      [
+        "Eliana"
+      ],
+      [
+        "Ana Maria Braga"
+      ],
+      [
+        "Xuxa"
+      ],
+      [
+        "Raul Gil"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-279",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Uma dupla sertaneja",
+    "grupos": [
+      [
+        "Chitãozinho e Xororó"
+      ],
+      [
+        "Zezé Di Camargo e Luciano",
+        "zezé e luciano"
+      ],
+      [
+        "Jorge e Mateus"
+      ],
+      [
+        "Henrique e Juliano"
+      ],
+      [
+        "Bruno e Marrone"
+      ],
+      [
+        "Maiara e Maraisa"
+      ],
+      [
+        "Leandro e Leonardo"
+      ],
+      [
+        "Victor e Leo"
+      ],
+      [
+        "Simone e Simaria"
+      ],
+      [
+        "Milionário e José Rico"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-280",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Uma cantora brasileira",
+    "grupos": [
+      [
+        "Anitta"
+      ],
+      [
+        "Ivete Sangalo",
+        "ivete"
+      ],
+      [
+        "Marília Mendonça"
+      ],
+      [
+        "Ludmilla"
+      ],
+      [
+        "Claudia Leitte"
+      ],
+      [
+        "Elis Regina"
+      ],
+      [
+        "Sandy"
+      ],
+      [
+        "Maria Bethânia"
+      ],
+      [
+        "Gal Costa"
+      ],
+      [
+        "Luísa Sonza"
+      ],
+      [
+        "Rita Lee"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-281",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um cantor ou cantora internacional",
+    "grupos": [
+      [
+        "Michael Jackson"
+      ],
+      [
+        "Beyoncé"
+      ],
+      [
+        "Madonna"
+      ],
+      [
+        "Taylor Swift"
+      ],
+      [
+        "Justin Bieber"
+      ],
+      [
+        "Rihanna"
+      ],
+      [
+        "Lady Gaga"
+      ],
+      [
+        "Bruno Mars"
+      ],
+      [
+        "Elvis Presley",
+        "elvis"
+      ],
+      [
+        "Shakira"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-282",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Uma banda de rock",
+    "grupos": [
+      [
+        "Beatles",
+        "the beatles"
+      ],
+      [
+        "Queen"
+      ],
+      [
+        "Legião Urbana"
+      ],
+      [
+        "Guns N' Roses",
+        "guns"
+      ],
+      [
+        "Metallica"
+      ],
+      [
+        "Nirvana"
+      ],
+      [
+        "Rolling Stones"
+      ],
+      [
+        "Iron Maiden"
+      ],
+      [
+        "Linkin Park"
+      ],
+      [
+        "Pink Floyd"
+      ],
+      [
+        "AC/DC",
+        "acdc"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-283",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um filme da Disney",
+    "grupos": [
+      [
+        "O Rei Leão",
+        "rei leão"
+      ],
+      [
+        "Frozen"
+      ],
+      [
+        "Cinderela"
+      ],
+      [
+        "Branca de Neve"
+      ],
+      [
+        "Aladdin"
+      ],
+      [
+        "Moana"
+      ],
+      [
+        "A Bela e a Fera"
+      ],
+      [
+        "A Pequena Sereia"
+      ],
+      [
+        "Encanto"
+      ],
+      [
+        "Mulan"
+      ],
+      [
+        "Bambi"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-284",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um filme de super-herói",
+    "grupos": [
+      [
+        "Vingadores",
+        "os vingadores",
+        "avengers"
+      ],
+      [
+        "Homem-Aranha"
+      ],
+      [
+        "Batman"
+      ],
+      [
+        "Superman",
+        "super-homem"
+      ],
+      [
+        "Homem de Ferro"
+      ],
+      [
+        "Pantera Negra"
+      ],
+      [
+        "Mulher-Maravilha"
+      ],
+      [
+        "Deadpool"
+      ],
+      [
+        "X-Men",
+        "xmen"
+      ],
+      [
+        "Thor"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-285",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Um filme de terror",
+    "grupos": [
+      [
+        "O Exorcista",
+        "exorcista"
+      ],
+      [
+        "It",
+        "it a coisa"
+      ],
+      [
+        "Annabelle"
+      ],
+      [
+        "Invocação do Mal"
+      ],
+      [
+        "O Chamado"
+      ],
+      [
+        "Pânico"
+      ],
+      [
+        "Sexta-Feira 13"
+      ],
+      [
+        "Jogos Mortais"
+      ],
+      [
+        "A Freira"
+      ],
+      [
+        "Chucky",
+        "brinquedo assassino"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-286",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um vilão famoso",
+    "grupos": [
+      [
+        "Coringa"
+      ],
+      [
+        "Darth Vader"
+      ],
+      [
+        "Thanos"
+      ],
+      [
+        "Voldemort"
+      ],
+      [
+        "Scar"
+      ],
+      [
+        "Malévola"
+      ],
+      [
+        "Cruella"
+      ],
+      [
+        "Bruxa Má",
+        "bruxa"
+      ],
+      [
+        "Capitão Gancho"
+      ],
+      [
+        "Loki"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-287",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Uma série de TV famosa",
+    "grupos": [
+      [
+        "Friends"
+      ],
+      [
+        "Game of Thrones",
+        "got"
+      ],
+      [
+        "Stranger Things"
+      ],
+      [
+        "Breaking Bad"
+      ],
+      [
+        "La Casa de Papel",
+        "a casa de papel"
+      ],
+      [
+        "Grey's Anatomy",
+        "greys anatomy"
+      ],
+      [
+        "Lost"
+      ],
+      [
+        "Round 6"
+      ],
+      [
+        "The Walking Dead"
+      ],
+      [
+        "Chaves"
+      ],
+      [
+        "Todo Mundo Odeia o Chris"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-288",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um personagem do Chaves",
+    "grupos": [
+      [
+        "Chaves"
+      ],
+      [
+        "Quico",
+        "kiko"
+      ],
+      [
+        "Chiquinha"
+      ],
+      [
+        "Seu Madruga"
+      ],
+      [
+        "Dona Florinda"
+      ],
+      [
+        "Professor Girafales",
+        "girafales"
+      ],
+      [
+        "Seu Barriga",
+        "senhor barriga"
+      ],
+      [
+        "Dona Clotilde",
+        "bruxa do 71"
+      ],
+      [
+        "Nhonho"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-289",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um Pokémon",
+    "grupos": [
+      [
+        "Pikachu"
+      ],
+      [
+        "Charizard"
+      ],
+      [
+        "Charmander"
+      ],
+      [
+        "Bulbasaur"
+      ],
+      [
+        "Squirtle"
+      ],
+      [
+        "Mewtwo"
+      ],
+      [
+        "Eevee"
+      ],
+      [
+        "Snorlax"
+      ],
+      [
+        "Jigglypuff"
+      ],
+      [
+        "Mew"
+      ],
+      [
+        "Gengar"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-290",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um esporte de luta",
+    "grupos": [
+      [
+        "Judô"
+      ],
+      [
+        "Boxe"
+      ],
+      [
+        "Karatê",
+        "caratê"
+      ],
+      [
+        "Jiu-jítsu"
+      ],
+      [
+        "MMA",
+        "ufc"
+      ],
+      [
+        "Capoeira"
+      ],
+      [
+        "Taekwondo",
+        "tae kwon do"
+      ],
+      [
+        "Muay thai"
+      ],
+      [
+        "Kung fu"
+      ],
+      [
+        "Esgrima"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-291",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um esporte na água",
+    "grupos": [
+      [
+        "Natação"
+      ],
+      [
+        "Surfe",
+        "surf"
+      ],
+      [
+        "Polo aquático"
+      ],
+      [
+        "Vela"
+      ],
+      [
+        "Remo"
+      ],
+      [
+        "Canoagem"
+      ],
+      [
+        "Mergulho",
+        "salto"
+      ],
+      [
+        "Nado artístico",
+        "nado sincronizado"
+      ],
+      [
+        "Stand up paddle",
+        "stand up"
+      ],
+      [
+        "Jet ski"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-292",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que o juiz de futebol usa",
+    "grupos": [
+      [
+        "Apito"
+      ],
+      [
+        "Cartão",
+        "cartão amarelo",
+        "cartão vermelho"
+      ],
+      [
+        "Relógio",
+        "cronômetro"
+      ],
+      [
+        "Moeda"
+      ],
+      [
+        "Spray"
+      ],
+      [
+        "Uniforme",
+        "camisa"
+      ],
+      [
+        "Chuteira"
+      ],
+      [
+        "Rádio",
+        "ponto"
+      ],
+      [
+        "Caneta"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-293",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Uma seleção forte no futebol",
+    "grupos": [
+      [
+        "Brasil"
+      ],
+      [
+        "Argentina"
+      ],
+      [
+        "Alemanha"
+      ],
+      [
+        "França"
+      ],
+      [
+        "Espanha"
+      ],
+      [
+        "Itália"
+      ],
+      [
+        "Portugal"
+      ],
+      [
+        "Inglaterra"
+      ],
+      [
+        "Holanda",
+        "países baixos"
+      ],
+      [
+        "Uruguai"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-294",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um país da América do Sul",
+    "grupos": [
+      [
+        "Argentina"
+      ],
+      [
+        "Brasil"
+      ],
+      [
+        "Chile"
+      ],
+      [
+        "Uruguai"
+      ],
+      [
+        "Paraguai"
+      ],
+      [
+        "Bolívia"
+      ],
+      [
+        "Peru"
+      ],
+      [
+        "Colômbia"
+      ],
+      [
+        "Venezuela"
+      ],
+      [
+        "Equador"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-295",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um país da Europa",
+    "grupos": [
+      [
+        "Portugal"
+      ],
+      [
+        "França"
+      ],
+      [
+        "Itália"
+      ],
+      [
+        "Espanha"
+      ],
+      [
+        "Alemanha"
+      ],
+      [
+        "Inglaterra"
+      ],
+      [
+        "Holanda"
+      ],
+      [
+        "Suíça"
+      ],
+      [
+        "Grécia"
+      ],
+      [
+        "Suécia"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-296",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Um país da África",
+    "grupos": [
+      [
+        "África do Sul"
+      ],
+      [
+        "Egito"
+      ],
+      [
+        "Angola"
+      ],
+      [
+        "Marrocos"
+      ],
+      [
+        "Nigéria"
+      ],
+      [
+        "Moçambique"
+      ],
+      [
+        "Gana"
+      ],
+      [
+        "Senegal"
+      ],
+      [
+        "Camarões"
+      ],
+      [
+        "Quênia"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-297",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Um país da Ásia",
+    "grupos": [
+      [
+        "Japão"
+      ],
+      [
+        "China"
+      ],
+      [
+        "Índia"
+      ],
+      [
+        "Coreia do Sul",
+        "coreia"
+      ],
+      [
+        "Tailândia"
+      ],
+      [
+        "Vietnã"
+      ],
+      [
+        "Indonésia"
+      ],
+      [
+        "Turquia"
+      ],
+      [
+        "Rússia"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-298",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Uma praia ou cidade de praia do Brasil",
+    "grupos": [
+      [
+        "Copacabana"
+      ],
+      [
+        "Ipanema"
+      ],
+      [
+        "Porto de Galinhas"
+      ],
+      [
+        "Guarujá"
+      ],
+      [
+        "Ubatuba"
+      ],
+      [
+        "Porto Seguro"
+      ],
+      [
+        "Florianópolis",
+        "floripa"
+      ],
+      [
+        "Balneário Camboriú"
+      ],
+      [
+        "Jericoacoara",
+        "jeri"
+      ],
+      [
+        "Búzios"
+      ],
+      [
+        "Maragogi"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-299",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Uma cidade dos Estados Unidos",
+    "grupos": [
+      [
+        "Nova York",
+        "nova iorque"
+      ],
+      [
+        "Miami"
+      ],
+      [
+        "Orlando"
+      ],
+      [
+        "Los Angeles"
+      ],
+      [
+        "Las Vegas"
+      ],
+      [
+        "Chicago"
+      ],
+      [
+        "Washington"
+      ],
+      [
+        "São Francisco"
+      ],
+      [
+        "Boston"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-300",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que tem no aeroporto",
+    "grupos": [
+      [
+        "Avião"
+      ],
+      [
+        "Mala"
+      ],
+      [
+        "Piloto"
+      ],
+      [
+        "Fila"
+      ],
+      [
+        "Passageiro"
+      ],
+      [
+        "Loja",
+        "duty free"
+      ],
+      [
+        "Portão"
+      ],
+      [
+        "Aeromoça",
+        "comissária"
+      ],
+      [
+        "Raio X"
+      ],
+      [
+        "Esteira"
+      ],
+      [
+        "Café"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-301",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que tem no hotel",
+    "grupos": [
+      [
+        "Cama"
+      ],
+      [
+        "Recepção"
+      ],
+      [
+        "Piscina"
+      ],
+      [
+        "Café da manhã"
+      ],
+      [
+        "Elevador"
+      ],
+      [
+        "Frigobar"
+      ],
+      [
+        "Toalha"
+      ],
+      [
+        "Quarto"
+      ],
+      [
+        "Chave",
+        "cartão"
+      ],
+      [
+        "Camareira"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-302",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que tem no hospital",
+    "grupos": [
+      [
+        "Médico"
+      ],
+      [
+        "Maca"
+      ],
+      [
+        "Enfermeira",
+        "enfermeiro"
+      ],
+      [
+        "Cama"
+      ],
+      [
+        "Remédio"
+      ],
+      [
+        "Ambulância"
+      ],
+      [
+        "Seringa",
+        "injeção"
+      ],
+      [
+        "Paciente"
+      ],
+      [
+        "Soro"
+      ],
+      [
+        "Cadeira de rodas"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-303",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que tem no circo",
+    "grupos": [
+      [
+        "Palhaço"
+      ],
+      [
+        "Trapezista",
+        "trapézio"
+      ],
+      [
+        "Mágico"
+      ],
+      [
+        "Malabarista"
+      ],
+      [
+        "Lona"
+      ],
+      [
+        "Pipoca"
+      ],
+      [
+        "Picadeiro"
+      ],
+      [
+        "Globo da morte"
+      ],
+      [
+        "Equilibrista"
+      ],
+      [
+        "Contorcionista"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-304",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que tem num navio",
+    "grupos": [
+      [
+        "Âncora"
+      ],
+      [
+        "Capitão"
+      ],
+      [
+        "Vela"
+      ],
+      [
+        "Bote",
+        "bote salva-vidas"
+      ],
+      [
+        "Marinheiro"
+      ],
+      [
+        "Leme"
+      ],
+      [
+        "Colete",
+        "colete salva-vidas"
+      ],
+      [
+        "Convés"
+      ],
+      [
+        "Piscina"
+      ],
+      [
+        "Cabine"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-305",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que tem num castelo",
+    "grupos": [
+      [
+        "Rei"
+      ],
+      [
+        "Rainha"
+      ],
+      [
+        "Princesa"
+      ],
+      [
+        "Torre"
+      ],
+      [
+        "Trono"
+      ],
+      [
+        "Ponte levadiça",
+        "ponte"
+      ],
+      [
+        "Cavaleiro"
+      ],
+      [
+        "Fosso"
+      ],
+      [
+        "Dragão"
+      ],
+      [
+        "Calabouço",
+        "masmorra"
+      ],
+      [
+        "Coroa"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-306",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que tem num salão de beleza",
+    "grupos": [
+      [
+        "Secador"
+      ],
+      [
+        "Espelho"
+      ],
+      [
+        "Tesoura"
+      ],
+      [
+        "Escova"
+      ],
+      [
+        "Esmalte"
+      ],
+      [
+        "Cadeira"
+      ],
+      [
+        "Shampoo",
+        "xampu"
+      ],
+      [
+        "Chapinha",
+        "prancha"
+      ],
+      [
+        "Tinta"
+      ],
+      [
+        "Revista"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-307",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que tem num casamento",
+    "grupos": [
+      [
+        "Noiva"
+      ],
+      [
+        "Noivo"
+      ],
+      [
+        "Bolo"
+      ],
+      [
+        "Aliança",
+        "anel"
+      ],
+      [
+        "Padre"
+      ],
+      [
+        "Buquê",
+        "flores"
+      ],
+      [
+        "Vestido",
+        "vestido de noiva"
+      ],
+      [
+        "Convidados"
+      ],
+      [
+        "Festa"
+      ],
+      [
+        "Padrinhos"
+      ],
+      [
+        "Véu"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-308",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que tem num show",
+    "grupos": [
+      [
+        "Cantor"
+      ],
+      [
+        "Palco"
+      ],
+      [
+        "Música"
+      ],
+      [
+        "Luz",
+        "luzes"
+      ],
+      [
+        "Guitarra"
+      ],
+      [
+        "Plateia",
+        "público",
+        "gente"
+      ],
+      [
+        "Microfone"
+      ],
+      [
+        "Fila"
+      ],
+      [
+        "Caixa de som"
+      ],
+      [
+        "Ingresso"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-309",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que tem numa biblioteca",
+    "grupos": [
+      [
+        "Livro",
+        "livros"
+      ],
+      [
+        "Estante",
+        "prateleira"
+      ],
+      [
+        "Silêncio"
+      ],
+      [
+        "Mesa"
+      ],
+      [
+        "Bibliotecária",
+        "bibliotecário"
+      ],
+      [
+        "Cadeira"
+      ],
+      [
+        "Computador"
+      ],
+      [
+        "Poeira"
+      ],
+      [
+        "Gibi",
+        "revista"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-310",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que tem numa padaria",
+    "grupos": [
+      [
+        "Pão",
+        "pão francês"
+      ],
+      [
+        "Bolo"
+      ],
+      [
+        "Padeiro"
+      ],
+      [
+        "Forno"
+      ],
+      [
+        "Sonho"
+      ],
+      [
+        "Café"
+      ],
+      [
+        "Leite"
+      ],
+      [
+        "Balcão"
+      ],
+      [
+        "Salgado",
+        "coxinha"
+      ],
+      [
+        "Pão de queijo"
+      ],
+      [
+        "Presunto"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-311",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que o bombeiro usa",
+    "grupos": [
+      [
+        "Mangueira"
+      ],
+      [
+        "Capacete"
+      ],
+      [
+        "Escada"
+      ],
+      [
+        "Machado"
+      ],
+      [
+        "Caminhão"
+      ],
+      [
+        "Água"
+      ],
+      [
+        "Bota",
+        "botas"
+      ],
+      [
+        "Extintor"
+      ],
+      [
+        "Máscara"
+      ],
+      [
+        "Roupa especial",
+        "uniforme"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-312",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que o cozinheiro usa",
+    "grupos": [
+      [
+        "Faca"
+      ],
+      [
+        "Panela"
+      ],
+      [
+        "Avental"
+      ],
+      [
+        "Colher"
+      ],
+      [
+        "Fogão"
+      ],
+      [
+        "Touca",
+        "chapéu"
+      ],
+      [
+        "Tempero"
+      ],
+      [
+        "Frigideira"
+      ],
+      [
+        "Tábua"
+      ],
+      [
+        "Forno"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-313",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que o pirata tem",
+    "grupos": [
+      [
+        "Tapa-olho"
+      ],
+      [
+        "Perna de pau"
+      ],
+      [
+        "Papagaio"
+      ],
+      [
+        "Navio",
+        "barco"
+      ],
+      [
+        "Espada"
+      ],
+      [
+        "Tesouro"
+      ],
+      [
+        "Gancho"
+      ],
+      [
+        "Mapa",
+        "mapa do tesouro"
+      ],
+      [
+        "Chapéu"
+      ],
+      [
+        "Bandeira",
+        "caveira"
+      ],
+      [
+        "Rum"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-314",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que a bruxa tem",
+    "grupos": [
+      [
+        "Vassoura"
+      ],
+      [
+        "Caldeirão"
+      ],
+      [
+        "Chapéu"
+      ],
+      [
+        "Verruga"
+      ],
+      [
+        "Gato preto",
+        "gato"
+      ],
+      [
+        "Poção"
+      ],
+      [
+        "Nariz grande",
+        "nariz"
+      ],
+      [
+        "Varinha"
+      ],
+      [
+        "Maçã"
+      ],
+      [
+        "Capa"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-315",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que o Papai Noel tem",
+    "grupos": [
+      [
+        "Barba",
+        "barba branca"
+      ],
+      [
+        "Trenó"
+      ],
+      [
+        "Rena",
+        "renas"
+      ],
+      [
+        "Saco",
+        "saco de presentes"
+      ],
+      [
+        "Gorro",
+        "touca"
+      ],
+      [
+        "Presente",
+        "presentes"
+      ],
+      [
+        "Roupa vermelha",
+        "roupa"
+      ],
+      [
+        "Bota"
+      ],
+      [
+        "Duende"
+      ],
+      [
+        "Barriga"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-316",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se dá de presente no Dia dos Namorados",
+    "grupos": [
+      [
+        "Flores",
+        "rosas",
+        "buquê"
+      ],
+      [
+        "Chocolate",
+        "bombom"
+      ],
+      [
+        "Perfume"
+      ],
+      [
+        "Ursinho",
+        "urso de pelúcia"
+      ],
+      [
+        "Joia",
+        "anel",
+        "colar"
+      ],
+      [
+        "Jantar"
+      ],
+      [
+        "Roupa"
+      ],
+      [
+        "Carta",
+        "cartão"
+      ],
+      [
+        "Beijo"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-317",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um presente para o Dia das Mães",
+    "grupos": [
+      [
+        "Flores"
+      ],
+      [
+        "Perfume"
+      ],
+      [
+        "Roupa"
+      ],
+      [
+        "Bolsa"
+      ],
+      [
+        "Chocolate"
+      ],
+      [
+        "Joia",
+        "colar",
+        "brinco"
+      ],
+      [
+        "Panela"
+      ],
+      [
+        "Maquiagem"
+      ],
+      [
+        "Sapato"
+      ],
+      [
+        "Café da manhã"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-318",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um presente para o Dia dos Pais",
+    "grupos": [
+      [
+        "Camisa",
+        "camiseta"
+      ],
+      [
+        "Meia",
+        "meias"
+      ],
+      [
+        "Perfume"
+      ],
+      [
+        "Relógio"
+      ],
+      [
+        "Carteira"
+      ],
+      [
+        "Cueca"
+      ],
+      [
+        "Sapato"
+      ],
+      [
+        "Chinelo"
+      ],
+      [
+        "Ferramenta",
+        "furadeira"
+      ],
+      [
+        "Gravata"
+      ],
+      [
+        "Cerveja"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-319",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se enche de ar",
+    "grupos": [
+      [
+        "Balão",
+        "bexiga"
+      ],
+      [
+        "Pneu"
+      ],
+      [
+        "Bola"
+      ],
+      [
+        "Boia"
+      ],
+      [
+        "Colchão",
+        "colchão inflável"
+      ],
+      [
+        "Pulmão"
+      ],
+      [
+        "Bote"
+      ],
+      [
+        "Piscina",
+        "piscina inflável"
+      ],
+      [
+        "Pula-pula"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-320",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se acende",
+    "grupos": [
+      [
+        "Vela"
+      ],
+      [
+        "Luz",
+        "lâmpada"
+      ],
+      [
+        "Fogão"
+      ],
+      [
+        "Fósforo"
+      ],
+      [
+        "Fogueira"
+      ],
+      [
+        "Isqueiro"
+      ],
+      [
+        "Lanterna"
+      ],
+      [
+        "Abajur"
+      ],
+      [
+        "Churrasqueira"
+      ],
+      [
+        "Incenso"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-321",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se liga na tomada",
+    "grupos": [
+      [
+        "Geladeira"
+      ],
+      [
+        "Televisão",
+        "tv"
+      ],
+      [
+        "Carregador",
+        "celular"
+      ],
+      [
+        "Ventilador"
+      ],
+      [
+        "Secador"
+      ],
+      [
+        "Liquidificador"
+      ],
+      [
+        "Ferro",
+        "ferro de passar"
+      ],
+      [
+        "Computador"
+      ],
+      [
+        "Micro-ondas",
+        "microondas"
+      ],
+      [
+        "Abajur"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-322",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se dobra",
+    "grupos": [
+      [
+        "Roupa"
+      ],
+      [
+        "Papel"
+      ],
+      [
+        "Toalha"
+      ],
+      [
+        "Lençol"
+      ],
+      [
+        "Joelho"
+      ],
+      [
+        "Guardanapo"
+      ],
+      [
+        "Cadeira",
+        "cadeira de praia"
+      ],
+      [
+        "Guarda-chuva"
+      ],
+      [
+        "Origami"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-323",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se rasga",
+    "grupos": [
+      [
+        "Papel"
+      ],
+      [
+        "Roupa",
+        "calça"
+      ],
+      [
+        "Saco"
+      ],
+      [
+        "Carta"
+      ],
+      [
+        "Embrulho",
+        "papel de presente"
+      ],
+      [
+        "Meia"
+      ],
+      [
+        "Dinheiro"
+      ],
+      [
+        "Contrato"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-324",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se abre",
+    "grupos": [
+      [
+        "Porta"
+      ],
+      [
+        "Janela"
+      ],
+      [
+        "Geladeira"
+      ],
+      [
+        "Livro"
+      ],
+      [
+        "Garrafa"
+      ],
+      [
+        "Lata"
+      ],
+      [
+        "Presente"
+      ],
+      [
+        "Olho",
+        "olhos"
+      ],
+      [
+        "Boca"
+      ],
+      [
+        "Guarda-chuva"
+      ],
+      [
+        "Mala"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-325",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo feito de vidro",
+    "grupos": [
+      [
+        "Copo"
+      ],
+      [
+        "Janela"
+      ],
+      [
+        "Garrafa"
+      ],
+      [
+        "Espelho"
+      ],
+      [
+        "Óculos"
+      ],
+      [
+        "Prato"
+      ],
+      [
+        "Vaso"
+      ],
+      [
+        "Mesa"
+      ],
+      [
+        "Aquário"
+      ],
+      [
+        "Lâmpada"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-326",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo feito de madeira",
+    "grupos": [
+      [
+        "Mesa"
+      ],
+      [
+        "Cadeira"
+      ],
+      [
+        "Porta"
+      ],
+      [
+        "Lápis"
+      ],
+      [
+        "Armário",
+        "guarda-roupa"
+      ],
+      [
+        "Violão"
+      ],
+      [
+        "Casa"
+      ],
+      [
+        "Cama"
+      ],
+      [
+        "Palito"
+      ],
+      [
+        "Barco"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-327",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo feito de papel",
+    "grupos": [
+      [
+        "Livro"
+      ],
+      [
+        "Caderno"
+      ],
+      [
+        "Dinheiro"
+      ],
+      [
+        "Jornal"
+      ],
+      [
+        "Avião de papel",
+        "aviãozinho"
+      ],
+      [
+        "Caixa"
+      ],
+      [
+        "Revista"
+      ],
+      [
+        "Carta"
+      ],
+      [
+        "Guardanapo"
+      ],
+      [
+        "Pipa"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-328",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que tem roda",
+    "grupos": [
+      [
+        "Carro"
+      ],
+      [
+        "Bicicleta"
+      ],
+      [
+        "Moto"
+      ],
+      [
+        "Ônibus"
+      ],
+      [
+        "Caminhão"
+      ],
+      [
+        "Skate"
+      ],
+      [
+        "Patins"
+      ],
+      [
+        "Carrinho",
+        "carrinho de mercado"
+      ],
+      [
+        "Cadeira de rodas"
+      ],
+      [
+        "Patinete"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-329",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que tem dente",
+    "grupos": [
+      [
+        "Boca"
+      ],
+      [
+        "Tubarão"
+      ],
+      [
+        "Pente"
+      ],
+      [
+        "Serrote",
+        "serra"
+      ],
+      [
+        "Alho"
+      ],
+      [
+        "Garfo"
+      ],
+      [
+        "Jacaré"
+      ],
+      [
+        "Engrenagem"
+      ],
+      [
+        "Zíper"
+      ],
+      [
+        "Leão"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-330",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que tem folha",
+    "grupos": [
+      [
+        "Árvore"
+      ],
+      [
+        "Caderno"
+      ],
+      [
+        "Livro"
+      ],
+      [
+        "Planta"
+      ],
+      [
+        "Alface"
+      ],
+      [
+        "Couve"
+      ],
+      [
+        "Flor"
+      ],
+      [
+        "Calendário"
+      ],
+      [
+        "Janela"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-331",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Algo que tem botão",
+    "grupos": [
+      [
+        "Camisa"
+      ],
+      [
+        "Elevador"
+      ],
+      [
+        "Controle remoto",
+        "controle"
+      ],
+      [
+        "Celular"
+      ],
+      [
+        "Calça"
+      ],
+      [
+        "Televisão",
+        "tv"
+      ],
+      [
+        "Teclado"
+      ],
+      [
+        "Calculadora"
+      ],
+      [
+        "Videogame"
+      ],
+      [
+        "Liquidificador"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-332",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo amarelo",
+    "grupos": [
+      [
+        "Sol"
+      ],
+      [
+        "Banana"
+      ],
+      [
+        "Gema",
+        "gema de ovo"
+      ],
+      [
+        "Girassol"
+      ],
+      [
+        "Ouro"
+      ],
+      [
+        "Milho"
+      ],
+      [
+        "Táxi"
+      ],
+      [
+        "Canário"
+      ],
+      [
+        "Pintinho"
+      ],
+      [
+        "Limão-siciliano"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-333",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo vermelho",
+    "grupos": [
+      [
+        "Sangue"
+      ],
+      [
+        "Maçã"
+      ],
+      [
+        "Morango"
+      ],
+      [
+        "Tomate"
+      ],
+      [
+        "Coração"
+      ],
+      [
+        "Rosa"
+      ],
+      [
+        "Fogo"
+      ],
+      [
+        "Semáforo",
+        "sinal"
+      ],
+      [
+        "Batom"
+      ],
+      [
+        "Papai Noel"
+      ],
+      [
+        "Pimenta"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-334",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo verde",
+    "grupos": [
+      [
+        "Grama"
+      ],
+      [
+        "Árvore",
+        "folha"
+      ],
+      [
+        "Alface"
+      ],
+      [
+        "Sapo"
+      ],
+      [
+        "Limão"
+      ],
+      [
+        "Hulk"
+      ],
+      [
+        "Abacate"
+      ],
+      [
+        "Mato",
+        "floresta"
+      ],
+      [
+        "Dinheiro"
+      ],
+      [
+        "Papagaio"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-335",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo azul",
+    "grupos": [
+      [
+        "Céu"
+      ],
+      [
+        "Mar"
+      ],
+      [
+        "Baleia",
+        "baleia azul"
+      ],
+      [
+        "Smurf",
+        "smurfs"
+      ],
+      [
+        "Caneta"
+      ],
+      [
+        "Calça jeans",
+        "jeans"
+      ],
+      [
+        "Olho"
+      ],
+      [
+        "Avatar"
+      ],
+      [
+        "Arara",
+        "arara azul"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-336",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo branco",
+    "grupos": [
+      [
+        "Neve"
+      ],
+      [
+        "Leite"
+      ],
+      [
+        "Nuvem"
+      ],
+      [
+        "Papel"
+      ],
+      [
+        "Algodão"
+      ],
+      [
+        "Arroz"
+      ],
+      [
+        "Açúcar"
+      ],
+      [
+        "Sal"
+      ],
+      [
+        "Dente"
+      ],
+      [
+        "Vestido de noiva"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-337",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo preto",
+    "grupos": [
+      [
+        "Noite"
+      ],
+      [
+        "Carvão"
+      ],
+      [
+        "Café"
+      ],
+      [
+        "Asfalto"
+      ],
+      [
+        "Pneu"
+      ],
+      [
+        "Gato"
+      ],
+      [
+        "Batman"
+      ],
+      [
+        "Petróleo"
+      ],
+      [
+        "Piche"
+      ],
+      [
+        "Urubu"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-338",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo rosa",
+    "grupos": [
+      [
+        "Flamingo"
+      ],
+      [
+        "Chiclete"
+      ],
+      [
+        "Porco",
+        "porquinho"
+      ],
+      [
+        "Barbie"
+      ],
+      [
+        "Algodão-doce"
+      ],
+      [
+        "Flor"
+      ],
+      [
+        "Batom"
+      ],
+      [
+        "Pantera Cor-de-Rosa"
+      ],
+      [
+        "Camarão"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-339",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "tema": "Algo que dá azar",
+    "grupos": [
+      [
+        "Gato preto"
+      ],
+      [
+        "Quebrar espelho",
+        "espelho quebrado"
+      ],
+      [
+        "Passar embaixo da escada",
+        "escada"
+      ],
+      [
+        "Sexta-feira 13"
+      ],
+      [
+        "Número 13",
+        "13"
+      ],
+      [
+        "Guarda-chuva aberto em casa"
+      ],
+      [
+        "Chinelo virado"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-340",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que dá sorte",
+    "grupos": [
+      [
+        "Trevo",
+        "trevo de quatro folhas"
+      ],
+      [
+        "Ferradura"
+      ],
+      [
+        "Pé de coelho"
+      ],
+      [
+        "Figa"
+      ],
+      [
+        "Estrela cadente"
+      ],
+      [
+        "Joaninha"
+      ],
+      [
+        "Lentilha"
+      ],
+      [
+        "Número 7",
+        "7"
+      ],
+      [
+        "Olho grego"
+      ],
+      [
+        "Moeda"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-341",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se faz no escuro",
+    "grupos": [
+      [
+        "Dormir"
+      ],
+      [
+        "Ver filme",
+        "cinema"
+      ],
+      [
+        "Contar histórias"
+      ],
+      [
+        "Namorar",
+        "beijar"
+      ],
+      [
+        "Tropeçar"
+      ],
+      [
+        "Acender a luz"
+      ],
+      [
+        "Ver estrelas"
+      ],
+      [
+        "Sentir medo"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-342",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Um motivo para ligar para o vizinho",
+    "grupos": [
+      [
+        "Barulho"
+      ],
+      [
+        "Pedir açúcar",
+        "açúcar"
+      ],
+      [
+        "Vazamento"
+      ],
+      [
+        "Festa"
+      ],
+      [
+        "Encomenda",
+        "entrega"
+      ],
+      [
+        "Cachorro latindo",
+        "cachorro"
+      ],
+      [
+        "Pedir ajuda"
+      ],
+      [
+        "Vaga do carro",
+        "garagem"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-343",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que todo mundo perde",
+    "grupos": [
+      [
+        "Chave"
+      ],
+      [
+        "Celular"
+      ],
+      [
+        "Controle remoto"
+      ],
+      [
+        "Caneta"
+      ],
+      [
+        "Meia"
+      ],
+      [
+        "Guarda-chuva"
+      ],
+      [
+        "Dinheiro"
+      ],
+      [
+        "Óculos"
+      ],
+      [
+        "Tempo"
+      ],
+      [
+        "Cabelo"
+      ],
+      [
+        "Paciência"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-344",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que as crianças odeiam",
+    "grupos": [
+      [
+        "Dormir cedo",
+        "dormir"
+      ],
+      [
+        "Verdura",
+        "legumes",
+        "salada"
+      ],
+      [
+        "Injeção",
+        "vacina"
+      ],
+      [
+        "Tomar banho",
+        "banho"
+      ],
+      [
+        "Dever de casa",
+        "lição de casa"
+      ],
+      [
+        "Remédio"
+      ],
+      [
+        "Ir ao médico"
+      ],
+      [
+        "Dentista"
+      ],
+      [
+        "Acordar cedo"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-345",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que as crianças adoram",
+    "grupos": [
+      [
+        "Doce",
+        "doces"
+      ],
+      [
+        "Brincar"
+      ],
+      [
+        "Chocolate"
+      ],
+      [
+        "Videogame"
+      ],
+      [
+        "Piscina"
+      ],
+      [
+        "Sorvete"
+      ],
+      [
+        "Desenho"
+      ],
+      [
+        "Parque"
+      ],
+      [
+        "Brinquedo"
+      ],
+      [
+        "Férias"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-346",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se faz nas férias",
+    "grupos": [
+      [
+        "Viajar"
+      ],
+      [
+        "Dormir"
+      ],
+      [
+        "Ir à praia",
+        "praia"
+      ],
+      [
+        "Descansar"
+      ],
+      [
+        "Brincar"
+      ],
+      [
+        "Ver série",
+        "maratonar"
+      ],
+      [
+        "Jogar",
+        "videogame"
+      ],
+      [
+        "Passear"
+      ],
+      [
+        "Piscina"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-347",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se vê num filme de faroeste",
+    "grupos": [
+      [
+        "Cavalo"
+      ],
+      [
+        "Caubói",
+        "cowboy"
+      ],
+      [
+        "Xerife"
+      ],
+      [
+        "Chapéu"
+      ],
+      [
+        "Bar",
+        "saloon"
+      ],
+      [
+        "Duelo"
+      ],
+      [
+        "Deserto"
+      ],
+      [
+        "Trem"
+      ],
+      [
+        "Areia"
+      ]
+    ]
+  },
+  {
+    "id": "pi-gerais-348",
+    "tipo": "pensou",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "tema": "Algo que se vê num filme de terror",
+    "grupos": [
+      [
+        "Sangue"
+      ],
+      [
+        "Fantasma"
+      ],
+      [
+        "Monstro"
+      ],
+      [
+        "Casa abandonada",
+        "casa mal-assombrada"
+      ],
+      [
+        "Boneca"
+      ],
+      [
+        "Palhaço"
+      ],
+      [
+        "Escuro"
+      ],
+      [
+        "Grito"
+      ],
+      [
+        "Faca"
+      ],
+      [
+        "Zumbi"
+      ],
+      [
+        "Porão"
+      ]
+    ]
   }
 ]

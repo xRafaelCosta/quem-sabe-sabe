@@ -176,27 +176,28 @@ por `ferramentas/gerar-fotos-memoria.py` e levam também `foto`: `{autor, licenc
 12. **Pistas — `aceitas`** só com outras formas de dizer a **mesma** resposta (sinônimo,
     apelido, sem acento, plural). Nunca uma coisa vizinha (padeiro ≠ padaria).
 
-## Metas por arquivo (banco completo; os tipos menores cresceram em 14/12/2026 porque repetiam)
+## Metas por arquivo (banco completo; os tipos menores cresceram em 14/12 e em 24/12/2026 porque repetiam)
 
 | tipo | por arquivo |
 |---|---|
 | multipla | 125 em cada uma das 11 categorias |
 | vf | 60 em cada uma das 11 categorias |
 | pistas | comida 50, ciencia 50, mundo 45, cultura-pop 55, brasil 40, esportes 30, musica 30, tecnologia 20, curiosidades 20, gerais 10 |
-| ordenar | mundo 30, brasil 30, ciencia 30, cultura-pop 15, esportes 15, tecnologia 15, curiosidades 15 |
+| ordenar | brasil 47, mundo 40, ciencia 38, cultura-pop 29, musica 29, infantil 29, esportes 28, historia 28, tecnologia 27, jogos 24, nerd 24, comida 21, curiosidades 19, gerais 18 (262 são linhas do tempo, que alimentam o Antes ou Depois) |
 | estimativa | brasil 25, mundo 30, ciencia 35, curiosidades 30, esportes 15, comida 15 |
 | logica | gerais 300, portugues 35, curiosidades 35 |
 | temas novos (dez/2026) | nerd, jogos, biblia, fitness, infantil, historia, animais, folclore e corpo: multipla 100, vf 50, pistas 30, ordenar 15, estimativa 10 cada (folclore tem só 3 estimativas: o tema quase não tem número estável que valha chute) |
-| pensou | gerais 250 |
-| bomba | gerais 250 |
-| emoji | cultura-pop 90, portugues 50, musica 25, mundo 25, comida 25, jogos 18, biblia 17 |
-| maioria | gerais 250 |
-| ditado | portugues 200 |
-| provavel | gerais 250 |
+| pensou | gerais 348 |
+| bomba | gerais 433 |
+| emoji | cultura-pop 147, portugues 74, comida 45, musica 42, mundo 40, jogos 32, biblia 23 |
+| maioria | gerais 360 |
+| ditado | portugues 304 |
+| provavel | gerais 360 |
 | lorota | portugues 300 |
-| local | brasil 141 (todos os estados), mundo 109 |
+| local | brasil 193 (todos os estados), mundo 185 |
 | cena | gerais 515 (42 imagens) |
-| rabisco | gerais 120, ciencia 60, comida 50, esportes 25, musica 15, tecnologia 15, biblia 15 |
+| rabisco | gerais 196, ciencia 92, comida 71, esportes 39, tecnologia 26, musica 23, biblia 20 |
+| Quem Escreveu? (`dados/quemescreveu.js`) | 255 |
 
 Em **Desenhos e infância** a mistura é mais fácil (~50% fácil), porque criança joga junto.
 No **Corpo humano**, nada de conselho de saúde, remédio ou doença grave.

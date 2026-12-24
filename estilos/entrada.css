@@ -7,6 +7,9 @@
 @import "./palco.css";
 @import "./telas.css";
 @import "./menu.css";
+@import "./cartazes.css";
 @import "./jogo-da-memoria.css";
+@import "./enganar-tv.css";
+@import "./palco-celular.css";
 
 @tailwind utilities;

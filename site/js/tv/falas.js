@@ -651,6 +651,9 @@ export const FALAS = {
     'Roubado! Os pontos mudaram de dono!',
     'Lá se foram os pontinhos! Que maldade!',
   ],
+  rouboEscudo: [
+    'O escudo segurou! O ladrão saiu de mãos vazias!',
+  ],
   rouboSozinho: [
     'Demorou para escolher? Então eu escolho: roubo de quem tem mais!',
   ],

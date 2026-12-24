@@ -122,3 +122,48 @@ Código: `core/guardar.js` (salvar e refazer), `tv/guardada.js` (onde fica guard
 continuarVolta), `rede/sala.js` (mesmo código), `tv/app.js` (EsperaVolta). Testes: `testes/volta-da-tv.test.js`.
 Ao criar uma rodada nova: o que ela guarda em `Partida` volta sozinho; se ela mostra algo para decorar ou medir reação,
 colocar em `recomecarEtapa`.
+
+## 10. Mais perguntas para os jogos que tinham poucas
+
+Pedido pelo Rafa em 23/12/2026: "veja mais perguntas para os jogos que estão com poucas". Feito e aprovado por ele
+em 24/12/2026. Foram 1.318 perguntas novas em 10 jogos. A conta abaixo é de quantas rodadas seguidas do
+mesmo jogo, com 6 pessoas na mesma TV, saem antes de alguma pergunta voltar.
+
+| jogo | perguntas | rodadas sem repetir |
+|---|---|---|
+| Antes ou Depois (linhas do tempo) | 116 para 262 | 2 para 27 |
+| Balão-Bomba | 250 para 433 | 39 para 68 |
+| Complete o Ditado | 200 para 304 | 41 para 61 |
+| Pensou Igual | 250 para 348 | 51 para 70 |
+| Emojinário | 250 para 403 | 51 para 81 |
+| Fuja da Maioria | 250 para 360 | 51 para 73 |
+| Quem é Mais Provável? | 250 para 360 | 51 para 73 |
+| Onde Fica? | 250 para 378 | 51 para 76 |
+| Rabisco | 300 para 467 | 51 para 78 |
+| Quem Escreveu? | 136 para 255 | 69 para 128 |
+
+Os outros jogos já aguentavam bem mais que isso. O Jogo da Memória tem muitas perguntas (701), mas só 65 imagens:
+quem jogar muito vê a mesma imagem de novo com outra pergunta. Se repetir demais, o caminho é criar mais imagens.
+
+Mudança de sorteio (escolha nossa, avisada ao Rafa): o Antes ou Depois usa todas as linhas do tempo antes de voltar a
+uma delas; antes, os mesmos quatro itens podiam voltar já na rodada seguinte. Código: `escolherAntesDepois` em `core/selecao.js`.
+
+## 11. Os jogos em cartazes na TV
+
+Pedido pelo Rafa em 23/12/2026: na sala de espera a TV só mostrava o nome dos jogos. Agora cada rodada é um cartaz com o ícone
+e as cores do quadro, igual à carta do menu do celular; um por vez vai para a frente, e a legenda mostra o slogan dele.
+Até 6 jogos ficam numa fileira, com mais ficam em duas. Os jogadores ficam embaixo, ao lado do Zé.
+Código: `tv/cartazes.js`, `tv/app.js` (Lobby), `core/menu.js` (fileirasDeCartazes), `estilos/cartazes.css`.
+Jogo novo aparece sozinho, com o ícone, as cores e o slogan de `comum/quadros.js`; conferir se o nome cabe no cartaz.
+
+## 12. O celular como palco
+
+Pedido pelo Rafa em 23/12/2026: difícil ver algumas respostas no celular, imersão bem menor que a da TV, não dava para saber
+se acertou no Quem Escreveu? nem quem caiu nos jogos de enganar. Nenhuma regra ou pontuação mudou e não há fala nova do Zé.
+Tudo em `docs/ESPECIFICACAO.md`, "Palco no celular". Feito em cima das correções dos mini-games.
+
+Em 24/12 o Rafa gostou das telas, menos do resultado do Impostor (os dois quadros). Refeito como lista de
+suspeitos, com quem votou em cada um (`Suspeitos` em `tv/enganar-tv.js`, `SuspeitosCel` em
+`celular/enganar.js`). Ele escolheu, por cartão, a versão com os votos e as palavras de cada suspeito, e
+aprovou tudo para sair junto com os itens 10 e 11 e com as correções dos mini-games.
+Ao criar uma rodada nova: dar a ela um formato em `quadroDaRevelacao` (core/vista.js) para a resposta acender no lugar.

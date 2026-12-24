@@ -288,5 +288,242 @@
   "dica": "Comida",
   "resposta": "Pamonha",
   "aceitas": []
+ },
+ {
+  "id": "em-comida-026",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🥚🥓🍝",
+  "dica": "Comida",
+  "resposta": "Macarrão à carbonara",
+  "aceitas": [
+   "carbonara",
+   "macarrao carbonara",
+   "espaguete a carbonara"
+  ]
+ },
+ {
+  "id": "em-comida-027",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🍌🥣🥛",
+  "dica": "Comida",
+  "resposta": "Vitamina de banana",
+  "aceitas": [
+   "vitamina",
+   "banana com leite"
+  ]
+ },
+ {
+  "id": "em-comida-028",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🍓🍫🔥",
+  "dica": "Comida",
+  "resposta": "Fondue",
+  "aceitas": [
+   "fondue de chocolate"
+  ]
+ },
+ {
+  "id": "em-comida-029",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🍅🧀🍕",
+  "dica": "Comida",
+  "resposta": "Pizza",
+  "aceitas": [
+   "pizza margherita",
+   "pizza marguerita"
+  ]
+ },
+ {
+  "id": "em-comida-030",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🧀🥓🍞",
+  "dica": "Comida",
+  "resposta": "Misto-quente",
+  "aceitas": [
+   "misto"
+  ]
+ },
+ {
+  "id": "em-comida-031",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🥑🌮🌶️",
+  "dica": "Comida",
+  "resposta": "Guacamole",
+  "aceitas": []
+ },
+ {
+  "id": "em-comida-032",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "emojis": "🐟🍋🧅🌶️",
+  "dica": "Comida",
+  "resposta": "Ceviche",
+  "aceitas": []
+ },
+ {
+  "id": "em-comida-033",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "emojis": "🐟🥥🍲",
+  "dica": "Comida",
+  "resposta": "Moqueca",
+  "aceitas": [
+   "moqueca de peixe"
+  ]
+ },
+ {
+  "id": "em-comida-034",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🥔🍟🧂",
+  "dica": "Comida",
+  "resposta": "Batata frita",
+  "aceitas": [
+   "batatinha frita",
+   "batata"
+  ]
+ },
+ {
+  "id": "em-comida-035",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "emojis": "🥔🥚🥕🥄",
+  "dica": "Comida",
+  "resposta": "Salada de maionese",
+  "aceitas": [
+   "maionese",
+   "salada de batata"
+  ]
+ },
+ {
+  "id": "em-comida-036",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🍚🥚🥩🍅",
+  "dica": "Comida",
+  "resposta": "Prato feito",
+  "aceitas": [
+   "pf"
+  ]
+ },
+ {
+  "id": "em-comida-037",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🍫☕🔥",
+  "dica": "Comida",
+  "resposta": "Chocolate quente",
+  "aceitas": []
+ },
+ {
+  "id": "em-comida-038",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "emojis": "🍌🔥🧁",
+  "dica": "Comida",
+  "resposta": "Bolo de banana",
+  "aceitas": [
+   "cuca de banana"
+  ]
+ },
+ {
+  "id": "em-comida-039",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🍓🎂🎉",
+  "dica": "Comida",
+  "resposta": "Bolo de aniversário",
+  "aceitas": [
+   "bolo de morango",
+   "bolo"
+  ]
+ },
+ {
+  "id": "em-comida-040",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🌽🎂",
+  "dica": "Comida",
+  "resposta": "Bolo de milho",
+  "aceitas": []
+ },
+ {
+  "id": "em-comida-041",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🥛🍚✨",
+  "dica": "Comida",
+  "resposta": "Arroz-doce",
+  "aceitas": [
+   "arroz de leite"
+  ]
+ },
+ {
+  "id": "em-comida-042",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "emojis": "🐔🍲🤒",
+  "dica": "Comida",
+  "resposta": "Canja",
+  "aceitas": [
+   "canja de galinha"
+  ]
+ },
+ {
+  "id": "em-comida-043",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🍋🥤🧊",
+  "dica": "Comida",
+  "resposta": "Limonada",
+  "aceitas": [
+   "suco de limao"
+  ]
+ },
+ {
+  "id": "em-comida-044",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "media",
+  "emojis": "🍝🧀🥩🍅",
+  "dica": "Comida",
+  "resposta": "Lasanha",
+  "aceitas": [
+   "lasanha a bolonhesa"
+  ]
+ },
+ {
+  "id": "em-comida-045",
+  "tipo": "emoji",
+  "categoria": "comida",
+  "dificuldade": "facil",
+  "emojis": "🍏🥧",
+  "dica": "Comida",
+  "resposta": "Torta de maçã",
+  "aceitas": []
  }
 ]

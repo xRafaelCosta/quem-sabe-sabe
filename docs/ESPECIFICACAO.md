@@ -161,19 +161,19 @@ apagar os áudios `me-brasil-*` e `me-mundo-*` afetados e gravar outra vez.
 
 | Mini-game | Como funciona |
 |---|---|
-| **Quem acertar primeiro leva** | Uma pergunta das rodadas de **Múltipla escolha** (nunca a primeira da rodada) vira mini-game: o Zé avisa antes de ler e uma faixa aparece na TV e no celular. Cada um responde uma vez; o **primeiro acerto encerra** a pergunta para todos e só ele leva **500** (dobra na última rodada). Errar não tira ponto. Ninguém acertou, ninguém leva. |
+| **Quem acertar primeiro leva** | Uma pergunta das rodadas de **Múltipla escolha** (nunca a primeira da rodada) vira mini-game: o Zé avisa antes de ler e uma faixa aparece na TV e no celular. Cada um responde uma vez; o **primeiro acerto encerra** a pergunta para todos e só ele leva **500** (dobra na última rodada). Errar não tira ponto. Ninguém acertou, ninguém leva. Quem não tinha respondido quando a pergunta fechou mantém a sequência de acertos (24/12/2026). |
 | **Alternativas Sumindo** | A cada 4 s some uma alternativa errada (sobram sempre 2). Acertar com 4 opções vale **500**, com 3 vale **250**, com 2 vale **100**. |
 | **Pergunta Relâmpago** | Só **5 segundos** para responder; acerto vale **500** fixo. Só em pergunta fácil ou média e curta. |
 | **Às Cegas** | As alternativas aparecem **sozinhas por 5 s**; depois somem os textos e vem a pergunta só com os botões A, B, C e D. Quem lembrar, acerta. |
 | **Todos ou Ninguém** | Só com número **par e 4 ou mais** jogadores. Duas equipes são sorteadas e **anunciadas antes**; se a equipe inteira acertar, cada um leva **+250** além dos pontos normais. |
 | **Derruba o Líder** | Na segunda metade da partida. Se o líder (sozinho no topo) errar, todo mundo que acertou leva **+250**; se ele acertar, ele leva **+250**. |
-| **Escudo** | Quem acertar primeiro ganha um escudo: na próxima vez que ia perder pontos (Campainha, Balão, Ladrão ou Aposta), não perde. |
+| **Escudo** | Quem acertar primeiro ganha um escudo: na próxima vez que ia perder pontos (Campainha, Balão, Ladrão ou Aposta), não perde. Com o placar zerado não há o que perder: o escudo não se gasta (24/12/2026). A TV e o celular mostram quando ele segura uma perda. |
 | **Duelo Surpresa** | Com 4 ou mais jogadores e sem rodada Na Berlinda. Só dois sorteados respondem; quem acertar primeiro leva **500**. Os outros palpitam no celular em quem ganha: palpite certo vale **500**. |
 | **Coringa do Lanterna** | Uma vez por partida, perto do meio: antes da pergunta, o **último colocado** escolhe entre 3 temas e a pergunta passa a ser desse tema. |
 | **Frase de Ouro** | Em toda rodada de Verdadeiro ou Falso, uma frase (da 4ª em diante) vale **500** fixos, sem depender da sequência (era 750 até 23/12/2026). |
 | **Emoji Relâmpago** | Em metade das partidas com Emojinário, uma charada vira corrida: o primeiro acerto encerra e leva **500**. |
 
-No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game, nunca a primeira, e só um por pergunta. Tudo dobra na última rodada. O desempate nunca tem mini-game.
+No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game, nunca a primeira, e só um por pergunta. Tudo dobra na última rodada (as faixas já mostram o valor em dobro). O desempate nunca tem mini-game. Na pausa, as respostas do Às Cegas somem da TV e do celular.
 
 ## 5. Pontuação
 
@@ -333,6 +333,25 @@ No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game
 - **Dançar no celular**: o botão aparece para todos, e o próprio
   personagem dança no celular (além de dançar na TV).
 
+## Palco no celular (24/12/2026)
+
+Quem joga olhando só para o celular vê a mesma cena da TV (no computador, que já mostra a TV ao lado, o painel continua o de antes).
+
+- **Cenário, Zé e personagens**: a arte do quadro no fundo, o Zé em pé com o balão quando não há nada para tocar, e a fileira
+  de personagens (esperam, ganham o ✔ e reagem na revelação). Se o Zé ou o balão não couberem, a fala vai para a faixa do alto.
+- **Revelação**: a pergunta e as opções ficam no lugar, a certa acende e cada opção mostra quem marcou. A TV manda isso em
+  `resultado.quadro` e `resultado.todos`, só na revelação. TV aberta numa versão antiga: o celular usa o resultado antigo.
+- **Jogos de enganar**: veredito grande (acertou, errou), em quem a pessoa votou e os nomes de quem caiu e de quem acertou.
+  Na TV, `tv/enganar-tv.js` faz os dois quadros do Quem Escreveu?, a lista da Lorota e a do Impostor.
+- **Impostor**: a mesma lista de suspeitos na TV (`Suspeitos`) e no celular (`SuspeitosCel`), com as palavras e quem votou em
+  cada um. Ela já aparece no suspense, sem dizer nada; na revelação a linha do impostor acende e os votos ficam verdes
+  (descobriu) ou vermelhos (caiu). Quem não recebeu voto vira uma linha só. No computador só a TV mostra a lista.
+- **A tela não rola**: quem cede espaço some inteiro (fileira de personagens), nunca cortado. Exceções: telas com campo de texto
+  e sala muito cheia em celular pequeno.
+
+Código: `celular/palco.js`, `revelacao.js`, `enganar.js`, `placar.js`; `estilos/palco-celular.css` e `enganar-tv.css`.
+Testes: `testes/revelacao-celular.test.js`.
+
 ## Mini-games relâmpago entre as rodadas (20/12/2026)
 
 Jogos de uns 20 s que acontecem **na troca** de uma rodada para a seguinte (fase `relampago`,
@@ -350,7 +369,7 @@ vencedores), fase na `Partida` (`iniciarRelampago`, `abrirRelampago`, `responder
 - **Fluxo**: vinheta "Mini-game Relâmpago" → o Zé avisa e explica → o jogo → resultado (lista com
   tempos/contagens, vencedores com +250) → vinheta da rodada seguinte. O diretor pode "Pular".
 - **Medição no celular**: tempos de reação e contagens são medidos no aparelho e mandados prontos
-  (ação `relampago`); a TV só confere limites razoáveis (toques ≤ 140; reação ≥ 90 ms e nunca
+  (ação `relampago`); a TV só confere limites razoáveis (reação ≥ 90 ms e nunca
   maior que o tempo que a TV deixou o jogo aberto; ms de "segura" ≤ 15 s; etc.) e recusa o resto.
   Acerto da Cor da Tinta e acertos do Genius são conferidos pela TV, não pelo celular.
 
@@ -358,13 +377,21 @@ vencedores), fase na `Partida` (`iniciarRelampago`, `abrirRelampago`, `responder
 |---|---|---|
 | **Dedo Nervoso** | 10 s tocando o botão do celular (contador local). | Mais toques. |
 | **Sinal Verde** | A TV e o celular ficam vermelhos; o verde acende (2 a 5,5 s, segredo da TV) e o celular mede o tempo desde que acendeu. Tocar antes queima a vez. | Menor tempo. |
-| **Segura 5 Segundos** | Segura o dedo e solta quando achar que passaram 5 s, sem relógio. | Mais perto de 5,00 s. |
-| **Quantas Bolinhas?** | 12 a 40 bolinhas por 2 s na TV (e no celular); depois cada um digita o chute. | Palpite mais perto. |
+| **Segura o Tempo** | Segura o dedo e solta quando achar que passou o tempo sorteado (3 a 9 s), sem relógio. Dá para começar em até 15 s; quem começa no fim ainda pode segurar o tempo todo. | Mais perto do tempo sorteado. |
+| **Quantas Bolinhas?** | 12 a 40 bolinhas por 2 s na TV (e no celular); depois cada um digita o chute. Acabou o tempo com um número digitado: ele vale. | Palpite mais perto. |
 | **Cor da Tinta** | A TV escreve o nome de uma cor pintado de outra; 4 botões de cor no celular, junto com a palavra pintada. | Acertou a tinta e foi o mais rápido. |
 | **Genius Relâmpago** | Sequência de 7 cores acende na TV e no celular; cada um repete nos 4 botões, e a primeira cor errada encerra. | Mais cores certas seguidas. |
 
+- **Toque sem querer** (24/12/2026): o celular ignora e deixa tentar de novo. Sinal Verde: os primeiros
+  0,5 s da tela vermelha. Segura o Tempo: menos de 0,3 s. Cor da Tinta: menos de 0,12 s.
+- **Pausa**: o relógio do celular (`celular/relogio.js`) para junto com o da TV e nenhum toque conta. As
+  bolinhas e a palavra pintada somem. Quem estava segurando no Segura o Tempo segura de novo na volta.
+- **Conexão piscando**: a jogada é reenviada até a TV confirmar (`useReenvio`), e a TV espera 5 s por quem
+  acabou de cair. Vale também para a rodada Genius, as respostas e as apostas.
+- **Pular** na explicação cala o Zé (na TV e nos celulares) e começa o jogo na hora.
+
 O celular mostra tudo o que a TV mostra (bolinhas, sequência, palavra pintada,
-resultado e placar). O `retratoPartida` (espelho do computador) não leva o momento do verde nem
+resultado e placar; com mais de 8 jogadores, a lista traz os primeiros e você). O `retratoPartida` (espelho do computador) não leva o momento do verde nem
 a quantidade de bolinhas antes do resultado.
 
 ## Genius (rodada) (20/12/2026)
@@ -378,7 +405,7 @@ padrão 12; "até N voltas").
   tem 3 cores; cada volta seguinte acrescenta uma (a anterior se mantém) e o passo acelera de 700
   para, no mínimo, 380 ms. Repetiu tudo, segue; errou ou não respondeu a tempo, sai da rodada
   (continua assistindo). Tempo para repetir: 4 s + 1,1 s por cor (× fator do tempo escolhido), com
-  folga de 2,5 s para a rede.
+  folga de 5 s para a rede.
 - **Fim**: sobrou um só, ou ninguém passou na volta (os que estavam de pé **empatam como
   vencedores**), ou chegou ao máximo de voltas (os que restam empatam). Sozinho na sala (os outros
   caíram da conexão) não há "último de pé": só os pontos de volta.

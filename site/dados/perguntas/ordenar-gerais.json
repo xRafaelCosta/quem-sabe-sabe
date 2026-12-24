@@ -283,5 +283,62 @@
       "25 anos",
       "50 anos"
     ]
+  },
+  {
+    "id": "or-gerais-016",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "enunciado": "Do livro mais antigo para o mais recente.",
+    "itens": [
+      "Romeu e Julieta",
+      "Robinson Crusoé",
+      "Drácula",
+      "O Código Da Vinci"
+    ],
+    "valores": [
+      "1597",
+      "1719",
+      "1897",
+      "2003"
+    ]
+  },
+  {
+    "id": "or-gerais-017",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "dificil",
+    "enunciado": "Do livro mais antigo para o mais recente.",
+    "itens": [
+      "Orgulho e Preconceito",
+      "Moby Dick",
+      "Primeiro Sherlock Holmes",
+      "Assassinato no Expresso Oriente"
+    ],
+    "valores": [
+      "1813",
+      "1851",
+      "1887",
+      "1934"
+    ]
+  },
+  {
+    "id": "or-gerais-018",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "enunciado": "Do livro mais antigo para o mais recente.",
+    "itens": [
+      "Crepúsculo",
+      "Jogos Vorazes",
+      "A Culpa É das Estrelas",
+      "É Assim que Acaba"
+    ],
+    "valores": [
+      "2005",
+      "2008",
+      "2012",
+      "2016"
+    ]
   }
 ]

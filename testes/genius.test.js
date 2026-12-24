@@ -263,6 +263,30 @@ test('genius: jogando sozinho na sala não ganha bônus de último de pé', () =
   assert.equal(q.jogador('a').pontos, 0, 'sem disputa, sem bônus');
 });
 
+test('genius: quem teve a conexão piscando ainda é esperado e os toques reenviados contam', () => {
+  const p = partidaGenius();
+  abrirVolta(p, 0);
+  const t = p.genius.t0;
+  p.desconectar('c', t + 1000);
+  p.responderGenius('a', certos(p), t + 1500);
+  p.responderGenius('b', certos(p), t + 1500);
+  assert.equal(p.fase, 'geniusJogando', 'c acabou de cair: a volta espera');
+  assert.equal(p.tique(t + 2000), false);
+  p.entrar('c', 'C'); // o celular reconectou e reenviou
+  assert.ok(p.responderGenius('c', certos(p), t + 2500).ok);
+  assert.equal(p.fase, 'geniusResultado');
+  assert.deepEqual(p.genius.vivos, ['a', 'b', 'c'], 'ninguém caiu da rodada');
+  // quem caiu e não volta: a volta espera só a folga da rede
+  const q = partidaGenius();
+  abrirVolta(q, 0);
+  q.desconectar('c', t + 1000);
+  q.responderGenius('a', certos(q), t + 1500);
+  q.responderGenius('b', certos(q), t + 1500);
+  assert.equal(q.tique(t + 5900), false);
+  assert.equal(q.tique(t + 6000), true);
+  assert.equal(q.fase, 'geniusResultado');
+});
+
 test('genius: a pausa congela o relógio da volta', () => {
   const p = partidaGenius();
   p.abrirGenius(1000);

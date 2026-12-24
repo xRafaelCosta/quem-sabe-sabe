@@ -90,11 +90,12 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     }
   }
 
-  async function esperar(t, ms) {
+  /** Espera `ms` (a pausa não conta). `enquanto` deixando de valer, a espera acaba antes. */
+  async function esperar(t, ms, enquanto = () => true) {
     let restante = ms;
     let antes = performance.now();
     vivo(t);
-    while (restante > 0) {
+    while (restante > 0 && enquanto()) {
       await dormir(Math.min(PASSO, restante));
       vivo(t);
       const agora = performance.now();
@@ -105,20 +106,27 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
 
   const estimativa = (texto) => Math.min(8000, Math.max(1800, texto.length * 55));
 
-  /** Fala com a voz gravada ou a do sistema; sem nenhuma, espera o tempo de leitura. */
-  async function falar(t, f, { semVozMs } = {}) {
-    if (!f) return;
+  /**
+   * Fala com a voz gravada ou a do sistema; sem nenhuma, espera o tempo de leitura. `enquanto`: a
+   * explicação só dura enquanto isto valer (quem dirige apertou "Pular"? O Zé se cala e o jogo segue).
+   */
+  async function falar(t, f, { semVozMs, enquanto = () => true } = {}) {
+    if (!f || !enquanto()) return;
     if (f.bolha) mudarCena({ bolha: f.texto });
     // o espelho do computador toca a mesma fala
-    mudarCena({ voz: { chave: f.chave, texto: f.texto, k: (cena.voz?.k ?? 0) + 1 } });
+    const k = (cena.voz?.k ?? 0) + 1;
+    mudarCena({ voz: { chave: f.chave, texto: f.texto, k } });
     // TV que ainda não liberou o som (página recarregada sem ninguém tocar nela): espera o tempo de leitura
     const v = som.somTravado() ? null : som.voz(f.chave, f.texto);
     const mexe = Boolean(f.bolha || v);
     if (mexe) mudarCena({ falando: true });
+    let inteira = false;
     try {
-      await tocar(t, f, v, semVozMs);
+      inteira = await tocar(t, f, v, semVozMs, enquanto);
     } finally {
       if (mexe) mudarCena({ falando: false });
+      // cortada no meio: os celulares e o espelho que tocavam a mesma fala também se calam
+      if (!inteira && cena.voz?.k === k) mudarCena({ voz: { chave: null, texto: '', k: k + 1 } });
     }
     if (f.bolha && cena.bolha === f.texto) mudarCena({ bolha: null });
   }
@@ -130,9 +138,10 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     });
   }
 
-  async function tocar(t, f, v, semVozMs) {
+  /** Devolve se a fala foi até o fim. */
+  async function tocar(t, f, v, semVozMs, enquanto) {
     if (!v) {
-      await esperar(t, semVozMs ?? estimativa(f.texto));
+      await esperar(t, semVozMs ?? estimativa(f.texto), enquanto);
     } else {
       let acabou = false;
       v.fim.then(() => { acabou = true; });
@@ -144,6 +153,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         while (!acabou) {
           await dormir(PASSO);
           vivo(t);
+          if (!enquanto()) { v.parar(); break; }
           const agora = performance.now();
           const p = v.posicao?.();
           if (partida.pausa || p == null || p !== posicao) { posicao = p; andouEm = agora; }
@@ -156,6 +166,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         throw e;
       }
     }
+    return enquanto();
   }
 
   // ------------------------------------------------------------ vinheta
@@ -423,18 +434,19 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       som.efeito(fase === 'cassinoMinima' ? 'whoosh' : 'ficha');
       mudarCena({ bolha: null, detalhe: false, humor: fase === 'cassinoPaga' ? 'suspense' : 'piscando' });
       if (C.etapa === 'espera') {
+        const enquanto = () => C.etapa === 'espera'; // "Pular" abre as fichas na hora
         const tema = CATEGORIAS[partida.pergunta.categoria] ?? null;
         if (fase === 'cassinoMinima') {
-          await falar(t, fala('cassinoMinima'));
-          if (tema) await falar(t, dito(`O tema é: ${tema}.`));
+          await falar(t, fala('cassinoMinima'), { enquanto });
+          if (tema) await falar(t, dito(`O tema é: ${tema}.`), { enquanto });
         } else if (fase === 'cassinoIr') {
-          await falar(t, fala('cassinoIr'));
+          await falar(t, fala('cassinoIr'), { enquanto });
         } else if (fase === 'cassinoAposta') {
-          await falar(t, fala('cassinoAposta'));
+          await falar(t, fala('cassinoAposta'), { enquanto });
           const texto = textoLeitura(partida.pergunta);
-          await falar(t, trecho(partida.pergunta, '', texto), { semVozMs: Math.min(7000, Math.max(2500, texto.length * 40)) });
+          await falar(t, trecho(partida.pergunta, '', texto), { semVozMs: Math.min(7000, Math.max(2500, texto.length * 40)), enquanto });
         } else {
-          await falar(t, fala('cassinoPaga'));
+          await falar(t, fala('cassinoPaga'), { enquanto });
         }
         partida.abrirCassino(Date.now());
       }
@@ -906,11 +918,14 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       }
       await aviso; // não fala por cima do aviso
       som.musica(null);
-      som.efeito('roubo');
-      mudarCena({ detalhe: true, humor: 'zoando', flash: cena.flash + 1 });
+      const { escudo, automatico } = partida.resultado.roubo;
+      som.efeito(escudo ? 'revela' : 'roubo');
+      mudarCena({ detalhe: true, humor: escudo ? 'surpresa' : 'zoando', flash: cena.flash + 1 });
       await esperar(t, 900);
       const sozinho = partida.placarSecreto ? 'rouboSorteio' : 'rouboSozinho';
-      await falar(t, fala(partida.resultado.roubo.automatico ? sozinho : 'rouboFeito'));
+      if (automatico) await falar(t, fala(sozinho));
+      if (escudo) await falar(t, fala('rouboEscudo'));
+      else if (!automatico) await falar(t, fala('rouboFeito'));
       await esperar(t, 1300);
       await cobrir(t, 'corte', quadroDaTela(partida));
       partida.avancar();
@@ -1048,9 +1063,9 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ detalhe: false, humor: 'piscando', flash: cena.flash + 1 });
       if (g.etapa === 'espera') {
         som.efeito('zap');
-        if (g.volta === 1) await falar(t, fala('geniusInicio'));
-        else await falar(t, fala(g.volta >= g.maxVoltas ? 'geniusUltima' : 'geniusVolta'));
-        await esperar(t, 500);
+        const enquanto = () => g.etapa === 'espera'; // "Pular" acende a sequência na hora
+        await falar(t, fala(g.volta === 1 ? 'geniusInicio' : g.volta >= g.maxVoltas ? 'geniusUltima' : 'geniusVolta'), { enquanto });
+        await esperar(t, 500, enquanto);
         partida.abrirGenius(Date.now());
       }
       let passoSom = -1;
@@ -1110,12 +1125,13 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ detalhe: false, humor: 'suspense', flash: cena.flash + 1 });
       if (I.etapa === 'espera') {
         som.efeito('zap');
+        const enquanto = () => I.etapa === 'espera'; // "Pular" abre a escrita na hora
         if (I.volta === 1) {
-          await falar(t, fala(I.jogo === 1 ? 'impostorInicio' : 'impostorOutro'));
-          await esperar(t, 3500); // tempo de ler a palavra (ou o tema) no celular
+          await falar(t, fala(I.jogo === 1 ? 'impostorInicio' : 'impostorOutro'), { enquanto });
+          await esperar(t, 3500, enquanto); // tempo de ler a palavra (ou o tema) no celular
         } else {
-          await falar(t, fala('impostorVolta2'));
-          await esperar(t, 500);
+          await falar(t, fala('impostorVolta2'), { enquanto });
+          await esperar(t, 500, enquanto);
         }
         partida.abrirImpostor(Date.now());
       }
@@ -1144,7 +1160,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ detalhe: false, humor: 'suspense', flash: cena.flash + 1 });
       if (I.etapa === 'espera') {
         som.efeito('zap');
-        await falar(t, fala('impostorVotem'));
+        await falar(t, fala('impostorVotem'), { enquanto: () => I.etapa === 'espera' });
         partida.abrirImpostor(Date.now());
       }
       som.musica(musicaDoQuadro());
@@ -1188,8 +1204,9 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ detalhe: false, humor: 'piscando', flash: cena.flash + 1 });
       if (Q.etapa === 'espera') {
         som.efeito('zap');
-        await falar(t, fala(Q.jogo === 1 ? 'quemescreveuInicio' : 'quemescreveuOutra'));
-        await esperar(t, 1500); // tempo de ler a pergunta
+        const enquanto = () => Q.etapa === 'espera'; // "Pular" abre a escrita na hora
+        await falar(t, fala(Q.jogo === 1 ? 'quemescreveuInicio' : 'quemescreveuOutra'), { enquanto });
+        await esperar(t, 1500, enquanto); // tempo de ler a pergunta
         partida.abrirQE(Date.now());
       }
       som.musica(musicaDoQuadro());
@@ -1204,8 +1221,9 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ detalhe: false, humor: 'suspense', flash: cena.flash + 1 });
       if (Q.etapa === 'espera') {
         som.efeito('revela');
-        await falar(t, fala(Q.item === 0 ? 'quemescreveuVotem' : 'quemescreveuProxima'));
-        await esperar(t, 700);
+        const enquanto = () => Q.etapa === 'espera'; // "Pular" abre a votação na hora
+        await falar(t, fala(Q.item === 0 ? 'quemescreveuVotem' : 'quemescreveuProxima'), { enquanto });
+        await esperar(t, 700, enquanto);
         partida.abrirQE(Date.now());
       }
       som.musica(musicaDoQuadro());
@@ -1351,11 +1369,12 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ detalhe: false, humor: 'piscando', flash: cena.flash + 1 });
       const r = partida.relampago;
       if (r.etapa === 'explicando') {
-        await falar(t, fala('relampagoAviso'));
-        await falar(t, fala(FALA_RELAMPAGO[r.tipo]));
+        const enquanto = () => r.etapa === 'explicando'; // "Pular" começa o jogo na hora
+        await falar(t, fala('relampagoAviso'), { enquanto });
+        await falar(t, fala(FALA_RELAMPAGO[r.tipo]), { enquanto });
         // o tempo sorteado do Segura o Tempo também é dito em voz alta (uma fala gravada para cada tempo)
-        if (r.tipo === 'segura') await falar(t, fala(`relampagoSeguraTempo${r.dados.alvoMs / 1000}`));
-        await esperar(t, 400);
+        if (r.tipo === 'segura') await falar(t, fala(`relampagoSeguraTempo${r.dados.alvoMs / 1000}`), { enquanto });
+        await esperar(t, 400, enquanto);
       }
       partida.abrirRelampago(Date.now());
       som.musica('relampago');
@@ -1386,6 +1405,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ detalhe: true, humor: fim.ganhadores.length ? 'comemorando' : 'decepcionado', flash: cena.flash + 1 });
       await esperar(t, 1200);
       await falar(t, fala(fim.ganhadores.length > 1 ? 'relampagoEmpate' : fim.ganhadores.length ? 'relampagoGanhou' : 'relampagoNinguem'));
+      if (atualizarLider()) await falar(t, fala('liderMudou')); // os 250 podem trocar a coroa de dono
       await esperar(t, 3200);
       await cobrir(t, 'quadro', quadroDepoisDoFimRodada(partida));
       partida.avancar();

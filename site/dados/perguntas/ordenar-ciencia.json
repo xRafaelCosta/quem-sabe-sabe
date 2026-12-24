@@ -568,5 +568,157 @@
    "cerca de 2 micrômetros",
    "cerca de 7 micrômetros"
   ]
+ },
+ {
+  "id": "or-ciencia-031",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Da descoberta mais antiga para a mais recente.",
+  "itens": [
+   "Luas de Júpiter",
+   "Planeta Urano",
+   "Planeta Netuno",
+   "Plutão"
+  ],
+  "valores": [
+   "1610",
+   "1781",
+   "1846",
+   "1930"
+  ]
+ },
+ {
+  "id": "or-ciencia-032",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Da descoberta mais antiga para a mais recente.",
+  "itens": [
+   "Elétron",
+   "Nêutron",
+   "Quark top",
+   "Bóson de Higgs"
+  ],
+  "valores": [
+   "1897",
+   "1932",
+   "1995",
+   "2012"
+  ]
+ },
+ {
+  "id": "or-ciencia-033",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Tabela periódica de Mendeleev",
+   "Relatividade geral",
+   "Estrutura do DNA",
+   "Genoma humano completo"
+  ],
+  "valores": [
+   "1869",
+   "1915",
+   "1953",
+   "2003"
+  ]
+ },
+ {
+  "id": "or-ciencia-034",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Estetoscópio",
+   "Raios X",
+   "Descoberta da insulina",
+   "Primeiro bebê de proveta"
+  ],
+  "valores": [
+   "1816",
+   "1895",
+   "1921",
+   "1978"
+  ]
+ },
+ {
+  "id": "or-ciencia-035",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Grupos sanguíneos",
+   "Descoberta da penicilina",
+   "Estrutura do DNA",
+   "Ovelha Dolly"
+  ],
+  "valores": [
+   "1901",
+   "1928",
+   "1953",
+   "1996"
+  ]
+ },
+ {
+  "id": "or-ciencia-036",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Cadela Laika no espaço",
+   "Primeira mulher no espaço",
+   "Estação espacial Mir",
+   "Telescópio James Webb"
+  ],
+  "valores": [
+   "1957",
+   "1963",
+   "1986",
+   "2021"
+  ]
+ },
+ {
+  "id": "or-ciencia-037",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Do pouso em Marte mais antigo para o mais recente.",
+  "itens": [
+   "Sonda Viking 1",
+   "Robô Sojourner",
+   "Robô Opportunity",
+   "Robô Perseverance"
+  ],
+  "valores": [
+   "1976",
+   "1997",
+   "2004",
+   "2021"
+  ]
+ },
+ {
+  "id": "or-ciencia-038",
+  "tipo": "ordenar",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Do lançamento mais antigo para o mais recente.",
+  "itens": [
+   "Sonda Voyager 1",
+   "Ônibus espacial Columbia",
+   "Telescópio Hubble",
+   "Estação Espacial Internacional"
+  ],
+  "valores": [
+   "1977",
+   "1981",
+   "1990",
+   "1998"
+  ]
  }
 ]
