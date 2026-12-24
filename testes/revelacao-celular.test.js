@@ -120,10 +120,18 @@ test('impostor: quem votou em outro foi enganado; quem não votou não entra', (
   I.votos = { [x]: I.impostor, [y]: x };
   assert.ok(!vistaCelular(p, x, 1).impostor.resultado, 'na votação ainda não');
   p.fecharVotacaoImpostor();
+  // antes da revelação vai quem votou em quem (a TV já mostra), mas nada diz quem era o impostor
+  const antes = vistaCelular(p, y, 1).impostor.resultado;
+  const linha = (l, id) => l.find((s) => s.nome === id.toUpperCase());
+  assert.deepEqual(nomes(linha(antes.votos, x).eleitores), [y.toUpperCase()]);
+  assert.deepEqual(nomes(linha(antes.votos, z).eleitores), []);
+  assert.ok(['impostor', 'palavra', 'tema', 'descoberto', 'acertaram', 'enganados'].every((k) => !(k in antes)));
   I.revelado = true;
   const r = vistaCelular(p, y, 1).impostor.resultado;
   assert.deepEqual(nomes(r.enganados), [y.toUpperCase()]);
   assert.deepEqual(nomes(r.acertaram), [x.toUpperCase()]);
   assert.equal(r.meuVoto.nome, x.toUpperCase());
+  assert.equal(r.votos[r.impostor.i].nome, I.impostor.toUpperCase());
+  assert.deepEqual(nomes(r.votos[r.impostor.i].eleitores), [x.toUpperCase()]);
   assert.equal(vistaCelular(p, z, 1).impostor.resultado.meuVoto, null);
 });

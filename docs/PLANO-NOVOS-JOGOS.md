@@ -128,4 +128,8 @@ colocar em `recomecarEtapa`.
 Pedido pelo Rafa em 23/12/2026: difícil ver algumas respostas no celular, imersão bem menor que a da TV, não dava para saber
 se acertou no Quem Escreveu? nem quem caiu nos jogos de enganar. Nenhuma regra ou pontuação mudou e não há fala nova do Zé.
 Tudo em `docs/ESPECIFICACAO.md`, "Palco no celular". Feito em cima das correções dos mini-games.
+
+Em 24/12 o Rafa gostou das telas, menos do resultado do Impostor (os dois quadros). Refeito como lista de
+suspeitos, com quem votou em cada um (`Suspeitos` em `tv/enganar-tv.js`, `SuspeitosCel` em
+`celular/enganar.js`). Falta ele escolher: só os votos, votos e palavras (`COM_PALAVRAS`) ou como era antes.
 Ao criar uma rodada nova: dar a ela um formato em `quadroDaRevelacao` (core/vista.js) para a resposta acender no lugar.

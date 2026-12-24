@@ -222,12 +222,67 @@
 .eng-carta q { display: block; font-family: var(--fonte-forte); font-size: clamp(19px, min(6vw, 3.4dvh), 26px); line-height: 1.12; overflow-wrap: anywhere; }
 .eng-autor { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 6px; padding-top: 6px; border-top: 2px dashed rgba(10, 42, 67, .2); font-size: 14px; font-weight: 700; text-align: left; line-height: 1.15; }
 .eng-autor b { display: block; font-size: 1.5em; color: #c9184a; }
-.eng-carta.impostor .eng-autor { margin: 0; padding: 0; border: 0; text-align: left; }
-.eng-carta.impostor .eng-autor .avatar { margin-top: 10px; }
-.eng-carta.impostor .eng-autor b { display: block; font-family: var(--fonte-forte); font-weight: 900; font-size: 28px; line-height: 1.05; }
-.eng-carta.impostor .eng-autor small { font-weight: 800; }
-.eng-carta.impostor > p { margin: 5px 0 0; font-size: 16px; }
-.eng-carta.impostor > p b { font-size: 1.2em; }
+.eng-carta.impostor { display: flex; align-items: center; padding: 5px 4px 6px; }
+.eng-carta.impostor > * { flex: 1; min-width: 0; padding: 0 6px; }
+.eng-carta.impostor .eng-autor { margin: 0; border: 0; gap: 8px; font-size: 12.5px; }
+.eng-carta.impostor .eng-autor .avatar { flex: none; margin-top: 8px; }
+.eng-carta.impostor .eng-autor > span { min-width: 0; letter-spacing: -.01em; }
+.eng-carta.impostor .eng-autor .avatar + span { white-space: nowrap; }
+.eng-carta.impostor b { display: block; font-family: var(--fonte-forte); font-weight: 900; font-size: 24px; line-height: 1.1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.eng-carta.impostor small { font-weight: 800; opacity: .75; }
+.eng-palavra { align-self: stretch; display: flex; flex-direction: column; justify-content: center; border-left: 2px dashed rgba(10, 42, 67, .25); font-size: 12.5px; font-weight: 700; line-height: 1.15; }
+.eng-carta.impostor b.longa { font-size: clamp(14px, 4.1vw, 17px); white-space: normal; overflow-wrap: anywhere; }
+/* os suspeitos: quem votou em quem */
+.no-palco .imp-quem-cel { flex: none; min-height: 0; margin: 0; padding: 2px 0; display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 12px; }
+.no-palco .imp-quem-cel b { flex: 0 1 auto; font-family: var(--fonte-forte); font-size: clamp(22px, 7vw, 30px); line-height: 1.1; text-align: left; max-width: 200px; }
+.no-palco .imp-quem-cel .ze-suspense { flex: none; width: 96px; height: clamp(76px, 17dvh, 120px); }
+.sus-cel { flex: none; display: flex; flex-direction: column; gap: 5px; }
+.sus-cj { min-width: 0; min-height: 52px; box-sizing: border-box; display: flex; align-items: center; gap: 8px; padding: 3px 9px; border-radius: 15px; background: rgba(0, 0, 0, .5); }
+.sus-cj > .avatar { flex: none; border-width: 2px; }
+.sus-cj.eu { box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .55); }
+.sus-cn { flex: 0 0 82px; min-width: 0; line-height: 1.15; }
+.sus-cn > * { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sus-cn b { font-size: 16px; font-weight: 900; }
+.sus-cel .sus-cn b.longo { font-size: 13px; white-space: normal; line-height: 1.1; overflow-wrap: anywhere; }
+.sus-cn small { font-size: 13px; font-weight: 700; opacity: .8; }
+.sus-cn i { width: fit-content; padding: 0 8px 1px; border-radius: 99px; background: var(--ouro); color: #2b0f54; font-size: 12.5px; font-style: normal; font-weight: 900; }
+.sus-cn .sus-cp { white-space: normal; opacity: .95; }
+.sus-cv { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; gap: 2px 3px; }
+.sus-cv > span { width: 46px; display: flex; flex-direction: column; align-items: center; }
+.sus-cv .avatar { border-width: 2.5px; }
+.sus-cv b { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 11.5px; line-height: 1.15; font-weight: 800; }
+.sus-cv .eu b { color: var(--ouro); }
+.sus-cv.muitos > span { width: 28px; }
+.sus-cv.muitos .avatar { width: 28px !important; height: 28px !important; }
+.sus-cv.muitos b { display: none; }
+.sus-cel.revelado .sus-cv > :not(.neutro) .avatar { border-color: #ff4d5e; }
+.sus-cel.revelado .era .sus-cv > span .avatar { border-color: #22c55e; }
+.sus-cj.era { background: linear-gradient(90deg, #a3122a, rgba(40, 6, 40, .92) 75%); box-shadow: 0 0 0 3px var(--ouro), 0 0 18px rgba(255, 210, 63, .45); animation: carimbo-ok .5s cubic-bezier(.2, 1.4, .4, 1) both; }
+.sus-cj em { font-style: normal; font-size: 14.5px; font-weight: 800; opacity: .9; }
+.sus-cel > p { margin: 1px 0 0; text-align: center; font-size: 13.5px; font-weight: 700; opacity: .85; }
+.sus-cel.duas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.sus-cel.duas > p { grid-column: 1 / -1; }
+.sus-cel.duas .sus-cj { min-height: 44px; gap: 5px; padding: 2px 6px; }
+.sus-cel.duas .sus-cj > .avatar { width: 28px !important; height: 28px !important; }
+.sus-cel.duas .sus-cn { flex-basis: 62px; }
+.sus-cel.duas .sus-cn b { font-size: 13px; }
+.sus-cel.duas .sus-cn b.longo { font-size: 11px; }
+.sus-cel.duas :is(.sus-cn small, .sus-cn i) { font-size: 11px; }
+.sus-cel.duas .sus-cv > span { width: 24px; }
+.sus-cel.duas .sus-cv .avatar { width: 24px !important; height: 24px !important; }
+.sus-cel.duas :is(.sus-cv b, .sus-cp) { display: none; }
+.sus-cel.lotada { gap: 3px 6px; }
+.sus-cel.lotada .sus-cj { min-height: 32px; }
+.sus-cel.lotada .sus-cj > .avatar { width: 25px !important; height: 25px !important; }
+.sus-cel.lotada .sus-cn small { display: none; }
+.sus-cel.lotada .sus-cn i { line-height: 1.1; }
+@media (max-width: 340px) {
+  .sus-cj { gap: 6px; padding: 3px 7px; }
+  .sus-cn { flex-basis: 74px; }
+  .sus-cv > span { width: 43px; }
+  .eng-carta.impostor .eng-autor .avatar { width: 40px !important; height: 40px !important; }
+  .eng-carta.impostor b.longa { font-size: 14px; }
+}
 .eng-grupos { flex: none; display: flex; flex-direction: column; gap: 7px; }
 .eng-grupo { min-width: 0; display: flex; align-items: center; gap: 8px; min-height: 46px; padding: 6px 10px; border-radius: 16px; background: rgba(0, 0, 0, .42); font-size: 15px; }
 .eng-grupo.caiu { box-shadow: inset 0 0 0 3px #ef4444; }
@@ -420,7 +475,6 @@
   .eng-carta { padding: 5px 10px; }
   .eng-carta.impostor .eng-autor .avatar { width: 46px !important; height: 46px !important; }
   .eng-carta.impostor .eng-autor b { font-size: 22px; }
-  .eng-carta.impostor > p { margin-top: 2px; font-size: 14.5px; }
   .eng-autor { margin-top: 4px; padding-top: 4px; }
   .eng-autor .avatar { width: 34px !important; height: 34px !important; }
   .eng-grupos.cheia .rostos .avatar { width: 27px !important; height: 27px !important; }
@@ -466,7 +520,14 @@
   .rev:has(> .mapa-resultado-cel) > .rev-palpites .rev-txt b { font-size: 13px; }
   .rev-enganei .rostos .avatar { width: 32px !important; height: 32px !important; }
   .eng { display: grid; grid-template-columns: 1fr 1fr; align-content: start; gap: 7px 10px; }
-  .eng-grupos, .eng-hist { grid-column: 1 / -1; }
+  .eng-grupos, .eng-hist, .eng > .sus-cel { grid-column: 1 / -1; }
+  .sus-cel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px 8px; }
+  .sus-cel > p { grid-column: 1 / -1; }
+  .sus-cel.duas { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3px 6px; }
+  .sus-cel .sus-cj { min-height: 44px; padding: 1px 8px; }
+  .sus-cel.duas .sus-cj { min-height: 32px; }
+  .no-palco .imp-quem-cel .ze-suspense { width: 70px; height: 66px; }
+  .no-palco .imp-quem-cel b { max-width: none; }
   .eng-grupos { flex-direction: row; }
   .eng-grupo { flex: 1; min-height: 0; padding: 4px 10px; }
   .eng-carta { padding: 5px 12px; }
@@ -475,7 +536,6 @@
   .eng-autor .avatar { width: 34px !important; height: 34px !important; }
   .eng-carta.impostor .eng-autor .avatar { width: 44px !important; height: 44px !important; margin-top: 4px; }
   .eng-carta.impostor .eng-autor b { font-size: 21px; }
-  .eng-carta.impostor > p { margin: 0; font-size: 14px; }
   .rostos .avatar, .eng-grupos.cheia .rostos .avatar { width: 28px !important; height: 28px !important; }
   .tela-fixa:is([data-fase="impostorVotando"], [data-fase="impostorResultado"], [data-fase="qeVotando"], [data-fase="qeRevelando"]) .rel-cel-topo { display: none; }
   .tela-fixa[data-fase^="qe"] .qe-cel-pergunta { padding: 4px 12px; font-size: 15px; }

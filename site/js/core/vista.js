@@ -693,16 +693,16 @@ export function vistaImpostor(p, id, agora) {
   };
   const r = p.resultado?.impostor;
   if (p.fase === 'impostorResultado' && r) {
-    // antes da revelação só vai a contagem de votos (que a TV também mostra); nada sobre quem era
+    // antes da revelação só vai quem votou em quem (que a TV também mostra); nada sobre quem era
     v.resultado = {
       revelado: I.revelado,
       fim: r.fim,
-      votos: I.ids.map((i) => ({ ...pessoa(i), n: r.contagem[i] ?? 0 })),
+      votos: I.ids.map((i) => ({ ...pessoa(i), n: r.contagem[i] ?? 0, eleitores: I.ids.filter((x) => r.votos[x] === i && p.jogador(x)).map(pessoa) })),
     };
     if (I.revelado) {
       const meu = p.resultado.porJogador[id];
       Object.assign(v.resultado, {
-        impostor: pessoa(r.impostor),
+        impostor: { ...pessoa(r.impostor), i: I.ids.indexOf(r.impostor) },
         souImpostor,
         palavra: r.palavra,
         tema: r.tema,

@@ -20,7 +20,7 @@ import { COR_GENIUS, corAcesaGenius } from '../core/genius.js';
 import { TIMES, textosAproveitamento } from '../core/times.js';
 import { MapaTV } from './mapa-tv.js';
 import { QuadroDesenho } from './quadro-desenho.js';
-import { QuemCaiu, LorotaRevelada } from './enganar-tv.js';
+import { QuemCaiu, LorotaRevelada, Suspeitos } from './enganar-tv.js';
 import { abrirSala } from '../rede/sala.js';
 import { carregarBanco, lerHistorico, gravarHistorico, marcarUsadas, juntarVistas } from './banco.js';
 import { criarRoteiro } from './roteiro.js';
@@ -907,7 +907,7 @@ function TelaImpostor() {
   if (fase === 'impostorResultado') {
     const r = partida.resultado.impostor;
     const revelado = I.revelado;
-    const max = Math.max(1, ...Object.values(r.contagem));
+    const rosto = (id) => ({ nome: partida.jogador(id).nome, personagem: partida.jogador(id).personagem });
     const ordem = sala.slice().sort((a, b) => (r.contagem[b] ?? 0) - (r.contagem[a] ?? 0));
     const quem = revelado ? partida.jogador(r.impostor) : null;
     palco = html`<div class=${`imp-resultado ${revelado ? 'revelado' : ''}`}>
@@ -918,20 +918,9 @@ function TelaImpostor() {
         <p class="imp-frase">${r.descoberto ? `Pegaram o impostor! Pegou, perdeu: ele não ganha nada. Quem votou certo leva +${PONTOS.impostorAcerto * r.mult}.`
           : `O impostor escapou e leva +${PONTOS.impostorVenceu * r.mult}!${r.acertaram.length ? ` Quem votou nele leva +${PONTOS.impostorAcerto * r.mult}.` : ''}`}</p>
       </div>` : html`<div class="imp-suspense"><span>🕵️</span><b>Quem será o impostor?</b></div>`}
-      ${revelado ? html`<${QuemCaiu} titulos=${['Descobriram', 'O impostor enganou']} vazios=${['Ninguém descobriu!', 'Ninguém foi enganado!']} secreto=${secreto}
-        certos=${fichasDe(r.acertaram)} errados=${fichasDe(sala.filter((id) => id !== r.impostor && r.votos[id] && r.votos[id] !== r.impostor), r.votos)}
-        sem=${sala.filter((id) => id !== r.impostor && !r.votos[id]).map((id) => partida.jogador(id).nome)} />`
-      : html`<div class=${`imp-votos ${sala.length > 6 ? 'duas' : ''}`}>${ordem.map((id, k) => {
-        const j = partida.jogador(id);
-        const n = r.contagem[id] ?? 0;
-        const eleitores = sala.filter((x) => r.votos[x] === id);
-        return html`<div class="imp-voto" key=${id} style=${`animation-delay:${k * 0.08}s`}>
-          <${Avatar} id=${j.personagem} tamanho=${sala.length > 6 ? '52px' : '72px'} figura />
-          <span class="imp-nome">${j.nome}</span>
-          <span class="imp-barra"><i style=${`width:${(n / max) * 100}%`}></i><b>${n}</b></span>
-          <span class="tw-flex [gap:2px]">${eleitores.map((e) => html`<${Avatar} id=${partida.jogador(e).personagem} tamanho="34px" figura />`)}</span>
-        </div>`;
-      })}</div>`}
+      <${Suspeitos} linhas=${ordem.map((id) => ({ id, ...rosto(id), palavras: I.palavras.map((m) => m[id] ?? null), eleitores: sala.filter((x) => r.votos[x] === id).map((x) => ({ id: x, ...rosto(x) })) }))}
+        impostor=${revelado ? { id: r.impostor, pego: r.descoberto, ptsVoto: secreto ? 0 : PONTOS.impostorAcerto * r.mult } : null}
+        sem=${sala.filter((id) => !r.votos[id] && !(revelado && id === r.impostor)).map((id) => partida.jogador(id).nome)} />
     </div>`;
   } else {
     const votando = fase === 'impostorVotando';

@@ -55,25 +55,49 @@ export function ResultadoQE({ v, r, pergunta, resposta }) {
   </div>`;
 }
 
-export function ResultadoImpostor({ v, r }) {
+const COM_PALAVRAS = true; // as palavras de cada suspeito ao lado dos votos (Rafa ainda vai escolher)
+
+/**
+ * Impostor: a mesma lista de suspeitos da TV, com o rosto de quem votou em cada um. Antes da
+ * revelação (`revelado` falso) nada diz quem era; depois, a linha do impostor acende.
+ */
+export function SuspeitosCel({ r, voltas = [] }) {
+  // TV aberta numa versão antiga não manda quem votou em quem
+  if (!r.votos?.some((s) => Array.isArray(s.eleitores))) return null;
+  const era = r.revelado ? r.impostor.i : -1;
+  const linhas = r.votos.map((s, i) => ({ ...s, i })).sort((a, b) => b.n - a.n);
+  const mostra = linhas.filter((s) => s.eleitores.length || s.i === era);
+  // lista comprida: o impostor vai para o topo, para não ficar escondido embaixo
+  if (mostra.length > 6) mostra.sort((a, b) => (b.i === era) - (a.i === era));
+  const resto = linhas.filter((s) => !mostra.includes(s));
+  return html`<div class=${`sus-cel ${mostra.length > 6 ? 'duas' : ''} ${mostra.length > 10 ? 'lotada' : ''} ${r.revelado ? 'revelado' : ''}`}>
+    ${mostra.map((s) => html`<div class=${`sus-cj ${s.i === era ? 'era' : ''} ${s.eu ? 'eu' : ''}`} key=${s.i}>
+      <${Avatar} id=${s.personagem} tamanho="42px" humor=${s.i === era ? (r.descoberto ? 'errou' : 'acertou') : null} />
+      <span class="sus-cn"><b class=${!s.eu && s.nome.length > 9 ? 'longo' : ''}>${s.eu ? 'Você' : s.nome}</b>${s.i === era ? html`<i>impostor</i>` : COM_PALAVRAS ? '' : html`<small>${s.n} ${s.n === 1 ? 'voto' : 'votos'}</small>`}
+        ${COM_PALAVRAS ? html`<small class="sus-cp">${voltas.map((x) => x[s.i]?.texto ?? '—').join(' · ')}</small>` : ''}</span>
+      ${s.eleitores.length ? html`<span class=${`sus-cv ${s.eleitores.length > 4 ? 'muitos' : ''}`}>${s.eleitores.map((e, k) => html`<span class=${`${e.eu ? 'eu' : ''} ${e.nome === r.impostor?.nome ? 'neutro' : ''}`} key=${k}><${Avatar} id=${e.personagem} tamanho="34px" /><b>${e.eu ? 'Você' : e.nome}</b></span>`)}</span>`
+      : html`<em>ninguém votou aqui!</em>`}
+    </div>`)}
+    ${resto.length ? html`<p>Sem nenhum voto: ${resto.length > 6 ? `${resto.length} pessoas` : resto.map((s) => (s.eu ? 'você' : s.nome)).join(', ')}</p>` : ''}
+  </div>`;
+}
+
+/** Impostor: se eu descobri, quem era, a palavra e quem votou em quem. */
+export function ResultadoImpostor({ v, r, voltas }) {
   const enganados = Array.isArray(r.enganados) ? r.enganados : [];
-  const acertaram = Array.isArray(r.acertaram) ? r.acertaram : [];
-  const cheia = Math.max(enganados.length, acertaram.length) > 4;
   const titulo = r.souImpostor ? (r.descoberto ? 'Você foi pego!' : 'Você escapou!')
     : r.acertei ? 'Você descobriu o impostor!' : r.meuVoto ? 'Errou o voto!' : 'Você não votou';
-  return html`<div class="eng">
+  const enganei = enganados.length > 3 ? `${enganados.length} pessoas` : enganados.map((j) => j.nome).join(enganados.length === 2 ? ' e ' : ', ');
+  return html`<div class="eng eng-imp">
     <${Veredito} v=${v} bom=${r.souImpostor ? !r.descoberto : r.acertei} neutro=${!r.souImpostor && !r.acertei && !r.meuVoto} titulo=${titulo} pts=${v.secreto ? 0 : r.pontos}>
       ${r.meuVoto && !r.souImpostor ? html`<p>Seu voto: <b>${r.meuVoto.nome}</b> ${r.acertei ? '✔' : '✖'}</p>` : ''}
-      ${r.souImpostor && r.descoberto ? html`<p>Pegou, perdeu: o impostor não ganha nada</p>` : ''}
+      ${r.souImpostor ? html`<p>${enganados.length ? html`Você enganou <b>${enganei}</b>` : 'Ninguém foi enganado'}</p>` : ''}
     <//>
     <div class="eng-carta impostor">
-      <div class="eng-autor"><${Avatar} id=${r.impostor.personagem} tamanho="64px" figura humor=${r.descoberto ? 'errou' : 'acertou'} />
-        <span>O impostor era<b>${r.souImpostor ? 'você!' : r.impostor.nome}</b><small>${r.descoberto ? 'A turma pegou' : 'Escapou da turma'}</small></span></div>
-      <p>A palavra era <b>${r.palavra}</b> <small>(${r.tema})</small></p>
+      <div class="eng-autor"><${Avatar} id=${r.impostor.personagem} tamanho="54px" figura humor=${r.descoberto ? 'errou' : 'acertou'} />
+        <span>O impostor era<b class=${!r.souImpostor && r.impostor.nome.length > 9 ? 'longa' : ''}>${r.souImpostor ? 'você!' : r.impostor.nome}</b><small>${r.descoberto ? 'A turma pegou' : 'Escapou da turma'}</small></span></div>
+      <div class="eng-palavra">A palavra era<b class=${r.palavra.length > 9 ? 'longa' : ''}>${r.palavra}</b><small>${r.tema}</small></div>
     </div>
-    <div class=${`eng-grupos ${cheia ? 'cheia' : ''}`}>
-      <${Grupo} cheia=${cheia} tipo="caiu" titulo=${r.souImpostor ? 'Você enganou' : 'O impostor enganou'} gente=${enganados} vazio="Ninguém foi enganado" />
-      <${Grupo} cheia=${cheia} tipo="viu" titulo=${r.souImpostor ? 'Te descobriram' : 'Descobriram'} gente=${acertaram} vazio="Ninguém descobriu" />
-    </div>
+    ${v.longe ? html`<${SuspeitosCel} r=${r} voltas=${voltas} />` : ''}
   </div>`;
 }

@@ -26,7 +26,7 @@ import { Prancheta } from './prancheta.js';
 import { QuadroDesenho } from '../tv/quadro-desenho.js';
 import { CenarioCel, ZeNoPalco, QuemRespondeu, FilaDaRevelacao } from './palco.js';
 import { Revelacao, COM_PALPITES } from './revelacao.js';
-import { ResultadoQE, ResultadoImpostor } from './enganar.js';
+import { ResultadoQE, ResultadoImpostor, SuspeitosCel } from './enganar.js';
 import { PlacarPalco, PodioCel } from './placar.js';
 
 // ?j=2 simula outro aparelho no mesmo navegador (testes)
@@ -939,10 +939,13 @@ function ImpostorCel({ v }) {
   // revelação
   const r = m.resultado;
   if (!r?.revelado) {
-    return html`${cabecalho}<div class="aviso-cel olhe suspense"><b>Votos encerrados!</b><${OlhoRufar} v=${v} />${v.longe ? 'E o impostor é…' : 'A revelação vai aparecer na TV'}</div>
-      <div class="imp-cel-contagem">${r?.votos.map((x) => html`<span class=${x.eu ? 'eu' : ''}>${x.eu ? 'Você' : x.nome}: <b>${x.n}</b></span>`)}</div>`;
+    if (v.longe && r?.votos.some((s) => s.eleitores)) {
+      return html`${cabecalho}<div class="aviso-cel suspense imp-quem-cel"><${OlhoRufar} v=${v} /><b>Quem será o impostor?</b></div>
+        <${SuspeitosCel} r=${r} voltas=${m.voltas} />`;
+    }
+    return html`${cabecalho}<div class="aviso-cel olhe suspense"><b>Votos encerrados!</b><${OlhoRufar} v=${v} />${v.longe ? 'E o impostor é…' : 'A revelação vai aparecer na TV'}</div>`;
   }
-  return html`${cabecalho}<${ResultadoImpostor} v=${v} r=${r} />`;
+  return html`${cabecalho}<${ResultadoImpostor} v=${v} r=${r} voltas=${m.voltas} />`;
 }
 
 /** Rostos para escolher alguém. `marcado`: a escolha já feita (os outros apagam). */

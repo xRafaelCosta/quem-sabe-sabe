@@ -28,6 +28,63 @@
 .qc.folga .qc-j > span > small { font-size: 28px; }
 .qc > p { margin: 0; text-align: center; font-size: 26px; font-weight: 700; opacity: .85; }
 
+/* ------------------------------------------------------------ Impostor: os suspeitos e os votos */
+.sus { box-sizing: border-box; width: calc(100% - 400px); margin-left: 400px; display: flex; flex-direction: column; gap: 10px; }
+.sus.duas { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; }
+.sus-j { min-width: 0; min-height: 86px; box-sizing: border-box; display: flex; align-items: center; gap: 18px; padding: 4px 20px; border-radius: 24px; background: rgba(0, 0, 0, .5); animation: surgir .35s ease-out backwards; }
+.sus-j > .avatar { flex: none; margin-top: 8px; }
+.sus-nome { flex: none; width: 210px; min-width: 0; line-height: 1.1; }
+.sus-nome > * { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sus-nome b { font-size: 36px; font-weight: 900; }
+.sus .sus-nome b.longo { font-size: 26px; white-space: normal; line-height: 1.05; overflow-wrap: anywhere; }
+.sus-nome small { font-size: 24px; font-weight: 700; opacity: .75; }
+.sus-nome i { width: fit-content; max-width: 100%; padding: 1px 12px 3px; border-radius: 99px; background: var(--ouro); color: #2b0f54; font-size: 22px; font-style: normal; font-weight: 900; }
+.sus-votos { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.sus-votos em { font-style: normal; font-size: 28px; font-weight: 800; opacity: .85; }
+.sus-v { display: inline-flex; align-items: center; gap: 8px; border-radius: 99px; background: rgba(255, 255, 255, .16); transition: background .4s; }
+.sus-v > .avatar { flex: none; border-width: 3px; }
+.sus-v > b { max-width: 170px; padding-right: 16px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 27px; font-weight: 800; }
+.sus.revelado .sus-v:not(.neutro) { background: #b91c33; }
+.sus.revelado .sus-v:not(.neutro) > .avatar { border-color: #ff6b78; }
+.sus.revelado .era .sus-v { background: #15803d; }
+.sus.revelado .era .sus-v > .avatar { border-color: #4ade80; }
+.sus-j.era { background: linear-gradient(90deg, #a3122a, rgba(40, 6, 40, .92) 70%); box-shadow: 0 0 0 6px var(--ouro), 0 0 50px 6px rgba(255, 210, 63, .45); animation: carimbo-ok .5s cubic-bezier(.2, 1.4, .4, 1) both; }
+.sus-fim .rel-mais { flex: none; font-size: 28px; white-space: nowrap; }
+.sus-palavras { flex: none; display: flex; gap: 8px; }
+.sus-palavras b { box-sizing: border-box; width: 200px; padding: 4px 10px; border-radius: 12px; background: rgba(255, 255, 255, .95); color: #2b0f54; text-align: center; font-size: 28px; font-weight: 900; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sus-palavras b.vazia { opacity: .4; }
+.sus .sus-palavras b.longa { font-size: 18px; line-height: 1.9; letter-spacing: -.03em; }
+.sus.com-palavras .sus-nome { width: 180px; }
+/* poucos suspeitos: tudo maior */
+.sus.folga { gap: 14px; }
+.sus.folga .sus-j { min-height: 116px; }
+.sus.folga .sus-j > .avatar { width: 96px !important; height: 96px !important; }
+.sus.folga .sus-nome b { font-size: 44px; }
+.sus.folga .sus-nome b.longo { font-size: 28px; }
+.sus.folga .sus-nome small { font-size: 28px; }
+.sus.folga .sus-nome i { font-size: 26px; }
+.sus.folga .sus-v > .avatar { width: 58px !important; height: 58px !important; }
+.sus.folga .sus-v > b { font-size: 33px; }
+.sus.folga:not(.com-palavras) .sus-nome { width: 240px; }
+.sus .mini { gap: 4px 6px; }
+.sus .mini .sus-v { gap: 5px; }
+.sus .mini .sus-v > .avatar { width: 38px !important; height: 38px !important; }
+.sus .mini .sus-v > b { max-width: 130px; padding-right: 10px; font-size: 21px; }
+/* sala cheia: duas colunas, nomes menores e, com muitos votos, só os rostos */
+.sus.duas .sus-j { min-height: 74px; gap: 12px; padding: 2px 14px; border-radius: 20px; }
+.sus.duas .sus-nome { width: 170px; }
+.sus.duas .sus-nome b { font-size: 28px; }
+.sus.duas .sus-nome b.longo { font-size: 20px; }
+.sus.duas :is(.sus-nome small, .sus-nome i) { font-size: 19px; }
+.sus.duas .sus-votos { gap: 4px; }
+.sus.duas .sus-v > b { max-width: 120px; font-size: 21px; padding-right: 10px; }
+.sus.duas .sus-votos em { font-size: 22px; }
+.sus.duas .sus-fim .rel-mais { font-size: 22px; padding: 2px 10px; }
+.sus.duas .sus-palavras { flex-direction: column; gap: 2px; }
+.sus.duas .sus-palavras b { width: 150px; padding: 0 8px; font-size: 20px; }
+.sus.duas .sus-palavras b.longa { font-size: 15px; line-height: 1.6; }
+.sus > p { grid-column: 1 / -1; margin: 2px 0 0; text-align: center; font-size: 26px; font-weight: 700; opacity: .85; }
+
 /* ------------------------------------------------------------ Lorota */
 .lr { display: flex; flex-direction: column; gap: 16px; }
 .lr.duas { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 20px; }
