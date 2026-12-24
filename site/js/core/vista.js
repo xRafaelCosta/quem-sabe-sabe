@@ -7,6 +7,7 @@ import { CHANCES_EMOJI } from './config.js';
 import { corTinta, textoSegundos } from './relampago.js';
 import { PASSO_GENIUS_MS } from './genius.js';
 import { TIMES, textosAproveitamento } from './times.js';
+import { nomeDaEquipe } from './equipes.js';
 import { imagemDaCena } from './cenas.js';
 import { VALORES_CASSINO, FASES_CASSINO } from './cassino.js';
 import { PONTOS } from './pontuacao.js';
@@ -145,6 +146,7 @@ export function vistaCelular(p, id, agora = 0) {
   const j = p.jogador(id);
   if (!j) return { fase: 'fora', v: p.versao };
   const rank = p.ranking();
+  const lado = p.ladoDe(id);
   // placar secreto (última rodada): nada de pontos nem posição; a Aposta e o Cassino ainda precisam do saldo
   const secreto = p.placarSecreto;
   const v = {
@@ -157,12 +159,14 @@ export function vistaCelular(p, id, agora = 0) {
     eu: {
       nome: j.nome,
       personagem: j.personagem,
-      pontos: secreto && p.modo !== 'aposta' && p.modo !== 'cassino' ? null : j.pontos,
-      posicao: secreto ? null : rank.findIndex((x) => x.id === id) + 1,
-      total: rank.length,
+      // no modo Equipes os pontos e a posição são os da equipe
+      pontos: secreto && p.modo !== 'aposta' && p.modo !== 'cassino' ? null : p.saldo(id),
+      posicao: secreto ? null : p.equipes ? posicaoDaEquipe(p, lado) : rank.findIndex((x) => x.id === id) + 1,
+      total: p.equipes ? 2 : rank.length,
       ativo: j.ativo,
     },
   };
+  if (p.equipes) v.equipes = vistaEquipes(p, id, agora);
   if (p.fase === 'lobby') {
     v.lobby = {
       jogadores: p.ordem.map((x) => p.jogador(x)).filter((x) => !x.saiu).map((x) => ({ nome: x.nome, personagem: x.personagem, caiu: !x.conectado })),
@@ -260,7 +264,11 @@ export function vistaCelular(p, id, agora = 0) {
       alvos: rb.ladrao === id && !rb.feito ? rb.alvos.map((x) => ({ nome: p.jogador(x).nome, personagem: p.jogador(x).personagem, pontos: secreto ? null : p.jogador(x).pontos })) : null,
       feito: rb.feito,
       vitima: vit ? { nome: vit.nome, personagem: vit.personagem } : null,
-      souVitima: rb.vitima === id,
+      // em equipes o roubo é da equipe inteira: de uma para a outra
+      equipe: rb.equipe != null ? nomeDaEquipe(p.equipes, rb.equipe) : null,
+      minhaRoubou: rb.equipe != null && lado === 1 - rb.equipe,
+      escudoDe: rb.escudoDe ? { nome: p.jogador(rb.escudoDe)?.nome ?? '', eu: rb.escudoDe === id } : null,
+      souVitima: rb.equipe != null ? lado === rb.equipe : rb.vitima === id,
       valor: rb.valor,
       escudo: Boolean(rb.escudo),
       automatico: Boolean(rb.automatico),
@@ -336,7 +344,7 @@ export function vistaCelular(p, id, agora = 0) {
     v.quemRespondeu = p.participantes().filter((x) => x !== desenhista).map((x) => {
       const r = p.respostas.get(x);
       const feito = L?.etapa === 'votar' ? L.votos.has(x) : q.tipo === 'emoji' ? Boolean(r?.acertou) : Boolean(r);
-      return { nome: p.jogador(x).nome, personagem: p.jogador(x).personagem, eu: x === id, feito };
+      return { nome: p.jogador(x).nome, personagem: p.jogador(x).personagem, eu: x === id, feito, lado: p.ladoDe(x) };
     });
   }
   // Aposta e Berlinda: o que o celular precisa para apostar e para lembrar a aposta
@@ -430,7 +438,7 @@ export function vistaCelular(p, id, agora = 0) {
               : q.tipo === 'provavel' ? p.jogador(r.valor)?.nome ?? ''
                 : lr ? LETRAS_LOROTA[r.valor] ?? ''
                   : pensou ? String(r.valor ?? '') : textoValor(q, r.valor);
-        return { nome: jx.nome, personagem: jx.personagem, eu: x === id, valor, acertou: Boolean(r.acertou), pontos: secreto ? null : r.pontos ?? 0, total: secreto ? null : jx.pontos };
+        return { nome: jx.nome, personagem: jx.personagem, eu: x === id, valor, acertou: Boolean(r.acertou), pontos: secreto ? null : r.pontos ?? 0, lado: p.ladoDe(x) };
       });
       v.resultado.quadro = quadroDaRevelacao(p, id, gente);
     }
@@ -502,14 +510,57 @@ export function vistaCelular(p, id, agora = 0) {
     }
   }
   // o placar (o celular só mostra depois que a TV revela)
-  if ((!secreto && ['revelando', 'roubando', 'ranking', 'fimRodada', 'relampago', 'geniusResultado'].includes(p.fase)) || p.fase === 'podio' || (p.fase === 'impostorResultado' && !secreto && p.impostor?.revelado) || (p.fase === 'qeRevelando' && !secreto && p.qe?.revelado) || (p.fase === 'timesResultado' && !secreto && p.times?.revelado)) {
+  // (no modo Equipes o placar é o das duas equipes: já foi em `v.equipes`)
+  if (!p.equipes && ((!secreto && ['revelando', 'roubando', 'ranking', 'fimRodada', 'relampago', 'geniusResultado'].includes(p.fase)) || p.fase === 'podio' || (p.fase === 'impostorResultado' && !secreto && p.impostor?.revelado) || (p.fase === 'qeRevelando' && !secreto && p.qe?.revelado) || (p.fase === 'timesResultado' && !secreto && p.times?.revelado))) {
     // `antes`: a posição antes dos últimos pontos, para a linha subir ou descer como na TV
     v.placar = rank.map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos, eu: x.id === id, antes: x.posicaoAntes ?? null }));
   }
-  if (p.fase === 'podio') v.podio = rank.slice(0, 3).map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos }));
+  if (p.fase === 'podio' && !p.equipes) v.podio = rank.slice(0, 3).map((x) => ({ nome: x.nome, personagem: x.personagem, pontos: x.pontos }));
   return v;
 }
 
+/** A posição da equipe: 1, 2 ou null (empate, ou quem ainda espera uma equipe). */
+function posicaoDaEquipe(p, lado) {
+  const [a, b] = p.equipes.pontos;
+  if (lado == null || (a === b && !p.desempate?.ordem?.length)) return null;
+  return p.rankingEquipes().indexOf(lado) + 1;
+}
+
+/**
+ * Modo Equipes visto por um jogador: as duas equipes (nome, gente e pontos), qual é a dele e, na hora
+ * dos nomes, se é ele quem escreve. `antes` é o placar de antes da pergunta: o celular só mostra o novo
+ * depois que a TV revela.
+ */
+export function vistaEquipes(p, id, agora) {
+  const E = p.equipes;
+  const secreto = p.placarSecreto;
+  const minha = p.ladoDe(id);
+  const pessoa = (x) => (p.jogador(x) ? { nome: p.jogador(x).nome, personagem: p.jogador(x).personagem, eu: x === id, fora: !p.jogador(x).conectado } : null);
+  const v = {
+    minha,
+    sorteio: E.sorteio,
+    times: [0, 1].map((lado) => ({
+      cor: TIMES[lado].nome,
+      icone: TIMES[lado].icone,
+      nome: nomeDaEquipe(E, lado),
+      pontos: secreto ? null : E.pontos[lado],
+      antes: secreto ? null : E.antes[lado],
+      membros: p.membros(lado).map(pessoa),
+    })),
+    ordem: secreto ? null : p.rankingEquipes(),
+    empate: !secreto && p.equipesEmpatadas,
+  };
+  if (p.fase === 'equipesNome') {
+    v.nome = {
+      lideres: E.lideres.map(pessoa),
+      escritos: E.nomes.map(Boolean),
+      escrevo: minha != null && E.lideres[minha] === id && !E.nomes[minha],
+      repetido: minha != null && E.repetido[minha],
+      restanteMs: p.prazo != null ? Math.max(0, p.prazo - agora) : null,
+    };
+  }
+  return v;
+}
 
 /**
  * O que a TV põe no palco na revelação, para o celular montar a mesma cena: as opções com quem
@@ -815,7 +866,7 @@ export function vistaCassino(p, id, agora) {
     minima: C.minima,
     mesa: C.mesa,
     pote: p.poteCassino(),
-    saldo: p.jogador(id)?.pontos ?? 0,
+    saldo: p.saldo(id),
     meuPosto: C.posto[id] ?? 0,
     livre: p.livreCassino(id),
     possoDecidir,

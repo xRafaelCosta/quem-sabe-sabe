@@ -359,7 +359,7 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
     const dobro = idx === config.rodadas.length - 1 && !SEM_DOBRO.has(r.tipo);
     return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro, perguntas };
   }).filter((r) => r.perguntas.length);
-  sortearMiniGames(rodadas, rng, config.miniGames, nJogadores);
+  sortearMiniGames(rodadas, rng, config.miniGames, nJogadores, config.equipes);
   // mini-games relâmpago entre as rodadas (ligam e desligam junto com os demais)
   sortearRelampagos(rodadas, rng, config.miniGames, nJogadores);
   return { rodadas, usadas: [...usadasAgora].filter((id) => !reservadasBomba.has(id)) };
@@ -379,7 +379,7 @@ const RODADAS_COM_PERDA = new Set(['campainha', 'bomba', 'ladrao', 'aposta']);
 
 export const temMiniGame = (q) => MINI_MULTIPLA.some((m) => q[m]);
 
-export function sortearMiniGames(rodadas, rng, ligado = true, nJogadores = 1) {
+export function sortearMiniGames(rodadas, rng, ligado = true, nJogadores = 1, equipes = false) {
   if (ligado === false) return;
   const total = rodadas.length;
   const vagasDe = (r) => (r.tipo === 'multipla'
@@ -414,7 +414,8 @@ export function sortearMiniGames(rodadas, rng, ligado = true, nJogadores = 1) {
     () => chance(0.5) && marcar('relampago', { pergunta: (q) => q.dificuldade !== 'dificil' && String(q.pergunta ?? '').length <= 80 }),
     () => chance(1 / 3) && marcar('cegas'),
     () => nJogadores >= 4 && nJogadores % 2 === 0 && chance(1 / 3) && marcar('equipes', { preferir: (q) => q.dificuldade === 'facil' }),
-    () => total >= 3 && chance(0.5) && marcar('derruba', { rodada: (r, i) => i >= Math.floor(total / 2) && i < total - 1 }),
+    // no modo Equipes não tem líder para derrubar
+    () => !equipes && total >= 3 && chance(0.5) && marcar('derruba', { rodada: (r, i) => i >= Math.floor(total / 2) && i < total - 1 }),
     () => nJogadores >= 2 && idxCoringa != null && marcar('coringa', { rodada: (r, i) => i === idxCoringa }),
     () => ultimaComPerda > 0 && chance(0.5) && marcar('escudo', { rodada: (r, i) => i < ultimaComPerda }),
     () => nJogadores >= 4 && !temBerlinda && chance(0.5) && marcar('dueloSurpresa'),
