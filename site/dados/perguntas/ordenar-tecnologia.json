@@ -511,5 +511,24 @@
    "1990",
    "2006"
   ]
+ },
+ {
+  "id": "or-tecnologia-028",
+  "tipo": "ordenar",
+  "categoria": "tecnologia",
+  "dificuldade": "media",
+  "enunciado": "Do mais antigo para o mais recente.",
+  "itens": [
+   "Telefone",
+   "Televisão",
+   "Internet",
+   "iPhone"
+  ],
+  "valores": [
+   "1876",
+   "anos 1920",
+   "1969",
+   "2007"
+  ]
  }
 ]

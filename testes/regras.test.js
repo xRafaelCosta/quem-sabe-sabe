@@ -74,7 +74,7 @@ test('configuração do diretor é sempre corrigida para algo válido', () => {
   assert.equal(normalizarConfig({ rodadas: [], categorias: [] }).rodadas.length, configDoPacote().rodadas.length);
   assert.equal(normalizarConfig(null).categorias.length, Object.keys(TEMAS).length);
   assert.deepEqual(normalizarConfig({ categorias: ['infantil', 'nerd', 'anime', 'cultura-pop'] }).categorias, ['telas'], 'categorias antigas viram o tema que as junta');
-  assert.equal(Object.keys(TEMAS).length, 11);
+  assert.equal(Object.keys(TEMAS).length, 18);
 });
 
 test('tempos: V ou F não estica; nas pistas o tempo é de cada vez do duelo', () => {

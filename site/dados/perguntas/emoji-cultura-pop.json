@@ -1772,5 +1772,280 @@
   "dica": "Personagem",
   "resposta": "Frankenstein",
   "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-148",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🐋👦🌊",
+  "dica": "Filme",
+  "resposta": "Free Willy",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-149",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🤖👦❤️",
+  "dica": "Filme",
+  "resposta": "O Gigante de Ferro",
+  "aceitas": [
+   "gigante de ferro"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-150",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🐜🐜🌿👑",
+  "dica": "Filme",
+  "resposta": "Vida de Inseto",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-151",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🎩🍬🏭",
+  "dica": "Filme",
+  "resposta": "Wonka",
+  "aceitas": [
+   "willy wonka"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-152",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "👧🔴🐼",
+  "dica": "Filme",
+  "resposta": "Red: Crescer É uma Fera",
+  "aceitas": [
+   "red"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-153",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🚗⚡🏁",
+  "dica": "Filme",
+  "resposta": "Relâmpago McQueen",
+  "aceitas": [
+   "carros"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-154",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🔪🚿😱",
+  "dica": "Filme",
+  "resposta": "Psicose",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-155",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🎈🤡🌧️",
+  "dica": "Filme",
+  "resposta": "It: A Coisa",
+  "aceitas": [
+   "it",
+   "a coisa"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-156",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "📼👧📺",
+  "dica": "Filme",
+  "resposta": "O Chamado",
+  "aceitas": [
+   "chamado"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-157",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "👻🏚️👦",
+  "dica": "Filme",
+  "resposta": "O Sexto Sentido",
+  "aceitas": [
+   "sexto sentido"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-158",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🦁🧙🚪❄️",
+  "dica": "Filme",
+  "resposta": "As Crônicas de Nárnia",
+  "aceitas": [
+   "narnia"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-159",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🦸🔨🛡️💚",
+  "dica": "Filme",
+  "resposta": "Os Vingadores",
+  "aceitas": [
+   "vingadores"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-160",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🪖⚙️❤️",
+  "dica": "Filme",
+  "resposta": "Homem de Ferro",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-161",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🧊🏹💧🔥",
+  "dica": "Desenho",
+  "resposta": "Avatar: A Lenda de Aang",
+  "aceitas": [
+   "avatar"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-162",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🧜🔱🐟",
+  "dica": "Personagem",
+  "resposta": "Aquaman",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-163",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🎩🐇🃏⏰",
+  "dica": "Personagem",
+  "resposta": "Chapeleiro Maluco",
+  "aceitas": [
+   "chapeleiro"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-164",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🪝🐊⏰",
+  "dica": "Personagem",
+  "resposta": "Capitão Gancho",
+  "aceitas": [
+   "gancho"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-165",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "facil",
+  "emojis": "🍎🧙👸",
+  "dica": "Personagem",
+  "resposta": "Rainha Má",
+  "aceitas": [
+   "bruxa ma",
+   "branca de neve"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-166",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🐰👧🐘🔵",
+  "dica": "Personagem",
+  "resposta": "Mônica",
+  "aceitas": [
+   "sansao",
+   "turma da monica"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-167",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🍉👧😋",
+  "dica": "Personagem",
+  "resposta": "Magali",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-168",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🛁🚫☂️",
+  "dica": "Personagem",
+  "resposta": "Cascão",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-169",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🧟🌎🎸🍄",
+  "dica": "Série",
+  "resposta": "The Last of Us",
+  "aceitas": [
+   "last of us"
+  ]
+ },
+ {
+  "id": "em-cultura-pop-170",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "👑💂☕",
+  "dica": "Série",
+  "resposta": "The Crown",
+  "aceitas": []
+ },
+ {
+  "id": "em-cultura-pop-171",
+  "tipo": "emoji",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "emojis": "🧠💡😂🔬",
+  "dica": "Série",
+  "resposta": "The Big Bang Theory",
+  "aceitas": [
+   "big bang theory"
+  ]
  }
 ]

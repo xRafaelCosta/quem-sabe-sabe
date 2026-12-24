@@ -1,0 +1,9 @@
+[
+ {"id": "or-artes-001", "tipo": "ordenar", "categoria": "artes", "dificuldade": "media", "enunciado": "Da obra mais antiga para a mais recente.", "itens": ["Mona Lisa", "Noite Estrelada", "Abaporu", "Guernica"], "valores": ["por volta de 1503", "1889", "1928", "1937"]},
+ {"id": "or-artes-002", "tipo": "ordenar", "categoria": "artes", "dificuldade": "media", "enunciado": "Do livro mais antigo para o mais novo.", "itens": ["Dom Quixote", "Dom Casmurro", "O Pequeno Príncipe", "O Alquimista"], "valores": ["1605", "1899", "1943", "1988"]},
+ {"id": "or-artes-003", "tipo": "ordenar", "categoria": "artes", "dificuldade": "media", "enunciado": "Do livro brasileiro mais antigo para o mais novo.", "itens": ["O Guarani", "Macunaíma", "Capitães da Areia", "O Menino Maluquinho"], "valores": ["1857", "1928", "1937", "1980"]},
+ {"id": "or-artes-004", "tipo": "ordenar", "categoria": "artes", "dificuldade": "media", "enunciado": "Do livro mais antigo para o mais novo.", "itens": ["Frankenstein", "Drácula", "1984", "Harry Potter e a Pedra Filosofal"], "valores": ["1818", "1897", "1949", "1997"]},
+ {"id": "or-artes-005", "tipo": "ordenar", "categoria": "artes", "dificuldade": "dificil", "enunciado": "Do autor que nasceu primeiro para o que nasceu por último.", "itens": ["Luís de Camões", "Machado de Assis", "Jorge Amado", "Mauricio de Sousa"], "valores": ["por volta de 1524", "1839", "1912", "1935"]},
+ {"id": "or-artes-006", "tipo": "ordenar", "categoria": "artes", "dificuldade": "dificil", "enunciado": "Do artista que nasceu primeiro para o que nasceu por último.", "itens": ["Michelangelo", "Van Gogh", "Picasso", "Andy Warhol"], "valores": ["1475", "1853", "1881", "1928"]},
+ {"id": "or-artes-007", "tipo": "ordenar", "categoria": "artes", "dificuldade": "media", "enunciado": "Do maior para o menor número de versos.", "itens": ["Os Lusíadas", "Soneto", "Quadrinha", "Haicai"], "valores": ["8.816 versos", "14 versos", "4 versos", "3 versos"]}
+]

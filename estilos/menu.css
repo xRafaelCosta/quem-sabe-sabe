@@ -153,6 +153,7 @@ body.com-folha { overflow: hidden; }
 .chave.ligada > i { background: var(--verde); }
 .chave.ligada > i::after { transform: translateX(22px); }
 .temas-topo { display: flex; align-items: center; justify-content: space-between; min-height: 32px; }
+.temas-dica { margin: 0 0 8px; font-size: 15px; opacity: .85; }
 .folha-ajustes .temas { gap: 8px; }
 .folha-ajustes .tema { min-height: 42px; padding: 8px 13px; font-size: 15px; }
 .folha-ajustes .tema:not(.sel) { opacity: .7; }

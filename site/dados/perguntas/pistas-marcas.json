@@ -1,0 +1,19 @@
+[
+ {"id": "tp-marcas-001", "tipo": "pistas", "categoria": "marcas", "dificuldade": "facil", "tema": "Marca", "pistas": ["Refrigerante", "Ursos polares", "Garrafa de curvas"], "resposta": "Coca-Cola", "aceitas": ["coca"]},
+ {"id": "tp-marcas-002", "tipo": "pistas", "categoria": "marcas", "dificuldade": "facil", "tema": "Marca", "pistas": ["Lanchonete", "Palhaço Ronald", "Arcos dourados"], "resposta": "McDonald's", "aceitas": ["mc donalds", "mcdonald", "mc"]},
+ {"id": "tp-marcas-003", "tipo": "pistas", "categoria": "marcas", "dificuldade": "media", "tema": "Marca", "pistas": ["Limpeza", "Garoto-propaganda de óculos", "Mil e uma utilidades"], "resposta": "Bombril", "aceitas": []},
+ {"id": "tp-marcas-004", "tipo": "pistas", "categoria": "marcas", "dificuldade": "media", "tema": "Marca", "pistas": ["Chinelo de plástico", "Cheirinho doce", "Sandália de menina"], "resposta": "Melissa", "aceitas": []},
+ {"id": "tp-marcas-005", "tipo": "pistas", "categoria": "marcas", "dificuldade": "media", "tema": "Marca", "pistas": ["Caneta", "Tampa azul", "Bolinha laranja no símbolo"], "resposta": "Bic", "aceitas": []},
+ {"id": "tp-marcas-006", "tipo": "pistas", "categoria": "marcas", "dificuldade": "media", "tema": "Marca", "pistas": ["Brinquedos", "Boneca Susi", "Banco Imobiliário"], "resposta": "Estrela", "aceitas": []},
+ {"id": "tp-marcas-007", "tipo": "pistas", "categoria": "marcas", "dificuldade": "media", "tema": "Marca", "pistas": ["Lápis", "Caixa de 24 cores", "Cavaleiros"], "resposta": "Faber-Castell", "aceitas": []},
+ {"id": "tp-marcas-008", "tipo": "pistas", "categoria": "marcas", "dificuldade": "media", "tema": "Marca", "pistas": ["Bebida láctea", "Potinho pequeno", "Lactobacilos"], "resposta": "Yakult", "aceitas": []},
+ {"id": "tp-marcas-009", "tipo": "pistas", "categoria": "marcas", "dificuldade": "media", "tema": "Marca", "pistas": ["Energético", "Lata azul e prata", "Dá asas"], "resposta": "Red Bull", "aceitas": ["redbull"]},
+ {"id": "tp-marcas-010", "tipo": "pistas", "categoria": "marcas", "dificuldade": "media", "tema": "Marca", "pistas": ["Relógio suíço", "Luxo", "Coroa no símbolo"], "resposta": "Rolex", "aceitas": []},
+ {"id": "tp-marcas-011", "tipo": "pistas", "categoria": "marcas", "dificuldade": "media", "tema": "Marca", "pistas": ["Pastilha de chocolate", "Letrinha branca", "Derrete na boca"], "resposta": "M&M's", "aceitas": ["mms", "m&m", "eme eme"]},
+ {"id": "tp-marcas-012", "tipo": "pistas", "categoria": "marcas", "dificuldade": "media", "tema": "Marca", "pistas": ["Sapato e roupa", "Jacarezinho", "Camisa polo"], "resposta": "Lacoste", "aceitas": []},
+ {"id": "tp-marcas-013", "tipo": "pistas", "categoria": "marcas", "dificuldade": "media", "tema": "Marca", "pistas": ["Café", "Copo com seu nome", "Sereia verde"], "resposta": "Starbucks", "aceitas": []},
+ {"id": "tp-marcas-014", "tipo": "pistas", "categoria": "marcas", "dificuldade": "media", "tema": "Marca", "pistas": ["Batata em lata", "Bigode", "Todas iguais"], "resposta": "Pringles", "aceitas": []},
+ {"id": "tp-marcas-015", "tipo": "pistas", "categoria": "marcas", "dificuldade": "media", "tema": "Marca", "pistas": ["Móveis de montar", "Sueca", "Azul e amarela"], "resposta": "IKEA", "aceitas": []},
+ {"id": "tp-marcas-016", "tipo": "pistas", "categoria": "marcas", "dificuldade": "media", "tema": "Marca", "pistas": ["Computador", "Quatro janelas", "Bill Gates"], "resposta": "Microsoft", "aceitas": ["windows"]},
+ {"id": "tp-marcas-017", "tipo": "pistas", "categoria": "marcas", "dificuldade": "media", "tema": "Marca", "pistas": ["Aviões", "São José dos Campos", "Brasileira"], "resposta": "Embraer", "aceitas": []}
+]

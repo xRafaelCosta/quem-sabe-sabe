@@ -1,0 +1,8 @@
+[
+ {"id": "em-festas-001", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "🎃👻🍬", "dica": "Expressão", "resposta": "Halloween", "aceitas": ["dia das bruxas"]},
+ {"id": "em-festas-002", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "🐰🥚🍫", "dica": "Expressão", "resposta": "Páscoa", "aceitas": ["coelho da pascoa"]},
+ {"id": "em-festas-003", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "👰🤵💍", "dica": "Expressão", "resposta": "Casamento", "aceitas": []},
+ {"id": "em-festas-004", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "🎁🤫👥", "dica": "Expressão", "resposta": "Amigo secreto", "aceitas": ["amigo oculto"]},
+ {"id": "em-festas-005", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "🌽🔥💃", "dica": "Expressão", "resposta": "Festa junina", "aceitas": ["sao joao"]},
+ {"id": "em-festas-006", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "🎭🥁👑", "dica": "Expressão", "resposta": "Carnaval", "aceitas": []}
+]

@@ -390,5 +390,144 @@
   "aceitas": [
    "memoria"
   ]
+ },
+ {
+  "id": "em-jogos-033",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🧩🖼️🤏",
+  "dica": "Jogo",
+  "resposta": "Quebra-cabeça",
+  "aceitas": []
+ },
+ {
+  "id": "em-jogos-034",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🎯🏹",
+  "dica": "Jogo",
+  "resposta": "Dardos",
+  "aceitas": [
+   "jogo de dardos",
+   "tiro ao alvo"
+  ]
+ },
+ {
+  "id": "em-jogos-035",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🚩💣🔲",
+  "dica": "Jogo",
+  "resposta": "Campo Minado",
+  "aceitas": []
+ },
+ {
+  "id": "em-jogos-036",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🌍🎲⚔️",
+  "dica": "Jogo",
+  "resposta": "War",
+  "aceitas": []
+ },
+ {
+  "id": "em-jogos-037",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🔴🟡🟢🔵✋",
+  "dica": "Jogo",
+  "resposta": "Twister",
+  "aceitas": [
+   "uno"
+  ]
+ },
+ {
+  "id": "em-jogos-038",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🎱🟢🏆",
+  "dica": "Jogo",
+  "resposta": "Sinuca",
+  "aceitas": [
+   "bilhar"
+  ]
+ },
+ {
+  "id": "em-jogos-039",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🧱🪵🗼",
+  "dica": "Jogo",
+  "resposta": "Jenga",
+  "aceitas": []
+ },
+ {
+  "id": "em-jogos-040",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🚗⚽🚀",
+  "dica": "Jogo",
+  "resposta": "Rocket League",
+  "aceitas": []
+ },
+ {
+  "id": "em-jogos-041",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🔪🍉🍌🥷",
+  "dica": "Jogo",
+  "resposta": "Fruit Ninja",
+  "aceitas": []
+ },
+ {
+  "id": "em-jogos-042",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🧱🪂🔫💃",
+  "dica": "Jogo",
+  "resposta": "Fortnite",
+  "aceitas": []
+ },
+ {
+  "id": "em-jogos-043",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "media",
+  "emojis": "🔥🪂🏝️🔫",
+  "dica": "Jogo",
+  "resposta": "Free Fire",
+  "aceitas": []
+ },
+ {
+  "id": "em-jogos-044",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🎤🎶💯",
+  "dica": "Jogo",
+  "resposta": "Karaokê",
+  "aceitas": []
+ },
+ {
+  "id": "em-jogos-045",
+  "tipo": "emoji",
+  "categoria": "jogos",
+  "dificuldade": "facil",
+  "emojis": "🏃🗿🛑",
+  "dica": "Jogo",
+  "resposta": "Estátua",
+  "aceitas": [
+   "brincadeira de estatua"
+  ]
  }
 ]

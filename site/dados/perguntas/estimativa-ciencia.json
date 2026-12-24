@@ -385,5 +385,50 @@
   "enunciado": "A que velocidade, em quilômetros por hora, o falcão-peregrino chega a mergulhar?",
   "resposta": 389,
   "unidade": "km/h"
+ },
+ {
+  "id": "es-ciencia-044",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos dias a Lua leva para dar uma volta na Terra, arredondando?",
+  "resposta": 27,
+  "unidade": "dias"
+ },
+ {
+  "id": "es-ciencia-045",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos dias Mercúrio leva para dar uma volta no Sol?",
+  "resposta": 88,
+  "unidade": "dias"
+ },
+ {
+  "id": "es-ciencia-046",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "dificil",
+  "enunciado": "Quantos dias Vênus leva para dar uma volta no Sol?",
+  "resposta": 225,
+  "unidade": "dias"
+ },
+ {
+  "id": "es-ciencia-047",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos por cento do ar que respiramos é nitrogênio?",
+  "resposta": 78,
+  "unidade": "por cento"
+ },
+ {
+  "id": "es-ciencia-048",
+  "tipo": "estimativa",
+  "categoria": "ciencia",
+  "dificuldade": "media",
+  "enunciado": "Quantos por cento do ar que respiramos é oxigênio?",
+  "resposta": 21,
+  "unidade": "por cento"
  }
 ]

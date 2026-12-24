@@ -549,5 +549,43 @@
    "2010",
    "2024"
   ]
+ },
+ {
+  "id": "or-cultura-pop-030",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Do filme mais antigo para o mais novo.",
+  "itens": [
+   "Branca de Neve",
+   "O Rei Leão",
+   "Procurando Nemo",
+   "Moana"
+  ],
+  "valores": [
+   "1937",
+   "1994",
+   "2003",
+   "2016"
+  ]
+ },
+ {
+  "id": "or-cultura-pop-031",
+  "tipo": "ordenar",
+  "categoria": "cultura-pop",
+  "dificuldade": "media",
+  "enunciado": "Do filme brasileiro mais antigo para o mais novo.",
+  "itens": [
+   "O Pagador de Promessas",
+   "Central do Brasil",
+   "Tropa de Elite",
+   "Bacurau"
+  ],
+  "valores": [
+   "1962",
+   "1998",
+   "2007",
+   "2019"
+  ]
  }
 ]

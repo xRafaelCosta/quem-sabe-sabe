@@ -891,5 +891,81 @@
    "1994",
    "2020"
   ]
+ },
+ {
+  "id": "or-brasil-048",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Da menor para a maior população.",
+  "itens": [
+   "Roraima",
+   "Sergipe",
+   "Bahia",
+   "São Paulo"
+  ],
+  "valores": [
+   "cerca de 700 mil",
+   "cerca de 2 milhões",
+   "cerca de 14 milhões",
+   "cerca de 44 milhões"
+  ]
+ },
+ {
+  "id": "or-brasil-049",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Do estado menor para o maior, em área.",
+  "itens": [
+   "Sergipe",
+   "Rio de Janeiro",
+   "Ceará",
+   "Bahia"
+  ],
+  "valores": [
+   "22 mil km²",
+   "44 mil km²",
+   "149 mil km²",
+   "565 mil km²"
+  ]
+ },
+ {
+  "id": "or-brasil-050",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Da cidade mais ao norte para a mais ao sul.",
+  "itens": [
+   "Boa Vista",
+   "Manaus",
+   "Brasília",
+   "Porto Alegre"
+  ],
+  "valores": [
+   "Roraima",
+   "Amazonas",
+   "Distrito Federal",
+   "Rio Grande do Sul"
+  ]
+ },
+ {
+  "id": "or-brasil-051",
+  "tipo": "ordenar",
+  "categoria": "brasil",
+  "dificuldade": "media",
+  "enunciado": "Da cidade mais ao norte para a mais ao sul.",
+  "itens": [
+   "Fortaleza",
+   "Recife",
+   "Vitória",
+   "Curitiba"
+  ],
+  "valores": [
+   "Ceará",
+   "Pernambuco",
+   "Espírito Santo",
+   "Paraná"
+  ]
  }
 ]

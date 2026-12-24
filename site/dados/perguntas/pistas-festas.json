@@ -1,0 +1,19 @@
+[
+ {"id": "tp-festas-001", "tipo": "pistas", "categoria": "festas", "dificuldade": "facil", "tema": "Comida", "pistas": ["Panela", "Pipoca caramelada", "Festa junina"], "resposta": "Pipoca doce", "aceitas": ["pipoca"]},
+ {"id": "tp-festas-002", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Meia-noite", "Fogos", "Roupa branca"], "resposta": "Ano-Novo", "aceitas": ["reveillon", "virada do ano"]},
+ {"id": "tp-festas-003", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Bruxas", "Doces", "Outubro"], "resposta": "Halloween", "aceitas": ["dia das bruxas"]},
+ {"id": "tp-festas-004", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Padrinhos", "Alianças", "Bolo"], "resposta": "Casamento", "aceitas": []},
+ {"id": "tp-festas-005", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Sortear um nome", "Revelação", "Presente"], "resposta": "Amigo secreto", "aceitas": ["amigo oculto"]},
+ {"id": "tp-festas-006", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Beca", "Canudo", "Baile"], "resposta": "Formatura", "aceitas": []},
+ {"id": "tp-festas-007", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Comida", "pistas": ["Frutas cristalizadas", "Caixa", "Natal"], "resposta": "Panetone", "aceitas": []},
+ {"id": "tp-festas-008", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Comida", "pistas": ["Chocolate", "Embrulho brilhante", "Páscoa"], "resposta": "Ovo de Páscoa", "aceitas": ["ovo de chocolate"]},
+ {"id": "tp-festas-009", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Objeto", "pistas": ["Canudinho", "Pó colorido", "Estoura e voa papel"], "resposta": "Confete", "aceitas": ["lanca confete"]},
+ {"id": "tp-festas-010", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Objeto", "pistas": ["Tirinhas", "Papel enrolado", "Carnaval"], "resposta": "Serpentina", "aceitas": []},
+ {"id": "tp-festas-011", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Objeto", "pistas": ["Sopro", "Estica", "Som irritante de festa"], "resposta": "Língua de sogra", "aceitas": []},
+ {"id": "tp-festas-012", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Objeto", "pistas": ["Papel de seda", "Barbante", "Volpi"], "resposta": "Bandeirinha", "aceitas": ["bandeirinhas", "bandeirinha de festa junina"]},
+ {"id": "tp-festas-013", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Objeto", "pistas": ["Flores", "Noiva", "Jogar para trás"], "resposta": "Buquê", "aceitas": ["buque de noiva"]},
+ {"id": "tp-festas-014", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Personagem", "pistas": ["Coroa", "Barrigão", "Chave da cidade"], "resposta": "Rei Momo", "aceitas": []},
+ {"id": "tp-festas-015", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Profissão", "pistas": ["Fones", "Mistura músicas", "Festa"], "resposta": "DJ", "aceitas": []},
+ {"id": "tp-festas-016", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Profissão", "pistas": ["Bandeja", "Festa", "Serve bebidas"], "resposta": "Garçom", "aceitas": ["garconete"]},
+ {"id": "tp-festas-017", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Peneira de presentes", "Bebê a caminho", "Fraldas"], "resposta": "Chá de bebê", "aceitas": ["cha de fraldas"]}
+]

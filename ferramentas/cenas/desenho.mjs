@@ -91,6 +91,14 @@ export const NOMES = {
   monkey: ['macaco', 'macacos', 'm'],
   'santa-claus': ['Papai Noel', 'Papais Noéis', 'm'], snowman: ['boneco de neve', 'bonecos de neve', 'm'], sled: ['trenó', 'trenós', 'm'],
   'jack-o-lantern': ['abóbora de Halloween', 'abóboras', 'f'], fire: ['fogueira', 'fogueiras', 'f'], anchor: ['âncora', 'âncoras', 'f'], 'fox-face': ['raposa', 'raposas', 'f'], kite: ['pipa', 'pipas', 'f'], balloon: ['balão', 'balões', 'm'], 'party-popper': ['lança-confete', 'lança-confetes', 'm'], 'performing-arts': ['máscaras de teatro', 'máscaras de teatro', 'f'], 'balance-scale': ['balança', 'balanças', 'f'], 'money-with-wings': ['dinheiro com asas', '', 'm'], 'artist-palette': ['paleta de tintas', 'paletas de tintas', 'f'], 'magic-wand': ['varinha mágica', 'varinhas mágicas', 'f'], 'hiking-boot': ['bota', 'botas', 'f'], 'running-shoe': ['tênis', 'tênis', 'm'], 'purse': ['bolsinha', 'bolsinhas', 'f'], handbag: ['bolsa', 'bolsas', 'f'], 'desert-island': ['ilha', 'ilhas', 'f'], volcano: ['vulcão', 'vulcões', 'm'],
+  notebook: ['caderno', 'cadernos', 'm'], 'triangular-ruler': ['esquadro', 'esquadros', 'm'], microscope: ['microscópio', 'microscópios', 'm'], 'test-tube': ['tubo de ensaio', 'tubos de ensaio', 'm'], abacus: ['ábaco', 'ábacos', 'm'],
+  wrench: ['chave inglesa', 'chaves inglesas', 'f'], screwdriver: ['chave de fenda', 'chaves de fenda', 'f'], toolbox: ['caixa de ferramentas', 'caixas de ferramentas', 'f'], 'carpentry-saw': ['serrote', 'serrotes', 'm'], 'fire-extinguisher': ['extintor', 'extintores', 'm'],
+  flashlight: ['lanterna', 'lanternas', 'f'], battery: ['pilha', 'pilhas', 'f'], 'light-bulb': ['lâmpada', 'lâmpadas', 'f'], 'fuel-pump': ['bomba de gasolina', 'bombas de gasolina', 'f'],
+  elephant: ['elefante', 'elefantes', 'm'], lion: ['leão', 'leões', 'm'], tiger: ['tigre', 'tigres', 'm'], giraffe: ['girafa', 'girafas', 'f'], zebra: ['zebra', 'zebras', 'f'], gorilla: ['gorila', 'gorilas', 'm'], hippopotamus: ['hipopótamo', 'hipopótamos', 'm'], rhinoceros: ['rinoceronte', 'rinocerontes', 'm'],
+  crocodile: ['jacaré', 'jacarés', 'm'], snake: ['cobra', 'cobras', 'f'], sloth: ['preguiça', 'preguiças', 'f'], peacock: ['pavão', 'pavões', 'm'], lizard: ['lagarto', 'lagartos', 'm'], swan: ['cisne', 'cisnes', 'm'],
+  'clown-face': ['palhaço', 'palhaços', 'm'], 'admission-tickets': ['ingresso', 'ingressos', 'm'], loudspeaker: ['alto-falante', 'alto-falantes', 'm'], 'clapper-board': ['claquete', 'claquetes', 'f'],
+  'musical-keyboard': ['teclado', 'teclados', 'm'], banjo: ['banjo', 'banjos', 'm'], maracas: ['chocalho', 'chocalhos', 'm'], flute: ['flauta', 'flautas', 'f'], 'long-drum': ['atabaque', 'atabaques', 'm'],
+  luggage: ['mala de rodinhas', 'malas de rodinhas', 'f'], briefcase: ['maleta', 'maletas', 'f'], laptop: ['notebook', 'notebooks', 'm'], watch: ['relógio de pulso', 'relógios de pulso', 'm'],
 };
 
 export const maiuscula = (s) => s.charAt(0).toUpperCase() + s.slice(1);

@@ -1,0 +1,20 @@
+[
+ {"id": "tp-mitologia-001", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Três irmãs", "Virar pedra", "Cobras na cabeça"], "resposta": "Medusa", "aceitas": []},
+ {"id": "tp-mitologia-002", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Filho de Zeus", "Doze trabalhos", "Muito forte"], "resposta": "Hércules", "aceitas": ["heracles"]},
+ {"id": "tp-mitologia-003", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Guerra de Troia", "Guerreiro", "Calcanhar"], "resposta": "Aquiles", "aceitas": []},
+ {"id": "tp-mitologia-004", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Curiosa", "Caixa", "Males do mundo"], "resposta": "Pandora", "aceitas": []},
+ {"id": "tp-mitologia-005", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Labirinto", "Touro", "Creta"], "resposta": "Minotauro", "aceitas": []},
+ {"id": "tp-mitologia-006", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Gigante", "Caverna", "Um olho só"], "resposta": "Ciclope", "aceitas": ["polifemo"]},
+ {"id": "tp-mitologia-007", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Sandálias com asas", "Mensageiro", "Grego"], "resposta": "Hermes", "aceitas": ["mercurio"]},
+ {"id": "tp-mitologia-008", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Trapaceiro", "Nórdico", "Vive arrumando briga com Thor"], "resposta": "Loki", "aceitas": []},
+ {"id": "tp-mitologia-009", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Espelho d'água", "Vaidoso", "Virou flor"], "resposta": "Narciso", "aceitas": []},
+ {"id": "tp-mitologia-010", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Asas de cera", "Voou alto", "Caiu no mar"], "resposta": "Ícaro", "aceitas": []},
+ {"id": "tp-mitologia-011", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Távola Redonda", "Camelot", "Excalibur"], "resposta": "Rei Artur", "aceitas": ["artur", "rei arthur"]},
+ {"id": "tp-mitologia-012", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Barba longa", "Mago", "Rei Artur"], "resposta": "Merlin", "aceitas": ["mago merlin"]},
+ {"id": "tp-mitologia-013", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Rio", "Cabelos longos", "Canto que encanta"], "resposta": "Iara", "aceitas": ["mae d'agua", "sereia iara"]},
+ {"id": "tp-mitologia-014", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Uma perna", "Gorro vermelho", "Redemoinho"], "resposta": "Saci", "aceitas": ["saci perere"]},
+ {"id": "tp-mitologia-015", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Sexta-feira", "Uivo", "Lua cheia"], "resposta": "Lobisomem", "aceitas": []},
+ {"id": "tp-mitologia-016", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Animal", "pistas": ["Chifre", "Crina", "Arco-íris"], "resposta": "Unicórnio", "aceitas": []},
+ {"id": "tp-mitologia-017", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Animal", "pistas": ["Fogo", "Asas", "Escamas"], "resposta": "Dragão", "aceitas": []},
+ {"id": "tp-mitologia-018", "tipo": "pistas", "categoria": "mitologia", "dificuldade": "media", "tema": "Animal", "pistas": ["Cinzas", "Fogo", "Renasce"], "resposta": "Fênix", "aceitas": []}
+]

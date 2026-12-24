@@ -1,0 +1,14 @@
+[
+ {"id": "tp-artes-001", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Pessoa", "pistas": ["Pintora brasileira", "Abaporu", "Modernista"], "resposta": "Tarsila do Amaral", "aceitas": ["tarsila"]},
+ {"id": "tp-artes-002", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Pessoa", "pistas": ["Rainha do crime", "Inglesa", "Hercule Poirot"], "resposta": "Agatha Christie", "aceitas": ["agatha"]},
+ {"id": "tp-artes-003", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Pessoa", "pistas": ["Inglês", "Teatro", "Ser ou não ser"], "resposta": "William Shakespeare", "aceitas": ["shakespeare"]},
+ {"id": "tp-artes-004", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Personagem", "pistas": ["Panela na cabeça", "Ziraldo", "Casaco grande"], "resposta": "O Menino Maluquinho", "aceitas": ["menino maluquinho"]},
+ {"id": "tp-artes-005", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Personagem", "pistas": ["Boneca de pano", "Torneirinha de asneiras", "Sítio"], "resposta": "Emília", "aceitas": ["emilia do sitio"]},
+ {"id": "tp-artes-006", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Personagem", "pistas": ["Cachecol", "Planeta pequeno", "Rosa"], "resposta": "O Pequeno Príncipe", "aceitas": ["pequeno principe"]},
+ {"id": "tp-artes-007", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Objeto", "pistas": ["Cerdas", "Tinta", "Mão do artista"], "resposta": "Pincel", "aceitas": []},
+ {"id": "tp-artes-008", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Objeto", "pistas": ["Três pernas", "Ateliê", "Segura a tela"], "resposta": "Cavalete", "aceitas": []},
+ {"id": "tp-artes-009", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Objeto", "pistas": ["Quadradinhos de papel", "Humor", "Balões de fala"], "resposta": "Gibi", "aceitas": ["revista em quadrinhos", "hq", "quadrinhos"]},
+ {"id": "tp-artes-010", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Lugar", "pistas": ["Silêncio", "Estantes", "Empréstimo"], "resposta": "Biblioteca", "aceitas": []},
+ {"id": "tp-artes-011", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Lugar", "pistas": ["Quadros", "Ingresso", "Não toque nas obras"], "resposta": "Museu", "aceitas": []},
+ {"id": "tp-artes-012", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Lugar", "pistas": ["Paris", "Pirâmide de vidro", "Mona Lisa"], "resposta": "Louvre", "aceitas": ["museu do louvre"]}
+]

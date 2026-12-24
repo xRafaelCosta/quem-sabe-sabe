@@ -2518,5 +2518,705 @@
   "categoria": "gerais",
   "dificuldade": "facil",
   "pergunta": "Quem é mais provável de descobrir um planeta novo?"
+ },
+ {
+  "id": "qp-gerais-361",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de chorar no último capítulo da novela?"
+ },
+ {
+  "id": "qp-gerais-362",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de decorar todas as falas de um filme?"
+ },
+ {
+  "id": "qp-gerais-363",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de gritar com a televisão durante a novela?"
+ },
+ {
+  "id": "qp-gerais-364",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de torcer pela vilã da novela?"
+ },
+ {
+  "id": "qp-gerais-365",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de ganhar um papel de figurante e se achar protagonista?"
+ },
+ {
+  "id": "qp-gerais-366",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de dar nome ao carro novo antes de sair da loja?"
+ },
+ {
+  "id": "qp-gerais-367",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de ficar sem gasolina no meio da estrada?"
+ },
+ {
+  "id": "qp-gerais-368",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de estacionar em cinco manobras?"
+ },
+ {
+  "id": "qp-gerais-369",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de fazer uma viagem de moto até o fim do mundo?"
+ },
+ {
+  "id": "qp-gerais-370",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de colocar o pneu errado no carro?"
+ },
+ {
+  "id": "qp-gerais-371",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de guardar a caixa de tudo que compra?"
+ },
+ {
+  "id": "qp-gerais-372",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de comprar uma coisa só por causa da embalagem?"
+ },
+ {
+  "id": "qp-gerais-373",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de cantar um jingle antigo do nada?"
+ },
+ {
+  "id": "qp-gerais-374",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de ter uma cozinha cheia de aparelhos que nunca usou?"
+ },
+ {
+  "id": "qp-gerais-375",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de esperar a promoção e pagar mais caro?"
+ },
+ {
+  "id": "qp-gerais-376",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de ainda ter uma conta no Orkut se ele existisse?"
+ },
+ {
+  "id": "qp-gerais-377",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de guardar fitas cassete até hoje?"
+ },
+ {
+  "id": "qp-gerais-378",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de saber a coreografia da Macarena inteira?"
+ },
+ {
+  "id": "qp-gerais-379",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de dizer que na época dele tudo era melhor?"
+ },
+ {
+  "id": "qp-gerais-380",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de soprar cartucho de videogame até hoje?"
+ },
+ {
+  "id": "qp-gerais-381",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de colecionar figurinhas depois de adulto?"
+ },
+ {
+  "id": "qp-gerais-382",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de pintar um quadro e ninguém entender o que é?"
+ },
+ {
+  "id": "qp-gerais-383",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de ler o último capítulo do livro primeiro?"
+ },
+ {
+  "id": "qp-gerais-384",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de comprar um livro e nunca abrir?"
+ },
+ {
+  "id": "qp-gerais-385",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de dormir na biblioteca?"
+ },
+ {
+  "id": "qp-gerais-386",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de escrever um livro contando os segredos da turma?"
+ },
+ {
+  "id": "qp-gerais-387",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de ser confundido com uma estátua no museu?"
+ },
+ {
+  "id": "qp-gerais-388",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de fazer amizade com um lobisomem?"
+ },
+ {
+  "id": "qp-gerais-389",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de abrir a caixa de Pandora só por curiosidade?"
+ },
+ {
+  "id": "qp-gerais-390",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de se perder em um labirinto de propósito?"
+ },
+ {
+  "id": "qp-gerais-391",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de tentar negociar com o Saci?"
+ },
+ {
+  "id": "qp-gerais-392",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de encontrar o monstro do lago Ness?"
+ },
+ {
+  "id": "qp-gerais-393",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de montar a árvore de Natal em agosto?"
+ },
+ {
+  "id": "qp-gerais-394",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de comer a ceia antes da meia-noite?"
+ },
+ {
+  "id": "qp-gerais-395",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de sair fantasiado no dia errado?"
+ },
+ {
+  "id": "qp-gerais-396",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de pular as sete ondas e levar um caldo?"
+ },
+ {
+  "id": "qp-gerais-397",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de dormir antes da virada do ano?"
+ },
+ {
+  "id": "qp-gerais-398",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de pegar o buquê no casamento?"
+ },
+ {
+  "id": "qp-gerais-399",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de dançar até o chão na festa da firma?"
+ },
+ {
+  "id": "qp-gerais-400",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de estragar a festa surpresa sem querer?"
+ },
+ {
+  "id": "qp-gerais-401",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de embrulhar um presente usado?"
+ },
+ {
+  "id": "qp-gerais-402",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de dar de presente algo que ganhou de outra pessoa?"
+ },
+ {
+  "id": "qp-gerais-403",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de ganhar o concurso de fantasia mais estranha?"
+ },
+ {
+  "id": "qp-gerais-404",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de passar o Carnaval inteiro na rede?"
+ },
+ {
+  "id": "qp-gerais-405",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de criar um bloco de Carnaval com três pessoas?"
+ },
+ {
+  "id": "qp-gerais-406",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de queimar o dedo na fogueira de São João?"
+ },
+ {
+  "id": "qp-gerais-407",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de derrubar o bolo na hora do parabéns?"
+ },
+ {
+  "id": "qp-gerais-408",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de apagar a vela do aniversariante?"
+ },
+ {
+  "id": "qp-gerais-409",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de ser chamado de tio ou tia por um desconhecido?"
+ },
+ {
+  "id": "qp-gerais-410",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de fazer as contas da vida às três da manhã?"
+ },
+ {
+  "id": "qp-gerais-411",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de pesquisar um sintoma e achar que está morrendo?"
+ },
+ {
+  "id": "qp-gerais-412",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de comprar um remédio e esquecer para que serve?"
+ },
+ {
+  "id": "qp-gerais-413",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de tomar o café frio porque esqueceu na mesa?"
+ },
+ {
+  "id": "qp-gerais-414",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de responder uma mensagem três dias depois?"
+ },
+ {
+  "id": "qp-gerais-415",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de mandar figurinha errada no grupo do trabalho?"
+ },
+ {
+  "id": "qp-gerais-416",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de gravar um vídeo achando que era foto?"
+ },
+ {
+  "id": "qp-gerais-417",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de dizer que vai só dar uma olhadinha e ficar três horas?"
+ },
+ {
+  "id": "qp-gerais-418",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de comprar passagem para a cidade errada?"
+ },
+ {
+  "id": "qp-gerais-419",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de fazer amizade no aeroporto?"
+ },
+ {
+  "id": "qp-gerais-420",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de levar um casaco para a praia?"
+ },
+ {
+  "id": "qp-gerais-421",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de ser parado na alfândega por causa de comida?"
+ },
+ {
+  "id": "qp-gerais-422",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de trazer uma pedra de lembrança da viagem?"
+ },
+ {
+  "id": "qp-gerais-423",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de ficar trancado no banheiro da festa?"
+ },
+ {
+  "id": "qp-gerais-424",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de ficar com o cabelo verde depois da piscina?"
+ },
+ {
+  "id": "qp-gerais-425",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de cair da rede na frente de todo mundo?"
+ },
+ {
+  "id": "qp-gerais-426",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de sentar em banco com tinta fresca?"
+ },
+ {
+  "id": "qp-gerais-427",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de tropeçar no próprio pé andando reto?"
+ },
+ {
+  "id": "qp-gerais-428",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de rir quando alguém cai antes de ajudar?"
+ },
+ {
+  "id": "qp-gerais-429",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de derrubar suco na roupa branca?"
+ },
+ {
+  "id": "qp-gerais-430",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de sair com sapatos diferentes?"
+ },
+ {
+  "id": "qp-gerais-431",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de usar pijama em uma reunião por vídeo?"
+ },
+ {
+  "id": "qp-gerais-432",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de cortar o próprio cabelo e se arrepender?"
+ },
+ {
+  "id": "qp-gerais-433",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de fazer uma tatuagem com erro de português?"
+ },
+ {
+  "id": "qp-gerais-434",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de inventar uma palavra e usar como se existisse?"
+ },
+ {
+  "id": "qp-gerais-435",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de corrigir o português dos outros?"
+ },
+ {
+  "id": "qp-gerais-436",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de falar difícil para parecer inteligente?"
+ },
+ {
+  "id": "qp-gerais-437",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de ensinar o caminho errado para um turista?"
+ },
+ {
+  "id": "qp-gerais-438",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de responder em inglês a quem fala português?"
+ },
+ {
+  "id": "qp-gerais-439",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de fazer amizade com o dono da padaria?"
+ },
+ {
+  "id": "qp-gerais-440",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de virar freguês de todos os bares da rua?"
+ },
+ {
+  "id": "qp-gerais-441",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de comer coxinha no café da manhã?"
+ },
+ {
+  "id": "qp-gerais-442",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de inventar uma dieta que só tem pizza?"
+ },
+ {
+  "id": "qp-gerais-443",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de levar comida escondida para o cinema?"
+ },
+ {
+  "id": "qp-gerais-444",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de pedir um pedaço da comida dos outros?"
+ },
+ {
+  "id": "qp-gerais-445",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de dizer que não quer sobremesa e comer a sua?"
+ },
+ {
+  "id": "qp-gerais-446",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de experimentar um inseto frito?"
+ },
+ {
+  "id": "qp-gerais-447",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de fazer brigadeiro de madrugada?"
+ },
+ {
+  "id": "qp-gerais-448",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de criar uma galinha no apartamento?"
+ },
+ {
+  "id": "qp-gerais-449",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de ter medo de borboleta?"
+ },
+ {
+  "id": "qp-gerais-450",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de levar bronca do próprio gato?"
+ },
+ {
+  "id": "qp-gerais-451",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de pagar mais em roupa de cachorro do que na própria?"
+ },
+ {
+  "id": "qp-gerais-452",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de perder uma discussão para uma criança?"
+ },
+ {
+  "id": "qp-gerais-453",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de ganhar uma aposta impossível?"
+ },
+ {
+  "id": "qp-gerais-454",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de esconder uma carta na manga?"
+ },
+ {
+  "id": "qp-gerais-455",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de reclamar da regra depois de perder?"
+ },
+ {
+  "id": "qp-gerais-456",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de virar juiz da brincadeira sem ninguém pedir?"
+ },
+ {
+  "id": "qp-gerais-457",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de comemorar antes da hora e perder?"
+ },
+ {
+  "id": "qp-gerais-458",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de correr uma maratona sem treinar?"
+ },
+ {
+  "id": "qp-gerais-459",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de fazer aula de dança e pisar no pé do professor?"
+ },
+ {
+  "id": "qp-gerais-460",
+  "tipo": "provavel",
+  "categoria": "gerais",
+  "dificuldade": "facil",
+  "pergunta": "Quem é mais provável de dormir na aula de meditação?"
  }
 ]

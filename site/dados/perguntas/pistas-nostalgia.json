@@ -1,0 +1,21 @@
+[
+ {"id": "tp-nostalgia-001", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Objeto", "pistas": ["Chaveiro japonês", "Precisa comer", "Bichinho virtual"], "resposta": "Tamagotchi", "aceitas": ["bichinho virtual"]},
+ {"id": "tp-nostalgia-002", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Coisa", "pistas": ["Comunidades", "Depoimentos", "Rede social antiga"], "resposta": "Orkut", "aceitas": []},
+ {"id": "tp-nostalgia-003", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Coisa", "pistas": ["Conversa no computador", "Bonequinho verde", "Tremer a janela"], "resposta": "MSN", "aceitas": ["messenger", "msn messenger"]},
+ {"id": "tp-nostalgia-004", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Objeto", "pistas": ["Música", "Cabia no bolso", "Fones de espuma"], "resposta": "Walkman", "aceitas": []},
+ {"id": "tp-nostalgia-005", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Objeto", "pistas": ["Rua", "Ficha", "Concha azul"], "resposta": "Orelhão", "aceitas": ["telefone publico"]},
+ {"id": "tp-nostalgia-006", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Objeto", "pistas": ["Quadrado", "1,44 mega", "Ícone de salvar"], "resposta": "Disquete", "aceitas": ["disket"]},
+ {"id": "tp-nostalgia-007", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Objeto", "pistas": ["Fita preta", "Filme em casa", "Rebobinar"], "resposta": "Fita VHS", "aceitas": ["vhs", "fita de video", "fita cassete"]},
+ {"id": "tp-nostalgia-008", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Objeto", "pistas": ["Quatro cores", "Repetir a sequência", "Barulhinho"], "resposta": "Genius", "aceitas": []},
+ {"id": "tp-nostalgia-009", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Objeto", "pistas": ["Agulha", "Dois lados", "Chiado"], "resposta": "Disco de vinil", "aceitas": ["vinil", "lp", "disco"]},
+ {"id": "tp-nostalgia-010", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Bochechas caídas", "Macacão", "Balão Mágico"], "resposta": "Fofão", "aceitas": []},
+ {"id": "tp-nostalgia-011", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Herói japonês", "Armadura metálica", "Robô Daileon"], "resposta": "Jaspion", "aceitas": []},
+ {"id": "tp-nostalgia-012", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Espada", "Castelo de Grayskull", "Mais forte do universo"], "resposta": "He-Man", "aceitas": ["heman"]},
+ {"id": "tp-nostalgia-013", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Lugar", "pistas": ["Fitas", "Multa por atraso", "Lançamentos"], "resposta": "Locadora", "aceitas": ["locadora de video", "video locadora"]},
+ {"id": "tp-nostalgia-014", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Lugar", "pistas": ["Computadores", "Por hora", "Counter-Strike"], "resposta": "Lan house", "aceitas": ["lanhouse"]},
+ {"id": "tp-nostalgia-015", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Lugar", "pistas": ["Fichas", "Máquinas", "Joystick"], "resposta": "Fliperama", "aceitas": []},
+ {"id": "tp-nostalgia-016", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Objeto", "pistas": ["Escola", "Álcool", "Letra roxa"], "resposta": "Mimeógrafo", "aceitas": []},
+ {"id": "tp-nostalgia-017", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Música ou banda", "pistas": ["Guarulhos", "Brasília amarela", "Fantasias"], "resposta": "Mamonas Assassinas", "aceitas": ["mamonas"]},
+ {"id": "tp-nostalgia-018", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Filme ou série", "pistas": ["Natal", "Menino sozinho", "Dois ladrões atrapalhados"], "resposta": "Esqueceram de Mim", "aceitas": []},
+ {"id": "tp-nostalgia-019", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Objeto", "pistas": ["Brinde de salgadinho", "Bater no recreio", "Disquinho"], "resposta": "Tazo", "aceitas": ["tazos"]}
+]

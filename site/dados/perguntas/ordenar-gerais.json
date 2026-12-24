@@ -340,5 +340,62 @@
       "2012",
       "2016"
     ]
+  },
+  {
+    "id": "or-gerais-019",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "enunciado": "Da nota de menor para a de maior valor.",
+    "itens": [
+      "Tartaruga",
+      "Garça",
+      "Mico-leão-dourado",
+      "Garoupa"
+    ],
+    "valores": [
+      "2 reais",
+      "5 reais",
+      "20 reais",
+      "100 reais"
+    ]
+  },
+  {
+    "id": "or-gerais-020",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "enunciado": "Do tempo menor para o maior.",
+    "itens": [
+      "Quinzena",
+      "Trimestre",
+      "Década",
+      "Milênio"
+    ],
+    "valores": [
+      "15 dias",
+      "3 meses",
+      "10 anos",
+      "1.000 anos"
+    ]
+  },
+  {
+    "id": "or-gerais-021",
+    "tipo": "ordenar",
+    "categoria": "gerais",
+    "dificuldade": "media",
+    "enunciado": "Do menor para o maior número de lados.",
+    "itens": [
+      "Triângulo",
+      "Pentágono",
+      "Hexágono",
+      "Octógono"
+    ],
+    "valores": [
+      "3",
+      "5",
+      "6",
+      "8"
+    ]
   }
 ]

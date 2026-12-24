@@ -37,5 +37,19 @@
  {"id": "rb-esportes-036", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Paraquedas", "aceitas": []},
  {"id": "rb-esportes-037", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Asa-delta", "aceitas": ["asa delta"]},
  {"id": "rb-esportes-038", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "dificil", "palavra": "Impedimento", "aceitas": []},
- {"id": "rb-esportes-039", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Maratona", "aceitas": []}
+ {"id": "rb-esportes-039", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Maratona", "aceitas": []},
+ {"id": "rb-esportes-040", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "facil", "palavra": "Tiro ao alvo", "aceitas": ["alvo"]},
+ {"id": "rb-esportes-041", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "facil", "palavra": "Chuteira", "aceitas": []},
+ {"id": "rb-esportes-042", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "facil", "palavra": "Apito do juiz", "aceitas": ["juiz", "apito"]},
+ {"id": "rb-esportes-043", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "facil", "palavra": "Cartão vermelho", "aceitas": ["cartao"]},
+ {"id": "rb-esportes-044", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Salto com vara", "aceitas": []},
+ {"id": "rb-esportes-045", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Levantar peso", "aceitas": ["halterofilismo"]},
+ {"id": "rb-esportes-046", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Capoeira", "aceitas": []},
+ {"id": "rb-esportes-047", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Corrida de saco", "aceitas": []},
+ {"id": "rb-esportes-048", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Queda de braço", "aceitas": []},
+ {"id": "rb-esportes-049", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Canoagem", "aceitas": ["remo"]},
+ {"id": "rb-esportes-050", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Esgrima", "aceitas": []},
+ {"id": "rb-esportes-051", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Hipismo", "aceitas": []},
+ {"id": "rb-esportes-052", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Taça", "aceitas": ["trofeu"]},
+ {"id": "rb-esportes-053", "tipo": "rabisco", "categoria": "esportes", "dificuldade": "media", "palavra": "Placar", "aceitas": []}
 ]
