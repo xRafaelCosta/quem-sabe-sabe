@@ -392,6 +392,22 @@ test('equipes: empate no fim vai para o desempate das duas equipes', () => {
   assert.deepEqual(p.equipes.pontos, [700, 700]);
 });
 
+test('equipes: ninguém respondeu o desempate, as duas são campeãs', () => {
+  const p = ateRodada(nova({ n: 4, rodadas: [{ tipo: 'multipla', perguntas: 2 }] }));
+  p.avancar();
+  p.equipes.pontos = [700, 700];
+  while (p.fase !== 'fimRodada') { if (p.fase === 'lendo') jogar(p, []); p.avancar(); p.equipes.pontos = [700, 700]; }
+  p.avancar();
+  assert.ok(p.desempate);
+  relogio += 60000;
+  p.abrirRespostas(relogio);
+  p.fecharRespostas(relogio + 30000);
+  p.avancar();
+  assert.equal(p.fase, 'podio');
+  assert.equal(p.equipesEmpatadas, true);
+  assert.deepEqual(p.equipes.pontos, [700, 700]);
+});
+
 test('equipes: zero a zero acaba empatado, e a partida nova esquece as equipes', () => {
   const p = ateRodada(nova({ n: 4 }));
   p.encerrar('a');
