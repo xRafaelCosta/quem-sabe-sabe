@@ -446,6 +446,7 @@
 
 /* Ladrão de Pontos */
 .tela-roubo { height: 100%; display: flex; flex-direction: column; align-items: center; padding-top: 30px; }
+.tela-roubo > .cronometro { align-self: stretch; margin-bottom: 26px; }
 .tela-roubo .titulo b { color: var(--qa); }
 .roubo-ladrao { position: relative; display: flex; flex-direction: column; align-items: center; gap: 10px; animation: surgir .4s ease-out; }
 .roubo-saco { position: absolute; right: -60px; bottom: 60px; width: 120px; color: var(--qa); filter: drop-shadow(0 6px 0 rgba(0,0,0,.4)); animation: flutua 1.4s ease-in-out infinite alternate; }

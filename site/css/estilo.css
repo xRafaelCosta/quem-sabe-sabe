@@ -2941,6 +2941,10 @@ body.criando {
   color: var(--ouro);
 }
 
+.aviso-cel .duelo-tema {
+  margin: 0;
+}
+
 .pistas-cel {
   list-style: decimal inside;
   margin: 0;
@@ -8226,6 +8230,11 @@ body.criando {
   padding-top: 30px;
 }
 
+.tela-roubo > .cronometro {
+  align-self: stretch;
+  margin-bottom: 26px;
+}
+
 .tela-roubo .titulo b {
   color: var(--qa);
 }
@@ -12643,6 +12652,10 @@ html:has(.cel-jogo.tela-fixa), body:has(.cel-jogo.tela-fixa) {
     min-height: min-content;
     font-size: 18px;
     padding: 8px;
+  }
+
+  .tela-fixa .duelo-cel {
+    gap: 5px;
   }
 
   .tela-fixa .enviado {

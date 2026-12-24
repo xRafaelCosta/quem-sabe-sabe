@@ -28,7 +28,7 @@ function robo(p, id, k, rng, agora) {
     case 'apostando': p.apostar(id, p.modo === 'berlinda' ? rng() < 0.5 : p.opcoesDe(id).at(-1)); break;
     case 'roubando': p.roubar(id, um(p.resultado?.roubo?.alvos?.length || 1)); break;
     case 'desafiando': p.desafiar(id, 0); break;
-    case 'x1Votando': p.votarX1(id, um(2)); break;
+    case 'x1Votando': case 'pistasVotando': p.votarDuelo(id, um(2)); break;
     case 'coringa': p.escolherTema(id, 0); break;
     case 'escolhendoCodigo': p.definirCodigo(id, [1, 2, 3, 4 + k]); break;
     case 'chutandoBoom': p.chutar(id, [1 + um(4), 5, 6, 7]); break;
@@ -60,7 +60,7 @@ function robo(p, id, k, rng, agora) {
 
 /** Em que passo o jogo está: a TV recarrega uma vez em cada um. */
 const passo = (p) => [p.fase, p.rodadaIdx, p.modo, p.mini?.tipo, p.mini?.etapa, p.imagem?.etapa, p.lorota?.etapa, p.genius?.etapa, p.relampago?.tipo, p.relampago?.etapa,
-  p.cassino?.etapa, p.impostor?.etapa, p.impostor?.revelado, p.qe?.etapa, p.qe?.revelado, p.times?.revelado, p.x1?.repescagem, p.x1?.votos?.fechado, p.duelo?.vez, p.resultado?.roubo?.feito,
+  p.cassino?.etapa, p.impostor?.etapa, p.impostor?.revelado, p.qe?.etapa, p.qe?.revelado, p.times?.revelado, p.x1?.repescagem, p.votosDuelo?.fechado, p.duelo?.vez, p.resultado?.roubo?.feito,
   p.campainha?.tentativas.length, p.bomba?.qIdx > 0, p.respostas.size > 0, p.prazo != null, p.desempate != null].join('|');
 
 const placar = (p) => Object.fromEntries([...p.jogadores.values()].map((j) => [j.id, j.pontos]));

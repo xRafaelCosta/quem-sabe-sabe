@@ -510,6 +510,7 @@ body.criando { overflow: hidden; }
 .dupla-cel.tem-vez span { opacity: .45; }
 .dupla-cel.tem-vez span.na-vez { opacity: 1; background: rgba(255,210,63,.2); box-shadow: 0 0 0 3px var(--ouro); }
 .duelo-tema b { color: var(--ouro); }
+.aviso-cel .duelo-tema { margin: 0; }
 .pistas-cel { list-style: decimal inside; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; text-align: left; }
 .pistas-cel li { background: rgba(255,255,255,.12); border-radius: 12px; padding: 8px 12px; font-weight: 700; }
 .pistas-cel li.atual { background: #fff; color: #24104f; }

@@ -8,6 +8,7 @@ import { criarRng } from '../site/js/core/aleatorio.js';
 import { PONTOS } from '../site/js/core/pontuacao.js';
 import { normalizarConfig, configDoPacote, comModo, sortearRodadas, ajustarAoGrupo } from '../site/js/core/config.js';
 import { mesmaConfig, jogosDoModo } from '../site/js/core/menu.js';
+import { vistaCelular } from '../site/js/core/vista.js';
 import { guardarPartida, restaurarPartida } from '../site/js/core/guardar.js';
 import {
   faltamParaEquipes, avisoEquipes, limparNomeEquipe, nomeDaEquipe, intercalar, equipeNaFrente, TAMANHO_NOME_EQUIPE, TEMPO_NOME_EQUIPE,
@@ -228,7 +229,7 @@ test('equipes: X1 e Três Pistas são sempre contra a rival, e todos jogam', () 
           assert.equal(p.x1.repescagem, false);
           p.desafiarSozinho();
           duelos.push([p.x1.desafiante, p.x1.escolhido]);
-        } else if (p.fase === 'x1Votando') p.fecharVotosX1();
+        } else if (p.fase === 'x1Votando') p.fecharVotosDuelo();
         else if (p.fase === 'lendo') { relogio += 60000; p.abrirRespostas(relogio); p.responder(p.x1.desafiante, 2, relogio + 10); continue; }
         p.avancar();
       }
@@ -244,6 +245,7 @@ test('equipes: X1 e Três Pistas são sempre contra a rival, e todos jogam', () 
         const [a, b] = p.duelo.ids;
         assert.notEqual(p.ladoDe(a), p.ladoDe(b));
         comecou[a] = (comecou[a] ?? 0) + 1;
+        if (p.fase === 'pistasVotando') { p.fecharVotosDuelo(); p.avancar(); }
         relogio += 60000;
         p.abrirRespostas(relogio);
         p.fecharRespostas(relogio + 10);
@@ -267,7 +269,7 @@ test('equipes: com 3 contra 1 no X1, quem sobra enfrenta de novo alguém da riva
       assert.ok(p.x1.alvos.every((x) => p.ladoDe(x) !== p.ladoDe(p.x1.desafiante)));
       p.desafiarSozinho();
       duelos += 1;
-    } else if (p.fase === 'x1Votando') p.fecharVotosX1();
+    } else if (p.fase === 'x1Votando') p.fecharVotosDuelo();
     else if (p.fase === 'lendo') { relogio += 60000; p.abrirRespostas(relogio); p.responder(p.x1.desafiante, 2, relogio + 10); continue; }
     p.avancar();
   }
@@ -407,4 +409,69 @@ test('equipes: no motor, todo ponto passa por somar (jogo novo que some direto q
   const codigo = readFileSync(new URL('../site/js/core/partida.js', import.meta.url), 'utf8');
   const diretos = codigo.split('\n').filter((l) => /\.pontos\s*[+-]=/.test(l) && !/porJogador\[|\br\.pontos/.test(l));
   assert.deepEqual(diretos.map((l) => l.trim()), ['if (!this.equipes) { this.jogadores.get(id).pontos += pontos; return; }']);
+});
+
+test('equipes: o voto certo no duelo paga a equipe de quem votou', () => {
+  const p = ateRodada(nova({ n: 6, rodadas: [{ tipo: 'pistas', perguntas: 1 }, { tipo: 'multipla', perguntas: 2 }] }));
+  p.avancar();
+  assert.equal(p.fase, 'pistasVotando');
+  const [x, y] = p.duelo.ids;
+  const doX = p.votantesDuelo().filter((id) => p.ladoDe(id) === p.ladoDe(x));
+  const doY = p.votantesDuelo().filter((id) => p.ladoDe(id) === p.ladoDe(y));
+  assert.equal(doX.length, 2);
+  assert.equal(doY.length, 2);
+  p.abrirVotosDuelo(1000);
+  for (const id of [...doX, doY[0]]) p.votarDuelo(id, 0); // votam em quem começa
+  p.votarDuelo(doY[1], 1);
+  p.avancar();
+  p.abrirRespostas(100000);
+  p.responder(x, p.pergunta.resposta, 101000);
+  assert.equal(p.fase, 'revelando');
+  assert.equal(p.equipes.pontos[p.ladoDe(x)], p.resultado.porJogador[x].pontos + 2 * PONTOS.votoDuelo);
+  assert.equal(p.equipes.pontos[p.ladoDe(y)], PONTOS.votoDuelo);
+});
+
+test('equipes: o celular recebe as equipes, os pontos da equipe e, para o líder, a hora do nome', () => {
+  const p = nova({ n: 4 });
+  const [minha] = [p.ladoDe('a')];
+  let v = vistaCelular(p, 'a', 0);
+  assert.equal(v.fase, 'equipesSorteio');
+  assert.equal(v.equipes.minha, minha);
+  assert.equal(v.equipes.times.flatMap((t) => t.membros).length, 4);
+  assert.equal(v.equipes.nome, undefined);
+  p.avancar();
+  p.abrirNomes(0);
+  const [lider] = p.equipes.lideres;
+  const outro = p.equipes.ids[0].find((id) => id !== lider);
+  assert.equal(vistaCelular(p, lider, 10000).equipes.nome.escrevo, true);
+  assert.equal(vistaCelular(p, lider, 10000).equipes.nome.restanteMs, TEMPO_NOME_EQUIPE * 1000 - 10000);
+  assert.equal(vistaCelular(p, outro, 10000).equipes.nome.escrevo, false);
+  p.nomearEquipe(lider, 'Os Feras');
+  assert.equal(vistaCelular(p, lider, 10000).equipes.nome.escrevo, false);
+  p.fecharNomes();
+  p.avancar();
+  p.avancar();
+  jogar(p, [lider]);
+  v = vistaCelular(p, outro, 0);
+  assert.deepEqual(v.equipes.times.map((t) => t.nome), ['Os Feras', 'Equipe Laranja']);
+  assert.equal(v.equipes.times[0].antes, 0);
+  assert.ok(v.equipes.times[0].pontos >= 500);
+  assert.equal(v.eu.pontos, v.equipes.times[0].pontos, 'quem não acertou também tem os pontos da equipe');
+  assert.deepEqual([v.eu.posicao, v.eu.total], [1, 2]);
+  assert.equal(v.placar, undefined, 'não tem placar de pessoas');
+  assert.equal(vistaCelular(p, p.equipes.ids[1][0], 0).eu.posicao, 2);
+});
+
+test('equipes: na última rodada o placar das equipes também é secreto', () => {
+  const p = ateRodada(nova({ n: 4 }));
+  while (p.rodadaIdx < p.rodadas.length - 1) {
+    if (p.fase === 'lendo') jogar(p, [p.equipes.ids[0][0]]);
+    p.avancar();
+  }
+  const v = vistaCelular(p, 'a', 0);
+  assert.equal(v.secreto, true);
+  assert.deepEqual(v.equipes.times.map((t) => t.pontos), [null, null]);
+  assert.equal(v.equipes.ordem, null);
+  assert.equal(v.eu.posicao, null);
+  assert.equal(v.eu.pontos, null);
 });
