@@ -6,6 +6,7 @@ import { IMPOSTOR_MIN_JOGADORES, IMPOSTOR_JOGOS_PADRAO } from './impostor.js';
 import { QE_MIN_JOGADORES, QE_PERGUNTAS_PADRAO } from './quemescreveu.js';
 import { PRESENTE_MIN_JOGADORES } from './presente.js';
 import { TIMES_MIN_JOGADORES, TIMES_PERGUNTAS_PADRAO } from './times.js';
+import { FORA_DAS_EQUIPES } from './equipes.js';
 import { CASSINO_MIN_JOGADORES, CASSINO_PERGUNTAS_PADRAO, perguntasPadraoCassino } from './cassino.js';
 
 /** Segundos para responder, por tipo de pergunta (pistas = segundos de cada vez no duelo). */
@@ -161,11 +162,14 @@ export const PACOTES = {
   longa: { nome: 'Longa', minutos: 40, qtdRodadas: 8, ritmo: 1 },
 };
 
+/** Este jogo entra na partida? (tem gente para ele e, no modo Equipes, ele não é uma rodada de times) */
+const cabeNaPartida = (tipo, nJogadores, equipes) => (MIN_JOGADORES[tipo] ?? 1) <= nJogadores && !(equipes && FORA_DAS_EQUIPES.has(tipo));
+
 /** Sorteia os quadros de uma partida pronta, cada um com a quantidade padrão dele. */
-export function sortearRodadas(pacote, rng = Math.random, nJogadores = Infinity) {
+export function sortearRodadas(pacote, rng = Math.random, nJogadores = Infinity, equipes = false) {
   const p = PACOTES[pacote] ?? PACOTES.normal;
   const tipos = Object.keys(RODADAS)
-    .filter((t) => (MIN_JOGADORES[t] ?? 1) <= nJogadores && !(pacote === 'rapida' && DEMORADAS.has(t)));
+    .filter((t) => cabeNaPartida(t, nJogadores, equipes) && !(pacote === 'rapida' && DEMORADAS.has(t)));
   for (let i = tipos.length - 1; i > 0; i -= 1) {
     const k = Math.floor(rng() * (i + 1));
     [tipos[i], tipos[k]] = [tipos[k], tipos[i]];
@@ -214,12 +218,12 @@ function cassinoDoGrupo(config, nJogadores) {
 }
 
 function ajustarPronta(config, nJogadores, rng) {
-  const ruins = config.rodadas.filter((r) => (MIN_JOGADORES[r.tipo] ?? 1) > nJogadores);
-  if (!ruins.length) return config;
+  const cabe = (r) => cabeNaPartida(r.tipo, nJogadores, config.equipes);
+  if (config.rodadas.every(cabe)) return config;
   const usados = new Set(config.rodadas.map((r) => r.tipo));
-  const sobra = sortearRodadas(config.pacote, rng, nJogadores).concat(sortearRodadas('longa', rng, nJogadores))
+  const sobra = sortearRodadas(config.pacote, rng, nJogadores, config.equipes).concat(sortearRodadas('longa', rng, nJogadores, config.equipes))
     .filter((r) => !usados.has(r.tipo) && usados.add(r.tipo));
-  const rodadas = config.rodadas.map((r) => ((MIN_JOGADORES[r.tipo] ?? 1) > nJogadores ? sobra.shift() ?? null : r))
+  const rodadas = config.rodadas.map((r) => (cabe(r) ? r : sobra.shift() ?? null))
     .filter(Boolean);
   // a última vale dobro e a Aposta e o Cassino não dobram: elas não fecham a partida
   const u = rodadas.length - 1;
@@ -228,6 +232,21 @@ function ajustarPronta(config, nJogadores, rng) {
     if (troca >= 0) [rodadas[troca], rodadas[u]] = [rodadas[u], rodadas[troca]];
   }
   return { ...config, rodadas };
+}
+
+/**
+ * Troca o modo da partida: `equipes` true (os pontos vão para a equipe) ou false (individual). No modo
+ * Equipes a rodada Time contra Time sai: na partida pronta entra outra no lugar, na montada à mão ela
+ * só sai da lista (se era a única, entra a Múltipla Escolha).
+ */
+export function comModo(config, equipes, rng = Math.random) {
+  const { equipes: _, ...resto } = config; // eslint-disable-line no-unused-vars
+  if (!equipes) return resto;
+  const nova = { ...resto, equipes: true };
+  if (!nova.rodadas.some((r) => FORA_DAS_EQUIPES.has(r.tipo))) return nova;
+  if (PACOTES[nova.pacote]) return ajustarPronta(nova, Infinity, rng);
+  const rodadas = nova.rodadas.filter((r) => !FORA_DAS_EQUIPES.has(r.tipo));
+  return { ...nova, rodadas: rodadas.length ? rodadas : [{ tipo: 'multipla', perguntas: qtdPadrao('multipla') }] };
 }
 
 export function configDoPacote(pacote = 'normal', rng = Math.random) {
@@ -266,10 +285,11 @@ export function normalizarConfig(entrada) {
     : base.categorias;
   if (!categorias.length) categorias = base.categorias;
   // mini-games ligados é o padrão; só `miniGames: false` (explícito) desliga todos, os relâmpago também
-  return {
+  const config = {
     pacote: entrada.pacote in PACOTES ? entrada.pacote : 'personalizado', rodadas, tempo, categorias,
     ...(entrada.miniGames === false ? { miniGames: false } : {}),
   };
+  return entrada.equipes === true ? comModo(config, true) : config;
 }
 
 /** Segundos do tipo × fator do tempo escolhido, em ms. */

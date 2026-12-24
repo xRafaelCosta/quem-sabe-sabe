@@ -219,6 +219,14 @@ const EFEITOS = {
     arpejo(['G5', 'B5', 'D6', 'G6'], t + 0.12, 0.05, { tipo: 'square', vol: 0.14 });
     bumbo(t + 0.12, canalEfeitos, 0.7);
   },
+  // modo Equipes: uma equipe chama, a outra responde
+  'jingle-equipes': (t) => {
+    arpejo(['C5', 'E5', 'G5'], t, 0.08, { tipo: 'square', vol: 0.14 });
+    arpejo(['F5', 'A5', 'C6'], t + 0.32, 0.08, { tipo: 'sawtooth', vol: 0.1 });
+    bumbo(t + 0.64, canalEfeitos, 0.8);
+    nota(hz(midi('G5')), t + 0.64, 0.6, { tipo: 'square', vol: 0.13 });
+    nota(hz(midi('C6')), t + 0.64, 0.6, { tipo: 'square', vol: 0.13 });
+  },
   // Genius: uma nota para cada cor
   genius0: (t) => nota(hz(midi('C5')), t, 0.3, { tipo: 'square', vol: 0.15 }),
   genius1: (t) => nota(hz(midi('E5')), t, 0.3, { tipo: 'square', vol: 0.15 }),

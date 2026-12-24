@@ -1,6 +1,7 @@
 // Contas do menu da partida (sem DOM): grupos de jogos, ordem das rodadas e quem falta na sala.
 import { RODADAS, TEMAS } from './conteudo.js';
 import { MIN_JOGADORES, SEM_DOBRO, ajustarAoGrupo } from './config.js';
+import { FORA_DAS_EQUIPES } from './equipes.js';
 
 /** Os jogos separados por jeito de jogar. Um jogo novo que não estiver aqui cai em "Mais jogos". */
 export const GRUPOS = [
@@ -25,6 +26,11 @@ export const quantosFaltam = (tipo, n) => Math.max(0, (MIN_JOGADORES[tipo] ?? 1)
 export function saiSemGente(tipo, n) {
   const teste = { pacote: 'personalizado', rodadas: [{ tipo, perguntas: 1 }, { tipo: 'multipla', perguntas: 5 }] };
   return ajustarAoGrupo(teste, n).rodadas.length < 2;
+}
+
+/** No modo Equipes, os jogos que já são de times não aparecem para escolher. */
+export function jogosDoModo(equipes, existentes = Object.keys(RODADAS)) {
+  return equipes ? existentes.filter((t) => !FORA_DAS_EQUIPES.has(t)) : existentes;
 }
 
 /** Um nome fixo para cada rodada da fila (o mesmo jogo pode aparecer duas vezes). */
@@ -62,6 +68,6 @@ export function resumoAjustes(cfg) {
 
 /** As duas configurações dão a mesma partida? (a que o celular mandou e a que a TV devolveu) */
 export function mesmaConfig(a, b) {
-  const ficha = (c) => JSON.stringify([c.pacote, c.tempo, c.miniGames !== false, [...(c.categorias ?? [])].sort(), (c.rodadas ?? []).map((r) => [r.tipo, r.perguntas])]);
+  const ficha = (c) => JSON.stringify([c.pacote, Boolean(c.equipes), c.tempo, c.miniGames !== false, [...(c.categorias ?? [])].sort(), (c.rodadas ?? []).map((r) => [r.tipo, r.perguntas])]);
   return ficha(a) === ficha(b);
 }

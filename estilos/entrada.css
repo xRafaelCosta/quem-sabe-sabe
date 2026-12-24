@@ -12,5 +12,6 @@
 @import "./enganar-tv.css";
 @import "./presente.css";
 @import "./palco-celular.css";
+@import "./equipes.css";
 
 @tailwind utilities;

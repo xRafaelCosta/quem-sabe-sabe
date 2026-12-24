@@ -618,7 +618,8 @@
 .x1-placar i.cheio { background: var(--qa, #ffbe0b); box-shadow: 0 0 18px var(--qa, #ffbe0b); animation: carimbo-ok .4s cubic-bezier(.2, 1.4, .4, 1); }
 
 /* Code BOOM (o Zé fica no canto esquerdo: o conteúdo começa depois dele) */
-.tela-boom { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; padding: 100px 60px 34px 400px; gap: 16px; }
+.tela-boom { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; padding: 132px 60px 34px 400px; gap: 16px; }
+.tela-boom > .cronometro { position: absolute; top: 96px; left: 400px; right: 70px; }
 .tela-boom .titulo b { color: var(--qa, #ef476f); }
 .boom-alvo { position: relative; display: flex; flex-direction: column; align-items: center; gap: 16px; }
 .boom-dig { display: inline-grid; place-items: center; width: 90px; height: 106px; border-radius: 18px; font: 900 68px var(--fonte-forte, sans-serif); background: rgba(0,0,0,.45); border: 4px solid rgba(255,255,255,.4); color: #fff; }
@@ -626,8 +627,22 @@
 .boom-dig.vermelho { background: #ef476f; border-color: #ffc2d0; }
 .boom-dig.novo { animation: carimbo-ok .45s cubic-bezier(.2, 1.4, .4, 1); }
 .boom-chutes h2, .boom-possiveis h2 { margin: 0 0 14px; font-size: 38px; color: var(--qa, #ef476f); text-shadow: 0 3px 0 rgba(0,0,0,.4); }
-.boom-linha { display: flex; align-items: center; gap: 16px; background: rgba(0,0,0,.45); border-radius: 18px; padding: 8px 18px; }
-.boom-linha .boom-dig { width: 66px; height: 76px; font-size: 48px; }
+.boom-linha { display: flex; align-items: center; gap: 12px; background: rgba(0,0,0,.45); border-radius: 18px; padding: 8px 18px; }
+.boom-nome { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 30px; font-weight: 800; }
+.boom-linha .boom-dig { width: 54px; height: 62px; border-width: 3px; border-radius: 14px; font-size: 40px; }
+/* muitos chutes: a linha encolhe; de 9 em diante ficam só o rosto e os números, em duas colunas */
+.boom-chutes h2 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 32px; }
+.boom-lista { display: flex; flex-direction: column; gap: 10px; }
+.boom-lista.densa { gap: 6px; }
+.boom-lista.duas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 10px; }
+.boom-lista:is(.densa, .duas) .boom-linha { gap: 10px; padding: 4px 12px; border-radius: 14px; }
+.boom-lista:is(.densa, .duas) .boom-dig { width: 40px; height: 44px; border-width: 2px; border-radius: 10px; font-size: 30px; }
+.boom-lista.densa .boom-nome { font-size: 28px; }
+.boom-lista.duas .boom-linha { justify-content: center; }
+.boom-lista.duas .boom-nome { display: none; }
+.boom-turma { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; margin-top: auto; }
+.boom-turma.cheia { gap: 10px 22px; }
+.boom-turma.cheia .boom-j { font-size: 24px; gap: 2px; }
 .boom-linha.novo { outline: 4px solid var(--ouro, #ffd23f); }
 .boom-possiveis { background: rgba(0,0,0,.4); border-radius: 22px; padding: 18px 22px; }
 .boom-pos { display: flex; align-items: center; gap: 7px; margin-bottom: 14px; }

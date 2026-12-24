@@ -1,6 +1,7 @@
 // Identidade de cada quadro do programa, como numa atração de TV: cada tipo de rodada
 // tem cores, cenário, logo, vinheta e música próprios. Usado pela TV e pelo celular.
 import { html } from '../../vendor/preact-htm.js';
+import { FASES_EQUIPES } from '../core/equipes.js';
 
 /**
  * cores: [escura, principal, destaque]. linhas: o nome do quadro como aparece no logo.
@@ -152,6 +153,11 @@ export const QUADROS = {
     slogan: 'O time que acertar mais leva o bônus!',
     cores: ['#0b1b4d', '#4da3ff', '#ff9a3d'], musica: 'pensando', cenario: 'multipla',
   },
+  equipes: {
+    nome: 'Modo Equipes', linhas: ['Modo', 'Equipes'], icone: 'bandeiras',
+    slogan: 'Os pontos de cada um vão para a equipe toda!',
+    cores: ['#0b1b4d', '#4da3ff', '#ff9a3d'], musica: 'pensando', cenario: 'multipla',
+  },
   jogodamemoria: {
     nome: 'Jogo da Memória', linhas: ['Jogo da', 'Memória'], icone: 'olho',
     slogan: 'Cinco segundos para decorar a imagem. Depois, a pergunta!',
@@ -177,6 +183,7 @@ export const QUADROS = {
 export function quadroDaTela(partida) {
   if (partida.fase === 'lobby') return 'lobby';
   if (partida.fase === 'podio') return 'podio';
+  if (FASES_EQUIPES.includes(partida.fase)) return 'equipes';
   if (partida.desempate) return 'desempate';
   if (partida.fase === 'relampago') return 'relampago';
   return partida.rodada?.tipo ?? 'lobby';

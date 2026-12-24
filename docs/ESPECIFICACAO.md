@@ -480,6 +480,41 @@ padrão 12; "até N voltas").
   celular desenham igual), `tv/presente-tv.js`, `celular/presente.js`, `estilos/presente.css`; falas `presente*`.
   Testes: `testes/presente.test.js`.
 
+## Modo Equipes (24/12/2026)
+
+Quem dirige escolhe, antes de começar, **Individual** ou **Equipes** (`config.equipes`). Em equipes a partida é a mesma (jogos,
+rodadas, tempo e temas); a diferença é que todo ponto vai para o total da equipe (`partida.equipes.pontos`) e o pódio é das duas.
+
+- **Quem joga**: número par, a partir de 4. O botão de começar fica travado e diz quantas pessoas faltam.
+- **Antes da 1ª rodada** (`FASES_EQUIPES`): `equipesSorteio` (quem dirige pode sortear de novo), `equipesNome` (um líder sorteado
+  de cada lado tem 30 s para escrever o nome, até 16 letras e diferente do da rival; sem nome, fica a cor) e `equipesProntas`.
+- **Quem chega no meio** entra na equipe menor na próxima rodada; com as equipes iguais, espera mais uma pessoa. Quem cai deixa
+  os pontos na equipe e volta para ela. O jogo segue com número ímpar.
+- **Fim**: empate vai para a pergunta de desempate (o melhor palpite dá a vitória à equipe); ninguém respondeu, as duas são
+  campeãs. Na última rodada o placar das equipes também é secreto.
+- **Pontos no código**: nada soma direto em `jogador.pontos`. Use `somar(id, pontos)` e `saldo(id)`; um teste confere isso.
+
+**Ninguém joga contra o próprio aliado.** `contra(id, lista)` devolve quem é rival (no Individual, todos menos eu):
+
+| jogo | em equipes |
+|---|---|
+| Vem pro X1, Três Pistas, Duelo Surpresa | sempre um de cada equipe; ninguém vota, quem está de fora torce |
+| Ladrão de Pontos | rouba direto do total da rival, sem escolher a vítima |
+| Na Berlinda | só a rival aposta |
+| Code BOOM | só a rival chuta; acaba quando os códigos inteiros são de uma equipe só |
+| Balão-Bomba | o balão passa sempre para a rival |
+| Jogo do Impostor | na votação todos ficam sabendo de que equipe é o impostor, e só a rival vota, em alguém dessa equipe; o impostor reveza de equipe |
+| Quem Escreveu? | o jogo diz de que equipe é a resposta, e só a rival vota |
+| Lorota | enganar um aliado não vale ponto |
+| Rabisco | só a equipe de quem desenha chuta; as equipes se revezam |
+| Presente de Grego | o presente só passa para a rival (a 2ª pessoa pode devolver ou passar para outro da equipe de quem mandou) |
+| Cassino | precisa das duas equipes na mesa: se só uma foi, todos recuperam; se a rival inteira correu, o pote fica com quem apostou a mesa |
+| Coringa do Lanterna | alguém da equipe que está atrás escolhe o tema |
+| Time contra Time, Derruba o Líder | não entram neste modo |
+
+Os outros jogos não mudam: cada um responde por si e soma para a equipe. O computador (espelho da TV) recebe só o `lado` do
+impostor e do autor, e só depois que a votação começa.
+
 ## Quem Escreveu? (rodada) (20/12/2026)
 
 - **Tipo** `quemescreveu`, 1 a 4 perguntas por rodada (padrão 2). Só com **3+ jogadores**: fora do sorteio das

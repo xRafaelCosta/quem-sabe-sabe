@@ -137,6 +137,21 @@ export function ordinal(n) {
   return `${n}º`;
 }
 
+/** Modo Equipes: as regras que mudam (ninguém joga contra a própria equipe). */
+export const COMO_JOGAR_EQUIPES = {
+  pistas: 'Duelo de dois por pergunta, um de cada equipe. A 1ª pista é de um: errou, a 2ª vai para o outro, e a 3ª volta. Quem acerta com menos pistas ganha mais para a equipe. Quem está de fora torce!',
+  ladrao: 'Múltipla escolha valendo pontos. Quem acertar mais rápido rouba 250 pontos da equipe rival.',
+  codeboom: 'Cada um esconde no celular um código de 2 números (0 a 9, pode repetir). Em cada turno, cada um vira alvo e só a equipe rival chuta o código inteiro, todos ao mesmo tempo: verde é número certo na posição, vermelho é errado. Descobriu? O alvo é destruído e a sua equipe leva +250. Destruído continua chutando. Quem sobrar com o código inteiro leva +750. Acaba quando só sobrarem códigos de uma equipe.',
+  x1: 'Cada um chama no celular alguém da equipe rival que ainda não duelou. Só a dupla responde: quem acertar primeiro marca o ponto. Quem fizer 2 leva o X1 e +500 para a equipe. Se os dois errarem duas perguntas seguidas, o duelo acaba. Quem está de fora torce!',
+  impostor: 'Todos recebem no celular a mesma palavra secreta, menos um: o impostor, que só sabe o tema. Cada um escreve uma palavra que combine, duas vezes, e as palavras aparecem para todos. Depois o jogo conta de qual equipe é o impostor, e só a equipe rival vota em quem é. Se ele escapar (empate no topo também vale), leva +1000 para a equipe. Pegou, perdeu: ele não ganha nada. Quem votar nele leva +500.',
+  quemescreveu: 'Uma pergunta pessoal: todos respondem escondido no celular. Depois as respostas aparecem uma a uma, sem nome, e só a equipe rival tenta adivinhar quem escreveu. Os autores são revelados no final. Acertou o autor, +250. Quem escreveu leva +150 por cada rival que errar. Vale imitar o jeito de um aliado!',
+  lorota: 'Aparece uma palavra rara. Invente no celular um significado com cara de verdade. Depois todos votam na definição verdadeira: acertou, +500. Cada pessoa da equipe rival que cair na sua mentira dá +250. Enganar um aliado não vale nada.',
+  rabisco: 'Cada um desenha uma vez, e as equipes se revezam. Quem desenha vê a palavra secreta no celular e desenha com o dedo. Só a equipe dele chuta, no celular: quem acerta antes ganha mais, e quem desenhou ganha por cada acerto. A equipe rival assiste.',
+  presente: 'Cada um começa com um presente uma vez. Só quem recebe vê se tem 500 pontos ou uma bomba, e é obrigado a passar para alguém da equipe rival. Essa pessoa escolhe sem ver: ficar, ou passar de volta para a outra equipe, que é obrigada a ficar. Pontos, +500; bomba, −500. São 15 segundos para escolher.',
+  cassino: 'Primeiro só o tema: quem abre escolhe a aposta mínima, e os outros vão ou ficam de fora sem perder nada. Depois a pergunta, sem as alternativas: a maior aposta vira a mesa, e quem apostou menos paga ou corre (e perde o que pôs). Quem ficou responde: acertou, divide o pote; errou, perde o que pôs. Só vale equipe contra equipe: se só uma foi, todos recuperam; se a rival inteira correu, o pote fica com quem sobrou.',
+  berlinda: 'Cada pessoa vai para a berlinda e responde sozinha. Só a equipe rival aposta se ela vai acertar ou errar: quem adivinhar ganha 500, e ela ganha 500 se acertar.',
+};
+
 export const COMO_JOGAR = {
   multipla: 'Leia a pergunta na TV e toque a letra certa no celular. Acertou, +500, e quem responde rápido ganha um bônus (até +250).',
   pistas: 'Duelo de dois por pergunta. A 1ª pista é de um: errou, a 2ª vai para o outro, e a 3ª volta. Quem acerta com menos pistas ganha mais. Antes de cada duelo, quem está de fora vota em quem vai ganhar: acertou, +250.',

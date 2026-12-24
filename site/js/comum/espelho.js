@@ -57,7 +57,7 @@ export function retratoPartida(p) {
   // Jogo do Impostor: quem é o impostor, a palavra, o tema e o voto de cada um são segredo até a
   // revelação (o computador não pode saber mais do que a TV deixa ver)
   if (p.impostor) {
-    const { impostor, tema, palavra, usados, recusadas, votos, ...publico } = p.impostor; // eslint-disable-line no-unused-vars
+    const { impostor, tema, palavra, usados, recusadas, votos, ladoAnterior, ...publico } = p.impostor; // eslint-disable-line no-unused-vars
     const aberto = p.impostor.revelado;
     o.impostor = {
       ...publico,
@@ -65,6 +65,8 @@ export function retratoPartida(p) {
       recusadas: [],
       votos: Object.fromEntries(Object.keys(votos).map((id) => [id, true])),
       ...(aberto ? { impostor, tema, palavra } : {}),
+      // em equipes, na hora do voto todos já sabem de que equipe ele é (e só isso)
+      ...(p.equipes && ['impostorVotando', 'impostorResultado'].includes(p.fase) ? { lado: p.ladoDoImpostor() } : {}),
     };
     if (p.resultado?.impostor && !aberto) {
       const r = p.resultado.impostor;
@@ -91,6 +93,8 @@ export function retratoPartida(p) {
       itens: mostrar ? itens.map((it, k) => (p.fase === 'qeRevelando' || k <= p.qe.item ? { texto: it.texto } : { texto: '' })) : [],
       // só os autores já revelados vão; a votação inteira (e a vez da revelação) fica sem autor
       autores: p.fase !== 'qeRevelando' ? [] : autores.slice(0, p.qe.item + 1).map((a, k) => (k < p.qe.item || aberto ? a : null)),
+      // em equipes todos sabem de que equipe é a resposta da vez
+      ...(p.equipes && mostrar ? { lado: p.ladoDoAutor() } : {}),
     };
     if (p.resultado?.qe && !aberto) {
       const r = p.resultado.qe;

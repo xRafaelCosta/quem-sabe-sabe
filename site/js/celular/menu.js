@@ -2,9 +2,10 @@
 // sorteia, arrasta, troca e coloca jogos; os outros veem a mesma fila e como se joga cada um.
 import { html, useState, useEffect, useRef } from '../../vendor/preact-htm.js';
 import { RODADAS, TEMAS } from '../core/conteudo.js';
-import { PACOTES, LIMITES_CONFIG, MIN_JOGADORES, configDoPacote, qtdPadrao, limitesQtd, rotuloQtd } from '../core/config.js';
+import { PACOTES, LIMITES_CONFIG, MIN_JOGADORES, configDoPacote, comModo, qtdPadrao, limitesQtd, rotuloQtd } from '../core/config.js';
+import { avisoEquipes } from '../core/equipes.js';
 import {
-  gruposDeJogos, quantosFaltam, saiSemGente, chavesDasRodadas, moverRodada, ultimaDobra, resumoAjustes, mesmaConfig,
+  gruposDeJogos, quantosFaltam, saiSemGente, chavesDasRodadas, moverRodada, ultimaDobra, resumoAjustes, mesmaConfig, jogosDoModo,
 } from '../core/menu.js';
 import { QUADROS, coresQuadro, IconeQuadro, LogoQuadro } from '../comum/quadros.js';
 
@@ -153,14 +154,14 @@ function Fila({ rodadas, n, giro = null, aoTocar, aoMover, vibrar }) {
 
 /** Todos os jogos, por jeito de jogar. Tocar põe na partida; tocar de novo tira.
  *  Com `trocar` (a posição de uma rodada), tocar troca aquela rodada e fecha. */
-function EscolherJogos({ rodadas, n, trocar = null, aoMudar, aoTrocar, aoFechar, vibrar, comoJogar }) {
+function EscolherJogos({ rodadas, n, equipes = false, trocar = null, aoMudar, aoTrocar, aoFechar, vibrar, comoJogar }) {
   const [lista, setLista] = useState(rodadas);
   const [grupo, setGrupo] = useState('todos');
   const [info, setInfo] = useState(null);
   const [cheia, setCheia] = useState(false);
   const max = LIMITES_CONFIG.rodadasMax;
   const trocando = trocar != null;
-  const grupos = gruposDeJogos();
+  const grupos = gruposDeJogos(jogosDoModo(equipes));
   const mudar = (nova) => { setLista(nova); setCheia(false); if (nova.length) aoMudar(nova); };
   const bloqueado = (tipo) => saiSemGente(tipo, n);
   const tocar = (tipo) => {
@@ -269,8 +270,26 @@ function FolhaRodada({ rodadas, i, n, comoJogar, aoMudar, aoIr, aoTrocar, aoFech
   <//>`;
 }
 
+const MODOS = [
+  { equipes: false, icone: '🙋', nome: 'Individual', texto: 'Cada um soma os próprios pontos.' },
+  { equipes: true, icone: '👥', nome: 'Equipes', texto: 'Duas equipes sorteadas. Quem acerta soma para a equipe toda.' },
+];
+
+/** O modo da partida: os pontos são de cada um ou da equipe. */
+function Modos({ cfg, presentes, aoMudar }) {
+  const modo = MODOS[cfg.equipes ? 1 : 0];
+  const aviso = cfg.equipes ? avisoEquipes(presentes) : null;
+  return html`<div class="modos">
+    <div class="modos-botoes" role="group" aria-label="Modo da partida">${MODOS.map((m) => html`
+      <button type="button" class=${m === modo ? 'sel' : ''} aria-pressed=${m === modo} onClick=${() => { if (m !== modo) aoMudar(m.equipes); }}>
+        <span aria-hidden="true">${m.icone}</span> ${m.nome}</button>`)}</div>
+    <p>${modo.texto}</p>
+    ${aviso ? html`<p class="falta-na-sala" role="status">${aviso}</p>` : ''}
+  </div>`;
+}
+
 /** Quem dirige monta a partida: tamanho sorteado ou jogo por jogo. */
-export function MenuPartida({ cfg: daTv, n = 99, enviar, vibrar, comoJogar }) {
+export function MenuPartida({ cfg: daTv, n = 99, presentes = n, enviar, vibrar, comoJogar }) {
   const [cfg, mandar] = useConfigNaHora(daTv, enviar);
   const [folha, setFolha] = useState(null); // 'jogos' | 'ajustes' | { rodada } | { trocar }
   const [giro, setGiro] = useState(null);
@@ -280,7 +299,7 @@ export function MenuPartida({ cfg: daTv, n = 99, enviar, vibrar, comoJogar }) {
   // mexeu nas rodadas: a partida passa a ser do jeito de quem dirige
   const montar = (novas) => mandar({ ...cfg, rodadas: novas, pacote: 'personalizado' });
   const sortear = (pacote) => {
-    mandar({ ...cfg, pacote, rodadas: configDoPacote(pacote).rodadas });
+    mandar(comModo({ ...cfg, pacote, rodadas: configDoPacote(pacote).rodadas }, cfg.equipes));
     vibrar(30);
     if (!semMovimento()) setGiro(0);
   };
@@ -296,6 +315,7 @@ export function MenuPartida({ cfg: daTv, n = 99, enviar, vibrar, comoJogar }) {
   const aberta = folha?.rodada != null && rodadas[folha.rodada] ? folha.rodada : null;
   return html`<div class="config menu-partida">
     <h2>Monte a partida</h2>
+    <${Modos} cfg=${cfg} presentes=${presentes} aoMudar=${(equipes) => { vibrar(20); mandar(comModo(cfg, equipes)); }} />
     <div class="tamanhos" role="group" aria-label="Tamanho da partida">${Object.entries(PACOTES).map(([k, p]) => html`
       <button type="button" class=${cfg.pacote === k ? 'sel' : ''} aria-pressed=${cfg.pacote === k} onClick=${() => sortear(k)}>
         <span class="pilha" aria-hidden="true">${Array.from({ length: p.qtdRodadas }, () => html`<i></i>`)}</span>
@@ -312,8 +332,8 @@ export function MenuPartida({ cfg: daTv, n = 99, enviar, vibrar, comoJogar }) {
       ${' '}Se ninguém mais entrar, ${pronta ? (faltando.length === 1 ? 'outra rodada entra no lugar.' : 'outras entram no lugar.') : (faltando.length === 1 ? 'essa rodada fica de fora.' : 'elas ficam de fora.')}</p>` : ''}
     ${rodadas.length < LIMITES_CONFIG.rodadasMax ? html`<button type="button" class="mais-rodada" onClick=${() => setFolha('jogos')}><i>+</i> Colocar outro jogo</button>` : ''}
     <button type="button" class="abre-ajustes" onClick=${() => setFolha('ajustes')}><span><b>Ajustes</b><small>${resumoAjustes(cfg)}</small></span><i>›</i></button>
-    ${folha === 'jogos' ? html`<${EscolherJogos} rodadas=${rodadas} n=${n} aoMudar=${montar} aoFechar=${fechar} vibrar=${vibrar} comoJogar=${comoJogar} />` : ''}
-    ${folha?.trocar != null ? html`<${EscolherJogos} rodadas=${rodadas} n=${n} trocar=${folha.trocar} aoFechar=${fechar} vibrar=${vibrar} comoJogar=${comoJogar}
+    ${folha === 'jogos' ? html`<${EscolherJogos} rodadas=${rodadas} n=${n} equipes=${cfg.equipes} aoMudar=${montar} aoFechar=${fechar} vibrar=${vibrar} comoJogar=${comoJogar} />` : ''}
+    ${folha?.trocar != null ? html`<${EscolherJogos} rodadas=${rodadas} n=${n} equipes=${cfg.equipes} trocar=${folha.trocar} aoFechar=${fechar} vibrar=${vibrar} comoJogar=${comoJogar}
       aoTrocar=${(tipo) => { montar(rodadas.map((r, k) => (k === folha.trocar ? { tipo, perguntas: qtdPadrao(tipo, n) } : r))); fechar(); }} />` : ''}
     ${folha === 'ajustes' ? html`<${Ajustes} cfg=${cfg} mandar=${(nova) => { vibrar(10); mandar(nova); }} aoFechar=${fechar} />` : ''}
     ${aberta != null ? html`<${FolhaRodada} rodadas=${rodadas} i=${aberta} n=${n} comoJogar=${comoJogar} aoFechar=${fechar}
@@ -322,13 +342,14 @@ export function MenuPartida({ cfg: daTv, n = 99, enviar, vibrar, comoJogar }) {
 }
 
 /** Na sala de espera, a partida escolhida por quem dirige (tocar numa carta mostra como joga). */
-export function PartidaEscolhida({ cfg, n = 99, vibrar, comoJogar }) {
+export function PartidaEscolhida({ cfg, n = 99, presentes = n, vibrar, comoJogar }) {
   const [aberta, setAberta] = useState(null);
   if (!cfg?.rodadas?.length) return null;
   const pac = PACOTES[cfg.pacote];
   const r = aberta == null ? null : cfg.rodadas[aberta];
   return html`<div class="partida-escolhida menu-partida">
     <div class="fila-topo"><h3>${pac ? `Partida ${pac.nome} · ~${pac.minutos} min` : 'Partida personalizada'}</h3></div>
+    ${cfg.equipes ? html`<p class="modo-escolhido"><b>👥 Equipes</b> ${avisoEquipes(presentes) ?? MODOS[1].texto}</p>` : ''}
     <p class="fila-dica">Toque num jogo para ver como joga.</p>
     <${Fila} rodadas=${cfg.rodadas} n=${n} vibrar=${vibrar} aoTocar=${setAberta} />
     ${r ? html`<${FolhaJogo} tipo=${r.tipo} comoJogar=${comoJogar} n=${n} aoFechar=${() => setAberta(null)}>

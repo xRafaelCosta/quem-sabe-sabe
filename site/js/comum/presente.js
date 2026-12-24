@@ -35,7 +35,7 @@ const PAPEL_2 = { ficou: 'ficou com ele', passou: 'passou adiante', devolveu: 'd
 
 /**
  * `caminho`: as pessoas por quem o presente passou ({ nome, personagem, pontos?, eu? }); a última está com
- * ele. `estado`: 'fechado', 'abrindo' ou 'aberto' (só aí se sabe da `bomba`). `conta`: o que a pessoa
+ * ele. `cena`: o nome como aparece, se for diferente (com a cor da equipe). `estado`: 'fechado', 'abrindo' ou 'aberto' (só aí se sabe da `bomba`). `conta`: o que a pessoa
  * ganhou ou perdeu, já escrito. `salvo`: era bomba, mas o escudo segurou.
  */
 export function CenaPresente({ caminho, decisao = null, estado = 'fechado', bomba = false, valor, conta = null, salvo = false, decidindo = false }) {
@@ -60,7 +60,7 @@ export function CenaPresente({ caminho, decisao = null, estado = 'fechado', bomb
       return html`<div class=${`gr-lugar ${j ? '' : 'livre'} ${comEle ? 'com-ele' : ''} ${i === 2 && semTerceira ? 'sem' : ''}`} key=${i}>
         ${j ? html`<${Avatar} id=${j.personagem} tamanho="20em" figura humor=${aberto && comEle ? (bomba && !salvo ? 'errou' : 'acertou') : null} />` : html`<span class="gr-vaga"><i>?</i></span>`}
         ${aberto && comEle && conta ? html`<span class="gr-conta"><b>${conta}</b></span>` : ''}
-        <b class=${`gr-nome ${(j?.nome ?? '').length > 10 ? 'longo' : ''}`}>${j ? (j.eu ? 'Você' : j.nome) : ''}</b>
+        <b class=${`gr-nome ${(j?.nome ?? '').length > 10 ? 'longo' : ''}`}>${j ? (j.eu ? 'Você' : j.cena ?? j.nome) : ''}</b>
         ${j?.pontos != null ? html`<span class="gr-pontos">${pontos(j.pontos)}</span>` : ''}
         <small class=${decidindo && i === 1 && comEle ? 'pisca' : ''}>${papeis[i]}</small>
       </div>`;

@@ -4,6 +4,28 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-24h',
+    titulo: 'Chegou o modo Equipes',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Modo Equipes para a partida inteira: antes de começar, escolha Individual ou Equipes. Os jogos são os mesmos, mas os pontos de cada um vão para a equipe, e vence a equipe que somar mais',
+          'O jogo sorteia as duas equipes e um líder em cada uma, que escreve no celular o nome que aparece na TV. Precisa de número par de pessoas, a partir de 4',
+          'Em equipes ninguém joga contra o aliado: duelos, roubos, Code BOOM, Balão-Bomba e Presente de Grego são sempre contra a equipe rival',
+          'No Impostor e no Quem Escreveu? só a equipe rival vota, no Rabisco só a equipe de quem desenha adivinha, e na Lorota enganar um aliado não vale ponto',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Code BOOM: na TV, o relógio não cobre mais o título, e a lista de chutes cabe na tela com muita gente',
+          'Cassino: quando ninguém topa a aposta, o celular de quem abriu a mesa agora avisa que a aposta foi recuperada',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-24g',
     titulo: 'Chegou o Presente de Grego',
     secoes: [
