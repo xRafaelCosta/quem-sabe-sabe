@@ -74,6 +74,8 @@ export function retratoPartida(p) {
       };
     }
   }
+  // Presente de Grego: o que tem dentro só vai para o computador depois que o presente abre
+  if (p.grego && !p.grego.revelado) o.grego = { ...p.grego, bomba: null };
   // Quem Escreveu?: as respostas de cada um e o autor da resposta da vez são segredo até a revelação
   // (o texto de cada resposta só vai para o computador quando a votação chega nela)
   if (p.qe) {

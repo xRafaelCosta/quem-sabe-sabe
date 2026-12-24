@@ -32,6 +32,7 @@ import { CenarioCel, ZeNoPalco, QuemRespondeu, FilaDaRevelacao } from './palco.j
 import { Revelacao, COM_PALPITES } from './revelacao.js';
 import { ResultadoQE, ResultadoImpostor, SuspeitosCel } from './enganar.js';
 import { PlacarPalco, PodioCel } from './placar.js';
+import { PresenteCel } from './presente.js';
 
 // ?j=2 simula outro aparelho no mesmo navegador (testes)
 const SUFIXO = (new URLSearchParams(location.search).get('j') || '').replace(/\W/g, '').slice(0, 8);
@@ -316,6 +317,7 @@ const COMO_JOGAR_LONGE = {
   genius: 'A sequência de cores acende aqui no celular, e todos repetem ao mesmo tempo. A cada volta entra uma cor nova. Errou, está fora! Cada volta sobrevivida vale +50, e quem sobrar de pé leva +750. Se os últimos errarem juntos, empatam e todos levam o bônus.',
   impostor: 'Você recebe aqui a palavra secreta (só o impostor não: ele recebe o tema). Escreva uma palavra que combine, duas vezes; as palavras de todos aparecem aqui. Depois vote em quem é o impostor. Se ele escapar, leva +1000; pegou, perdeu. Quem votar nele leva +500.',
   cassino: 'Cada pergunta é uma mão. Primeiro só o tema: quem abre escolhe a aposta mínima (50, 100, 250 ou 500) e você vai (põe o mesmo valor) ou fica de fora sem perder nada. Depois vem a pergunta, sem as alternativas: aposte de novo, a maior aposta vira a mesa, e quem apostou menos paga ou corre (perde o que pôs no tema). Quem ficar vê as alternativas aqui: quem acertar divide o pote, quem errar perde o que pôs. Quem correu também acompanha a pergunta aqui, só olhando.',
+  presente: 'Na sua vez, você vê aqui se tem 500 pontos ou uma bomba, e tem que passar o presente. Quem recebe escolhe sem ver: ficar ou passar (pode até devolver). Se passar, a próxima pessoa é obrigada a ficar.',
   quemescreveu: 'Aparece uma pergunta pessoal: responda escondido, com poucas palavras (vale imitar outra pessoa!). Depois as respostas aparecem uma a uma, sem nome, e você escolhe quem escreveu. Os autores só são revelados no final, depois de todas as respostas votadas. Não vale votar em você, e o autor não vota na própria. Acertou, +250; o autor leva +150 por cada pessoa que chutou outra.',
   ondefica: 'Aparece o nome de um lugar. Toque no mapa (dá para aproximar) e confirme. Quanto mais perto, mais pontos; o mais perto de todos ganha bônus.',
   jogodamemoria: 'Uma imagem fica 5 segundos aqui no celular (deitado, ela fica maior). Decore tudo! Ela some e vem uma pergunta sobre um detalhe. Acertou, +500, e quem responde rápido ganha um bônus (até +100). A mesma imagem pode voltar com outra pergunta.',
@@ -955,12 +957,12 @@ function ImpostorCel({ v }) {
   return html`${cabecalho}<${ResultadoImpostor} v=${v} r=${r} voltas=${m.voltas} />`;
 }
 
-/** Rostos para escolher alguém. `marcado`: a escolha já feita (os outros apagam). */
+/** Rostos para escolher alguém. `marcado`: a escolha já feita (os outros apagam). Cada um pode ter uma `nota` e estar `fora`. */
 function GradeGente({ gente, aoEscolher, marcado = null }) {
   const travada = marcado != null;
   return html`<div class="alvos-roubo grade-gente" style=${estiloGrade(gente.length)}>${gente.map((c, i) => html`
-    <button class=${`alvo ${travada ? (marcado === i ? 'marcada' : 'apagada') : ''}`} disabled=${travada} key=${i} onClick=${() => aoEscolher(i, c)}>
-      <${Avatar} id=${c.personagem} tamanho="14vw" /><span>${marcado === i ? '✔ ' : ''}${c.eu ? 'Eu' : c.nome}</span></button>`)}</div>`;
+    <button class=${`alvo ${travada ? (marcado === i ? 'marcada' : 'apagada') : ''}`} disabled=${travada || c.fora} key=${i} onClick=${() => aoEscolher(i, c)}>
+      <${Avatar} id=${c.personagem} tamanho="14vw" /><span>${marcado === i ? '✔ ' : ''}${c.eu ? 'Eu' : c.nome}${c.nota ? html`<small>${c.nota}</small>` : ''}</span></button>`)}</div>`;
 }
 
 /** Quem Escreveu?: a pergunta, a minha resposta, as respostas dos outros (sem nome) e o voto de cada uma. */
@@ -1744,12 +1746,13 @@ function Relogio({ v }) {
   // na campainha o relógio recomeça a cada vez; no roubo, conta o tempo do ladrão
   const ms = v.fase === 'equipesNome' ? v.equipes?.nome?.restanteMs : v.fase === 'roubando' ? v.roubo?.restanteMs : (v.fase === 'desafiando' || v.fase === 'x1Votando') ? v.x1?.restanteMs : v.fase === 'pistasVotando' ? v.duelo?.restanteMs : v.fase === 'coringa' ? v.coringa?.restanteMs
     : ['escolhendoCodigo', 'chutandoBoom'].includes(v.fase) ? v.boom?.restanteMs
+      : ['presenteEntregando', 'presenteDecidindo'].includes(v.fase) ? v.presente?.restanteMs
       : ['impostorEscrevendo', 'impostorVotando'].includes(v.fase) ? v.impostor?.restanteMs
         : ['qeEscrevendo', 'qeVotando'].includes(v.fase) ? v.qe?.restanteMs
           : ['cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(v.fase) ? v.cassino?.restanteMs : p?.restanteMs;
   if (ms != null) {
     const e = estado.current;
-    const vez = `${p?.n}-${v.fase}-${v.campainha?.vez?.nome ?? ''}-${v.campainha?.erros.length ?? ''}-${v.impostor?.jogo ?? ''}-${v.impostor?.volta ?? ''}-${v.qe?.jogo ?? ''}-${v.qe?.item?.n ?? ''}-${v.cassino?.n ?? ''}`;
+    const vez = `${p?.n}-${v.fase}-${v.campainha?.vez?.nome ?? ''}-${v.campainha?.erros.length ?? ''}-${v.impostor?.jogo ?? ''}-${v.impostor?.volta ?? ''}-${v.qe?.jogo ?? ''}-${v.qe?.item?.n ?? ''}-${v.cassino?.n ?? ''}-${v.presente?.n ?? ''}`;
     if (e.n !== vez) { e.n = vez; e.total = Math.max(1, ms); }
     if (e.v !== v.v) { e.v = v.v; e.fim = Date.now() + ms; }
   }
@@ -1757,7 +1760,7 @@ function Relogio({ v }) {
     const t = setInterval(() => setN((n) => n + 1), 200);
     return () => clearInterval(t);
   }, []);
-  if (!['equipesNome', 'respondendo', 'apostando', 'roubando', 'desafiando', ...FASES_VOTO_DUELO, 'coringa', 'escolhendoCodigo', 'chutandoBoom', 'impostorEscrevendo', 'impostorVotando', 'qeEscrevendo', 'qeVotando', 'cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(v.fase) || ms == null) return null;
+  if (!['equipesNome', 'respondendo', 'apostando', 'roubando', 'desafiando', ...FASES_VOTO_DUELO, 'presenteEntregando', 'presenteDecidindo', 'coringa', 'escolhendoCodigo', 'chutandoBoom', 'impostorEscrevendo', 'impostorVotando', 'qeEscrevendo', 'qeVotando', 'cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(v.fase) || ms == null) return null;
   const e = estado.current;
   const resta = v.pausado ? ms : Math.max(0, e.fim - Date.now());
   return html`<div class=${`relogio-cel ${resta <= 5000 && !v.pausado ? 'urgente' : ''}`}><div style=${`width:${Math.min(100, (resta / e.total) * 100)}%`}></div><span>${Math.ceil(resta / 1000)}</span></div>`;
@@ -2022,6 +2025,7 @@ function zeEmCena(v) {
   if (['qeRevelando', 'impostorResultado'].includes(v.fase)) return Boolean((v.qe ?? v.impostor)?.resultado?.revelado);
   if (['aberturaRodada', 'qeVazio'].includes(v.fase)) return true;
   if (v.fase === 'qeEscrevendo') return v.qe?.etapa === 'espera';
+  if (['presenteEntregando', 'presenteDecidindo', 'presenteAbrindo'].includes(v.fase)) return Boolean(v.presente && !v.presente.escolho);
   if (v.fase !== 'lendo') return false;
   const p = v.pergunta;
   if (p?.foto || decorandoCegas(p) || (p?.imagem && p.imagem.etapa === 'mostrando') || p?.mini?.tipo === 'dueloSurpresa') return false;
@@ -2143,6 +2147,9 @@ function Jogo({ v: vista }) {
       corpo = v.qe ? html`${['qeEscrevendo', 'qeVotando'].includes(v.fase) ? html`<${Relogio} v=${v} />` : ''}<${QuemEscreveuCel} v=${v} />` : html`<div class="aviso-cel olhe">Aguarde…</div>`; break;
     case 'escolhendoCodigo': case 'chutandoBoom': case 'revelandoBoom': case 'boomFinal':
       corpo = v.boom ? html`<${Relogio} v=${v} /><${BoomCel} v=${v} />` : html`<div class="aviso-cel olhe">Aguarde…</div>`; break;
+    case 'presenteEntregando': case 'presenteDecidindo': case 'presenteAbrindo':
+      corpo = v.presente ? html`${v.presente.escolho ? html`<${Relogio} v=${v} />` : ''}<${PresenteCel} v=${v} vibrar=${vibrar}
+        escolher=${(valor) => { if (acao('presente', { valor })) vibrar(60); }} grade=${(gente, aoEscolher) => html`<${GradeGente} gente=${gente} aoEscolher=${aoEscolher} />`} />` : html`<div class="aviso-cel olhe">Aguarde…</div>`; break;
     case 'timesSorteio': case 'timesResultado': corpo = v.times ? html`<${TimesCel} v=${v} />` : html`<div class="aviso-cel olhe">Aguarde…</div>`; break;
     case 'desafiando': corpo = v.x1 ? html`${v.x1.alvos ? html`<${Relogio} v=${v} />` : ''}<${DesafioCel} v=${v} />` : html`<div class="aviso-cel olhe">Aguarde…</div>`; break;
     case 'x1Votando': case 'pistasVotando': corpo = html`<${Relogio} v=${v} /><${VotoDueloCel} v=${v} />`; break;
@@ -2178,7 +2185,7 @@ function Jogo({ v: vista }) {
   const mostraPos = v.eu?.posicao && v.eu.total > 1 && !suspense && !['lobby', 'podio'].includes(v.fase);
   // durante a partida a tela não rola: o miolo se ajusta ao espaço (lobby e pódio rolam)
   const fixa = !['lobby', 'podio', 'fora'].includes(v.fase);
-  marcarTroca(`${v.fase}|${v.pergunta?.n ?? ''}|${v.pergunta?.etapa ?? v.pergunta?.imagem?.etapa ?? v.relampago?.etapa ?? ''}|${v.pergunta?.respondi ? 1 : 0}`);
+  marcarTroca(`${v.fase}|${v.pergunta?.n ?? ''}|${v.pergunta?.etapa ?? v.pergunta?.imagem?.etapa ?? v.relampago?.etapa ?? ''}|${v.pergunta?.respondi ? 1 : 0}|${v.presente?.n ?? ''}`);
   const dicaTeclado = v.pc && TECLAS_FASES.has(v.fase);
   const comZe = v.longe && zeEmCena(v);
   // os personagens ficam no mesmo lugar: esperam na leitura e reagem na revelação
@@ -2292,7 +2299,7 @@ document.addEventListener('click', (e) => {
 
 // No computador, as teclas escolhem: A/B/C/D… ou 1/2/3/4… (na ordem dos botões da tela);
 // no Verdadeiro ou Falso, V e F também valem.
-const TECLAS_FASES = new Set(['respondendo', 'desafiando', 'roubando']);
+const TECLAS_FASES = new Set(['respondendo', 'desafiando', 'roubando', 'presenteEntregando', 'presenteDecidindo']);
 const SELETOR_OPCOES = '.cel-corpo .resp:not(:disabled):not(.sumiu), .cel-corpo .alvo:not(:disabled), .cel-corpo .item-ord';
 document.addEventListener('keydown', (e) => {
   if (e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;

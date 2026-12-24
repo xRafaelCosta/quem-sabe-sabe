@@ -77,6 +77,7 @@ import {
 import {
   VALORES_CASSINO, FASES_CASSINO, CASSINO_MIN_JOGADORES, quemAbreCassino, mesaDasApostas, liquidoCassino, dividirPote,
 } from './cassino.js';
+import { PRESENTE_MIN_JOGADORES, TEMPO_PRESENTE, CHANCE_BOMBA_PRESENTE, FICAR } from './presente.js';
 import { TIMES_MIN_JOGADORES, dividirTimes, mesmaDivisao, timesVencedores } from './times.js';
 import {
   EQUIPES_MIN_JOGADORES, TEMPO_NOME_EQUIPE, faltamParaEquipes, limparNomeEquipe, mesmoNomeEquipe, nomeDaEquipe, ladoNasEquipes, intercalar, equipeNaFrente,
@@ -147,6 +148,7 @@ export class Partida {
     this.times = null;
     // modo Equipes: quem é de cada lado, os totais, os nomes e os líderes (null: partida individual)
     this.equipes = null;
+    this.grego = null;
     this.mini = null;
     this.coringa = null;
     this.imagem = null;
@@ -209,6 +211,7 @@ export class Partida {
     if (this.bomba) return this.bomba.dono ? [this.bomba.dono] : [];
     if (this.mini?.tipo === 'dueloSurpresa') return this.mini.ids.filter((id) => this.jogadores.get(id)?.ativo);
     if (this.sorteado) return [this.sorteado];
+    if (this.rabisco && this.equipes) return this.turmaDoRabisco();
     if (this.modo === 'ultimo' && this.vivos) return this.vivos.filter((id) => this.jogadores.get(id)?.ativo);
     return this.ativos();
   }
@@ -239,6 +242,11 @@ export class Partida {
   /** De uma lista, quem pode jogar contra `id`: todos os outros ou, em equipes, só a equipe rival. */
   contra(id, lista) {
     return lista.filter((x) => x !== id && (!this.equipes || this.ladoDe(x) !== this.ladoDe(id)));
+  }
+
+  /** De uma lista, quem é da equipe de `id` (sem contar a própria pessoa). */
+  aliados(id, lista) {
+    return lista.filter((x) => x !== id && this.ladoDe(x) === this.ladoDe(id));
   }
 
   personagensLivres(excetoId = null) {
@@ -344,6 +352,8 @@ export class Partida {
       x.alvos = x.alvos.filter((a) => a !== id);
       if (x.desafiante === id || !x.alvos.length) this.proximoX1();
     }
+    // Presente de Grego: era a vez dela de escolher; esse presente vai embora e vem o próximo
+    if (this.quemEscolhePresente === id) this.novoPresente();
     this.avisosSala.push({ tipo: 'saiu', nome: j.nome, personagem: j.personagem });
     this.mudou();
     return true;
@@ -664,15 +674,26 @@ export class Partida {
   /** Rabisco: a ordem de quem desenha é sorteada no início da rodada; quem saiu é pulado. */
   montarRabisco() {
     const conectados = this.ativos().filter((id) => this.jogadores.get(id).conectado);
-    if (this.perguntaIdx <= 0 || !this.ordemRabisco.length) this.ordemRabisco = embaralhar(conectados, this.rng);
+    if (this.perguntaIdx <= 0 || !this.ordemRabisco.length) {
+      const ordem = embaralhar(conectados, this.rng);
+      this.ordemRabisco = this.equipes ? intercalar(ordem, (id) => this.ladoDe(id)) : ordem;
+    }
     const n = this.ordemRabisco.length;
+    // em equipes só os aliados adivinham: quem está sozinho do seu lado não desenha
+    const temQuemAdivinhe = (id) => !this.equipes || this.aliados(id, conectados).length > 0;
     let desenhista = null;
     for (let k = 0; k < n && !desenhista; k += 1) {
       const c = this.ordemRabisco[(Math.max(0, this.perguntaIdx) + k) % n];
-      if (conectados.includes(c)) desenhista = c;
+      if (conectados.includes(c) && temQuemAdivinhe(c)) desenhista = c;
     }
     // geracao: sobe a cada desfazer/limpar, para a TV redesenhar do zero
     return { desenhista: desenhista ?? conectados[0] ?? null, tracos: [], geracao: 0, chutes: [], trocou: false, dica: false };
+  }
+
+  /** Rabisco em equipes: quem desenha e os aliados, que adivinham (a rival só assiste). */
+  turmaDoRabisco() {
+    const d = this.rabisco.desenhista;
+    return this.ativos().filter((id) => id === d || this.ladoDe(id) === this.ladoDe(d));
   }
 
   /** Rabisco: o desenhista manda um pedaço de traço, desfaz ou limpa. */
@@ -1098,7 +1119,8 @@ export class Partida {
       const voto = L.votos.has(id) ? L.votos.get(id) : null;
       const acertou = voto === certa;
       const minha = L.opcoes.findIndex((o) => o.autores.includes(id));
-      const enganou = minha >= 0 ? eleitores[minha].filter((x) => x !== id).length : 0;
+      // em equipes, enganar um aliado não vale
+      const enganou = minha >= 0 ? this.contra(id, eleitores[minha]).length : 0;
       const pontos = ((acertou ? PONTOS.lorotaAcerto : 0) + enganou * PONTOS.lorotaEngano) * dobro;
       j.sequencia = acertou ? j.sequencia + 1 : 0;
       this.somar(id, pontos);
@@ -1531,8 +1553,9 @@ export class Partida {
   /** Quanto vale votar em quem vencer o duelo. */
   get premioVoto() { return PONTOS.votoDuelo * (this.rodada?.dobro ? 2 : 1); }
 
-  /** Quem vota: todo mundo que está na sala, menos os dois que vão duelar. */
+  /** Quem vota: todo mundo que está na sala, menos os dois que vão duelar. Em equipes ninguém vota: cada um torce pelo aliado. */
   votantesDuelo() {
+    if (this.equipes) return [];
     const dupla = this.duplaDoDuelo();
     if (!dupla) return [];
     return this.ativos().filter((id) => this.jogadores.get(id).conectado && !dupla.includes(id));
@@ -1675,7 +1698,7 @@ export class Partida {
   palpitar(id, alvo) {
     const m = this.mini;
     if (m?.tipo !== 'dueloSurpresa' || !['lendo', 'respondendo'].includes(this.fase) || this.pausa) return { ok: false, erro: 'fora-de-hora' };
-    if (m.ids.includes(id) || !this.jogadores.get(id)?.ativo) return { ok: false, erro: 'nao-participa' };
+    if (this.equipes || m.ids.includes(id) || !this.jogadores.get(id)?.ativo) return { ok: false, erro: 'nao-participa' };
     if (m.palpites[id]) return { ok: false, erro: 'ja-respondeu' };
     const quem = m.ids[alvo];
     if (!quem) return { ok: false, erro: 'invalido' };
@@ -2023,7 +2046,7 @@ export class Partida {
   /** Sobrou um código só ou, em equipes, só códigos do mesmo lado. */
   boomDecidido() {
     const { vivos } = this.boom;
-    return vivos.length <= 1 || (Boolean(this.equipes) && new Set(vivos.map((id) => this.ladoDe(id))).size < 2);
+    return vivos.length <= 1 || this.soUmaEquipe(vivos);
   }
 
   /** Próximo alvo do turno; acabou o turno, começa outro; sobrou um (ou acabaram os turnos), fim. */
@@ -2286,11 +2309,19 @@ export class Partida {
     I.jogo += 1;
     this.perguntaIdx = I.jogo - 1;
     const par = this.rodada.perguntas[I.jogo - 1];
-    const sala = I.ids.filter((id) => this.jogadores.get(id)?.conectado);
+    let sala = I.ids.filter((id) => this.jogadores.get(id)?.conectado);
+    if (this.equipes) {
+      // só a rival vota: o impostor sai de uma equipe com mais alguém para confundir, revezando os lados
+      sala = sala.filter((id) => this.aliados(id, I.ids).length && this.contra(id, sala).length);
+      if (!sala.length) { this.semGente(); return; }
+      const daOutra = I.impostor ? sala.filter((id) => this.ladoDe(id) !== I.ladoAnterior) : [];
+      if (daOutra.length) sala = daOutra;
+    }
     let candidatos = sala.filter((id) => !I.usados.includes(id));
-    if (!candidatos.length) { I.usados = []; candidatos = sala; }
+    if (!candidatos.length) { I.usados = I.usados.filter((id) => !sala.includes(id)); candidatos = sala; }
     I.impostor = sortear(candidatos.length ? candidatos : I.ids, this.rng);
     I.usados.push(I.impostor);
+    I.ladoAnterior = this.ladoDe(I.impostor);
     I.tema = par.tema;
     I.palavra = par.palavra;
     I.volta = 1;
@@ -2321,16 +2352,25 @@ export class Partida {
     return true;
   }
 
-  /** Quem os outros podem acusar (na ordem da sala, sem mim): o celular vota pelo número. */
+  /** Quem vota: todos ou, em equipes, só a rival da equipe do impostor. */
+  votantesImpostor() {
+    const I = this.impostor;
+    return this.equipes ? this.contra(I.impostor, I.ids) : I.ids.slice();
+  }
+
+  /** Quem os outros podem acusar (na ordem da sala, sem mim): o celular vota pelo número. Em equipes, a equipe do impostor. */
   candidatosImpostor(id) {
-    return this.impostor ? this.impostor.ids.filter((x) => x !== id) : [];
+    const I = this.impostor;
+    if (!I) return [];
+    return I.ids.filter((x) => x !== id && (!this.equipes || this.ladoDe(x) === this.ladoDe(I.impostor)));
   }
 
   /** Quem está na sala e joga este jogo ainda não mandou a palavra (ou o voto) da volta? */
   todosImpostorResponderam() {
     const I = this.impostor;
-    const feito = this.fase === 'impostorVotando' ? (id) => id in I.votos : (id) => id in I.palavras[I.volta - 1];
-    return I.ids.filter((id) => this.jogadores.get(id)?.conectado).every(feito);
+    const votando = this.fase === 'impostorVotando';
+    const feito = votando ? (id) => id in I.votos : (id) => id in I.palavras[I.volta - 1];
+    return (votando ? this.votantesImpostor() : I.ids).filter((id) => this.jogadores.get(id)?.conectado).every(feito);
   }
 
   /**
@@ -2358,6 +2398,7 @@ export class Partida {
       return { ok: true };
     }
     if (this.fase === 'impostorVotando' && I.etapa === 'votando') {
+      if (!this.votantesImpostor().includes(id)) return { ok: false, erro: 'nao-participa' };
       if (id in I.votos) return { ok: false, erro: 'ja-respondeu' };
       const lista = this.candidatosImpostor(id);
       const alvo = typeof valor === 'string' ? valor : lista[Number(valor)];
@@ -2432,6 +2473,147 @@ export class Partida {
     const I = this.impostor;
     if (!I || I.etapa === 'espera' || this.prazo == null || agora < this.prazo) return false;
     return this.fase === 'impostorEscrevendo' ? this.fecharEscritaImpostor() : this.fecharVotacaoImpostor();
+  }
+
+  // ------------------------------------------------------------ Presente de Grego (rodada)
+
+  /** Começo da rodada: cada um da sala começa com um presente uma vez, em ordem sorteada. */
+  iniciarPresente() {
+    const ids = this.ativos().filter((id) => this.jogadores.get(id).conectado);
+    if (ids.length < PRESENTE_MIN_JOGADORES) {
+      this.fase = 'fimRodada';
+      return;
+    }
+    // `caminho`: por quem o presente já passou (o último está com ele). `bomba` é segredo até a revelação:
+    // só o celular da 1ª pessoa sabe.
+    this.grego = { fila: embaralhar(ids, this.rng), n: 0, caminho: [], alvos: [], bomba: null, decisao: null, automatico: false, revelado: false };
+    this.novoPresente();
+  }
+
+  /** Um presente novo, para o próximo da fila. Todos já começaram uma vez (ou saiu gente demais): a rodada acaba. */
+  novoPresente() {
+    const P = this.grego;
+    this.reativar();
+    // em equipes o presente só vai para a rival: precisa haver alguém do outro lado
+    const naPartida = (id) => this.jogadores.get(id)?.ativo && this.contra(id, this.ativos()).length > 0;
+    // quem caiu deixa a vez para os outros e começa depois, se voltar
+    const primeiro = P.fila.find((id) => naPartida(id) && this.jogadores.get(id).conectado) ?? P.fila.find(naPartida);
+    if (!primeiro || this.ativos().length < PRESENTE_MIN_JOGADORES) { this.semGente(); return; }
+    P.fila = P.fila.filter((id) => id !== primeiro);
+    P.n += 1;
+    P.caminho = [primeiro];
+    P.bomba = this.rng() < CHANCE_BOMBA_PRESENTE;
+    P.revelado = false;
+    this.resultado = null;
+    this.esperarEscolhaPresente('presenteEntregando');
+  }
+
+  /** Quem está com o presente vai escolher; a TV só liga o relógio depois da fala do Zé. */
+  esperarEscolhaPresente(fase) {
+    const P = this.grego;
+    // a lista fica fixa durante a escolha: o celular manda o número da pessoa
+    P.alvos = this.contra(P.caminho.at(-1), this.ativos());
+    P.decisao = null;
+    P.automatico = false;
+    this.prazo = null;
+    this.duracao = null;
+    this.fase = fase;
+  }
+
+  /** De quem é a escolha agora (null: ninguém está escolhendo). */
+  get quemEscolhePresente() {
+    const P = this.grego;
+    if (!P || P.decisao || !['presenteEntregando', 'presenteDecidindo'].includes(this.fase)) return null;
+    return P.caminho.at(-1);
+  }
+
+  /** Quantos presentes a rodada vai ter, contando os que já saíram. */
+  get totalPresentes() {
+    const P = this.grego;
+    return P ? P.n + P.fila.filter((id) => this.jogadores.get(id)?.ativo).length : 0;
+  }
+
+  /** Dá para passar o presente para esta pessoa? (quem caiu ou saiu depois que a lista foi montada, não) */
+  podeReceberPresente(id) {
+    const j = this.jogadores.get(id);
+    return Boolean(j?.ativo && j.conectado);
+  }
+
+  abrirPresente(agora) {
+    if (!this.quemEscolhePresente || this.prazo != null) return false;
+    this.duracao = segundosMs(TEMPO_PRESENTE, this.config.tempo);
+    this.prazo = agora + this.duracao;
+    this.mudou();
+    return true;
+  }
+
+  /** O celular manda o número de quem vai receber; a 2ª pessoa também pode mandar "ficar". */
+  responderPresente(id, valor) {
+    const P = this.grego;
+    if (this.pausa || !this.quemEscolhePresente) return { ok: false, erro: 'fora-de-hora' };
+    if (id !== this.quemEscolhePresente) return { ok: false, erro: 'nao-e-sua-vez' };
+    if (valor === FICAR) {
+      if (this.fase !== 'presenteDecidindo') return { ok: false, erro: 'obrigado-a-passar' };
+      this.decidirPresente(null);
+      return { ok: true };
+    }
+    const quem = Number.isInteger(valor) ? P.alvos[valor] : null;
+    if (!quem || !this.podeReceberPresente(quem)) return { ok: false, erro: 'invalido' };
+    this.decidirPresente(quem);
+    return { ok: true };
+  }
+
+  /** Passa para `quem`; sem ninguém, fica com o presente. */
+  decidirPresente(quem) {
+    const P = this.grego;
+    P.decisao = quem ? 'passou' : 'ficou';
+    if (quem) P.caminho.push(quem);
+    this.prazo = null;
+    this.duracao = null;
+    this.mudou();
+  }
+
+  /** Demorou, caiu ou o diretor pulou: a 1ª pessoa passa para alguém sorteado; a 2ª fica com o presente. */
+  presenteSozinho() {
+    const P = this.grego;
+    if (!this.quemEscolhePresente) return false;
+    let quem = null;
+    if (this.fase === 'presenteEntregando') {
+      const naSala = P.alvos.filter((id) => this.podeReceberPresente(id));
+      quem = sortear(naSala.length ? naSala : P.alvos, this.rng);
+    }
+    P.automatico = true;
+    this.decidirPresente(quem);
+    return true;
+  }
+
+  /** O presente abre na mão de quem ficou: só agora se sabe o que tinha dentro e os pontos entram. */
+  revelarPresente() {
+    const P = this.grego;
+    if (this.fase !== 'presenteAbrindo' || !P || P.revelado) return false;
+    const dono = P.caminho.at(-1);
+    const j = this.jogadores.get(dono);
+    const rank = this.ranking().map((x) => x.id);
+    for (const x of this.jogadores.values()) {
+      const i = rank.indexOf(x.id);
+      x.posicaoAntes = i === -1 ? null : i;
+    }
+    let pontos = PONTOS.presente * (this.rodada?.dobro ? 2 : 1);
+    let escudo = false;
+    if (P.bomba) {
+      const risco = perdaLimitada(PONTOS.presente, this.saldo(dono), this.rodada?.dobro);
+      escudo = !j.saiu && this.usarEscudo(dono, risco);
+      pontos = risco && !escudo ? -risco : 0;
+    }
+    if (j.saiu) pontos = 0; // saiu da partida com o presente na mão
+    this.somar(dono, pontos);
+    this.resultado = {
+      porJogador: { [dono]: { respondeu: true, acertou: !P.bomba, pontos, escudo } },
+      presente: { dono, bomba: P.bomba, pontos, escudo },
+    };
+    P.revelado = true;
+    this.mudou();
+    return true;
   }
 
   // ------------------------------------------------------------ Time contra Time (rodada)
@@ -2579,15 +2761,18 @@ export class Partida {
     return true;
   }
 
-  /** Em quem cada um pode votar (na ordem da sala, sem mim): o celular vota pelo número. */
+  /** Em quem cada um pode votar (na ordem da sala, sem mim): o celular vota pelo número. Em equipes, a equipe do autor. */
   candidatosQE(id) {
-    return this.qe ? this.qe.ids.filter((x) => x !== id) : [];
+    const Q = this.qe;
+    if (!Q) return [];
+    const autor = Q.autores[Q.item];
+    return Q.ids.filter((x) => x !== id && (!this.equipes || this.ladoDe(x) === this.ladoDe(autor)));
   }
 
-  /** Quem vota na resposta atual: a sala toda, menos o autor dela. */
+  /** Quem vota na resposta atual: a sala toda, menos o autor dela (em equipes, só a rival do autor). */
   votantesQE() {
     const Q = this.qe;
-    return Q.ids.filter((id) => id !== Q.autores[Q.item] && this.jogadores.get(id)?.conectado);
+    return this.contra(Q.autores[Q.item], Q.ids).filter((id) => this.jogadores.get(id)?.conectado);
   }
 
   /** Todos os que ainda estão na sala já mandaram a resposta (ou o voto da resposta atual)? */
@@ -2621,6 +2806,7 @@ export class Partida {
     }
     if (this.fase === 'qeVotando' && Q.etapa === 'votando') {
       if (id === Q.autores[Q.item]) return { ok: false, erro: 'autor' };
+      if (!this.votantesQE().includes(id)) return { ok: false, erro: 'nao-participa' };
       if (id in Q.votos) return { ok: false, erro: 'ja-respondeu' };
       const lista = this.candidatosQE(id);
       const alvo = typeof valor === 'string' ? valor : lista[Number(valor)];
@@ -2641,7 +2827,10 @@ export class Partida {
   fecharEscritaQE() {
     const Q = this.qe;
     if (this.fase !== 'qeEscrevendo' || !Q || Q.etapa !== 'escrevendo') return false;
-    const autores = embaralhar(Q.ids.filter((id) => id in Q.respostas), this.rng).slice(0, QE_MAX_RESPOSTAS);
+    let autores = embaralhar(Q.ids.filter((id) => id in Q.respostas), this.rng);
+    // em equipes só a rival vota: precisa haver quem vote e mais alguém do lado do autor, e os lados se revezam
+    if (this.equipes) autores = intercalar(autores.filter((id) => this.aliados(id, Q.ids).length && this.contra(id, Q.ids).length), (id) => this.ladoDe(id));
+    autores = autores.slice(0, QE_MAX_RESPOSTAS);
     this.prazo = null;
     this.duracao = null;
     if (autores.length < 2) {
@@ -2753,6 +2942,11 @@ export class Partida {
   }
 
   // ------------------------------------------------------------ Cassino (rodada)
+
+  /** Modo Equipes: só sobrou gente do mesmo lado (não há contra quem jogar). */
+  soUmaEquipe(ids) {
+    return Boolean(this.equipes) && new Set(ids.map((id) => this.ladoDe(id))).size === 1;
+  }
 
   /** Quem está na sala e joga o Cassino agora. */
   presentesCassino() {
@@ -2902,11 +3096,11 @@ export class Partida {
     const C = this.cassino;
     if (!C || C.etapa !== 'resultado') return false;
     if (this.fase === 'cassinoIr') {
-      if (C.foram.length < 2) this.finalizarCassinoSemPergunta('ninguemFoi');
+      if (C.foram.length < 2 || this.soUmaEquipe(C.foram)) this.finalizarCassinoSemPergunta('ninguemFoi');
       else this.entrarPassoCassino('cassinoAposta', 'aposta');
     } else if (this.fase === 'cassinoAposta' && C.decidem.length) {
       this.entrarPassoCassino('cassinoPaga', 'paga');
-    } else if (C.ficaram.length <= 1) {
+    } else if (C.ficaram.length <= 1 || this.soUmaEquipe(C.ficaram)) {
       this.finalizarCassinoSemPergunta('sozinho');
     } else {
       // quem ficou vê as alternativas e responde (lendo → respondendo → revelando, como nas outras rodadas)
@@ -3014,12 +3208,13 @@ export class Partida {
       case 'desafiando': return x1.escolhido ? null : [x1.desafiante];
       case 'x1Votando': case 'pistasVotando': return this.votosDuelo.fechado ? null
         : faltam(this.ativos().filter((id) => !this.duplaDoDuelo().includes(id)), this.votosDuelo.palpites);
+      case 'presenteEntregando': case 'presenteDecidindo': return this.quemEscolhePresente ? [this.quemEscolhePresente] : null;
       case 'escolhendoCodigo': return faltam(boom.ids, boom.codigos);
       case 'chutandoBoom': return faltam(this.contra(boom.alvo, boom.ids), boom.atuais);
       case 'impostorEscrevendo': return faltam(I.ids, I.palavras[I.volta - 1]);
-      case 'impostorVotando': return faltam(I.ids, I.votos);
+      case 'impostorVotando': return faltam(this.votantesImpostor(), I.votos);
       case 'qeEscrevendo': return faltam(Q.ids, Q.respostas);
-      case 'qeVotando': return faltam(Q.ids.filter((id) => id !== Q.autores[Q.item]), Q.votos);
+      case 'qeVotando': return faltam(this.contra(Q.autores[Q.item], Q.ids), Q.votos);
       case 'cassinoMinima': case 'cassinoIr': case 'cassinoAposta': case 'cassinoPaga':
         return faltam(this.quemDecideCassino(), C.pendentes);
       case 'respondendo':
@@ -3057,6 +3252,7 @@ export class Partida {
       // quem ia desafiar caiu: a vez passa para o próximo (ele ainda pode duelar se voltar)
       case 'desafiando': this.proximoX1(); this.mudou(); return true;
       case 'x1Votando': case 'pistasVotando': return this.fecharVotosDuelo();
+      case 'presenteEntregando': case 'presenteDecidindo': return this.presenteSozinho();
       case 'escolhendoCodigo': return this.codigosSozinhos();
       case 'chutandoBoom': return this.fecharChutes();
       case 'impostorEscrevendo': return this.fecharEscritaImpostor();
@@ -3108,6 +3304,10 @@ export class Partida {
     if (FASES_VOTO_DUELO.includes(this.fase)) {
       if (this.prazo == null || agora < this.prazo) return false;
       return this.fecharVotosDuelo();
+    }
+    if (this.fase === 'presenteEntregando' || this.fase === 'presenteDecidindo') {
+      if (this.prazo == null || agora < this.prazo) return false;
+      return this.presenteSozinho();
     }
     if (this.fase === 'escolhendoCodigo') {
       if (this.prazo == null || agora < this.prazo) return false;
@@ -3568,6 +3768,11 @@ export class Partida {
           this.iniciarImpostor();
           break;
         }
+        if (this.rodada.tipo === 'presente') {
+          this.perguntaIdx = 0;
+          this.iniciarPresente();
+          break;
+        }
         if (this.rodada.tipo === 'genius') {
           this.perguntaIdx = 0;
           this.iniciarGenius();
@@ -3679,6 +3884,22 @@ export class Partida {
         if (this.resultado?.impostor?.fim) this.fase = 'fimRodada';
         else this.novoJogoImpostor();
         break;
+      case 'presenteEntregando':
+        if (!this.grego?.decisao) return false;
+        // quem ia receber saiu enquanto o presente estava a caminho: vem o próximo
+        if (this.jogadores.get(this.grego.caminho.at(-1))?.saiu) this.novoPresente();
+        else this.esperarEscolhaPresente('presenteDecidindo');
+        break;
+      case 'presenteDecidindo':
+        if (!this.grego?.decisao) return false;
+        if (this.jogadores.get(this.grego.caminho.at(-1))?.saiu) this.novoPresente();
+        else this.fase = 'presenteAbrindo';
+        break;
+      case 'presenteAbrindo':
+        // pulou a revelação: ela acontece agora (os pontos só entram nela)
+        this.revelarPresente();
+        this.novoPresente();
+        break;
       case 'timesSorteio':
         // um time inteiro caiu antes de começar: não tem disputa
         if (this.timeVazio()) this.fecharTimes();
@@ -3737,6 +3958,7 @@ export class Partida {
     this.cassino = null;
     this.ordemCassino = [];
     this.times = null;
+    this.grego = null;
     this.relampago = null;
     this.ativarTodos();
     this.fase = 'aberturaRodada';
@@ -3793,6 +4015,7 @@ export class Partida {
     if (this.fase === 'roubando' && !this.resultado?.roubo?.feito) return { ok: this.roubarSozinho() };
     if (this.fase === 'desafiando' && !this.x1?.escolhido) return { ok: this.desafiarSozinho() };
     if (FASES_VOTO_DUELO.includes(this.fase)) return { ok: this.fecharVotosDuelo() };
+    if (this.quemEscolhePresente) return { ok: this.presenteSozinho() };
     if (this.fase === 'escolhendoCodigo' && !this.todosEscolheramBoom()) return { ok: this.codigosSozinhos() };
     if (this.fase === 'coringa' && !this.coringa?.escolhido) return { ok: this.coringaSozinho() };
     if (this.fase === 'chutandoBoom') return { ok: this.fecharChutes() };
@@ -3961,7 +4184,7 @@ export class Partida {
       desempate: null, pausa: null, volta: null, numeroPergunta: 0,
       apostas: new Map(), sorteado: null, filaBerlinda: [], ultimoSorteado: null, duracao: null,
       duelo: null, ordemDuelo: [], bomba: null, ordemBomba: [], vezBomba: 0,
-      campainha: null, x1: null, boom: null, genius: null, impostor: null, qe: null, cassino: null, ordemCassino: [], times: null, equipes: null, mini: null, coringa: null, relampago: null, relampagoFeito: -1, vivos: null, inicioUltimo: 0, ultimaVitima: null,
+      campainha: null, x1: null, boom: null, genius: null, impostor: null, qe: null, cassino: null, ordemCassino: [], times: null, equipes: null, grego: null, mini: null, coringa: null, relampago: null, relampagoFeito: -1, vivos: null, inicioUltimo: 0, ultimaVitima: null,
     });
     this.mudou();
     return { ok: true };

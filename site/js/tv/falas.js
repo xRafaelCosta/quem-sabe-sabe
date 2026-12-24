@@ -569,6 +569,58 @@ export const FALAS = {
   impostorSemVoto: [
     'Ninguém votou e o impostor escapou! Mil pontos para ele!',
   ],
+  presente: [
+    'Presente de Grego! Um de vocês recebe um presente e só essa pessoa vê o que tem dentro: quinhentos pontos ou uma bomba. Ela é obrigada a passar para alguém. Quem receber escolhe: fica ou passa? Se passar, a terceira pessoa é obrigada a ficar!',
+    'Chegou o Presente de Grego! Pode ter quinhentos pontos, pode ter uma bomba, e só a primeira pessoa sabe. Ela passa para alguém, que decide: ficar ou passar? Quem pegar depois não tem escolha: o presente abre na mão!',
+  ],
+  presenteInicio: [
+    'Chegou o primeiro presente! Quem recebeu, olhe o celular sem mostrar para ninguém e escolha para quem vai!',
+  ],
+  presenteOutro: [
+    'Mais um presente! Para quem será que vai?',
+    'Olha o presente novo chegando! Quem recebeu, escolha para quem vai!',
+    'Outro presente! Será que é bomba?',
+  ],
+  presenteSorteio: [
+    'Demorou! Então eu escolho para quem vai!',
+  ],
+  presenteDecide: [
+    'E agora? Vai ficar com o presente ou vai passar adiante?',
+    'Ficar ou passar? Pensa bem, que pode ser bomba!',
+    'Confia ou não confia? Ficar ou passar!',
+  ],
+  presenteFicou: [
+    'Ficou com o presente! Que coragem!',
+    'Vai ficar! Agora é torcer!',
+  ],
+  presenteDemorou: [
+    'O tempo acabou! Vai ter que ficar com o presente!',
+  ],
+  presentePassou: [
+    'Passou adiante! E quem recebeu agora é obrigado a ficar!',
+    'Não quis saber, e passou! Agora não tem mais escolha!',
+  ],
+  presenteDevolveu: [
+    'Devolveu! Quem mandou vai ter que ficar com o presente!',
+    'Voltou para quem mandou! E agora não dá para escapar!',
+  ],
+  presenteBomba: [
+    'Bum! Era uma bomba!',
+    'Era bomba! Isso é que é presente de grego!',
+    'Explodiu! Esse presente ninguém queria!',
+  ],
+  // a 2ª pessoa devolveu e era bomba
+  presenteVoltou: [
+    'O feitiço virou contra o feiticeiro! A bomba explodiu na mão de quem mandou!',
+  ],
+  presenteEscudo: [
+    'Era bomba, mas o escudo segurou! Não perdeu nada!',
+  ],
+  presentePontos: [
+    'Eram pontos! Que presentão!',
+    'Nada de bomba: o presente era bom!',
+    'Olha só, tinha pontos! Quem ficou, ganhou!',
+  ],
   quemescreveu: [
     'Quem Escreveu? Eu faço uma pergunta pessoal e todo mundo responde escondido no celular. Depois as respostas aparecem sem nome, e a turma tenta adivinhar quem escreveu cada uma. Acertou o autor, leva duzentos e cinquenta! E vale imitar o jeito dos outros!',
     'Hora do Quem Escreveu! Respondam a pergunta no celular, sem ninguém ver. As respostas vão aparecer sem nome, e vocês chutam quem escreveu. Quem enganar a turma também leva pontos!',

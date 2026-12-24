@@ -17,12 +17,14 @@ import { possibilidades } from '../core/codeboom.js';
 import { imagemDaCena } from '../core/cenas.js';
 import { INFO_RELAMPAGO, corTinta, comoRelampago, textoSegundos } from '../core/relampago.js';
 import { COR_GENIUS, corAcesaGenius } from '../core/genius.js';
+import { FASES_PRESENTE } from '../core/presente.js';
 import { TIMES, textosAproveitamento } from '../core/times.js';
 import { faltamParaEquipes, avisoCurtoEquipes } from '../core/equipes.js';
 import { MapaTV } from './mapa-tv.js';
 import { QuadroDesenho } from './quadro-desenho.js';
 import { QuemCaiu, LorotaRevelada, Suspeitos } from './enganar-tv.js';
 import { TelaEquipes, PlacarEquipes, RankingEquipes, TelaRouboEquipes, PodioEquipes } from './equipes-tv.js';
+import { TelaPresente } from './presente-tv.js';
 import { abrirSala } from '../rede/sala.js';
 import { carregarBanco, lerHistorico, gravarHistorico, marcarUsadas, juntarVistas } from './banco.js';
 import { criarRoteiro } from './roteiro.js';
@@ -103,7 +105,7 @@ function Cenario({ q }) {
 const CENOGRAFIA_DE = {
   campainha: 'multipla', antesdepois: 'raciocinio', ultimo: 'desempate', ladrao: 'aposta',
   emoji: 'pistas', fuja: 'pensou', ditado: 'multipla', provavel: 'berlinda',
-  lorota: 'pistas', ondefica: 'raciocinio', rabisco: 'pensou', fotos: 'raciocinio', x1: 'desempate', codeboom: 'raciocinio', genius: 'raciocinio', jogodamemoria: 'raciocinio', impostor: 'pistas', quemescreveu: 'pistas', cassino: 'aposta', times: 'multipla', equipes: 'multipla',
+  lorota: 'pistas', ondefica: 'raciocinio', rabisco: 'pensou', fotos: 'raciocinio', x1: 'desempate', codeboom: 'raciocinio', genius: 'raciocinio', jogodamemoria: 'raciocinio', impostor: 'pistas', presente: 'pistas', quemescreveu: 'pistas', cassino: 'aposta', times: 'multipla', equipes: 'multipla',
   relampago: 'vf',
 };
 
@@ -186,12 +188,13 @@ function plano() {
   switch (partida.fase) {
     case 'aberturaRodada': return 'abertura';
     case 'apostando': case 'lendo': case 'cassinoMinima': case 'cassinoIr': case 'cassinoAposta': case 'cassinoPaga': return 'leitura';
-    case 'respondendo': case 'roubando': case 'desafiando': case 'x1Votando': case 'pistasVotando': case 'coringa': case 'escolhendoCodigo': case 'chutandoBoom': case 'relampago': case 'geniusJogando': case 'impostorEscrevendo': case 'impostorVotando': case 'qeEscrevendo': case 'qeVotando': return 'resposta';
+    case 'respondendo': case 'roubando': case 'desafiando': case 'x1Votando': case 'pistasVotando': case 'presenteEntregando': case 'presenteDecidindo': case 'coringa': case 'escolhendoCodigo': case 'chutandoBoom': case 'relampago': case 'geniusJogando': case 'impostorEscrevendo': case 'impostorVotando': case 'qeEscrevendo': case 'qeVotando': return 'resposta';
     case 'impostorMostrando': case 'qeVazio': case 'timesSorteio': case 'equipesSorteio': case 'equipesNome': return 'leitura';
     case 'equipesProntas': return 'revela';
     case 'timesResultado': return partida.times?.revelado ? 'revela' : 'suspense';
     case 'qeRevelando': return partida.qe?.revelado ? 'revela' : 'suspense';
     case 'impostorResultado': return partida.impostor?.revelado ? 'revela' : 'suspense';
+    case 'presenteAbrindo': return partida.grego?.revelado ? 'revela' : 'suspense';
     case 'revelandoBoom': case 'boomFinal': case 'geniusResultado': return 'revela';
     case 'revelando': return c.detalhe ? 'revela' : 'suspense';
     case 'ranking': case 'fimRodada': return 'placar';
@@ -207,7 +210,8 @@ function Topo({ q }) {
   const mostrarRodada = r && !['lobby', 'podio'].includes(partida.fase) && q !== 'equipes';
   // "Pergunta 2 de 5" fica aqui em cima: a linha de baixo é do placar ao vivo
   const naPergunta = ['apostando', 'pistasVotando', 'lendo', 'respondendo', 'revelando', 'cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(partida.fase) && !partida.desempate && r;
-  const numeroPergunta = naPergunta ? `${partida.bomba ? 'Balão' : 'Pergunta'} ${partida.perguntaIdx + 1} de ${r.perguntas.length}` : null;
+  const numeroPergunta = partida.modo === 'presente' && partida.grego && FASES_PRESENTE.includes(partida.fase) ? `Presente ${partida.grego.n} de ${partida.totalPresentes}`
+    : naPergunta ? `${partida.bomba ? 'Balão' : 'Pergunta'} ${partida.perguntaIdx + 1} de ${r.perguntas.length}` : null;
   return html`<header class="topo">
     <${Logo} classe="pequeno" />
     <div class="topo-meio">
@@ -309,7 +313,7 @@ function AberturaRodada() {
 // ------------------------------------------------------------ pergunta
 
 function Cronometro() {
-  if (!['equipesNome', 'respondendo', 'apostando', 'roubando', 'desafiando', ...FASES_VOTO_DUELO, 'coringa', 'escolhendoCodigo', 'chutandoBoom', 'cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(partida.fase) || partida.prazo == null) return html`<div class="cronometro parado"></div>`;
+  if (!['equipesNome', 'respondendo', 'apostando', 'roubando', 'desafiando', ...FASES_VOTO_DUELO, 'presenteEntregando', 'presenteDecidindo', 'coringa', 'escolhendoCodigo', 'chutandoBoom', 'cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(partida.fase) || partida.prazo == null) return html`<div class="cronometro parado"></div>`;
   const agora = partida.pausa ? partida.pausa.inicio : Date.now();
   const resta = Math.max(0, partida.prazo - agora);
   const seg = Math.ceil(resta / 1000);
@@ -2036,6 +2040,8 @@ function Tela() {
       return html`<${TelaImpostor} key=${`impostor-${partida.rodadaIdx}`} />`;
     case 'qeEscrevendo': case 'qeVotando': case 'qeRevelando': case 'qeVazio':
       return html`<${TelaQE} key=${`qe-${partida.rodadaIdx}`} />`;
+    case 'presenteEntregando': case 'presenteDecidindo': case 'presenteAbrindo':
+      return html`<${TelaPresente} key=${`presente-${partida.rodadaIdx}-${partida.grego?.n}`} partida=${partida} relogio=${html`<${Cronometro} />`} />`;
     case 'timesSorteio': case 'timesResultado': return html`<${TelaTimes} key=${`times-${partida.rodadaIdx}-${partida.fase}`} />`;
     case 'desafiando': return html`<${TelaDesafio} key=${`x1-${partida.x1?.usados.length}`} />`;
     case 'x1Votando': return html`<${TelaVotoDuelo} key=${`x1v-${partida.x1?.usados.length}`} />`;
@@ -2295,6 +2301,7 @@ function tratarAcao(id, m) {
     case 'codigoBoom': partida.definirCodigo(id, m.codigo); break;
     case 'genius': partida.responderGenius(id, m.toques, agora); break;
     case 'impostor': partida.responderImpostor(id, m.valor); break;
+    case 'presente': partida.responderPresente(id, m.valor); break;
     case 'quemescreveu': partida.responderQE(id, m.valor); break;
     case 'cassino': partida.decidirCassino(id, m.valor); break;
     case 'sortearTimes': partida.sortearTimes(id); break;

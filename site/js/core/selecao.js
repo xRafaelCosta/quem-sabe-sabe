@@ -304,6 +304,10 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
     if (r.tipo === 'genius') {
       return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: idx === config.rodadas.length - 1, voltas: r.perguntas, perguntas: [{ id: `genius-${idx + 1}`, tipo: 'genius' }] };
     }
+    // Presente de Grego: sem perguntas; cada um começa com um presente uma vez
+    if (r.tipo === 'presente') {
+      return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: idx === config.rodadas.length - 1, perguntas: [{ id: `presente-${idx + 1}`, tipo: 'presente' }] };
+    }
     // Jogo do Impostor: sem perguntas; cada "jogo" é um par tema → palavra do banco de palavras
     if (r.tipo === 'impostor') {
       const jogos = escolherParesImpostor(n, historico, usadasAgora, rng)
@@ -375,7 +379,7 @@ export const CHANCE_PRIMEIRO_LEVA = 0.5;
 export const MINI_MULTIPLA = ['primeiroLeva', 'sumindo', 'relampago', 'cegas', 'equipes', 'derruba', 'coringa', 'escudo', 'dueloSurpresa'];
 
 /** Rodadas em que alguém pode perder pontos (o Escudo só serve antes de uma delas). */
-const RODADAS_COM_PERDA = new Set(['campainha', 'bomba', 'ladrao', 'aposta']);
+const RODADAS_COM_PERDA = new Set(['campainha', 'bomba', 'ladrao', 'aposta', 'presente']);
 
 export const temMiniGame = (q) => MINI_MULTIPLA.some((m) => q[m]);
 

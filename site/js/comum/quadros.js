@@ -133,6 +133,11 @@ export const QUADROS = {
     slogan: 'Todo mundo sabe a palavra... menos um. Descubra o impostor!',
     cores: ['#1d0a2f', '#e63946', '#ffd23f'], musica: 'misterio', cenario: 'pistas',
   },
+  presente: {
+    nome: 'Presente de Grego', linhas: ['Presente', 'de Grego'], icone: 'presente',
+    slogan: 'Bomba ou pontos? Só quem manda o presente sabe!',
+    cores: ['#3d0a2e', '#ff2e63', '#ffd23f'], musica: 'misterio', cenario: 'pistas',
+  },
   quemescreveu: {
     nome: 'Quem Escreveu?', linhas: ['Quem', 'Escreveu?'], icone: 'balaoescrita',
     slogan: 'Todos respondem escondido. Quem escreveu cada resposta?',
@@ -265,6 +270,9 @@ const ICONES = {
   espiao: html`<svg viewBox="0 0 100 100"><path d="M26 56 C24 30 34 14 50 14 C66 14 76 30 74 56 Z" /><rect x="26" y="44" width="48" height="8" fill="#fff" opacity=".4" />
     <ellipse cx="50" cy="58" rx="44" ry="9" /><path d="M20 70 H80 C80 88 66 98 50 98 C34 98 20 88 20 70 Z" opacity=".85" />
     <rect x="28" y="73" width="44" height="12" rx="6" fill="#fff" /><circle cx="39" cy="79" r="4" /><circle cx="61" cy="79" r="4" /></svg>`,
+  presente: html`<svg viewBox="0 0 100 100"><path d="M50 30 C30 30 18 22 22 12 C27 3 41 10 50 26 C59 10 73 3 78 12 C82 22 70 30 50 30 Z" fill="none" stroke="currentColor" stroke-width="8" stroke-linejoin="round" />
+    <rect x="6" y="30" width="88" height="20" rx="5" /><rect x="13" y="54" width="74" height="42" rx="5" />
+    <path d="M44 30 H56 V50 H44 Z M44 54 H56 V96 H44 Z" fill="#fff" opacity=".9" /></svg>`,
   balaoescrita: html`<svg viewBox="0 0 100 100"><path d="M10 12 H90 A6 6 0 0 1 96 18 V66 A6 6 0 0 1 90 72 H46 L24 92 V72 H10 A6 6 0 0 1 4 66 V18 A6 6 0 0 1 10 12 Z" />
     <path d="M20 32 H80 M20 46 H64" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".85" />
     <text x="76" y="62" text-anchor="middle" font-size="26" font-weight="900" fill="#fff">?</text></svg>`,

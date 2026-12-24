@@ -110,6 +110,14 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     }
   }
 
+  /** Presente de Grego: dá para escolher já durante a fala; o relógio só corre depois dela. */
+  async function escolhaDoPresente(t, f) {
+    const P = partida.grego;
+    await falar(t, f, { enquanto: () => !P.decisao });
+    partida.abrirPresente(Date.now());
+    await contarAte(t, () => P.decisao);
+  }
+
   /** Vem pro X1 e Três Pistas: a turma vota, os votos aparecem e o duelo começa. */
   async function votacaoDoDuelo(t, aviso, { anunciarFim = true } = {}) {
     descobrir();
@@ -1276,6 +1284,62 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       partida.avancar();
     },
 
+    // Presente de Grego: a 1ª pessoa viu o que tem dentro e escolhe para quem vai (o Zé não entrega nada)
+    async presenteEntregando(t) {
+      descobrir();
+      const P = partida.grego;
+      som.musica('misterio');
+      mudarCena({ detalhe: false, humor: 'piscando' });
+      if (!P.decisao) {
+        som.efeito('zap');
+        await escolhaDoPresente(t, fala(P.n === 1 ? 'presenteInicio' : 'presenteOutro'));
+      }
+      som.efeito('whoosh');
+      mudarCena({ detalhe: true, humor: 'zoando' });
+      await esperar(t, 900);
+      if (P.automatico) await falar(t, fala('presenteSorteio'));
+      partida.avancar();
+    },
+
+    // a 2ª pessoa não sabe o que tem dentro: fica ou passa
+    async presenteDecidindo(t) {
+      descobrir();
+      const P = partida.grego;
+      som.musica('coracao');
+      mudarCena({ detalhe: false, humor: 'suspense' });
+      if (!P.decisao) await escolhaDoPresente(t, fala('presenteDecide'));
+      som.musica(null);
+      const [primeiro, , terceiro] = P.caminho;
+      if (terceiro) som.efeito('whoosh');
+      else som.efeito('zap');
+      mudarCena({ detalhe: true, humor: terceiro ? 'zoando' : 'surpresa', flash: cena.flash + 1 });
+      await esperar(t, 700);
+      await falar(t, fala(P.automatico ? 'presenteDemorou' : !terceiro ? 'presenteFicou' : terceiro === primeiro ? 'presenteDevolveu' : 'presentePassou'));
+      partida.avancar();
+    },
+
+    // o suspense e, só depois, o que tinha dentro e os pontos
+    async presenteAbrindo(t) {
+      descobrir();
+      const P = partida.grego;
+      som.musica(null);
+      if (!P.revelado) {
+        som.efeito('rufar');
+        mudarCena({ detalhe: false, humor: 'suspense' });
+        await esperar(t, 1900);
+        partida.revelarPresente();
+      }
+      const r = partida.resultado.presente;
+      const [primeiro] = P.caminho;
+      som.efeito(!r.bomba ? 'vitoria' : r.escudo ? 'revela' : 'estouro');
+      mudarCena({ detalhe: true, humor: !r.bomba ? 'comemorando' : r.escudo ? 'surpresa' : 'zoando', flash: cena.flash + 1 });
+      await esperar(t, 900);
+      await falar(t, fala(!r.bomba ? 'presentePontos' : r.escudo ? 'presenteEscudo' : r.dono === primeiro ? 'presenteVoltou' : 'presenteBomba'));
+      await esperar(t, 1900);
+      if (partida.totalPresentes <= P.n) await cobrir(t, 'corte', quadroDaTela(partida));
+      partida.avancar();
+    },
+
     // Cassino: quatro passos antes da pergunta (o motor cuida do relógio de cada um)
     cassinoMinima: (t) => CASSINO.passo(t),
     cassinoIr: (t) => CASSINO.passo(t),
@@ -1530,8 +1594,9 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
   function verificar() {
     // no Quem Escreveu? a mesma fase repete para cada resposta (votação e revelação); no X1 e no Code
     // BOOM um desafio (ou um alvo) pode vir logo depois do outro, quando a pessoa da vez sai da partida
-    const { qe, x1, boom } = partida;
-    const c = [partida.fase, partida.rodadaIdx, partida.numeroPergunta, qe?.item, x1?.vez, boom?.turno, boom?.alvo].join('|');
+    // (no Presente de Grego, um presente novo)
+    const { qe, x1, boom, grego } = partida;
+    const c = [partida.fase, partida.rodadaIdx, partida.numeroPergunta, qe?.item, x1?.vez, boom?.turno, boom?.alvo, grego?.n].join('|');
     if (c === chave) return;
     chave = c;
     token += 1;

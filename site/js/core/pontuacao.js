@@ -69,6 +69,8 @@ export const PONTOS = {
   // Quem Escreveu?: quem adivinha o autor de uma resposta; o autor, por cada um que chutou outra pessoa
   quemEscreveuAcerto: 250,
   quemEscreveuEnganou: 150,
+  // Presente de Grego: quem fica com o presente ganha (pontos) ou perde (bomba) sempre isto
+  presente: 500,
   // Mini-games relâmpago entre as rodadas: quem ganhar (empate: todos os empatados)
   miniRelampago: 250,
 };
