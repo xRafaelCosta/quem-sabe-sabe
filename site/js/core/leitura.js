@@ -53,6 +53,11 @@ export function formatarNumero(n) {
   return Number(n).toLocaleString('pt-BR', { maximumFractionDigits: 2 });
 }
 
+/** O número como a pergunta pede: ano não leva ponto ("Em que ano…?" mostra 1969, e não 1.969). */
+export function numeroDaPergunta(q, n) {
+  return /\bque ano\b/i.test(q?.enunciado ?? '') ? String(n) : formatarNumero(n);
+}
+
 export function textoResposta(q) {
   switch (q.tipo) {
     case 'multipla': case 'logica': case 'memoria': case 'ditado': case 'cena': return q.alternativas[q.correta];
@@ -65,7 +70,7 @@ export function textoResposta(q) {
     case 'pensou': return q.grupos?.[0]?.[0] ?? '';
     case 'antesdepois': return q.opcoes[q.correta];
     case 'ordenar': return q.itens.join(', ');
-    default: return `${formatarNumero(q.resposta)}${q.unidade ? ` ${q.unidade}` : ''}`;
+    default: return `${numeroDaPergunta(q, q.resposta)}${q.unidade ? ` ${q.unidade}` : ''}`;
   }
 }
 
@@ -100,7 +105,7 @@ export function textoValor(q, valor) {
     case 'local': return valor.km != null ? `${formatarNumero(valor.km)} km` : '';
     case 'antesdepois': return q.opcoes[valor] ?? '';
     case 'ordenar': return valor.map((i) => q.itens[i]).join(', ');
-    default: return `${formatarNumero(valor)}${q.unidade ? ` ${q.unidade}` : ''}`;
+    default: return `${numeroDaPergunta(q, valor)}${q.unidade ? ` ${q.unidade}` : ''}`;
   }
 }
 

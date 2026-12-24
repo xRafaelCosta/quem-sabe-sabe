@@ -1,7 +1,7 @@
 // O que cada celular precisa mostrar. A TV manda isto a cada mudança; o celular
 // só desenha. Nunca inclui a resposta certa antes da revelação.
 import { possibilidades } from './codeboom.js';
-import { textoResposta, textoValor, formatarNumero, textoAnos, mascaraPalavra, dicaLetras } from './leitura.js';
+import { textoResposta, textoValor, numeroDaPergunta, textoAnos, mascaraPalavra, dicaLetras } from './leitura.js';
 import { CATEGORIAS, TEMAS } from './conteudo.js';
 import { CHANCES_EMOJI } from './config.js';
 import { corTinta, textoSegundos } from './relampago.js';
@@ -363,7 +363,7 @@ export function vistaCelular(p, id, agora = 0) {
     v.resultado = {
       ...meu,
       certo: pensou ? (p.resultado.grupos?.[0]?.rotulo ?? '')
-        : rb ? (rb.pergunta ? `${formatarNumero(rb.pergunta.resposta)}${rb.pergunta.unidade ? ` ${rb.pergunta.unidade}` : ''}` : '')
+        : rb ? (rb.pergunta ? `${numeroDaPergunta(rb.pergunta, rb.pergunta.resposta)}${rb.pergunta.unidade ? ` ${rb.pergunta.unidade}` : ''}` : '')
           : q.imagem ? `${q.lugar} (${q.onde})` : textoResposta(q),
       minha: meu.respondeu && !meu.apostador && !meu.palpiteiro
         ? (q.tipo === 'provavel' ? p.jogador(meu.valor)?.nome ?? ''

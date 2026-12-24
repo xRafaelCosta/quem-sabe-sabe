@@ -167,3 +167,37 @@ suspeitos, com quem votou em cada um (`Suspeitos` em `tv/enganar-tv.js`, `Suspei
 `celular/enganar.js`). Ele escolheu, por cartão, a versão com os votos e as palavras de cada suspeito, e
 aprovou tudo para sair junto com os itens 10 e 11 e com as correções dos mini-games.
 Ao criar uma rodada nova: dar a ela um formato em `quadroDaRevelacao` (core/vista.js) para a resposta acender no lugar.
+
+## 13. Mais perguntas em todos os jogos e sete temas novos
+
+Pedido pelo Rafa em 24/12/2026: "adicionar mais perguntas a todos os jogos" e "novos temas que não estão na lista".
+Feito, esperando a aprovação dele para publicar. O banco foi de 15.860 para 18.055 perguntas; com o Quem Escreveu? e o
+Impostor são 2.575 itens novos. A última coluna é de quantas rodadas seguidas do mesmo jogo, com 6 pessoas na mesma TV,
+saem antes de alguma pergunta voltar.
+
+| jogo | quantidade | rodadas sem repetir |
+|---|---|---|
+| Múltipla escolha (e X1, Cassino, Escada, Time contra Time) | 5.986 para 6.515 | mais de 900 |
+| Verdadeiro ou Falso | 3.375 para 3.654 | 338 para 366 |
+| Quem ou o Que Sou Eu? (pistas) | 780 para 908 | 131 para 152 |
+| Raciocínio (lógica, ordenar e estimativa) | 1.189 para 1.356 | 215 para 242 |
+| Antes ou Depois (linhas do tempo) | 262 para 300 | 27 para 31 |
+| Balão-Bomba | 433 para 527 | 68 para 85 |
+| Complete o Ditado | 304 para 356 | 61 para 72 |
+| Pensou Igual | 348 para 413 | 70 para 83 |
+| Emojinário | 403 para 500 | 81 para 101 |
+| Fuja da Maioria | 360 para 458 | 73 para 92 |
+| Quem é Mais Provável? | 360 para 460 | 73 para 93 |
+| Lorota | 300 para 357 | 76 para 90 |
+| Onde Fica? | 378 para 492 | 76 para 99 |
+| Rabisco | 467 para 627 | 78 para 105 |
+| Quem Escreveu? | 255 para 320 | 128 para 161 |
+| Impostor | 290 para 605 palavras | 145 para 302 |
+| Jogo da Memória | 701 para 956 perguntas, 65 para 83 imagens | igual (12) para as fotos; os desenhos demoram mais |
+
+Temas novos (escolha nossa, avisada ao Rafa): Novelas e TV brasileira, Festas e tradições, Carros e motos, Marcas e
+empresas, Anos 80, 90 e 2000, Livros e arte, Mitologia. Com 18 temas, os Ajustes ganharam o botão "Desmarcar todos".
+
+- Desenhos novos: escola, oficina, circo, selva, aeroporto e show (`ferramentas/cenas/cenas-lugares.mjs`), 3 versões cada.
+- "Onde Fica Isso?" (fotos) não cresceu: o ambiente da nuvem não alcança o Wikimedia, de onde vêm as fotos livres.
+- Fontes e programas de montagem ficam na pasta do projeto (`mais-perguntas-2`). Depois de gravar a voz, a ordem não muda.

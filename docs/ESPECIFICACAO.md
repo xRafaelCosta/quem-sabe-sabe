@@ -200,12 +200,15 @@ No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game
 
 - **Banco pronto** com ~**3.000 perguntas**, público **adulto**, pt-BR, conferidas
   (conferência cruzada das respostas). Cresce em lotes quando o Rafael pedir.
-- **11 temas** para escolher (18/12/2026, juntando os parecidos): Conhecimentos gerais;
+- **18 temas** para escolher (11 em 18/12/2026, juntando os parecidos, e mais 7 em 24/12/2026): Conhecimentos gerais;
   Brasil, mundo e história (com folclore); Filmes, séries, desenhos e animes (cultura pop,
   infantil, cultura geek e a categoria própria de animes);
   Música; Videogames e jogos de mesa (tabuleiro, cartas, dominó); Esportes (com fitness); Comida e bebida; Ciência e tecnologia (com
-  corpo humano); Animais e natureza; Língua portuguesa; Bíblia. As categorias do banco
+  corpo humano); Animais e natureza; Língua portuguesa; Bíblia. Os 7 de 24/12: Novelas e TV brasileira; Festas e
+  tradições; Carros e motos; Marcas e empresas; Anos 80, 90 e 2000; Livros e arte; Mitologia. As categorias do banco
   continuam as de antes; cada uma pertence a um tema (`TEMA_DA_CATEGORIA` em `conteudo.js`).
+- Nos Ajustes da partida, **Desmarcar todos** limpa os temas só na tela do celular: a partida continua com todos até o
+  primeiro toque, que deixa só o tema tocado. Fechar sem tocar em nenhum não muda nada.
 - Cada pergunta tem tipo, categoria, dificuldade, resposta e, quando cabe, sinônimos.
 
 ## 7. Apresentador — Zé Holofote
@@ -432,7 +435,7 @@ padrão 12; "até N voltas").
   partidas prontas só entra com 4+; na configuração personalizada aparece desabilitado ("precisa de
   4 jogadores") e, se a sala tiver menos gente ao iniciar, a rodada sai (ou a TV a pula se for a única,
   ou se restarem menos de 3 conectados). Não existe na partida Rápida (`DEMORADAS`). Vale dobro se for a última.
-- **Palavras**: `dados/impostor.js` (`BANCO_IMPOSTOR` por tema → 290 pares tema/palavra, família, sem
+- **Palavras**: `dados/impostor.js` (`BANCO_IMPOSTOR` por tema → 605 pares tema/palavra em 36 temas, família, sem
   repetir palavra). O sorteio (`escolherParesImpostor` em `core/selecao.js`) não repete palavra na
   partida, evita as já vistas (histórico `im-<palavra>`) e varia os temas.
 - **Fases**: `impostorEscrevendo` (volta 1) → `impostorMostrando` → `impostorEscrevendo` (volta 2, a da
