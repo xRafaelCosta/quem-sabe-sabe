@@ -6,11 +6,12 @@
 // fase por baixo e a fase nova "descobre". Tipo 'quadro' abre um quadro novo (rodada,
 // desempate, pódio); tipo 'corte' é a passagem rápida entre telas do mesmo quadro.
 import * as som from './som.js';
-import { fala, comentarioResultado, falaDicaEmoji } from './falas.js';
+import { fala as falaDoGrupo, FALAS_EM_EQUIPES, comentarioResultado, falaDicaEmoji } from './falas.js';
 import { temAudio, chaveAudio, textoLeitura, textoPista, textoRevelacao, textoRevelacaoPensou, formatarNumero } from '../core/leitura.js';
 import { PONTOS } from '../core/pontuacao.js';
 import { passoGenius } from '../core/genius.js';
 import { timeNaFrente } from '../core/times.js';
+import { equipeNaFrente } from '../core/equipes.js';
 import { FATORES_TEMPO, TEMPO_CEGAS, TEMPO_IMAGEM } from '../core/config.js';
 import { CATEGORIAS } from '../core/conteudo.js';
 import { ESCALA_LOCAL } from '../core/mapa.js';
@@ -62,6 +63,9 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
   let timerVinheta = null;
   let trocando = false;
 
+  /** A fala do grupo; no modo Equipes, a versão que fala das equipes (quando existe). */
+  const fala = (grupo) => falaDoGrupo((partida.equipes && FALAS_EM_EQUIPES[grupo]) || grupo);
+
   const mudarCena = (m) => { Object.assign(cena, m); aoCena(); };
   const vivo = (t) => { if (t !== token) throw new Cancelado(); };
   const dormir = (ms) => new Promise((r) => { setTimeout(r, ms); });
@@ -87,6 +91,22 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
         som.efeito('tic');
       }
       await esperar(t, PASSO);
+    }
+  }
+
+  /** Times ou equipes sorteados na tela: tempo de se achar e, para quem dirige, de sortear de novo. */
+  async function sorteioNaTela(t, numero, falas) {
+    let sorteio = 0;
+    let restante = 0;
+    while (sorteio !== numero() || restante > 0) {
+      if (sorteio !== numero()) {
+        if (sorteio) { som.efeito('whoosh'); mudarCena({ humor: 'surpresa', flash: cena.flash + 1 }); }
+        falarSolto(t, fala(sorteio ? falas.outra : falas.primeira), 3000);
+        sorteio = numero();
+        restante = 9000;
+      }
+      await esperar(t, PASSO);
+      if (!partida.pausa) restante -= PASSO;
     }
   }
 
@@ -255,6 +275,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
   /** Troca a coroa de dono (voando de um para o outro). Devolve true se houve virada. */
   function atualizarLider() {
     if (partida.placarSecreto) return false; // última rodada: a coroa some e ninguém anuncia virada
+    if (partida.equipes) return atualizarEquipeNaFrente();
     const novo = liderDoPalco();
     if (novo === cena.lider) return false;
     const antes = cena.lider;
@@ -263,6 +284,16 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
     som.efeito('virada');
     setTimeout(() => { if (cena.coroaVoo?.para === novo) mudarCena({ coroaVoo: null }); }, 1500);
     return true;
+  }
+
+  /** Modo Equipes: a frente é de uma equipe (no empate, continua valendo quem estava na frente). */
+  function atualizarEquipeNaFrente() {
+    const frente = equipeNaFrente(partida.equipes.pontos);
+    if (frente == null || cena.lider === `equipe-${frente}`) return false;
+    const virou = Boolean(cena.lider);
+    mudarCena({ lider: `equipe-${frente}` });
+    if (virou) som.efeito('virada');
+    return virou;
   }
 
   /** Sequência de acertos: acende o fogo em 3, 5 e 7 seguidas; apaga quando erra. */
@@ -537,6 +568,47 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ bolha: null, detalhe: false, humor: 'feliz', podioPasso: 0 });
       await esperar(t, 1200);
       await falar(t, fala('boasVindas'));
+    },
+
+    // Modo Equipes: as duas equipes na tela, com tempo de quem dirige sortear de novo
+    async equipesSorteio(t) {
+      som.musica(null);
+      mudarCena({ bolha: null, animarRanking: false, humor: 'comemorando' });
+      await apresentarQuadro(t, 'equipes');
+      som.musica(musicaDoQuadro());
+      await sorteioNaTela(t, () => partida.equipes.sorteio, { primeira: 'equipesSorteio', outra: 'equipesDeNovo' });
+      await cobrir(t, 'corte', 'equipes');
+      partida.avancar();
+    },
+
+    // Modo Equipes: o líder sorteado de cada lado escreve o nome da equipe
+    async equipesNome(t) {
+      descobrir();
+      som.musica('misterio');
+      som.efeito('zap');
+      mudarCena({ bolha: null, humor: 'piscando', flash: cena.flash + 1 });
+      partida.abrirNomes(Date.now());
+      falarSolto(t, fala('equipesNome'), 3000);
+      let escritos = 0;
+      await contarAte(t, () => {
+        const n = partida.equipes.nomes.filter(Boolean).length;
+        if (n > escritos) som.efeito('sino');
+        escritos = n;
+        return false; // quem fecha é o motor (os dois nomes, o relógio ou quem dirige)
+      });
+    },
+
+    // Modo Equipes: os dois nomes frente a frente, e o jogo começa
+    async equipesProntas(t) {
+      descobrir();
+      som.musica(null);
+      som.efeito('vitoria');
+      mudarCena({ bolha: null, humor: 'comemorando', flash: cena.flash + 1 });
+      await esperar(t, 900);
+      await falar(t, fala('equipesProntas'));
+      await esperar(t, 2200);
+      await cobrir(t, 'quadro', partida.rodada.tipo);
+      partida.avancar();
     },
 
     async aberturaRodada(t) {
@@ -923,6 +995,12 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ detalhe: false, humor: 'piscando' });
       partida.abrirRoubo(Date.now());
       let aviso = null;
+      if (partida.equipes && !partida.resultado.roubo.feito) {
+        // em equipes ninguém escolhe: os pontos saem da equipe rival
+        await falar(t, fala('rouboEscolha'));
+        await esperar(t, 600);
+        partida.roubarSozinho();
+      }
       if (!partida.resultado.roubo.feito) {
         aviso = falar(t, fala('rouboEscolha')).catch(() => {});
         let tic = null;
@@ -1034,18 +1112,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       som.musica(musicaDoQuadro());
       som.efeito('zap');
       mudarCena({ bolha: null, detalhe: false, humor: 'piscando', flash: cena.flash + 1 });
-      let sorteio = 0;
-      let restante = 0;
-      while (sorteio !== partida.times.sorteio || restante > 0) {
-        if (sorteio !== partida.times.sorteio) {
-          if (sorteio) { som.efeito('whoosh'); mudarCena({ humor: 'surpresa', flash: cena.flash + 1 }); }
-          falarSolto(t, fala(sorteio ? 'timesDeNovo' : 'timesSorteio'), 3000);
-          sorteio = partida.times.sorteio;
-          restante = 9000; // tempo de se achar na tela (e de pedir outro sorteio)
-        }
-        await esperar(t, PASSO);
-        if (!partida.pausa) restante -= PASSO;
-      }
+      await sorteioNaTela(t, () => partida.times.sorteio, { primeira: 'timesSorteio', outra: 'timesDeNovo' });
       som.musica(null);
       await cobrir(t, 'corte', quadroDaTela(partida));
       partida.avancar();
@@ -1331,10 +1398,10 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ animarRanking: false, humor: 'feliz' });
       await esperar(t, 700);
       mudarCena({ animarRanking: true });
-      const rk = partida.ranking();
+      const topo = partida.equipes ? partida.equipes.pontos : partida.ranking().slice(0, 2).map((j) => j.pontos);
       let comentario = null;
       if (partida.placarSecreto) comentario = null; // nada de "empate no topo" nem "novo líder"
-      else if (rk.length > 1 && rk[0].pontos === rk[1].pontos && rk[0].pontos > 0) {
+      else if (topo.length > 1 && topo[0] === topo[1] && topo[0] > 0) {
         comentario = fala('empateTopo');
         mudarCena({ humor: 'suspense' });
       } else if (atualizarLider()) {
@@ -1420,7 +1487,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       aoPodio();
       await apresentarQuadro(t, 'podio');
       await esperar(t, 900);
-      const n = partida.ranking().length;
+      const n = partida.equipes ? 2 : partida.ranking().length;
       if (n >= 3) {
         som.efeito('degrau');
         mudarCena({ podioPasso: 1 });
@@ -1437,7 +1504,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       som.musica('podio');
       mudarCena({ podioPasso: 3, humor: 'comemorando', flash: cena.flash + 1 });
       await esperar(t, 2600);
-      await falar(t, fala('podio'));
+      await falar(t, fala(partida.equipes && partida.equipesEmpatadas ? 'podioEmpate' : 'podio'));
       mudarCena({ humor: 'piscando' });
     },
   };

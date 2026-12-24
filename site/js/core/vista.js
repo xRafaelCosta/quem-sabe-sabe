@@ -558,6 +558,8 @@ export function vistaEquipes(p, id, agora) {
   const pessoa = (x) => (p.jogador(x) ? { nome: p.jogador(x).nome, personagem: p.jogador(x).personagem, eu: x === id, fora: !p.jogador(x).conectado } : null);
   const v = {
     minha,
+    // chegou no meio: com as equipes iguais, só entra junto com mais uma pessoa
+    espera: minha != null ? null : p.esperandoEquipe().length < 2 && p.membros(0).length === p.membros(1).length ? 'par' : 'rodada',
     sorteio: E.sorteio,
     times: [0, 1].map((lado) => ({
       cor: TIMES[lado].nome,
@@ -930,6 +932,7 @@ export function vistaBoom(p, id, agora) {
     maxTurnos: b.maxTurnos,
     alvo: b.alvo ? pessoa(b.alvo) : null,
     souAlvo: b.alvo === id,
+    daMinhaEquipe: Boolean(p.equipes && b.alvo && p.ladoDe(b.alvo) === p.ladoDe(id)),
     possoChutar: chutadores.includes(id) && !b.atuais[id] && p.prazo != null,
     meuChute: b.atuais[id] ?? null,
     chutaram: chutadores.filter((i) => b.atuais[i]).length,

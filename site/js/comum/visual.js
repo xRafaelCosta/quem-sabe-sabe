@@ -137,6 +137,15 @@ export function ordinal(n) {
   return `${n}º`;
 }
 
+/** Modo Equipes: as regras que mudam (ninguém joga contra a própria equipe). */
+export const COMO_JOGAR_EQUIPES = {
+  pistas: 'Duelo de dois por pergunta, um de cada equipe. A 1ª pista é de um: errou, a 2ª vai para o outro, e a 3ª volta. Quem acerta com menos pistas ganha mais. Antes de cada duelo, quem está de fora vota em quem vai ganhar: acertou, +250 para a sua equipe.',
+  ladrao: 'Múltipla escolha valendo pontos. Quem acertar mais rápido rouba 250 pontos da equipe rival.',
+  codeboom: 'Cada um esconde no celular um código de 2 números (0 a 9, pode repetir). Em cada turno, cada um vira alvo e só a equipe rival chuta o código inteiro, todos ao mesmo tempo: verde é número certo na posição, vermelho é errado. Descobriu? O alvo é destruído e a sua equipe leva +250. Destruído continua chutando. Quem sobrar com o código inteiro leva +750. Acaba quando só sobrarem códigos de uma equipe.',
+  x1: 'Cada um chama no celular alguém da equipe rival que ainda não duelou. Só a dupla responde: quem acertar primeiro marca o ponto. Quem fizer 2 leva o X1 e +500 para a equipe. Se os dois errarem duas perguntas seguidas, o duelo acaba. Antes de cada duelo, quem está de fora vota em quem vai ganhar: acertou, +250.',
+  berlinda: 'Cada pessoa vai para a berlinda e responde sozinha. Só a equipe rival aposta se ela vai acertar ou errar: quem adivinhar ganha 500, e ela ganha 500 se acertar.',
+};
+
 export const COMO_JOGAR = {
   multipla: 'Leia a pergunta na TV e toque a letra certa no celular. Acertou, +500, e quem responde rápido ganha um bônus (até +250).',
   pistas: 'Duelo de dois por pergunta. A 1ª pista é de um: errou, a 2ª vai para o outro, e a 3ª volta. Quem acerta com menos pistas ganha mais. Antes de cada duelo, quem está de fora vota em quem vai ganhar: acertou, +250.',

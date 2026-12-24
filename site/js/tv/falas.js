@@ -418,6 +418,70 @@ export const FALAS = {
   timesVazio: [
     'Um dos times ficou sem ninguém na sala! A disputa acaba aqui, sem bônus.',
   ],
+  // ------------------------------------------------------------ modo Equipes (a partida inteira)
+  equipesSorteio: [
+    'Modo Equipes! Já sorteei os dois lados. Olha na tela quem está com você: os pontos de cada um vão para a equipe toda!',
+    'Hoje é equipe contra equipe! Confere na tela quem está do seu lado. Você acerta, a sua equipe inteira ganha!',
+  ],
+  equipesDeNovo: [
+    'Embaralhei tudo! Olha as equipes novas!',
+    'Novo sorteio! Confere de que lado você ficou!',
+  ],
+  equipesNome: [
+    'Toda equipe precisa de um nome! Sorteei um líder de cada lado para escrever no celular. A equipe pode dar palpite!',
+    'Agora, o batismo! Cada equipe tem um líder sorteado, e ele escreve o nome dela no celular!',
+  ],
+  equipesProntas: [
+    'Olha só esses nomes! Está formado o confronto!',
+    'Nomes na tela! Que comece a disputa!',
+  ],
+  equipeVirou: [
+    'Virada no placar! Tem outra equipe na frente!',
+    'Mudou tudo! A outra equipe tomou a ponta!',
+  ],
+  equipesEmpate: [
+    'Tudo igual entre as equipes! Está quente essa disputa!',
+  ],
+  ladraoEquipes: [
+    'Ladrão de Pontos! Quem acertar mais rápido rouba duzentos e cinquenta pontos da equipe rival!',
+    'Cuidado com o cofre da equipe! Quem acertar primeiro leva pontos da equipe rival!',
+  ],
+  rouboEquipe: [
+    'Acertou mais rápido, e vai roubar da equipe rival!',
+    'Hora do assalto! Equipe rival, segura o cofre!',
+  ],
+  berlindaEquipes: [
+    'Rodada Na Berlinda! A cada pergunta eu sorteio uma pessoa para responder, e a equipe rival aposta: vai acertar ou vai errar?',
+  ],
+  apostemBerlindaEquipes: [
+    'Olha quem está na berlinda! Equipe rival, e aí: vai acertar ou vai errar? Apostem!',
+  ],
+  x1Equipes: [
+    'X1 entre as equipes! Cada um chama alguém da equipe rival para um duelo. Quem acertar primeiro marca, e quem marcar dois leva quinhentos pontos para a equipe!',
+  ],
+  codeboomEquipes: [
+    'Code BOOM, equipe contra equipe! Cada um esconde um código de dois números, e só a equipe rival tenta descobrir. Verde, acertou o número. Vermelho, errou. Descobriu o código inteiro? BOOM! Duzentos e cinquenta pontos. E quem sobreviver até o fim leva setecentos e cinquenta!',
+  ],
+  boomAlvoEquipes: [
+    'Atenção! A equipe rival mira no próximo alvo. Olhem os chutes que já deram e mandem o seu!',
+  ],
+  coringaEquipes: [
+    'Coringa! Alguém da equipe que está atrás escolhe o tema da próxima pergunta!',
+  ],
+  desempateEquipes: [
+    'Empate entre as equipes! Vamos para o desempate: vence a equipe de quem chegar mais perto do número!',
+  ],
+  fimUltimaRodadaEquipes: [
+    'Acabou a última rodada! Hora de conhecer a equipe campeã.',
+    'Fim das rodadas! Qual equipe levou essa? Vamos descobrir!',
+  ],
+  podioEquipes: [
+    'Fim de jogo! Aplausos para a equipe campeã!',
+    'Temos a equipe campeã! E a outra equipe já pode pedir revanche!',
+  ],
+  podioEmpate: [
+    'Fim de jogo, e deu empate! As duas equipes saem campeãs!',
+  ],
   genius: [
     'Genius! Eu acendo uma sequência de cores e todo mundo repete no celular, ao mesmo tempo. A cada volta entra uma cor nova. Errou, está fora! Cada volta que você sobrevive vale cinquenta pontos, e o último de pé leva setecentos e cinquenta!',
     'Hora do Genius! Memorizem a sequência e repitam no celular. Uma cor nova a cada volta, e quem errar sai! Sobreviveu a uma volta, cinquenta pontos. O último de pé leva setecentos e cinquenta!',
@@ -863,6 +927,23 @@ export const FALAS = {
   // dicas do Balão-Bomba: frases fixas para terem voz gravada (o Fire TV não tem voz do sistema)
   dicaMais: ['Mais!'],
   dicaMenos: ['Menos!'],
+};
+
+/** No modo Equipes, o Zé troca estas falas: as de sempre falam de uma pessoa contra as outras. */
+export const FALAS_EM_EQUIPES = {
+  liderMudou: 'equipeVirou',
+  empateTopo: 'equipesEmpate',
+  ladrao: 'ladraoEquipes',
+  rouboEscolha: 'rouboEquipe',
+  berlinda: 'berlindaEquipes',
+  apostemBerlinda: 'apostemBerlindaEquipes',
+  x1: 'x1Equipes',
+  codeboom: 'codeboomEquipes',
+  boomAlvo: 'boomAlvoEquipes',
+  miniCoringa: 'coringaEquipes',
+  desempate: 'desempateEquipes',
+  fimUltimaRodada: 'fimUltimaRodadaEquipes',
+  podio: 'podioEquipes',
 };
 
 /** Monta a fala sorteando uma variação. */
