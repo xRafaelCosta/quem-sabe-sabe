@@ -141,6 +141,33 @@ function controles(p, id, agora) {
   return c;
 }
 
+/** Vem pro X1 e Três Pistas: a votação de quem está fora do duelo. */
+function vistaVotacao(p, id) {
+  const dupla = p.duplaDoDuelo();
+  const { palpites } = p.votosDuelo;
+  const votantes = p.votantesDuelo();
+  return {
+    dupla: dupla.map((x) => ({ nome: p.jogador(x).nome, personagem: p.jogador(x).personagem })),
+    souVotante: votantes.includes(id),
+    meuVoto: palpites[id] ? dupla.indexOf(palpites[id]) : null,
+    votos: Object.keys(palpites).length,
+    total: votantes.length,
+    premio: p.premioVoto,
+  };
+}
+
+/** O voto de cada um segue na tela dele durante o duelo. */
+function meuVotoNoDuelo(p, id) {
+  const alvo = p.votosDuelo?.palpites[id];
+  return alvo ? { nome: p.jogador(alvo)?.nome ?? '', premio: p.premioVoto } : null;
+}
+
+/** Acabou o duelo: em quem eu votei, se acertei e quanto ganhei. */
+function votoNoResultado(p, id) {
+  const v = (p.resultado.x1 ?? p.resultado.duelo)?.palpites?.[id];
+  return v ? { nome: p.jogador(v.alvo)?.nome ?? '', acertou: v.acertou, pontos: v.pontos } : null;
+}
+
 export function vistaCelular(p, id, agora = 0) {
   const j = p.jogador(id);
   if (!j) return { fase: 'fora', v: p.versao };
@@ -228,6 +255,9 @@ export function vistaCelular(p, id, agora = 0) {
       tema: q.tema ?? null,
       pistas: respondendo ? q.pistas.slice(0, p.pistaIdx + 1) : [],
       erros: d.tentativas.filter((t) => !t.acertou).map((t) => ({ nome: p.jogador(t.id).nome, valor: t.valor })),
+      votacao: p.fase === 'pistasVotando' ? vistaVotacao(p, id) : null,
+      meuVoto: meuVotoNoDuelo(p, id),
+      restanteMs: p.fase === 'pistasVotando' && p.prazo != null ? Math.max(0, p.prazo - agora) : null,
     };
   }
   // Mão na Campainha: quem está respondendo, quem já errou e se eu ainda posso apertar
@@ -297,16 +327,8 @@ export function vistaCelular(p, id, agora = 0) {
       jaDuelei: x.usados.includes(id) && !(x.duelo?.ids.includes(id)),
       restanteMs: (p.fase === 'desafiando' || p.fase === 'x1Votando') && p.prazo != null ? Math.max(0, p.prazo - agora) : null,
       // votação antes do duelo: quem está de fora aposta em quem vai levar
-      votacao: p.fase === 'x1Votando' && x.votos && x.escolhido ? {
-        dupla: [x.desafiante, x.escolhido].map(pessoa),
-        souVotante: p.votantesX1().includes(id),
-        meuVoto: x.votos.palpites[id] ? [x.desafiante, x.escolhido].indexOf(x.votos.palpites[id]) : null,
-        votos: Object.keys(x.votos.palpites).length,
-        total: p.votantesX1().length,
-        premio: PONTOS.palpiteX1 * (p.rodada?.dobro ? 2 : 1),
-      } : null,
-      // o voto de cada um segue na tela durante o duelo (só o meu, e o prêmio)
-      meuVoto: x.votos?.palpites[id] ? { nome: p.jogador(x.votos.palpites[id])?.nome ?? '', premio: PONTOS.palpiteX1 * (p.rodada?.dobro ? 2 : 1) } : null,
+      votacao: p.fase === 'x1Votando' ? vistaVotacao(p, id) : null,
+      meuVoto: meuVotoNoDuelo(p, id),
     };
   }
   // Coringa do Lanterna: o último colocado escolhe o tema da próxima pergunta
@@ -393,12 +415,11 @@ export function vistaCelular(p, id, agora = 0) {
         vencedor: p.jogador(p.resultado.x1.vencedor)?.nome ?? null,
         souVencedor: p.resultado.x1.vencedor === id,
         placar: p.resultado.x1.ids.map((i) => ({ nome: p.jogador(i)?.nome ?? '', n: p.resultado.x1.placar[i] })),
-        // o meu voto no duelo (só no fim do duelo) e quantos acertaram
-        palpite: p.resultado.x1.palpites?.[id]
-          ? { nome: p.jogador(p.resultado.x1.palpites[id].alvo)?.nome ?? '', acertou: p.resultado.x1.palpites[id].acertou, pontos: p.resultado.x1.palpites[id].pontos }
-          : null,
-        acertaramVoto: p.resultado.x1.palpites ? Object.values(p.resultado.x1.palpites).filter((x) => x.acertou).length : 0,
       } : null,
+      // Três Pistas: quem matou a charada (quem assiste ao duelo também quer saber)
+      duelo: p.resultado.duelo ? { vencedor: p.jogador(p.resultado.duelo.vencedor)?.nome ?? null } : null,
+      // Vem pro X1 e Três Pistas: o meu voto, quando o duelo acaba
+      voto: votoNoResultado(p, id),
       primeiroLeva: p.resultado.primeiroLeva
         ? { vencedor: p.jogador(p.resultado.primeiroLeva.vencedor)?.nome ?? null, souEu: p.resultado.primeiroLeva.vencedor === id }
         : null,

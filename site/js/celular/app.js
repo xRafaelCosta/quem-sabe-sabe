@@ -6,6 +6,7 @@ import {
   PERSONAGENS, PECAS, FANTASIAS, vestirFantasia, TAMANHO_NOME_PERSONAGEM, personagem, lerCriado, idDoCriado, sortearAparencia,
 } from '../core/personagens.js';
 import { PONTOS } from '../core/pontuacao.js';
+import { FASES_VOTO_DUELO } from '../core/config.js';
 import { INFO_RELAMPAGO, comoRelampago, textoSegundos, MIN_TINTA_MS, MIN_SEGURA_MS, FOLGA_SINAL_MS } from '../core/relampago.js';
 import { COR_GENIUS, NOME_COR_GENIUS, corAcesaGenius } from '../core/genius.js';
 import { TAMANHO_NOME } from '../core/partida.js';
@@ -1214,20 +1215,26 @@ function DesafioCel({ v }) {
     <b>${x.desafiante.nome}</b> está escolhendo quem vai pro X1…<small>${x.jaDuelei ? 'Você já duelou.' : 'Pode ser você!'}</small></div>`;
 }
 
-/** Vem pro X1: antes do duelo, quem está de fora vota em quem vai ganhar a melhor de 3. */
-function VotoX1Cel({ v }) {
-  const x = v.x1;
-  const vo = x.votacao;
+/** Vem pro X1 e Três Pistas: antes do duelo, quem está de fora vota em quem vai ganhar. */
+function VotoDueloCel({ v }) {
+  const pistas = v.fase === 'pistasVotando';
+  const vo = (pistas ? v.duelo : v.x1)?.votacao;
   if (!vo) return html`<div class="aviso-cel olhe">Aguarde…</div>`;
   const [a, b] = vo.dupla;
+  const tema = pistas && v.duelo.tema ? html`<p class="duelo-tema">Tema: <b>${v.duelo.tema}</b></p>` : '';
   if (!vo.souVotante) {
-    return html`<div class="aviso-cel olhe"><b>${x.souDesafiante || x.souEscolhido ? 'Você vai pro X1!' : 'Vem pro X1'}</b>
+    const titulo = pistas ? (v.duelo.euJogo ? 'Você está no duelo!' : 'Duelo das pistas')
+      : v.x1.souDesafiante || v.x1.souEscolhido ? 'Você vai pro X1!' : 'Vem pro X1';
+    const ordem = pistas && v.duelo.euJogo ? (v.duelo.souPrimeiro ? 'Você começa: a 1ª pista é sua.' : `${a.nome} começa. Se errar, a 2ª pista é sua.`) : null;
+    return html`<div class="aviso-cel olhe"><b>${titulo}</b>${tema}
+      ${ordem ? html`<span>${ordem}</span>` : ''}
       <small>Quem está de fora está votando em quem vai ganhar: ${a.nome} ou ${b.nome}.</small>
       <small>Votos: ${vo.votos} de ${vo.total}</small></div>`;
   }
-  return html`<div class="aviso-cel olhe"><b>${a.nome} × ${b.nome}</b><small>Quem leva o X1? Vote: +${vo.premio} se a sua escolha vencer a melhor de 3.</small>
+  return html`<div class="aviso-cel olhe"><b>${a.nome} × ${b.nome}</b>${tema}
+    <small>${pistas ? `${a.nome} começa. Quem mata a charada? Vote: +${vo.premio} se a sua escolha ganhar o duelo.` : `Quem leva o X1? Vote: +${vo.premio} se a sua escolha vencer a melhor de 3.`}</small>
     <div class="palpite-duelo">${vo.dupla.map((d, i) => html`<button class=${vo.meuVoto === i ? 'marcado' : ''} disabled=${vo.meuVoto != null}
-      onClick=${() => { if (acao('votarX1', { alvo: i })) vibrar(40); }}><${Avatar} id=${d.personagem} tamanho="16vw" />${d.nome}</button>`)}</div>
+      onClick=${() => { if (acao('votarDuelo', { alvo: i })) vibrar(40); }}><${Avatar} id=${d.personagem} tamanho="16vw" />${d.nome}</button>`)}</div>
     ${vo.meuVoto != null ? html`<small>Voto enviado! Votos: ${vo.votos} de ${vo.total}</small>` : ''}</div>`;
 }
 
@@ -1441,6 +1448,7 @@ function DueloCel({ v, aoResponder }) {
     <ol class="pistas-cel">${d.pistas.map((t, i) => html`<li class=${i === idx ? 'atual' : ''}>${t}</li>`)}</ol>` : '';
   if (!d.euJogo) {
     return html`<div class="duelo-cel"><p class="[font-size:26px] tw-font-black [color:var(--ouro)]">Duelo das pistas</p><${Dupla} d=${d} />
+      ${d.meuVoto ? html`<p>Seu voto: <b>${d.meuVoto.nome}</b> (+${d.meuVoto.premio} se ganhar)</p>` : ''}
       ${acompanhar || html`<p>Assista na TV! Na próxima pergunta pode ser você.</p>`}<${ErrosDuelo} d=${d} /></div>`;
   }
   if (!d.minhaVez) {
@@ -1726,7 +1734,7 @@ function Relogio({ v }) {
   const estado = useRef({ n: null, v: null, total: 1, fim: 0 });
   const p = v.pergunta;
   // na campainha o relógio recomeça a cada vez; no roubo, conta o tempo do ladrão
-  const ms = v.fase === 'roubando' ? v.roubo?.restanteMs : (v.fase === 'desafiando' || v.fase === 'x1Votando') ? v.x1?.restanteMs : v.fase === 'coringa' ? v.coringa?.restanteMs
+  const ms = v.fase === 'roubando' ? v.roubo?.restanteMs : (v.fase === 'desafiando' || v.fase === 'x1Votando') ? v.x1?.restanteMs : v.fase === 'pistasVotando' ? v.duelo?.restanteMs : v.fase === 'coringa' ? v.coringa?.restanteMs
     : ['escolhendoCodigo', 'chutandoBoom'].includes(v.fase) ? v.boom?.restanteMs
       : ['presenteEntregando', 'presenteDecidindo'].includes(v.fase) ? v.presente?.restanteMs
       : ['impostorEscrevendo', 'impostorVotando'].includes(v.fase) ? v.impostor?.restanteMs
@@ -1742,7 +1750,7 @@ function Relogio({ v }) {
     const t = setInterval(() => setN((n) => n + 1), 200);
     return () => clearInterval(t);
   }, []);
-  if (!['respondendo', 'apostando', 'roubando', 'desafiando', 'x1Votando', 'presenteEntregando', 'presenteDecidindo', 'coringa', 'escolhendoCodigo', 'chutandoBoom', 'impostorEscrevendo', 'impostorVotando', 'qeEscrevendo', 'qeVotando', 'cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(v.fase) || ms == null) return null;
+  if (!['respondendo', 'apostando', 'roubando', 'desafiando', ...FASES_VOTO_DUELO, 'presenteEntregando', 'presenteDecidindo', 'coringa', 'escolhendoCodigo', 'chutandoBoom', 'impostorEscrevendo', 'impostorVotando', 'qeEscrevendo', 'qeVotando', 'cassinoMinima', 'cassinoIr', 'cassinoAposta', 'cassinoPaga'].includes(v.fase) || ms == null) return null;
   const e = estado.current;
   const resta = v.pausado ? ms : Math.max(0, e.fim - Date.now());
   return html`<div class=${`relogio-cel ${resta <= 5000 && !v.pausado ? 'urgente' : ''}`}><div style=${`width:${Math.min(100, (resta / e.total) * 100)}%`}></div><span>${Math.ceil(resta / 1000)}</span></div>`;
@@ -1763,7 +1771,7 @@ function Resultado({ v }) {
   if (!r) return html`<div class="aviso-cel">${v.longe ? 'Aguarde…' : 'Olhe a TV…'}</div>`;
   const caiuAntes = Boolean(v.ultimo && !v.ultimo.vivo && !r.eliminado);
   const assistiu = (v.duelo && !v.duelo.euJogo) || (r.x1 && !v.x1?.duelo?.some((j) => j.eu)) || (r.bomba && !r.bomba.estourouComigo && !r.bomba.passes) || caiuAntes;
-  const classe = r.cassino ? (r.pontos > 0 ? 'acertou' : r.pontos < 0 ? 'errou' : 'nao') : assistiu ? 'nao' : feliz ? 'acertou' : r.respondeu ? 'errou' : 'nao';
+  const classe = r.cassino ? (r.pontos > 0 ? 'acertou' : r.pontos < 0 ? 'errou' : 'nao') : assistiu ? (r.voto?.acertou ? 'acertou' : 'nao') : feliz ? 'acertou' : r.respondeu ? 'errou' : 'nao';
   const tipo = v.pergunta?.tipo;
   let titulo = r.acertou ? 'Acertou!' : !r.respondeu ? 'Não respondeu' : (tipo === 'estimativa' && r.pontos ? 'Chegou perto!' : 'Errou!');
   // a própria resposta só aparece quando é diferente da certa
@@ -1785,7 +1793,8 @@ function Resultado({ v }) {
     linha = html`${bb.quem && !bb.estourouComigo ? html`Estourou com <b>${bb.quem}</b><br />` : ''}${r.certo ? html`Resposta: <b>${r.certo}</b>` : ''}`;
   } else if (v.duelo && !v.duelo.euJogo) {
     const nomes = v.duelo.jogadores.map((j) => j.nome).join(' × ');
-    titulo = 'Duelo encerrado';
+    const { vencedor } = r.duelo ?? {};
+    titulo = vencedor ? `${vencedor} matou a charada!` : 'Ninguém matou a charada';
     linha = html`${nomes}<br />Resposta: <b>${r.certo}</b>`;
   } else if (caiuAntes) {
     titulo = 'Você está fora desta rodada';
@@ -1801,8 +1810,7 @@ function Resultado({ v }) {
     const euJogo = v.x1?.duelo?.some((j) => j.eu);
     if (x.fim) titulo = x.souVencedor ? '⚔️ Você venceu o X1!' : x.vencedor ? (euJogo ? 'Perdeu o X1!' : `${x.vencedor} venceu o X1`) : 'X1 empatado: ninguém leva';
     else titulo = x.souPonto ? 'Ponto seu!' : x.ponto ? `Ponto de ${x.ponto}` : 'Ninguém marcou';
-    const pal = x.fim ? x.palpite : null;
-    linha = html`${placar}<br />Resposta: <b>${r.certo}</b>${pal ? html`<br />${pal.acertou ? html`Seu voto em <b>${pal.nome}</b> acertou! +${pontos(pal.pontos)}` : html`Seu voto em <b>${pal.nome}</b> não deu certo`}` : ''}`;
+    linha = html`${placar}<br />Resposta: <b>${r.certo}</b>`;
   } else if (r.primeiroLeva) {
     const pl = r.primeiroLeva;
     titulo = pl.souEu ? '⚡ Acertou primeiro e levou!' : pl.vencedor ? `⚡ ${pl.vencedor} acertou primeiro` : 'Ninguém acertou!';
@@ -1865,7 +1873,7 @@ function Resultado({ v }) {
       r.campeaoUltimo ? `🏆 Bônus: +${pontos(r.bonus)}` : null,
       r.eliminado ? 'Você caiu da rodada' : null,
       v.ultimo?.vivo && !r.campeaoUltimo ? (r.acertou ? 'Continua de pé!' : 'Todos erraram: ninguém caiu!') : null,
-      r.x1?.fim && r.x1.palpite ? (r.x1.palpite.acertou ? `Seu voto acertou! +${pontos(r.x1.palpite.pontos)}` : 'Seu voto não deu certo') : null,
+      r.voto ? (r.voto.acertou ? `Seu voto acertou! +${pontos(r.voto.pontos)}` : 'Seu voto não deu certo') : null,
     ].filter(Boolean);
     return html`<${Revelacao} v=${v} ver=${{ classe, titulo, linha: curta, feliz, assistiu, selos }}
       confete=${classe === 'acertou' && !v.secreto ? html`<${Confete} />` : null}
@@ -1887,7 +1895,7 @@ function Resultado({ v }) {
     ${r.campeaoUltimo ? html`<div class="selo tw-inline-block tw-bg-ouro tw-text-[#3a2400] tw-font-extrabold tw-rounded-full tw-px-[.8em] tw-py-[.2em]">🏆 Bônus de quem ficou de pé: +${pontos(r.bonus)}</div>` : ''}
     ${r.eliminado ? html`<div class="selo perda tw-inline-block tw-bg-ouro tw-text-[#3a2400] tw-font-extrabold tw-rounded-full tw-px-[.8em] tw-py-[.2em]">Você caiu da rodada</div>` : ''}
     ${v.ultimo?.vivo && !r.campeaoUltimo ? html`<div class="selo tw-inline-block tw-bg-ouro tw-text-[#3a2400] tw-font-extrabold tw-rounded-full tw-px-[.8em] tw-py-[.2em]">${r.acertou ? 'Continua de pé!' : 'Todos erraram: ninguém caiu!'}</div>` : ''}
-    <div class="[font-size:19px]">${linha}</div>
+    <div class="[font-size:19px]">${linha}${r.voto ? html`<br />${r.voto.acertou ? html`Seu voto em <b>${r.voto.nome}</b> acertou! +${pontos(r.voto.pontos)}` : html`Seu voto em <b>${r.voto.nome}</b> não deu certo`}` : ''}</div>
     ${v.longe && v.pergunta?.texto && !r.bomba ? html`<p class="[margin:0] [font-size:15px] [opacity:.8]">${v.pergunta.texto}</p>` : ''}
     ${v.longe && r.extra ? html`<p class="[margin:0] [font-size:16px] [background:rgba(0,0,0,.25)] [border-radius:12px] [padding:8px_12px]">${r.extra}</p>` : ''}
   </div>${r.cena ? html`<${ImagemCel} src=${r.cena.src} marcas=${r.cena.marcas} credito=${r.cena.credito} estavam=${/NÃO/.test(v.pergunta?.texto ?? '')} />` : ''}${r.mapa ? html`<${MapaResultadoCel} mapa=${r.mapa} />` : ''}${v.longe ? html`<${RespostasDeTodos} r=${r} />` : ''}`;
@@ -2075,7 +2083,8 @@ function Jogo({ v: vista }) {
           <p class="[font-size:26px] tw-font-black [color:var(--ouro)]">${d.euJogo ? 'Você está no duelo!' : 'Duelo das pistas'}</p>
           <${Dupla} d=${d} />
           ${v.longe && d.tema ? html`<p class="duelo-tema">Tema: <b>${d.tema}</b></p>` : ''}
-          <p>${d.euJogo ? (d.souPrimeiro ? 'Você começa: a 1ª pista é sua.' : `${d.jogadores[0].nome} começa. Se errar, a 2ª pista é sua.`) : v.longe ? 'Acompanhe as pistas aqui.' : 'Olhe para a TV'}</p>
+          <p>${d.euJogo ? (d.souPrimeiro ? 'Você começa: a 1ª pista é sua.' : `${d.jogadores[0].nome} começa. Se errar, a 2ª pista é sua.`)
+            : d.meuVoto ? html`Seu voto: <b>${d.meuVoto.nome}</b> (+${d.meuVoto.premio} se ganhar)` : v.longe ? 'Acompanhe as pistas aqui.' : 'Olhe para a TV'}</p>
         </div>`;
         break;
       }
@@ -2125,7 +2134,7 @@ function Jogo({ v: vista }) {
         escolher=${(valor) => { if (acao('presente', { valor })) vibrar(60); }} grade=${(gente, aoEscolher) => html`<${GradeGente} gente=${gente} aoEscolher=${aoEscolher} />`} />` : html`<div class="aviso-cel olhe">Aguarde…</div>`; break;
     case 'timesSorteio': case 'timesResultado': corpo = v.times ? html`<${TimesCel} v=${v} />` : html`<div class="aviso-cel olhe">Aguarde…</div>`; break;
     case 'desafiando': corpo = v.x1 ? html`${v.x1.alvos ? html`<${Relogio} v=${v} />` : ''}<${DesafioCel} v=${v} />` : html`<div class="aviso-cel olhe">Aguarde…</div>`; break;
-    case 'x1Votando': corpo = v.x1 ? html`<${Relogio} v=${v} /><${VotoX1Cel} v=${v} />` : html`<div class="aviso-cel olhe">Aguarde…</div>`; break;
+    case 'x1Votando': case 'pistasVotando': corpo = html`<${Relogio} v=${v} /><${VotoDueloCel} v=${v} />`; break;
     case 'roubando': corpo = v.roubo ? html`${v.roubo.souLadrao && !v.roubo.feito ? html`<${Relogio} v=${v} />` : ''}<${RouboCel} v=${v} />` : html`<div class="aviso-cel olhe">Aguarde…</div>`; break;
     case 'revelando':
       corpo = v.tv && !v.tv.revelado
@@ -2148,7 +2157,7 @@ function Jogo({ v: vista }) {
   }
   // pontos e posição no topo só mudam quando a TV mostra a resposta (sem estragar a surpresa)
   const suspense = v.fase === 'revelando' && !v.tv?.revelado;
-  const ptsTopo = (v.eu?.pontos ?? 0) - (suspense && !v.bomba ? (v.resultado?.pontos ?? 0) : 0);
+  const ptsTopo = (v.eu?.pontos ?? 0) - (suspense && !v.bomba ? (v.resultado?.pontos ?? 0) + (v.resultado?.voto?.pontos ?? 0) : 0);
   const mostraPos = v.eu?.posicao && v.eu.total > 1 && !suspense && !['lobby', 'podio'].includes(v.fase);
   // durante a partida a tela não rola: o miolo se ajusta ao espaço (lobby e pódio rolam)
   const fixa = !['lobby', 'podio', 'fora'].includes(v.fase);
