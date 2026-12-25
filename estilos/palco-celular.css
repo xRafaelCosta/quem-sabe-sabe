@@ -211,7 +211,8 @@
 .rev-extra { flex: none; margin: 0; padding: 7px 12px; border-radius: 14px; background: rgba(0, 0, 0, .45); font-size: 14px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .rev-extra.aberto { display: block; }
 /* sem altura para a fileira, ela some inteira (nunca cortada); o resultado vem primeiro */
-.tela-fixa .cel-corpo > .rev-fila { flex: 0 1 auto; min-height: 0; overflow: hidden; display: flex; flex-flow: column wrap; align-content: flex-start; }
+/* a sobra em cima (que não ocupa lugar) é para o pulo de quem acertou: sem ela, a cabeça e as mãos saíam cortadas */
+.tela-fixa .cel-corpo > .rev-fila { flex: 0 1 auto; min-height: 0; margin-top: -18px; padding-top: 18px; overflow: hidden; display: flex; flex-flow: column wrap; align-content: flex-start; }
 .tela-fixa .cel-corpo > .rev-fila::before { content: ""; width: 100%; height: 0; }
 .rev-fila > .fila-cel { flex: none; width: 100%; padding: 0 0 2px; }
 

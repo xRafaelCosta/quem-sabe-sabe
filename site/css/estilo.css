@@ -6768,6 +6768,13 @@ body.criando {
   mask: linear-gradient(#000, #000) top / 100% 46% no-repeat, radial-gradient(ellipse calc(40% - 4px) calc(40% - 4px) at 50% 60%, #000 97%, transparent 100%);
 }
 
+.avatar.figura img.criado {
+  -webkit-mask: none;
+  mask: none;
+}
+
+/* braço levantado, asa e objeto na mão passam da moldura sem corte */
+
 .avatar.figura.humor-acertou::before {
   border-color: #7dffa8;
 }
@@ -17511,9 +17518,13 @@ body.com-folha {
 
 /* sem altura para a fileira, ela some inteira (nunca cortada); o resultado vem primeiro */
 
+/* a sobra em cima (que não ocupa lugar) é para o pulo de quem acertou: sem ela, a cabeça e as mãos saíam cortadas */
+
 .tela-fixa .cel-corpo > .rev-fila {
   flex: 0 1 auto;
   min-height: 0;
+  margin-top: -18px;
+  padding-top: 18px;
   overflow: hidden;
   display: flex;
   flex-flow: column wrap;

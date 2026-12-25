@@ -250,3 +250,17 @@ liberou publicar assim que terminasse. Regra completa em `docs/ESPECIFICACAO.md`
 - Ajustados junto, no Individual também: Code BOOM na TV (o relógio cobria o título e os chutes não cabiam com muita gente) e
   a mensagem do Cassino no celular de quem abriu quando ninguém topa.
 - **Jogo novo daqui para a frente**: ponto só entra por `somar` e se consulta por `saldo`; quem pode ser alvo sai de `contra`.
+
+## 17. Personagens montados no estilo do Zé
+
+Pedido pelo Rafa em 25/12/2026: corrigir os bugs de quando levantam a mão e deixar mais cartoon, igual ao apresentador, sem
+quebrar a personalização. **Pronto, esperando ele aprovar o desenho e a nota (2026-12-25) para publicar.**
+
+- Bugs achados: os braços eram blocos soltos por cima do corpo, com a emenda à vista; as mãos cobriam rosto, orelha, brinco,
+  cabelo e chapéu; o objeto levantado tapava o rosto; a estampa parava na manga; e, no celular, a fileira de personagens
+  cortava a cabeça e as mãos de quem pulava (valia também para os personagens prontos).
+- Nada muda em `core/personagens.js`: as mesmas opções, na mesma ordem, e quem tem personagem guardado continua com ele.
+- Definido por nós, avisado ao Rafa: braços ao lado do corpo na comemoração, camiseta com manga curta, cabeça que inclina de
+  leve ao acertar e ao errar. Os 24 personagens prontos não foram redesenhados.
+- Um teste confere cada opção e cada fantasia nos três humores: se o desenho sair inválido, o navegador não mostra nada.
+- Sem fala nova do Zé.

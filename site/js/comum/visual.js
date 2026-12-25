@@ -80,7 +80,7 @@ export function Avatar({ id, tamanho: tamanhoBruto = '96px', classe = '', figura
   const cor = p?.cor ?? '#5b4b8a';
   if (figura && ARTES.personagens && p) {
     return html`<div class=${`avatar figura ${humor ? `humor-${humor}` : ''} ${classe}`} style=${`width:${tamanho};height:${tamanho};--cor:${cor}`} title=${p.nome}>
-      <img src=${srcPersonagem(p.id, humor)} alt=${p.nome} draggable="false" />
+      <img class=${p.aparencia ? 'criado' : ''} src=${srcPersonagem(p.id, humor)} alt=${p.nome} draggable="false" />
     </div>`;
   }
   const estilo = `width:${tamanho};height:${tamanho};background:${cor};font-size:calc(${tamanho} * .55)`;

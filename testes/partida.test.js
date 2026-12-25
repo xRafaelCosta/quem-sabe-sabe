@@ -129,6 +129,28 @@ test('personagem criado: toda peça tem desenho nas três reações', () => {
   }
 });
 
+test('personagem criado: o desenho é um SVG válido (o navegador não mostra nada se um atributo repetir)', () => {
+  const conferir = (aparencia, humor, qual) => {
+    const svg = decodeURIComponent(srcDesenho(aparencia, humor)).split(',').slice(1).join(',');
+    const abertas = [];
+    for (const [tag, fecha, nome, resto] of svg.matchAll(/<(\/?)([a-zA-Z]+)([^>]*)>/g)) {
+      if (fecha) { assert.equal(abertas.pop(), nome, `${qual}: ${tag}`); continue; }
+      const nomes = [...resto.matchAll(/([\w:-]+)='[^']*'/g)].map((m) => m[1]);
+      assert.equal(new Set(nomes).size, nomes.length, `${qual}: ${tag}`);
+      assert.equal(resto.replace(/[\w:-]+='[^']*'/g, '').trim().replace('/', ''), '', `${qual}: ${tag}`);
+      if (!resto.endsWith('/')) abertas.push(nome);
+    }
+    assert.deepEqual(abertas, [], qual);
+    const nomesDosRecortes = [...svg.matchAll(/ id='([^']+)'/g)].map((m) => m[1]);
+    assert.equal(new Set(nomesDosRecortes).size, nomesDosRecortes.length, `${qual}: recorte repetido`);
+    for (const [, r] of svg.matchAll(/url\(#([^)]+)\)/g)) assert.ok(nomesDosRecortes.includes(r), `${qual}: recorte ${r}`);
+  };
+  for (const humor of [null, 'acertou', 'errou']) {
+    for (const peca of PECAS) peca.opcoes.forEach((_, i) => conferir(lerCriado(idDoCriado({ [peca.id]: i }, 'X')).aparencia, humor, `${peca.id} ${i} ${humor}`));
+    for (const f of FANTASIAS) conferir(f.pecas, humor, `${f.nome} ${humor}`);
+  }
+});
+
 test('fantasias prontas: pele verde vira natural, tom de pele natural fica', () => {
   const noel = FANTASIAS.find((f) => f.nome === 'Papai Noel');
   assert.equal(vestirFantasia({ pele: 6 }, noel).pele, noel.pecas.pele);

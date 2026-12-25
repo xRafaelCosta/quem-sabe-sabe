@@ -243,6 +243,11 @@ No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game
 - Uns **20**, mistura de pessoas, bichos e objetos com cara (ex.: vovó roqueira, capivara,
   pão de queijo). **Só visuais**: cor própria, animação de acerto/erro, bordão.
 - Cada jogador digita o nome e escolhe um personagem livre.
+- **Personagem montado**: quem prefere monta o próprio no celular (pele, rosto, cabelo, chapéu, roupa, objeto na mão, fundo e
+  efeitos, ou uma fantasia pronta). O desenho é feito na hora por `site/js/comum/desenho-personagem.js`, no estilo do Zé:
+  contorno escuro, sombra de um lado e brilho do outro. Quando acerta, levanta os braços **ao lado** do corpo, sem cobrir rosto,
+  brinco ou chapéu, e o objeto sobe junto; quando erra, fica triste. O que é guardado no aparelho são só as escolhas (a posição
+  de cada opção na lista de `core/personagens.js`): dá para mudar o desenho à vontade, mas nunca a ordem das opções.
 
 ### Palco vivo
 

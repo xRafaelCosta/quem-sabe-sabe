@@ -2,7 +2,7 @@
 // escuro, 320x320), com as mesmas três artes: normal, acertou e errou.
 import { PECAS } from '../core/personagens.js';
 
-const TRACO = '#3b2418';
+const TRACO = '#2a1813';
 const OURO = '#ffd23f';
 const lista = Object.fromEntries(PECAS.map((p) => [p.id, p.opcoes]));
 
@@ -14,15 +14,69 @@ function tom(hex, f) {
     return Math.round(c + (alvo - c) * Math.abs(f)).toString(16).padStart(2, '0');
   }).join('')}`;
 }
+/** Tom mais escuro da pele: o vermelho cai menos, para a sombra não ficar cinza. */
+function corada(hex, f) {
+  return `#${[0.62, 1.08, 1.12].map((k, i) => Math.round(parseInt(hex.slice(1 + 2 * i, 3 + 2 * i), 16) * (1 - f * k)).toString(16).padStart(2, '0')).join('')}`;
+}
+/** A cor da luz batendo: cor escura brilha arroxeada, como o topete do Zé; clara, só clareia. */
+function brilho(hex) {
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+  if (r * 0.3 + g * 0.59 + b * 0.11 > 48) return tom(hex, 0.34);
+  return `#${[[r, 128], [g, 112], [b, 176]].map(([c, alvo]) => Math.round(c + (alvo - c) * 0.6).toString(16).padStart(2, '0')).join('')}`;
+}
 
-const forma = (d, cor, extra = '') => `<path d="${d}" fill="${cor}" ${extra}/>`;
-const linha = (d, cor = TRACO, grossura = 5) => `<path d="${d}" fill="none" stroke="${cor}" stroke-width="${grossura}"/>`;
-const bola = (x, y, r, cor, extra = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${cor}" ${extra}/>`;
+// Como no desenho do Zé, toda forma ganha volume sozinha: um fio de luz em cima, à esquerda, e uma
+// sombra embaixo, à direita, recortados dentro dela mesma. `ids`: nomes dos recortes no desenho.
+let ids = 0;
+const SOMBRA = '#2d0b3a';
+const medidas = new Map();
+/** Lado menor da caixa de um traçado (conta só os comandos absolutos: dá e sobra para dosar a sombra). */
+function porte(d) {
+  let m = medidas.get(d);
+  if (m === undefined) {
+    const xs = [];
+    const ys = [];
+    for (const [, c, resto] of d.matchAll(/([A-Z])([^A-Za-z]*)/g)) {
+      const n = resto.match(/-?\d*\.?\d+/g)?.map(Number) ?? [];
+      if (c === 'H') xs.push(...n);
+      else if (c === 'V') ys.push(...n);
+      else if (c === 'A') { xs.push(n[5]); ys.push(n[6]); } else n.forEach((v, i) => (i % 2 ? ys : xs).push(v));
+    }
+    m = Math.min(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys));
+    if (medidas.size > 2000) medidas.clear();
+    medidas.set(d, m);
+  }
+  return m;
+}
+/** A forma `d` com o que vai pintado dentro dela, luz, sombra e contorno. */
+function volume(d, dentro, { extra = '', f = Math.min(9, Math.max(2.6, porte(d) * 0.11)), sombra = SOMBRA, forca = 0.24, luz = 0.3, lado = 1, contorno = d } = {}) {
+  const id = `c${ids++}`;
+  const fora = `M-200-200H520V520H-200Z${d}`;
+  return `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})" ${SEM}>${dentro}`
+    + `<path d="${fora}" fill-rule="evenodd" fill="${sombra}" fill-opacity="${forca}" transform="translate(${-f * lado} ${-f * 0.8})"/>`
+    + `<path d="${fora}" fill-rule="evenodd" fill="#fff" fill-opacity="${luz}" transform="translate(${(f * 0.35 + 1.6) * lado} ${f * 0.35 + 1.6})"/></g>`
+    + `<path d="${contorno}" fill="none" ${extra}/>`;
+}
+
 const SEM = 'stroke="none"';
+/** Sombra da pele: puxa para o vermelho, não para o roxo. */
+const PELE_VIVA = { sombra: '#7a1220', forca: 0.2, luz: 0.26 };
+const lisa = (d, cor, extra = '') => `<path d="${d}" fill="${cor}" ${extra}/>`;
+/** Forma com volume; sem contorno, transparente ou miúda sai lisa. */
+const forma = (d, cor, extra = '') => (cor === 'none' || /stroke="none"|opacity/.test(extra) || !(porte(d) > 24)
+  ? lisa(d, cor, extra) : volume(d, lisa(d, cor), { extra }));
+const linha = (d, cor = TRACO, grossura = 4) => `<path d="${d}" fill="none" stroke="${cor}" stroke-width="${grossura}"/>`;
+const redondo = (x, y, r) => `M${x - r} ${y}A${r} ${r} 0 1 1 ${x + r} ${y}A${r} ${r} 0 1 1 ${x - r} ${y}Z`;
+const bola = (x, y, r, cor, extra = '') => (r < 13 || /stroke="none"|opacity/.test(extra)
+  ? `<circle cx="${x}" cy="${y}" r="${r}" fill="${cor}" ${extra}/>`
+  : volume(redondo(x, y, r), `<circle cx="${x}" cy="${y}" r="${r}" fill="${cor}"/>`, { extra, f: Math.min(8, r * 0.24) }));
 
+/** A luz e a voltinha de cada cacho. */
+const voltinhas = (bolas, cor) => bolas.map(([x, y, r]) => linha(`M${x + r * 0.62} ${y - r * 0.1}C${x + r * 0.6} ${y + r * 0.5} ${x + r * 0.1} ${y + r * 0.72} ${x - r * 0.3} ${y + r * 0.55}`, tom(cor, -0.28), r * 0.17)
+  + linha(`M${x - r * 0.58} ${y - r * 0.05}C${x - r * 0.56} ${y - r * 0.45} ${x - r * 0.2} ${y - r * 0.62} ${x + r * 0.05} ${y - r * 0.6}`, brilho(cor), r * 0.17)).join('');
 /** Várias bolas com um contorno só, como um cacho. */
-const cachos = (bolas, cor) => bolas.map(([x, y, r]) => bola(x, y, r, cor)).join('')
-  + bolas.map(([x, y, r]) => bola(x, y, r - 2, cor, SEM)).join('');
+const cachos = (bolas, cor) => bolas.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${cor}"/>`).join('')
+  + bolas.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r - 1.8}" fill="${cor}" ${SEM}/>`).join('') + voltinhas(bolas.filter(([, , r]) => r >= 9), cor);
 
 const coracao = (x, y, s) => `M${x} ${y + s}C${x - 1.7 * s} ${y - 0.1 * s} ${x - 0.9 * s} ${y - 1.2 * s} ${x} ${y - 0.35 * s}C${x + 0.9 * s} ${y - 1.2 * s} ${x + 1.7 * s} ${y - 0.1 * s} ${x} ${y + s}Z`;
 const raio = (x, y, s) => `M${x + 0.3 * s} ${y - s}L${x - 0.6 * s} ${y + 0.15 * s}H${x - 0.05 * s}L${x - 0.3 * s} ${y + s}L${x + 0.6 * s} ${y - 0.2 * s}H${x + 0.05 * s}Z`;
@@ -38,49 +92,57 @@ function estrela(x, y, r) {
 
 // ------------------------------------------------------------ cabelo: [atrás da cabeça, na frente]
 
-const FRENTE_PRESA = 'M100 142C94 94 122 68 160 68S226 94 220 142C212 114 190 101 160 101S108 114 100 142Z';
+const FRENTE_PRESA = 'M99 146C90 96 120 65 160 65S230 96 221 146C214 118 194 100 160 100S106 118 99 146Z';
+/** Fios escuros e mechas de luz por cima do cabelo. */
+const fios = (d, c, grossura = 3) => linha(d, tom(c, -0.38), grossura);
+const mechas = (d, c) => lisa(d, brilho(c), SEM);
+const PRESA = (c) => forma(FRENTE_PRESA, c) + mechas('M116 92C128 78 142 73 156 73C144 80 132 88 124 101ZM168 74C178 75 188 79 196 86C188 84 178 83 172 86Z', c);
 const CABELOS = {
-  Careca: () => ['', ''],
-  Curto: (c) => ['', forma('M99 146C90 94 118 64 162 64C208 64 231 96 221 146C217 130 212 118 200 108C180 119 142 119 119 105C108 117 103 130 99 146Z', c)
-    + linha('M136 80C150 74 168 74 182 80', tom(c, 0.25))],
-  Topete: (c) => ['', forma('M99 146C93 110 103 92 117 86C112 58 160 34 216 54C206 59 203 65 206 72C226 86 229 114 221 146C217 128 210 117 200 110C170 117 140 113 120 104C108 116 103 130 99 146Z', c)
-    + linha('M136 78C146 62 166 56 184 58', tom(c, 0.25))],
+  Careca: () => ['', lisa('M122 106C126 96 134 91 144 90C146 94 136 98 130 108C126 112 121 111 122 106Z', '#fff', `${SEM} opacity=".45"`)],
+  Curto: (c) => ['', forma('M98 150C88 118 90 90 112 75C126 63 150 57 168 60C176 53 188 51 198 53C193 58 192 62 194 66C214 76 232 100 222 150C220 134 215 120 206 108C200 112 192 112 185 107C176 115 160 116 149 108C140 115 126 114 118 106C108 116 101 132 98 150Z', c)
+    + mechas('M112 98C118 80 138 69 164 70C146 76 132 86 126 102C122 98 117 97 112 98ZM176 72C190 74 202 82 208 94C198 88 188 84 180 85Z', c) + fios('M149 108C147 101 148 95 152 89M185 107C187 100 186 94 182 88', c)],
+  Topete: (c) => ['', forma('M98 150C89 126 91 106 102 96C96 74 112 54 138 47C162 40 188 40 203 20C215 32 218 46 211 57C224 64 229 78 224 90C231 108 230 130 222 150C219 134 214 122 206 113C190 104 176 106 160 108C142 111 128 109 117 104C107 116 101 132 98 150Z', c)
+    + mechas('M112 82C118 62 140 56 164 54C182 52 194 46 202 36C202 50 190 60 172 63C146 66 128 70 120 92C116 90 112 88 112 82ZM136 92C154 80 178 82 198 72C190 88 164 90 146 99Z', c) + fios('M117 104C120 84 146 76 172 74C190 72 204 66 211 57M160 108C176 100 200 100 224 90', c)],
+  // o curto sem o topinho, que só aparece debaixo de chapéu
+  Rente: (c) => ['', forma('M98 150C88 96 118 64 162 64C208 64 232 98 222 150C220 134 215 120 206 108C200 112 192 112 185 107C176 115 160 116 149 108C140 115 126 114 118 106C108 116 101 132 98 150Z', c)],
   'Black power': (c) => [
-    cachos([[96, 152, 30], [82, 118, 32], [92, 80, 32], [124, 54, 32], [162, 46, 32], [198, 56, 32], [228, 82, 32], [238, 118, 32], [224, 152, 30]], c) + forma('M84 150L92 70H228L236 150Z', c, SEM),
+    cachos([[96, 152, 30], [82, 118, 32], [92, 80, 32], [124, 54, 32], [162, 46, 32], [198, 56, 32], [228, 82, 32], [238, 118, 32], [224, 152, 30]], c) + forma('M84 150L92 70H228L236 150Z', c, SEM) + voltinhas([[118, 84, 20], [146, 68, 20], [178, 68, 20], [206, 86, 20]], c),
     cachos([[110, 110, 17], [130, 97, 18], [153, 91, 18], [176, 93, 18], [196, 101, 17], [211, 114, 15]], c)],
-  Longo: (c) => [forma('M92 134C82 48 238 48 228 134L240 240C224 256 204 254 196 244H124C116 254 96 256 80 240Z', c),
-    forma('M99 154C90 96 118 66 160 66C206 66 230 98 221 154C214 128 200 111 173 97C150 117 116 122 99 154Z', c) + linha('M124 92C132 82 144 77 156 76', tom(c, 0.25))],
-  Franja: (c) => [forma('M92 134C84 50 236 50 228 134L232 200C224 214 206 212 200 202H120C114 212 96 214 88 200Z', c),
-    forma('M99 140C91 92 120 66 160 66S229 92 221 140C206 131 190 128 160 128S114 131 99 140Z', c) + linha('M132 84C148 77 172 77 188 84', tom(c, 0.25))],
-  Coque: (c) => [bola(160, 50, 27, c) + linha('M148 42C154 35 166 35 172 42', tom(c, 0.25)), forma(FRENTE_PRESA, c)],
-  Chiquinhas: (c) => [cachos([[82, 112, 24], [74, 140, 22], [84, 164, 17], [238, 112, 24], [246, 140, 22], [236, 164, 17]], c), forma(FRENTE_PRESA, c)],
-  Moicano: (c) => ['', forma('M136 104C122 72 126 42 146 22C150 34 157 35 166 16C171 32 180 36 194 30C190 56 194 80 184 104C170 94 150 94 136 104Z', c)
-    + linha('M152 80C149 66 150 54 154 46M168 80C169 66 171 56 175 50', tom(c, 0.25), 4)],
-  Raspado: (c) => ['', forma('M103 128C104 98 126 82 160 82S216 98 217 128C204 108 186 102 160 102S116 108 103 128Z', c, 'fill-opacity=".55" stroke="none"')],
+  Longo: (c) => [forma('M92 134C80 46 240 46 228 134C230 170 246 206 246 236C240 250 232 252 226 248C218 260 202 258 196 246H124C118 258 102 260 94 248C88 252 80 250 74 236C74 206 90 170 92 134Z', c) + fios('M94 248C92 220 98 200 98 176M226 248C228 220 222 200 222 176', c),
+    forma('M99 156C88 96 118 65 160 65C206 65 232 98 221 156C214 130 200 112 173 98C150 118 116 124 99 156Z', c) + mechas('M112 102C120 82 140 73 160 74C142 82 128 94 122 112C118 110 114 106 112 102ZM184 88C200 94 210 106 214 120C204 110 194 102 184 98Z', c) + fios('M173 98C166 92 162 86 160 78', c)],
+  Franja: (c) => [forma('M92 134C82 48 238 48 228 134L234 204C226 218 208 216 200 204H120C112 216 94 218 86 204Z', c) + fios('M100 212C98 196 98 184 100 172M220 212C222 196 222 184 220 172', c),
+    forma('M98 144C88 92 120 65 160 65S232 92 222 144C214 134 208 130 202 128L194 134L184 127L172 133L160 127L148 133L136 127L126 134L118 128C112 130 106 134 98 144Z', c) + mechas('M116 98C130 82 190 82 204 98C190 92 176 90 160 90S130 92 116 98Z', c) + fios('M136 127C136 118 138 110 142 104M160 127V108M184 127C184 118 182 110 178 104', c)],
+  Coque: (c) => [bola(160, 48, 28, c) + mechas('M142 46C144 34 156 28 168 30C158 34 150 40 148 50Z', c) + fios('M178 40C176 56 164 64 148 62', c), PRESA(c)],
+  Chiquinhas: (c) => [cachos([[82, 112, 24], [74, 140, 22], [84, 164, 17], [238, 112, 24], [246, 140, 22], [236, 164, 17]], c), PRESA(c) + fios('M160 66V100', c)],
+  Moicano: (c) => ['', forma('M136 106C120 74 124 42 146 20C150 33 157 34 166 13C171 31 181 35 196 28C191 56 196 82 184 106C170 95 150 95 136 106Z', c)
+    + mechas('M138 74C136 54 140 40 148 32C148 46 146 58 148 78ZM162 42C164 36 166 30 168 26C170 38 168 50 166 60Z', c) + fios('M154 92C150 74 152 58 157 46M170 92C171 74 175 58 182 46', c)],
+  Raspado: (c) => ['', forma('M102 132C102 98 126 81 160 81S218 98 218 132C206 108 186 101 160 101S114 108 102 132Z', c, 'fill-opacity=".62" stroke="none"') + linha('M116 106C126 92 140 88 154 88', brilho(c), 3)],
   Cacheado: (c) => [cachos([[98, 140, 17], [92, 114, 18], [228, 114, 18], [222, 140, 17]], c),
     cachos([[106, 98, 18], [124, 78, 20], [150, 68, 20], [178, 69, 20], [202, 82, 19], [216, 102, 16], [130, 98, 15], [156, 92, 16], [182, 95, 15]], c)],
-  Espetado: (c) => ['', forma('M100 144L86 108L104 104L94 70L122 78L124 42L150 62L168 30L182 60L210 46L208 78L234 76L220 104L236 112L220 144C216 126 208 116 196 108L180 116L164 104L146 116L130 106C110 116 104 128 100 144Z', c)],
-  Tigela: (c) => ['', forma('M92 150C82 88 116 58 160 58S238 88 228 150C222 156 214 156 210 150V134C180 128 140 128 110 134V150C106 156 98 156 92 150Z', c) + linha('M128 82C146 73 174 73 192 82', tom(c, 0.25))],
-  Dreads: (c) => [[84, 104, 124, 196, 216, 236].map((x, i) => linha(`M${120 + i * 16} 84C${x} 110 ${x} 150 ${x} ${[206, 226, 236, 236, 226, 206][i]}`, TRACO, 21) + linha(`M${120 + i * 16} 84C${x} 110 ${x} 150 ${x} ${[206, 226, 236, 236, 226, 206][i]}`, c, 13)).join(''),
-    forma(FRENTE_PRESA, c) + linha('M130 82L120 104M150 74L146 98M172 74L176 98M192 82L202 104', tom(c, -0.35), 4)],
-  'Tranças': (c) => [[[92, -1], [228, 1]].map(([x, l]) => cachos([[x, 150, 14], [x + 3 * l, 172, 14], [x + 5 * l, 194, 13], [x + 5 * l, 215, 12]], c) + bola(x + 5 * l, 231, 7, '#ff3d7f') + forma(`M${x + 5 * l - 7} 238L${x + 5 * l} 254L${x + 5 * l + 7} 238Z`, c)).join(''),
-    forma(FRENTE_PRESA, c) + linha('M160 70V100', tom(c, -0.35), 4)],
-  'Rabo de cavalo': (c) => [forma('M196 66C250 40 284 84 268 138C262 172 270 190 282 200C252 208 232 190 234 156C236 122 232 104 200 96Z', c) + linha('M244 84C256 104 252 130 250 150', tom(c, 0.25), 4),
-    forma(FRENTE_PRESA, c) + bola(212, 78, 9, '#ff3d7f')],
-  Ondulado: (c) => [forma('M94 130C82 48 238 48 226 130C244 146 226 160 240 178C250 196 230 206 242 228C228 252 204 252 196 242H124C116 252 92 252 78 228C90 206 70 196 80 178C94 160 76 146 94 130Z', c),
-    forma('M98 152C88 96 116 64 160 64S232 96 222 152C216 126 204 116 184 112C166 108 160 98 160 90C156 104 146 110 134 112C114 116 104 128 98 152Z', c)],
-  Calvo: (c) => ['', forma('M100 156C92 140 92 118 104 106C110 116 110 134 108 150ZM220 156C228 140 228 118 216 106C210 116 210 134 212 150Z', c) + linha('M146 86C152 78 158 78 162 85M160 84C166 76 172 77 176 85', c, 4)],
-  'De lado': (c) => [forma('M200 90C244 96 240 170 232 206C222 218 206 214 204 200Z', c), forma('M100 146C90 92 120 62 162 62C214 62 236 104 226 172C214 160 214 130 204 112C172 122 126 118 114 108C104 118 102 130 100 146Z', c) + linha('M126 84C152 72 186 76 204 96', tom(c, 0.25))],
-  'Dois coques': (c) => [bola(106, 66, 25, c) + bola(214, 66, 25, c) + linha('M96 60C100 53 110 53 114 59M206 59C210 53 220 53 224 60', tom(c, 0.25), 4), forma(FRENTE_PRESA, c) + linha('M160 70V100', tom(c, -0.35), 4)],
-  Mullet: (c) => [forma('M94 140L82 236L104 226L116 244L132 230H188L204 244L216 226L238 236L226 140Z', c), forma('M99 146C90 94 118 64 162 64C208 64 231 96 221 146C217 130 212 118 200 108L186 120L170 106L154 120L138 106L122 118C108 120 103 130 99 146Z', c) + linha('M136 80C150 74 168 74 182 80', tom(c, 0.25))],
-  Samurai: (c) => [forma('M146 58C132 28 148 10 162 12C178 14 188 30 176 58Z', c), forma(FRENTE_PRESA, c) + forma('M144 52H178V64H144Z', '#e63946', 'stroke-width="4"')],
-  Emo: (c) => [forma('M92 134C84 50 236 50 228 134L234 206L212 196L204 208H118L108 196L86 206Z', c), forma('M98 156C88 94 118 64 162 64C210 64 232 98 222 146C216 128 210 116 198 108C186 138 150 164 116 170C120 160 120 154 118 148C112 156 106 158 98 156Z', c) + linha('M190 86C170 116 146 134 128 144', tom(c, 0.35), 5)],
-  'Trança': (c) => [cachos([[222, 150, 15], [230, 172, 15], [232, 196, 14], [228, 219, 13]], c) + bola(224, 236, 7, '#ffd23f') + forma('M217 242L222 262L232 243Z', c), forma('M99 150C90 94 118 66 160 66C206 66 232 98 224 154C214 130 196 112 146 98C126 108 108 122 99 150Z', c) + linha('M134 84C158 80 184 90 204 110', tom(c, 0.25))],
-  Surfista: (c) => [forma('M92 134C82 48 238 48 228 134C240 160 226 178 238 204C224 212 208 208 200 198H120C112 208 96 212 82 204C94 178 80 160 92 134Z', c), forma('M99 150C92 96 118 66 158 66C152 78 146 98 118 116C108 124 102 134 99 150ZM158 66C204 64 230 98 221 150C214 128 196 116 178 108C166 100 160 84 158 66Z', c)],
+  Espetado: (c) => ['', forma('M99 150C90 134 84 120 82 104L102 106C96 92 92 80 92 66L122 80C120 66 121 52 125 38L149 62C154 50 161 38 170 26C174 38 179 48 184 60C194 54 203 48 214 44C212 56 211 66 210 80L236 74C230 86 226 94 222 106L240 112C234 126 228 138 221 150C218 130 210 117 198 108L182 118L166 105L148 118L132 107C112 117 104 130 99 150Z', c)
+    + mechas('M108 100C106 88 104 82 102 78L124 92C126 80 128 66 130 54L142 78C130 84 122 92 118 106ZM166 62C168 54 170 48 172 44C174 54 178 64 182 74C176 72 170 68 166 62Z', c) + fios('M132 107C132 98 134 90 138 82M166 105C164 94 166 84 170 74M198 108C196 98 198 90 204 82', c)],
+  Tigela: (c) => ['', forma('M90 152C80 86 116 56 160 56S240 86 230 152C224 160 214 160 210 152V136C180 128 140 128 110 136V152C106 160 96 160 90 152Z', c) + mechas('M104 108C110 82 136 70 160 70C140 78 124 90 118 112C114 108 108 106 104 108ZM178 74C196 78 208 90 212 104C202 94 190 88 180 86Z', c) + fios('M136 130C136 120 138 112 142 104M160 129V106M184 130C184 120 182 112 178 104', c)],
+  Dreads: (c) => [[84, 104, 124, 196, 216, 236].map((x, i) => { const d = `M${120 + i * 16} 84C${x} 110 ${x} 150 ${x} ${[206, 226, 236, 236, 226, 206][i]}`; return linha(d, TRACO, 21) + linha(d, c, 13.5) + linha(d, brilho(c), 3).replace('/>', ' transform="translate(-3 0)" stroke-dasharray="14 9"/>'); }).join(''),
+    PRESA(c) + fios('M130 82L120 106M150 74L146 100M172 74L176 100M192 82L202 106', c, 4)],
+  'Tranças': (c) => [[[92, -1], [228, 1]].map(([x, l]) => cachos([[x, 150, 14], [x + 3 * l, 172, 14], [x + 5 * l, 194, 13], [x + 5 * l, 215, 12]], c) + bola(x + 5 * l, 231, 7, '#ff3d7f') + forma(`M${x + 5 * l - 7} 238L${x + 5 * l} 256L${x + 5 * l + 7} 238Z`, c)).join(''),
+    PRESA(c) + fios('M160 66V100', c, 4)],
+  'Rabo de cavalo': (c) => [forma('M196 66C250 38 288 82 270 138C262 172 272 192 288 200C254 212 230 192 234 156C236 122 232 104 200 96Z', c) + mechas('M226 72C250 78 262 100 256 130C250 110 240 92 224 84Z', c) + fios('M244 96C254 122 246 150 256 184', c),
+    PRESA(c) + bola(212, 78, 9, '#ff3d7f')],
+  Ondulado: (c) => [forma('M94 130C82 46 238 46 226 130C246 146 228 160 242 178C252 196 232 208 246 230C230 256 206 254 196 242H124C114 254 90 256 74 230C88 208 68 196 78 178C92 160 74 146 94 130Z', c) + fios('M92 148C104 164 88 182 98 198C104 212 94 224 100 236M228 148C216 164 232 182 222 198C216 212 226 224 220 236', c),
+    forma('M98 156C86 96 116 63 160 63S234 96 222 156C217 130 205 118 185 113C167 109 160 99 160 90C156 105 146 111 134 113C114 118 103 130 98 156Z', c) + mechas('M110 106C114 86 130 74 150 72C138 82 130 92 130 104C122 104 116 106 110 106ZM172 74C190 78 204 90 210 106C200 102 190 100 182 100C178 92 174 84 172 74Z', c) + fios('M160 90V66', c)],
+  Calvo: (c) => ['', forma('M100 158C90 140 90 116 104 104C112 116 111 136 108 152ZM220 158C230 140 230 116 216 104C208 116 209 136 212 152Z', c) + linha('M146 86C152 76 160 76 164 85M160 84C166 73 174 74 178 85', c, 4) + lisa('M122 106C126 98 132 94 140 93C140 98 134 101 130 108C126 112 121 111 122 106Z', '#fff', `${SEM} opacity=".45"`)],
+  'De lado': (c) => [forma('M200 90C248 96 244 170 236 208C226 222 208 218 204 202Z', c), forma('M99 150C88 92 118 60 162 60C216 60 238 104 228 176C216 164 214 132 204 113C172 123 126 119 114 108C104 118 101 134 99 150Z', c) + mechas('M116 90C134 72 166 68 194 82C170 82 146 88 128 102C122 100 118 96 116 90Z', c) + fios('M126 106C146 92 180 88 206 102M204 113C200 106 194 100 186 96', c)],
+  'Dois coques': (c) => [bola(106, 64, 26, c) + bola(214, 64, 26, c) + mechas('M90 62C92 50 102 45 112 46C104 50 98 56 96 66ZM198 62C200 50 210 45 220 46C212 50 206 56 204 66Z', c) + fios('M122 58C120 72 110 78 98 76M230 58C228 72 218 78 206 76', c), PRESA(c) + fios('M160 66V100', c)],
+  Mullet: (c) => [forma('M94 140C90 176 84 208 76 238C88 240 96 236 104 228C106 238 110 246 116 250C124 246 130 240 132 232H188C190 240 196 246 204 250C210 246 214 238 216 228C224 236 232 240 244 238C236 208 230 176 226 140Z', c) + fios('M104 228C102 208 104 192 104 178M216 228C218 208 216 192 216 178', c),
+    forma('M98 150C88 94 118 62 162 62C208 62 232 96 222 150C219 132 213 119 201 109L186 121L170 107L154 121L138 107L122 119C108 121 102 134 98 150Z', c) + mechas('M112 98C120 80 140 71 164 72C146 78 132 88 126 104C120 100 116 98 112 98Z', c) + fios('M138 107C138 98 142 90 146 84M170 107C170 98 172 90 176 84', c)],
+  Samurai: (c) => [forma('M146 58C130 28 148 8 162 10C178 12 190 30 176 58Z', c) + mechas('M150 44C146 30 152 20 162 18C158 28 156 36 158 50Z', c), PRESA(c) + fios('M132 78L126 104M160 66V100M188 78L194 104', c) + forma('M144 52H178V64H144Z', '#e63946', 'stroke-width="3.5"')],
+  Emo: (c) => [forma('M92 134C82 48 238 48 228 134L238 210L214 200L206 212H116L106 200L82 210Z', c), forma('M97 160C86 94 116 62 162 62C212 62 234 98 223 150C217 130 210 117 199 109C187 140 150 166 114 173C119 162 119 156 117 149C111 158 105 160 97 160Z', c) + mechas('M112 102C120 82 140 72 166 72C148 80 130 98 122 122C116 118 112 110 112 102Z', c) + fios('M199 109C192 102 186 92 184 82M117 149C132 138 154 116 164 94', c)],
+  'Trança': (c) => [cachos([[222, 150, 15], [230, 172, 15], [232, 196, 14], [228, 219, 13]], c) + bola(224, 236, 7, '#ffd23f') + forma('M217 242L222 264L232 243Z', c), forma('M98 154C88 94 118 65 160 65C208 65 234 98 225 158C214 132 196 113 146 99C126 109 107 124 98 154Z', c) + mechas('M114 100C124 82 140 74 160 74C184 74 202 88 210 106C190 90 166 86 144 88C132 92 124 98 120 106Z', c) + fios('M146 99C170 98 200 108 218 130', c)],
+  Surfista: (c) => [forma('M92 134C80 46 240 46 228 134C242 160 228 178 242 206C226 216 208 210 200 200H120C112 210 94 216 78 206C92 178 78 160 92 134Z', c) + fios('M100 206C104 192 94 180 98 164M220 206C216 192 226 180 222 164', c), forma('M98 154C90 96 118 65 158 65C152 78 146 98 118 117C108 125 101 138 98 154ZM158 65C206 63 232 98 222 154C215 130 196 117 178 109C166 101 160 84 158 65Z', c) + mechas('M112 108C116 90 128 78 142 74C138 86 130 98 116 110ZM172 76C190 80 204 92 210 108C196 102 184 94 176 86Z', c)],
 };
 // chapéu que tampa o topo: o que passaria por cima dele fica preso embaixo
 const COBREM = ['Boné', 'Coroa', 'Festa', 'Cartola', 'Gorro', 'Papai Noel', 'Caubói', 'Palha', 'Chef', 'Pirata', 'Viking', 'Mago', 'Formatura', 'Capacete', 'Bandana', 'Hélice', 'Boina', 'Turbante', 'Cogumelo', 'Astronauta'];
-const EMBAIXO = { Topete: 'Curto', Moicano: 'Careca', Espetado: 'Curto' };
+const EMBAIXO = { Curto: 'Rente', Topete: 'Rente', Moicano: 'Careca', Espetado: 'Rente' };
 const SO_ATRAS = ['Coque', 'Dois coques'];
 const CUPULA = 'M97 120C92 62 124 42 160 42S228 62 223 120C200 106 120 106 97 120Z';
 const pelucia = (d) => forma(d, '#f4f1ea');
@@ -137,75 +199,93 @@ const CHAPEUS = {
 
 // ------------------------------------------------------------ rosto
 
-const globo = (x, rx = 11, ry = 13) => `<ellipse cx="${x}" cy="150" rx="${rx}" ry="${ry}" fill="#fff" stroke-width="3.5"/>`;
-const iris = (x, y, cor, r = 7) => bola(x, y, r, cor, SEM) + bola(x, y, r * 0.5, '#1d1210', SEM) + bola(x + 2.5, y - 3.5, 2.4, '#fff', SEM);
+const globo = (x, rx = 13, ry = 16) => `<ellipse cx="${x}" cy="149" rx="${rx}" ry="${ry}" fill="#fff" stroke-width="3"/>` + lisa(`M${x - rx + 1} 146C${x - rx + 2} ${149 - ry} ${x + rx - 2} ${149 - ry} ${x + rx - 1} 146C${x + 6} ${156 - ry} ${x - 6} ${156 - ry} ${x - rx + 1} 146Z`, '#c9c3dc', `${SEM} opacity=".7"`)
+  + linha(`M${x - rx - 1} 145C${x - rx + 1} ${146 - ry} ${x + rx - 1} ${146 - ry} ${x + rx + 1} 145`, TRACO, 4.5);
+const iris = (x, y, cor, r = 8.5) => bola(x, y, r, tom(cor, -0.35), SEM) + bola(x, y + r * 0.12, r * 0.8, cor, SEM) + bola(x, y, r * 0.52, '#140c0a', SEM) + bola(x + r * 0.36, y - r * 0.42, r * 0.34, '#fff', SEM) + bola(x - r * 0.38, y + r * 0.45, r * 0.17, '#fff', SEM);
 const nosDois = (f) => f(136) + f(184);
-const abertos = (cor) => nosDois((x) => globo(x) + iris(x, 152, cor));
-const fechados = (cor = TRACO) => linha('M125 154C130 142 143 142 148 154M172 154C177 142 190 142 195 154', cor, 5.5);
+const abertos = (cor) => nosDois((x) => globo(x) + iris(x + (x < 160 ? 1.5 : -1.5), 151, cor));
+/** Pálpebra caída até a altura `y`. */
+const palpebras = (pele, y) => nosDois((x) => lisa(`M${x - 14} ${y}C${x - 14} 126 ${x + 14} 126 ${x + 14} ${y}Z`, corada(pele, 0.13), 'stroke-width="3"') + linha(`M${x - 14} ${y}H${x + 14}`, TRACO, 4.5));
+const fechados = (cor = TRACO) => linha('M122 155C127 139 145 139 150 155M170 155C175 139 193 139 198 155', cor, 5.5) + linha('M121 151L115 148M199 151L205 148', cor, 3.5);
+/** Olho fechado que cabe no buraco da máscara. */
+const fechadosNaMascara = linha('M126 154C130 144 142 144 146 154M174 154C178 144 190 144 194 154', TRACO, 5);
 const OLHOS = {
   Abertos: (_, cor) => abertos(cor),
-  'Com cílios': (_, cor) => abertos(cor) + linha('M125 144L116 138M128 138L121 130M195 144L204 138M192 138L199 130', TRACO, 4),
-  Sonolentos: (pele, cor) => abertos(cor) + forma('M124 151C124 132 148 132 148 151ZM172 151C172 132 196 132 196 151Z', tom(pele, -0.12), 'stroke-width="3.5"'),
-  Piscando: (_, cor) => globo(136) + iris(136, 152, cor) + linha('M173 152C178 145 190 145 195 152'),
+  'Com cílios': (_, cor) => abertos(cor) + lisa('M122 146C118 143 114 140 110 134C118 137 123 137 126 137ZM125 139C121 134 119 131 118 125C124 130 129 132 132 133ZM198 146C202 143 206 140 210 134C202 137 197 137 194 137ZM195 139C199 134 201 131 202 125C196 130 191 132 188 133Z', TRACO, 'stroke-width="1.5"'),
+  Sonolentos: (pele, cor) => abertos(cor) + palpebras(pele, 151),
+  Piscando: (_, cor) => globo(136) + iris(137.5, 151, cor) + linha('M170 153C176 143 192 143 198 152M199 149L205 146', TRACO, 5),
   Bravos: (_, cor) => abertos(cor),
   Felizes: () => fechados(),
-  Arregalados: (_, cor) => nosDois((x) => globo(x, 17, 18) + iris(x, 150, cor, 6)),
-  'De lado': (_, cor) => nosDois((x) => globo(x) + iris(x + 4, 151, cor, 6)),
-  'De gato': (_, cor) => nosDois((x) => `<ellipse cx="${x}" cy="150" rx="13" ry="12" fill="${cor === '#2b1d1a' ? '#b7e34b' : tom(cor, 0.35)}" stroke-width="3.5"/><ellipse cx="${x}" cy="150" rx="3" ry="9" fill="#1d1210" stroke="none"/>`),
-  'Coração': () => nosDois((x) => forma(coracao(x, 150, 14), '#ff2e63', 'stroke-width="3.5"')),
-  Estrela: () => nosDois((x) => forma(estrela(x, 151, 16), OURO, 'stroke-width="3.5"')),
-  Tontos: () => linha('M127 142L145 159M145 142L127 159M175 142L193 159M193 142L175 159'),
-  Brilhantes: (_, cor) => nosDois((x) => globo(x, 15, 17) + bola(x, 152, 11.5, cor, SEM) + bola(x + 4, 146, 4.5, '#fff', SEM) + bola(x - 4, 157, 2.8, '#fff', SEM)),
-  Chorando: (_, cor) => abertos(cor) + forma('M126 160H146V206C146 214 126 214 126 206ZM174 160H194V206C194 214 174 214 174 206Z', '#7fd6ff', 'fill-opacity=".85" stroke-width="3"'),
-  Cansados: (pele, cor) => abertos(cor) + forma('M124 152C124 132 148 132 148 152ZM172 152C172 132 196 132 196 152Z', tom(pele, -0.15), 'stroke-width="3.5"') + linha('M126 168C132 173 140 173 146 168M174 168C180 173 188 173 194 168', tom(pele, -0.4), 3.5),
-  'Cifrão': () => nosDois((x) => globo(x, 15, 17) + linha(`M${x + 6} 143C${x - 2} 137 ${x - 9} 145 ${x} 150C${x + 9} 155 ${x + 2} 163 ${x - 6} 157M${x} 138V162`, '#15803d', 3.5)),
-  Ciclope: (_, cor) => bola(160, 144, 24, '#fff', 'stroke-width="4"') + iris(160, 146, cor, 13),
-  Hipnose: () => nosDois((x) => bola(x, 150, 16, '#fff', 'stroke-width="3.5"') + linha(`M${x} 150C${x + 5} 144 ${x + 8} 154 ${x} 156C${x - 10} 156 ${x - 9} 142 ${x} 141C${x + 13} 141 ${x + 12} 159 ${x + 4} 162`, '#7b2cbf', 3)),
-  Desconfiados: (pele, cor) => nosDois((x) => globo(x) + iris(x - 4, 152, cor, 6)) + forma('M123 148C124 132 148 132 149 148ZM171 148C172 132 196 132 197 148ZM125 157H147C142 166 130 166 125 157ZM173 157H195C190 166 178 166 173 157Z', tom(pele, -0.1), 'stroke-width="3"'),
+  Arregalados: (_, cor) => nosDois((x) => globo(x, 18, 20) + iris(x, 150, cor, 6.5)),
+  'De lado': (_, cor) => nosDois((x) => globo(x) + iris(x + 4.5, 151, cor, 7.5)),
+  'De gato': (_, cor) => nosDois((x) => `<ellipse cx="${x}" cy="149" rx="14" ry="14" fill="${cor === '#2b1d1a' ? '#b7e34b' : tom(cor, 0.35)}" stroke-width="3"/><ellipse cx="${x}" cy="149" rx="3.4" ry="11" fill="#140c0a" stroke="none"/>` + bola(x + 5, 143, 2.6, '#fff', SEM) + linha(x < 160 ? 'M148 138C140 132 126 134 120 146L113 141' : 'M172 138C180 132 194 134 200 146L207 141', TRACO, 4.5)),
+  'Coração': () => nosDois((x) => forma(coracao(x, 149, 16), '#ff2e63', 'stroke-width="3.5"') + bola(x - 7, 144, 3, '#fff', SEM)),
+  Estrela: () => nosDois((x) => forma(estrela(x, 150, 18), OURO, 'stroke-width="3.5"')),
+  Tontos: () => linha('M126 140L146 160M146 140L126 160M174 140L194 160M194 140L174 160', TRACO, 5.5),
+  Brilhantes: (_, cor) => nosDois((x) => globo(x, 16, 19) + bola(x, 151, 13, tom(cor, -0.35), SEM) + bola(x, 153, 10, cor, SEM) + bola(x, 151, 6.5, '#140c0a', SEM) + bola(x + 4.5, 145, 5, '#fff', SEM) + bola(x - 5, 157, 3, '#fff', SEM)),
+  Chorando: (_, cor) => abertos(cor) + forma('M125 161C132 165 140 165 147 161V204C147 214 125 214 125 204ZM173 161C180 165 188 165 195 161V204C195 214 173 214 173 204Z', '#7fd6ff', 'fill-opacity=".88" stroke-width="3"') + linha('M131 172V198M179 172V198', '#fff', 3),
+  Cansados: (pele, cor) => abertos(cor) + palpebras(pele, 152) + linha('M125 169C131 175 141 175 147 169M173 169C179 175 189 175 195 169', corada(pele, 0.42), 3.5),
+  'Cifrão': () => nosDois((x) => globo(x, 16, 19) + linha(`M${x + 6} 143C${x - 2} 137 ${x - 9} 145 ${x} 150C${x + 9} 155 ${x + 2} 163 ${x - 6} 157M${x} 138V162`, '#15803d', 4)),
+  Ciclope: (_, cor) => bola(160, 144, 25, '#fff', 'stroke-width="4"') + iris(160, 146, cor, 14) + linha('M134 138C140 112 180 112 186 138', TRACO, 5),
+  Hipnose: () => nosDois((x) => bola(x, 150, 17, '#fff', 'stroke-width="3.5"') + linha(`M${x} 150C${x + 5} 144 ${x + 8} 154 ${x} 156C${x - 10} 156 ${x - 9} 142 ${x} 141C${x + 13} 141 ${x + 12} 159 ${x + 4} 162`, '#7b2cbf', 3)),
+  Desconfiados: (pele, cor) => nosDois((x) => globo(x) + iris(x - 4, 151, cor, 7.5) + lisa(`M${x - 14} 158C${x - 12} 170 ${x + 12} 170 ${x + 14} 158Z`, corada(pele, 0.1), 'stroke-width="3"')) + palpebras(pele, 146),
 };
 // no erro, olho fechado, de coração ou de estrela não combina com a cara triste
 const ALEGRES = ['Piscando', 'Felizes', 'Coração', 'Estrela', 'Cifrão'];
 
+// [ponta de fora, controle, controle, ponta de dentro] do lado esquerdo; o direito é o espelho
 const FORMAS_SOBRANCELHA = {
-  normal: 'M123 130C129 124 141 124 147 129M173 129C179 124 191 124 197 130',
-  Bravos: 'M121 126L149 137M199 126L171 137',
-  Arregalados: 'M122 122C129 114 141 114 147 120M173 120C179 114 191 114 198 122',
-  Brilhantes: 'M122 122C129 114 141 114 147 120M173 120C179 114 191 114 198 122',
-  acertou: 'M122 126C129 118 141 118 147 124M173 124C179 118 191 118 198 126',
-  errou: 'M120 136C128 134 140 128 146 122M200 136C192 134 180 128 174 122',
-  Desconfiada: 'M122 134L148 135M173 122C179 113 192 114 199 123',
-  Reta: 'M122 129H148M172 129H198',
+  normal: [[119, 131], [126, 121], [138, 119], [149, 126]],
+  Bravos: [[117, 121], [127, 122], [140, 128], [151, 138]],
+  Arregalados: [[118, 122], [126, 109], [139, 107], [149, 114]],
+  Brilhantes: [[118, 122], [126, 110], [139, 108], [149, 115]],
+  acertou: [[117, 125], [125, 111], [139, 110], [149, 118]],
+  errou: [[115, 136], [125, 134], [139, 127], [148, 116]],
+  Reta: [[119, 128], [129, 126], [139, 126], [150, 128]],
 };
-const GROSSURAS = { Grossa: 11, Fina: 3.5, Monocelha: 9 };
+const GROSSURAS = { Grossa: 13, Fina: 4.5, Monocelha: 11 };
+/** Sobrancelha de pincel: cheia perto do nariz, fina na ponta. */
+function pincelada([a, b, c, d], g, espelho) {
+  const x = (n) => (espelho ? 320 - n : n);
+  return `M${x(a[0])} ${a[1]}C${x(b[0])} ${b[1] - g * 0.42} ${x(c[0])} ${c[1] - g * 0.55} ${x(d[0])} ${d[1] - g * 0.45}Q${x(d[0] + g * 0.3)} ${d[1] + g * 0.1} ${x(d[0] - g * 0.05)} ${d[1] + g * 0.5}C${x(c[0])} ${c[1] + g * 0.45} ${x(b[0])} ${b[1] + g * 0.42} ${x(a[0])} ${a[1]}Z`;
+}
 function sobrancelhas(tipo, olhos, humor, cor, pele) {
   if (tipo === 'Sem') return '';
-  if (olhos === 'Ciclope' && !humor) return linha('M136 114C148 104 172 104 184 114', cor, GROSSURAS[tipo] ?? 6);
-  const d = FORMAS_SOBRANCELHA[humor] ?? FORMAS_SOBRANCELHA[tipo] ?? FORMAS_SOBRANCELHA[olhos] ?? FORMAS_SOBRANCELHA.normal;
-  const meio = { acertou: 'M147 124H173', errou: 'M146 122H174' }[humor] ?? (olhos === 'Bravos' ? 'M149 137H171' : ['Arregalados', 'Brilhantes'].includes(olhos) ? 'M147 120H173' : 'M147 129H173');
-  return linha(d, cor, GROSSURAS[tipo] ?? 6) + (tipo === 'Monocelha' ? linha(meio, cor, 9) : '') + (tipo === 'Com risquinho' ? linha('M187 118L193 134', pele, 4) : '');
+  const g = GROSSURAS[tipo] ?? 8.5;
+  const traco = `stroke="${cor}" stroke-width="2"`;
+  if (olhos === 'Ciclope' && !humor) return lisa(`M130 116C146 ${104 - g / 2} 174 ${104 - g / 2} 190 116C174 ${104 + g / 2} 146 ${104 + g / 2} 130 116Z`, cor, traco);
+  const f = FORMAS_SOBRANCELHA[humor] ?? FORMAS_SOBRANCELHA[tipo] ?? FORMAS_SOBRANCELHA[olhos] ?? FORMAS_SOBRANCELHA.normal;
+  const direita = tipo === 'Desconfiada' && !humor ? FORMAS_SOBRANCELHA.Arregalados : f;
+  const esquerda = tipo === 'Desconfiada' && !humor ? [[119, 132], [129, 130], [140, 131], [151, 136]] : f;
+  const y = f[3][1];
+  return lisa(pincelada(esquerda, g), cor, traco) + lisa(pincelada(direita, g, true), cor, traco)
+    + (tipo === 'Monocelha' ? lisa(`M146 ${y - 5}C154 ${y - 2} 166 ${y - 2} 174 ${y - 5}V${y + 5}C166 ${y + 7} 154 ${y + 7} 146 ${y + 5}Z`, cor, SEM) : '') + (tipo === 'Com risquinho' ? linha('M187 112L193 134', pele, 4) : '');
 }
 
+const narizinho = (pele) => lisa('M150 170C148 163 153 158 160 158S172 163 170 170C168 177 152 177 150 170Z', '#c02020', `${SEM} opacity=".13"`) + linha('M154 156C151 162 147 165 149 171C151 175 155 175 158 173M164 175C168 176 172 173 171 168', corada(pele, 0.55), 3.2) + bola(158, 165, 2.6, '#fff', `${SEM} opacity=".5"`);
 const NARIZES = {
-  Normal: (pele) => linha('M154 166C156 172 164 172 166 166', tom(pele, -0.45), 4),
-  Bolinha: (pele) => bola(160, 166, 8, tom(pele, -0.12), `stroke="${tom(pele, -0.5)}" stroke-width="3.5"`),
-  Grande: (pele) => forma('M154 148C150 160 144 164 146 172C150 178 170 178 174 172C176 164 170 160 166 148Z', tom(pele, -0.1), `stroke="${tom(pele, -0.5)}" stroke-width="3.5"`),
-  Pontudo: (pele) => linha('M162 148L172 170L156 172', tom(pele, -0.5), 4),
+  Normal: (pele) => narizinho(pele),
+  Bolinha: (pele) => bola(160, 166, 10, corada(pele, 0.1), `stroke="${corada(pele, 0.55)}" stroke-width="3"`),
+  Grande: (pele) => forma('M154 142C150 156 138 161 140 171C144 180 176 180 180 171C182 161 170 156 166 142C162 138 158 138 154 142Z', corada(pele, 0.08), `stroke="${corada(pele, 0.55)}" stroke-width="3"`),
+  Pontudo: (pele) => lisa('M160 146L176 170L155 174Z', corada(pele, 0.12), SEM) + linha('M160 146C164 154 172 162 176 169C170 173 162 175 154 173', corada(pele, 0.55), 3.4),
   'Palhaço': () => bola(160, 166, 13, '#ff2e4d') + bola(156, 161, 3.5, '#ffb3bf', SEM),
   Porquinho: () => '<ellipse cx="160" cy="167" rx="16" ry="11" fill="#ff9fbf" stroke-width="4"/>' + bola(154, 167, 3, TRACO, SEM) + bola(166, 167, 3, TRACO, SEM),
   Gatinho: () => forma('M152 162H168L160 171Z', '#ff7aa8', 'stroke-width="3"') + linha('M130 168L104 163M130 174L104 177M190 168L216 163M190 174L216 177', TRACO, 3),
-  Piercing: (pele) => linha('M154 166C156 172 164 172 166 166', tom(pele, -0.45), 4) + `<circle cx="160" cy="174" r="5.5" fill="none" stroke="${OURO}" stroke-width="3"/>`,
+  Piercing: (pele) => narizinho(pele) + `<circle cx="160" cy="174" r="5.5" fill="none" stroke="${OURO}" stroke-width="3"/>`,
 };
-const DENTES = 'M141 181H179L177 189H143Z';
-const sorrisao = (labio) => forma('M135 180C150 184 170 184 185 180C184 200 172 208 160 208S136 200 135 180Z', '#7a1f2b', labio ? `stroke="${labio}" stroke-width="7"` : '')
-  + forma(DENTES, '#fff', SEM) + forma('M146 200C152 194 168 194 174 200C168 206 152 206 146 200Z', '#ff7a8a', SEM);
+const DENTES = 'M136 180C150 185 170 185 184 180C183 187 181 191 179 192C166 195 154 195 141 192C139 191 137 187 136 180Z';
+const covinhas = linha('M127 179C129 182 131 183 134 182M193 179C191 182 189 183 186 182', TRACO, 3);
+const sorrisao = (labio, d = 'M131 179C149 185 171 185 189 179C191 202 177 212 160 212S129 202 131 179Z') => lisa(d, '#6d1524', labio ? `stroke="${labio}" stroke-width="6"` : 'stroke-width="3.5"')
+  + lisa('M143 204C148 194 172 194 177 204C172 210 148 210 143 204Z', '#ff7285', SEM) + lisa(DENTES, '#fff', SEM) + linha('M141 192C154 195 166 195 179 192', '#cfc8dd', 1.6) + (labio ? '' : covinhas);
+const GARGALHADA = 'M128 176C148 183 172 183 192 176C195 200 179 212 160 212S125 200 128 176Z';
 const BOCAS = {
   'Sorrisão': (batom) => sorrisao(batom),
   'Sorriso leve': () => linha('M140 186C150 197 170 197 180 186'),
   'Dentuço': () => forma('M150 190H170V205H150Z', '#fff', 'stroke-width="3.5"') + linha('M160 191V204', TRACO, 3) + linha('M138 185C150 194 170 194 182 185'),
   'Língua': () => forma('M154 191H176V202C176 215 154 215 154 202Z', '#ff7a8a', 'stroke-width="4"') + linha('M138 185C150 195 170 195 182 185'),
   Batom: (batom = '#e0245e') => forma('M138 187C146 178 154 178 160 183C166 178 174 178 182 187C174 200 146 200 138 187Z', batom, 'stroke-width="3.5"') + linha('M142 187C152 190 168 190 178 187', tom(batom, -0.4), 3),
-  Surpresa: () => '<ellipse cx="160" cy="193" rx="11" ry="14" fill="#7a1f2b"/>',
-  Banguela: (batom) => sorrisao(batom) + forma('M155 181H166V190H155Z', '#7a1f2b', SEM),
+  Surpresa: () => '<ellipse cx="160" cy="194" rx="12" ry="15" fill="#6d1524"/>' + lisa('M151 201C154 195 166 195 169 201C166 207 154 207 151 201Z', '#ff7285', SEM),
+  Banguela: (batom) => sorrisao(batom) + forma('M155 181H166V190H155Z', '#6d1524', SEM),
   Aparelho: (batom) => sorrisao(batom) + linha('M143 185H177', '#4c8dff', 3) + [148, 156, 164, 172].map((x) => bola(x, 185, 2.4, '#c9ccd6', 'stroke-width="1"')).join(''),
   Vampiro: () => linha('M136 184C150 194 170 194 184 184') + forma('M143 189L147 202L152 191ZM168 191L173 202L177 189Z', '#fff', 'stroke-width="3"'),
   'De ladinho': () => linha('M144 192C158 196 174 192 182 180M178 177L187 181'),
@@ -214,7 +294,7 @@ const BOCAS = {
   Pirulito: () => linha('M140 186C150 194 164 194 174 188') + linha('M168 192L200 214', '#f4f1ea', 5) + bola(206, 218, 14, '#ff3d7f') + linha('M199 218C202 210 212 212 212 219C211 225 204 224 206 219', '#fff', 3),
   Chupeta: () => forma('M136 190C136 176 184 176 184 190S136 204 136 190Z', '#4cc9f0') + bola(160, 190, 7, '#fff') + '<circle cx="160" cy="206" r="10" fill="none"/>',
   Apito: () => linha('M140 186C146 191 150 191 154 190') + forma('M152 184H196V196H184C184 212 160 212 160 196H152Z', '#ff9f1c') + bola(172, 196, 4, TRACO, SEM),
-  Gritando: (batom) => forma('M138 180C150 174 170 174 182 180C188 202 176 214 160 214S132 202 138 180Z', '#7a1f2b', batom ? `stroke="${batom}" stroke-width="7"` : '') + forma('M144 181H176L173 188H147Z', '#fff', SEM) + forma('M146 206C152 197 168 197 174 206C168 212 152 212 146 206Z', '#ff7a8a', SEM),
+  Gritando: (batom) => forma('M138 180C150 174 170 174 182 180C188 202 176 214 160 214S132 202 138 180Z', '#6d1524', batom ? `stroke="${batom}" stroke-width="7"` : '') + forma('M144 181H176L173 188H147Z', '#fff', SEM) + forma('M146 206C152 197 168 197 174 206C168 212 152 212 146 206Z', '#ff7a8a', SEM),
   Nervosa: () => forma('M138 182H182V202H138Z', '#fff') + linha('M138 192H182M149 182V202M160 182V202M171 182V202', TRACO, 3),
   'Linguão': (batom) => sorrisao(batom) + forma('M147 194H173V222C173 240 147 240 147 222Z', '#ff6f86', 'stroke-width="4"') + linha('M160 198V222', '#d9435e', 3),
   'Dente de ouro': (batom) => sorrisao(batom) + forma('M163 181H172V190H163Z', OURO, 'stroke-width="2"'),
@@ -222,21 +302,21 @@ const BOCAS = {
   Chiclete: () => bola(162, 196, 18, '#ff8fc7') + linha('M152 190C154 185 158 183 162 183', '#fff', 4),
   Rosa: () => linha('M138 187C150 194 170 194 182 187') + linha('M134 194L196 188', '#2a9d5f', 5) + bola(204, 186, 12, '#e63946') + linha('M199 186C201 180 209 181 208 187C206 191 202 189 203 186', '#8c1238', 2.5) + forma('M176 190C178 200 188 202 190 190Z', '#2a9d5f', 'stroke-width="3"'),
 };
-const BOCA_ERROU = linha('M142 200C150 188 170 188 178 200');
+const BOCA_ERROU = linha('M140 202C149 187 171 187 180 202', TRACO, 5) + linha('M150 211C156 208 164 208 170 211', TRACO, 3);
 
 const DETALHES = {
   Nenhum: () => '',
-  Sardas: (pele) => [[119, 170], [126, 175], [118, 179], [201, 170], [194, 175], [202, 179]].map(([x, y]) => bola(x, y, 2.6, tom(pele, -0.4), SEM)).join(''),
+  Sardas: (pele) => [[119, 170], [126, 175], [118, 179], [201, 170], [194, 175], [202, 179]].map(([x, y]) => bola(x, y, 2.6, corada(pele, 0.4), SEM)).join(''),
   Bochechas: () => bola(120, 173, 11, '#ff5f7e', `${SEM} opacity=".5"`) + bola(200, 173, 11, '#ff5f7e', `${SEM} opacity=".5"`),
   Curativo: () => '<g transform="rotate(-24 200 172)"><rect x="186" y="166" width="28" height="12" rx="6" fill="#f7d9a8" stroke-width="3"/><path d="M197 168v8M203 168v8" stroke-width="2"/></g>',
-  Cicatriz: (pele) => linha('M196 126L204 178', tom(pele, -0.4), 5) + linha('M192 140L204 137M193 156L207 153M197 170L209 167', tom(pele, -0.4), 3),
-  Pinta: () => bola(190, 184, 4, TRACO, SEM),
+  Cicatriz: (pele) => linha('M196 126L204 178', corada(pele, 0.4), 5) + linha('M192 140L204 137M193 156L207 153M197 170L209 167', corada(pele, 0.4), 3),
+  Pinta: () => bola(201, 180, 4.2, TRACO, SEM),
   Guerreiro: () => linha('M108 164L128 168M110 173L128 176M212 164L192 168M210 173L192 176', '#1d1a26', 6),
   Torcida: () => linha('M108 164L128 168M212 164L192 168', '#15a34a', 7) + linha('M110 173L128 177M210 173L192 177', OURO, 7),
   'Coraçãozinho': () => forma(coracao(200, 173, 9), '#ff2e63', SEM),
   Raio: () => forma(raio(196, 152, 34), '#ff3d3d', 'stroke="#3a86ff" stroke-width="4"'),
-  Estrelinhas: () => forma(`${estrela(118, 172, 8)}${estrela(202, 172, 8)}${estrela(130, 182, 5)}${estrela(190, 182, 5)}`, OURO, 'stroke-width="1.5"'),
-  Rugas: (pele) => linha('M140 108C152 104 168 104 180 108M144 117C154 114 166 114 176 117M118 164C122 168 128 169 132 168M202 164C198 168 192 169 188 168', tom(pele, -0.35), 3),
+  Estrelinhas: () => forma(`${estrela(118, 172, 8)}${estrela(202, 172, 8)}${estrela(113, 186, 5)}${estrela(207, 186, 5)}`, OURO, 'stroke-width="1.5"'),
+  Rugas: (pele) => linha('M140 108C152 104 168 104 180 108M144 117C154 114 166 114 176 117M118 164C122 168 128 169 132 168M202 164C198 168 192 169 188 168', corada(pele, 0.35), 3),
 };
 
 const BIGODE = 'M160 173C150 167 136 171 126 182C140 187 152 185 160 179C168 185 180 187 194 182C184 171 170 167 160 173Z';
@@ -258,7 +338,7 @@ const BIGODES = {
   'Barba cheia': (c) => forma(BIGODE, c, 'stroke-width="4"'),
   'Barba longa': (c) => forma(BIGODE, c, 'stroke-width="4"'),
   'Bigodão': (c) => forma('M160 172C146 164 124 170 116 186C110 192 104 190 100 184C104 204 124 208 138 198C148 194 156 188 160 182C164 188 172 194 182 198C196 208 216 204 220 184C216 190 210 192 204 186C196 170 174 164 160 172Z', c, 'stroke-width="4"'),
-  'Bigode fino': (c) => linha('M156 177C148 176 140 178 132 182M164 177C172 176 180 178 188 182', c, 5),
+  'Bigode fino': (c) => linha('M157 176C148 171 139 176 129 181C121 184 115 179 119 174M163 176C172 171 181 176 191 181C199 184 205 179 201 174', c, 5), // com as pontas viradas, igual ao do Zé
 };
 
 const lente = (d, cor, opacidade) => forma(d, cor, `fill-opacity="${opacidade}"`);
@@ -296,42 +376,122 @@ const BRINCOS = {
 
 /** Cor de enfeite que aparece sobre a cor da roupa. */
 const contraste = (c) => (['#f4f1ea', OURO, '#a3e635', '#5eead4', '#c4b5fd'].includes(c) ? '#33303f' : '#f4f1ea');
-const TRONCO = 'M64 326C64 276 84 254 126 244C140 258 180 258 194 244C236 254 256 276 256 326Z';
+// O corpo tem dois recortes: braços para baixo (TRONCO) e braços levantados (PEITO, só o tronco).
+const TRONCO = 'M58 332C58 286 78 260 124 246C140 259 180 259 196 246C242 260 262 286 262 332Z';
+const PEITO = 'M90 332C93 306 90 290 87 272C95 257 110 250 124 246C140 259 180 259 196 246C210 250 225 257 233 272C230 290 227 306 230 332Z';
+const GOLA_REDONDA = (c) => forma('M121 246C134 270 186 270 199 246L206 249C194 282 126 282 114 249Z', tom(c, -0.22), 'stroke-width="3"');
+const GOLA_V = (c) => forma('M125 244L160 276L195 244L205 250L160 292L115 250Z', c, 'stroke-width="3.5"');
+const COLARINHO = (c) => forma('M126 241L160 272L142 296L112 256Z', c, 'stroke-width="3.5"') + forma('M194 241L160 272L178 296L208 256Z', c, 'stroke-width="3.5"');
+const dobras = (c) => linha('M112 312C118 308 122 302 124 296M208 312C202 308 198 302 196 296', tom(c, -0.3), 3);
+const quadriculado = (c) => linha('M70 240V332M100 240V332M130 240V332M190 240V332M220 240V332M250 240V332', tom(c, -0.4), 9) + linha('M40 278H280M40 306H280', tom(c, -0.4), 9) + linha('M85 240V332M115 240V332M160 240V332M205 240V332M235 240V332M40 292H280M40 320H280', contraste(c), 2.5);
+// roupa: [o que vai pintado no tecido, o que vai por cima (golas, lapelas, botões)]
 const ROUPAS = {
-  Camiseta: (c) => forma(TRONCO, c) + linha('M122 245C138 266 182 266 198 245', tom(c, -0.3)),
-  Listrada: (c) => forma(TRONCO, c) + forma('M82 270C130 286 190 286 238 270L246 284C194 300 126 300 74 284ZM69 298C126 314 194 314 251 298L254 312C194 326 126 326 66 312Z', contraste(c), SEM) + forma(TRONCO, 'none'),
-  Social: (c) => forma(TRONCO, c) + forma('M126 243L160 286L194 243L206 254L176 292L160 282L144 292L114 254Z', '#fff')
-    + forma('M151 276H169L172 290L166 326H154L148 290Z', tom(c, -0.45)),
-  Moletom: (c) => forma('M106 252C110 226 210 226 214 252C204 274 116 274 106 252Z', tom(c, -0.25)) + forma(TRONCO, c)
-    + linha('M122 246C132 272 188 272 198 246', tom(c, -0.3), 7) + linha('M144 268V298M176 268V298', '#fff', 5),
-  Regata: (c, pele) => forma(TRONCO, pele) + forma('M102 326C106 296 104 270 108 249L128 244C132 284 188 284 192 244L212 249C216 270 214 296 218 326Z', c),
-  'Super-herói': (c) => forma('M70 326C52 288 82 242 116 244H204C238 242 268 288 250 326Z', tom(c, -0.45)) + forma('M88 326C86 280 96 256 126 246C140 260 180 260 194 246C224 256 234 280 232 326Z', c)
-    + forma(estrela(160, 292, 22), c === OURO ? '#e63946' : OURO),
-  Time: (c) => forma(TRONCO, c) + forma('M126 243L160 276L194 243L202 249L160 290L118 249Z', contraste(c)) + linha('M140 298L148 292V320', contraste(c), 7) + `<ellipse cx="172" cy="306" rx="9" ry="13" fill="none" stroke="${contraste(c)}" stroke-width="7"/>`,
-  Terno: (c) => forma(TRONCO, c) + forma('M130 246L160 326L190 246C178 256 142 256 130 246Z', '#fff') + forma('M152 262H168L166 274L172 312L160 326L148 312L154 274Z', '#e63946', 'stroke-width="4"') + forma('M128 244L106 262L118 282L108 288L156 326L126 250ZM192 244L214 262L202 282L212 288L164 326L194 250Z', tom(c, -0.25)),
-  Jaqueta: (c) => forma(TRONCO, '#f4f1ea') + forma('M126 244C84 254 64 276 64 326H142L132 250ZM194 244C236 254 256 276 256 326H178L188 250Z', c) + forma('M126 243L108 258L132 284L138 262ZM194 243L212 258L188 284L182 262Z', tom(c, -0.3)) + linha('M94 306H122M198 306H226', tom(c, -0.4), 4),
-  'Macacão': (c) => forma(TRONCO, '#f4f1ea') + linha('M90 268C130 280 190 280 230 268M74 294C100 302 220 302 246 294', '#e63946', 7) + forma('M112 326V282H208V326Z', c) + linha('M118 284L108 250M202 284L212 250', TRACO, 17) + linha('M118 284L108 250M202 284L212 250', c, 9) + bola(119, 290, 6, OURO, 'stroke-width="3"') + bola(201, 290, 6, OURO, 'stroke-width="3"') + forma('M142 298H178V326H142Z', tom(c, -0.15), 'stroke-width="3.5"'),
-  Xadrez: (c) => forma(TRONCO, c) + linha('M100 258V326M130 262V326M190 262V326M220 258V326', tom(c, -0.4), 9) + linha('M80 278H240M68 306H252', tom(c, -0.4), 9) + linha('M115 260V326M160 264V326M205 260V326M72 292H248', contraste(c), 2.5) + forma(TRONCO, 'none') + forma('M126 243L160 278L194 243L206 254L176 288L160 274L144 288L114 254Z', c),
-  Bolinhas: (c) => forma(TRONCO, c) + [[96, 276], [126, 272], [194, 272], [224, 276], [82, 304], [112, 300], [142, 294], [178, 294], [208, 300], [238, 304], [160, 314], [128, 320], [192, 320]].map(([x, y]) => bola(x, y, 6.5, contraste(c), SEM)).join('') + linha('M122 245C138 266 182 266 198 245', tom(c, -0.3)),
-  'Coração': (c) => forma(TRONCO, c) + linha('M122 245C138 266 182 266 198 245', tom(c, -0.3)) + forma(coracao(160, 294, 20), ['#e63946', '#ff5fa2'].includes(c) ? '#fff' : '#ff2e63'),
-  Raio: (c) => forma(TRONCO, c) + linha('M122 245C138 266 182 266 198 245', tom(c, -0.3)) + forma(raio(160, 294, 27), c === OURO ? '#33303f' : OURO),
-  'Gola alta': (c) => forma(TRONCO, c) + forma('M130 228C146 238 174 238 190 228L196 254C176 268 144 268 124 254Z', tom(c, -0.12)),
-  Quimono: (c) => forma(TRONCO, c) + forma('M196 243L112 326H142L206 256Z', contraste(c)) + forma('M124 243L190 326H162L114 256Z', contraste(c)) + forma('M74 312H246L250 326H70Z', '#33303f'),
-  Havaiana: (c) => forma(TRONCO, c) + [[92, 284], [122, 304], [200, 302], [228, 282]].map(([x, y], i) => florzinha(x, y, 0.6, i % 2 ? '#f4f1ea' : contraste(c))).join('') + linha('M160 280V326', tom(c, -0.35), 4) + forma('M126 243L160 280L194 243L208 256L176 294L160 280L144 294L112 256Z', tom(c, 0.3)),
-  Alcinha: (c, pele) => forma(TRONCO, pele) + linha('M116 280L122 246M204 280L198 246', TRACO, 13) + linha('M116 280L122 246M204 280L198 246', c, 6) + forma('M96 326C98 300 102 284 108 274C128 272 146 278 160 290C174 278 192 272 212 274C218 284 222 300 224 326Z', c),
-  'Seleção': (c) => forma(TRONCO, c) + forma('M126 243L160 276L194 243L203 250L160 291L117 250Z', '#15a34a') + linha('M70 300L82 304M250 300L238 304', '#15a34a', 7) + bola(196, 292, 10, '#1d4ed8', 'stroke-width="3"') + forma(estrela(196, 272, 6), '#15a34a', SEM),
-  'Time listrado': (c) => forma(TRONCO, '#f4f1ea') + linha('M88 270V326M124 252V326M160 260V326M196 252V326M232 270V326', c, 18) + forma(TRONCO, 'none') + forma('M126 243L160 272L194 243L202 249L160 286L118 249Z', c),
-  'Time faixa': (c) => forma(TRONCO, c) + forma('M92 258L118 247L238 326H198Z', contraste(c), SEM) + forma(TRONCO, 'none') + forma('M126 243L160 272L194 243L202 249L160 286L118 249Z', contraste(c)) + bola(202, 278, 9, OURO, 'stroke-width="3"'),
-  Carnaval: (c, pele) => forma(TRONCO, pele) + forma('M96 326L104 280L128 268L160 292L192 268L216 280L224 326Z', c) + linha('M106 280L124 246M214 280L196 246', OURO, 7) + [[116, 292], [138, 290], [182, 290], [204, 292], [124, 312], [160, 312], [196, 312]].map(([x, y], i) => forma(estrela(x, y, 8), i % 2 ? '#fff' : OURO, SEM)).join('') + bola(160, 292, 8, '#4cc9f0', 'stroke-width="3"'),
-  'Festa junina': (c) => ROUPAS.Xadrez(c) + forma('M92 288L118 284L122 308L96 312Z', '#ffd23f', 'stroke-width="3" stroke-dasharray="6 4"') + forma('M202 294L226 298L222 320L198 316Z', '#38b26a', 'stroke-width="3" stroke-dasharray="6 4"'),
-  Jaleco: (c) => forma(TRONCO, c) + forma('M126 244C84 254 64 276 64 326H150L140 262ZM194 244C236 254 256 276 256 326H170L180 262Z', '#fff') + linha('M192 296H220M206 284V308', '#e63946', 6),
-  Astronauta: (c) => forma(TRONCO, c) + forma('M118 246C134 270 186 270 202 246L210 256C190 286 130 286 110 256Z', '#9aa3b5') + forma('M124 292H196V322H124Z', '#c9ccd6', 'stroke-width="4"') + bola(140, 307, 6, '#e63946', 'stroke-width="3"') + bola(160, 307, 6, OURO, 'stroke-width="3"') + bola(180, 307, 6, '#38b000', 'stroke-width="3"') + forma('M80 284H100V298H80Z', '#3a86ff', 'stroke-width="3"'),
-  Armadura: (c) => forma(TRONCO, c) + forma('M62 300C62 262 92 248 118 254C122 276 104 296 62 300ZM258 300C258 262 228 248 202 254C198 276 216 296 258 300Z', tom(c, 0.25)) + linha('M160 262V326M116 300C140 310 180 310 204 300', tom(c, -0.4), 5) + [[84, 280], [236, 280], [132, 280], [188, 280]].map(([x, y]) => bola(x, y, 4, OURO, 'stroke-width="2.5"')).join(''),
-  Roqueiro: (c) => forma(TRONCO, '#f4f1ea') + forma('M126 244C84 254 64 276 64 326H140L128 250ZM194 244C236 254 256 276 256 326H180L192 250Z', c) + [[86, 268], [102, 258], [218, 258], [234, 268], [76, 284], [244, 284]].map(([x, y]) => forma(`M${x - 7} ${y + 4}L${x} ${y - 13}L${x + 7} ${y + 4}Z`, '#dfe5f0', 'stroke-width="3"')).join('') + forma(raio(160, 296, 22), '#e63946'),
-  Esqueleto: (c) => forma(TRONCO, c) + linha('M160 262V326M126 274C140 268 150 270 160 276C170 270 180 268 194 274M120 294C138 286 150 288 160 294C170 288 182 286 200 294M118 314C138 306 150 308 160 314C170 308 182 306 202 314', contraste(c), 7),
+  Camiseta: (c) => [dobras(c), GOLA_REDONDA(c)],
+  Listrada: (c) => [linha('M40 272C130 294 190 294 280 272M40 300C130 322 190 322 280 300', contraste(c), 13), GOLA_REDONDA(c)],
+  Social: (c) => [linha('M160 280V332', tom(c, -0.3), 3) + dobras(c), COLARINHO('#ffffff') + forma('M151 274H169L173 288L167 332H153L147 288Z', tom(c, -0.45), 'stroke-width="3.5"') + linha('M150 300L170 291M150 314L170 305', tom(c, 0.25), 4)],
+  Moletom: (c) => [dobras(c) + lisa('M118 332V312C118 306 202 306 202 312V332Z', tom(c, -0.14), `stroke="${tom(c, -0.4)}" stroke-width="3"`), forma('M118 244C100 246 98 262 108 270C132 288 188 288 212 270C222 262 220 246 202 244C206 262 184 268 160 268S114 262 118 244Z', tom(c, -0.16)) + linha('M143 278V304M177 278V304', TRACO, 7) + linha('M143 278V304M177 278V304', '#fff', 3.5)],
+  Regata: (c, pele) => [lisa('M40 230H280V332H40Z', pele, SEM) + linha('M134 262C142 268 150 268 156 264M186 262C178 268 170 268 164 264', corada(pele, 0.35), 3), forma('M100 336C104 304 102 278 104 252L126 245C130 290 190 290 194 245L216 252C218 278 216 304 220 336Z', c)],
+  'Super-herói': (c) => [dobras(c), GOLA_REDONDA(tom(c, -0.3)) + forma('M130 278H190L202 298L160 336L118 298Z', '#fff', 'stroke-width="3.5"') + forma(estrela(160, 302, 18), c === OURO ? '#e63946' : OURO, 'stroke-width="3"')],
+  Time: (c) => [dobras(c), GOLA_V(contraste(c)) + linha('M141 304L149 298V328', TRACO, 11) + `<ellipse cx="173" cy="313" rx="9" ry="13" fill="none" stroke-width="11"/>` + linha('M141 304L149 298V328', contraste(c), 6.5) + `<ellipse cx="173" cy="313" rx="9" ry="13" fill="none" stroke="${contraste(c)}" stroke-width="6.5"/>`],
+  // a lapela, o lenço e o brilho do paletó são os do Zé
+  Terno: (c) => [[[84, 300], [100, 282], [96, 318], [226, 300], [214, 284], [120, 322], [206, 320], [236, 322]].map(([x, y], i) => lisa(estrela(x, y, i % 2 ? 2.6 : 4), brilho(c), `${SEM} opacity=".8"`)).join(''),
+    forma('M130 246L160 336L190 246C178 260 142 260 130 246Z', '#fff', 'stroke-width="3.5"') + forma('M152 262H168L166 274L172 314L160 330L148 314L154 274Z', '#e63946', 'stroke-width="3.5"') + forma('M126 243L104 260L116 282L104 288L156 334C150 306 136 270 126 243ZM194 243L216 260L204 282L216 288L164 334C170 306 184 270 194 243Z', tom(c, 0.1)) + forma('M206 298L212 288L218 296L226 288L228 300Z', '#e63946', 'stroke-width="3"')],
+  Jaqueta: (c) => [lisa('M40 230H280V332H40Z', '#f4f1ea', SEM) + lisa('M128 236H40V336H144L134 262ZM192 236H280V336H176L186 262Z', c) + linha('M96 308H124M196 308H224', tom(c, -0.45), 4), forma('M125 242L104 257L131 288L140 262ZM195 242L216 257L189 288L180 262Z', tom(c, -0.25))],
+  'Macacão': (c) => [lisa('M40 230H280V332H40Z', '#f4f1ea', SEM) + linha('M50 272C130 290 190 290 270 272M50 296C130 312 190 312 270 296', '#e63946', 7), forma('M108 262L122 256L130 292H114ZM212 262L198 256L190 292H206Z', c, 'stroke-width="3.5"') + forma('M110 336V288C126 294 194 294 210 288V336Z', c) + bola(121, 294, 6, OURO, 'stroke-width="3"') + bola(199, 294, 6, OURO, 'stroke-width="3"') + forma('M142 306H178V336H142Z', tom(c, -0.12), 'stroke-width="3" stroke-dasharray="7 4"')],
+  Xadrez: (c) => [quadriculado(c), COLARINHO(c)],
+  Bolinhas: (c) => [[[72, 288], [96, 270], [126, 282], [194, 282], [224, 270], [248, 288], [78, 312], [108, 302], [142, 298], [178, 298], [212, 302], [242, 312], [160, 318], [126, 322], [194, 322]].map(([x, y]) => bola(x, y, 6.5, contraste(c), SEM)).join(''), GOLA_REDONDA(c)],
+  'Coração': (c) => [dobras(c), GOLA_REDONDA(c) + forma(coracao(160, 303, 20), ['#e63946', '#ff5fa2'].includes(c) ? '#fff' : '#ff2e63', 'stroke-width="3.5"')],
+  Raio: (c) => [dobras(c), GOLA_REDONDA(c) + forma(raio(160, 304, 25), c === OURO ? '#33303f' : OURO, 'stroke-width="3.5"')],
+  'Gola alta': (c) => [dobras(c), forma('M130 226C146 236 174 236 190 226L199 254C178 272 142 272 121 254Z', tom(c, -0.08)) + linha('M140 240L138 260M153 243V265M167 243V265M180 240L182 260', tom(c, -0.35), 2.6)],
+  Quimono: (c) => [dobras(c), forma('M196 242L106 336H142L209 254Z', contraste(c), 'stroke-width="3.5"') + forma('M124 242L196 336H160L111 254Z', contraste(c), 'stroke-width="3.5"') + forma('M80 312H240V336H80Z', '#33303f')],
+  Havaiana: (c) => [[[82, 288], [116, 308], [206, 306], [238, 284], [98, 326], [228, 324]].map(([x, y], i) => florzinha(x, y, 0.62, i % 2 ? '#f4f1ea' : contraste(c))).join('') + linha('M160 284V332', tom(c, -0.35), 3.5), COLARINHO(tom(c, 0.22))],
+  Alcinha: (c, pele) => [lisa('M40 230H280V332H40Z', pele, SEM) + linha('M134 260C142 266 150 266 155 262M186 260C178 266 170 266 165 262', corada(pele, 0.35), 3), linha('M112 284L122 247M208 284L198 247', TRACO, 13) + linha('M112 284L122 247M208 284L198 247', c, 6) + forma('M98 336C100 306 102 290 106 278C126 274 146 280 160 294C174 280 194 274 214 278C218 290 220 306 222 336Z', c)],
+  'Seleção': (c) => [dobras(c), GOLA_V('#15a34a') + bola(202, 300, 11, '#1d4ed8', 'stroke-width="3"') + forma(estrela(202, 281, 6), '#15a34a', SEM)],
+  'Time listrado': (c) => [lisa('M40 230H280V332H40Z', '#f4f1ea', SEM) + linha('M70 240V332M100 240V332M130 240V332M160 240V332M190 240V332M220 240V332M250 240V332', c, 15), GOLA_V(c)],
+  'Time faixa': (c) => [lisa('M84 240L122 240L262 332H214Z', contraste(c), SEM), GOLA_V(contraste(c)) + bola(206, 282, 9, OURO, 'stroke-width="3"')],
+  Carnaval: (c, pele) => [lisa('M40 230H280V332H40Z', pele, SEM), linha('M106 282L124 246M214 282L196 246', TRACO, 11) + linha('M106 282L124 246M214 282L196 246', OURO, 5) + forma('M96 336L102 284L128 270L160 294L192 270L218 284L224 336Z', c) + [[116, 296], [138, 294], [182, 294], [204, 296], [126, 316], [160, 316], [194, 316]].map(([x, y], i) => forma(estrela(x, y, 7), i % 2 ? '#fff' : OURO, SEM)).join('') + bola(160, 294, 9, '#4cc9f0', 'stroke-width="3"')],
+  'Festa junina': (c) => [quadriculado(c), COLARINHO(c) + forma('M94 296L120 292L124 316L98 320Z', OURO, 'stroke-width="3" stroke-dasharray="6 4"') + forma('M200 300L224 304L220 326L196 322Z', '#38b26a', 'stroke-width="3" stroke-dasharray="6 4"')],
+  Jaleco: (c) => [lisa('M40 230H280V332H40Z', '#ffffff', SEM) + dobras('#d5d9e6'), forma('M130 246L160 336L190 246C178 260 142 260 130 246Z', c, 'stroke-width="3.5"') + forma('M126 243L106 260L118 280L110 286L156 334C150 306 136 270 126 243ZM194 243L214 260L202 280L210 286L164 334C170 306 184 270 194 243Z', '#ffffff') + linha('M206 306H224M215 297V315', '#e63946', 6)],
+  Astronauta: (c) => [dobras(c), forma('M116 244C134 272 186 272 204 244L213 254C192 290 128 290 107 254Z', '#9aa3b5') + forma('M122 298H198V332H122Z', '#c9ccd6', 'stroke-width="3.5"') + bola(140, 314, 6, '#e63946', 'stroke-width="3"') + bola(160, 314, 6, OURO, 'stroke-width="3"') + bola(180, 314, 6, '#38b000', 'stroke-width="3"') + forma('M96 284H114V298H96Z', '#3a86ff', 'stroke-width="3"')],
+  Armadura: (c) => [linha('M160 272V332M108 306C140 320 180 320 212 306', tom(c, -0.4), 4) + [[108, 288], [212, 288], [136, 290], [184, 290]].map(([x, y]) => bola(x, y, 4, OURO, 'stroke-width="2.5"')).join(''), forma('M118 242C132 266 188 266 202 242L212 252C194 284 126 284 108 252Z', tom(c, 0.25))],
+  Roqueiro: (c) => [lisa('M40 230H280V332H40Z', '#f4f1ea', SEM) + lisa('M130 236H40V336H142L130 256ZM190 236H280V336H178L190 256Z', c) + linha('M98 296L116 290M222 296L204 290', '#c9ccd6', 3), forma('M125 242L100 262L116 280L104 290L146 326L134 266ZM195 242L220 262L204 280L216 290L174 326L186 266Z', tom(c, 0.12)) + forma(raio(160, 300, 20), '#e63946', 'stroke-width="3"') + [[84, 268], [98, 260], [222, 260], [236, 268]].map(([x, y]) => lisa(`M${x - 7} ${y + 4}L${x} ${y - 13}L${x + 7} ${y + 4}Z`, '#dfe5f0', 'stroke-width="3"')).join('')],
+  Esqueleto: (c) => [linha('M160 262V332M118 282C134 274 150 276 160 282C170 276 186 274 202 282M112 304C132 294 150 296 160 302C170 296 188 294 208 304M112 326C132 316 150 318 160 324C170 318 188 316 208 326', contraste(c), 7), GOLA_REDONDA(c)],
 };
-const BRACOS_NUS = ['Regata', 'Alcinha', 'Carnaval'];
-const MANGA_BRANCA = ['Macacão', 'Jaleco'];
+
+// ------------------------------------------------------------ braços e mãos
+
+const NUAS = ['Regata', 'Alcinha', 'Carnaval'];
+const CURTAS = ['Camiseta', 'Listrada', 'Time', 'Bolinhas', 'Coração', 'Raio', 'Havaiana', 'Seleção', 'Time listrado', 'Time faixa'];
+const PUNHO_CLARO = ['Social', 'Terno'];
+const LUVAS = { Astronauta: '#f4f1ea', Armadura: '#c3cad8' };
+const TECIDO = { 'Macacão': '#f4f1ea', Jaleco: '#ffffff', 'Time listrado': '#f4f1ea' };
+const listrasNoBraco = (cor, g) => linha('M60 200H20M66 222H20M66 244H20M58 262L40 300M80 246L74 300M100 246L92 300', cor, g);
+/** Enfeite do tecido na manga, no braço levantado da esquerda. */
+const MANGAS = {
+  Listrada: (c) => linha('M84 240L78 300M102 240L94 300', contraste(c), 9),
+  Time: (c) => linha('M72 246L64 296', contraste(c), 7),
+  Bolinhas: (c) => [[82, 262], [76, 280], [96, 274]].map(([x, y]) => bola(x, y, 5.5, contraste(c), SEM)).join(''),
+  Havaiana: (c) => florzinha(86, 270, 0.55, contraste(c)),
+  'Seleção': () => linha('M72 246L64 296', '#15a34a', 7),
+  'Time listrado': (c) => linha('M84 240L78 300M104 240L96 300', c, 10),
+  'Macacão': () => listrasNoBraco('#e63946', 7),
+  Xadrez: (c) => listrasNoBraco(tom(c, -0.4), 8) + linha('M52 150C46 200 46 240 54 270H110', contraste(c), 2.5),
+  'Festa junina': (c) => MANGAS.Xadrez(c),
+  Astronauta: () => linha('M20 236H76', '#e63946', 9),
+  Armadura: (c) => linha('M20 214H76M20 236H76M66 250L48 292', tom(c, -0.4), 4),
+  Esqueleto: (c) => linha('M54 168V246M66 270H100', contraste(c), 8),
+  Roqueiro: () => linha('M44 176V210', '#c9ccd6', 3),
+};
+
+/** Mão fechada, com a palma para a frente. */
+const maoFechada = (pele) => volume('M-20 15C-25 6 -25 -6 -21 -12C-20 -20 -12 -22 -8 -17C-6 -23 1 -23 3 -18C6 -23 13 -22 14 -16C19 -19 24 -13 23 -6C25 3 23 13 17 19C9 25 -13 25 -20 15Z', lisa('M-40 -40H40V40H-40Z', pele, SEM), PELE_VIVA)
+  + linha('M-8 -17C-9 -12 -9 -8 -8 -4M3 -18C2 -13 2 -9 3 -5M14 -16C13 -12 13 -8 13 -4', TRACO, 3)
+  + lisa('M-22 4C-18 -5 -8 -6 3 -4C10 -3 11 5 4 7C-3 9 -8 9 -12 14', pele, 'stroke-width="3.4"');
+/** Mão segurando: os quatro dedos dão a volta no objeto e o polegar trava por cima. */
+const maoQueSegura = (pele) => volume('M-15 -20C-4 -25 12 -23 18 -15C24 -5 23 9 17 18C10 25 -6 25 -14 21C-20 19 -20 12 -17 10C-23 8 -23 1 -19 -1C-23 -3 -23 -10 -18 -11C-21 -14 -20 -19 -15 -20Z', lisa('M-40 -40H40V40H-40Z', pele, SEM), PELE_VIVA)
+  + linha('M-17 -10.5C-10 -12 -2 -12 4 -10M-18.5 -0.5C-10 -2 -2 -2 5 0M-16.5 10C-9 9 -2 9 4 11', TRACO, 3);
+
+/** Braço levantado: cotovelo dobrado e antebraço para cima, até a mão na altura `y`. Fica ao lado do
+    corpo, sem passar na frente do rosto. Desenhado na esquerda; `lado` -1 é o espelho. */
+function bracoLevantado(roupa, c, pele, y, lado) {
+  const nua = NUAS.includes(roupa);
+  const curta = CURTAS.includes(roupa);
+  const cor = nua ? pele : TECIDO[roupa] ?? c;
+  const v = (extra) => ({ lado, ...extra });
+  const p = y + 18;
+  const contorno = `M102 291C90 288 78 289 64 288C44 288 30 274 29 250C28 226 34 ${p + 26} 36 ${p}H68C68 ${p + 26} 69 236 74 255C84 250 98 248 112 249`;
+  const braco = `${contorno}C98 260 95 276 102 291Z`;
+  const inteiro = curta || nua
+    ? volume(braco, lisa(braco, pele, SEM), v({ ...PELE_VIVA, contorno }))
+      + (curta ? volume('M102 291C92 288 80 289 66 288C62 276 66 262 73 251C84 248 98 247 112 249C98 260 95 276 102 291Z', lisa('M50 230H120V300H50Z', cor, SEM) + (MANGAS[roupa]?.(c) ?? ''), v({ contorno: 'M102 291C92 288 80 289 66 288C62 276 66 262 73 251C84 248 98 247 112 249' })) + linha('M112 249C98 260 95 276 102 291', tom(cor, -0.45), 3) : linha('M50 262C54 268 60 270 66 270', corada(pele, 0.4), 3))
+      + (roupa === 'Carnaval' ? forma(`M34 ${p + 8}H70L69 ${p + 22}H34Z`, OURO, 'stroke-width="3.5"') : '')
+    : volume(braco, lisa(braco, cor, SEM) + (MANGAS[roupa]?.(c) ?? '') + linha('M46 262C52 270 60 272 70 270M50 252C54 258 60 260 66 260', tom(cor, -0.32), 3), v({ contorno }))
+      + linha('M112 249C98 260 95 276 102 291', tom(cor, -0.45), 3)
+      + forma(`M33 ${p - 3}C44 ${p + 1} 60 ${p + 1} 71 ${p - 3}L70 ${p + 12}C60 ${p + 16} 44 ${p + 16} 33 ${p + 12}Z`, PUNHO_CLARO.includes(roupa) ? '#ffffff' : LUVAS[roupa] ? '#8b93a5' : roupa === 'Quimono' ? contraste(c) : tom(cor, -0.2), 'stroke-width="3.5"');
+  const desenho = `<g transform="translate(52 ${y})">${maoFechada(LUVAS[roupa] ?? pele)}</g>${inteiro}`;
+  return lado < 0 ? `<g transform="matrix(-1 0 0 1 320 0)">${desenho}</g>` : desenho;
+}
+
+/** Antebraço que sobe segurando o objeto, com a mão em (256, 236). */
+function bracoQueSegura(roupa, c, pele) {
+  const cor = TECIDO[roupa] ?? c;
+  const d = 'M241 252C238 278 234 304 230 334H284C284 304 280 278 274 252Z';
+  if (NUAS.includes(roupa) || CURTAS.includes(roupa)) return volume(d, lisa(d, pele, SEM), PELE_VIVA);
+  return volume(d, lisa(d, cor, SEM) + (MANGAS[roupa] ? `<g transform="translate(206 84)">${MANGAS[roupa](c)}</g>` : '') + linha('M240 300C248 306 256 306 264 302', tom(cor, -0.32), 3))
+    + forma('M237 254C248 258 264 258 277 254L278 269C266 274 248 274 236 269Z', PUNHO_CLARO.includes(roupa) ? '#ffffff' : LUVAS[roupa] ? '#8b93a5' : roupa === 'Quimono' ? contraste(c) : tom(cor, -0.2), 'stroke-width="3.5"');
+}
+
+/** Corpo com os braços para baixo ou, se `aberto`, só o tronco: os braços vêm por cima. */
+function corpo(roupa, c, pele, aberto) {
+  const [dentro, sobre] = ROUPAS[roupa](c, pele);
+  const d = aberto ? PEITO : TRONCO;
+  const cor = NUAS.includes(roupa) ? pele : TECIDO[roupa] ?? c;
+  const curta = CURTAS.includes(roupa) && !aberto;
+  return volume(d, lisa('M40 220H280V332H40Z', cor, SEM) + dentro + (curta ? lisa('M50 311L97 315V340H50ZM270 311L223 315V340H270Z', pele, 'stroke-width="3.5"') : ''), NUAS.includes(roupa) ? PELE_VIVA : {})
+    + (aberto ? '' : linha('M100 288C95 302 94 318 94 332M220 288C225 302 226 318 226 332', TRACO, 3.4))
+    + (roupa === 'Armadura' && !aberto ? forma('M56 306C56 266 88 248 116 252C120 276 100 300 56 306ZM264 306C264 266 232 248 204 252C200 276 220 300 264 306Z', tom(c, 0.25)) : '')
+    + sobre;
+}
 
 const PESCOCOS = {
   Nada: () => '',
@@ -377,7 +537,7 @@ const OBJETOS = {
 
 // ------------------------------------------------------------ maquiagem, pintura, máscara, costas e efeitos
 
-const ROSTO = 'M102 142C102 102 124 82 160 82S218 102 218 142C218 188 194 217 160 217S102 188 102 142Z';
+const ROSTO = 'M102 140C102 100 124 81 160 81S218 100 218 140C218 162 214 180 204 193C193 208 177 219 160 219S127 208 116 193C106 180 102 162 102 140Z';
 /** Pinta só dentro do rosto. */
 const noRosto = (dentro) => `<clipPath id="r"><path d="${ROSTO}"/></clipPath><g clip-path="url(#r)">${dentro}</g>`;
 
@@ -457,17 +617,17 @@ const EFEITOS = {
   Dinheiro: () => espalhar((x, y, e, i) => `<g transform="translate(${x} ${y}) rotate(${i * 40 - 60}) scale(${e})">${forma('M-20 -11H20V11H-20Z', '#7ddf8a', fino)}${bola(0, 0, 6, '#2a9d5f', SEM)}</g>`),
 };
 
-const punho = (x, y, pele) => forma(`M${x - 17} ${y - 6}C${x - 17} ${y - 24} ${x + 17} ${y - 24} ${x + 17} ${y - 6}V${y + 8}C${x + 17} ${y + 22} ${x - 17} ${y + 22} ${x - 17} ${y + 8}Z`, pele)
-  + linha(`M${x - 6} ${y - 14}V${y - 2}M${x + 5} ${y - 14}V${y - 2}`, TRACO, 3.5);
-
-// cabeça um pouco maior que o corpo, como nos prontos
-const CABECA = '<g transform="translate(-16 -2.7) scale(1.1)">';
+// cabeça um pouco maior que o corpo, como nos prontos; inclina de leve conforme o humor
+const cabeca = (humor) => `<g transform="${{ acertou: 'rotate(-3 160 240) ', errou: 'rotate(3 160 240) translate(0 4) ' }[humor] ?? ''}translate(-16 -2.7) scale(1.1)">`;
+const orelha = (pele) => volume('M112 140C98 130 86 138 87 154C88 170 98 178 112 172Z', lisa('M80 120H120V190H80Z', pele, SEM), { ...PELE_VIVA, f: 3 }) + linha('M104 150C97 145 93 150 95 157C96 162 100 164 104 162', corada(pele, 0.5), 3);
 
 function desenhar(a, humor) {
+  ids = 0;
   const de = (peca) => lista[peca][a[peca]];
   const pele = de('pele');
   const corCabelo = de('corCabelo');
   const corRoupa = de('corRoupa');
+  const roupa = de('roupa');
   const chapeu = de('chapeu');
   let cabelo = de('cabelo');
   if (COBREM.includes(chapeu)) cabelo = EMBAIXO[cabelo] ?? cabelo;
@@ -476,37 +636,45 @@ function desenhar(a, humor) {
   const feliz = humor === 'acertou';
   const triste = humor === 'errou';
   const olhos = de('olhos');
-  const manga = BRACOS_NUS.includes(de('roupa')) ? pele : MANGA_BRANCA.includes(de('roupa')) ? '#f4f1ea' : corRoupa;
   const opcional = (peca) => de(peca) ?? undefined;
   const batom = opcional('corBatom');
   const mascara = de('mascara');
   const objeto = OBJETOS[de('mao')]?.();
   const barba = de('barba');
   const corSobrancelha = cabelo === 'Careca' ? TRACO : tom(corCabelo, -0.3);
+  const mao = LUVAS[roupa] ?? pele;
+
+  // com objeto, a mão da direita levanta menos, para ele caber inteiro ao lado da cabeça
+  const braco = (y, lado) => bracoLevantado(roupa, corRoupa, pele, y, lado);
+  const maos = feliz
+    ? (objeto ? `<g transform="translate(18 -60)">${objeto}</g>` : '') + braco(132, 1) + braco(objeto ? 176 : 132, -1)
+      + (objeto ? `<g transform="translate(268 176)">${maoQueSegura(mao)}</g>` : '')
+      + forma(`${estrela(24, 84, 14)}${estrela(46, 52, 8)}${objeto ? '' : `${estrela(296, 84, 14)}${estrela(274, 52, 8)}`}`, OURO, 'stroke-width="3"')
+    : objeto ? `<g transform="translate(6 0)">${objeto}</g><g transform="translate(256 236)">${maoQueSegura(mao)}</g>` : '';
 
   const rosto = [
     PINTURAS[de('pintura')](opcional('corPintura')),
     MAQUIAGENS[de('maquiagem')](de('corMaquiagem')),
     DETALHES[de('detalhe')](pele),
     BARBAS[barba](corCabelo),
-    triste ? BOCA_ERROU : feliz ? sorrisao(batom ?? (de('boca') === 'Batom' ? '#e0245e' : undefined)) : BOCAS[de('boca')](batom),
+    triste ? BOCA_ERROU : feliz ? sorrisao(batom ?? (de('boca') === 'Batom' ? '#e0245e' : undefined), GARGALHADA) : BOCAS[de('boca')](batom),
     BIGODES[barba]?.(corCabelo) ?? '',
-    NARIZES[de('nariz')](pele),
-    feliz ? fechados(de('pintura') === 'Caveira' || de('maquiagem') === 'Gótica' ? '#fff' : TRACO) : OLHOS[triste && ALEGRES.includes(olhos) ? 'Abertos' : olhos](pele, de('corOlhos')),
-    sobrancelhas(de('sobrancelha'), olhos, humor, corSobrancelha, pele),
+    de('pintura') === 'Caveira' && de('nariz') === 'Normal' ? '' : NARIZES[de('nariz')](pele), // a caveira já tem o dela
+    feliz ? de('oculos') === 'Máscara' || ['Carnaval', 'Hóquei'].includes(mascara) ? fechadosNaMascara : fechados(de('pintura') === 'Caveira' || de('maquiagem') === 'Gótica' ? '#fff' : TRACO) : OLHOS[triste && ALEGRES.includes(olhos) ? 'Abertos' : olhos](pele, de('corOlhos')),
   ].join('');
+  // como em desenho animado, a sobrancelha aparece por cima da franja (menos na que tampa o olho e na máscara inteira)
+  const testa = sobrancelhas(de('sobrancelha'), olhos, humor, corSobrancelha, pele);
+  const porBaixo = cabelo === 'Emo' || mascara === 'Hóquei';
+  const suor = triste ? forma('M238 84C250 100 253 109 246 117S229 119 228 108C228 100 234 93 238 84Z', '#7fd6ff', 'stroke-width="3"') + bola(236, 109, 2.6, '#fff', SEM) : '';
+  const CABECA = cabeca(humor);
+  const face = volume(ROSTO, lisa(ROSTO, pele, SEM) + bola(121, 175, 13, '#ff4d5e', `${SEM} opacity=".16"`) + bola(199, 175, 13, '#ff4d5e', `${SEM} opacity=".16"`), { ...PELE_VIVA, f: 7.5 });
 
-  const extras = feliz
-    ? forma('M54 190C46 230 56 264 84 286L104 262C88 246 84 222 88 192ZM266 190C274 230 264 264 236 286L216 262C232 246 236 222 232 192Z', manga) + punho(70, 180, pele)
-      + (objeto ? `<g transform="translate(0 -56)">${objeto}</g>` : '') + punho(250, 180, pele)
-      + forma(`${estrela(34, 118, 15)}${objeto ? '' : `${estrela(286, 112, 17)}${estrela(278, 62, 10)}`}`, OURO, 'stroke-width="3"')
-    : objeto ? forma('M230 330C224 300 226 278 234 256H266C274 280 276 304 270 330Z', manga) + objeto + punho(250, 236, pele) : '';
-  const suor = triste ? forma('M236 88C248 104 250 112 244 119S228 121 227 111C227 104 232 98 236 88Z', '#7fd6ff', 'stroke-width="3.5"') : '';
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320"><g stroke="${TRACO}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">`
-    + `${EFEITOS[de('efeito')]()}${COSTAS[de('capa')](opcional('corCapa'))}${CABECA}${atras}</g>${forma('M138 200H182V250C172 264 148 264 138 250Z', tom(pele, -0.15))}${ROUPAS[de('roupa')](corRoupa, pele)}${barba === 'Barba longa' ? '' : PESCOCOS[de('pescoco')]()}`
-    + `${CABECA}${bola(101, 156, 14, pele)}${bola(219, 156, 14, pele)}${forma('M102 142C102 102 124 82 160 82S218 102 218 142C218 188 194 217 160 217S102 188 102 142Z', pele)}`
-    + `${rosto}${MASCARAS[mascara](opcional('corMascara'))}${frente}${BRINCOS[de('brinco')]()}${OCULOS[de('oculos')]()}${CHAPEUS[chapeu](opcional('corChapeu'), cabelo === 'Careca' ? pele : corCabelo, corRoupa)}${suor}</g>${extras}</g></svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320"><g stroke="${TRACO}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">`
+    + `${EFEITOS[de('efeito')]()}${COSTAS[de('capa')](opcional('corCapa'))}${CABECA}${atras}</g>`
+    + `${volume('M137 200H183V250C173 266 147 266 137 250Z', lisa('M130 190H190V270H130Z', pele, SEM) + lisa('M130 190H190V236C176 252 150 252 130 238Z', corada(pele, 0.26), SEM), PELE_VIVA)}${corpo(roupa, corRoupa, pele, feliz)}${barba === 'Barba longa' ? '' : PESCOCOS[de('pescoco')]()}`
+    + `${CABECA}${orelha(pele)}<g transform="matrix(-1 0 0 1 320 0)">${orelha(pele)}</g>${face}`
+    + `${rosto}${porBaixo ? testa : ''}${MASCARAS[mascara](opcional('corMascara'))}${frente}${porBaixo ? '' : testa}${BRINCOS[de('brinco')]()}${OCULOS[de('oculos')]()}${CHAPEUS[chapeu](opcional('corChapeu'), cabelo === 'Careca' ? pele : corCabelo, corRoupa)}${suor}</g>`
+    + `${!feliz && objeto ? bracoQueSegura(roupa, corRoupa, pele) : ''}${maos}</g></svg>`;
 }
 
 const prontos = new Map();
@@ -516,7 +684,8 @@ export function srcDesenho(aparencia, humor = null) {
   let src = prontos.get(chave);
   if (!src) {
     if (prontos.size > 600) prontos.clear(); // quem monta experimenta muita combinação
-    src = `data:image/svg+xml,${encodeURIComponent(desenhar(aparencia, humor))}`;
+    // só o que não pode ir solto num endereço: codificar tudo quase dobrava o tamanho
+    src = `data:image/svg+xml,${desenhar(aparencia, humor).replace(/"/g, "'").replace(/[%#<>]/g, encodeURIComponent)}`;
     prontos.set(chave, src);
   }
   return src;

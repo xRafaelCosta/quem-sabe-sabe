@@ -4,6 +4,26 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-25',
+    titulo: 'Seu personagem de cara nova',
+    secoes: [
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Os personagens que você monta ganharam um desenho novo, mais cartoon, no estilo do Zé: rosto, cabelo, roupas, chapéus e mãos',
+          'Quem já tinha um personagem guardado não precisa refazer: ele continua com tudo o que você escolheu, só que no desenho novo',
+        ],
+      },
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Quando o seu personagem levanta os braços, eles não cobrem mais o rosto, o brinco e o chapéu, e a estampa da roupa continua na manga',
+          'No celular, a cabeça e as mãos de quem acerta não saem mais cortadas na hora do pulo',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-24h',
     titulo: 'Chegou o modo Equipes',
     secoes: [

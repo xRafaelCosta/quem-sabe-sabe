@@ -180,6 +180,7 @@
 .avatar.figura img { position: absolute; left: -12.5%; bottom: 0; width: 125%; height: 125%; object-fit: contain;
   -webkit-mask: linear-gradient(#000, #000) top / 100% 46% no-repeat, radial-gradient(ellipse calc(40% - 4px) calc(40% - 4px) at 50% 60%, #000 97%, transparent 100%);
           mask: linear-gradient(#000, #000) top / 100% 46% no-repeat, radial-gradient(ellipse calc(40% - 4px) calc(40% - 4px) at 50% 60%, #000 97%, transparent 100%); }
+.avatar.figura img.criado { -webkit-mask: none; mask: none; } /* braço levantado, asa e objeto na mão passam da moldura sem corte */
 .avatar.figura.humor-acertou::before { border-color: #7dffa8; }
 .avatar.figura.humor-errou::before { border-color: #ff8a8a; }
 
