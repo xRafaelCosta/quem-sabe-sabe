@@ -3,6 +3,7 @@
     "id": "tp-cultura-pop-001",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "anime",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -17,6 +18,7 @@
     "id": "tp-cultura-pop-002",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "series",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -31,6 +33,7 @@
     "id": "tp-cultura-pop-003",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "herois",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -47,6 +50,7 @@
     "id": "tp-cultura-pop-004",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "artes",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -63,6 +67,7 @@
     "id": "tp-cultura-pop-005",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "herois",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -79,6 +84,7 @@
     "id": "tp-cultura-pop-006",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "musica",
     "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
@@ -93,6 +99,7 @@
     "id": "tp-cultura-pop-007",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "jogos",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -109,6 +116,7 @@
     "id": "tp-cultura-pop-008",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "series",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -157,6 +165,7 @@
     "id": "tp-cultura-pop-011",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -171,6 +180,7 @@
     "id": "tp-cultura-pop-012",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "novelas",
     "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
@@ -185,6 +195,7 @@
     "id": "tp-cultura-pop-013",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -213,6 +224,7 @@
     "id": "tp-cultura-pop-015",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "herois",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -229,6 +241,7 @@
     "id": "tp-cultura-pop-016",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "herois",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -243,6 +256,7 @@
     "id": "tp-cultura-pop-017",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "herois",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -260,6 +274,7 @@
     "id": "tp-cultura-pop-018",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -291,6 +306,7 @@
     "id": "tp-cultura-pop-020",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "herois",
     "dificuldade": "media",
     "tema": "Personagem",
     "pistas": [
@@ -308,6 +324,7 @@
     "id": "tp-cultura-pop-021",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "herois",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -324,6 +341,7 @@
     "id": "tp-cultura-pop-022",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "novelas",
     "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
@@ -368,6 +386,7 @@
     "id": "tp-cultura-pop-025",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "herois",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -384,6 +403,7 @@
     "id": "tp-cultura-pop-026",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "series",
     "dificuldade": "media",
     "tema": "Filme ou série",
     "pistas": [
@@ -401,6 +421,7 @@
     "id": "tp-cultura-pop-027",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "series",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -431,6 +452,7 @@
     "id": "tp-cultura-pop-029",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -445,6 +467,7 @@
     "id": "tp-cultura-pop-030",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -473,6 +496,7 @@
     "id": "tp-cultura-pop-032",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -489,6 +513,7 @@
     "id": "tp-cultura-pop-033",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "herois",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -505,6 +530,7 @@
     "id": "tp-cultura-pop-034",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -521,6 +547,7 @@
     "id": "tp-cultura-pop-035",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -535,6 +562,7 @@
     "id": "tp-cultura-pop-036",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "herois",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -551,6 +579,7 @@
     "id": "tp-cultura-pop-037",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "herois",
     "dificuldade": "media",
     "tema": "Personagem",
     "pistas": [
@@ -567,6 +596,7 @@
     "id": "tp-cultura-pop-038",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "musica",
     "dificuldade": "facil",
     "tema": "Pessoa",
     "pistas": [
@@ -583,6 +613,7 @@
     "id": "tp-cultura-pop-039",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -597,6 +628,7 @@
     "id": "tp-cultura-pop-040",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "herois",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -613,6 +645,7 @@
     "id": "tp-cultura-pop-041",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "series",
     "dificuldade": "media",
     "tema": "Filme ou série",
     "pistas": [
@@ -629,6 +662,7 @@
     "id": "tp-cultura-pop-042",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "series",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -661,6 +695,7 @@
     "id": "tp-cultura-pop-044",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -692,6 +727,7 @@
     "id": "tp-cultura-pop-046",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -706,6 +742,7 @@
     "id": "tp-cultura-pop-047",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "series",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -736,6 +773,7 @@
     "id": "tp-cultura-pop-049",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "series",
     "dificuldade": "media",
     "tema": "Filme ou série",
     "pistas": [
@@ -750,6 +788,7 @@
     "id": "tp-cultura-pop-050",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "herois",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -766,6 +805,7 @@
     "id": "tp-cultura-pop-051",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -780,6 +820,7 @@
     "id": "tp-cultura-pop-052",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "series",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -796,6 +837,7 @@
     "id": "tp-cultura-pop-053",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "series",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -810,6 +852,7 @@
     "id": "tp-cultura-pop-054",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -826,6 +869,7 @@
     "id": "tp-cultura-pop-055",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -840,6 +884,7 @@
     "id": "tp-cultura-pop-056",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -856,6 +901,7 @@
     "id": "tp-cultura-pop-057",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -870,6 +916,7 @@
     "id": "tp-cultura-pop-058",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -884,6 +931,7 @@
     "id": "tp-cultura-pop-059",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -898,6 +946,7 @@
     "id": "tp-cultura-pop-060",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -912,6 +961,7 @@
     "id": "tp-cultura-pop-061",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "herois",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -926,6 +976,7 @@
     "id": "tp-cultura-pop-062",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "herois",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -940,6 +991,7 @@
     "id": "tp-cultura-pop-063",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "herois",
     "dificuldade": "media",
     "tema": "Personagem",
     "pistas": [
@@ -956,6 +1008,7 @@
     "id": "tp-cultura-pop-064",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "anime",
     "dificuldade": "media",
     "tema": "Filme ou série",
     "pistas": [
@@ -973,6 +1026,7 @@
     "id": "tp-cultura-pop-065",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "anime",
     "dificuldade": "media",
     "tema": "Filme ou série",
     "pistas": [
@@ -1019,6 +1073,7 @@
     "id": "tp-cultura-pop-068",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "marcas",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -1033,6 +1088,7 @@
     "id": "tp-cultura-pop-069",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "desenhos",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -1049,6 +1105,7 @@
     "id": "tp-cultura-pop-070",
     "tipo": "pistas",
     "categoria": "cultura-pop",
+    "assunto": "novelas",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [

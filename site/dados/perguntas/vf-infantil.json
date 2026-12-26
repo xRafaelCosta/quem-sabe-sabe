@@ -130,6 +130,7 @@
   "id": "vf-infantil-016",
   "tipo": "vf",
   "categoria": "infantil",
+  "assunto": "marcas",
   "dificuldade": "media",
   "afirmacao": "A boneca Barbie foi lançada em 1959.",
   "verdadeiro": true
@@ -147,6 +148,7 @@
   "id": "vf-infantil-018",
   "tipo": "vf",
   "categoria": "infantil",
+  "assunto": "novelas",
   "dificuldade": "media",
   "afirmacao": "No Castelo Rá-Tim-Bum, o aprendiz de feiticeiro Nino tem 30 anos.",
   "verdadeiro": false,
@@ -311,6 +313,7 @@
   "id": "vf-infantil-037",
   "tipo": "vf",
   "categoria": "infantil",
+  "assunto": "artes",
   "dificuldade": "facil",
   "afirmacao": "O Pequeno Príncipe vive no planeta Terra.",
   "verdadeiro": false,
@@ -520,6 +523,7 @@
   "id": "vf-infantil-062",
   "tipo": "vf",
   "categoria": "infantil",
+  "assunto": "artes",
   "dificuldade": "media",
   "afirmacao": "O Sítio do Picapau Amarelo foi escrito por Ziraldo.",
   "verdadeiro": false,
@@ -529,6 +533,7 @@
   "id": "vf-infantil-063",
   "tipo": "vf",
   "categoria": "infantil",
+  "assunto": "novelas",
   "dificuldade": "media",
   "afirmacao": "O Castelo Rá-Tim-Bum foi exibido pela TV Cultura.",
   "verdadeiro": true
@@ -597,6 +602,7 @@
   "id": "vf-infantil-071",
   "tipo": "vf",
   "categoria": "infantil",
+  "assunto": "novelas",
   "dificuldade": "media",
   "afirmacao": "A Vila Sésamo estreou no Brasil nos anos 1970.",
   "verdadeiro": true
@@ -673,6 +679,7 @@
   "id": "vf-infantil-080",
   "tipo": "vf",
   "categoria": "infantil",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "afirmacao": "A Turma do Balão Mágico era exibida pela Globo.",
   "verdadeiro": true
@@ -690,6 +697,7 @@
   "id": "vf-infantil-082",
   "tipo": "vf",
   "categoria": "infantil",
+  "assunto": "novelas",
   "dificuldade": "media",
   "afirmacao": "O programa infantil Cocoricó era exibido pela TV Cultura.",
   "verdadeiro": true

@@ -18,6 +18,7 @@
   "id": "mc-infantil-002",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Quem é o aprendiz de feiticeiro do Castelo Rá-Tim-Bum?",
   "alternativas": [
@@ -75,6 +76,7 @@
   "id": "mc-infantil-006",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "esportes",
   "dificuldade": "facil",
   "pergunta": "Qual jogo usa uma bola pesada para derrubar pinos?",
   "alternativas": [
@@ -103,6 +105,7 @@
   "id": "mc-infantil-008",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "gerais",
   "dificuldade": "media",
   "pergunta": "O nome Teddy bear, do ursinho de pelúcia, vem do apelido de qual presidente americano?",
   "alternativas": [
@@ -160,6 +163,7 @@
   "id": "mc-infantil-012",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "folclore",
   "dificuldade": "facil",
   "pergunta": "Qual personagem do folclore tem os pés virados para trás?",
   "alternativas": [
@@ -217,6 +221,7 @@
   "id": "mc-infantil-016",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "gerais",
   "dificuldade": "facil",
   "pergunta": "Em qual brincadeira dois times puxam uma corda para lados opostos?",
   "alternativas": [
@@ -361,6 +366,7 @@
   "id": "mc-infantil-026",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "gerais",
   "dificuldade": "facil",
   "pergunta": "Qual brincadeira se joga pulando em casas desenhadas no chão?",
   "alternativas": [
@@ -376,6 +382,7 @@
   "id": "mc-infantil-027",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "gerais",
   "dificuldade": "facil",
   "pergunta": "Qual boneca russa guarda várias bonecas menores dentro dela?",
   "alternativas": [
@@ -607,6 +614,7 @@
   "id": "mc-infantil-043",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "anime",
   "dificuldade": "media",
   "pergunta": "Qual Pokémon tem o número 1 na Pokédex?",
   "alternativas": [
@@ -621,6 +629,7 @@
   "id": "mc-infantil-044",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "artes",
   "dificuldade": "media",
   "pergunta": "Quem escreveu Peter Pan?",
   "alternativas": [
@@ -677,6 +686,7 @@
   "id": "mc-infantil-048",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual bruxa mora no Castelo Rá-Tim-Bum com o Nino?",
   "alternativas": [
@@ -691,6 +701,7 @@
   "id": "mc-infantil-049",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "folclore",
   "dificuldade": "facil",
   "pergunta": "Qual personagem do folclore pula numa perna só e usa gorro vermelho?",
   "alternativas": [
@@ -807,6 +818,7 @@
   "id": "mc-infantil-057",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "artes",
   "dificuldade": "facil",
   "pergunta": "Qual flor o Pequeno Príncipe cuida no seu planeta?",
   "alternativas": [
@@ -908,6 +920,7 @@
   "id": "mc-infantil-064",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "gerais",
   "dificuldade": "facil",
   "pergunta": "Qual brincadeira usa uma venda nos olhos?",
   "alternativas": [
@@ -980,6 +993,7 @@
   "id": "mc-infantil-069",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "gerais",
   "dificuldade": "facil",
   "pergunta": "Qual brinquedo de papel e linha sobe no céu com a ajuda do vento?",
   "alternativas": [
@@ -1080,6 +1094,7 @@
   "id": "mc-infantil-076",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "artes",
   "dificuldade": "dificil",
   "pergunta": "Quem publicou em 1697 os Contos da Mamãe Gansa?",
   "alternativas": [
@@ -1094,6 +1109,7 @@
   "id": "mc-infantil-077",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual é o grande pássaro amarelo da Vila Sésamo brasileira?",
   "alternativas": [
@@ -1179,6 +1195,7 @@
   "id": "mc-infantil-083",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "series",
   "dificuldade": "facil",
   "pergunta": "Onde o Chaves costuma se esconder?",
   "alternativas": [
@@ -1194,6 +1211,7 @@
   "id": "mc-infantil-084",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "artes",
   "dificuldade": "facil",
   "pergunta": "Qual livro de Roald Dahl fala de um menino que ganha ingresso para uma fábrica de doces?",
   "alternativas": [
@@ -1208,6 +1226,7 @@
   "id": "mc-infantil-085",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "artes",
   "dificuldade": "media",
   "pergunta": "Quem escreveu Alice no País das Maravilhas?",
   "alternativas": [
@@ -1494,6 +1513,7 @@
   "id": "mc-infantil-105",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "artes",
   "dificuldade": "dificil",
   "pergunta": "Qual escritor italiano criou o boneco Pinóquio?",
   "alternativas": [
@@ -1508,6 +1528,7 @@
   "id": "mc-infantil-106",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "artes",
   "dificuldade": "dificil",
   "pergunta": "Quem escreveu O Mágico de Oz?",
   "alternativas": [
@@ -1606,6 +1627,7 @@
   "id": "mc-infantil-113",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "artes",
   "dificuldade": "dificil",
   "pergunta": "Quem escreveu as histórias do Ursinho Pooh?",
   "alternativas": [
@@ -1620,6 +1642,7 @@
   "id": "mc-infantil-114",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "artes",
   "dificuldade": "dificil",
   "pergunta": "Quem escreveu O Livro da Selva, que inspirou o filme do Mogli?",
   "alternativas": [
@@ -2068,6 +2091,7 @@
   "id": "mc-infantil-146",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Qual foi o primeiro programa infantil de Xuxa, exibido na TV Manchete em 1983?",
   "alternativas": [
@@ -2082,6 +2106,7 @@
   "id": "mc-infantil-147",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Qual cineasta dirigiu o Castelo Rá-Tim-Bum e depois o filme O Ano em que Meus Pais Saíram de Férias?",
   "alternativas": [
@@ -2096,6 +2121,7 @@
   "id": "mc-infantil-148",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Qual cantora mirim fazia parte da Turma do Balão Mágico, com Mike, Jairzinho e Tob?",
   "alternativas": [
@@ -2208,6 +2234,7 @@
   "id": "mc-infantil-156",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Em que ano estreou o Castelo Rá-Tim-Bum na TV Cultura?",
   "alternativas": [
@@ -2236,6 +2263,7 @@
   "id": "mc-infantil-158",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual emissora exibia o programa infantil TV Colosso, nos anos 1990?",
   "alternativas": [
@@ -2250,6 +2278,7 @@
   "id": "mc-infantil-159",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Em que ano o Xou da Xuxa estreou na Globo?",
   "alternativas": [
@@ -3524,6 +3553,7 @@
   "id": "mc-infantil-250",
   "tipo": "multipla",
   "categoria": "infantil",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Qual ator vivia o Dr. Victor no Castelo Rá-Tim-Bum?",
   "alternativas": [

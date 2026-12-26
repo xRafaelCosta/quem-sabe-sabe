@@ -41,6 +41,7 @@
   "id": "or-cultura-pop-003",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "enunciado": "Da série que estreou há mais tempo para a mais recente.",
   "itens": [
@@ -60,6 +61,7 @@
   "id": "or-cultura-pop-004",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "jogos",
   "dificuldade": "media",
   "enunciado": "Do jogo mais antigo para o mais recente.",
   "itens": [
@@ -79,6 +81,7 @@
   "id": "or-cultura-pop-005",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "media",
   "enunciado": "Da animação da Disney mais antiga para a mais recente.",
   "itens": [
@@ -98,6 +101,7 @@
   "id": "or-cultura-pop-006",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "media",
   "enunciado": "Do filme mais antigo para o mais recente.",
   "itens": [
@@ -117,6 +121,7 @@
   "id": "or-cultura-pop-007",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "media",
   "enunciado": "Do personagem criado há mais tempo para o mais recente.",
   "itens": [
@@ -136,6 +141,7 @@
   "id": "or-cultura-pop-008",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "enunciado": "Da novela mais antiga para a mais recente.",
   "itens": [
@@ -193,6 +199,7 @@
   "id": "or-cultura-pop-011",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "media",
   "enunciado": "Do filme da Pixar mais antigo para o mais recente.",
   "itens": [
@@ -212,6 +219,7 @@
   "id": "or-cultura-pop-012",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "media",
   "enunciado": "Do filme mais antigo para o mais recente da saga Star Wars, por lançamento.",
   "itens": [
@@ -231,6 +239,7 @@
   "id": "or-cultura-pop-013",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "dificil",
   "enunciado": "Do livro de Harry Potter mais antigo para o mais recente.",
   "itens": [
@@ -250,6 +259,7 @@
   "id": "or-cultura-pop-014",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "enunciado": "Do mais antigo para o mais recente na TV brasileira.",
   "itens": [
@@ -269,6 +279,7 @@
   "id": "or-cultura-pop-015",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "dificil",
   "enunciado": "Do parque da Disney mais antigo para o mais recente.",
   "itens": [
@@ -383,6 +394,7 @@
   "id": "or-cultura-pop-021",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "enunciado": "Da série mais antiga para a mais recente, pela estreia.",
   "itens": [
@@ -402,6 +414,7 @@
   "id": "or-cultura-pop-022",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "enunciado": "Da série mais antiga para a mais recente, pela estreia.",
   "itens": [
@@ -421,6 +434,7 @@
   "id": "or-cultura-pop-023",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "enunciado": "Da série mais antiga para a mais recente, pela estreia.",
   "itens": [
@@ -459,6 +473,7 @@
   "id": "or-cultura-pop-025",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "enunciado": "Do programa de TV mais antigo para o mais recente.",
   "itens": [
@@ -478,6 +493,7 @@
   "id": "or-cultura-pop-026",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "enunciado": "Da novela mais antiga para a mais recente.",
   "itens": [
@@ -497,6 +513,7 @@
   "id": "or-cultura-pop-027",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "enunciado": "Da novela mais antiga para a mais recente.",
   "itens": [
@@ -554,6 +571,7 @@
   "id": "or-cultura-pop-030",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "media",
   "enunciado": "Do filme mais antigo para o mais novo.",
   "itens": [

@@ -190,6 +190,7 @@
     "id": "tp-nerd-013",
     "tipo": "pistas",
     "categoria": "nerd",
+    "assunto": "anime",
     "dificuldade": "facil",
     "tema": "Personagem",
     "pistas": [
@@ -220,6 +221,7 @@
     "id": "tp-nerd-015",
     "tipo": "pistas",
     "categoria": "nerd",
+    "assunto": "anime",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -234,6 +236,7 @@
     "id": "tp-nerd-016",
     "tipo": "pistas",
     "categoria": "nerd",
+    "assunto": "anime",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -248,6 +251,7 @@
     "id": "tp-nerd-017",
     "tipo": "pistas",
     "categoria": "nerd",
+    "assunto": "anime",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -264,6 +268,7 @@
     "id": "tp-nerd-018",
     "tipo": "pistas",
     "categoria": "nerd",
+    "assunto": "anime",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -278,6 +283,7 @@
     "id": "tp-nerd-019",
     "tipo": "pistas",
     "categoria": "nerd",
+    "assunto": "series",
     "dificuldade": "media",
     "tema": "Filme ou série",
     "pistas": [
@@ -294,6 +300,7 @@
     "id": "tp-nerd-020",
     "tipo": "pistas",
     "categoria": "nerd",
+    "assunto": "series",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -310,6 +317,7 @@
     "id": "tp-nerd-021",
     "tipo": "pistas",
     "categoria": "nerd",
+    "assunto": "filmes",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -326,6 +334,7 @@
     "id": "tp-nerd-022",
     "tipo": "pistas",
     "categoria": "nerd",
+    "assunto": "filmes",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -343,6 +352,7 @@
     "id": "tp-nerd-023",
     "tipo": "pistas",
     "categoria": "nerd",
+    "assunto": "filmes",
     "dificuldade": "media",
     "tema": "Filme ou série",
     "pistas": [
@@ -375,6 +385,7 @@
     "id": "tp-nerd-025",
     "tipo": "pistas",
     "categoria": "nerd",
+    "assunto": "series",
     "dificuldade": "facil",
     "tema": "Filme ou série",
     "pistas": [
@@ -409,6 +420,7 @@
     "id": "tp-nerd-027",
     "tipo": "pistas",
     "categoria": "nerd",
+    "assunto": "jogos",
     "dificuldade": "facil",
     "tema": "Objeto",
     "pistas": [

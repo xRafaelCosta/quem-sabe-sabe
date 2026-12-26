@@ -13,7 +13,7 @@ import { passoGenius } from '../core/genius.js';
 import { timeNaFrente } from '../core/times.js';
 import { equipeNaFrente } from '../core/equipes.js';
 import { FATORES_TEMPO, TEMPO_CEGAS, TEMPO_IMAGEM } from '../core/config.js';
-import { CATEGORIAS } from '../core/conteudo.js';
+import { nomeDoTema } from '../core/conteudo.js';
 import { ESCALA_LOCAL } from '../core/mapa.js';
 import { QUADROS, quadroDaTela, quadroDepoisDoFimRodada } from '../comum/quadros.js';
 
@@ -495,7 +495,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       mudarCena({ bolha: null, detalhe: false, humor: fase === 'cassinoPaga' ? 'suspense' : 'piscando' });
       if (C.etapa === 'espera') {
         const enquanto = () => C.etapa === 'espera'; // "Pular" abre as fichas na hora
-        const tema = CATEGORIAS[partida.pergunta.categoria] ?? null;
+        const tema = nomeDoTema(partida.pergunta);
         if (fase === 'cassinoMinima') {
           await falar(t, fala('cassinoMinima'), { enquanto });
           if (tema) await falar(t, dito(`O tema é: ${tema}.`), { enquanto });
@@ -654,7 +654,7 @@ export function criarRoteiro({ partida, aoCena, aoPodio }) {
       som.efeito('whoosh');
       mudarCena({ bolha: null, detalhe: false, humor: modo === 'berlinda' ? 'suspense' : 'piscando' });
       partida.abrirApostas(Date.now());
-      const tema = CATEGORIAS[q.categoria] ?? null; // o tema ajuda a decidir quanto apostar
+      const tema = nomeDoTema(q); // o tema ajuda a decidir quanto apostar
       // a fala corre junto com o relógio das apostas
       (async () => {
         if (partida.perguntaIdx === 0 || modo === 'berlinda') {

@@ -1,5 +1,5 @@
 // Monta as rodadas da partida a partir do banco, sem repetir pergunta já usada.
-import { RODADAS, DIFICULDADES, temaDe } from './conteudo.js';
+import { RODADAS, DIFICULDADES, PESO_DO_ASSUNTO, assuntoDe, temaDaPergunta, temaDe } from './conteudo.js';
 import { embaralhar, sortear } from './aleatorio.js';
 import { gerarMemoria, gerarConta, gerarBomba } from './gerados.js';
 import { distanciaKm } from './mapa.js';
@@ -97,24 +97,31 @@ function naDificuldade(lista, pesos, rng) {
 // assunto sorteado sem pergunta naquele jogo: quem cobre é o de conhecimentos gerais
 const ASSUNTO_CORINGA = 'gerais';
 
-/** Os assuntos (categorias do banco) que estão valendo com os temas escolhidos. */
-export function assuntosDe(banco, categorias) {
-  return [...new Set(banco.map((q) => q.categoria))].filter((c) => categorias.has(temaDe(c)));
+/** Os assuntos do banco que estão valendo com os temas escolhidos (sem temas, todos). */
+export function assuntosDe(banco, categorias = null) {
+  return [...new Set(banco.map(assuntoDe))].filter((a) => !categorias || categorias.has(temaDe(a)));
+}
+
+/** Um dos assuntos, com a mesma chance para todos (os muito específicos, metade). */
+function sortearAssunto(assuntos, rng) {
+  const peso = (a) => PESO_DO_ASSUNTO[a] ?? 1;
+  let x = rng() * assuntos.reduce((t, a) => t + peso(a), 0);
+  return assuntos.find((a) => (x -= peso(a)) < 0) ?? assuntos.at(-1);
 }
 
 /**
- * Sorteia primeiro o assunto, com a mesma chance para todos, depois a dificuldade (pelos pesos,
- * se houver) e então a pergunta. Assim o tema com mais perguntas (a Bíblia tem milhares) não
- * aparece mais que os outros.
+ * Sorteia primeiro o assunto, depois a dificuldade (pelos pesos, se houver) e então a pergunta.
+ * Assim o assunto com mais perguntas (a Bíblia tem milhares) não aparece mais que os outros.
  */
 export function sortearPorAssunto(lista, assuntos, rng, pesos = null) {
   const grupos = new Map();
   for (const q of lista) {
-    if (!grupos.has(q.categoria)) grupos.set(q.categoria, []);
-    grupos.get(q.categoria).push(q);
+    const a = assuntoDe(q);
+    if (!grupos.has(a)) grupos.set(a, []);
+    grupos.get(a).push(q);
   }
-  const daVez = (assuntos.length ? grupos.get(sortear(assuntos, rng)) : null)
-    ?? grupos.get(ASSUNTO_CORINGA) ?? sortear([...grupos.values()], rng);
+  const daVez = (assuntos.length ? grupos.get(sortearAssunto(assuntos, rng)) : null)
+    ?? grupos.get(ASSUNTO_CORINGA) ?? grupos.get(sortearAssunto([...grupos.keys()], rng));
   return sortear(naDificuldade(daVez, pesos, rng), rng);
 }
 
@@ -128,11 +135,11 @@ function escolher(tipo, porTipo, categorias, assuntos, historico, usadasAgora, r
   const todas = porTipo.get(tipo) ?? [];
   const naoUsadaAgora = todas.filter((q) => !usadasAgora.has(q.id));
   const novas = [
-    naoUsadaAgora.filter((q) => categorias.has(temaDe(q.categoria)) && !historico.has(q.id)),
+    naoUsadaAgora.filter((q) => categorias.has(temaDaPergunta(q)) && !historico.has(q.id)),
     naoUsadaAgora.filter((q) => !historico.has(q.id)),
   ].find((t) => t.length);
   if (novas) return sortearPorAssunto(novas, assuntos, rng, pesos);
-  const velhas = maisAntigas(naoUsadaAgora.filter((q) => categorias.has(temaDe(q.categoria))), historico)
+  const velhas = maisAntigas(naoUsadaAgora.filter((q) => categorias.has(temaDaPergunta(q))), historico)
     ?? maisAntigas(naoUsadaAgora, historico);
   return velhas ? sortearPorAssunto(velhas, assuntos, rng, pesos) : null;
 }
@@ -167,7 +174,7 @@ export function paresAntesDepois(banco) {
         const [a, b] = [q.itens[i], q.itens[j]];
         if (anos[j] - anos[i] < DISTANCIA_ANTES_DEPOIS || /\d{4}/.test(a + b)) continue;
         pares.push({
-          id: `ad-${q.id}-${i}${j}`, origem: q.id, tipo: 'antesdepois', categoria: q.categoria,
+          id: `ad-${q.id}-${i}${j}`, origem: q.id, tipo: 'antesdepois', categoria: q.categoria, assunto: assuntoDe(q),
           dificuldade: q.dificuldade, enunciado: 'O que veio primeiro?', opcoes: [a, b], anos: [anos[i], anos[j]], correta: 0,
           // o critério da pergunta de origem ("pela fundação", "das Olimpíadas") dá o contexto
           criterio: /^Do mais antigo para o mais recente\.?$/i.test(q.enunciado.trim()) ? null : q.enunciado.trim(),
@@ -200,7 +207,7 @@ function escolherAntesDepois(n, pares, categorias, historico, usadasAgora, rng) 
   const vistas = origensVistas(historico, usadasAgora);
   const origens = new Set();
   const escolhidos = [];
-  const noTema = (q) => categorias.has(temaDe(q.categoria));
+  const noTema = (q) => categorias.has(temaDaPergunta(q));
   const filtros = [
     (q) => noTema(q) && !historico.has(q.id) && !origens.has(q.origem),
     (q) => !historico.has(q.id) && !origens.has(q.origem),
@@ -465,6 +472,6 @@ export function perguntaDesempate(banco, historico, usadasAgora, rng) {
   const est = banco.filter((q) => q.tipo === 'estimativa' && !usadasAgora.has(q.id));
   const novas = est.filter((q) => !historico.has(q.id));
   const pool = novas.length ? novas : est;
-  if (pool.length) return prepararPergunta(sortearPorAssunto(pool, [...new Set(pool.map((q) => q.categoria))], rng), rng);
+  if (pool.length) return prepararPergunta(sortearPorAssunto(pool, assuntosDe(pool), rng), rng);
   return gerarConta('dificil', rng);
 }

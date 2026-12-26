@@ -3,6 +3,7 @@
   "id": "mc-cultura-pop-001",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "media",
   "pergunta": "Quem interpretou Hermione nos filmes de Harry Potter?",
   "alternativas": [
@@ -17,6 +18,7 @@
   "id": "mc-cultura-pop-002",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "facil",
   "pergunta": "Qual série espanhola tem assaltantes de macacão vermelho e máscara de Dalí?",
   "alternativas": [
@@ -31,6 +33,7 @@
   "id": "mc-cultura-pop-003",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Qual papagaio brasileiro é personagem da Disney?",
   "alternativas": [
@@ -45,6 +48,7 @@
   "id": "mc-cultura-pop-004",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "gerais",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome do namorado da Barbie?",
   "alternativas": [
@@ -59,6 +63,7 @@
   "id": "mc-cultura-pop-005",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "artes",
   "dificuldade": "facil",
   "pergunta": "Quem criou o Sítio do Picapau Amarelo?",
   "alternativas": [
@@ -73,6 +78,7 @@
   "id": "mc-cultura-pop-006",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "facil",
   "pergunta": "Quantos amigos formam a turma principal de Friends?",
   "alternativas": [
@@ -87,6 +93,7 @@
   "id": "mc-cultura-pop-007",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome do caipira da Turma da Mônica?",
   "alternativas": [
@@ -101,6 +108,7 @@
   "id": "mc-cultura-pop-008",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "facil",
   "pergunta": "Qual novela de 2012 tinha a vilã Carminha, vivida por Adriana Esteves?",
   "alternativas": [
@@ -115,6 +123,7 @@
   "id": "mc-cultura-pop-009",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Quais são os sobrinhos do Pato Donald?",
   "alternativas": [
@@ -129,6 +138,7 @@
   "id": "mc-cultura-pop-010",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "musica",
   "dificuldade": "facil",
   "pergunta": "Qual banda tinha Freddie Mercury como vocalista?",
   "alternativas": [
@@ -143,6 +153,7 @@
   "id": "mc-cultura-pop-011",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome da rainha do gelo no filme Frozen?",
   "alternativas": [
@@ -157,6 +168,7 @@
   "id": "mc-cultura-pop-012",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "tecnologia",
   "dificuldade": "facil",
   "pergunta": "Qual programa de bate-papo da Microsoft era febre nos anos 2000?",
   "alternativas": [
@@ -171,6 +183,7 @@
   "id": "mc-cultura-pop-013",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Onde vive o Bob Esponja?",
   "alternativas": [
@@ -185,6 +198,7 @@
   "id": "mc-cultura-pop-014",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "jogos",
   "dificuldade": "facil",
   "pergunta": "Qual personagem de videogame é um encanador de macacão vermelho?",
   "alternativas": [
@@ -213,6 +227,7 @@
   "id": "mc-cultura-pop-016",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "marcas",
   "dificuldade": "media",
   "pergunta": "De qual país vêm os brinquedos de montar Lego?",
   "alternativas": [
@@ -227,6 +242,7 @@
   "id": "mc-cultura-pop-017",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome do bruxo de cicatriz na testa criado por J. K. Rowling?",
   "alternativas": [
@@ -241,6 +257,7 @@
   "id": "mc-cultura-pop-018",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "dificil",
   "pergunta": "Quem interpretou o Superman no filme de 1978?",
   "alternativas": [
@@ -255,6 +272,7 @@
   "id": "mc-cultura-pop-019",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "facil",
   "pergunta": "Qual super-herói tem o alter ego Bruce Wayne?",
   "alternativas": [
@@ -269,6 +287,7 @@
   "id": "mc-cultura-pop-020",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "facil",
   "pergunta": "No seriado Chaves, qual é o nome do filho da Dona Florinda?",
   "alternativas": [
@@ -283,6 +302,7 @@
   "id": "mc-cultura-pop-021",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "facil",
   "pergunta": "Qual ator interpretou o Homem de Ferro nos filmes da Marvel?",
   "alternativas": [
@@ -297,6 +317,7 @@
   "id": "mc-cultura-pop-022",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Qual desenho mostra uma família da Idade da Pedra, com Fred e Wilma?",
   "alternativas": [
@@ -311,6 +332,7 @@
   "id": "mc-cultura-pop-023",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Quem criou o Mickey Mouse?",
   "alternativas": [
@@ -325,6 +347,7 @@
   "id": "mc-cultura-pop-024",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "facil",
   "pergunta": "Quem é conhecida como a Rainha dos Baixinhos?",
   "alternativas": [
@@ -353,6 +376,7 @@
   "id": "mc-cultura-pop-026",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "facil",
   "pergunta": "Qual emissora criou o Jornal Nacional, em 1969?",
   "alternativas": [
@@ -367,6 +391,7 @@
   "id": "mc-cultura-pop-027",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual frase ficou famosa na boca do Chacrinha?",
   "alternativas": [
@@ -395,6 +420,7 @@
   "id": "mc-cultura-pop-029",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "facil",
   "pergunta": "Quem criou a saga Star Wars?",
   "alternativas": [
@@ -409,6 +435,7 @@
   "id": "mc-cultura-pop-030",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "media",
   "pergunta": "Qual é o nome do vizinho religioso e bonzinho dos Simpsons?",
   "alternativas": [
@@ -437,6 +464,7 @@
   "id": "mc-cultura-pop-032",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "marcas",
   "dificuldade": "facil",
   "pergunta": "Qual loja online de Jeff Bezos começou vendendo livros?",
   "alternativas": [
@@ -451,6 +479,7 @@
   "id": "mc-cultura-pop-033",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "dificil",
   "pergunta": "Em que ano estreou Toy Story, o primeiro longa feito só em computação gráfica?",
   "alternativas": [
@@ -465,6 +494,7 @@
   "id": "mc-cultura-pop-034",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Qual estúdio criou Toy Story?",
   "alternativas": [
@@ -479,6 +509,7 @@
   "id": "mc-cultura-pop-035",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Qual é o melhor amigo do Bob Esponja?",
   "alternativas": [
@@ -493,6 +524,7 @@
   "id": "mc-cultura-pop-036",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome do robô dourado de Star Wars?",
   "alternativas": [
@@ -507,6 +539,7 @@
   "id": "mc-cultura-pop-037",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Qual novela tinha a vilã Nazaré Tedesco, vivida por Renata Sorrah?",
   "alternativas": [
@@ -521,6 +554,7 @@
   "id": "mc-cultura-pop-038",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "facil",
   "pergunta": "Quem apresentava o Show do Milhão, do SBT?",
   "alternativas": [
@@ -535,6 +569,7 @@
   "id": "mc-cultura-pop-039",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "facil",
   "pergunta": "Qual série tem o Trono de Ferro e a família Stark?",
   "alternativas": [
@@ -549,6 +584,7 @@
   "id": "mc-cultura-pop-040",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "tecnologia",
   "dificuldade": "facil",
   "pergunta": "Qual enciclopédia online é escrita por voluntários?",
   "alternativas": [
@@ -563,6 +599,7 @@
   "id": "mc-cultura-pop-041",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "tecnologia",
   "dificuldade": "facil",
   "pergunta": "Qual rede social lançada em 2010 é focada em fotos?",
   "alternativas": [
@@ -577,6 +614,7 @@
   "id": "mc-cultura-pop-042",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "facil",
   "pergunta": "Qual é a casa de Hogwarts do Harry Potter?",
   "alternativas": [
@@ -591,6 +629,7 @@
   "id": "mc-cultura-pop-043",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "facil",
   "pergunta": "Como se chama a escola de bruxos de Harry Potter?",
   "alternativas": [
@@ -605,6 +644,7 @@
   "id": "mc-cultura-pop-044",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "tecnologia",
   "dificuldade": "media",
   "pergunta": "Qual vídeo foi o primeiro do YouTube a passar de um bilhão de visualizações, em 2012?",
   "alternativas": [
@@ -619,6 +659,7 @@
   "id": "mc-cultura-pop-045",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Em qual cidade vivem Os Simpsons?",
   "alternativas": [
@@ -633,6 +674,7 @@
   "id": "mc-cultura-pop-046",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "jogos",
   "dificuldade": "facil",
   "pergunta": "Qual jogo de 2016 levou as pessoas às ruas para caçar monstrinhos com o celular?",
   "alternativas": [
@@ -647,6 +689,7 @@
   "id": "mc-cultura-pop-047",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Qual é a comida preferida do gato Garfield?",
   "alternativas": [
@@ -661,6 +704,7 @@
   "id": "mc-cultura-pop-048",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "facil",
   "pergunta": "Quem interpretou Harry Potter nos cinemas?",
   "alternativas": [
@@ -675,6 +719,7 @@
   "id": "mc-cultura-pop-049",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "musica",
   "dificuldade": "facil",
   "pergunta": "Quem é conhecido como o Rei do Rock?",
   "alternativas": [
@@ -689,6 +734,7 @@
   "id": "mc-cultura-pop-050",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual novela de 2001 se passava em parte no Marrocos?",
   "alternativas": [
@@ -703,6 +749,7 @@
   "id": "mc-cultura-pop-051",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "facil",
   "pergunta": "Qual série tem o professor de química Walter White?",
   "alternativas": [
@@ -717,6 +764,7 @@
   "id": "mc-cultura-pop-052",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Qual personagem da Turma da Mônica não gosta de tomar banho?",
   "alternativas": [
@@ -731,6 +779,7 @@
   "id": "mc-cultura-pop-053",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "facil",
   "pergunta": "Qual personagem leva o Anel até a Montanha da Perdição?",
   "alternativas": [
@@ -745,6 +794,7 @@
   "id": "mc-cultura-pop-054",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Em que ano estreou o Big Brother Brasil?",
   "alternativas": [
@@ -759,6 +809,7 @@
   "id": "mc-cultura-pop-055",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome da bebê da família Simpson?",
   "alternativas": [
@@ -773,6 +824,7 @@
   "id": "mc-cultura-pop-056",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "musica",
   "dificuldade": "facil",
   "pergunta": "Quem é conhecida como a Rainha do Pop?",
   "alternativas": [
@@ -801,6 +853,7 @@
   "id": "mc-cultura-pop-058",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome da cidade onde o Batman vive?",
   "alternativas": [
@@ -815,6 +868,7 @@
   "id": "mc-cultura-pop-059",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual programa dominical da Globo estreou em 1973?",
   "alternativas": [
@@ -829,6 +883,7 @@
   "id": "mc-cultura-pop-060",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "jogos",
   "dificuldade": "media",
   "pergunta": "Qual jogo de blocos foi criado pelo sueco Markus Persson?",
   "alternativas": [
@@ -843,6 +898,7 @@
   "id": "mc-cultura-pop-061",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "musica",
   "dificuldade": "facil",
   "pergunta": "Quem é conhecido como o Rei do Pop?",
   "alternativas": [
@@ -857,6 +913,7 @@
   "id": "mc-cultura-pop-062",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "tecnologia",
   "dificuldade": "media",
   "pergunta": "Em que ano foi criado o YouTube?",
   "alternativas": [
@@ -871,6 +928,7 @@
   "id": "mc-cultura-pop-063",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "musica",
   "dificuldade": "media",
   "pergunta": "Em que ano aconteceu o primeiro Rock in Rio?",
   "alternativas": [
@@ -885,6 +943,7 @@
   "id": "mc-cultura-pop-064",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "media",
   "pergunta": "Quem interpretou a Mulher-Maravilha no filme de 2017?",
   "alternativas": [
@@ -899,6 +958,7 @@
   "id": "mc-cultura-pop-065",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "facil",
   "pergunta": "Qual super-herói tem o alter ego Clark Kent?",
   "alternativas": [
@@ -913,6 +973,7 @@
   "id": "mc-cultura-pop-066",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Qual emissora exibiu a novela Pantanal, em 1990?",
   "alternativas": [
@@ -941,6 +1002,7 @@
   "id": "mc-cultura-pop-068",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "dificil",
   "pergunta": "Em que ano foi criado o Mickey Mouse, em Steamboat Willie?",
   "alternativas": [
@@ -955,6 +1017,7 @@
   "id": "mc-cultura-pop-069",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Quem é o dono do cachorro Snoopy?",
   "alternativas": [
@@ -969,6 +1032,7 @@
   "id": "mc-cultura-pop-070",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "jogos",
   "dificuldade": "facil",
   "pergunta": "Qual personagem de videogame é um ouriço azul muito veloz?",
   "alternativas": [
@@ -983,6 +1047,7 @@
   "id": "mc-cultura-pop-071",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "facil",
   "pergunta": "Qual sitcom tem o personagem Sheldon Cooper?",
   "alternativas": [
@@ -1025,6 +1090,7 @@
   "id": "mc-cultura-pop-074",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "anime",
   "dificuldade": "facil",
   "pergunta": "Qual é a cor do Pikachu?",
   "alternativas": [
@@ -1039,6 +1105,7 @@
   "id": "mc-cultura-pop-075",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "media",
   "pergunta": "Qual foi o primeiro longa animado de Walt Disney, lançado em 1937?",
   "alternativas": [
@@ -1067,6 +1134,7 @@
   "id": "mc-cultura-pop-077",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "jogos",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome do irmão do Mario?",
   "alternativas": [
@@ -1095,6 +1163,7 @@
   "id": "mc-cultura-pop-079",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "artes",
   "dificuldade": "media",
   "pergunta": "Quem criou o livro O Menino Maluquinho?",
   "alternativas": [
@@ -1109,6 +1178,7 @@
   "id": "mc-cultura-pop-080",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "facil",
   "pergunta": "Em qual emissora brasileira o Chaves foi exibido por décadas?",
   "alternativas": [
@@ -1123,6 +1193,7 @@
   "id": "mc-cultura-pop-081",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "tecnologia",
   "dificuldade": "facil",
   "pergunta": "Quem criou o Facebook?",
   "alternativas": [
@@ -1137,6 +1208,7 @@
   "id": "mc-cultura-pop-082",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "facil",
   "pergunta": "Quem apresentava o Programa do Chacrinha?",
   "alternativas": [
@@ -1151,6 +1223,7 @@
   "id": "mc-cultura-pop-083",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "media",
   "pergunta": "Quem interpretou o Coringa em O Cavaleiro das Trevas, de 2008?",
   "alternativas": [
@@ -1165,6 +1238,7 @@
   "id": "mc-cultura-pop-084",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "facil",
   "pergunta": "Qual seriado mexicano se passa numa vila, com Seu Madruga e Dona Florinda?",
   "alternativas": [
@@ -1179,6 +1253,7 @@
   "id": "mc-cultura-pop-085",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "facil",
   "pergunta": "Quem escreveu O Senhor dos Anéis?",
   "alternativas": [
@@ -1193,6 +1268,7 @@
   "id": "mc-cultura-pop-086",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "tecnologia",
   "dificuldade": "facil",
   "pergunta": "Qual site de busca foi criado por Larry Page e Sergey Brin?",
   "alternativas": [
@@ -1207,6 +1283,7 @@
   "id": "mc-cultura-pop-087",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "anime",
   "dificuldade": "facil",
   "pergunta": "Qual desenho japonês da Manchete mostrava cavaleiros de armaduras sagradas?",
   "alternativas": [
@@ -1221,6 +1298,7 @@
   "id": "mc-cultura-pop-088",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "facil",
   "pergunta": "Qual série se passa na cidade fictícia de Hawkins?",
   "alternativas": [
@@ -1235,6 +1313,7 @@
   "id": "mc-cultura-pop-089",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome do dono do cachorro Scooby-Doo?",
   "alternativas": [
@@ -1249,6 +1328,7 @@
   "id": "mc-cultura-pop-090",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "jogos",
   "dificuldade": "facil",
   "pergunta": "Qual empresa criou o Mario?",
   "alternativas": [
@@ -1263,6 +1343,7 @@
   "id": "mc-cultura-pop-091",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Qual personagem da Turma da Mônica troca o R pelo L?",
   "alternativas": [
@@ -1277,6 +1358,7 @@
   "id": "mc-cultura-pop-092",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "media",
   "pergunta": "Em que ano estreou o primeiro filme de Star Wars?",
   "alternativas": [
@@ -1305,6 +1387,7 @@
   "id": "mc-cultura-pop-094",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "media",
   "pergunta": "Qual ave de desenho é famosa por uma risada característica?",
   "alternativas": [
@@ -1319,6 +1402,7 @@
   "id": "mc-cultura-pop-095",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Em Friends, qual é o nome da cafeteria onde os amigos se encontram?",
   "alternativas": [
@@ -1347,6 +1431,7 @@
   "id": "mc-cultura-pop-097",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual novela de 1988 tinha a vilã Odete Roitman?",
   "alternativas": [
@@ -1361,6 +1446,7 @@
   "id": "mc-cultura-pop-098",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome do leão protagonista de O Rei Leão?",
   "alternativas": [
@@ -1375,6 +1461,7 @@
   "id": "mc-cultura-pop-099",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "musica",
   "dificuldade": "facil",
   "pergunta": "Quem é chamado de Rei na música brasileira?",
   "alternativas": [
@@ -1403,6 +1490,7 @@
   "id": "mc-cultura-pop-101",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "jogos",
   "dificuldade": "dificil",
   "pergunta": "Qual país criou o jogo Tetris, em 1984?",
   "alternativas": [
@@ -1417,6 +1505,7 @@
   "id": "mc-cultura-pop-102",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "media",
   "pergunta": "Qual é o nome do martelo do herói Thor?",
   "alternativas": [
@@ -1431,6 +1520,7 @@
   "id": "mc-cultura-pop-103",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Qual pato da Disney veste roupa de marinheiro?",
   "alternativas": [
@@ -1445,6 +1535,7 @@
   "id": "mc-cultura-pop-104",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "facil",
   "pergunta": "Qual apresentador comandou o talk show Programa do Jô?",
   "alternativas": [
@@ -1459,6 +1550,7 @@
   "id": "mc-cultura-pop-105",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "anime",
   "dificuldade": "facil",
   "pergunta": "Qual é o protagonista pirata de chapéu de palha de One Piece?",
   "alternativas": [
@@ -1487,6 +1579,7 @@
   "id": "mc-cultura-pop-107",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "musica",
   "dificuldade": "facil",
   "pergunta": "Qual banda de Liverpool tinha John, Paul, George e Ringo?",
   "alternativas": [
@@ -1515,6 +1608,7 @@
   "id": "mc-cultura-pop-109",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "facil",
   "pergunta": "Qual super-herói tem o alter ego Peter Parker?",
   "alternativas": [
@@ -1529,6 +1623,7 @@
   "id": "mc-cultura-pop-110",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "anime",
   "dificuldade": "facil",
   "pergunta": "Qual anime tem o herói Goku?",
   "alternativas": [
@@ -1543,6 +1638,7 @@
   "id": "mc-cultura-pop-111",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "tecnologia",
   "dificuldade": "facil",
   "pergunta": "Qual rede social do Google foi febre no Brasil nos anos 2000?",
   "alternativas": [
@@ -1557,6 +1653,7 @@
   "id": "mc-cultura-pop-112",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual emissora Silvio Santos fundou em 1981?",
   "alternativas": [
@@ -1585,6 +1682,7 @@
   "id": "mc-cultura-pop-114",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual novela de 1976 mostrava a história da escrava Isaura?",
   "alternativas": [
@@ -1599,6 +1697,7 @@
   "id": "mc-cultura-pop-115",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "jogos",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome do herói da série de jogos The Legend of Zelda?",
   "alternativas": [
@@ -1613,6 +1712,7 @@
   "id": "mc-cultura-pop-116",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "facil",
   "pergunta": "Qual reality show da Globo confina pessoas em uma casa vigiada por câmeras?",
   "alternativas": [
@@ -1627,6 +1727,7 @@
   "id": "mc-cultura-pop-117",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "musica",
   "dificuldade": "media",
   "pergunta": "Qual dupla sertaneja gravou o sucesso Evidências, em 1990?",
   "alternativas": [
@@ -1641,6 +1742,7 @@
   "id": "mc-cultura-pop-118",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "media",
   "pergunta": "Qual é o nome do coelhinho azul de pelúcia da Mônica?",
   "alternativas": [
@@ -1655,6 +1757,7 @@
   "id": "mc-cultura-pop-119",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Quem criou a Turma da Mônica?",
   "alternativas": [
@@ -1669,6 +1772,7 @@
   "id": "mc-cultura-pop-120",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Quem criou o Chaves e o Chapolin Colorado?",
   "alternativas": [
@@ -1683,6 +1787,7 @@
   "id": "mc-cultura-pop-121",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Qual personagem de desenho tem o nariz crescendo quando mente?",
   "alternativas": [
@@ -1697,6 +1802,7 @@
   "id": "mc-cultura-pop-122",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome do cowboy de Toy Story?",
   "alternativas": [
@@ -1711,6 +1817,7 @@
   "id": "mc-cultura-pop-123",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome da boneca de pano do Sítio do Picapau Amarelo?",
   "alternativas": [
@@ -1725,6 +1832,7 @@
   "id": "mc-cultura-pop-124",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "jogos",
   "dificuldade": "facil",
   "pergunta": "Qual personagem amarelo come pontos e foge de fantasmas?",
   "alternativas": [
@@ -1739,6 +1847,7 @@
   "id": "mc-cultura-pop-125",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome do vilão que não deve ser nomeado em Harry Potter?",
   "alternativas": [
@@ -1782,6 +1891,7 @@
   "id": "mc-cultura-pop-128",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Quem criou a novela Vale Tudo, exibida pela Globo em 1988?",
   "alternativas": [
@@ -1796,6 +1906,7 @@
   "id": "mc-cultura-pop-129",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Qual autor assina a novela Roque Santeiro, de 1985?",
   "alternativas": [
@@ -1810,6 +1921,7 @@
   "id": "mc-cultura-pop-130",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Qual atriz viveu a vilã Maria de Fátima em Vale Tudo?",
   "alternativas": [
@@ -1824,6 +1936,7 @@
   "id": "mc-cultura-pop-131",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "dificil",
   "pergunta": "Qual foi o primeiro filme de animação indicado ao Oscar de melhor filme?",
   "alternativas": [
@@ -1852,6 +1965,7 @@
   "id": "mc-cultura-pop-133",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual série da HBO acompanha a família Roy e a disputa pelo comando de um império de mídia?",
   "alternativas": [
@@ -1950,6 +2064,7 @@
   "id": "mc-cultura-pop-140",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "dificil",
   "pergunta": "Em qual cidade fictícia se passa o desenho Uma Família da Pesada?",
   "alternativas": [
@@ -1978,6 +2093,7 @@
   "id": "mc-cultura-pop-142",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Qual emissora exibiu a novela Xica da Silva, em 1996?",
   "alternativas": [
@@ -2048,6 +2164,7 @@
   "id": "mc-cultura-pop-147",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Em qual novela o vilão Félix, vivido por Mateus Solano, virou fenômeno?",
   "alternativas": [
@@ -2090,6 +2207,7 @@
   "id": "mc-cultura-pop-150",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual humorista viveu o Professor Raimundo na Escolinha do Professor Raimundo?",
   "alternativas": [
@@ -2146,6 +2264,7 @@
   "id": "mc-cultura-pop-154",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Quem interpretou a milionária Odete Roitman em Vale Tudo?",
   "alternativas": [
@@ -2160,6 +2279,7 @@
   "id": "mc-cultura-pop-155",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Qual novela de 1989 mostra o boia-fria Sassá Mutema virando político?",
   "alternativas": [
@@ -2174,6 +2294,7 @@
   "id": "mc-cultura-pop-156",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Qual novela de 1989, baseada em Jorge Amado, tem Betty Faria como protagonista?",
   "alternativas": [
@@ -2188,6 +2309,7 @@
   "id": "mc-cultura-pop-157",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Quem viveu a poderosa Bia Falcão em Belíssima, de 2005?",
   "alternativas": [
@@ -2244,6 +2366,7 @@
   "id": "mc-cultura-pop-161",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual era o número do voo da Oceanic Airlines que cai na ilha em Lost?",
   "alternativas": [
@@ -2258,6 +2381,7 @@
   "id": "mc-cultura-pop-162",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Quem criou a série Seinfeld ao lado de Jerry Seinfeld?",
   "alternativas": [
@@ -2300,6 +2424,7 @@
   "id": "mc-cultura-pop-165",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual série mostra um mafioso de Nova Jersey que faz terapia?",
   "alternativas": [
@@ -2314,6 +2439,7 @@
   "id": "mc-cultura-pop-166",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual série britânica mostra a família Crawley e seus empregados numa mansão?",
   "alternativas": [
@@ -2328,6 +2454,7 @@
   "id": "mc-cultura-pop-167",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual novela de 2009 teve Taís Araújo como a protagonista Helena?",
   "alternativas": [
@@ -2342,6 +2469,7 @@
   "id": "mc-cultura-pop-168",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Em qual novela de 1995 o grande mistério era descobrir quem matava personagens?",
   "alternativas": [
@@ -2398,6 +2526,7 @@
   "id": "mc-cultura-pop-172",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual ator britânico interpreta o médico Gregory House na série House?",
   "alternativas": [
@@ -2412,6 +2541,7 @@
   "id": "mc-cultura-pop-173",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual atriz viveu Carrie Bradshaw em Sex and the City?",
   "alternativas": [
@@ -2440,6 +2570,7 @@
   "id": "mc-cultura-pop-175",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual série tem a médica Meredith Grey e o hospital Seattle Grace?",
   "alternativas": [
@@ -2580,6 +2711,7 @@
   "id": "mc-cultura-pop-185",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Em Round 6, qual é o número do jogador Seong Gi-hun, o protagonista?",
   "alternativas": [
@@ -2594,6 +2726,7 @@
   "id": "mc-cultura-pop-186",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual série da HBO acompanha policiais e traficantes na cidade de Baltimore?",
   "alternativas": [
@@ -2692,6 +2825,7 @@
   "id": "mc-cultura-pop-193",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual série da HBO tem os detetives Rust Cohle e Marty Hart na primeira temporada?",
   "alternativas": [
@@ -2706,6 +2840,7 @@
   "id": "mc-cultura-pop-194",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual personagem Wagner Moura interpreta na série Narcos?",
   "alternativas": [
@@ -2720,6 +2855,7 @@
   "id": "mc-cultura-pop-195",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Em How I Met Your Mother, qual é o bar onde a turma sempre se reúne?",
   "alternativas": [
@@ -2734,6 +2870,7 @@
   "id": "mc-cultura-pop-196",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Em The Office americana, qual é o nome da empresa de papel onde todos trabalham?",
   "alternativas": [
@@ -2790,6 +2927,7 @@
   "id": "mc-cultura-pop-200",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual série da Netflix de 2022 se passa na Escola Nevermore, para jovens excluídos?",
   "alternativas": [
@@ -2902,6 +3040,7 @@
   "id": "mc-cultura-pop-208",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Qual dos Trapalhões tinha o nome verdadeiro Antônio Carlos Bernardes Gomes?",
   "alternativas": [
@@ -2916,6 +3055,7 @@
   "id": "mc-cultura-pop-209",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Quem venceu a primeira edição do Big Brother Brasil, em 2002?",
   "alternativas": [
@@ -3043,6 +3183,7 @@
   "id": "mc-cultura-pop-218",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual personagem Renato Aragão eternizou nos Trapalhões?",
   "alternativas": [
@@ -3057,6 +3198,7 @@
   "id": "mc-cultura-pop-219",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual ator interpretou o chefe de família Lineu em A Grande Família?",
   "alternativas": [
@@ -3071,6 +3213,7 @@
   "id": "mc-cultura-pop-220",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual reality show da Record confina celebridades numa fazenda?",
   "alternativas": [
@@ -3099,6 +3242,7 @@
   "id": "mc-cultura-pop-222",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "media",
   "pergunta": "Qual ator interpreta Thor nos filmes da Marvel?",
   "alternativas": [
@@ -3113,6 +3257,7 @@
   "id": "mc-cultura-pop-223",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual bordão ficou famoso na voz de Silvio Santos?",
   "alternativas": [
@@ -3197,6 +3342,7 @@
   "id": "mc-cultura-pop-229",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Qual atriz mirim deu vida à Emília no Sítio do Picapau Amarelo da Globo, a partir de 2001?",
   "alternativas": [
@@ -3253,6 +3399,7 @@
   "id": "mc-cultura-pop-233",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual ator interpretava o Professor Girafales no seriado Chaves?",
   "alternativas": [
@@ -3267,6 +3414,7 @@
   "id": "mc-cultura-pop-234",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "dificil",
   "pergunta": "Qual ator viveu o Duas-Caras em O Cavaleiro das Trevas, de Nolan?",
   "alternativas": [
@@ -3337,6 +3485,7 @@
   "id": "mc-cultura-pop-239",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Quais atores vivem o casal Rui e Vani em Os Normais?",
   "alternativas": [
@@ -3351,6 +3500,7 @@
   "id": "mc-cultura-pop-240",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual bordão Caco Antibes repetia para a Magda em Sai de Baixo?",
   "alternativas": [
@@ -3365,6 +3515,7 @@
   "id": "mc-cultura-pop-241",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual ator interpretava o Seu Madruga no seriado Chaves?",
   "alternativas": [
@@ -3379,6 +3530,7 @@
   "id": "mc-cultura-pop-242",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual frase os personagens gritam para fazer o Chapolin Colorado aparecer?",
   "alternativas": [
@@ -3393,6 +3545,7 @@
   "id": "mc-cultura-pop-243",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Em que ano estreou a novela juvenil Malhação, na Globo?",
   "alternativas": [
@@ -3449,6 +3602,7 @@
   "id": "mc-cultura-pop-247",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "media",
   "pergunta": "Qual ator interpreta o vilão Bane em O Cavaleiro das Trevas Ressurge?",
   "alternativas": [
@@ -3603,6 +3757,7 @@
   "id": "mc-cultura-pop-258",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Qual foi a primeira telenovela diária da TV brasileira, exibida pela Excelsior em 1963?",
   "alternativas": [
@@ -3617,6 +3772,7 @@
   "id": "mc-cultura-pop-259",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Qual novela da TV Tupi, de 1968, é marco por trazer linguagem coloquial e um anti-herói?",
   "alternativas": [
@@ -3687,6 +3843,7 @@
   "id": "mc-cultura-pop-264",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Quem viveu a Viúva Porcina na novela Roque Santeiro, de 1985?",
   "alternativas": [
@@ -3701,6 +3858,7 @@
   "id": "mc-cultura-pop-265",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Quem interpretou o coronel Sinhozinho Malta em Roque Santeiro?",
   "alternativas": [
@@ -3715,6 +3873,7 @@
   "id": "mc-cultura-pop-266",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Em qual novela de 1993 Glória Pires viveu as gêmeas Ruth e Raquel?",
   "alternativas": [
@@ -3841,6 +4000,7 @@
   "id": "mc-cultura-pop-275",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual música de Kate Bush toca nos momentos decisivos da quarta temporada de Stranger Things?",
   "alternativas": [
@@ -3855,6 +4015,7 @@
   "id": "mc-cultura-pop-276",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual doce o jogador precisa recortar sem quebrar no segundo jogo de Round 6?",
   "alternativas": [
@@ -3869,6 +4030,7 @@
   "id": "mc-cultura-pop-277",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual lugar os assaltantes invadem na primeira parte de La Casa de Papel?",
   "alternativas": [
@@ -3883,6 +4045,7 @@
   "id": "mc-cultura-pop-278",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual casa de Game of Thrones tem o lema \"Ouça-me rugir\"?",
   "alternativas": [
@@ -3897,6 +4060,7 @@
   "id": "mc-cultura-pop-279",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual é o nome do restaurante de frango que serve de fachada para Gus Fring em Breaking Bad?",
   "alternativas": [
@@ -3911,6 +4075,7 @@
   "id": "mc-cultura-pop-280",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual cineasta dirigiu os primeiros episódios da série Wandinha, da Netflix?",
   "alternativas": [
@@ -3925,6 +4090,7 @@
   "id": "mc-cultura-pop-281",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual foi a primeira série brasileira original da Netflix, lançada em 2016?",
   "alternativas": [
@@ -3939,6 +4105,7 @@
   "id": "mc-cultura-pop-282",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Em qual loja de sorvetes trabalham Steve e Robin em Stranger Things?",
   "alternativas": [
@@ -3953,6 +4120,7 @@
   "id": "mc-cultura-pop-283",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual é o nome do capitão da delegacia em Brooklyn Nine-Nine?",
   "alternativas": [
@@ -3967,6 +4135,7 @@
   "id": "mc-cultura-pop-284",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Quem narra, já adulto, a infância em Todo Mundo Odeia o Cris?",
   "alternativas": [
@@ -3981,6 +4150,7 @@
   "id": "mc-cultura-pop-285",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual atriz lendária dá voz à misteriosa Lady Whistledown em Bridgerton?",
   "alternativas": [
@@ -3995,6 +4165,7 @@
   "id": "mc-cultura-pop-286",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual é o nome do macaquinho de estimação de Ross em Friends?",
   "alternativas": [
@@ -4009,6 +4180,7 @@
   "id": "mc-cultura-pop-287",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual vegetal Dwight Schrute cultiva em sua fazenda em The Office?",
   "alternativas": [
@@ -4023,6 +4195,7 @@
   "id": "mc-cultura-pop-288",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual atriz interpreta Wandinha na série da Netflix?",
   "alternativas": [
@@ -4037,6 +4210,7 @@
   "id": "mc-cultura-pop-289",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual fungo transforma pessoas em infectados em The Last of Us?",
   "alternativas": [
@@ -4051,6 +4225,7 @@
   "id": "mc-cultura-pop-290",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual é o grande vilão da quarta temporada de Stranger Things?",
   "alternativas": [
@@ -4065,6 +4240,7 @@
   "id": "mc-cultura-pop-291",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Quem derrota o Rei da Noite na batalha de Winterfell, em Game of Thrones?",
   "alternativas": [
@@ -4079,6 +4255,7 @@
   "id": "mc-cultura-pop-292",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual é o codinome de Walter White no mundo das drogas, em Breaking Bad?",
   "alternativas": [
@@ -4093,6 +4270,7 @@
   "id": "mc-cultura-pop-293",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual é o codinome do jovem hacker da gangue de La Casa de Papel?",
   "alternativas": [
@@ -4107,6 +4285,7 @@
   "id": "mc-cultura-pop-294",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Em qual cidade fica a filial da Dunder Mifflin de The Office americana?",
   "alternativas": [
@@ -4121,6 +4300,7 @@
   "id": "mc-cultura-pop-295",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Quantas vezes Sheldon bate à porta de Penny, dizendo o nome dela, em The Big Bang Theory?",
   "alternativas": [
@@ -4135,6 +4315,7 @@
   "id": "mc-cultura-pop-296",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual atriz interpreta a enxadrista Beth Harmon em O Gambito da Rainha?",
   "alternativas": [
@@ -4149,6 +4330,7 @@
   "id": "mc-cultura-pop-297",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual ator interpreta Thomas Shelby em Peaky Blinders?",
   "alternativas": [
@@ -4163,6 +4345,7 @@
   "id": "mc-cultura-pop-298",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "De qual cidade americana Will vai morar com os tios ricos em Um Maluco no Pedaço?",
   "alternativas": [
@@ -4317,6 +4500,7 @@
   "id": "mc-cultura-pop-309",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Quem apresentou a primeira edição do Jornal Nacional, em 1969, ao lado de Hilton Gomes?",
   "alternativas": [
@@ -4387,6 +4571,7 @@
   "id": "mc-cultura-pop-314",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual jornalista foi parceiro de Fátima Bernardes na bancada do Jornal Nacional?",
   "alternativas": [
@@ -4401,6 +4586,7 @@
   "id": "mc-cultura-pop-315",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "pergunta": "Qual ator interpretava o egocêntrico Caco Antibes no seriado Sai de Baixo?",
   "alternativas": [
@@ -4429,6 +4615,7 @@
   "id": "mc-cultura-pop-317",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual apresentador estreou o programa Domingo Legal, no SBT, em 1993?",
   "alternativas": [
@@ -4471,6 +4658,7 @@
   "id": "mc-cultura-pop-320",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Qual humorista apresenta o talk show The Noite, no SBT?",
   "alternativas": [
@@ -4499,6 +4687,7 @@
   "id": "mc-cultura-pop-322",
   "tipo": "multipla",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "pergunta": "Quem apresentou as primeiras temporadas do MasterChef Brasil, na Band?",
   "alternativas": [

@@ -2,7 +2,7 @@
 {"id":"es-infantil-001","tipo":"estimativa","categoria":"infantil","dificuldade":"media","enunciado":"Quantos minutos dura o filme Monstros S.A.?","resposta":92,"unidade":"minutos"},
 {"id":"es-infantil-002","tipo":"estimativa","categoria":"infantil","dificuldade":"dificil","enunciado":"Quantos minutos dura o primeiro filme de Os Incríveis?","resposta":115,"unidade":"minutos"},
 {"id":"es-infantil-003","tipo":"estimativa","categoria":"infantil","dificuldade":"media","enunciado":"Quantos minutos dura o primeiro filme do Shrek?","resposta":90,"unidade":"minutos"},
-{"id":"es-infantil-004","tipo":"estimativa","categoria":"infantil","dificuldade":"media","enunciado":"Quantas cartas tem um baralho completo no jogo de cartas oficial de Pokémon?","resposta":60,"unidade":"cartas"},
+{"id":"es-infantil-004","tipo":"estimativa","categoria":"infantil","assunto":"jogos","dificuldade":"media","enunciado":"Quantas cartas tem um baralho completo no jogo de cartas oficial de Pokémon?","resposta":60,"unidade":"cartas"},
 {"id":"es-infantil-005","tipo":"estimativa","categoria":"infantil","dificuldade":"dificil","enunciado":"Quantos minutos dura o primeiro filme de Moana?","resposta":107,"unidade":"minutos"},
 {"id":"es-infantil-006","tipo":"estimativa","categoria":"infantil","dificuldade":"media","enunciado":"Quantos minutos dura o primeiro filme de Frozen?","resposta":102,"unidade":"minutos"},
 {"id":"es-infantil-007","tipo":"estimativa","categoria":"infantil","dificuldade":"media","enunciado":"Quantos minutos dura o primeiro filme de Toy Story?","resposta":81,"unidade":"minutos"},

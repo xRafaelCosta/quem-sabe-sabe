@@ -2,7 +2,7 @@
 // só desenha. Nunca inclui a resposta certa antes da revelação.
 import { possibilidades } from './codeboom.js';
 import { textoResposta, textoValor, numeroDaPergunta, textoAnos, mascaraPalavra, dicaLetras } from './leitura.js';
-import { CATEGORIAS, TEMAS } from './conteudo.js';
+import { TEMAS, nomeDoTema } from './conteudo.js';
 import { CHANCES_EMOJI } from './config.js';
 import { corTinta, textoSegundos } from './relampago.js';
 import { PASSO_GENIUS_MS } from './genius.js';
@@ -54,7 +54,7 @@ function controles(p, id, agora) {
     restanteMs: p.prazo != null ? Math.max(0, p.prazo - agora) : null,
     // o que está escrito na tela da TV (nunca a resposta certa)
     texto: textoNaTela(q),
-    categoria: q.cena ? null : CATEGORIAS[q.categoria] ?? null, // Jogo da Memória: o tema não ajuda em nada
+    categoria: q.cena ? null : nomeDoTema(q), // Jogo da Memória: o tema não ajuda em nada
     primeiroLeva: Boolean(q.primeiroLeva) && !p.desempate,
     ouro: Boolean(q.ouro) && q.tipo === 'vf',
     mini: vistaMini(p, id, agora),
@@ -384,7 +384,7 @@ export function vistaCelular(p, id, agora = 0) {
       sorteado: s ? { nome: s.nome, personagem: s.personagem } : null,
       souSorteado: p.sorteado === id,
       // o tema aparece antes de apostar (Aposta e Berlinda)
-      categoria: CATEGORIAS[p.pergunta.categoria] ?? null,
+      categoria: nomeDoTema(p.pergunta),
     };
   }
   if (p.fase === 'revelando' && p.resultado) {
@@ -938,7 +938,7 @@ export function vistaCassino(p, id, agora) {
     etapa: C.etapa,
     abre: pessoa(C.abre),
     souAbre: C.abre === id,
-    tema: CATEGORIAS[q.categoria] ?? null,
+    tema: nomeDoTema(q),
     // o enunciado só aparece na fase da pergunta (as alternativas só para quem ficou, depois)
     enunciado: ['cassinoAposta', 'cassinoPaga'].includes(p.fase) ? textoNaTela(q) : null,
     minima: C.minima,
