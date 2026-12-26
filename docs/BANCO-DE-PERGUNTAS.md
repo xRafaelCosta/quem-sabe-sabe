@@ -13,6 +13,7 @@ limites de tamanho: `site/js/core/conteudo.js`. Conferência:
 | `id` | `<prefixo>-<categoria>-<nnn>` (prefixos: mc, vf, tp, or, es, lg, pi, bb, em, fm, cd, qp), único, sequencial por arquivo |
 | `tipo` | o tipo do arquivo |
 | `categoria` | a categoria do arquivo |
+| `assunto` | só quando a pergunta não é do assunto do arquivo. Sem o campo, `cultura-pop` é filme, `infantil` é desenho e `nerd` é herói ou ficção. Valores: `filmes`, `series`, `desenhos`, `herois` ou outra categoria (ex.: novela em `cultura-pop` leva `"assunto":"novelas"`) |
 | `dificuldade` | `facil`, `media` ou `dificil` |
 
 ## Tipos

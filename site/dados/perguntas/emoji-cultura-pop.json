@@ -2182,5 +2182,27 @@
   "aceitas": [
    "big bang theory"
   ]
- }
+ },
+ {"id": "em-cultura-pop-172", "tipo": "emoji", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "emojis": "🧛📖❤️", "dica": "Série", "resposta": "Diários de um Vampiro", "aceitas": ["the vampire diaries", "vampire diaries"]},
+ {"id": "em-cultura-pop-173", "tipo": "emoji", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "emojis": "🤫👗📱🗽", "dica": "Série", "resposta": "Gossip Girl", "aceitas": ["a garota do blog"]},
+ {"id": "em-cultura-pop-174", "tipo": "emoji", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "facil", "emojis": "🚢⚔️🪓", "dica": "Série", "resposta": "Vikings", "aceitas": ["viking"]},
+ {"id": "em-cultura-pop-175", "tipo": "emoji", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "emojis": "🥋🐍", "dica": "Série", "resposta": "Cobra Kai", "aceitas": []},
+ {"id": "em-cultura-pop-176", "tipo": "emoji", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "emojis": "🩸🔪🌴", "dica": "Série", "resposta": "Dexter", "aceitas": []},
+ {"id": "em-cultura-pop-177", "tipo": "emoji", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "facil", "emojis": "👮🗽9️⃣9️⃣", "dica": "Série", "resposta": "Brooklyn Nine-Nine", "aceitas": ["brooklyn 99"]},
+ {"id": "em-cultura-pop-178", "tipo": "emoji", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "facil", "emojis": "👩🗼👠🥐", "dica": "Série", "resposta": "Emily em Paris", "aceitas": ["emily in paris"]},
+ {"id": "em-cultura-pop-179", "tipo": "emoji", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "emojis": "🐻🍳🔪", "dica": "Série", "resposta": "O Urso", "aceitas": ["the bear", "urso"]},
+ {"id": "em-cultura-pop-180", "tipo": "emoji", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "emojis": "⚖️👔💼", "dica": "Série", "resposta": "Suits", "aceitas": []},
+ {"id": "em-cultura-pop-181", "tipo": "emoji", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "emojis": "👽🐱🍽️", "dica": "Série", "resposta": "ALF, o E.Teimoso", "aceitas": ["alf", "alf o eteimoso"]},
+ {"id": "em-cultura-pop-182", "tipo": "emoji", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "emojis": "🧞🍾🚀", "dica": "Série", "resposta": "Jeannie é um Gênio", "aceitas": ["jeannie"]},
+ {"id": "em-cultura-pop-183", "tipo": "emoji", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "emojis": "🏖️🛟🏃", "dica": "Série", "resposta": "S.O.S. Malibu", "aceitas": ["sos malibu", "baywatch"]},
+ {"id": "em-cultura-pop-184", "tipo": "emoji", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "emojis": "⏰🔫", "dica": "Série", "resposta": "24 Horas", "aceitas": ["24h", "vinte e quatro horas"]},
+ {"id": "em-cultura-pop-185", "tipo": "emoji", "categoria": "cultura-pop", "dificuldade": "media", "emojis": "🕶️👽🔫", "dica": "Filme", "resposta": "MIB: Homens de Preto", "aceitas": ["homens de preto", "mib"]},
+ {"id": "em-cultura-pop-186", "tipo": "emoji", "categoria": "cultura-pop", "dificuldade": "media", "emojis": "🎲🦁🌴", "dica": "Filme", "resposta": "Jumanji", "aceitas": []},
+ {"id": "em-cultura-pop-187", "tipo": "emoji", "categoria": "cultura-pop", "dificuldade": "media", "emojis": "👻❤️🏺", "dica": "Filme", "resposta": "Ghost", "aceitas": ["ghost do outro lado da vida"]},
+ {"id": "em-cultura-pop-188", "tipo": "emoji", "categoria": "cultura-pop", "dificuldade": "media", "emojis": "🎹👠🌃⭐", "dica": "Filme", "resposta": "La La Land", "aceitas": []},
+ {"id": "em-cultura-pop-189", "tipo": "emoji", "categoria": "cultura-pop", "dificuldade": "media", "emojis": "🥊🧼🤫", "dica": "Filme", "resposta": "Clube da Luta", "aceitas": []},
+ {"id": "em-cultura-pop-190", "tipo": "emoji", "categoria": "cultura-pop", "dificuldade": "media", "emojis": "⚔️🏛️🦁", "dica": "Filme", "resposta": "Gladiador", "aceitas": []},
+ {"id": "em-cultura-pop-191", "tipo": "emoji", "categoria": "cultura-pop", "dificuldade": "media", "emojis": "💃🏝️💍🎶", "dica": "Filme", "resposta": "Mamma Mia!", "aceitas": []},
+ {"id": "em-cultura-pop-192", "tipo": "emoji", "categoria": "cultura-pop", "dificuldade": "media", "emojis": "🥋👴🚗🧽", "dica": "Filme", "resposta": "Karatê Kid", "aceitas": []},
+ {"id": "em-cultura-pop-193", "tipo": "emoji", "categoria": "cultura-pop", "dificuldade": "media", "emojis": "🎸🏫", "dica": "Filme", "resposta": "Escola de Rock", "aceitas": []}
 ]

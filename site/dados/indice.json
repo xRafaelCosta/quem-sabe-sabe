@@ -1,5 +1,5 @@
 {
-  "total": 21855,
+  "total": 22296,
   "arquivos": [
     {
       "nome": "bomba-biblia.json",
@@ -43,7 +43,7 @@
     },
     {
       "nome": "emoji-cultura-pop.json",
-      "quantidade": 171
+      "quantidade": 193
     },
     {
       "nome": "emoji-festas.json",
@@ -111,7 +111,7 @@
     },
     {
       "nome": "estimativa-cultura-pop.json",
-      "quantidade": 23
+      "quantidade": 28
     },
     {
       "nome": "estimativa-curiosidades.json",
@@ -223,7 +223,7 @@
     },
     {
       "nome": "multipla-cultura-pop.json",
-      "quantidade": 347
+      "quantidade": 624
     },
     {
       "nome": "multipla-curiosidades.json",
@@ -335,7 +335,7 @@
     },
     {
       "nome": "ordenar-cultura-pop.json",
-      "quantidade": 31
+      "quantidade": 45
     },
     {
       "nome": "ordenar-curiosidades.json",
@@ -451,7 +451,7 @@
     },
     {
       "nome": "pistas-cultura-pop.json",
-      "quantidade": 70
+      "quantidade": 104
     },
     {
       "nome": "pistas-curiosidades.json",
@@ -615,7 +615,7 @@
     },
     {
       "nome": "vf-cultura-pop.json",
-      "quantidade": 186
+      "quantidade": 275
     },
     {
       "nome": "vf-curiosidades.json",

@@ -221,6 +221,11 @@ No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game
   de perguntas, sai em cerca de uma a cada 25 quando todos os temas estão ligados, e em todas quando só ela está. Se o
   assunto sorteado não tem pergunta naquele jogo, vale uma de conhecimentos gerais; se nem essa houver, um assunto que
   tenha. Código: `sortearPorAssunto` em `core/selecao.js`. O Antes ou Depois e o Jogo da Memória têm sorteio próprio.
+- **Assuntos dentro de um tema** (pedido do Rafa em 26/12/2026): "Filmes, séries, desenhos e animes" divide o sorteio entre
+  filmes, séries, desenhos, heróis e ficção, e anime. O mesmo vale para os outros temas que juntam vários assuntos (Brasil,
+  mundo e história; Esportes; Ciência e tecnologia). Assuntos muito específicos saem na metade das vezes dos outros: anime,
+  folclore, fitness e corpo humano (`PESO_DO_ASSUNTO` em `core/conteudo.js`). A pergunta que não é do assunto do seu arquivo
+  leva o campo `assunto`, e o nome do tema na tela segue esse campo (`nomeDoTema`).
 
 ## 7. Apresentador — Zé Holofote
 

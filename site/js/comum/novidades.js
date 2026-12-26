@@ -13,12 +13,14 @@ export const NOVIDADES = [
           'Mais de 2.000 perguntas novas da Bíblia, do Gênesis ao Apocalipse, com fáceis, médias e difíceis. Para jogar só com elas, deixe só esse tema ligado nos Ajustes',
           'Na Múltipla Escolha da Bíblia, depois da resposta a tela mostra em que livro e capítulo está a história',
           'Mais de 1.700 perguntas novas em sete temas: Mitologia, Novelas e TV brasileira, Carros e motos, Marcas e empresas, Livros e arte, Anos 80, 90 e 2000 e Festas e tradições',
+          'Mais de 400 perguntas novas de séries e de filmes',
         ],
       },
       {
         titulo: '⚖️ Melhorias',
         itens: [
           'As perguntas agora se dividem por igual entre os assuntos ligados: nenhum tema aparece mais só porque tem mais perguntas',
+          'Filmes, séries, desenhos e animes ficou equilibrado: filme, série, desenho e herói caem quase por igual, e anime cai menos',
         ],
       },
     ],

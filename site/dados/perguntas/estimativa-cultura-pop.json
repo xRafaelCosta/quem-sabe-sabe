@@ -218,5 +218,10 @@
   "enunciado": "Quantas fases tem o jogo Super Mario Bros. original, somando todos os mundos?",
   "resposta": 32,
   "unidade": "fases"
- }
+ },
+ {"id": "es-cultura-pop-024", "tipo": "estimativa", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "enunciado": "Quantos episódios tem a série Um Maluco no Pedaço?", "resposta": 148, "unidade": "episódios"},
+ {"id": "es-cultura-pop-025", "tipo": "estimativa", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "enunciado": "Quantos episódios tem a série Supernatural?", "resposta": 327, "unidade": "episódios"},
+ {"id": "es-cultura-pop-026", "tipo": "estimativa", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "enunciado": "Quantos episódios tem a série House?", "resposta": 177, "unidade": "episódios"},
+ {"id": "es-cultura-pop-027", "tipo": "estimativa", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "enunciado": "Quantos episódios teve a série How I Met Your Mother?", "resposta": 208, "unidade": "episódios"},
+ {"id": "es-cultura-pop-028", "tipo": "estimativa", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "enunciado": "Quantos episódios teve The Walking Dead, a série original?", "resposta": 177, "unidade": "episódios"}
 ]
