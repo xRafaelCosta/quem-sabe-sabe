@@ -2,5 +2,8 @@
  {"id": "em-artes-001", "tipo": "emoji", "categoria": "artes", "dificuldade": "media", "emojis": "🐋⛵🔱", "dica": "Livro", "resposta": "Moby Dick", "aceitas": []},
  {"id": "em-artes-002", "tipo": "emoji", "categoria": "artes", "dificuldade": "media", "emojis": "🌍🎈🕰️", "dica": "Livro", "resposta": "A Volta ao Mundo em Oitenta Dias", "aceitas": ["volta ao mundo em 80 dias"]},
  {"id": "em-artes-003", "tipo": "emoji", "categoria": "artes", "dificuldade": "media", "emojis": "👑🌹🦊", "dica": "Livro", "resposta": "O Pequeno Príncipe", "aceitas": []},
- {"id": "em-artes-004", "tipo": "emoji", "categoria": "artes", "dificuldade": "media", "emojis": "🐷👑🐴", "dica": "Livro", "resposta": "A Revolução dos Bichos", "aceitas": []}
+ {"id": "em-artes-004", "tipo": "emoji", "categoria": "artes", "dificuldade": "media", "emojis": "🐷👑🐴", "dica": "Livro", "resposta": "A Revolução dos Bichos", "aceitas": []},
+ {"id": "em-artes-005", "tipo": "emoji", "categoria": "artes", "dificuldade": "media", "emojis": "👴🎣🌊", "dica": "Livro", "resposta": "O Velho e o Mar", "aceitas": []},
+ {"id": "em-artes-006", "tipo": "emoji", "categoria": "artes", "dificuldade": "media", "emojis": "🗺️🏝️💰", "dica": "Livro", "resposta": "A Ilha do Tesouro", "aceitas": ["Ilha do Tesouro"]},
+ {"id": "em-artes-007", "tipo": "emoji", "categoria": "artes", "dificuldade": "media", "emojis": "🌵🐕☀️", "dica": "Livro", "resposta": "Vidas Secas", "aceitas": []}
 ]

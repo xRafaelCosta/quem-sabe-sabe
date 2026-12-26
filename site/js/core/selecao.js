@@ -94,23 +94,47 @@ function naDificuldade(lista, pesos, rng) {
   return daVez.length ? daVez : lista;
 }
 
+// assunto sorteado sem pergunta naquele jogo: quem cobre é o de conhecimentos gerais
+const ASSUNTO_CORINGA = 'gerais';
+
+/** Os assuntos (categorias do banco) que estão valendo com os temas escolhidos. */
+export function assuntosDe(banco, categorias) {
+  return [...new Set(banco.map((q) => q.categoria))].filter((c) => categorias.has(temaDe(c)));
+}
+
+/**
+ * Sorteia primeiro o assunto, com a mesma chance para todos, depois a dificuldade (pelos pesos,
+ * se houver) e então a pergunta. Assim o tema com mais perguntas (a Bíblia tem milhares) não
+ * aparece mais que os outros.
+ */
+export function sortearPorAssunto(lista, assuntos, rng, pesos = null) {
+  const grupos = new Map();
+  for (const q of lista) {
+    if (!grupos.has(q.categoria)) grupos.set(q.categoria, []);
+    grupos.get(q.categoria).push(q);
+  }
+  const daVez = (assuntos.length ? grupos.get(sortear(assuntos, rng)) : null)
+    ?? grupos.get(ASSUNTO_CORINGA) ?? sortear([...grupos.values()], rng);
+  return sortear(naDificuldade(daVez, pesos, rng), rng);
+}
+
 /**
  * Sorteia uma pergunta do tipo, preferindo: categorias escolhidas e não usadas
  * (nem no histórico, nem nesta partida). Se todas já saíram, volta uma das que saíram
- * há mais tempo (o histórico guarda a ordem: a mais antiga primeiro). Dentro disso, a
- * dificuldade segue os pesos.
+ * há mais tempo (o histórico guarda a ordem: a mais antiga primeiro). Dentro disso, os
+ * assuntos dividem o sorteio por igual e a dificuldade segue os pesos.
  */
-function escolher(tipo, porTipo, categorias, historico, usadasAgora, rng, pesos = null) {
+function escolher(tipo, porTipo, categorias, assuntos, historico, usadasAgora, rng, pesos = null) {
   const todas = porTipo.get(tipo) ?? [];
   const naoUsadaAgora = todas.filter((q) => !usadasAgora.has(q.id));
   const novas = [
     naoUsadaAgora.filter((q) => categorias.has(temaDe(q.categoria)) && !historico.has(q.id)),
     naoUsadaAgora.filter((q) => !historico.has(q.id)),
   ].find((t) => t.length);
-  if (novas) return sortear(naDificuldade(novas, pesos, rng), rng);
+  if (novas) return sortearPorAssunto(novas, assuntos, rng, pesos);
   const velhas = maisAntigas(naoUsadaAgora.filter((q) => categorias.has(temaDe(q.categoria))), historico)
     ?? maisAntigas(naoUsadaAgora, historico);
-  return velhas ? sortear(naDificuldade(velhas, pesos, rng), rng) : null;
+  return velhas ? sortearPorAssunto(velhas, assuntos, rng, pesos) : null;
 }
 
 /** O quarto mais antigo do histórico entre as perguntas dadas (ou null se não há nenhuma). */
@@ -273,6 +297,7 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
     porTipo.get(q.tipo).push(q);
   }
   const categorias = new Set(config.categorias);
+  const assuntos = assuntosDe(banco, categorias);
   const usadasAgora = new Set();
   const reservadasBomba = new Set();
   const rodadas = config.rodadas.map((r, idx) => {
@@ -286,7 +311,7 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
       for (let b = 0; b < n; b += 1) {
         const fila = [];
         for (let k = 0; k < FILA_BALAO; k += 1) {
-          let q = rng() < 0.33 ? null : escolher('bomba', porTipo, categorias, historico, usadasAgora, rng);
+          let q = rng() < 0.33 ? null : escolher('bomba', porTipo, categorias, assuntos, historico, usadasAgora, rng);
           if (q) { usadasAgora.add(q.id); reservadasBomba.add(q.id); }
           else q = gerarBomba(rng);
           fila.push({ ...q });
@@ -350,7 +375,7 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
       if (tipo === 'memoria' || tipo === 'conta') q = gerar(tipo, rng);
       else {
         const progresso = (idx + k / tipos.length) / Math.max(1, config.rodadas.length);
-        q = escolher(tipo, porTipo, categorias, historico, usadasAgora, rng, pesosDificuldade(r.tipo, progresso));
+        q = escolher(tipo, porTipo, categorias, assuntos, historico, usadasAgora, rng, pesosDificuldade(r.tipo, progresso));
         if (q) usadasAgora.add(q.id);
         else if (r.tipo === 'raciocinio') q = gerar('memoria', rng);
       }
@@ -440,6 +465,6 @@ export function perguntaDesempate(banco, historico, usadasAgora, rng) {
   const est = banco.filter((q) => q.tipo === 'estimativa' && !usadasAgora.has(q.id));
   const novas = est.filter((q) => !historico.has(q.id));
   const pool = novas.length ? novas : est;
-  if (pool.length) return prepararPergunta(sortear(pool, rng), rng);
+  if (pool.length) return prepararPergunta(sortearPorAssunto(pool, [...new Set(pool.map((q) => q.categoria))], rng), rng);
   return gerarConta('dificil', rng);
 }

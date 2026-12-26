@@ -1,4 +1,7 @@
 [
  {"id": "em-carros-001", "tipo": "emoji", "categoria": "carros", "dificuldade": "media", "emojis": "🐞🚗", "dica": "Personagem", "resposta": "Herbie", "aceitas": ["fusca herbie", "se meu fusca falasse"]},
- {"id": "em-carros-002", "tipo": "emoji", "categoria": "carros", "dificuldade": "facil", "emojis": "🚦🔴✋", "dica": "Expressão", "resposta": "Sinal vermelho", "aceitas": ["farol vermelho", "semaforo vermelho", "pare"]}
+ {"id": "em-carros-002", "tipo": "emoji", "categoria": "carros", "dificuldade": "facil", "emojis": "🚦🔴✋", "dica": "Expressão", "resposta": "Sinal vermelho", "aceitas": ["farol vermelho", "semaforo vermelho", "pare"]},
+ {"id": "em-carros-003", "tipo": "emoji", "categoria": "carros", "dificuldade": "media", "emojis": "🚗🤖💛", "dica": "Filme", "resposta": "Transformers", "aceitas": ["Bumblebee"]},
+ {"id": "em-carros-004", "tipo": "emoji", "categoria": "carros", "dificuldade": "media", "emojis": "🚗🚗🚗😡", "dica": "Expressão", "resposta": "Engarrafamento", "aceitas": ["Congestionamento", "Trânsito", "Trânsito parado"]},
+ {"id": "em-carros-005", "tipo": "emoji", "categoria": "carros", "dificuldade": "media", "emojis": "👶💺🚗", "dica": "Expressão", "resposta": "Cadeirinha", "aceitas": ["Cadeirinha de bebê", "Bebê conforto"]}
 ]

@@ -136,12 +136,27 @@ export function trechosDaPergunta(q) {
   // no Pensou Igual e nas rodadas de votar a revelação depende da turma (falas fixas)
   const semRevelacao = ['pensou', 'maioria', 'provavel'].includes(q.tipo) || (q.tipo === 'vf' && q.verdadeiro);
   if (!semRevelacao) t.push({ chave: chaveAudio(q, 'r'), texto: textoRevelacao(q) });
-  return t;
+  return t.map((x) => ({ ...x, texto: textoFalado(x.texto) }));
 }
 
 // ------------------------------------------------------------ texto para a voz do sistema
 
 const LETRA_FALADA = { A: 'Á', B: 'Bê', C: 'Cê', D: 'Dê' };
+
+// "1 Samuel" se lê "Primeiro Samuel" (livro) e "1 Coríntios", "Primeira Coríntios" (carta)
+const LIVROS_NUMERADOS = /(?<![\d.,])([123]) (Samuel|Reis|Crônicas|Coríntios|Tessalonicenses|Timóteo|Pedro|João)(?!\p{L})/gu;
+// capítulo e versículo só depois do nome de um livro: "12:45" num relógio continua sendo hora
+const VERSICULO = /((?:Gênesis|Êxodo|Salmos?|Provérbios|Eclesiastes|Isaías|Jeremias|Mateus|Marcos|Lucas|João|Atos|Romanos|Coríntios|Hebreus|Apocalipse) \d{1,3}):(\d{1,3})(?!\d)/gu;
+const ORDINAL_LIVRO = { 1: 'Primeir', 2: 'Segund', 3: 'Terceir' };
+const LIVRO_MASCULINO = new Set(['Samuel', 'Reis', 'Crônicas']);
+
+/** O que se escreve de um jeito e se fala de outro: "1 Reis" → "Primeiro Reis", "João 3:16" → "João 3, 16" e "Caras & Bocas" → "Caras e Bocas". */
+export function textoFalado(texto) {
+  return String(texto ?? '')
+    .replace(LIVROS_NUMERADOS, (_, n, livro) => `${ORDINAL_LIVRO[n]}${LIVRO_MASCULINO.has(livro) ? 'o' : 'a'} ${livro}`)
+    .replace(VERSICULO, '$1, $2')
+    .replace(/ & /g, ' e ');
+}
 const TROCAS = [
   [/km²/g, ' quilômetros quadrados'],
   [/(\d)\s*m²/g, '$1 metros quadrados'],
@@ -159,7 +174,7 @@ const TROCAS = [
 
 /** Ajusta o texto para a voz sintética do navegador soar mais natural. */
 export function paraVoz(texto) {
-  let t = String(texto ?? '');
+  let t = textoFalado(texto);
   // "A: Paris." vira "Á, Paris." (senão a voz lê o "A" como artigo)
   t = t.replace(/(^|[\s.!?])([ABCD]): /g, (_, antes, l) => `${antes}${LETRA_FALADA[l]}, `);
   for (const [de, para] of TROCAS) t = t.replace(de, para);

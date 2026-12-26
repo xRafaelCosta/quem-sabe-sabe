@@ -1,0 +1,8 @@
+[
+ {"id": "rb-novelas-001", "tipo": "rabisco", "categoria": "novelas", "dificuldade": "media", "palavra": "Vilã", "aceitas": ["Vilão"]},
+ {"id": "rb-novelas-002", "tipo": "rabisco", "categoria": "novelas", "dificuldade": "media", "palavra": "Novela", "aceitas": []},
+ {"id": "rb-novelas-003", "tipo": "rabisco", "categoria": "novelas", "dificuldade": "media", "palavra": "Paredão", "aceitas": []},
+ {"id": "rb-novelas-004", "tipo": "rabisco", "categoria": "novelas", "dificuldade": "media", "palavra": "Avião de dinheiro", "aceitas": ["Aviãozinho de dinheiro"]},
+ {"id": "rb-novelas-005", "tipo": "rabisco", "categoria": "novelas", "dificuldade": "media", "palavra": "Claquete", "aceitas": []},
+ {"id": "rb-novelas-006", "tipo": "rabisco", "categoria": "novelas", "dificuldade": "media", "palavra": "Sofá da Hebe", "aceitas": ["Sofá"]}
+]

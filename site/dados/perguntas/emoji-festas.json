@@ -4,5 +4,17 @@
  {"id": "em-festas-003", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "👰🤵💍", "dica": "Expressão", "resposta": "Casamento", "aceitas": []},
  {"id": "em-festas-004", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "🎁🤫👥", "dica": "Expressão", "resposta": "Amigo secreto", "aceitas": ["amigo oculto"]},
  {"id": "em-festas-005", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "🌽🔥💃", "dica": "Expressão", "resposta": "Festa junina", "aceitas": ["sao joao"]},
- {"id": "em-festas-006", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "🎭🥁👑", "dica": "Expressão", "resposta": "Carnaval", "aceitas": []}
+ {"id": "em-festas-006", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "🎭🥁👑", "dica": "Expressão", "resposta": "Carnaval", "aceitas": []},
+ {"id": "em-festas-007", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "🎄🎅🎁", "dica": "Expressão", "resposta": "Natal", "aceitas": []},
+ {"id": "em-festas-008", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "🎆🥂🕛", "dica": "Expressão", "resposta": "Ano-Novo", "aceitas": ["Réveillon", "Virada do ano"]},
+ {"id": "em-festas-009", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "🎓📜👏", "dica": "Expressão", "resposta": "Formatura", "aceitas": []},
+ {"id": "em-festas-010", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "👶🍼🎀", "dica": "Expressão", "resposta": "Chá de bebê", "aceitas": []},
+ {"id": "em-festas-011", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "❤️🌹🍫", "dica": "Expressão", "resposta": "Dia dos Namorados", "aceitas": []},
+ {"id": "em-festas-012", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "💍❌👯", "dica": "Expressão", "resposta": "Despedida de solteiro", "aceitas": ["Despedida de solteira"]},
+ {"id": "em-festas-013", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "🌙🍯✈️", "dica": "Expressão", "resposta": "Lua de mel", "aceitas": []},
+ {"id": "em-festas-014", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "🤫🎂😲", "dica": "Expressão", "resposta": "Festa surpresa", "aceitas": []},
+ {"id": "em-festas-015", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "🍺🥨🍻", "dica": "Expressão", "resposta": "Oktoberfest", "aceitas": []},
+ {"id": "em-festas-016", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "🌿🐂🔵🔴", "dica": "Lugar", "resposta": "Parintins", "aceitas": ["Festival de Parintins"]},
+ {"id": "em-festas-017", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "💀🌼🌮", "dica": "Expressão", "resposta": "Dia dos Mortos", "aceitas": []},
+ {"id": "em-festas-018", "tipo": "emoji", "categoria": "festas", "dificuldade": "media", "emojis": "👑🎂1️⃣5️⃣", "dica": "Expressão", "resposta": "Festa de 15 anos", "aceitas": ["Debutante", "Festa de debutante"]}
 ]

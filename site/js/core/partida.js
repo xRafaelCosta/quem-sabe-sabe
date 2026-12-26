@@ -52,7 +52,7 @@ import {
   TEMPO_CAMPAINHA, TEMPO_VEZ_CAMPAINHA, TEMPO_ROUBO, TEMPO_VOTO_DUELO, FASES_VOTO_DUELO, TEMPO_RELAMPAGO, PASSO_SUMINDO, TEMPO_CORINGA, TEMPO_CODIGO_BOOM, TEMPO_CHUTE_BOOM, DICA_EMOJI, CHANCES_EMOJI,
   TEMPO_VOTO_LOROTA, DICA_RABISCO, FATORES_TEMPO, TEMPO_IMAGEM,
 } from './config.js';
-import { montarRodadas, perguntaDesempate, prepararPergunta, MAX_PERGUNTAS_X1, MAX_SEM_PONTO_X1 } from './selecao.js';
+import { assuntosDe, montarRodadas, perguntaDesempate, prepararPergunta, sortearPorAssunto, MAX_PERGUNTAS_X1, MAX_SEM_PONTO_X1 } from './selecao.js';
 import { confereTexto, confereFrase, lerNumero, ordemCerta, agruparRespostas } from './respostas.js';
 import {
   PONTOS, pontosVelocidade, bonusSequencia, pontosPistas, pontosVF, pontosEstimativa, erroRelativo,
@@ -720,7 +720,7 @@ export class Partida {
     const daqui = livres.filter((q) => categorias.has(temaDe(q.categoria)));
     const pool = daqui.length ? daqui : livres;
     if (!pool.length) return { ok: false, erro: 'sem-palavras' };
-    const nova = pool[Math.floor(this.rng() * pool.length)];
+    const nova = sortearPorAssunto(pool, assuntosDe(this.banco, categorias), this.rng);
     this.pergunta = nova;
     if (!this.usadas.includes(nova.id)) this.usadas.push(nova.id);
     R.trocou = true;

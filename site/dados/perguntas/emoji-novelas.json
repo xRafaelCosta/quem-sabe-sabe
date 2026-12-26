@@ -3,5 +3,12 @@
  {"id": "em-novelas-002", "tipo": "emoji", "categoria": "novelas", "dificuldade": "media", "emojis": "🍞🎂👑", "dica": "Novela", "resposta": "A Dona do Pedaço", "aceitas": ["dona do pedaco"]},
  {"id": "em-novelas-003", "tipo": "emoji", "categoria": "novelas", "dificuldade": "media", "emojis": "🌍🙂👍", "dica": "Novela", "resposta": "Êta Mundo Bom!", "aceitas": []},
  {"id": "em-novelas-004", "tipo": "emoji", "categoria": "novelas", "dificuldade": "media", "emojis": "🐘🛤️🌶️", "dica": "Novela", "resposta": "Caminho das Índias", "aceitas": ["caminho da india"]},
- {"id": "em-novelas-005", "tipo": "emoji", "categoria": "novelas", "dificuldade": "media", "emojis": "👩🧹🎤", "dica": "Novela", "resposta": "Cheias de Charme", "aceitas": ["empreguetes"]}
+ {"id": "em-novelas-005", "tipo": "emoji", "categoria": "novelas", "dificuldade": "media", "emojis": "👩🧹🎤", "dica": "Novela", "resposta": "Cheias de Charme", "aceitas": ["empreguetes"]},
+ {"id": "em-novelas-006", "tipo": "emoji", "categoria": "novelas", "dificuldade": "media", "emojis": "🌹🌼💥", "dica": "Novela", "resposta": "O Cravo e a Rosa", "aceitas": ["Cravo e a Rosa"]},
+ {"id": "em-novelas-007", "tipo": "emoji", "categoria": "novelas", "dificuldade": "media", "emojis": "👁️🏠🤳", "dica": "Série", "resposta": "Big Brother Brasil", "aceitas": ["BBB", "Big Brother"]},
+ {"id": "em-novelas-008", "tipo": "emoji", "categoria": "novelas", "dificuldade": "media", "emojis": "🌹👨👩👧🎀", "dica": "Novela", "resposta": "Laços de Família", "aceitas": []},
+ {"id": "em-novelas-009", "tipo": "emoji", "categoria": "novelas", "dificuldade": "media", "emojis": "⚰️👻✈️", "dica": "Novela", "resposta": "A Viagem", "aceitas": ["Viagem"]},
+ {"id": "em-novelas-010", "tipo": "emoji", "categoria": "novelas", "dificuldade": "media", "emojis": "🏰⏰🐍", "dica": "Série", "resposta": "Castelo Rá-Tim-Bum", "aceitas": []},
+ {"id": "em-novelas-011", "tipo": "emoji", "categoria": "novelas", "dificuldade": "media", "emojis": "👩👩🎭", "dica": "Novela", "resposta": "A Usurpadora", "aceitas": ["Usurpadora"]},
+ {"id": "em-novelas-012", "tipo": "emoji", "categoria": "novelas", "dificuldade": "media", "emojis": "🍳🏆🔪", "dica": "Série", "resposta": "MasterChef", "aceitas": ["MasterChef Brasil"]}
 ]

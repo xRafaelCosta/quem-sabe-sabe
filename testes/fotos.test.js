@@ -39,7 +39,8 @@ function banco() {
     b.push(foto(i));
     b.push({ id: `mc-brasil-${i}`, tipo: 'multipla', categoria: 'brasil', dificuldade: 'facil', pergunta: `P ${i}?`, alternativas: ['a', 'b', 'c', 'd'], correta: 1 });
   }
-  b.push({ id: 'fo-mundo-001', tipo: 'foto', categoria: 'mundo', dificuldade: 'facil', estilo: 'monumento', lugar: 'Torre Eiffel', onde: 'Paris, França', mapa: 'mundo', lat: 48.86, lon: 2.29, imagem: IMAGEM });
+  const mundo = [['Torre Eiffel', 'Paris, França', 48.86, 2.29], ['Coliseu', 'Roma, Itália', 41.89, 12.49], ['Big Ben', 'Londres, Reino Unido', 51.5, -0.12], ['Acrópole', 'Atenas, Grécia', 37.97, 23.73]];
+  mundo.forEach(([lugar, onde, lat, lon], i) => b.push({ id: `fo-mundo-00${i + 1}`, tipo: 'foto', categoria: 'mundo', dificuldade: 'facil', estilo: 'monumento', lugar, onde, mapa: 'mundo', lat, lon, imagem: IMAGEM }));
   return b;
 }
 

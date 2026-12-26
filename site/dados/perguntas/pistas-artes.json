@@ -10,5 +10,20 @@
  {"id": "tp-artes-009", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Objeto", "pistas": ["Quadradinhos de papel", "Humor", "Balões de fala"], "resposta": "Gibi", "aceitas": ["revista em quadrinhos", "hq", "quadrinhos"]},
  {"id": "tp-artes-010", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Lugar", "pistas": ["Silêncio", "Estantes", "Empréstimo"], "resposta": "Biblioteca", "aceitas": []},
  {"id": "tp-artes-011", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Lugar", "pistas": ["Quadros", "Ingresso", "Não toque nas obras"], "resposta": "Museu", "aceitas": []},
- {"id": "tp-artes-012", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Lugar", "pistas": ["Paris", "Pirâmide de vidro", "Mona Lisa"], "resposta": "Louvre", "aceitas": ["museu do louvre"]}
+ {"id": "tp-artes-012", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Lugar", "pistas": ["Paris", "Pirâmide de vidro", "Mona Lisa"], "resposta": "Louvre", "aceitas": ["museu do louvre"]},
+ {"id": "tp-artes-013", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Pessoa", "pistas": ["Málaga", "Cubismo", "Guernica"], "resposta": "Picasso", "aceitas": ["Pablo Picasso"]},
+ {"id": "tp-artes-014", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Pessoa", "pistas": ["Café", "Brodowski", "Os Retirantes"], "resposta": "Portinari", "aceitas": ["Cândido Portinari"]},
+ {"id": "tp-artes-015", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Pessoa", "pistas": ["Taubaté", "Sítio", "Emília"], "resposta": "Monteiro Lobato", "aceitas": []},
+ {"id": "tp-artes-016", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Pessoa", "pistas": ["Itabira", "Poeta", "Pedra no caminho"], "resposta": "Carlos Drummond de Andrade", "aceitas": ["Drummond"]},
+ {"id": "tp-artes-017", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Pessoa", "pistas": ["Suassuna", "Paraíba", "Compadecida"], "resposta": "Ariano Suassuna", "aceitas": ["Ariano"]},
+ {"id": "tp-artes-018", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Pessoa", "pistas": ["Escócia", "Café", "Escola de bruxos"], "resposta": "J. K. Rowling", "aceitas": ["JK Rowling", "Rowling"]},
+ {"id": "tp-artes-019", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Personagem", "pistas": ["Capa preta", "Castelo", "Transilvânia"], "resposta": "Conde Drácula", "aceitas": ["Drácula"]},
+ {"id": "tp-artes-020", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Objeto", "pistas": ["Capa", "Páginas", "Estante"], "resposta": "Livro", "aceitas": []},
+ {"id": "tp-artes-021", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Objeto", "pistas": ["Potinhos", "Pincel", "Parede nova"], "resposta": "Tinta", "aceitas": []},
+ {"id": "tp-artes-022", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Coisa", "pistas": ["Muro", "Spray", "Rua"], "resposta": "Grafite", "aceitas": []},
+ {"id": "tp-artes-023", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Coisa", "pistas": ["Palco", "Cortina", "Plateia"], "resposta": "Teatro", "aceitas": []},
+ {"id": "tp-artes-024", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Coisa", "pistas": ["Rima", "Verso", "Estrofe"], "resposta": "Poesia", "aceitas": ["Poema"]},
+ {"id": "tp-artes-025", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Objeto", "pistas": ["Prego", "Parede", "Pintura"], "resposta": "Quadro", "aceitas": []},
+ {"id": "tp-artes-026", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Coisa", "pistas": ["Barbante", "Rima", "Nordeste"], "resposta": "Literatura de cordel", "aceitas": ["Cordel"]},
+ {"id": "tp-artes-027", "tipo": "pistas", "categoria": "artes", "dificuldade": "media", "tema": "Objeto", "pistas": ["Mármore", "Praça", "Parado"], "resposta": "Estátua", "aceitas": ["Escultura"]}
 ]

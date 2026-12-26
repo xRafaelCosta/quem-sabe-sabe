@@ -1,0 +1,10 @@
+[
+ {"id": "rb-mitologia-001", "tipo": "rabisco", "categoria": "mitologia", "dificuldade": "media", "palavra": "Medusa", "aceitas": []},
+ {"id": "rb-mitologia-002", "tipo": "rabisco", "categoria": "mitologia", "dificuldade": "media", "palavra": "Centauro", "aceitas": []},
+ {"id": "rb-mitologia-003", "tipo": "rabisco", "categoria": "mitologia", "dificuldade": "media", "palavra": "Ciclope", "aceitas": []},
+ {"id": "rb-mitologia-004", "tipo": "rabisco", "categoria": "mitologia", "dificuldade": "media", "palavra": "Minotauro", "aceitas": []},
+ {"id": "rb-mitologia-005", "tipo": "rabisco", "categoria": "mitologia", "dificuldade": "media", "palavra": "Esfinge", "aceitas": []},
+ {"id": "rb-mitologia-006", "tipo": "rabisco", "categoria": "mitologia", "dificuldade": "media", "palavra": "Cavalo de Troia", "aceitas": []},
+ {"id": "rb-mitologia-007", "tipo": "rabisco", "categoria": "mitologia", "dificuldade": "dificil", "palavra": "Caixa de Pandora", "aceitas": []},
+ {"id": "rb-mitologia-008", "tipo": "rabisco", "categoria": "mitologia", "dificuldade": "media", "palavra": "Fênix", "aceitas": []}
+]

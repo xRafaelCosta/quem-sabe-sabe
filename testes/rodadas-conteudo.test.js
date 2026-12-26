@@ -87,6 +87,8 @@ test('Emojinário: 3 chances; errado não fecha; a dica abre no tique; quem acer
 
 test('Emojinário: todos acertando fecha na hora', () => {
   const p = partidaCom([{ tipo: 'emoji', perguntas: 2 }, { tipo: 'multipla', perguntas: 2 }], ['a', 'b']);
+  p.mini = null; // sem o Emoji Relâmpago, que fecha no primeiro acerto
+  delete p.pergunta.primeiroLeva;
   p.abrirRespostas(0);
   p.responder('a', 'O Rei Leão', 500);
   assert.equal(p.responder('b', 'rei lião', 900).fechou, true, 'tolera erro de digitação');

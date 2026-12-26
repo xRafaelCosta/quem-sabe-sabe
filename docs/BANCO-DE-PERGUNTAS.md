@@ -159,6 +159,8 @@ por `ferramentas/gerar-fotos-memoria.py` e levam também `foto`: `{autor, licenc
    plausíveis, do mesmo tipo da certa, com tamanho parecido; nunca "todas as anteriores".
 4. **Português do Brasil**, frases curtas, pensadas para serem **lidas em voz alta**:
    sem siglas obscuras, sem parênteses, sem fórmulas. Números por extenso só se curtos.
+   Livro da Bíblia com número se escreve "1 Samuel": a voz já fala "Primeiro Samuel" (`textoFalado`).
+   Não comece com "Segundo 2 Reis...": use "De acordo com 2 Reis...".
 5. **Público adulto**, temas leves: nada de violência pesada, tragédias, política
    partidária, religião polêmica ou conteúdo sexual.
 6. **Sem letra de música** (nem trecho para completar) e sem citações longas.

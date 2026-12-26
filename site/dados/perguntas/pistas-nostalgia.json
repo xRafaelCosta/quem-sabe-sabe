@@ -17,5 +17,13 @@
  {"id": "tp-nostalgia-016", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Objeto", "pistas": ["Escola", "Álcool", "Letra roxa"], "resposta": "Mimeógrafo", "aceitas": []},
  {"id": "tp-nostalgia-017", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Música ou banda", "pistas": ["Guarulhos", "Brasília amarela", "Fantasias"], "resposta": "Mamonas Assassinas", "aceitas": ["mamonas"]},
  {"id": "tp-nostalgia-018", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Filme ou série", "pistas": ["Natal", "Menino sozinho", "Dois ladrões atrapalhados"], "resposta": "Esqueceram de Mim", "aceitas": []},
- {"id": "tp-nostalgia-019", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Objeto", "pistas": ["Brinde de salgadinho", "Bater no recreio", "Disquinho"], "resposta": "Tazo", "aceitas": ["tazos"]}
+ {"id": "tp-nostalgia-019", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Objeto", "pistas": ["Brinde de salgadinho", "Bater no recreio", "Disquinho"], "resposta": "Tazo", "aceitas": ["tazos"]},
+ {"id": "tp-nostalgia-020", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Objeto", "pistas": ["Botões", "Água", "Argolinhas"], "resposta": "Aquaplay", "aceitas": []},
+ {"id": "tp-nostalgia-021", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Objeto", "pistas": ["Dois rolinhos", "Lado A e lado B", "Rebobinar com caneta"], "resposta": "Fita cassete", "aceitas": ["Cassete"]},
+ {"id": "tp-nostalgia-022", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Objeto", "pistas": ["Agulha", "Tampa", "Toca discos de vinil"], "resposta": "Vitrola", "aceitas": ["Toca-discos"]},
+ {"id": "tp-nostalgia-023", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Objeto", "pistas": ["Cintura", "Recado", "Bipe"], "resposta": "Pager", "aceitas": ["Bipe", "Bip"]},
+ {"id": "tp-nostalgia-024", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Objeto", "pistas": ["Filme", "Flash", "Revelar"], "resposta": "Máquina fotográfica", "aceitas": ["Câmera", "Câmera fotográfica"]},
+ {"id": "tp-nostalgia-025", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Azul", "Gorro branco", "Cogumelo"], "resposta": "Smurf", "aceitas": ["Smurfs"]},
+ {"id": "tp-nostalgia-026", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Personagem", "pistas": ["Planeta Melmac", "Peludo", "Gatos"], "resposta": "Alf", "aceitas": ["Alf, o ETeimoso"]},
+ {"id": "tp-nostalgia-027", "tipo": "pistas", "categoria": "nostalgia", "dificuldade": "media", "tema": "Coisa", "pistas": ["Chiado", "Provedor", "Telefone ocupado"], "resposta": "Internet discada", "aceitas": ["Conexão discada"]}
 ]

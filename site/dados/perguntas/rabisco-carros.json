@@ -1,0 +1,11 @@
+[
+ {"id": "rb-carros-001", "tipo": "rabisco", "categoria": "carros", "dificuldade": "facil", "palavra": "Fusca", "aceitas": []},
+ {"id": "rb-carros-002", "tipo": "rabisco", "categoria": "carros", "dificuldade": "media", "palavra": "Kombi", "aceitas": []},
+ {"id": "rb-carros-003", "tipo": "rabisco", "categoria": "carros", "dificuldade": "media", "palavra": "Posto de gasolina", "aceitas": ["Posto"]},
+ {"id": "rb-carros-004", "tipo": "rabisco", "categoria": "carros", "dificuldade": "media", "palavra": "Guincho", "aceitas": []},
+ {"id": "rb-carros-005", "tipo": "rabisco", "categoria": "carros", "dificuldade": "media", "palavra": "Limusine", "aceitas": []},
+ {"id": "rb-carros-006", "tipo": "rabisco", "categoria": "carros", "dificuldade": "media", "palavra": "Buzina", "aceitas": []},
+ {"id": "rb-carros-007", "tipo": "rabisco", "categoria": "carros", "dificuldade": "media", "palavra": "Retrovisor", "aceitas": []},
+ {"id": "rb-carros-008", "tipo": "rabisco", "categoria": "carros", "dificuldade": "media", "palavra": "Bandeira quadriculada", "aceitas": []},
+ {"id": "rb-carros-009", "tipo": "rabisco", "categoria": "carros", "dificuldade": "media", "palavra": "Kart", "aceitas": []}
+]

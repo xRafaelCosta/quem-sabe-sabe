@@ -1,6 +1,10 @@
 {
-  "total": 18055,
+  "total": 21855,
   "arquivos": [
+    {
+      "nome": "bomba-biblia.json",
+      "quantidade": 53
+    },
     {
       "nome": "bomba-gerais.json",
       "quantidade": 527
@@ -23,15 +27,15 @@
     },
     {
       "nome": "emoji-artes.json",
-      "quantidade": 4
+      "quantidade": 7
     },
     {
       "nome": "emoji-biblia.json",
-      "quantidade": 23
+      "quantidade": 79
     },
     {
       "nome": "emoji-carros.json",
-      "quantidade": 2
+      "quantidade": 5
     },
     {
       "nome": "emoji-comida.json",
@@ -43,15 +47,19 @@
     },
     {
       "nome": "emoji-festas.json",
-      "quantidade": 6
+      "quantidade": 18
     },
     {
       "nome": "emoji-jogos.json",
       "quantidade": 45
     },
     {
+      "nome": "emoji-marcas.json",
+      "quantidade": 4
+    },
+    {
       "nome": "emoji-mitologia.json",
-      "quantidade": 5
+      "quantidade": 14
     },
     {
       "nome": "emoji-mundo.json",
@@ -63,11 +71,11 @@
     },
     {
       "nome": "emoji-nostalgia.json",
-      "quantidade": 1
+      "quantidade": 6
     },
     {
       "nome": "emoji-novelas.json",
-      "quantidade": 5
+      "quantidade": 12
     },
     {
       "nome": "emoji-portugues.json",
@@ -83,7 +91,7 @@
     },
     {
       "nome": "estimativa-biblia.json",
-      "quantidade": 10
+      "quantidade": 58
     },
     {
       "nome": "estimativa-brasil.json",
@@ -187,11 +195,11 @@
     },
     {
       "nome": "multipla-artes.json",
-      "quantidade": 75
+      "quantidade": 218
     },
     {
       "nome": "multipla-biblia.json",
-      "quantidade": 261
+      "quantidade": 1371
     },
     {
       "nome": "multipla-brasil.json",
@@ -199,7 +207,7 @@
     },
     {
       "nome": "multipla-carros.json",
-      "quantidade": 80
+      "quantidade": 251
     },
     {
       "nome": "multipla-ciencia.json",
@@ -227,7 +235,7 @@
     },
     {
       "nome": "multipla-festas.json",
-      "quantidade": 62
+      "quantidade": 190
     },
     {
       "nome": "multipla-fitness.json",
@@ -255,11 +263,11 @@
     },
     {
       "nome": "multipla-marcas.json",
-      "quantidade": 75
+      "quantidade": 231
     },
     {
       "nome": "multipla-mitologia.json",
-      "quantidade": 79
+      "quantidade": 241
     },
     {
       "nome": "multipla-mundo.json",
@@ -275,11 +283,11 @@
     },
     {
       "nome": "multipla-nostalgia.json",
-      "quantidade": 75
+      "quantidade": 225
     },
     {
       "nome": "multipla-novelas.json",
-      "quantidade": 83
+      "quantidade": 269
     },
     {
       "nome": "multipla-portugues.json",
@@ -299,11 +307,11 @@
     },
     {
       "nome": "ordenar-artes.json",
-      "quantidade": 7
+      "quantidade": 20
     },
     {
       "nome": "ordenar-biblia.json",
-      "quantidade": 15
+      "quantidade": 80
     },
     {
       "nome": "ordenar-brasil.json",
@@ -311,7 +319,7 @@
     },
     {
       "nome": "ordenar-carros.json",
-      "quantidade": 8
+      "quantidade": 19
     },
     {
       "nome": "ordenar-ciencia.json",
@@ -339,7 +347,7 @@
     },
     {
       "nome": "ordenar-festas.json",
-      "quantidade": 4
+      "quantidade": 12
     },
     {
       "nome": "ordenar-fitness.json",
@@ -367,11 +375,11 @@
     },
     {
       "nome": "ordenar-marcas.json",
-      "quantidade": 7
+      "quantidade": 18
     },
     {
       "nome": "ordenar-mitologia.json",
-      "quantidade": 3
+      "quantidade": 8
     },
     {
       "nome": "ordenar-mundo.json",
@@ -387,15 +395,19 @@
     },
     {
       "nome": "ordenar-nostalgia.json",
-      "quantidade": 7
+      "quantidade": 19
     },
     {
       "nome": "ordenar-novelas.json",
-      "quantidade": 8
+      "quantidade": 18
     },
     {
       "nome": "ordenar-tecnologia.json",
       "quantidade": 28
+    },
+    {
+      "nome": "pensou-biblia.json",
+      "quantidade": 31
     },
     {
       "nome": "pensou-gerais.json",
@@ -411,11 +423,11 @@
     },
     {
       "nome": "pistas-artes.json",
-      "quantidade": 12
+      "quantidade": 27
     },
     {
       "nome": "pistas-biblia.json",
-      "quantidade": 30
+      "quantidade": 165
     },
     {
       "nome": "pistas-brasil.json",
@@ -423,7 +435,7 @@
     },
     {
       "nome": "pistas-carros.json",
-      "quantidade": 22
+      "quantidade": 47
     },
     {
       "nome": "pistas-ciencia.json",
@@ -451,7 +463,7 @@
     },
     {
       "nome": "pistas-festas.json",
-      "quantidade": 17
+      "quantidade": 32
     },
     {
       "nome": "pistas-fitness.json",
@@ -479,11 +491,11 @@
     },
     {
       "nome": "pistas-marcas.json",
-      "quantidade": 17
+      "quantidade": 36
     },
     {
       "nome": "pistas-mitologia.json",
-      "quantidade": 18
+      "quantidade": 46
     },
     {
       "nome": "pistas-mundo.json",
@@ -499,11 +511,11 @@
     },
     {
       "nome": "pistas-nostalgia.json",
-      "quantidade": 19
+      "quantidade": 27
     },
     {
       "nome": "pistas-novelas.json",
-      "quantidade": 23
+      "quantidade": 46
     },
     {
       "nome": "pistas-tecnologia.json",
@@ -514,8 +526,16 @@
       "quantidade": 460
     },
     {
+      "nome": "rabisco-artes.json",
+      "quantidade": 11
+    },
+    {
       "nome": "rabisco-biblia.json",
-      "quantidade": 20
+      "quantidade": 71
+    },
+    {
+      "nome": "rabisco-carros.json",
+      "quantidade": 9
     },
     {
       "nome": "rabisco-ciencia.json",
@@ -530,12 +550,28 @@
       "quantidade": 53
     },
     {
+      "nome": "rabisco-festas.json",
+      "quantidade": 10
+    },
+    {
       "nome": "rabisco-gerais.json",
       "quantidade": 284
     },
     {
+      "nome": "rabisco-mitologia.json",
+      "quantidade": 8
+    },
+    {
       "nome": "rabisco-musica.json",
       "quantidade": 27
+    },
+    {
+      "nome": "rabisco-nostalgia.json",
+      "quantidade": 10
+    },
+    {
+      "nome": "rabisco-novelas.json",
+      "quantidade": 6
     },
     {
       "nome": "rabisco-tecnologia.json",
@@ -551,11 +587,11 @@
     },
     {
       "nome": "vf-artes.json",
-      "quantidade": 35
+      "quantidade": 81
     },
     {
       "nome": "vf-biblia.json",
-      "quantidade": 152
+      "quantidade": 685
     },
     {
       "nome": "vf-brasil.json",
@@ -563,7 +599,7 @@
     },
     {
       "nome": "vf-carros.json",
-      "quantidade": 39
+      "quantidade": 83
     },
     {
       "nome": "vf-ciencia.json",
@@ -591,7 +627,7 @@
     },
     {
       "nome": "vf-festas.json",
-      "quantidade": 39
+      "quantidade": 84
     },
     {
       "nome": "vf-fitness.json",
@@ -619,11 +655,11 @@
     },
     {
       "nome": "vf-marcas.json",
-      "quantidade": 37
+      "quantidade": 82
     },
     {
       "nome": "vf-mitologia.json",
-      "quantidade": 41
+      "quantidade": 94
     },
     {
       "nome": "vf-mundo.json",
@@ -639,11 +675,11 @@
     },
     {
       "nome": "vf-nostalgia.json",
-      "quantidade": 43
+      "quantidade": 87
     },
     {
       "nome": "vf-novelas.json",
-      "quantidade": 45
+      "quantidade": 90
     },
     {
       "nome": "vf-portugues.json",

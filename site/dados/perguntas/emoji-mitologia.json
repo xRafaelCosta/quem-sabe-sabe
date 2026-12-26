@@ -3,5 +3,14 @@
  {"id": "em-mitologia-002", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "👁️🐑🗿", "dica": "Personagem", "resposta": "Ciclope", "aceitas": ["polifemo"]},
  {"id": "em-mitologia-003", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "🐍👩🪨", "dica": "Personagem", "resposta": "Medusa", "aceitas": []},
  {"id": "em-mitologia-004", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "🔥🐦✨", "dica": "Personagem", "resposta": "Fênix", "aceitas": []},
- {"id": "em-mitologia-005", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "⚔️🪨👑", "dica": "Personagem", "resposta": "Rei Artur", "aceitas": ["rei arthur", "artur"]}
+ {"id": "em-mitologia-005", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "⚔️🪨👑", "dica": "Personagem", "resposta": "Rei Artur", "aceitas": ["rei arthur", "artur"]},
+ {"id": "em-mitologia-006", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "👼🏹❤️", "dica": "Personagem", "resposta": "Cupido", "aceitas": ["Eros"]},
+ {"id": "em-mitologia-007", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "🐕🐕🐕💀", "dica": "Personagem", "resposta": "Cérbero", "aceitas": []},
+ {"id": "em-mitologia-008", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "🐴🔥🚫", "dica": "Personagem", "resposta": "Mula sem Cabeça", "aceitas": []},
+ {"id": "em-mitologia-009", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "🌪️1️⃣🦵", "dica": "Personagem", "resposta": "Saci", "aceitas": ["Saci-Pererê"]},
+ {"id": "em-mitologia-010", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "🧜🎶🌊", "dica": "Personagem", "resposta": "Sereia", "aceitas": ["Iara"]},
+ {"id": "em-mitologia-011", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "👑👉🥇", "dica": "Personagem", "resposta": "Midas", "aceitas": ["Rei Midas"]},
+ {"id": "em-mitologia-012", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "🐬🎩💃", "dica": "Personagem", "resposta": "Boto", "aceitas": ["Boto cor-de-rosa"]},
+ {"id": "em-mitologia-013", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "🌕🐺👨", "dica": "Personagem", "resposta": "Lobisomem", "aceitas": []},
+ {"id": "em-mitologia-014", "tipo": "emoji", "categoria": "mitologia", "dificuldade": "media", "emojis": "☀️🕊️🌊", "dica": "Personagem", "resposta": "Ícaro", "aceitas": []}
 ]

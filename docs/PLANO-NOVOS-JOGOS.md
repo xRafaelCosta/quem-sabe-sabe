@@ -250,3 +250,31 @@ liberou publicar assim que terminasse. Regra completa em `docs/ESPECIFICACAO.md`
 - Ajustados junto, no Individual também: Code BOOM na TV (o relógio cobria o título e os chutes não cabiam com muita gente) e
   a mensagem do Cassino no celular de quem abriu quando ninguém topa.
 - **Jogo novo daqui para a frente**: ponto só entra por `somar` e se consulta por `saldo`; quem pode ser alvo sai de `contra`.
+
+## 17. Mais de 2.000 perguntas da Bíblia e reforço em sete temas
+
+Pedido pelo Rafa em 26/12/2026: "Coloca mais perguntas umas 2000" (Bíblia, além das 511 que já havia) e "Veja outros temas
+com poucas perguntas e aumente também". O banco foi de 18.055 para 21.855 perguntas, com 3.800 novas. Esperando a aprovação dele.
+
+| tema | quantidade |
+|---|---|
+| Bíblia | 511 para 2.593 |
+| Mitologia | 146 para 411 |
+| Novelas e TV brasileira | 164 para 441 |
+| Carros e motos | 151 para 414 |
+| Marcas e empresas | 136 para 371 |
+| Livros e arte | 133 para 364 |
+| Anos 80, 90 e 2000 | 145 para 374 |
+| Festas e tradições | 128 para 346 |
+
+Rodadas seguidas do mesmo jogo, com 6 pessoas na mesma TV, antes de alguma pergunta voltar: Três Pistas 152 para 197,
+Balão-Bomba 85 para 96, Pensou Igual 83 para 89, Emojinário 101 para 120, Rabisco 105 para 123, Antes ou Depois 31 para 36.
+
+- Decidido por ele (cartão de 26/12): com todos os temas ligados, a Bíblia continua saindo em cerca de uma a cada 25. Para
+  isso o sorteio passou a dividir por igual entre os assuntos (`sortearPorAssunto`, ver `docs/ESPECIFICACAO.md`, "Conteúdo").
+- Definido por nós, avisado ao Rafa: a quantidade nos sete temas (cerca de 200 ou mais em cada um).
+- Cada pergunta da Bíblia foi conferida com a passagem em três traduções. Na múltipla escolha, a passagem aparece na tela
+  depois da resposta ("Está em Gênesis 24.").
+- Voz: "1 Samuel" se fala "Primeiro Samuel", "1 Coríntios" se fala "Primeira Coríntios" e "João 3:16" se fala "João 3, 16"
+  (`textoFalado` em `core/leitura.js`, vale para a gravação e para a voz do sistema). Na tela, continua como se escreve.
+- Fontes e programas de montagem ficam na pasta do projeto (`mais-perguntas-3`). Depois de gravar a voz, a ordem não muda.
