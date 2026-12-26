@@ -1,5 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { TEMAS_EMOJI } from '../site/js/core/conteudo.js';
+import { falaDicaEmoji } from '../site/js/tv/falas.js';
 import { textoFalado, paraVoz, frasesParaVoz, textoLeitura, textoRevelacao, trechosDaPergunta } from '../site/js/core/leitura.js';
 
 const q = { id: 'x', tipo: 'multipla', pergunta: 'Qual é a capital da França?', alternativas: ['Paris', 'Londres', 'Roma', 'Madri'], correta: 1 };
@@ -28,4 +30,9 @@ test('voz: os livros numerados da Bíblia saem por extenso, na gravação e na v
   assert.equal(paraVoz('Está em 3 João.'), 'Está em Terceira João.');
   const vf = { id: 'y', tipo: 'vf', afirmacao: 'Saul foi o primeiro rei.', verdadeiro: false, explicacao: 'Está em 1 Samuel 10.' };
   assert.equal(trechosDaPergunta(vf)[1].texto, 'Falso! Está em Primeiro Samuel 10.');
+});
+
+test('Emojinário: todo tipo de charada tem a fala da dica', () => {
+  for (const tipo of TEMAS_EMOJI) assert.ok(falaDicaEmoji(tipo), tipo);
+  assert.equal(falaDicaEmoji('História bíblica').texto, 'É uma história bíblica!');
 });

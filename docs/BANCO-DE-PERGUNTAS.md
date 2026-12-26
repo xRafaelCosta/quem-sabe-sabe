@@ -71,6 +71,7 @@ espaços), `dica` (um de TEMAS_EMOJI: o que a charada é, mostrado depois de alg
 segundos), `resposta` e `aceitas` (como nas pistas). Só emojis comuns e antigos, que
 qualquer celular ou TV mostra: nada de bandeira, tom de pele ou emoji "colado" (família,
 profissões com gênero). A voz não lê os emojis: lê a dica e, no fim, a resposta.
+"Personagem" só quando a resposta é o nome de alguém; cena da Bíblia ("O batismo de Jesus") é "História bíblica".
 
 ```json
 {"id":"em-cultura-pop-001","tipo":"emoji","categoria":"cultura-pop","dificuldade":"facil",

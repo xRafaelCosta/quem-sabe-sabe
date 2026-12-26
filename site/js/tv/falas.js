@@ -974,6 +974,7 @@ export const FALAS = {
   dicaEmojiJogo: ['É um jogo!'],
   dicaEmojiLivro: ['É um livro!'],
   dicaEmojiComida: ['É uma comida!'],
+  dicaEmojiHistoriabiblica: ['É uma história bíblica!'],
   // Emojinário: a dica do meio do tempo são as primeiras letras
   emojiLetras: ['Dica: olhem as primeiras letras!', 'Ajudinha: aí estão as primeiras letras!'],
   pausa: ['Intervalo! Já voltamos.'],

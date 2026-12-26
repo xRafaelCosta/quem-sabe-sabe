@@ -7,7 +7,7 @@
 import { html, render, useState, useEffect, useLayoutEffect, useRef } from '../../vendor/preact-htm.js';
 import { Partida, MAX_JOGADORES } from '../core/partida.js';
 import { vistaCelular, creditoFoto } from '../core/vista.js';
-import { RODADAS, CATEGORIAS, TEMAS as TEMAS_TV } from '../core/conteudo.js';
+import { RODADAS, CATEGORIAS, TEMAS as TEMAS_TV, FEMININOS_EMOJI } from '../core/conteudo.js';
 import { PACOTES, FATORES_TEMPO, FASES_VOTO_DUELO } from '../core/config.js';
 import { PONTOS } from '../core/pontuacao.js';
 import { formatarNumero, numeroDaPergunta, textoValor } from '../core/leitura.js';
@@ -424,8 +424,7 @@ function separarEmojis(s) {
   return s.match(/\p{Extended_Pictographic}\uFE0F?/gu) ?? [s];
 }
 
-const FEMININOS = new Set(['Série', 'Novela', 'Música', 'Expressão', 'Comida']);
-const artigoTipo = (t) => (FEMININOS.has(t) ? 'uma' : 'um');
+const artigoTipo = (t) => (FEMININOS_EMOJI.has(t) ? 'uma' : 'um');
 
 /** Emojinário: os emojis grandes; a dica entra no meio do tempo e a resposta na revelação. */
 function Emojinario({ q, revelado }) {

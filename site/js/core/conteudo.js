@@ -127,9 +127,10 @@ export const TEMAS_PISTAS = [
 ];
 
 /** Emojinário: o que a charada é (aparece como dica depois de alguns segundos). */
+export const FEMININOS_EMOJI = new Set(['Série', 'Novela', 'Música', 'Expressão', 'Comida', 'História bíblica']);
 export const TEMAS_EMOJI = [
   'Filme', 'Série', 'Desenho', 'Novela', 'Música', 'Ditado', 'Expressão',
-  'Lugar', 'Personagem', 'Jogo', 'Livro', 'Comida',
+  'Lugar', 'Personagem', 'Jogo', 'Livro', 'Comida', 'História bíblica',
 ];
 
 /** Quem é Mais Provável?: toda pergunta começa assim. */
