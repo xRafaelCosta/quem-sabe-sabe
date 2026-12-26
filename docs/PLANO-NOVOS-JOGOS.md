@@ -255,7 +255,7 @@ liberou publicar assim que terminasse. Regra completa em `docs/ESPECIFICACAO.md`
 
 Pedido pelo Rafa em 26/12/2026: "Coloca mais perguntas umas 2000" (Bíblia, além das 511 que já havia) e "Veja outros temas
 com poucas perguntas e aumente também". No mesmo dia: "Verifique filmes e séries e equilibre os temas internos pra não ficar
-muita pergunta de anime por exemplo". O banco foi de 18.055 para 22.296 perguntas, com 4.241 novas. Esperando a aprovação dele.
+muita pergunta de anime por exemplo". O banco foi de 18.055 para 22.348 perguntas, com 4.293 novas. Esperando a aprovação dele.
 
 | tema | quantidade |
 |---|---|
@@ -274,10 +274,12 @@ Balão-Bomba 85 para 96, Pensou Igual 83 para 89, Emojinário 101 para 120, Rabi
 - Decidido por ele (cartão de 26/12): com todos os temas ligados, a Bíblia continua saindo em cerca de uma a cada 25. Para
   isso o sorteio passou a dividir por igual entre os assuntos (`sortearPorAssunto`, ver `docs/ESPECIFICACAO.md`, "Conteúdo").
 - "Filmes, séries, desenhos e animes": cada pergunta ganhou o assunto certo. Eram 616 de desenho, 525 de anime, 411 de filme,
-  366 de heróis e ficção e 179 de série. Entraram 284 de série e 157 de filme (463 e 568), e 214 que eram de outros temas
-  (novelas, livros, jogos) foram para o tema certo. Medido só com esse tema: filmes 24%, heróis 24%, séries 22%, desenhos
-  21% e anime 10%; antes, o anime era uma em cada quatro.
-- Definido por nós, avisado ao Rafa: anime, folclore, fitness e corpo humano saem na metade das vezes dos outros assuntos.
+  366 de heróis e ficção e 179 de série. Entraram 284 de série e 157 de filme (463 e 568), mais 32 Emojinários de anime
+  e 20 de herói, e 214 que eram de outros temas (novelas, livros, jogos) foram para o tema certo.
+- Decidido por ele em 26/12, por escrito (vale sobre o cartão, em que tinha marcado "Metade dos outros"): "Na verdade é pra
+  sair igual, o que não quero é que fique muitas perguntas de um tipo só". Os assuntos se revezam: em cada 10 perguntas do
+  tema saem 2 de filme, 2 de série, 2 de desenho, 2 de herói e 2 de anime. Antes, o anime era quase uma em cada quatro.
+- Definido por nós, avisado ao Rafa: em Esportes, fitness fica com um terço (sem isso, seria metade do tema).
 - Definido por nós, avisado ao Rafa: a quantidade nos sete temas (cerca de 200 ou mais em cada um).
 - Cada pergunta da Bíblia foi conferida com a passagem em três traduções. Na múltipla escolha, a passagem aparece na tela
   depois da resposta ("Está em Gênesis 24.").

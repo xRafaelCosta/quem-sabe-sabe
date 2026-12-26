@@ -121,8 +121,8 @@ export const TEMA_DA_CATEGORIA = {
 const TEMA_DO_ASSUNTO = { filmes: 'telas', series: 'telas', desenhos: 'telas', herois: 'telas' };
 const ASSUNTO_DA_CATEGORIA = { 'cultura-pop': 'filmes', infantil: 'desenhos', nerd: 'herois' };
 
-/** Assuntos muito específicos: saem na metade das vezes dos outros. */
-export const PESO_DO_ASSUNTO = { anime: 0.5, folclore: 0.5, fitness: 0.5, corpo: 0.5 };
+/** Todo assunto sai igual. A exceção é fitness, que sem isso seria metade do tema Esportes. */
+export const PESO_DO_ASSUNTO = { fitness: 0.5 };
 
 export const temaDe = (categoria) => TEMA_DO_ASSUNTO[categoria] ?? TEMA_DA_CATEGORIA[categoria] ?? categoria;
 export const assuntoDe = (q) => q.assunto ?? ASSUNTO_DA_CATEGORIA[q.categoria] ?? q.categoria;

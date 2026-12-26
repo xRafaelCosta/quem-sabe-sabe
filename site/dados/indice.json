@@ -1,5 +1,5 @@
 {
-  "total": 22296,
+  "total": 22348,
   "arquivos": [
     {
       "nome": "bomba-biblia.json",
@@ -43,7 +43,7 @@
     },
     {
       "nome": "emoji-cultura-pop.json",
-      "quantidade": 193
+      "quantidade": 245
     },
     {
       "nome": "emoji-festas.json",

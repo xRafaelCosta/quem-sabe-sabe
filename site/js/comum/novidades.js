@@ -19,8 +19,8 @@ export const NOVIDADES = [
       {
         titulo: '⚖️ Melhorias',
         itens: [
-          'As perguntas agora se dividem por igual entre os assuntos ligados: nenhum tema aparece mais só porque tem mais perguntas',
-          'Filmes, séries, desenhos e animes ficou equilibrado: filme, série, desenho e herói caem quase por igual, e anime cai menos',
+          'Os assuntos agora se revezam: um só volta depois que os outros ligados também saíram, e nenhum aparece mais só porque tem mais perguntas',
+          'Em Filmes, séries, desenhos e animes sai a mesma quantidade de filme, série, desenho, herói e anime',
         ],
       },
     ],

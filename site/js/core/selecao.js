@@ -102,26 +102,32 @@ export function assuntosDe(banco, categorias = null) {
   return [...new Set(banco.map(assuntoDe))].filter((a) => !categorias || categorias.has(temaDe(a)));
 }
 
-/** Um dos assuntos, com a mesma chance para todos (os muito específicos, metade). */
-function sortearAssunto(assuntos, rng) {
-  const peso = (a) => PESO_DO_ASSUNTO[a] ?? 1;
-  let x = rng() * assuntos.reduce((t, a) => t + peso(a), 0);
-  return assuntos.find((a) => (x -= peso(a)) < 0) ?? assuntos.at(-1);
+/**
+ * Um dos assuntos que menos saíram na partida: um só volta depois que os outros também saíram.
+ * `vezes` (assunto → quantas vezes já saiu) é atualizado aqui.
+ */
+function sortearAssunto(assuntos, rng, vezes) {
+  const saiu = (a) => vezes.get(a) ?? 0;
+  const menor = Math.min(...assuntos.map(saiu));
+  const assunto = sortear(assuntos.filter((a) => saiu(a) === menor), rng);
+  vezes.set(assunto, menor + 1 / (PESO_DO_ASSUNTO[assunto] ?? 1));
+  return assunto;
 }
 
 /**
  * Sorteia primeiro o assunto, depois a dificuldade (pelos pesos, se houver) e então a pergunta.
  * Assim o assunto com mais perguntas (a Bíblia tem milhares) não aparece mais que os outros.
+ * Com o mesmo `vezes` nas chamadas seguintes, os assuntos se revezam.
  */
-export function sortearPorAssunto(lista, assuntos, rng, pesos = null) {
+export function sortearPorAssunto(lista, assuntos, rng, pesos = null, vezes = new Map()) {
   const grupos = new Map();
   for (const q of lista) {
     const a = assuntoDe(q);
     if (!grupos.has(a)) grupos.set(a, []);
     grupos.get(a).push(q);
   }
-  const daVez = (assuntos.length ? grupos.get(sortearAssunto(assuntos, rng)) : null)
-    ?? grupos.get(ASSUNTO_CORINGA) ?? grupos.get(sortearAssunto([...grupos.keys()], rng));
+  const daVez = (assuntos.length ? grupos.get(sortearAssunto(assuntos, rng, vezes)) : null)
+    ?? grupos.get(ASSUNTO_CORINGA) ?? grupos.get(sortearAssunto([...grupos.keys()], rng, vezes));
   return sortear(naDificuldade(daVez, pesos, rng), rng);
 }
 
@@ -129,19 +135,19 @@ export function sortearPorAssunto(lista, assuntos, rng, pesos = null) {
  * Sorteia uma pergunta do tipo, preferindo: categorias escolhidas e não usadas
  * (nem no histórico, nem nesta partida). Se todas já saíram, volta uma das que saíram
  * há mais tempo (o histórico guarda a ordem: a mais antiga primeiro). Dentro disso, os
- * assuntos dividem o sorteio por igual e a dificuldade segue os pesos.
+ * assuntos se revezam e a dificuldade segue os pesos.
  */
-function escolher(tipo, porTipo, categorias, assuntos, historico, usadasAgora, rng, pesos = null) {
+function escolher(tipo, porTipo, categorias, assuntos, vezes, historico, usadasAgora, rng, pesos = null) {
   const todas = porTipo.get(tipo) ?? [];
   const naoUsadaAgora = todas.filter((q) => !usadasAgora.has(q.id));
   const novas = [
     naoUsadaAgora.filter((q) => categorias.has(temaDaPergunta(q)) && !historico.has(q.id)),
     naoUsadaAgora.filter((q) => !historico.has(q.id)),
   ].find((t) => t.length);
-  if (novas) return sortearPorAssunto(novas, assuntos, rng, pesos);
+  if (novas) return sortearPorAssunto(novas, assuntos, rng, pesos, vezes);
   const velhas = maisAntigas(naoUsadaAgora.filter((q) => categorias.has(temaDaPergunta(q))), historico)
     ?? maisAntigas(naoUsadaAgora, historico);
-  return velhas ? sortearPorAssunto(velhas, assuntos, rng, pesos) : null;
+  return velhas ? sortearPorAssunto(velhas, assuntos, rng, pesos, vezes) : null;
 }
 
 /** O quarto mais antigo do histórico entre as perguntas dadas (ou null se não há nenhuma). */
@@ -202,8 +208,9 @@ function origensVistas(...listasDeIds) {
  * Sorteia n pares (um por pergunta de origem, se der) e embaralha a ordem de cada dupla.
  * Primeiro saem as linhas do tempo que nunca apareceram; depois, as que apareceram há mais
  * tempo. Assim os mesmos quatro itens não voltam logo na rodada seguinte, em outra dupla.
+ * Entre as que nunca apareceram, os assuntos se revezam.
  */
-function escolherAntesDepois(n, pares, categorias, historico, usadasAgora, rng) {
+function escolherAntesDepois(n, pares, categorias, assuntos, vezes, historico, usadasAgora, rng) {
   const vistas = origensVistas(historico, usadasAgora);
   const origens = new Set();
   const escolhidos = [];
@@ -219,7 +226,7 @@ function escolherAntesDepois(n, pares, categorias, historico, usadasAgora, rng) 
     const pool = filtros.map((f) => livres.filter(f)).find((t) => t.length);
     if (!pool) break;
     const novas = pool.filter((q) => !vistas.has(q.origem));
-    const q = sortear(novas.length ? novas : daLinhaMaisAntiga(pool, vistas), rng);
+    const q = novas.length ? sortearPorAssunto(novas, assuntos, rng, null, vezes) : sortear(daLinhaMaisAntiga(pool, vistas), rng);
     usadasAgora.add(q.id);
     origens.add(q.origem);
     vistas.delete(q.origem);
@@ -305,6 +312,7 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
   }
   const categorias = new Set(config.categorias);
   const assuntos = assuntosDe(banco, categorias);
+  const vezes = new Map();
   const usadasAgora = new Set();
   const reservadasBomba = new Set();
   const rodadas = config.rodadas.map((r, idx) => {
@@ -318,7 +326,7 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
       for (let b = 0; b < n; b += 1) {
         const fila = [];
         for (let k = 0; k < FILA_BALAO; k += 1) {
-          let q = rng() < 0.33 ? null : escolher('bomba', porTipo, categorias, assuntos, historico, usadasAgora, rng);
+          let q = rng() < 0.33 ? null : escolher('bomba', porTipo, categorias, assuntos, vezes, historico, usadasAgora, rng);
           if (q) { usadasAgora.add(q.id); reservadasBomba.add(q.id); }
           else q = gerarBomba(rng);
           fila.push({ ...q });
@@ -353,7 +361,7 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
       return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: idx === config.rodadas.length - 1, perguntas: qs };
     }
     if (r.tipo === 'antesdepois') {
-      const pares = escolherAntesDepois(n, paresAntesDepois(banco), categorias, historico, usadasAgora, rng);
+      const pares = escolherAntesDepois(n, paresAntesDepois(banco), categorias, assuntos, vezes, historico, usadasAgora, rng);
       return { tipo: r.tipo, nome: RODADAS[r.tipo].nome, dobro: idx === config.rodadas.length - 1, perguntas: pares };
     }
     // Jogo da Memória: a imagem que volta traz uma pergunta mais difícil (todos já a viram)
@@ -382,7 +390,7 @@ export function montarRodadas(config, banco, historico, rng, nJogadores = 1) {
       if (tipo === 'memoria' || tipo === 'conta') q = gerar(tipo, rng);
       else {
         const progresso = (idx + k / tipos.length) / Math.max(1, config.rodadas.length);
-        q = escolher(tipo, porTipo, categorias, assuntos, historico, usadasAgora, rng, pesosDificuldade(r.tipo, progresso));
+        q = escolher(tipo, porTipo, categorias, assuntos, vezes, historico, usadasAgora, rng, pesosDificuldade(r.tipo, progresso));
         if (q) usadasAgora.add(q.id);
         else if (r.tipo === 'raciocinio') q = gerar('memoria', rng);
       }

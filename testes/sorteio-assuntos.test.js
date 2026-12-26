@@ -54,13 +54,26 @@ test('assunto sem pergunta naquele jogo cai em conhecimentos gerais; sem eles, e
   }
 });
 
-test('Filmes, séries, desenhos e animes: anime sai na metade dos outros, e o resto se divide por igual', () => {
-  for (const tipo of ['multipla', 'vf']) {
-    const saiu = assuntosSorteados(tipo, ['telas'], 100);
-    assert.deepEqual([...new Set(saiu)].sort(), ['anime', 'desenhos', 'filmes', 'herois', 'series']);
-    assert.ok(parte(saiu, 'anime') > 0.06 && parte(saiu, 'anime') < 0.16, `${tipo}, anime: ${parte(saiu, 'anime')}`);
-    for (const a of ['filmes', 'series', 'desenhos', 'herois']) assert.ok(parte(saiu, a) > 0.16 && parte(saiu, a) < 0.29, `${tipo}, ${a}: ${parte(saiu, a)}`);
+const contar = (lista) => lista.reduce((c, a) => ({ ...c, [a]: (c[a] ?? 0) + 1 }), {});
+
+test('Filmes, séries, desenhos e animes: os cinco assuntos se revezam, e em toda rodada saem iguais', () => {
+  for (const tipo of ['multipla', 'vf', 'antesdepois']) {
+    const saiu = assuntosSorteados(tipo, ['telas'], 20, 10);
+    for (let i = 0; i < saiu.length; i += 10) {
+      assert.deepEqual(contar(saiu.slice(i, i + 10)), contar([...'12'].flatMap(() => ['filmes', 'series', 'desenhos', 'herois', 'anime'])), tipo);
+    }
   }
+});
+
+test('os outros temas com vários assuntos também se dividem por igual; fitness fica com um terço de Esportes', () => {
+  assert.deepEqual(contar(assuntosSorteados('multipla', ['mundo'], 5, 12)), { brasil: 15, mundo: 15, historia: 15, folclore: 15 });
+  assert.deepEqual(contar(assuntosSorteados('vf', ['ciencia'], 5, 12)), { ciencia: 20, tecnologia: 20, corpo: 20 });
+  assert.deepEqual(contar(assuntosSorteados('multipla', ['esportes'], 5, 12)), { esportes: 40, fitness: 20 });
+});
+
+test('com todos os temas, nenhum assunto volta antes de os outros saírem', () => {
+  const saiu = assuntosSorteados('multipla', Object.keys(TEMAS), 5, 20);
+  for (let i = 0; i < saiu.length; i += 20) assert.equal(new Set(saiu.slice(i, i + 20)).size, 20);
 });
 
 test('a pergunta que mudou de assunto vai para o tema certo, na partida e na tela', () => {
