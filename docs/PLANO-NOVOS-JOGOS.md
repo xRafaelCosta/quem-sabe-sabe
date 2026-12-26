@@ -255,7 +255,7 @@ liberou publicar assim que terminasse. Regra completa em `docs/ESPECIFICACAO.md`
 
 Pedido pelo Rafa em 26/12/2026: "Coloca mais perguntas umas 2000" (Bíblia, além das 511 que já havia) e "Veja outros temas
 com poucas perguntas e aumente também". No mesmo dia: "Verifique filmes e séries e equilibre os temas internos pra não ficar
-muita pergunta de anime por exemplo". O banco foi de 18.055 para 22.348 perguntas, com 4.293 novas. Esperando a aprovação dele.
+muita pergunta de anime por exemplo". O banco foi de 18.055 para 22.348 perguntas, com 4.293 novas. Aprovado por ele em 26/12 às 13h40 (cartão).
 
 | tema | quantidade |
 |---|---|
