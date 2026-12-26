@@ -16,7 +16,7 @@ import {
   Avatar, Apresentador, Logo, CORES_RESPOSTA, LETRAS, CORES_9, LETRAS_9, COMO_JOGAR, COMO_JOGAR_EQUIPES, EMOTES, FRASES, pontos, ordinal, precarregar, srcPersonagem,
 } from '../comum/visual.js';
 import { coresQuadro, LogoQuadro } from '../comum/quadros.js';
-import { LIMITES } from '../core/conteudo.js';
+import { FEMININOS_EMOJI, LIMITES } from '../core/conteudo.js';
 import { numeroDaPergunta } from '../core/leitura.js';
 import { aplicarAcao } from '../comum/rabisco.js';
 import { MenuPartida, PartidaEscolhida, Folha, Fechar, folhaAcabouDeFechar } from './menu.js';
@@ -1285,7 +1285,7 @@ function EmojiCel({ v }) {
   const [txt, setTxt] = useState('');
   const ref = useRef();
   useEffect(() => { setTxt(''); ref.current?.focus(); }, [p.n, p.chutes.length]);
-  const topo = html`${p.tipoEmoji ? html`<small class="tw-block tw-text-center [font-size:13px] tw-font-extrabold tw-uppercase [letter-spacing:.05em] [opacity:.75]">É ${/^(Série|Novela|Música|Expressão|Comida)$/.test(p.tipoEmoji) ? 'uma' : 'um'} ${p.tipoEmoji.toLowerCase()}</small>` : ''}<div class="emoji-cel">${p.emojis}</div>
+  const topo = html`${p.tipoEmoji ? html`<small class="tw-block tw-text-center [font-size:13px] tw-font-extrabold tw-uppercase [letter-spacing:.05em] [opacity:.75]">É ${FEMININOS_EMOJI.has(p.tipoEmoji) ? 'uma' : 'um'} ${p.tipoEmoji.toLowerCase()}</small>` : ''}<div class="emoji-cel">${p.emojis}</div>
     ${p.dica ? html`<div class="emoji-dica-cel">Dica: <b class="letras">${p.dica}</b></div>` : ''}`;
   if (p.acertei) {
     return html`${topo}<div class="enviado"><div class="check">✔</div><b>Acertou!</b><small>Os pontos aparecem na revelação.</small></div>`;

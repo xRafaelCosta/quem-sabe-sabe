@@ -568,6 +568,7 @@
   "id": "mc-nerd-041",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "artes",
   "dificuldade": "media",
   "pergunta": "Quem escreveu o livro Eu, Robô?",
   "alternativas": [
@@ -582,6 +583,7 @@
   "id": "mc-nerd-042",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "artes",
   "dificuldade": "media",
   "pergunta": "Quantas são as leis da robótica originais de Asimov?",
   "alternativas": [
@@ -596,6 +598,7 @@
   "id": "mc-nerd-043",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "artes",
   "dificuldade": "facil",
   "pergunta": "Quem escreveu Vinte Mil Léguas Submarinas?",
   "alternativas": [
@@ -610,6 +613,7 @@
   "id": "mc-nerd-044",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "artes",
   "dificuldade": "media",
   "pergunta": "Como se chama o capitão do submarino Nautilus?",
   "alternativas": [
@@ -624,6 +628,7 @@
   "id": "mc-nerd-045",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "artes",
   "dificuldade": "facil",
   "pergunta": "Quem escreveu A Guerra dos Mundos?",
   "alternativas": [
@@ -638,6 +643,7 @@
   "id": "mc-nerd-046",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "artes",
   "dificuldade": "facil",
   "pergunta": "Qual obra de H. G. Wells fala de uma viagem no tempo?",
   "alternativas": [
@@ -652,6 +658,7 @@
   "id": "mc-nerd-047",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "artes",
   "dificuldade": "media",
   "pergunta": "Quem é o protagonista de A Volta ao Mundo em 80 Dias?",
   "alternativas": [
@@ -694,6 +701,7 @@
   "id": "mc-nerd-050",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "artes",
   "dificuldade": "facil",
   "pergunta": "No Guia do Mochileiro das Galáxias, qual número responde a tudo?",
   "alternativas": [
@@ -709,6 +717,7 @@
   "id": "mc-nerd-051",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "facil",
   "pergunta": "Qual carro vira máquina do tempo em De Volta para o Futuro?",
   "alternativas": [
@@ -723,6 +732,7 @@
   "id": "mc-nerd-052",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "A quantas milhas por hora o DeLorean precisa chegar para viajar no tempo?",
   "alternativas": [
@@ -737,6 +747,7 @@
   "id": "mc-nerd-053",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Qual é a cidade de Marty McFly em De Volta para o Futuro?",
   "alternativas": [
@@ -751,6 +762,7 @@
   "id": "mc-nerd-054",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "facil",
   "pergunta": "Qual é o personagem de Keanu Reeves em Matrix?",
   "alternativas": [
@@ -765,6 +777,7 @@
   "id": "mc-nerd-055",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome da nave do capitão Kirk em Star Trek?",
   "alternativas": [
@@ -779,6 +792,7 @@
   "id": "mc-nerd-056",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual é o planeta natal do Sr. Spock?",
   "alternativas": [
@@ -793,6 +807,7 @@
   "id": "mc-nerd-057",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Em que ano estreou a série original de Star Trek?",
   "alternativas": [
@@ -807,6 +822,7 @@
   "id": "mc-nerd-058",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual ator interpretou o Sr. Spock na série original?",
   "alternativas": [
@@ -821,6 +837,7 @@
   "id": "mc-nerd-059",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Quem dirigiu O Exterminador do Futuro, em 1984?",
   "alternativas": [
@@ -835,6 +852,7 @@
   "id": "mc-nerd-060",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "facil",
   "pergunta": "Qual ator interpretou o Exterminador do Futuro?",
   "alternativas": [
@@ -849,6 +867,7 @@
   "id": "mc-nerd-061",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "facil",
   "pergunta": "Qual é a inteligência artificial vilã do Exterminador do Futuro?",
   "alternativas": [
@@ -863,6 +882,7 @@
   "id": "mc-nerd-062",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Qual atriz interpretou Ripley em Alien?",
   "alternativas": [
@@ -877,6 +897,7 @@
   "id": "mc-nerd-063",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Em que ano estreou o primeiro filme Alien?",
   "alternativas": [
@@ -891,6 +912,7 @@
   "id": "mc-nerd-064",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Quem escreveu o livro que deu origem a Jurassic Park?",
   "alternativas": [
@@ -905,6 +927,7 @@
   "id": "mc-nerd-065",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Em qual ilha fica o parque do primeiro Jurassic Park?",
   "alternativas": [
@@ -919,6 +942,7 @@
   "id": "mc-nerd-066",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Quem escreveu o livro que inspirou Blade Runner?",
   "alternativas": [
@@ -933,6 +957,7 @@
   "id": "mc-nerd-067",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Como se chama a máquina do tempo azul de Doctor Who?",
   "alternativas": [
@@ -948,6 +973,7 @@
   "id": "mc-nerd-068",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Quais vilões robóticos de Doctor Who gritam \"Exterminar\"?",
   "alternativas": [
@@ -962,6 +988,7 @@
   "id": "mc-nerd-069",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "anime",
   "dificuldade": "media",
   "pergunta": "Qual raposa de nove caudas vive dentro de Naruto?",
   "alternativas": [
@@ -976,6 +1003,7 @@
   "id": "mc-nerd-070",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "anime",
   "dificuldade": "media",
   "pergunta": "De qual vila ninja Naruto faz parte?",
   "alternativas": [
@@ -990,6 +1018,7 @@
   "id": "mc-nerd-071",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "anime",
   "dificuldade": "facil",
   "pergunta": "Quantas esferas do dragão existem em Dragon Ball?",
   "alternativas": [
@@ -1004,6 +1033,7 @@
   "id": "mc-nerd-072",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "anime",
   "dificuldade": "facil",
   "pergunta": "Qual é a raça guerreira de Goku?",
   "alternativas": [
@@ -1018,6 +1048,7 @@
   "id": "mc-nerd-073",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "anime",
   "dificuldade": "media",
   "pergunta": "Quem criou Dragon Ball?",
   "alternativas": [
@@ -1032,6 +1063,7 @@
   "id": "mc-nerd-074",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "anime",
   "dificuldade": "media",
   "pergunta": "Qual cavaleiro de Pégaso é o protagonista dos Cavaleiros do Zodíaco?",
   "alternativas": [
@@ -1046,6 +1078,7 @@
   "id": "mc-nerd-075",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "anime",
   "dificuldade": "facil",
   "pergunta": "Qual deusa os Cavaleiros do Zodíaco protegem?",
   "alternativas": [
@@ -1060,6 +1093,7 @@
   "id": "mc-nerd-076",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "anime",
   "dificuldade": "facil",
   "pergunta": "Como se chama o protagonista do anime Pokémon?",
   "alternativas": [
@@ -1074,6 +1108,7 @@
   "id": "mc-nerd-077",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "anime",
   "dificuldade": "facil",
   "pergunta": "Qual equipe de vilões tem Jessie e James no anime Pokémon?",
   "alternativas": [
@@ -1088,6 +1123,7 @@
   "id": "mc-nerd-078",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "anime",
   "dificuldade": "facil",
   "pergunta": "Qual é o Pokémon inicial de fogo da primeira geração?",
   "alternativas": [
@@ -1102,6 +1138,7 @@
   "id": "mc-nerd-079",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "anime",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome da gata conselheira de Sailor Moon?",
   "alternativas": [
@@ -1116,6 +1153,7 @@
   "id": "mc-nerd-080",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "anime",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome do deus da morte que acompanha Light em Death Note?",
   "alternativas": [
@@ -1130,6 +1168,7 @@
   "id": "mc-nerd-081",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "anime",
   "dificuldade": "facil",
   "pergunta": "Qual é a fruta preferida do Ryuk em Death Note?",
   "alternativas": [
@@ -1144,6 +1183,7 @@
   "id": "mc-nerd-082",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "anime",
   "dificuldade": "facil",
   "pergunta": "Qual estúdio japonês fez A Viagem de Chihiro?",
   "alternativas": [
@@ -1158,6 +1198,7 @@
   "id": "mc-nerd-083",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "jogos",
   "dificuldade": "facil",
   "pergunta": "Quem conduz a história para os jogadores em uma mesa de D&D?",
   "alternativas": [
@@ -1172,6 +1213,7 @@
   "id": "mc-nerd-084",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "jogos",
   "dificuldade": "facil",
   "pergunta": "No dado de vinte lados, qual resultado costuma ser acerto crítico?",
   "alternativas": [
@@ -1186,6 +1228,7 @@
   "id": "mc-nerd-085",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "jogos",
   "dificuldade": "dificil",
   "pergunta": "Em que ano foi lançado Dungeons & Dragons?",
   "alternativas": [
@@ -1200,6 +1243,7 @@
   "id": "mc-nerd-086",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "jogos",
   "dificuldade": "facil",
   "pergunta": "Qual classe de D&D lança magias e usa um grimório?",
   "alternativas": [
@@ -1214,6 +1258,7 @@
   "id": "mc-nerd-087",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "jogos",
   "dificuldade": "media",
   "pergunta": "Qual monstro de D&D flutua e tem um grande olho central?",
   "alternativas": [
@@ -1228,6 +1273,7 @@
   "id": "mc-nerd-088",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual monstro de D&D dá nome ao da primeira temporada de Stranger Things?",
   "alternativas": [
@@ -1242,6 +1288,7 @@
   "id": "mc-nerd-089",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual marca de waffles Eleven adora em Stranger Things?",
   "alternativas": [
@@ -1256,6 +1303,7 @@
   "id": "mc-nerd-090",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Que bicho Sheldon coloca no jokenpô, junto com Spock?",
   "alternativas": [
@@ -1270,6 +1318,7 @@
   "id": "mc-nerd-091",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "facil",
   "pergunta": "Qual animal é o símbolo da Casa Stark?",
   "alternativas": [
@@ -1284,6 +1333,7 @@
   "id": "mc-nerd-092",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "facil",
   "pergunta": "Qual é o nome de um dos dragões de Daenerys?",
   "alternativas": [
@@ -1550,6 +1600,7 @@
   "id": "mc-nerd-111",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Quem dirigiu 2001: Uma Odisseia no Espaço?",
   "alternativas": [
@@ -1564,6 +1615,7 @@
   "id": "mc-nerd-112",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "artes",
   "dificuldade": "dificil",
   "pergunta": "Quem escreveu O Guia do Mochileiro das Galáxias?",
   "alternativas": [
@@ -1578,6 +1630,7 @@
   "id": "mc-nerd-113",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "artes",
   "dificuldade": "dificil",
   "pergunta": "Quem escreveu o romance Frankenstein, de 1818?",
   "alternativas": [
@@ -1592,6 +1645,7 @@
   "id": "mc-nerd-114",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual é o nome da nave de Morpheus em Matrix?",
   "alternativas": [
@@ -1648,6 +1702,7 @@
   "id": "mc-nerd-118",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Como se chama o computador assassino de 2001: Uma Odisseia no Espaço?",
   "alternativas": [
@@ -1662,6 +1717,7 @@
   "id": "mc-nerd-119",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "artes",
   "dificuldade": "media",
   "pergunta": "Qual é a resposta para a vida, o universo e tudo mais no Guia do Mochileiro?",
   "alternativas": [
@@ -1676,6 +1732,7 @@
   "id": "mc-nerd-120",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Quem escreveu As Crônicas de Gelo e Fogo, que inspirou Game of Thrones?",
   "alternativas": [
@@ -1970,6 +2027,7 @@
   "id": "mc-nerd-141",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual capitão comanda a estação espacial Deep Space Nine?",
   "alternativas": [
@@ -1984,6 +2042,7 @@
   "id": "mc-nerd-142",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual personagem de Star Trek foi interpretada por Nichelle Nichols?",
   "alternativas": [
@@ -1998,6 +2057,7 @@
   "id": "mc-nerd-143",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Em que ano estreou Star Trek: A Nova Geração?",
   "alternativas": [
@@ -2012,6 +2072,7 @@
   "id": "mc-nerd-144",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Em qual cidade fica o quartel-general da Frota Estelar em Star Trek?",
   "alternativas": [
@@ -2026,6 +2087,7 @@
   "id": "mc-nerd-145",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "O que significa a sigla TARDIS, a nave de Doctor Who?",
   "alternativas": [
@@ -2040,6 +2102,7 @@
   "id": "mc-nerd-146",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Em que ano estreou Doctor Who na BBC?",
   "alternativas": [
@@ -2054,6 +2117,7 @@
   "id": "mc-nerd-147",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual cientista criou os Daleks em Doctor Who?",
   "alternativas": [
@@ -2124,6 +2188,7 @@
   "id": "mc-nerd-152",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Quem criou a série Star Trek, em 1966?",
   "alternativas": [
@@ -2138,6 +2203,7 @@
   "id": "mc-nerd-153",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Quem é o capitão da Enterprise em Star Trek: A Nova Geração?",
   "alternativas": [
@@ -2152,6 +2218,7 @@
   "id": "mc-nerd-154",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual raça ciborgue de Star Trek diz Resistir é inútil?",
   "alternativas": [
@@ -2166,6 +2233,7 @@
   "id": "mc-nerd-155",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual é o planeta natal do Doutor, em Doctor Who?",
   "alternativas": [
@@ -2180,6 +2248,7 @@
   "id": "mc-nerd-156",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Quantos corações tem o Doutor, de Doctor Who?",
   "alternativas": [
@@ -2194,6 +2263,7 @@
   "id": "mc-nerd-157",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual ator viveu o Décimo Doutor em Doctor Who?",
   "alternativas": [
@@ -2208,6 +2278,7 @@
   "id": "mc-nerd-158",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual atriz foi a primeira mulher a viver o Doutor em Doctor Who?",
   "alternativas": [
@@ -2236,6 +2307,7 @@
   "id": "mc-nerd-160",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual capitã comanda a nave Voyager, em Star Trek?",
   "alternativas": [
@@ -2292,6 +2364,7 @@
   "id": "mc-nerd-164",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual tripulante trai a nave de Morpheus em Matrix?",
   "alternativas": [
@@ -2362,6 +2435,7 @@
   "id": "mc-nerd-169",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Quem canta o tema de Os Caça-Fantasmas, de 1984?",
   "alternativas": [
@@ -2404,6 +2478,7 @@
   "id": "mc-nerd-172",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Como se chama a última cidade dos humanos livres em Matrix?",
   "alternativas": [
@@ -2516,6 +2591,7 @@
   "id": "mc-nerd-180",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Qual ator interpreta Morpheus em Matrix?",
   "alternativas": [
@@ -2558,6 +2634,7 @@
   "id": "mc-nerd-183",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual ator interpreta o replicante Roy Batty em Blade Runner, de 1982?",
   "alternativas": [
@@ -2572,6 +2649,7 @@
   "id": "mc-nerd-184",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual ator foi escalado primeiro como Marty McFly, mas foi substituído por Michael J. Fox?",
   "alternativas": [
@@ -2586,6 +2664,7 @@
   "id": "mc-nerd-185",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual doce de amendoim Elliott usa para atrair o E.T.?",
   "alternativas": [
@@ -2600,6 +2679,7 @@
   "id": "mc-nerd-186",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual ator interpreta o T-1000 em O Exterminador do Futuro 2?",
   "alternativas": [
@@ -2628,6 +2708,7 @@
   "id": "mc-nerd-188",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual é o nome da espada de Arya Stark em Game of Thrones?",
   "alternativas": [
@@ -2642,6 +2723,7 @@
   "id": "mc-nerd-189",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual é o nome do dragão de Rhaenyra Targaryen em A Casa do Dragão?",
   "alternativas": [
@@ -2670,6 +2752,7 @@
   "id": "mc-nerd-191",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual é o nome do lobo gigante de Jon Snow em Game of Thrones?",
   "alternativas": [
@@ -2712,6 +2795,7 @@
   "id": "mc-nerd-194",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Quem é o caçador de androides interpretado por Harrison Ford em Blade Runner?",
   "alternativas": [
@@ -2726,6 +2810,7 @@
   "id": "mc-nerd-195",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Para qual ano Marty McFly viaja no primeiro De Volta para o Futuro?",
   "alternativas": [
@@ -2782,6 +2867,7 @@
   "id": "mc-nerd-199",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual ator interpreta Daemon Targaryen em A Casa do Dragão?",
   "alternativas": [
@@ -3216,6 +3302,7 @@
   "id": "mc-nerd-230",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual é o nome da filha de Joel, que morre no início de The Last of Us?",
   "alternativas": [
@@ -3370,6 +3457,7 @@
   "id": "mc-nerd-241",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Qual ator interpreta o paleontólogo Alan Grant em Jurassic Park?",
   "alternativas": [
@@ -3384,6 +3472,7 @@
   "id": "mc-nerd-242",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Como o T-800 se sacrifica no final de O Exterminador do Futuro 2?",
   "alternativas": [
@@ -3398,6 +3487,7 @@
   "id": "mc-nerd-243",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Quem dirigiu Mad Max: Estrada da Fúria, de 2015?",
   "alternativas": [
@@ -3412,6 +3502,7 @@
   "id": "mc-nerd-244",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Qual ator inglês interpreta o técnico Benji Dunn nos filmes de Missão Impossível?",
   "alternativas": [
@@ -3426,6 +3517,7 @@
   "id": "mc-nerd-245",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Qual ator, morto em 2013, vivia o policial infiltrado Brian O'Conner em Velozes e Furiosos?",
   "alternativas": [
@@ -3440,6 +3532,7 @@
   "id": "mc-nerd-246",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual é o nome da ilha onde os dinossauros foram criados, em O Mundo Perdido: Jurassic Park?",
   "alternativas": [
@@ -3454,6 +3547,7 @@
   "id": "mc-nerd-247",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Qual atriz interpreta a Imperatriz Furiosa em Mad Max: Estrada da Fúria?",
   "alternativas": [
@@ -3468,6 +3562,7 @@
   "id": "mc-nerd-248",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Qual ator interpreta Max em Mad Max: Estrada da Fúria?",
   "alternativas": [
@@ -3482,6 +3577,7 @@
   "id": "mc-nerd-249",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Em qual cidade brasileira se passa a maior parte de Velozes e Furiosos 5?",
   "alternativas": [
@@ -3496,6 +3592,7 @@
   "id": "mc-nerd-250",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "O que motiva a vingança de John Wick no primeiro filme?",
   "alternativas": [
@@ -3510,6 +3607,7 @@
   "id": "mc-nerd-251",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Qual atriz interpreta Sarah Connor em O Exterminador do Futuro, de 1984?",
   "alternativas": [
@@ -3524,6 +3622,7 @@
   "id": "mc-nerd-252",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual ator vive o hacker Luther Stickell, parceiro de Ethan Hunt em Missão Impossível?",
   "alternativas": [
@@ -3538,6 +3637,7 @@
   "id": "mc-nerd-253",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual compositor criou o famoso tema musical de Missão Impossível?",
   "alternativas": [
@@ -3552,6 +3652,7 @@
   "id": "mc-nerd-254",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual arranha-céu Tom Cruise escala em Missão Impossível: Protocolo Fantasma?",
   "alternativas": [
@@ -3566,6 +3667,7 @@
   "id": "mc-nerd-255",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual personagem de Dwayne Johnson, agente do governo, entra na franquia em Velozes e Furiosos 5?",
   "alternativas": [
@@ -3580,6 +3682,7 @@
   "id": "mc-nerd-256",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Que animal Neo recebe a ordem de seguir, numa mensagem no computador, em Matrix?",
   "alternativas": [
@@ -3594,6 +3697,7 @@
   "id": "mc-nerd-257",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Como se chama o hacker que Neo é antes de descobrir a verdade em Matrix?",
   "alternativas": [
@@ -3608,6 +3712,7 @@
   "id": "mc-nerd-258",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Qual é o nome da hacker interpretada por Carrie-Anne Moss em Matrix?",
   "alternativas": [
@@ -3622,6 +3727,7 @@
   "id": "mc-nerd-259",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual ator interpreta o vilão Hans Gruber em Duro de Matar, de 1988?",
   "alternativas": [
@@ -3636,6 +3742,7 @@
   "id": "mc-nerd-260",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual dinossauro cospe veneno e abre uma gola no primeiro Jurassic Park?",
   "alternativas": [
@@ -3650,6 +3757,7 @@
   "id": "mc-nerd-261",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual é o nome do gato de estimação que sobrevive junto com Ripley em Alien, o Oitavo Passageiro?",
   "alternativas": [
@@ -3664,6 +3772,7 @@
   "id": "mc-nerd-262",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual ator vive Kane, o tripulante que gera o alienígena que explode do peito em Alien?",
   "alternativas": [
@@ -3678,6 +3787,7 @@
   "id": "mc-nerd-263",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual poeta escreveu o poema Não entre docilmente nessa noite escura, recitado em Interestelar?",
   "alternativas": [
@@ -3692,6 +3802,7 @@
   "id": "mc-nerd-264",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Em qual ano se passa a história do filme Blade Runner, de 1982?",
   "alternativas": [
@@ -3706,6 +3817,7 @@
   "id": "mc-nerd-265",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Como se chama o teste usado para identificar replicantes em Blade Runner?",
   "alternativas": [
@@ -3720,6 +3832,7 @@
   "id": "mc-nerd-266",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual atriz mirim interpreta Gertie, a irmã caçula de Elliott, em E.T.?",
   "alternativas": [
@@ -3734,6 +3847,7 @@
   "id": "mc-nerd-267",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Qual clássico do rock Marty McFly toca no baile de 1955 em De Volta para o Futuro?",
   "alternativas": [
@@ -3748,6 +3862,7 @@
   "id": "mc-nerd-268",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "pergunta": "Quantos gigawatts Doc Brown diz que o DeLorean precisa para viajar no tempo?",
   "alternativas": [
@@ -3762,6 +3877,7 @@
   "id": "mc-nerd-269",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "dificil",
   "pergunta": "Qual ator interpreta o violento Capitão Pátria em The Boys?",
   "alternativas": [
@@ -3790,6 +3906,7 @@
   "id": "mc-nerd-271",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Qual é o nome da filha de Cooper em Interestelar?",
   "alternativas": [
@@ -3804,6 +3921,7 @@
   "id": "mc-nerd-272",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Qual é o nome do valentão que persegue George McFly em De Volta para o Futuro?",
   "alternativas": [
@@ -3832,6 +3950,7 @@
   "id": "mc-nerd-274",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual é o nome da empresa que gerencia os super-heróis em The Boys?",
   "alternativas": [
@@ -3846,6 +3965,7 @@
   "id": "mc-nerd-275",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "media",
   "pergunta": "Qual é o nome do composto que dá superpoderes aos heróis de The Boys?",
   "alternativas": [
@@ -3860,6 +3980,7 @@
   "id": "mc-nerd-276",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "desenhos",
   "dificuldade": "media",
   "pergunta": "Qual é o bordão de Rick, em Rick e Morty, que significa estou sofrendo muito?",
   "alternativas": [
@@ -3874,6 +3995,7 @@
   "id": "mc-nerd-277",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "desenhos",
   "dificuldade": "media",
   "pergunta": "Arcane, série animada da Netflix, é baseada em qual jogo?",
   "alternativas": [
@@ -3902,6 +4024,7 @@
   "id": "mc-nerd-279",
   "tipo": "multipla",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "pergunta": "Qual era o slogan do cartaz de Alien, o Oitavo Passageiro?",
   "alternativas": [

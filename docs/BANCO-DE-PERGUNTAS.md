@@ -13,6 +13,7 @@ limites de tamanho: `site/js/core/conteudo.js`. Conferência:
 | `id` | `<prefixo>-<categoria>-<nnn>` (prefixos: mc, vf, tp, or, es, lg, pi, bb, em, fm, cd, qp), único, sequencial por arquivo |
 | `tipo` | o tipo do arquivo |
 | `categoria` | a categoria do arquivo |
+| `assunto` | só quando a pergunta não é do assunto do arquivo. Sem o campo, `cultura-pop` é filme, `infantil` é desenho e `nerd` é herói ou ficção. Valores: `filmes`, `series`, `desenhos`, `herois` ou outra categoria (ex.: novela em `cultura-pop` leva `"assunto":"novelas"`) |
 | `dificuldade` | `facil`, `media` ou `dificil` |
 
 ## Tipos
@@ -71,6 +72,7 @@ espaços), `dica` (um de TEMAS_EMOJI: o que a charada é, mostrado depois de alg
 segundos), `resposta` e `aceitas` (como nas pistas). Só emojis comuns e antigos, que
 qualquer celular ou TV mostra: nada de bandeira, tom de pele ou emoji "colado" (família,
 profissões com gênero). A voz não lê os emojis: lê a dica e, no fim, a resposta.
+"Personagem" só quando a resposta é o nome de alguém; cena da Bíblia ("O batismo de Jesus") é "História bíblica".
 
 ```json
 {"id":"em-cultura-pop-001","tipo":"emoji","categoria":"cultura-pop","dificuldade":"facil",
@@ -159,6 +161,8 @@ por `ferramentas/gerar-fotos-memoria.py` e levam também `foto`: `{autor, licenc
    plausíveis, do mesmo tipo da certa, com tamanho parecido; nunca "todas as anteriores".
 4. **Português do Brasil**, frases curtas, pensadas para serem **lidas em voz alta**:
    sem siglas obscuras, sem parênteses, sem fórmulas. Números por extenso só se curtos.
+   Livro da Bíblia com número se escreve "1 Samuel": a voz já fala "Primeiro Samuel" (`textoFalado`).
+   Não comece com "Segundo 2 Reis...": use "De acordo com 2 Reis...".
 5. **Público adulto**, temas leves: nada de violência pesada, tragédias, política
    partidária, religião polêmica ou conteúdo sexual.
 6. **Sem letra de música** (nem trecho para completar) e sem citações longas.

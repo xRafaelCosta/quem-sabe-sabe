@@ -4,6 +4,28 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-26',
+    titulo: 'Mais de 2.000 perguntas novas da Bíblia',
+    secoes: [
+      {
+        titulo: '✨ Novidades',
+        itens: [
+          'Mais de 2.000 perguntas novas da Bíblia, do Gênesis ao Apocalipse, com fáceis, médias e difíceis. Para jogar só com elas, deixe só esse tema ligado nos Ajustes',
+          'Na Múltipla Escolha da Bíblia, depois da resposta a tela mostra em que livro e capítulo está a história',
+          'Mais de 1.700 perguntas novas em sete temas: Mitologia, Novelas e TV brasileira, Carros e motos, Marcas e empresas, Livros e arte, Anos 80, 90 e 2000 e Festas e tradições',
+          'Mais de 400 perguntas novas de séries e de filmes',
+        ],
+      },
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Os assuntos agora se revezam: um só volta depois que os outros ligados também saíram, e nenhum aparece mais só porque tem mais perguntas',
+          'Em Filmes, séries, desenhos e animes sai a mesma quantidade de filme, série, desenho, herói e anime',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-24h',
     titulo: 'Chegou o modo Equipes',
     secoes: [

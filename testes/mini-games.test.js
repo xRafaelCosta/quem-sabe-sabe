@@ -29,6 +29,7 @@ function comMini(marca, nomes = ['a', 'b', 'c', 'd'], rodadas = [{ tipo: 'multip
   p.configurar('a', { rodadas, tempo: 'normal', categorias: TEMAS_BANCO });
   assert.ok(p.iniciar('a').ok);
   for (const r of p.rodadas) for (const q of r.perguntas) for (const m of [...MINI_MULTIPLA, 'ouro']) delete q[m];
+  for (const r of p.rodadas) delete r.relampagoDepois;
   if (pontos) for (const [n, v] of Object.entries(pontos)) p.jogador(n).pontos = v;
   if (marca) p.rodadas[0].perguntas[0][marca] = true;
   p.avancar();

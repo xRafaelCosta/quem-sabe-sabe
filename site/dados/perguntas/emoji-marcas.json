@@ -1,0 +1,6 @@
+[
+ {"id": "em-marcas-001", "tipo": "emoji", "categoria": "marcas", "dificuldade": "facil", "emojis": "☕🧜💚", "dica": "Lugar", "resposta": "Starbucks", "aceitas": []},
+ {"id": "em-marcas-002", "tipo": "emoji", "categoria": "marcas", "dificuldade": "media", "emojis": "🍔👑🔥", "dica": "Lugar", "resposta": "Burger King", "aceitas": ["BK"]},
+ {"id": "em-marcas-003", "tipo": "emoji", "categoria": "marcas", "dificuldade": "media", "emojis": "🍕🎲🛵", "dica": "Lugar", "resposta": "Domino's", "aceitas": ["Dominos", "Domino's Pizza"]},
+ {"id": "em-marcas-004", "tipo": "emoji", "categoria": "marcas", "dificuldade": "media", "emojis": "🐓🍗👴", "dica": "Lugar", "resposta": "KFC", "aceitas": []}
+]

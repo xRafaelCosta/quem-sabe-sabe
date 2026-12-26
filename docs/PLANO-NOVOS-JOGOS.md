@@ -250,3 +250,39 @@ liberou publicar assim que terminasse. Regra completa em `docs/ESPECIFICACAO.md`
 - Ajustados junto, no Individual também: Code BOOM na TV (o relógio cobria o título e os chutes não cabiam com muita gente) e
   a mensagem do Cassino no celular de quem abriu quando ninguém topa.
 - **Jogo novo daqui para a frente**: ponto só entra por `somar` e se consulta por `saldo`; quem pode ser alvo sai de `contra`.
+
+## 17. Mais de 2.000 perguntas da Bíblia e reforço em sete temas
+
+Pedido pelo Rafa em 26/12/2026: "Coloca mais perguntas umas 2000" (Bíblia, além das 511 que já havia) e "Veja outros temas
+com poucas perguntas e aumente também". No mesmo dia: "Verifique filmes e séries e equilibre os temas internos pra não ficar
+muita pergunta de anime por exemplo". O banco foi de 18.055 para 22.348 perguntas, com 4.293 novas. Aprovado por ele em 26/12 às 13h40 (cartão).
+
+| tema | quantidade |
+|---|---|
+| Bíblia | 511 para 2.593 |
+| Mitologia | 146 para 411 |
+| Novelas e TV brasileira | 164 para 441 |
+| Carros e motos | 151 para 414 |
+| Marcas e empresas | 136 para 371 |
+| Livros e arte | 133 para 364 |
+| Anos 80, 90 e 2000 | 145 para 374 |
+| Festas e tradições | 128 para 346 |
+
+Rodadas seguidas do mesmo jogo, com 6 pessoas na mesma TV, antes de alguma pergunta voltar: Três Pistas 152 para 197,
+Balão-Bomba 85 para 96, Pensou Igual 83 para 89, Emojinário 101 para 120, Rabisco 105 para 123, Antes ou Depois 31 para 36.
+
+- Decidido por ele (cartão de 26/12): com todos os temas ligados, a Bíblia continua saindo em cerca de uma a cada 25. Para
+  isso o sorteio passou a dividir por igual entre os assuntos (`sortearPorAssunto`, ver `docs/ESPECIFICACAO.md`, "Conteúdo").
+- "Filmes, séries, desenhos e animes": cada pergunta ganhou o assunto certo. Eram 616 de desenho, 525 de anime, 411 de filme,
+  366 de heróis e ficção e 179 de série. Entraram 284 de série e 157 de filme (463 e 568), mais 32 Emojinários de anime
+  e 20 de herói, e 214 que eram de outros temas (novelas, livros, jogos) foram para o tema certo.
+- Decidido por ele em 26/12, por escrito (vale sobre o cartão, em que tinha marcado "Metade dos outros"): "Na verdade é pra
+  sair igual, o que não quero é que fique muitas perguntas de um tipo só". Os assuntos se revezam: em cada 10 perguntas do
+  tema saem 2 de filme, 2 de série, 2 de desenho, 2 de herói e 2 de anime. Antes, o anime era quase uma em cada quatro.
+- Definido por nós, avisado ao Rafa: em Esportes, fitness fica com um terço (sem isso, seria metade do tema).
+- Definido por nós, avisado ao Rafa: a quantidade nos sete temas (cerca de 200 ou mais em cada um).
+- Cada pergunta da Bíblia foi conferida com a passagem em três traduções. Na múltipla escolha, a passagem aparece na tela
+  depois da resposta ("Está em Gênesis 24.").
+- Voz: "1 Samuel" se fala "Primeiro Samuel", "1 Coríntios" se fala "Primeira Coríntios" e "João 3:16" se fala "João 3, 16"
+  (`textoFalado` em `core/leitura.js`, vale para a gravação e para a voz do sistema). Na tela, continua como se escreve.
+- Fontes e programas de montagem ficam na pasta do projeto (`mais-perguntas-3`). Depois de gravar a voz, a ordem não muda.

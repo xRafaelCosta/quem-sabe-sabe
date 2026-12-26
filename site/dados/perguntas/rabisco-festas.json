@@ -1,0 +1,12 @@
+[
+ {"id": "rb-festas-001", "tipo": "rabisco", "categoria": "festas", "dificuldade": "facil", "palavra": "Coelho da Páscoa", "aceitas": ["Coelhinho da Páscoa"]},
+ {"id": "rb-festas-002", "tipo": "rabisco", "categoria": "festas", "dificuldade": "facil", "palavra": "Bandeirinhas", "aceitas": ["Bandeirinha"]},
+ {"id": "rb-festas-003", "tipo": "rabisco", "categoria": "festas", "dificuldade": "media", "palavra": "Pau de sebo", "aceitas": []},
+ {"id": "rb-festas-004", "tipo": "rabisco", "categoria": "festas", "dificuldade": "media", "palavra": "Trenó", "aceitas": []},
+ {"id": "rb-festas-005", "tipo": "rabisco", "categoria": "festas", "dificuldade": "media", "palavra": "Presépio", "aceitas": []},
+ {"id": "rb-festas-006", "tipo": "rabisco", "categoria": "festas", "dificuldade": "media", "palavra": "Noiva", "aceitas": []},
+ {"id": "rb-festas-007", "tipo": "rabisco", "categoria": "festas", "dificuldade": "media", "palavra": "Pescaria", "aceitas": []},
+ {"id": "rb-festas-008", "tipo": "rabisco", "categoria": "festas", "dificuldade": "media", "palavra": "Boca do palhaço", "aceitas": []},
+ {"id": "rb-festas-009", "tipo": "rabisco", "categoria": "festas", "dificuldade": "media", "palavra": "Quadrilha", "aceitas": []},
+ {"id": "rb-festas-010", "tipo": "rabisco", "categoria": "festas", "dificuldade": "media", "palavra": "Pinhata", "aceitas": []}
+]

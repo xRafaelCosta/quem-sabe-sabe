@@ -7,7 +7,7 @@
 import { html, render, useState, useEffect, useLayoutEffect, useRef } from '../../vendor/preact-htm.js';
 import { Partida, MAX_JOGADORES } from '../core/partida.js';
 import { vistaCelular, creditoFoto } from '../core/vista.js';
-import { RODADAS, CATEGORIAS, TEMAS as TEMAS_TV } from '../core/conteudo.js';
+import { RODADAS, nomeDoTema, TEMAS as TEMAS_TV, FEMININOS_EMOJI } from '../core/conteudo.js';
 import { PACOTES, FATORES_TEMPO, FASES_VOTO_DUELO } from '../core/config.js';
 import { PONTOS } from '../core/pontuacao.js';
 import { formatarNumero, numeroDaPergunta, textoValor } from '../core/leitura.js';
@@ -424,8 +424,7 @@ function separarEmojis(s) {
   return s.match(/\p{Extended_Pictographic}\uFE0F?/gu) ?? [s];
 }
 
-const FEMININOS = new Set(['Série', 'Novela', 'Música', 'Expressão', 'Comida']);
-const artigoTipo = (t) => (FEMININOS.has(t) ? 'uma' : 'um');
+const artigoTipo = (t) => (FEMININOS_EMOJI.has(t) ? 'uma' : 'um');
 
 /** Emojinário: os emojis grandes; a dica entra no meio do tempo e a resposta na revelação. */
 function Emojinario({ q, revelado }) {
@@ -1552,7 +1551,7 @@ function PensouIgual({ q, revelado }) {
 function TelaApostas() {
   const q = partida.pergunta;
   // o tema aparece antes de apostar: ajuda a decidir quanto arriscar
-  const tema = CATEGORIAS[q.categoria] ?? null;
+  const tema = nomeDoTema(q);
   const b = partida.modo === 'berlinda' && partida.sorteado ? partida.jogador(partida.sorteado) : null;
   const ids = porEquipe(partida.apostadores());
   const tam = ids.length <= 4 ? 150 : ids.length <= 8 ? 118 : ids.length <= 12 ? 90 : 72;
@@ -1618,7 +1617,7 @@ function TelaCassino() {
   const C = partida.cassino;
   const q = partida.pergunta;
   const fase = partida.fase;
-  const tema = CATEGORIAS[q.categoria] ?? null;
+  const tema = nomeDoTema(q);
   const rc = fase === 'revelando' ? partida.resultado?.cassino : null;
   const revelado = Boolean(rc) && roteiro.cena.detalhe;
   const ids = porEquipe(C.ids);
@@ -1922,7 +1921,7 @@ function TelaPergunta() {
   return html`<div class=${`tela-pergunta tipo-${q.tipo} ${q.imagem ? 'com-foto' : ''} ${q.cena ? 'com-cena' : ''} ${soImagem ? 'so-imagem' : ''} ${revelado ? 'revelado' : ''}`}>
     <div class="pergunta-cabecalho">
       ${partida.desempate ? html`<span class="chip ouro">Desempate</span>${partida.equipes ? html`<${PlacarAoVivo} />` : html`<${Duelo} />`}` : ''}
-      ${CATEGORIAS[q.categoria] && !semCategoria ? html`<span class="chip">${CATEGORIAS[q.categoria]}</span>` : ''}
+      ${nomeDoTema(q) && !semCategoria ? html`<span class="chip">${nomeDoTema(q)}</span>` : ''}
       ${partida.cassino && partida.modo === 'cassino' ? html`<span class="chip ouro">🪙 Pote ${pontos(partida.poteCassino())}</span>` : ''}
       ${partida.desempate ? '' : partida.modo === 'times' ? html`<${PlacarTimes} revelado=${revelado} />` : html`<${PlacarAoVivo} />`}
     </div>

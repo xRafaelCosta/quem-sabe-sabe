@@ -204,7 +204,7 @@ No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game
 
 ## 6. Conteúdo
 
-- **Banco pronto** com ~**3.000 perguntas**, público **adulto**, pt-BR, conferidas
+- **Banco pronto** com mais de **21.000 perguntas**, público **adulto**, pt-BR, conferidas
   (conferência cruzada das respostas). Cresce em lotes quando o Rafael pedir.
 - **18 temas** para escolher (11 em 18/12/2026, juntando os parecidos, e mais 7 em 24/12/2026): Conhecimentos gerais;
   Brasil, mundo e história (com folclore); Filmes, séries, desenhos e animes (cultura pop,
@@ -216,6 +216,18 @@ No máximo metade das perguntas de uma rodada de Múltipla escolha tem mini-game
 - Nos Ajustes da partida, **Desmarcar todos** limpa os temas só na tela do celular: a partida continua com todos até o
   primeiro toque, que deixa só o tema tocado. Fechar sem tocar em nenhum não muda nada.
 - Cada pergunta tem tipo, categoria, dificuldade, resposta e, quando cabe, sinônimos.
+- **Sorteio por assunto** (escolha do Rafa em 26/12/2026): entre os temas ligados, o jogo sorteia primeiro o assunto (a
+  categoria do banco), depois a dificuldade e então a pergunta. Os assuntos se revezam: um só volta depois que todos os
+  outros ligados também saíram, na partida inteira. Assim a Bíblia, com milhares
+  de perguntas, sai em cerca de uma a cada 25 quando todos os temas estão ligados, e em todas quando só ela está. Se o
+  assunto sorteado não tem pergunta naquele jogo, vale uma de conhecimentos gerais; se nem essa houver, um assunto que
+  tenha. Código: `sortearPorAssunto` em `core/selecao.js`. No Antes ou Depois também há revezamento,
+  entre as linhas do tempo que ainda não apareceram. O Jogo da Memória tem sorteio próprio.
+- **Assuntos dentro de um tema** (pedido do Rafa em 26/12/2026): "Filmes, séries, desenhos e animes" divide o sorteio entre
+  filmes, séries, desenhos, heróis e ficção, e anime, todos iguais: em 10 perguntas, 2 de cada. O mesmo vale para os outros
+  temas que juntam vários assuntos (Brasil, mundo e história; Ciência e tecnologia; Conhecimentos gerais). Em Esportes,
+  fitness fica com um terço, porque sem isso seria metade do tema (`PESO_DO_ASSUNTO` em `core/conteudo.js`). A pergunta que não é do assunto do seu arquivo
+  leva o campo `assunto`, e o nome do tema na tela segue esse campo (`nomeDoTema`).
 
 ## 7. Apresentador — Zé Holofote
 

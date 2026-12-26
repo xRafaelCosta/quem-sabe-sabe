@@ -4,7 +4,7 @@ import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
-  TIPOS_BANCO, CATEGORIAS, DIFICULDADES, TEMAS_PISTAS, LIMITES, PREFIXO_ID, TEMAS_EMOJI, INICIO_PROVAVEL, MAPAS, ESTILOS_FOTO,
+  TIPOS_BANCO, CATEGORIAS, ehAssunto, DIFICULDADES, TEMAS_PISTAS, LIMITES, PREFIXO_ID, TEMAS_EMOJI, INICIO_PROVAVEL, MAPAS, ESTILOS_FOTO,
 } from '../site/js/core/conteudo.js';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -264,6 +264,7 @@ for (const arq of arquivos) {
     idsVistos.add(q.id);
     if (q.tipo !== tipo) erros.push(`${onde}: tipo "${q.tipo}" diferente do arquivo`);
     if (q.categoria !== categoria) erros.push(`${onde}: categoria "${q.categoria}" diferente do arquivo`);
+    if (q.assunto != null && !ehAssunto(q.assunto)) erros.push(`${onde}: assunto "${q.assunto}" não existe`);
     if (!DIFICULDADES.includes(q.dificuldade)) erros.push(`${onde}: dificuldade inválida`);
     validadores[tipo](q, onde);
     const chave = `${tipo}`;

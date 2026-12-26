@@ -15,5 +15,20 @@
  {"id": "tp-festas-014", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Personagem", "pistas": ["Coroa", "Barrigão", "Chave da cidade"], "resposta": "Rei Momo", "aceitas": []},
  {"id": "tp-festas-015", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Profissão", "pistas": ["Fones", "Mistura músicas", "Festa"], "resposta": "DJ", "aceitas": []},
  {"id": "tp-festas-016", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Profissão", "pistas": ["Bandeja", "Festa", "Serve bebidas"], "resposta": "Garçom", "aceitas": ["garconete"]},
- {"id": "tp-festas-017", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Peneira de presentes", "Bebê a caminho", "Fraldas"], "resposta": "Chá de bebê", "aceitas": ["cha de fraldas"]}
+ {"id": "tp-festas-017", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Peneira de presentes", "Bebê a caminho", "Fraldas"], "resposta": "Chá de bebê", "aceitas": ["cha de fraldas"]},
+ {"id": "tp-festas-018", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Comida", "pistas": ["Gengibre", "Caneca", "Bebida de São João"], "resposta": "Quentão", "aceitas": []},
+ {"id": "tp-festas-019", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Personagem", "pistas": ["Orelhas", "Cesta", "Chocolate"], "resposta": "Coelho da Páscoa", "aceitas": ["Coelhinho da Páscoa"]},
+ {"id": "tp-festas-020", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Manjedoura", "Reis", "Belém"], "resposta": "Presépio", "aceitas": []},
+ {"id": "tp-festas-021", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Sapucaí", "Fantasia", "Enredo"], "resposta": "Escola de samba", "aceitas": []},
+ {"id": "tp-festas-022", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Caminhão", "Som alto", "Salvador"], "resposta": "Trio elétrico", "aceitas": []},
+ {"id": "tp-festas-023", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Pavio", "Bolo", "Assoprar"], "resposta": "Vela de aniversário", "aceitas": ["Vela", "Velinha"]},
+ {"id": "tp-festas-024", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Borracha", "Ar", "Festa infantil"], "resposta": "Balão", "aceitas": ["Bexiga", "Balão de festa"]},
+ {"id": "tp-festas-025", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Pavio", "Barulho", "Céu colorido"], "resposta": "Fogos de artifício", "aceitas": ["Fogos"]},
+ {"id": "tp-festas-026", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Dedo anelar", "Ouro", "Casamento"], "resposta": "Aliança", "aceitas": []},
+ {"id": "tp-festas-027", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Quinze anos", "Vestido", "Valsa"], "resposta": "Festa de debutante", "aceitas": ["Debutante", "Festa de 15 anos", "Quinze anos"]},
+ {"id": "tp-festas-028", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Cartela", "Números", "Gritar o nome dele"], "resposta": "Bingo", "aceitas": []},
+ {"id": "tp-festas-029", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Chapéu de palha", "Pares", "Anarriê"], "resposta": "Quadrilha", "aceitas": ["Quadrilha junina"]},
+ {"id": "tp-festas-030", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Rosto coberto", "Veneza", "Elástico"], "resposta": "Máscara", "aceitas": ["Máscara de Carnaval"]},
+ {"id": "tp-festas-031", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Pessoa", "pistas": ["Beca", "Discurso", "Turma"], "resposta": "Formando", "aceitas": ["Formanda"]},
+ {"id": "tp-festas-032", "tipo": "pistas", "categoria": "festas", "dificuldade": "media", "tema": "Coisa", "pistas": ["Chapéu", "Doces", "Porta dos vizinhos"], "resposta": "Doces ou travessuras", "aceitas": ["Gostosuras ou travessuras"]}
 ]

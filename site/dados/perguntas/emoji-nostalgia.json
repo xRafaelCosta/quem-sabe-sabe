@@ -1,3 +1,8 @@
 [
- {"id": "em-nostalgia-001", "tipo": "emoji", "categoria": "nostalgia", "dificuldade": "media", "emojis": "⚔️🐱⚡", "dica": "Desenho", "resposta": "Thundercats", "aceitas": []}
+ {"id": "em-nostalgia-001", "tipo": "emoji", "categoria": "nostalgia", "dificuldade": "media", "emojis": "⚔️🐱⚡", "dica": "Desenho", "resposta": "Thundercats", "aceitas": []},
+ {"id": "em-nostalgia-002", "tipo": "emoji", "categoria": "nostalgia", "dificuldade": "media", "emojis": "👽📞🏠", "dica": "Filme", "resposta": "E.T.", "aceitas": ["ET", "E.T. - O Extraterrestre"]},
+ {"id": "em-nostalgia-003", "tipo": "emoji", "categoria": "nostalgia", "dificuldade": "media", "emojis": "❤️🔨🐝", "dica": "Série", "resposta": "Chapolin", "aceitas": ["Chapolin Colorado"]},
+ {"id": "em-nostalgia-004", "tipo": "emoji", "categoria": "nostalgia", "dificuldade": "media", "emojis": "🐍📱🎮", "dica": "Jogo", "resposta": "Snake", "aceitas": ["Jogo da cobrinha", "Cobrinha"]},
+ {"id": "em-nostalgia-005", "tipo": "emoji", "categoria": "nostalgia", "dificuldade": "media", "emojis": "🐻🌈❤️", "dica": "Desenho", "resposta": "Ursinhos Carinhosos", "aceitas": []},
+ {"id": "em-nostalgia-006", "tipo": "emoji", "categoria": "nostalgia", "dificuldade": "media", "emojis": "🐢🐢🍕", "dica": "Desenho", "resposta": "Tartarugas Ninja", "aceitas": ["As Tartarugas Ninja"]}
 ]

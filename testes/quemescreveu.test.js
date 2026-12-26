@@ -540,6 +540,7 @@ test('quem escreveu: o espelho do computador não leva respostas escondidas, aut
   const ler = () => desempacotar(JSON.parse(JSON.stringify(retratoPartida(p))));
   p.abrirQE(1000);
   p.responderQE('a', 'segredo-do-a');
+  const textoDe = (id) => (id === 'a' ? 'segredo-do-a' : `resp-${id}`);
   let r = ler();
   assert.ok(!JSON.stringify(r).includes('segredo-do-a'), 'a resposta escrita não vai antes da votação');
   assert.deepEqual(r.qe.respostas, { a: true });
@@ -547,9 +548,9 @@ test('quem escreveu: o espelho do computador não leva respostas escondidas, aut
   p.abrirQE(3000);
   const autor = autorAtual(p);
   r = ler();
-  assert.equal(r.qe.itens[0].texto, `resp-${autor}`, 'a resposta da vez vai (a TV mostra)');
+  assert.equal(r.qe.itens[0].texto, textoDe(autor), 'a resposta da vez vai (a TV mostra)');
   assert.ok(r.qe.itens.slice(1).every((i) => i.texto === ''), 'as respostas seguintes ficam de fora');
-  assert.ok(!JSON.stringify(r).includes(`resp-${p.qe.autores[1]}`));
+  assert.ok(!JSON.stringify(r).includes(textoDe(p.qe.autores[1])));
   assert.deepEqual(r.qe.autores, [], 'o autor não vai');
   votantes(p).forEach((id) => p.responderQE(id, autor));
   r = ler();

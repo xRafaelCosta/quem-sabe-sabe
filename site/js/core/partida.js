@@ -52,7 +52,7 @@ import {
   TEMPO_CAMPAINHA, TEMPO_VEZ_CAMPAINHA, TEMPO_ROUBO, TEMPO_VOTO_DUELO, FASES_VOTO_DUELO, TEMPO_RELAMPAGO, PASSO_SUMINDO, TEMPO_CORINGA, TEMPO_CODIGO_BOOM, TEMPO_CHUTE_BOOM, DICA_EMOJI, CHANCES_EMOJI,
   TEMPO_VOTO_LOROTA, DICA_RABISCO, FATORES_TEMPO, TEMPO_IMAGEM,
 } from './config.js';
-import { montarRodadas, perguntaDesempate, prepararPergunta, MAX_PERGUNTAS_X1, MAX_SEM_PONTO_X1 } from './selecao.js';
+import { assuntosDe, montarRodadas, perguntaDesempate, prepararPergunta, sortearPorAssunto, MAX_PERGUNTAS_X1, MAX_SEM_PONTO_X1 } from './selecao.js';
 import { confereTexto, confereFrase, lerNumero, ordemCerta, agruparRespostas } from './respostas.js';
 import {
   PONTOS, pontosVelocidade, bonusSequencia, pontosPistas, pontosVF, pontosEstimativa, erroRelativo,
@@ -60,7 +60,7 @@ import {
   pontosEmoji, resultadoFuja, maisVotados, pontosRabisco,
 } from './pontuacao.js';
 import { embaralhar, sortear } from './aleatorio.js';
-import { LIMITES, TEMAS, temaDe } from './conteudo.js';
+import { LIMITES, TEMAS, temaDaPergunta } from './conteudo.js';
 import { distanciaKm, pontosLocal, dentroDoMapa } from './mapa.js';
 import { aplicarAcao } from '../comum/rabisco.js';
 import { codigoValido, coresDoChute, codigoAleatorio } from './codeboom.js';
@@ -717,10 +717,10 @@ export class Partida {
     const categorias = new Set(this.config.categorias);
     const usadas = new Set([...this.usadas, ...this.historico]);
     const livres = this.banco.filter((q) => q.tipo === 'rabisco' && q.id !== this.pergunta.id && !usadas.has(q.id));
-    const daqui = livres.filter((q) => categorias.has(temaDe(q.categoria)));
+    const daqui = livres.filter((q) => categorias.has(temaDaPergunta(q)));
     const pool = daqui.length ? daqui : livres;
     if (!pool.length) return { ok: false, erro: 'sem-palavras' };
-    const nova = pool[Math.floor(this.rng() * pool.length)];
+    const nova = sortearPorAssunto(pool, assuntosDe(this.banco, categorias), this.rng);
     this.pergunta = nova;
     if (!this.usadas.includes(nova.id)) this.usadas.push(nova.id);
     R.trocou = true;
@@ -1786,7 +1786,7 @@ export class Partida {
   perguntasDoTema(tema) {
     const usadas = new Set(this.usadas);
     for (const r of this.rodadas) for (const q of r.perguntas) if (q.id) usadas.add(q.id);
-    const todas = this.banco.filter((q) => q.tipo === 'multipla' && temaDe(q.categoria) === tema && !usadas.has(q.id));
+    const todas = this.banco.filter((q) => q.tipo === 'multipla' && temaDaPergunta(q) === tema && !usadas.has(q.id));
     const novas = todas.filter((q) => !this.historico.has(q.id));
     return novas.length ? novas : todas;
   }
@@ -1823,7 +1823,7 @@ export class Partida {
     c.escolhido = tema;
     const pool = this.perguntasDoTema(tema);
     if (pool.length) {
-      const q = prepararPergunta(pool[Math.floor(this.rng() * pool.length)], this.rng);
+      const q = prepararPergunta(sortearPorAssunto(pool, assuntosDe(pool), this.rng), this.rng);
       this.usadas.push(q.id);
       this.rodada.perguntas[this.perguntaIdx] = { ...q, coringa: true, coringaDe: { quem: c.quem, tema } };
     } else {

@@ -136,6 +136,7 @@
   "id": "or-nerd-008",
   "tipo": "ordenar",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
   "itens": [
@@ -155,6 +156,7 @@
   "id": "or-nerd-009",
   "tipo": "ordenar",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
   "itens": [
@@ -174,6 +176,7 @@
   "id": "or-nerd-010",
   "tipo": "ordenar",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "media",
   "enunciado": "Do mais antigo para o mais recente, pelo lançamento.",
   "itens": [
@@ -193,6 +196,7 @@
   "id": "or-nerd-011",
   "tipo": "ordenar",
   "categoria": "nerd",
+  "assunto": "anime",
   "dificuldade": "dificil",
   "enunciado": "Do mais antigo para o mais recente, pelo início do mangá.",
   "itens": [
@@ -212,6 +216,7 @@
   "id": "or-nerd-012",
   "tipo": "ordenar",
   "categoria": "nerd",
+  "assunto": "artes",
   "dificuldade": "dificil",
   "enunciado": "Do mais antigo para o mais recente, pela publicação do livro.",
   "itens": [
@@ -231,6 +236,7 @@
   "id": "or-nerd-013",
   "tipo": "ordenar",
   "categoria": "nerd",
+  "assunto": "artes",
   "dificuldade": "dificil",
   "enunciado": "Do mais antigo para o mais recente, pela publicação do livro.",
   "itens": [
@@ -250,6 +256,7 @@
   "id": "or-nerd-014",
   "tipo": "ordenar",
   "categoria": "nerd",
+  "assunto": "series",
   "dificuldade": "dificil",
   "enunciado": "Da série mais antiga para a mais nova, pela estreia.",
   "itens": [
@@ -269,6 +276,7 @@
   "id": "or-nerd-015",
   "tipo": "ordenar",
   "categoria": "nerd",
+  "assunto": "anime",
   "dificuldade": "dificil",
   "enunciado": "Do mais antigo para o mais recente, pela estreia do anime.",
   "itens": [
@@ -440,6 +448,7 @@
   "id": "or-nerd-024",
   "tipo": "ordenar",
   "categoria": "nerd",
+  "assunto": "filmes",
   "dificuldade": "dificil",
   "enunciado": "Do filme do 007 mais antigo para o mais recente.",
   "itens": [

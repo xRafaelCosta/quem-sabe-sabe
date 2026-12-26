@@ -1,0 +1,12 @@
+[
+ {"id": "rb-nostalgia-001", "tipo": "rabisco", "categoria": "nostalgia", "dificuldade": "facil", "palavra": "Cubo mágico", "aceitas": []},
+ {"id": "rb-nostalgia-002", "tipo": "rabisco", "categoria": "nostalgia", "dificuldade": "media", "palavra": "Disquete", "aceitas": []},
+ {"id": "rb-nostalgia-003", "tipo": "rabisco", "categoria": "nostalgia", "dificuldade": "media", "palavra": "Orelhão", "aceitas": []},
+ {"id": "rb-nostalgia-004", "tipo": "rabisco", "categoria": "nostalgia", "dificuldade": "media", "palavra": "Walkman", "aceitas": []},
+ {"id": "rb-nostalgia-005", "tipo": "rabisco", "categoria": "nostalgia", "dificuldade": "media", "palavra": "Game Boy", "aceitas": []},
+ {"id": "rb-nostalgia-006", "tipo": "rabisco", "categoria": "nostalgia", "dificuldade": "media", "palavra": "Bambolê", "aceitas": []},
+ {"id": "rb-nostalgia-007", "tipo": "rabisco", "categoria": "nostalgia", "dificuldade": "media", "palavra": "Amarelinha", "aceitas": []},
+ {"id": "rb-nostalgia-008", "tipo": "rabisco", "categoria": "nostalgia", "dificuldade": "media", "palavra": "Vitrola", "aceitas": ["Toca-discos"]},
+ {"id": "rb-nostalgia-009", "tipo": "rabisco", "categoria": "nostalgia", "dificuldade": "media", "palavra": "Pac-Man", "aceitas": ["Come-come"]},
+ {"id": "rb-nostalgia-010", "tipo": "rabisco", "categoria": "nostalgia", "dificuldade": "media", "palavra": "Bozo", "aceitas": ["Palhaço Bozo"]}
+]

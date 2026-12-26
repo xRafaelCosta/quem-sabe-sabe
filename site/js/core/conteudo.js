@@ -113,7 +113,24 @@ export const TEMA_DA_CATEGORIA = {
   'festas': 'festas',
 };
 
-export const temaDe = (categoria) => TEMA_DA_CATEGORIA[categoria] ?? categoria;
+/**
+ * Assuntos de "Filmes, séries, desenhos e animes". As categorias antigas misturavam tudo, então
+ * a pergunta que foge do padrão da categoria dela diz o assunto certo no campo `assunto`
+ * (que também pode ser qualquer outra categoria: os Beatles de cultura-pop são "musica").
+ */
+const TEMA_DO_ASSUNTO = { filmes: 'telas', series: 'telas', desenhos: 'telas', herois: 'telas' };
+const ASSUNTO_DA_CATEGORIA = { 'cultura-pop': 'filmes', infantil: 'desenhos', nerd: 'herois' };
+
+/** Todo assunto sai igual. A exceção é fitness, que sem isso seria metade do tema Esportes. */
+export const PESO_DO_ASSUNTO = { fitness: 0.5 };
+
+export const temaDe = (categoria) => TEMA_DO_ASSUNTO[categoria] ?? TEMA_DA_CATEGORIA[categoria] ?? categoria;
+export const assuntoDe = (q) => q.assunto ?? ASSUNTO_DA_CATEGORIA[q.categoria] ?? q.categoria;
+export const ehAssunto = (a) => a in TEMA_DO_ASSUNTO || a in TEMA_DA_CATEGORIA;
+
+/** Tema da pergunta (a chave de TEMAS) e o nome que aparece na tela. */
+export const temaDaPergunta = (q) => temaDe(assuntoDe(q));
+export const nomeDoTema = (q) => TEMAS[temaDaPergunta(q)] ?? null;
 
 /** Categorias válidas no banco, com o nome do tema que aparece na tela. */
 export const CATEGORIAS = Object.fromEntries(Object.entries(TEMA_DA_CATEGORIA).map(([c, t]) => [c, TEMAS[t]]));
@@ -127,9 +144,10 @@ export const TEMAS_PISTAS = [
 ];
 
 /** Emojinário: o que a charada é (aparece como dica depois de alguns segundos). */
+export const FEMININOS_EMOJI = new Set(['Série', 'Novela', 'Música', 'Expressão', 'Comida', 'História bíblica']);
 export const TEMAS_EMOJI = [
   'Filme', 'Série', 'Desenho', 'Novela', 'Música', 'Ditado', 'Expressão',
-  'Lugar', 'Personagem', 'Jogo', 'Livro', 'Comida',
+  'Lugar', 'Personagem', 'Jogo', 'Livro', 'Comida', 'História bíblica',
 ];
 
 /** Quem é Mais Provável?: toda pergunta começa assim. */

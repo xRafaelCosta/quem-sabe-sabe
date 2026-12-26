@@ -54,6 +54,7 @@ function respostaErrada(q) {
 function semMiniGame(p) {
   const marcas = [...MINI_MULTIPLA, 'ouro'];
   for (const r of p.rodadas) for (const q of r.perguntas) for (const m of marcas) delete q[m];
+  for (const r of p.rodadas) delete r.relampagoDepois;
   if (p.pergunta) for (const m of marcas) delete p.pergunta[m];
   p.mini = null;
 }
@@ -239,6 +240,7 @@ test('V ou F: acertos seguidos multiplicam e não há ranking entre afirmações
   p.entrar('a', 'A');
   p.configurar('a', { rodadas: [{ tipo: 'vf', perguntas: 6 }], tempo: 'normal', categorias: ['gerais'] });
   p.iniciar('a');
+  semMiniGame(p);
   p.avancar();
   const ganhos = [];
   let t = 0;

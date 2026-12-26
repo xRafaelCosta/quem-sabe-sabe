@@ -1,0 +1,13 @@
+[
+ {"id": "rb-artes-001", "tipo": "rabisco", "categoria": "artes", "dificuldade": "facil", "palavra": "Mona Lisa", "aceitas": []},
+ {"id": "rb-artes-002", "tipo": "rabisco", "categoria": "artes", "dificuldade": "media", "palavra": "Paleta de tintas", "aceitas": ["Paleta"]},
+ {"id": "rb-artes-003", "tipo": "rabisco", "categoria": "artes", "dificuldade": "media", "palavra": "O Grito", "aceitas": []},
+ {"id": "rb-artes-004", "tipo": "rabisco", "categoria": "artes", "dificuldade": "media", "palavra": "Estátua", "aceitas": []},
+ {"id": "rb-artes-005", "tipo": "rabisco", "categoria": "artes", "dificuldade": "media", "palavra": "Girassóis", "aceitas": ["Girassol"]},
+ {"id": "rb-artes-006", "tipo": "rabisco", "categoria": "artes", "dificuldade": "media", "palavra": "Dom Quixote", "aceitas": []},
+ {"id": "rb-artes-007", "tipo": "rabisco", "categoria": "artes", "dificuldade": "media", "palavra": "Museu", "aceitas": []},
+ {"id": "rb-artes-008", "tipo": "rabisco", "categoria": "artes", "dificuldade": "media", "palavra": "Poeta", "aceitas": []},
+ {"id": "rb-artes-009", "tipo": "rabisco", "categoria": "artes", "dificuldade": "media", "palavra": "Pinóquio", "aceitas": []},
+ {"id": "rb-artes-010", "tipo": "rabisco", "categoria": "artes", "dificuldade": "media", "palavra": "Abaporu", "aceitas": []},
+ {"id": "rb-artes-011", "tipo": "rabisco", "categoria": "artes", "dificuldade": "dificil", "palavra": "Moinho de vento", "aceitas": ["Moinho"]}
+]

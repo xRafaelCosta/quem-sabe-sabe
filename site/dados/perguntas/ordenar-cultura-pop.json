@@ -41,6 +41,7 @@
   "id": "or-cultura-pop-003",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "enunciado": "Da série que estreou há mais tempo para a mais recente.",
   "itens": [
@@ -60,6 +61,7 @@
   "id": "or-cultura-pop-004",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "jogos",
   "dificuldade": "media",
   "enunciado": "Do jogo mais antigo para o mais recente.",
   "itens": [
@@ -79,6 +81,7 @@
   "id": "or-cultura-pop-005",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "media",
   "enunciado": "Da animação da Disney mais antiga para a mais recente.",
   "itens": [
@@ -98,6 +101,7 @@
   "id": "or-cultura-pop-006",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "media",
   "enunciado": "Do filme mais antigo para o mais recente.",
   "itens": [
@@ -117,6 +121,7 @@
   "id": "or-cultura-pop-007",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "media",
   "enunciado": "Do personagem criado há mais tempo para o mais recente.",
   "itens": [
@@ -136,6 +141,7 @@
   "id": "or-cultura-pop-008",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "enunciado": "Da novela mais antiga para a mais recente.",
   "itens": [
@@ -193,6 +199,7 @@
   "id": "or-cultura-pop-011",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "media",
   "enunciado": "Do filme da Pixar mais antigo para o mais recente.",
   "itens": [
@@ -212,6 +219,7 @@
   "id": "or-cultura-pop-012",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "media",
   "enunciado": "Do filme mais antigo para o mais recente da saga Star Wars, por lançamento.",
   "itens": [
@@ -231,6 +239,7 @@
   "id": "or-cultura-pop-013",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "herois",
   "dificuldade": "dificil",
   "enunciado": "Do livro de Harry Potter mais antigo para o mais recente.",
   "itens": [
@@ -250,6 +259,7 @@
   "id": "or-cultura-pop-014",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "dificil",
   "enunciado": "Do mais antigo para o mais recente na TV brasileira.",
   "itens": [
@@ -269,6 +279,7 @@
   "id": "or-cultura-pop-015",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "dificil",
   "enunciado": "Do parque da Disney mais antigo para o mais recente.",
   "itens": [
@@ -383,6 +394,7 @@
   "id": "or-cultura-pop-021",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "enunciado": "Da série mais antiga para a mais recente, pela estreia.",
   "itens": [
@@ -402,6 +414,7 @@
   "id": "or-cultura-pop-022",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "enunciado": "Da série mais antiga para a mais recente, pela estreia.",
   "itens": [
@@ -421,6 +434,7 @@
   "id": "or-cultura-pop-023",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "series",
   "dificuldade": "media",
   "enunciado": "Da série mais antiga para a mais recente, pela estreia.",
   "itens": [
@@ -459,6 +473,7 @@
   "id": "or-cultura-pop-025",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "enunciado": "Do programa de TV mais antigo para o mais recente.",
   "itens": [
@@ -478,6 +493,7 @@
   "id": "or-cultura-pop-026",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "enunciado": "Da novela mais antiga para a mais recente.",
   "itens": [
@@ -497,6 +513,7 @@
   "id": "or-cultura-pop-027",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "novelas",
   "dificuldade": "media",
   "enunciado": "Da novela mais antiga para a mais recente.",
   "itens": [
@@ -554,6 +571,7 @@
   "id": "or-cultura-pop-030",
   "tipo": "ordenar",
   "categoria": "cultura-pop",
+  "assunto": "desenhos",
   "dificuldade": "media",
   "enunciado": "Do filme mais antigo para o mais novo.",
   "itens": [
@@ -587,5 +605,19 @@
    "2007",
    "2019"
   ]
- }
+ },
+ {"id": "or-cultura-pop-032", "tipo": "ordenar", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "enunciado": "Da série mais antiga para a mais recente, pela estreia.", "itens": ["A Feiticeira", "ALF, o E.Teimoso", "Friends", "Lost"], "valores": ["1964", "1986", "1994", "2004"]},
+ {"id": "or-cultura-pop-033", "tipo": "ordenar", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "enunciado": "Da série mais antiga para a mais recente, pela estreia.", "itens": ["Chaves", "S.O.S. Malibu", "24 Horas", "Breaking Bad"], "valores": ["1973", "1989", "2001", "2008"]},
+ {"id": "or-cultura-pop-034", "tipo": "ordenar", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "enunciado": "Da série mais antiga para a mais recente, pela estreia.", "itens": ["Jeannie é um Gênio", "A Super Máquina", "Arquivo X", "Grey's Anatomy"], "valores": ["1965", "1982", "1993", "2005"]},
+ {"id": "or-cultura-pop-035", "tipo": "ordenar", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "enunciado": "Da série mais antiga para a mais recente, pela estreia.", "itens": ["Smallville", "Prison Break", "The Walking Dead", "Stranger Things"], "valores": ["2001", "2005", "2010", "2016"]},
+ {"id": "or-cultura-pop-036", "tipo": "ordenar", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "enunciado": "Da série mais antiga para a mais recente, pela estreia.", "itens": ["Zorro", "Kojak", "Seinfeld", "House"], "valores": ["1957", "1973", "1989", "2004"]},
+ {"id": "or-cultura-pop-037", "tipo": "ordenar", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "enunciado": "Da série mais antiga para a mais recente, pela estreia.", "itens": ["Perdidos no Espaço", "As Panteras", "Um Maluco no Pedaço", "Dexter"], "valores": ["1965", "1976", "1990", "2006"]},
+ {"id": "or-cultura-pop-038", "tipo": "ordenar", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "enunciado": "Da série da Netflix mais antiga para a mais recente, pela estreia.", "itens": ["House of Cards", "The Crown", "Bridgerton", "Wandinha"], "valores": ["2013", "2016", "2020", "2022"]},
+ {"id": "or-cultura-pop-039", "tipo": "ordenar", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "enunciado": "Da série mais antiga para a mais recente, pela estreia.", "itens": ["Supernatural", "Glee", "Vikings", "Round 6"], "valores": ["2005", "2009", "2013", "2021"]},
+ {"id": "or-cultura-pop-040", "tipo": "ordenar", "categoria": "cultura-pop", "assunto": "series", "dificuldade": "media", "enunciado": "Da menor para a maior quantidade de temporadas.", "itens": ["Dark", "Breaking Bad", "Friends", "Supernatural"], "valores": ["3", "5", "10", "15"]},
+ {"id": "or-cultura-pop-041", "tipo": "ordenar", "categoria": "cultura-pop", "dificuldade": "media", "enunciado": "Do filme mais antigo para o mais recente.", "itens": ["Grease", "Karatê Kid", "Ghost", "Titanic"], "valores": ["1978", "1984", "1990", "1997"]},
+ {"id": "or-cultura-pop-042", "tipo": "ordenar", "categoria": "cultura-pop", "dificuldade": "media", "enunciado": "Do filme mais antigo para o mais recente.", "itens": ["Tubarão", "Os Caça-Fantasmas", "Jumanji", "Crepúsculo"], "valores": ["1975", "1984", "1995", "2008"]},
+ {"id": "or-cultura-pop-043", "tipo": "ordenar", "categoria": "cultura-pop", "dificuldade": "media", "enunciado": "Do filme mais antigo para o mais recente.", "itens": ["O Exorcista", "Gremlins", "Pânico", "It: A Coisa"], "valores": ["1973", "1984", "1996", "2017"]},
+ {"id": "or-cultura-pop-044", "tipo": "ordenar", "categoria": "cultura-pop", "dificuldade": "media", "enunciado": "Do filme mais antigo para o mais recente.", "itens": ["Rocky", "Top Gun", "Gladiador", "La La Land"], "valores": ["1976", "1986", "2000", "2016"]},
+ {"id": "or-cultura-pop-045", "tipo": "ordenar", "categoria": "cultura-pop", "dificuldade": "media", "enunciado": "Do filme mais antigo para o mais recente.", "itens": ["Flashdance", "Uma Linda Mulher", "Clube da Luta", "As Branquelas"], "valores": ["1983", "1990", "1999", "2004"]}
 ]
