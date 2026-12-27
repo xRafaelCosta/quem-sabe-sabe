@@ -660,7 +660,8 @@ test('equipes: no Cassino, sem rival na mesa a mão acaba', () => {
   assert.equal(p.fase, 'revelando');
   assert.equal(p.resultado.cassino.motivo, 'sozinho');
   assert.deepEqual(p.resultado.cassino.ganhadores, [forte]);
-  assert.equal(p.equipes.pontos[meu], 2300, 'a equipe só ganha o que a rival pôs');
+  assert.equal(p.resultado.cassino.pote, 6 * 100 + 3 * 500);
+  assert.equal(p.equipes.pontos[meu], 2000 + 2100, 'a equipe leva o pote inteiro: quem ficou na mesa não perde o que pôs');
   assert.equal(p.equipes.pontos[1 - meu], 1700);
 });
 

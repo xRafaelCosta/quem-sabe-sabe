@@ -72,6 +72,8 @@ Valores de aposta nas duas fases: **50, 100, 250 ou 500**. Quem abre reveza a ca
    esse valor) ou **correr** (perdem o que puseram na fase do tema).
 3. Se todos correrem e só sobrar quem apostou mais, ele **ganha o pote sozinho** (sem pergunta).
 4. Quem ficou responde; quem acertar **divide o pote**; quem errar perde o que pôs.
+5. Quem ganha leva o **pote inteiro**, sem descontar o que apostou (correção pedida pelo Rafa em 26/12/2026: antes a
+   própria aposta era descontada do prêmio).
 
 Regra adotada: se ninguém acertar, o pote some.
 

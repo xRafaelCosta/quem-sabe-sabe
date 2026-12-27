@@ -1809,7 +1809,7 @@ function Resultado({ v }) {
     titulo = rc.semPergunta
       ? (rc.ganhei ? (v.equipes ? 'A rival correu: o pote é da sua equipe!' : 'Todos correram: o pote é seu!') : rc.correu ? 'Você correu!' : rc.fora || !rc.posto ? 'Você ficou de fora'
         : rc.motivo !== 'sozinho' ? 'Sem aposta: você recuperou o que pôs' : v.equipes ? 'A rival correu: o pote é da sua equipe!' : 'Quem apostou mais levou o pote')
-      : rc.ganhei ? 'Você levou parte do pote!' : rc.correu ? 'Você correu!' : rc.fora || !rc.jogou ? 'Você ficou de fora' : rc.nenhumAcertou ? 'Ninguém acertou: o pote sumiu!' : 'Errou!';
+      : rc.ganhei ? (rc.ganhadores.length > 1 ? 'Você levou parte do pote!' : 'Você levou o pote inteiro!') : rc.correu ? 'Você correu!' : rc.fora || !rc.jogou ? 'Você ficou de fora' : rc.nenhumAcertou ? 'Ninguém acertou: o pote sumiu!' : 'Errou!';
     const nomes = rc.ganhadores.map((x) => (x.eu ? 'você' : x.nome)).join(' e ');
     if (rc.semPergunta && rc.motivo !== 'sozinho') linha = v.equipes && rc.todos.filter((x) => x.posto).length > 1 ? 'Só uma equipe quis ir: sem rival na mesa, não tem aposta.' : 'Ninguém topou: quem abriu recuperou a aposta.';
     else linha = html`${r.certo ? html`Resposta: <b>${r.certo}</b><br />` : ''}Pote: <b>${pontos(rc.pote)}</b>${nomes ? html`<br />Levou: <b>${nomes}</b>` : ''}${rc.posto ? html`<br />Você pôs ${pontos(rc.posto)}${rc.parte ? ` e recebeu ${pontos(rc.parte)}` : ''}` : ''}`;

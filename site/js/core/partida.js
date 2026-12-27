@@ -75,7 +75,7 @@ import {
   QE_MIN_JOGADORES, QE_MAX_RESPOSTAS, TEMPO_ESCREVER_QE, TEMPO_VOTO_QE, validarRespostaQE, apurarRespostaQE,
 } from './quemescreveu.js';
 import {
-  VALORES_CASSINO, FASES_CASSINO, CASSINO_MIN_JOGADORES, quemAbreCassino, mesaDasApostas, liquidoCassino, dividirPote,
+  VALORES_CASSINO, FASES_CASSINO, CASSINO_MIN_JOGADORES, quemAbreCassino, mesaDasApostas, pontosDaMao, dividirPote,
 } from './cassino.js';
 import { PRESENTE_MIN_JOGADORES, TEMPO_PRESENTE, CHANCE_BOMBA_PRESENTE, FICAR } from './presente.js';
 import { TIMES_MIN_JOGADORES, dividirTimes, mesmaDivisao, timesVencedores } from './times.js';
@@ -3011,7 +3011,7 @@ export class Partida {
     return Math.max(0, this.saldo(id) - (this.cassino?.posto[id] ?? 0));
   }
 
-  /** Põe `valor` no pote. O valor é cheio; o que se perde na mão é que fica limitado aos pontos (`liquidoCassino`). */
+  /** Põe `valor` no pote. O valor é cheio; o que se perde na mão é que fica limitado aos pontos (`pontosDaMao`). */
   poteAdd(id, valor) {
     const C = this.cassino;
     C.posto[id] = (C.posto[id] ?? 0) + valor;
@@ -3121,9 +3121,10 @@ export class Partida {
     const pote = vencedor ? this.poteCassino() : 0;
     const porJogador = {};
     for (const id of this.ordemDosPontos(C.ids, (x) => x === vencedor)) {
-      const posto = vencedor ? (C.posto[id] ?? 0) : 0; // sem vencedor, quem pôs recupera
+      // sem vencedor, quem pôs recupera; em equipes, o aliado que ficou na mesa também não perde (o pote é da equipe)
+      const perde = vencedor && !C.ficaram.includes(id) ? (C.posto[id] ?? 0) : 0;
       const parte = id === vencedor ? pote : 0;
-      const pontos = liquidoCassino(parte, posto, this.saldo(id));
+      const pontos = pontosDaMao(parte, perde, this.saldo(id));
       this.somar(id, pontos);
       porJogador[id] = {
         respondeu: false, valor: null, ms: null, acertou: id === vencedor, pontos, posto: C.posto[id] ?? 0, parte,
@@ -3146,8 +3147,8 @@ export class Partida {
   }
 
   /**
-   * Acabou a pergunta: quem acertou divide o pote (partes múltiplas de 10; a sobra vai para quem
-   * acertou mais rápido), quem errou perde o que pôs, quem correu perdeu a aposta do tema e quem
+   * Acabou a pergunta: quem acertou divide o pote inteiro (partes múltiplas de 10; a sobra vai para quem
+   * acertou mais rápido, e o que a pessoa pôs não é descontado), quem errou perde o que pôs, quem correu perdeu a aposta do tema e quem
    * não foi não ganha nem perde. Ninguém acertou: o pote some.
    */
   fecharRespostasCassino(ids) {
@@ -3161,7 +3162,7 @@ export class Partida {
       const j = this.jogadores.get(id);
       const r = this.respostas.get(id);
       const posto = C.posto[id] ?? 0;
-      const pontos = liquidoCassino(partes[id] ?? 0, posto, this.saldo(id));
+      const pontos = pontosDaMao(partes[id] ?? 0, posto, this.saldo(id));
       this.somar(id, pontos);
       porJogador[id] = {
         respondeu: Boolean(r), valor: r ? r.valor : null, ms: r ? r.ms : null, pistaIdx: null, comDica: false, km: null,

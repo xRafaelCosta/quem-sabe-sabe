@@ -520,7 +520,7 @@ rodadas, tempo e temas); a diferença é que todo ponto vai para o total da equi
 | Lorota | enganar um aliado não vale ponto |
 | Rabisco | só a equipe de quem desenha chuta; as equipes se revezam |
 | Presente de Grego | o presente só passa para a rival (a 2ª pessoa pode devolver ou passar para outro da equipe de quem mandou) |
-| Cassino | precisa das duas equipes na mesa: se só uma foi, todos recuperam; se a rival inteira correu, o pote fica com quem apostou a mesa |
+| Cassino | precisa das duas equipes na mesa: se só uma foi, todos recuperam; se a rival inteira correu, o pote inteiro vai para quem apostou a mesa, e os aliados que ficaram não perdem o que puseram |
 | Coringa do Lanterna | alguém da equipe que está atrás escolhe o tema |
 | Time contra Time, Derruba o Líder | não entram neste modo |
 
@@ -567,10 +567,10 @@ padrão = nº de jogadores (3 a 6), ajustada ao grupo nas partidas prontas (`aju
 - **Fim sem pergunta**: só um jogador vai → quem abriu recupera (`ninguemFoi`); todos correm → quem apostou mais leva
   o pote sozinho (`sozinho`). Em ambos a revelação não mostra pergunta.
 - **Pote**: soma do que cada um pôs (`posto`). Quem acertou divide em partes de 10 (`dividirPote`; a sobra vai para o
-  mais rápido); quem errou ou não respondeu perde o que pôs; ninguém acertou → o pote some. Líquido de cada um = parte − posto
-  (quem não foi: 0). Os pontos só mudam na resolução da mão.
+  mais rápido); quem errou ou não respondeu perde o que pôs; ninguém acertou → o pote some. Quem ganha soma a **parte inteira**, sem
+  descontar o que pôs (`pontosDaMao`; até 26/12/2026 era parte − posto); quem não foi: 0. Os pontos só mudam na resolução da mão.
 - **Saldo**: regra da Aposta (`resultadoAposta`): o ganho vale inteiro e a perda nunca passa dos pontos que a pessoa
-  tem (`liquidoCassino`), então ninguém fica negativo. Os 4 valores sempre aparecem e entram cheios no pote; quem está
+  tem (`pontosDaMao`), então ninguém fica negativo. Os 4 valores sempre aparecem e entram cheios no pote; quem está
   sem pontos (a 1ª rodada começa em 0) aposta de graça e ainda pode ganhar. Tempo esgotado: abertura 50, não ir, aposta 50, correr.
 - **Sigilo**: decisões do passo aberto ficam em `cassino.pendentes` (a vista só diz *que* decidiu; o espelho manda `true`);
   antes da pergunta abrir, o espelho do PC não leva alternativas nem a resposta certa.
