@@ -1,7 +1,7 @@
 // Modo Equipes na TV: o sorteio, o líder escrevendo o nome, o confronto, o placar das duas equipes
 // (no alto da pergunta e entre as perguntas), o roubo de uma para a outra e o pódio.
 import { html } from '../../vendor/preact-htm.js';
-import { Avatar, pontos } from '../comum/visual.js';
+import { Avatar, pontos, pontosComSinal } from '../comum/visual.js';
 import { IconeQuadro } from '../comum/quadros.js';
 import { TIMES } from '../core/times.js';
 import { nomeDaEquipe, nomesCompridos } from '../core/equipes.js';
@@ -20,13 +20,13 @@ function NomeEquipe({ partida, lado, classe = '' }) {
   return html`<h2 class=${`eq-nome ${classe} ${nomesCompridos(partida.equipes) ? 'longo' : ''}`} key=${nome}><i>${TIMES[lado].icone}</i> ${nome}</h2>`;
 }
 
-/** A gente de uma equipe, com o nome embaixo de cada personagem. */
-function Gente({ partida, ids, tam, humor = null, lider = null }) {
+/** A gente de uma equipe, com o nome embaixo de cada personagem. `deCada[i]`: quantos pontos cada um somou para a equipe. */
+function Gente({ partida, ids, tam, humor = null, lider = null, deCada = null }) {
   return html`<div class=${`times-gente ${ids.length <= 3 ? 'poucos' : ''}`}>${ids.map((id, i) => {
     const j = partida.jogador(id);
     return html`<div class=${`times-j ${j?.conectado ? '' : 'fora'} ${id === lider ? 'eq-lider' : ''}`} key=${id} style=${`--i:${i}`} data-jogador=${id}>
       <${Avatar} id=${j?.personagem} tamanho=${`${id === lider ? Math.round(tam * 1.3) : tam}px`} figura humor=${humor} />
-      <span>${j?.nome}</span></div>`;
+      <span>${j?.nome}</span>${deCada ? html`<b class=${`eq-cada ${deCada[i] < 0 ? 'perda' : ''}`}>${pontosComSinal(deCada[i])}</b>` : ''}</div>`;
   })}</div>`;
 }
 
@@ -139,14 +139,15 @@ export function TelaRouboEquipes({ partida }) {
   </div>`;
 }
 
-/** O pódio das equipes: primeiro as duas com os pontos escondidos, depois a campeã. */
+/** O pódio das equipes: primeiro as duas com os pontos escondidos, depois a campeã e quanto cada um somou. */
 export function PodioEquipes({ partida, passo }) {
   const E = partida.equipes;
   const fim = passo >= 3;
   const empate = partida.equipesEmpatadas;
   const [campea] = partida.rankingEquipes();
-  const lados = [0, 1].map((lado) => partida.membros(lado));
-  const tam = tamanhoDaGente(Math.max(...lados.map((x) => x.length)));
+  const contas = [0, 1].map((lado) => partida.pontosDeCada(lado));
+  const lados = [0, 1].map((lado) => (fim ? contas[lado].map((x) => x.id) : partida.membros(lado)));
+  const tam = tamanhoDaGente(Math.max(...contas.map((x) => x.length)));
   const venceu = (lado) => fim && (empate || lado === campea);
   const noDesempate = !empate && E.pontos[0] === E.pontos[1];
   return html`<div class=${`tela-podio tela-times podio-equipes ${fim ? 'fim' : ''}`}>
@@ -156,9 +157,10 @@ export function PodioEquipes({ partida, passo }) {
       <section class=${`times-quadro t${lado} ${venceu(lado) ? 'venceu' : fim ? 'perdeu' : ''}`} key=${lado}>
         <${NomeEquipe} partida=${partida} lado=${lado} />
         <div class="eq-total"><b key=${passo >= 2}>${fim ? pontos(E.pontos[lado]) : '?'}</b><small>pontos</small></div>
-        <${Gente} partida=${partida} ids=${ids} tam=${Math.round(tam * 0.85)} humor=${fim ? (venceu(lado) ? 'acertou' : 'errou') : null} />
+        <${Gente} partida=${partida} ids=${ids} tam=${Math.round(tam * 0.85)} humor=${fim ? (venceu(lado) ? 'acertou' : 'errou') : null} deCada=${fim ? contas[lado].map((x) => x.pontos) : null} />
+        ${fim && E.roubados?.[lado] ? html`<div class="eq-roubados">💰 A rival roubou <b>${pontos(E.roubados[lado])}</b></div>` : ''}
         ${venceu(lado) ? html`<div class="times-bonus">🏆 Campeã${empate ? '' : '!'}</div>` : ''}
       </section>`)}</div>
-    <p class="dica">${fim && noDesempate ? 'Pontos iguais: a vitória saiu no desempate. ' : ''}Quem dirige pode começar uma nova partida pelo celular.</p>
+    <p class="dica">${fim ? 'Embaixo do nome: quanto cada um somou. ' : ''}${fim && noDesempate ? 'Pontos iguais: a vitória saiu no desempate. ' : ''}Quem dirige pode começar outra partida pelo celular.</p>
   </div>`;
 }

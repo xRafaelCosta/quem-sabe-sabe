@@ -504,6 +504,10 @@ rodadas, tempo e temas); a diferença é que todo ponto vai para o total da equi
   os pontos na equipe e volta para ela. O jogo segue com número ímpar.
 - **Fim**: empate vai para a pergunta de desempate (o melhor palpite dá a vitória à equipe); ninguém respondeu, as duas são
   campeãs. Na última rodada o placar das equipes também é secreto.
+- **Quanto cada um somou** (26/12/2026): só no pódio, a TV, o computador e o celular mostram os pontos de cada pessoa, do maior
+  para o menor (`pontosDeCada(lado)`, de `equipes.deCada`). Vale o que mudou de verdade no total, então perda aparece com sinal
+  de menos e a soma fecha com o total. O roubo do Ladrão de Pontos é da equipe inteira: fica em `equipes.roubados` e aparece em
+  separado. Quem saiu aparece apagado se deixou pontos. Não muda quem vence.
 - **Pontos no código**: nada soma direto em `jogador.pontos`. Use `somar(id, pontos)` e `saldo(id)`; um teste confere isso.
 
 **Ninguém joga contra o próprio aliado.** `contra(id, lista)` devolve quem é rival (no Individual, todos menos eu):

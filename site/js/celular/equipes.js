@@ -1,7 +1,7 @@
 // Modo Equipes no celular: o sorteio, o líder escrevendo o nome, o confronto, o placar das duas
 // equipes e o pódio, com a mesma cara da TV.
 import { html, useState, useEffect } from '../../vendor/preact-htm.js';
-import { Avatar, pontos } from '../comum/visual.js';
+import { Avatar, pontos, pontosComSinal } from '../comum/visual.js';
 import { LogoQuadro } from '../comum/quadros.js';
 import { TAMANHO_NOME_EQUIPE, limparNomeEquipe } from '../core/equipes.js';
 
@@ -17,12 +17,16 @@ export function marcaEquipe(v, nome) {
 /** O nome da equipe no meio de uma frase: a cor e o nome não se separam na quebra de linha. */
 export const nomeEquipe = (time) => html`<b class="eq-frase">${time.icone} ${time.nome}</b>`;
 
-/** As duas equipes lado a lado, com a gente de cada uma. `extra(lado)`: o que vai embaixo do nome. */
-function Quadros({ E, extra = () => '', classe = () => '' }) {
+/**
+ * As duas equipes lado a lado, com a gente de cada uma. `extra(lado)`: o que vai embaixo do nome.
+ * `deCada`: no pódio, quanto cada um somou para a equipe (e quanto a rival roubou).
+ */
+function Quadros({ E, extra = () => '', classe = () => '', deCada = false }) {
   return html`<div class="times-cel-quadros">${E.times.map((t, k) => html`<section class=${`t${k} ${classe(k)}`} key=${k}>
     <h3 class=${longo(E)}>${t.icone} ${t.nome}</h3>
     ${extra(k)}
-    <ul>${t.membros.map((x, i) => html`<li class=${`${x.eu ? 'eu' : ''} ${x.fora ? 'fora' : ''}`} key=${i}><${Avatar} id=${x.personagem} tamanho="min(8vw, 4.2dvh, 34px)" /><span>${x.eu ? 'Você' : x.nome}</span></li>`)}</ul>
+    <ul>${(deCada && t.deCada ? t.deCada : t.membros).map((x, i) => html`<li class=${`${x.eu ? 'eu' : ''} ${x.fora ? 'fora' : ''}`} key=${i}><${Avatar} id=${x.personagem} tamanho="min(8vw, 4.2dvh, 34px)" /><span class="eq-quem">${x.eu ? 'Você' : x.nome}</span>${deCada && t.deCada ? html`<b class=${`eq-cada ${x.pontos < 0 ? 'perda' : ''}`}>${pontosComSinal(x.pontos)}</b>` : ''}</li>`)}</ul>
+    ${deCada && t.roubados ? html`<small class="eq-roubados">💰 A rival roubou <b>${pontos(t.roubados)}</b></small>` : ''}
   </section>`)}</div>`;
 }
 
@@ -123,8 +127,9 @@ export function PodioEquipesCel({ v, confete }) {
     ${fim && ganhei && E.minha != null ? confete : ''}
     ${fim ? '' : html`<${LogoQuadro} q="podio" />`}
     <div class=${`times-cel-titulo ${fim ? `t${E.empate ? E.minha ?? 0 : campea}` : ''}`}>${titulo}</div>
-    <${Quadros} E=${E} classe=${(k) => (fim ? (E.empate || k === campea ? 'venceu' : 'perdeu') : '')}
+    <${Quadros} E=${E} deCada=${fim} classe=${(k) => (fim ? (E.empate || k === campea ? 'venceu' : 'perdeu') : '')}
       extra=${(k) => html`<div class="times-cel-pct"><b>${fim ? pontos(E.times[k].pontos) : '?'}</b><small>pontos</small></div>`} />
+    ${fim ? html`<small class="times-cel-dica">Ao lado de cada nome: quanto a pessoa somou para a equipe.</small>` : ''}
     ${fim && !E.empate && E.times[0].pontos === E.times[1].pontos ? html`<small class="times-cel-dica">Pontos iguais: a vitória saiu no desempate.</small>` : ''}
   </div>`;
 }

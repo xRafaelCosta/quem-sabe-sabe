@@ -433,8 +433,28 @@ export class Partida {
   /** Soma (ou tira) pontos de alguém: do placar dele ou da equipe dele, que nunca fica abaixo de zero. */
   somar(id, pontos) {
     if (!this.equipes) { this.jogadores.get(id).pontos += pontos; return; }
-    const lado = this.ladoDe(id);
-    if (lado != null) this.equipes.pontos[lado] = Math.max(0, this.equipes.pontos[lado] + pontos);
+    const mudou = this.somarNaEquipe(this.ladoDe(id), pontos);
+    if (mudou) this.equipes.deCada[id] = (this.equipes.deCada[id] ?? 0) + mudou;
+  }
+
+  /** Muda o total de uma equipe e devolve quanto ele mudou de verdade (o total nunca fica abaixo de zero). */
+  somarNaEquipe(lado, pontos) {
+    if (lado == null) return 0;
+    const E = this.equipes;
+    const antes = E.pontos[lado];
+    E.pontos[lado] = Math.max(0, antes + pontos);
+    return E.pontos[lado] - antes;
+  }
+
+  /**
+   * Quanto cada um somou (ou tirou) do total da equipe, do maior para o menor. Com o que a rival roubou,
+   * dá o total certinho. Quem saiu da partida só aparece se deixou pontos.
+   */
+  pontosDeCada(lado) {
+    const { ids, deCada = {} } = this.equipes;
+    return ids[lado].filter((id) => this.jogadores.has(id) && (!this.jogadores.get(id).saiu || deCada[id]))
+      .map((id) => ({ id, pontos: deCada[id] ?? 0 }))
+      .sort((a, b) => b.pontos - a.pontos);
   }
 
   /** Quanto alguém tem a perder: os pontos dele ou, no modo Equipes, os da equipe. */
@@ -504,6 +524,7 @@ export class Partida {
     return {
       ids: dividirTimes(ids, this.rng), sorteio: 1, lideres: [null, null], nomes: [null, null], repetido: [false, false],
       pontos: [0, 0], antes: [0, 0],
+      deCada: {}, roubados: [0, 0], // quanto cada pessoa somou para a equipe, e quanto a rival levou no Ladrão de Pontos
     };
   }
 
@@ -1351,7 +1372,9 @@ export class Partida {
     const risco = perdaLimitada(PONTOS.roubo, this.saldo(alvo), this.rodada?.dobro);
     const escudo = this.usarEscudo(alvo, risco);
     const valor = escudo ? 0 : risco;
-    this.somar(alvo, -valor);
+    // em equipes a perda é do time inteiro: não entra na conta de ninguém
+    if (r.equipe == null) this.somar(alvo, -valor);
+    else this.equipes.roubados[r.equipe] -= this.somarNaEquipe(r.equipe, -valor);
     r.escudo = escudo;
     this.somar(r.ladrao, valor);
     if (escudo && r.equipe != null) r.escudoDe = alvo;
@@ -4107,6 +4130,7 @@ export class Partida {
       return !j.saiu && (j.conectado || antes?.esperando.includes(id));
     });
     for (const j of this.jogadores.values()) if (!j.saiu) Object.assign(j, { conectado: false, caiuEm: agora });
+    if (this.equipes) this.equipes = { deCada: {}, roubados: [0, 0], ...this.equipes }; // guardada por uma versão mais antiga
     this.volta = null;
     if (this.fase !== 'lobby' && this.fase !== 'podio') {
       this.volta = { esperando, pausada: antes ? antes.pausada : Boolean(this.pausa), desde: null, continuaEm: null };

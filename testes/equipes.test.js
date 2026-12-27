@@ -417,6 +417,47 @@ test('equipes: zero a zero acaba empatado, e a partida nova esquece as equipes',
   assert.equal(p.config.equipes, true, 'o modo escolhido fica para a próxima');
 });
 
+test('equipes: o pódio mostra quanto cada um somou, e a conta fecha com o total da equipe', () => {
+  const p = ateRodada(nova({ n: 6 }));
+  const [A, B] = p.equipes.ids;
+  p.somar(A[0], 500);
+  p.somar(A[1], 750);
+  p.somar(A[0], 100);
+  p.somar(B[0], 200);
+  p.somar(B[1], -350); // a equipe só tinha 200: é o que ela perdeu de verdade
+  p.somar(B[2], 800);
+  assert.deepEqual(p.equipes.pontos, [1350, 800]);
+  assert.deepEqual(p.pontosDeCada(0), [{ id: A[1], pontos: 750 }, { id: A[0], pontos: 600 }, { id: A[2], pontos: 0 }], 'do maior para o menor');
+  assert.deepEqual(p.pontosDeCada(1), [{ id: B[2], pontos: 800 }, { id: B[0], pontos: 200 }, { id: B[1], pontos: -200 }]);
+  // quem saiu continua na conta se deixou pontos; se não deixou, some
+  p.retirar(A[1], 'caiu');
+  p.retirar(A[2], 'caiu');
+  assert.deepEqual(p.pontosDeCada(0).map((x) => x.id), [A[1], A[0]]);
+  // no celular, só no pódio
+  assert.equal(vistaCelular(p, B[0], 0).equipes.times[0].deCada, undefined);
+  p.fase = 'podio';
+  const { times } = vistaCelular(p, B[0], 0).equipes;
+  assert.deepEqual(times[0].deCada.map((x) => [x.pontos, x.fora]), [[750, true], [600, false]]);
+  assert.deepEqual(times[1].deCada.map((x) => [x.pontos, x.eu]), [[800, false], [200, true], [-200, false]]);
+  // o computador recebe a mesma conta
+  assert.deepEqual(desempacotar(retratoPartida(p)).equipes.deCada, p.equipes.deCada);
+});
+
+test('equipes: o que a rival rouba não entra na conta de ninguém da equipe roubada', () => {
+  const p = ateRodada(nova({ n: 4, rodadas: [{ tipo: 'ladrao', perguntas: 2 }, { tipo: 'multipla', perguntas: 2 }] }));
+  p.avancar();
+  const [A, B] = p.equipes.ids;
+  p.somar(B[0], 1000);
+  jogar(p, [A[0]]);
+  p.avancar();
+  assert.ok(p.roubarSozinho());
+  assert.deepEqual(p.pontosDeCada(1).map((x) => x.pontos), [1000, 0]);
+  assert.deepEqual(p.equipes.roubados, [0, PONTOS.roubo]);
+  assert.equal(p.equipes.pontos[1], 1000 - PONTOS.roubo);
+  assert.equal(p.pontosDeCada(0)[0].id, A[0]);
+  assert.equal(p.pontosDeCada(0)[0].pontos, p.equipes.pontos[0], 'quem roubou somou o que levou');
+});
+
 test('equipes: a partida guardada volta com as equipes, os nomes e os totais', () => {
   const p = ateRodada(nova({ n: 4 }));
   p.avancar();
