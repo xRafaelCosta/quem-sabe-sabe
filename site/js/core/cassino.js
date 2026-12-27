@@ -36,13 +36,13 @@ export function mesaDasApostas(apostas) {
 }
 
 /**
- * Resultado de uma mão para quem pôs `posto` no pote e recebeu `parte`. É a regra da Aposta: o ganho
- * vale inteiro, mas a perda nunca passa dos pontos que a pessoa tem (ninguém fica negativo). Assim
- * quem está sem pontos (a primeira rodada começa em zero) aposta de graça e ainda pode ganhar.
+ * Pontos de uma mão para quem pôs `posto` no pote e recebeu `parte`. É a regra da Aposta: quem ganha
+ * soma a parte inteira (o que pôs não é descontado, porque nunca saiu do placar), e quem perde fica
+ * sem o que pôs, mas nunca abaixo de zero. Assim quem está sem pontos (a primeira rodada começa em
+ * zero) aposta de graça e ainda pode ganhar.
  */
-export function liquidoCassino(parte, posto, pontos) {
-  const liquido = parte - posto;
-  return liquido >= 0 ? liquido : 0 - Math.min(-liquido, Math.max(0, pontos));
+export function pontosDaMao(parte, posto, pontos) {
+  return parte > 0 ? parte : 0 - Math.min(posto, Math.max(0, pontos));
 }
 
 /**

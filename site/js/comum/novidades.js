@@ -4,6 +4,19 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-26b',
+    titulo: 'Cassino: quem ganha leva o pote inteiro',
+    secoes: [
+      {
+        titulo: '🔧 Ajustes',
+        itens: [
+          'Cassino: quem ganha agora leva o pote inteiro. Antes, o jogo descontava do prêmio o que a própria pessoa tinha apostado',
+          'Cassino em equipes: se a equipe rival inteira correr, o pote inteiro vai para a equipe que ficou na mesa',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-26',
     titulo: 'Mais de 2.000 perguntas novas da Bíblia',
     secoes: [

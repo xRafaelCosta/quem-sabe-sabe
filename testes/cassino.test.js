@@ -11,7 +11,7 @@ import {
   normalizarConfig, sortearRodadas, ajustarAoGrupo, limitesQtd, qtdPadrao, rotuloQtd, MIN_JOGADORES, DEMORADAS,
 } from '../site/js/core/config.js';
 import {
-  VALORES_CASSINO, quemAbreCassino, mesaDasApostas, liquidoCassino, dividirPote, perguntasPadraoCassino,
+  VALORES_CASSINO, quemAbreCassino, mesaDasApostas, pontosDaMao, dividirPote, perguntasPadraoCassino,
 } from '../site/js/core/cassino.js';
 import { todasAsFalas } from '../site/js/tv/falas.js';
 import { QUADROS } from '../site/js/comum/quadros.js';
@@ -85,11 +85,12 @@ test('cassino: rodízio, mesa, o que entra no pote e a divisão com arredondamen
   assert.equal(quemAbreCassino(['a'], 0, () => false), null);
   assert.deepEqual(VALORES_CASSINO, [50, 100, 250, 500]);
   assert.equal(mesaDasApostas({ a: 50, b: 250, c: 100 }), 250);
-  assert.equal(liquidoCassino(0, 500, 1000), -500, 'perdeu o que pôs');
-  assert.equal(liquidoCassino(0, 500, 120), -120, 'a perda nunca passa dos pontos (como na Aposta)');
-  assert.equal(liquidoCassino(0, 500, 0), 0, 'sem pontos não perde nada');
-  assert.equal(liquidoCassino(1500, 500, 0), 1000, 'o ganho vale inteiro, mesmo sem pontos');
-  assert.equal(liquidoCassino(500, 500, 0), 0);
+  assert.equal(pontosDaMao(0, 500, 1000), -500, 'perdeu o que pôs');
+  assert.equal(pontosDaMao(0, 500, 120), -120, 'a perda nunca passa dos pontos (como na Aposta)');
+  assert.equal(pontosDaMao(0, 500, 0), 0, 'sem pontos não perde nada');
+  assert.equal(pontosDaMao(1500, 500, 0), 1500, 'quem ganha leva a parte inteira, sem descontar o que pôs');
+  assert.equal(pontosDaMao(500, 500, 1000), 500, 'todos acertaram: cada um ganha o que pôs');
+  assert.equal(pontosDaMao(0, 0, 1000), 0);
   assert.deepEqual(dividirPote(400, ['x', 'y', 'z']), { x: 140, y: 130, z: 130 }, 'partes de 10; sobra para o mais rápido');
   assert.deepEqual(dividirPote(300, ['x', 'y', 'z']), { x: 100, y: 100, z: 100 });
   assert.deepEqual(dividirPote(400, ['x']), { x: 400 });
@@ -299,13 +300,12 @@ test('cassino: pagar completa até a mesa; correr sai e perde o que pôs na fase
   assert.equal(r.cassino.pote, 1900);
   assert.deepEqual(r.cassino.ganhadores, ['a', 'd']);
   assert.deepEqual(r.cassino.partes, { a: 950, d: 950 });
-  assert.equal(r.porJogador.a.pontos, 950 - 600, 'lucro líquido = parte − o que pôs');
-  assert.equal(r.porJogador.d.pontos, 950 - 600);
+  assert.equal(r.porJogador.a.pontos, 950, 'leva a parte inteira: o que pôs não é descontado');
+  assert.equal(r.porJogador.d.pontos, 950);
   assert.equal(r.porJogador.b.pontos, -600, 'errou: perde o que pôs');
   assert.equal(r.porJogador.c.pontos, -100, 'correu: perde só a aposta do tema');
   assert.equal(r.porJogador.c.correu, true);
-  assert.deepEqual(pts(p), { a: 1350, b: 400, c: 900, d: 1350 });
-  assert.equal(total(p), 4000, 'o pote só muda de mãos: nada some nem aparece');
+  assert.deepEqual(pts(p), { a: 1950, b: 400, c: 900, d: 1950 });
 });
 
 test('cassino: quem correu (ou não foi) acompanha a pergunta e as alternativas, sem poder responder', () => {
@@ -343,16 +343,16 @@ test('cassino: se todos correrem, quem apostou mais leva o pote sozinho, sem per
   assert.equal(r.cassino.motivo, 'sozinho');
   assert.equal(r.cassino.pote, 3 * 50 + 250);
   assert.deepEqual(r.cassino.ganhadores, ['a']);
-  assert.equal(r.porJogador.a.pontos, 400 - 300);
+  assert.equal(r.porJogador.a.pontos, 400, 'o pote inteiro');
   assert.equal(r.porJogador.b.pontos, -50);
   assert.equal(r.porJogador.c.pontos, -50);
   assert.equal(r.porJogador.d.pontos, 0, 'quem não foi não ganha nem perde');
-  assert.deepEqual(pts(p), { a: 1100, b: 950, c: 950, d: 1000 });
+  assert.deepEqual(pts(p), { a: 1400, b: 950, c: 950, d: 1000 });
   const v = vistaCelular(p, 'a', 0);
   assert.equal(v.pergunta, undefined, 'a pergunta nem chega ao celular');
   assert.equal(v.resultado.certo, '');
   assert.equal(v.resultado.cassino.ganhei, true);
-  assert.equal(v.resultado.cassino.liquido, 100);
+  assert.equal(v.resultado.cassino.liquido, 400);
   assert.equal(vistaCelular(p, 'b', 0).resultado.cassino.liquido, -50);
   assert.equal(vistaCelular(p, 'b', 0).resultado.cassino.correu, true);
   p.avancar();
@@ -371,6 +371,26 @@ test('cassino: ninguém quis ir: quem abriu recupera a aposta e a mão acaba sem
 
 // ------------------------------------------------------------ divisão do pote
 
+test('cassino: o que entra no placar de quem ganha é o pote que está na tela, sem descontar a própria aposta', () => {
+  const casos = [
+    [{ a: 2, b: 0, c: 0, d: 0 }, { a: 1400, b: -350, c: -350, d: -350 }], // só um acertou
+    [{ a: 2, b: 2, c: 0, d: 0 }, { a: 700, b: 700, c: -350, d: -350 }], // dois dividem
+    [{ a: 2, b: 2, c: 2, d: 2 }, { a: 350, b: 350, c: 350, d: 350 }], // todos acertaram: ninguém sai no zero
+  ];
+  for (const [respostas, esperado] of casos) {
+    const p = partidaCassino();
+    fasetema(p, 100, ['b', 'c', 'd']);
+    fasePergunta(p, { a: 250, b: 50, c: 50, d: 50 }, { b: 'pagar', c: 'pagar', d: 'pagar' });
+    responder(p, respostas);
+    const r = p.resultado;
+    assert.equal(r.cassino.pote, 1400);
+    assert.deepEqual(Object.fromEntries(Object.entries(r.porJogador).map(([id, x]) => [id, x.pontos])), esperado);
+    const ganhos = r.cassino.ganhadores.reduce((s, id) => s + r.porJogador[id].pontos, 0);
+    assert.equal(ganhos, r.cassino.pote, 'os ganhadores somam o pote inteiro');
+    assert.equal(vistaCelular(p, 'a', 0).resultado.pontos, esperado.a, 'e o celular mostra o mesmo');
+  }
+});
+
 test('cassino: o pote é dividido entre quem acertou em partes de 10; a sobra vai para o mais rápido', () => {
   const p = partidaCassino();
   fasetema(p, 50, ['b', 'c', 'd']);
@@ -383,10 +403,10 @@ test('cassino: o pote é dividido entre quem acertou em partes de 10; a sobra va
   responder(p, { a: 2, b: 1, c: 2, d: 2 }, { a: 5000, c: 1000, d: 3000, b: 500 });
   assert.deepEqual(p.resultado.cassino.ganhadores, ['c', 'd', 'a'], 'do mais rápido para o mais lento');
   assert.deepEqual(p.resultado.cassino.partes, { c: 140, d: 130, a: 130 });
-  assert.equal(p.resultado.porJogador.c.pontos, 140 - 100);
-  assert.equal(p.resultado.porJogador.a.pontos, 130 - 100);
+  assert.equal(p.resultado.porJogador.c.pontos, 140);
+  assert.equal(p.resultado.porJogador.a.pontos, 130);
   assert.equal(p.resultado.porJogador.b.pontos, -100);
-  assert.equal(total(p), 4000);
+  assert.deepEqual(pts(p), { a: 1130, b: 900, c: 1140, d: 1130 });
 });
 
 test('cassino: se ninguém acertar, o pote some e todos perdem o que puseram', () => {
@@ -416,7 +436,7 @@ test('cassino: quem ficou e não respondeu no tempo conta como erro', () => {
   responder(p, { a: 2 });
   assert.equal(p.resultado.porJogador.b.respondeu, false);
   assert.equal(p.resultado.porJogador.b.pontos, -100);
-  assert.equal(p.resultado.porJogador.a.pontos, 100);
+  assert.equal(p.resultado.porJogador.a.pontos, 200);
 });
 
 // ------------------------------------------------------------ tempo esgotado
@@ -451,7 +471,7 @@ test('cassino: tempo esgotado: abertura 50, não ir, aposta 50, correr', () => {
   assert.deepEqual(p.cassino.correram, ['b']);
   p.avancar();
   assert.equal(p.resultado.cassino.motivo, 'sozinho', 'só sobrou quem apostou mais');
-  assert.equal(p.resultado.porJogador.a.pontos, 50);
+  assert.equal(p.resultado.porJogador.a.pontos, 50 + 50 + 500, 'as duas entradas e a própria aposta');
   assert.equal(p.resultado.porJogador.b.pontos, -50);
 });
 
@@ -485,10 +505,10 @@ test('cassino: ninguém fica negativo (como na Aposta): a perda para nos pontos 
   // a acerta; b e c erram
   responder(p, { a: 2, b: 0, c: 1 });
   assert.equal(p.resultado.cassino.pote, 3000);
-  assert.equal(p.resultado.porJogador.a.pontos, 3000 - 1000);
+  assert.equal(p.resultado.porJogador.a.pontos, 3000);
   assert.equal(p.resultado.porJogador.b.pontos, -120, 'só tinha 120');
   assert.equal(p.resultado.porJogador.c.pontos, 0, 'sem pontos, não perde');
-  assert.deepEqual(pts(p), { a: 3000, b: 0, c: 0, d: 1000 });
+  assert.deepEqual(pts(p), { a: 4000, b: 0, c: 0, d: 1000 });
   assert.ok([...p.jogadores.values()].every((j) => j.pontos >= 0));
 });
 
@@ -500,8 +520,8 @@ test('cassino: quem está sem pontos (início da partida) aposta de graça e pod
   p.avancar();
   responder(p, { a: 0, b: 2, c: 1 });
   assert.equal(p.resultado.cassino.pote, 1500);
-  assert.equal(p.resultado.porJogador.b.pontos, 1500 - 500);
-  assert.deepEqual(pts(p), { a: 0, b: 1000, c: 0, d: 0 });
+  assert.equal(p.resultado.porJogador.b.pontos, 1500);
+  assert.deepEqual(pts(p), { a: 0, b: 1500, c: 0, d: 0 });
 });
 
 test('cassino: o celular mostra o saldo, o que ainda dá para pôr e as opções só quando pode decidir', () => {
@@ -547,6 +567,6 @@ test('cassino: como última rodada não dobra (os valores já são apostas)', ()
   passo(p, { a: 100, b: 100 }, 3000);
   p.avancar();
   responder(p, { a: 2, b: 0 });
-  assert.equal(p.resultado.porJogador.a.pontos, 200, 'pote de 400 − os 200 que pôs, sem dobrar');
+  assert.equal(p.resultado.porJogador.a.pontos, 400, 'o pote de 400, sem dobrar');
   assert.equal(p.resultado.porJogador.b.pontos, -200);
 });
