@@ -4,6 +4,19 @@
 
 export const NOVIDADES = [
   {
+    id: '2026-12-26c',
+    titulo: 'Equipes: veja quanto cada um somou',
+    secoes: [
+      {
+        titulo: '⚖️ Melhorias',
+        itens: [
+          'Modo Equipes: no final, a TV e o celular mostram quantos pontos cada pessoa somou para a equipe, do maior para o menor',
+          'O que a equipe rival levou no Ladrão de Pontos aparece separado, sem descontar de ninguém',
+        ],
+      },
+    ],
+  },
+  {
     id: '2026-12-26b',
     titulo: 'Cassino: quem ganha leva o pote inteiro',
     secoes: [

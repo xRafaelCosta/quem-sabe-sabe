@@ -133,6 +133,12 @@ export function pontos(n) {
   return Number(n || 0).toLocaleString('pt-BR');
 }
 
+/** "+500", "−300" ou "0". */
+export function pontosComSinal(n) {
+  if (!n) return '0';
+  return n > 0 ? `+${pontos(n)}` : `−${pontos(-n)}`;
+}
+
 export function ordinal(n) {
   return `${n}º`;
 }

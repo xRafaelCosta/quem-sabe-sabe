@@ -251,6 +251,8 @@ liberou publicar assim que terminasse. Regra completa em `docs/ESPECIFICACAO.md`
 - Falas novas do Zé: 44, com voz gravada. O nome escolhido pela equipe não tem voz (é livre): o Zé fala a cor.
 - Ajustados junto, no Individual também: Code BOOM na TV (o relógio cobria o título e os chutes não cabiam com muita gente) e
   a mensagem do Cassino no celular de quem abriu quando ninguém topa.
+- Pedido por ele em 26/12/2026: no final, mostrar quanto cada um somou para a equipe. Definido por nós: a lista vai do maior para
+  o menor, perda aparece com sinal de menos e o que a rival roubou fica separado, sem descontar de ninguém.
 - **Jogo novo daqui para a frente**: ponto só entra por `somar` e se consulta por `saldo`; quem pode ser alvo sai de `contra`.
 
 ## 17. Mais de 2.000 perguntas da Bíblia e reforço em sete temas

@@ -578,6 +578,8 @@ export function vistaEquipes(p, id, agora) {
     ordem: secreto ? null : p.rankingEquipes(),
     empate: !secreto && p.equipesEmpatadas,
   };
+  // no pódio, quanto cada um somou para a equipe
+  if (p.fase === 'podio') v.times.forEach((t, lado) => Object.assign(t, { deCada: p.pontosDeCada(lado).map((x) => ({ ...pessoa(x.id), pontos: x.pontos })), roubados: E.roubados[lado] }));
   if (p.fase === 'equipesNome') {
     v.nome = {
       lideres: E.lideres.map(pessoa),

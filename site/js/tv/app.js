@@ -33,7 +33,7 @@ import { gravarGuardada, soltarAba, pegarVez } from './guardada.js';
 import * as som from './som.js';
 import * as palco from './palco.js';
 import {
-  Avatar, Apresentador, Logo, CORES_RESPOSTA, LETRAS, CORES_9, LETRAS_9, pontos, ordinal, precarregar, srcPersonagem, movimento,
+  Avatar, Apresentador, Logo, CORES_RESPOSTA, LETRAS, CORES_9, LETRAS_9, pontos, pontosComSinal, ordinal, precarregar, srcPersonagem, movimento,
 } from '../comum/visual.js';
 import { Cartazes } from './cartazes.js';
 import { QUADROS, quadroDaTela, coresQuadro, cenarioDoQuadro, LogoQuadro, IconeQuadro } from '../comum/quadros.js';
@@ -1483,8 +1483,7 @@ function PlacarAoVivo() {
 /** "+500", "−300" ou "0". Com o placar secreto, só ✓ ou ✗ (o número entregaria o placar). */
 function comSinal(n) {
   if (partida.placarSecreto) return n > 0 ? '✓' : '✗';
-  if (!n) return '0';
-  return n > 0 ? `+${pontos(n)}` : `−${pontos(-n)}`;
+  return pontosComSinal(n);
 }
 
 /** Na Berlinda: o sorteado no meio e quem apostou em cada lado. */
